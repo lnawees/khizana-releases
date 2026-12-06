@@ -1,0 +1,305 @@
+name: build
+
+# Khizana's Windows installer and Android APK are built here, in this public repository, because
+# GitHub's build minutes are free for public repositories and limited for private ones (Ali,
+# 2026-12-06; docs/RULES.md TEST-6 in lnawees/khizana). The code stays private: each run fetches one
+# commit of lnawees/khizana with SOURCE_TOKEN, a key that can only read it. The logs here are public;
+# secrets are never shown in them.
+#
+# Started by lnawees/khizana:
+#   - app.yml, on every push: event «test-copy», «نسخة المطوّر» (Khizana Test, UPD-7), published to
+#     the pre-release «test» here. Its number is app.yml's run number, so it keeps counting up.
+#   - release.yml, when tauri.conf.json carries a new version: event «release», the public installer
+#     and APK, published as release v<version> here with latest.json for the updater (UPD-6).
+# By hand: Actions → build → Run workflow, with the commit, the kind and (test copy) a number higher
+# than the last one.
+#
+# Secrets of this repository: SOURCE_TOKEN (read lnawees/khizana), TAURI_SIGNING_PRIVATE_KEY and
+# TAURI_SIGNING_PRIVATE_KEY_PASSWORD (UPD-4), ANDROID_KEYSTORE and ANDROID_KEYSTORE_PASSWORD (PLAT-4).
+# Publishing uses this run's own GITHUB_TOKEN.
+#
+# Mac (PLAT-*, later): a macos job for «release» only goes beside windows and android.
+on:
+  repository_dispatch:
+    types: [test-copy, release]
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "test-copy or release"
+        type: choice
+        options: [test-copy, release]
+        default: test-copy
+      sha:
+        description: "Commit of lnawees/khizana to build"
+        required: true
+      run:
+        description: "Test copy number (higher than the last one); not needed for a release"
+        required: false
+
+permissions:
+  contents: write
+
+env:
+  KIND: ${{ github.event.action || inputs.kind }}
+  SHA: ${{ github.event.client_payload.sha || inputs.sha }}
+  RUN: ${{ github.event.client_payload.run || inputs.run }}
+
+# only the newest test copy matters; a release is never cancelled
+concurrency:
+  group: ${{ (github.event.action || inputs.kind) == 'release' && 'release' || 'test-copy' }}
+  cancel-in-progress: ${{ (github.event.action || inputs.kind) != 'release' }}
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ env.SHA }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - name: Which version
+        id: v
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(node -p "require('./app/src-tauri/tauri.conf.json').version")
+          if [ "$KIND" = release ]; then
+            if [ ! -f "app/release-notes/$V.md" ]; then echo "::error::app/release-notes/$V.md is missing"; exit 1; fi
+            if gh release view "v$V" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then echo "::error::v$V is already released"; exit 1; fi
+            echo "version=$V" >> "$GITHUB_OUTPUT"
+          else
+            if ! [[ "$RUN" =~ ^[0-9]+$ ]]; then echo "::error::No test copy number"; exit 1; fi
+            IFS=. read -r MA MI PA <<< "${V%%-*}"
+            echo "version=$MA.$MI.$((PA + 1))-test.$RUN" >> "$GITHUB_OUTPUT"
+          fi
+
+  windows:
+    needs: plan
+    runs-on: windows-latest
+    env:
+      VERSION: ${{ needs.plan.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ env.SHA }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Install the Tauri command-line tool
+        working-directory: app
+        run: npm ci
+      # UPD-7: the test copy is the same program under another name and identifier
+      - name: Settings of the test copy
+        if: env.KIND == 'test-copy'
+        working-directory: app
+        shell: bash
+        run: |
+          node -e '
+            const fs = require("fs");
+            const f = "src-tauri/tauri.conf.json";
+            const c = JSON.parse(fs.readFileSync(f, "utf8"));
+            const [v, run] = process.argv.slice(1);
+            c.version = v;
+            c.productName = "Khizana Test";
+            c.mainBinaryName = "KhizanaTest";
+            c.identifier = "net.nawees.khizana.test";
+            c.app.windows[0].title = "خزانة — نسخة المطوّر";
+            c.bundle.shortDescription = "خزانة — نسخة المطوّر";
+            c.plugins.updater.endpoints = ["https://github.com/lnawees/khizana-releases/releases/download/test/latest.json"];
+            c.bundle.android = { ...(c.bundle.android || {}), versionCode: Number(run) };
+            fs.writeFileSync(f, JSON.stringify(c, null, 2));
+          ' "$VERSION" "$RUN"
+      - name: Build and sign the installer
+        working-directory: app
+        shell: bash
+        env:
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$TAURI_SIGNING_PRIVATE_KEY" ]; then echo "::error::No TAURI_SIGNING_PRIVATE_KEY secret here (UPD-4)"; exit 1; fi
+          npx tauri build
+      - name: Keep the installer for the publish job
+        shell: bash
+        run: |
+          mkdir out
+          EXE=$(ls target/release/bundle/nsis/*-setup.exe | head -1)
+          if [ "$KIND" = release ]; then N=$(basename "$EXE"); else N="KhizanaTest-$VERSION-setup.exe"; fi
+          cp "$EXE" "out/$N"
+          cp "$EXE.sig" "out/$N.sig"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: out
+          retention-days: 3
+
+  # PLAT-1: the same program for Android phones and tablets, signed with Khizana's Android key
+  # (PLAT-4): every APK must carry the same key, or phones refuse the update.
+  android:
+    needs: plan
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.plan.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ env.SHA }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: android
+      - name: Settings of the test copy
+        if: env.KIND == 'test-copy'
+        working-directory: app
+        shell: bash
+        run: |
+          node -e '
+            const fs = require("fs");
+            const f = "src-tauri/tauri.conf.json";
+            const c = JSON.parse(fs.readFileSync(f, "utf8"));
+            const [v, run] = process.argv.slice(1);
+            c.version = v;
+            c.productName = "Khizana Test";
+            c.mainBinaryName = "KhizanaTest";
+            c.identifier = "net.nawees.khizana.test";
+            c.app.windows[0].title = "خزانة — نسخة المطوّر";
+            c.bundle.shortDescription = "خزانة — نسخة المطوّر";
+            c.plugins.updater.endpoints = ["https://github.com/lnawees/khizana-releases/releases/download/test/latest.json"];
+            c.bundle.android = { ...(c.bundle.android || {}), versionCode: Number(run) };
+            fs.writeFileSync(f, JSON.stringify(c, null, 2));
+          ' "$VERSION" "$RUN"
+      - name: Build and sign the APK
+        working-directory: app
+        shell: bash
+        env:
+          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          TAURI_SIGNING_PRIVATE_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
+          TAURI_SIGNING_PRIVATE_KEY_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
+        run: |
+          if [ -z "$ANDROID_KEYSTORE" ]; then echo "::error::No ANDROID_KEYSTORE secret here (PLAT-4)"; exit 1; fi
+          export NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          npm ci
+          npx tauri android init --ci
+          npx tauri icon android/icon.json
+          node android/setup.mjs
+          npx tauri android build --apk --target aarch64 armv7
+          mkdir ../out
+          APK=$(ls src-tauri/gen/android/app/build/outputs/apk/universal/release/*.apk | head -1)
+          if [ "$KIND" = release ]; then N="Khizana-$VERSION.apk"; else N="KhizanaTest-$VERSION.apk"; fi
+          cp "$APK" "../out/$N"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: out
+          retention-days: 3
+
+  # Windows must succeed; if Android fails, Windows is still published and Android waits for the next.
+  publish:
+    needs: [plan, windows, android]
+    if: ${{ !cancelled() && needs.windows.result == 'success' }}
+    runs-on: ubuntu-latest
+    env:
+      VERSION: ${{ needs.plan.outputs.version }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ env.SHA }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+      - name: Publish the test copy to the pre-release «test»
+        if: env.KIND == 'test-copy'
+        shell: bash
+        run: |
+          R="--repo $GITHUB_REPOSITORY"
+          {
+            echo "نسخة المطوّر رقم $RUN ($VERSION)"
+            if [ -f app/release-notes/next.md ]; then echo; cat app/release-notes/next.md; fi
+            echo
+            echo "آخر تغيير: $(git log -1 --format=%s)"
+          } > test-notes.md
+          # UPD-8: the Android entry is read by Khizana on Android; Windows only reads its own
+          node -e '
+            const fs = require("fs");
+            const [v, repo] = process.argv.slice(1);
+            const base = `https://github.com/${repo}/releases/download/test/`;
+            const platforms = { "windows-x86_64": {
+              signature: fs.readFileSync(`out/windows/KhizanaTest-${v}-setup.exe.sig`, "utf8").trim(),
+              url: base + `KhizanaTest-${v}-setup.exe`
+            } };
+            if (fs.existsSync(`out/android/KhizanaTest-${v}.apk`)) platforms.android = { signature: "", url: base + `KhizanaTest-${v}.apk` };
+            fs.writeFileSync("latest.json", JSON.stringify({
+              version: v,
+              notes: fs.readFileSync("test-notes.md", "utf8").trim(),
+              pub_date: new Date().toISOString(),
+              platforms
+            }, null, 2));
+          ' "$VERSION" "$GITHUB_REPOSITORY"
+          if ! gh release view test $R >/dev/null 2>&1; then
+            gh release create test $R --prerelease --latest=false --title "خزانة — نسخة المطوّر" --notes-file test-notes.md
+          fi
+          # the installers first, then latest.json that points to them
+          cp "out/windows/KhizanaTest-$VERSION-setup.exe" KhizanaTest-setup.exe
+          gh release upload test $R --clobber "out/windows/KhizanaTest-$VERSION-setup.exe" KhizanaTest-setup.exe
+          if [ -f "out/android/KhizanaTest-$VERSION.apk" ]; then
+            cp "out/android/KhizanaTest-$VERSION.apk" KhizanaTest.apk
+            gh release upload test $R --clobber "out/android/KhizanaTest-$VERSION.apk" KhizanaTest.apk
+          fi
+          gh release upload test $R --clobber latest.json
+          gh release edit test $R --prerelease --latest=false --notes-file test-notes.md
+          # keep the last three test installers of each kind
+          for pat in '^KhizanaTest-.+-setup\.exe$' '^KhizanaTest-.+\.apk$'; do
+            gh release view test $R --json assets -q '.assets[].name' | { grep -E "$pat" || true; } \
+              | sort -V | head -n -3 | while read -r old; do gh release delete-asset test "$old" $R -y; done
+          done
+      - name: Publish the release v<version> with latest.json for the updater
+        if: env.KIND == 'release'
+        shell: bash
+        run: |
+          EXE=$(ls out/windows/*-setup.exe | head -1)
+          cp "$EXE" Khizana-setup.exe
+          FILES=("$EXE" Khizana-setup.exe)
+          if [ -f "out/android/Khizana-$VERSION.apk" ]; then
+            cp "out/android/Khizana-$VERSION.apk" Khizana.apk
+            FILES+=("out/android/Khizana-$VERSION.apk" Khizana.apk)
+          fi
+          node -e '
+            const fs = require("fs");
+            const [v, exe, notesFile, repo] = process.argv.slice(1);
+            const base = `https://github.com/${repo}/releases/download/v${v}/`;
+            const platforms = { "windows-x86_64": {
+              signature: fs.readFileSync(exe + ".sig", "utf8").trim(),
+              url: base + exe.split("/").pop()
+            } };
+            // UPD-8: read by Khizana on Android; Windows only reads its own entry
+            if (fs.existsSync(`out/android/Khizana-${v}.apk`)) platforms.android = { signature: "", url: base + `Khizana-${v}.apk` };
+            fs.writeFileSync("latest.json", JSON.stringify({
+              version: v,
+              notes: fs.readFileSync(notesFile, "utf8").trim(),
+              pub_date: new Date().toISOString(),
+              platforms
+            }, null, 2));
+          ' "$VERSION" "$EXE" "app/release-notes/$VERSION.md" "$GITHUB_REPOSITORY"
+          gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" \
+            --title "خزانة $VERSION" --notes-file "app/release-notes/$VERSION.md" "${FILES[@]}" latest.json
