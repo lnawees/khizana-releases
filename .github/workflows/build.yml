@@ -165,6 +165,14 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with:
           key: android
+      # Gradle's downloads, kept between builds (the Android project itself is generated fresh each time)
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ hashFiles('app/package-lock.json', 'app/android/setup.mjs', 'app/src-tauri/Cargo.lock', 'Cargo.lock') }}
+          restore-keys: gradle-
       - name: Settings of the test copy
         if: env.KIND == 'test-copy'
         working-directory: app
