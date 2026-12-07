@@ -211,8 +211,16 @@ jobs:
           npx tauri android build --apk --target aarch64 armv7
           mkdir ../out
           APK=$(ls src-tauri/gen/android/app/build/outputs/apk/universal/release/*.apk | head -1)
-          if [ "$KIND" = release ]; then N="Khizana-$VERSION.apk"; else N="KhizanaTest-$VERSION.apk"; fi
-          cp "$APK" "../out/$N"
+          if [ "$KIND" = release ]; then N="Khizana-$VERSION"; else N="KhizanaTest-$VERSION"; fi
+          cp "$APK" "../out/$N.apk"
+          # UPD-8: the same program for 64-bit phones only (nearly every phone), half the size;
+          # Khizana takes it when latest.json has it, older copies and 32-bit phones the one above
+          A64=""
+          if npx tauri android build --apk --split-per-abi --target aarch64; then
+            A64=$(ls src-tauri/gen/android/app/build/outputs/apk/arm64/release/*.apk 2>/dev/null | head -1 || true)
+          fi
+          if [ -n "$A64" ]; then cp "$A64" "../out/$N-arm64.apk"; else echo "::warning::the 64-bit-only APK was not built; phones take the APK for all"; fi
+          ls -l ../out
       - uses: actions/upload-artifact@v4
         with:
           name: android
@@ -257,6 +265,7 @@ jobs:
               url: base + `KhizanaTest-${v}-setup.exe`
             } };
             if (fs.existsSync(`out/android/KhizanaTest-${v}.apk`)) platforms.android = { signature: "", url: base + `KhizanaTest-${v}.apk` };
+            if (fs.existsSync(`out/android/KhizanaTest-${v}-arm64.apk`)) platforms["android-arm64"] = { signature: "", url: base + `KhizanaTest-${v}-arm64.apk` };
             fs.writeFileSync("latest.json", JSON.stringify({
               version: v,
               notes: fs.readFileSync("test-notes.md", "utf8").trim(),
@@ -274,10 +283,13 @@ jobs:
             cp "out/android/KhizanaTest-$VERSION.apk" KhizanaTest.apk
             gh release upload test $R --clobber "out/android/KhizanaTest-$VERSION.apk" KhizanaTest.apk
           fi
+          if [ -f "out/android/KhizanaTest-$VERSION-arm64.apk" ]; then
+            gh release upload test $R --clobber "out/android/KhizanaTest-$VERSION-arm64.apk"
+          fi
           gh release upload test $R --clobber latest.json
           gh release edit test $R --prerelease --latest=false --notes-file test-notes.md
           # keep the last three test installers of each kind
-          for pat in '^KhizanaTest-.+-setup\.exe$' '^KhizanaTest-.+\.apk$'; do
+          for pat in '^KhizanaTest-.+-setup\.exe$' '^KhizanaTest-.+-test\.[0-9]+\.apk$' '^KhizanaTest-.+-arm64\.apk$'; do
             gh release view test $R --json assets -q '.assets[].name' | { grep -E "$pat" || true; } \
               | sort -V | head -n -3 | while read -r old; do gh release delete-asset test "$old" $R -y; done
           done
@@ -292,6 +304,7 @@ jobs:
             cp "out/android/Khizana-$VERSION.apk" Khizana.apk
             FILES+=("out/android/Khizana-$VERSION.apk" Khizana.apk)
           fi
+          if [ -f "out/android/Khizana-$VERSION-arm64.apk" ]; then FILES+=("out/android/Khizana-$VERSION-arm64.apk"); fi
           node -e '
             const fs = require("fs");
             const [v, exe, notesFile, repo] = process.argv.slice(1);
@@ -302,6 +315,7 @@ jobs:
             } };
             // UPD-8: read by Khizana on Android; Windows only reads its own entry
             if (fs.existsSync(`out/android/Khizana-${v}.apk`)) platforms.android = { signature: "", url: base + `Khizana-${v}.apk` };
+            if (fs.existsSync(`out/android/Khizana-${v}-arm64.apk`)) platforms["android-arm64"] = { signature: "", url: base + `Khizana-${v}-arm64.apk` };
             fs.writeFileSync("latest.json", JSON.stringify({
               version: v,
               notes: fs.readFileSync(notesFile, "utf8").trim(),
