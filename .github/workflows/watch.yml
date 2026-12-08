@@ -8,7 +8,8 @@ name: watch
 # What it decides and why: .github/watch.sh. To look at once: Actions → watch → Run workflow.
 on:
   schedule:
-    - cron: "*/5 * * * *"
+    # every 5 minutes, off the top of the hour (GitHub's busiest moment, when schedules are dropped)
+    - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
   # a changed watcher tries itself on its branch, starting nothing
   push:
