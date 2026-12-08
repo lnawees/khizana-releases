@@ -1,0 +1,36 @@
+name: watch
+
+# TEST-6 (Ali, 2026-12-08: "make the public repo pick up new pushes by itself"): the private
+# lnawees/khizana no longer starts its own builds, because its Actions minutes run out (December
+# 2026). This free run looks at khizana every 5 minutes (GitHub often runs schedules late) and
+# starts build.yml for what is new: the public release when main carries a new version with its
+# release notes (UPD-6), and «نسخة المطوّر» from the newest push that changed the program (UPD-7).
+# What it decides and why: .github/watch.sh. To look at once: Actions → watch → Run workflow.
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+  # a changed watcher tries itself on its branch, starting nothing
+  push:
+    branches-ignore: [main]
+    paths: [.github/watch.sh, .github/workflows/watch.yml]
+
+permissions:
+  actions: write # start build.yml
+  contents: write # read the releases; the commit after 45 quiet days
+
+concurrency:
+  group: watch
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Start builds for new pushes of khizana
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          DRY_RUN: ${{ github.event_name == 'push' && '1' || '' }}
+        run: bash .github/watch.sh
