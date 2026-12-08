@@ -6,19 +6,22 @@ name: build
 # commit of lnawees/khizana with SOURCE_TOKEN, a key that can only read it. The logs here are public;
 # secrets are never shown in them.
 #
-# Started by lnawees/khizana:
-#   - app.yml, on every push: event «test-copy», «نسخة المطوّر» (Khizana Test, UPD-7), published to
-#     the pre-release «test» here. Its number is app.yml's run number, so it keeps counting up.
-#   - release.yml, when tauri.conf.json carries a new version: event «release», the public installer
-#     and APK, published as release v<version> here with latest.json for the updater (UPD-6).
-# By hand: Actions → build → Run workflow, with the commit, the kind and (test copy) a number higher
-# than the last one.
+# Started by watch.yml here (since 2026-12-08; it looks at khizana every 5 minutes, .github/watch.sh):
+#   - «test-copy»: «نسخة المطوّر» (Khizana Test, UPD-7) from the newest push that changed the program,
+#     published to the pre-release «test» here, numbered one above the last test copy.
+#   - «release»: when khizana's main carries a new version with its release notes, the public
+#     installer and APK, published as release v<version> here with latest.json for the updater (UPD-6).
+# khizana's release.yml can still ask for a release (event «release», a tag pushed by hand).
+# By hand: Actions → watch → Run workflow (it works out the commit and the number). Each run is
+# named "<kind> <number or version> <commit>": the watcher reads those names to know what is built.
 #
 # Secrets of this repository: SOURCE_TOKEN (read lnawees/khizana), TAURI_SIGNING_PRIVATE_KEY and
 # TAURI_SIGNING_PRIVATE_KEY_PASSWORD (UPD-4), ANDROID_KEYSTORE and ANDROID_KEYSTORE_PASSWORD (PLAT-4).
 # Publishing uses this run's own GITHUB_TOKEN.
 #
 # Mac (PLAT-*, later): a macos job for «release» only goes beside windows and android.
+run-name: "${{ github.event.action || inputs.kind }} ${{ github.event.client_payload.run || github.event.client_payload.version || inputs.run }} ${{ github.event.client_payload.sha || inputs.sha }}"
+
 on:
   repository_dispatch:
     types: [test-copy, release]
@@ -33,7 +36,7 @@ on:
         description: "Commit of lnawees/khizana to build"
         required: true
       run:
-        description: "Test copy number (higher than the last one); not needed for a release"
+        description: "Test copy number (higher than the last one); for a release, its version (names the run)"
         required: false
 
 permissions:
