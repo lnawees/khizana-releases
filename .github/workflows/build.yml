@@ -17,7 +17,8 @@ name: build
 #
 # Secrets of this repository: SOURCE_TOKEN (read lnawees/khizana), TAURI_SIGNING_PRIVATE_KEY and
 # TAURI_SIGNING_PRIVATE_KEY_PASSWORD (UPD-4), ANDROID_KEYSTORE and ANDROID_KEYSTORE_PASSWORD (PLAT-4).
-# Publishing uses this run's own GITHUB_TOKEN.
+# Publishing uses this run's own GITHUB_TOKEN; the files also go to Cloudflare R2 (files.khizanalibrary.org/app/,
+# UPD-5) through the library Worker, which accepts SOURCE_TOKEN; latest.json points there, GitHub as the way back.
 #
 # Mac (PLAT-*, later): a macos job for «release» only goes beside windows and android.
 run-name: "${{ github.event.action || inputs.kind }} ${{ github.event.client_payload.run || github.event.client_payload.version || inputs.run }} ${{ github.event.client_payload.sha || inputs.sha }}"
@@ -238,12 +239,19 @@ jobs:
     env:
       VERSION: ${{ needs.plan.outputs.version }}
       GH_TOKEN: ${{ github.token }}
+      # proves to the library Worker that this build may put the updates in R2 (UPD-5)
+      SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
     steps:
       - uses: actions/checkout@v4
         with:
           repository: lnawees/khizana
           ref: ${{ env.SHA }}
           token: ${{ secrets.SOURCE_TOKEN }}
+      # this repository's own .github/r2.mjs: the files go to Cloudflare R2 too (UPD-5)
+      - uses: actions/checkout@v4
+        with:
+          path: rel
+          sparse-checkout: .github
       - uses: actions/download-artifact@v4
         with:
           path: out
@@ -258,24 +266,10 @@ jobs:
             echo
             echo "آخر تغيير: $(git log -1 --format=%s)"
           } > test-notes.md
-          # UPD-8: the Android entry is read by Khizana on Android; Windows only reads its own
-          node -e '
-            const fs = require("fs");
-            const [v, repo] = process.argv.slice(1);
-            const base = `https://github.com/${repo}/releases/download/test/`;
-            const platforms = { "windows-x86_64": {
-              signature: fs.readFileSync(`out/windows/KhizanaTest-${v}-setup.exe.sig`, "utf8").trim(),
-              url: base + `KhizanaTest-${v}-setup.exe`
-            } };
-            if (fs.existsSync(`out/android/KhizanaTest-${v}.apk`)) platforms.android = { signature: "", url: base + `KhizanaTest-${v}.apk` };
-            if (fs.existsSync(`out/android/KhizanaTest-${v}-arm64.apk`)) platforms["android-arm64"] = { signature: "", url: base + `KhizanaTest-${v}-arm64.apk` };
-            fs.writeFileSync("latest.json", JSON.stringify({
-              version: v,
-              notes: fs.readFileSync("test-notes.md", "utf8").trim(),
-              pub_date: new Date().toISOString(),
-              platforms
-            }, null, 2));
-          ' "$VERSION" "$GITHUB_REPOSITORY"
+          # UPD-5: the files on Cloudflare R2 (app/test/), latest.json pointing there (GitHub if that failed)
+          node rel/.github/r2.mjs feed latest.json "$VERSION" test-notes.md \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/test/" app/test/ \
+            "out/windows/KhizanaTest-$VERSION-setup.exe" "out/android/KhizanaTest-$VERSION.apk" "out/android/KhizanaTest-$VERSION-arm64.apk"
           if ! gh release view test $R >/dev/null 2>&1; then
             gh release create test $R --prerelease --latest=false --title "خزانة — نسخة المطوّر" --notes-file test-notes.md
           fi
@@ -291,6 +285,8 @@ jobs:
           fi
           gh release upload test $R --clobber latest.json
           gh release edit test $R --prerelease --latest=false --notes-file test-notes.md
+          # R2 keeps the newest 2 test copies (UPD-5); GitHub below the last three of each kind
+          node rel/.github/r2.mjs prune app/test/ 2
           # keep the last three test installers of each kind
           for pat in '^KhizanaTest-.+-setup\.exe$' '^KhizanaTest-.+-test\.[0-9]+\.apk$' '^KhizanaTest-.+-arm64\.apk$'; do
             gh release view test $R --json assets -q '.assets[].name' | { grep -E "$pat" || true; } \
@@ -308,23 +304,11 @@ jobs:
             FILES+=("out/android/Khizana-$VERSION.apk" Khizana.apk)
           fi
           if [ -f "out/android/Khizana-$VERSION-arm64.apk" ]; then FILES+=("out/android/Khizana-$VERSION-arm64.apk"); fi
-          node -e '
-            const fs = require("fs");
-            const [v, exe, notesFile, repo] = process.argv.slice(1);
-            const base = `https://github.com/${repo}/releases/download/v${v}/`;
-            const platforms = { "windows-x86_64": {
-              signature: fs.readFileSync(exe + ".sig", "utf8").trim(),
-              url: base + exe.split("/").pop()
-            } };
-            // UPD-8: read by Khizana on Android; Windows only reads its own entry
-            if (fs.existsSync(`out/android/Khizana-${v}.apk`)) platforms.android = { signature: "", url: base + `Khizana-${v}.apk` };
-            if (fs.existsSync(`out/android/Khizana-${v}-arm64.apk`)) platforms["android-arm64"] = { signature: "", url: base + `Khizana-${v}-arm64.apk` };
-            fs.writeFileSync("latest.json", JSON.stringify({
-              version: v,
-              notes: fs.readFileSync(notesFile, "utf8").trim(),
-              pub_date: new Date().toISOString(),
-              platforms
-            }, null, 2));
-          ' "$VERSION" "$EXE" "app/release-notes/$VERSION.md" "$GITHUB_REPOSITORY"
+          # UPD-5: the files on Cloudflare R2 (app/), latest.json pointing there (GitHub if that failed)
+          node rel/.github/r2.mjs feed latest.json "$VERSION" "app/release-notes/$VERSION.md" \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/" app/ \
+            "$EXE" "out/android/Khizana-$VERSION.apk" "out/android/Khizana-$VERSION-arm64.apk"
           gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" \
             --title "خزانة $VERSION" --notes-file "app/release-notes/$VERSION.md" "${FILES[@]}" latest.json
+          # R2 keeps the newest 2 public versions (UPD-5), so a download under way still finishes
+          node rel/.github/r2.mjs prune app/ 2

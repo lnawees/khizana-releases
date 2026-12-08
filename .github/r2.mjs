@@ -1,0 +1,76 @@
+// UPD-5 (docs/rules/program.md in lnawees/khizana): the updates are downloaded from Cloudflare R2,
+// at https://files.khizanalibrary.org/app/ (app/test/ for «نسخة المطوّر»), not from GitHub (Ali,
+// 2026-12-08: «Downloading from GitHub isn't the smoothest»; chose «keep last 2, GitHub backup»).
+// The files reach R2 through the library Worker (server/library, /r2/app/), which accepts this
+// repository's SOURCE_TOKEN because that key can read the private program repository.
+//
+//   node .github/r2.mjs put <file> <key>        → prints the public address, or nothing if it failed
+//   node .github/r2.mjs prune <prefix> [keep]   → keeps the newest <keep> (2) versions under <prefix>
+//   node .github/r2.mjs feed <out> <version> <notes-file> <github-base> <r2-prefix> <exe> [apk] [apk-arm64]
+//        → latest.json: each platform's url on R2 when the file is there, else GitHub's;
+//          `github` beside `platforms` names GitHub's copy (Android tries it when R2 fails)
+// Needs SOURCE_TOKEN in the environment (put, prune). Never fails the build: GitHub is the way back.
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { basename } from 'node:path';
+
+const WORKER = process.env.KHIZANA_LIBRARY || 'https://khizana-library.lnawees.workers.dev';
+const PUBLIC = process.env.KHIZANA_FILES || 'https://files.khizanalibrary.org/';
+const auth = () => ({ Authorization: `Bearer ${process.env.SOURCE_TOKEN || ''}`, 'User-Agent': 'khizana-releases' });
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+async function put(file, key) {
+  const body = readFileSync(file);
+  for (let i = 0; i < 4; i++) {
+    try {
+      const r = await fetch(`${WORKER}/r2/${key}`, { method: 'PUT', headers: { ...auth(), 'Content-Type': 'application/octet-stream' }, body });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok && j.size === body.length) {
+        // read it back from the public address: only an address that answers goes in latest.json
+        const h = await fetch(PUBLIC + key, { headers: { Range: 'bytes=0-0' } });
+        if (h.status === 206 || h.status === 200) return PUBLIC + key;
+        console.error(`::warning::${key}: the public address answered ${h.status}`);
+      } else console.error(`::warning::${key}: R2 answered ${r.status} ${JSON.stringify(j)}`);
+    } catch (e) { console.error(`::warning::${key}: ${e.message}`); }
+    await sleep(5000 * (i + 1));
+  }
+  return '';
+}
+
+const vkey = (name) => (name.match(/(\d+)\.(\d+)\.(\d+)(?:-test\.(\d+))?/) || []).slice(1).map((x) => Number(x || 0));
+const cmp = (a, b) => { for (let i = 0; i < 4; i++) if ((a[i] || 0) !== (b[i] || 0)) return (a[i] || 0) - (b[i] || 0); return 0; };
+
+async function prune(prefix, keep = 2) {
+  const r = await fetch(`${WORKER}/r2/app/`, { headers: auth() });
+  if (!r.ok) { console.error(`::warning::listing R2 app/ answered ${r.status}`); return; }
+  const files = (await r.json()).files.map((f) => f.key).filter((k) => k.startsWith(prefix) && !k.slice(prefix.length).includes('/'));
+  const versions = [...new Map(files.map((k) => { const v = vkey(basename(k)); return [v.join('.'), v]; })).values()].filter((v) => v.length).sort(cmp);
+  const kept = new Set(versions.slice(-keep).map((v) => v.join('.')));
+  for (const k of files) {
+    if (kept.has(vkey(basename(k)).join('.'))) continue;
+    const d = await fetch(`${WORKER}/r2/${k}`, { method: 'DELETE', headers: auth() });
+    console.log(`removed ${k} (${d.status})`);
+  }
+  console.log(`R2 ${prefix}: kept ${[...kept].join(', ') || 'nothing'}`);
+}
+
+async function feed(out, version, notesFile, ghBase, r2Prefix, exe, apk, arm64) {
+  const platforms = {}, github = {};
+  const one = async (platform, file, signature) => {
+    const name = basename(file), gh = ghBase + name;
+    const r2 = await put(file, r2Prefix + name);
+    platforms[platform] = { signature, url: r2 || gh };
+    github[platform] = gh;
+    console.log(`${platform}: ${r2 || gh + ' (R2 failed: GitHub)'}`);
+  };
+  await one('windows-x86_64', exe, readFileSync(exe + '.sig', 'utf8').trim());
+  // UPD-8: read by Khizana on Android; Windows only reads its own entry
+  if (apk && existsSync(apk)) await one('android', apk, '');
+  if (arm64 && existsSync(arm64)) await one('android-arm64', arm64, '');
+  writeFileSync(out, JSON.stringify({ version, notes: readFileSync(notesFile, 'utf8').trim(), pub_date: new Date().toISOString(), platforms, github }, null, 2));
+}
+
+const [cmd, ...a] = process.argv.slice(2);
+if (cmd === 'put') console.log(await put(a[0], a[1]));
+else if (cmd === 'prune') await prune(a[0], Number(a[1] || 2)).catch((e) => console.error(`::warning::prune: ${e.message}`));
+else if (cmd === 'feed') await feed(...a);
+else { console.error('put | prune | feed'); process.exit(2); }
