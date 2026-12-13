@@ -1,0 +1,48 @@
+name: search
+
+# SRCH-25 in lnawees/khizana docs/rules/search.md (Ali, 2026-12-13: «When I upload a new book, on the uploading
+# process, you update this … Only when I upload a new book»): brings the online search and reading of
+# «مكتبة خزانة» (khizana-search.lnawees.workers.dev) up to date with the library's list. watch.sh starts it when
+# the list changed (a book published, changed or taken out), named by the list's ETag. A part of the index whose
+# books are the same costs one request; a part that changed is indexed again whole (about 7 minutes) and switched
+# to once complete, so searches never see half of it.
+# The code stays private: it is fetched with SOURCE_TOKEN, which also signs in to the search service (a key that
+# reads lnawees/khizana, as the library Worker takes it for the app's files). The log says only parts and counts.
+run-name: "search ${{ inputs.tag }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: "the library list's ETag this run brings the search up to"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+# one at a time; a newer list waits for the run before it (it then finds less to do)
+concurrency:
+  group: search
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: main
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: search-index
+      - name: Build the indexer
+        run: cargo build --release -q -p khizana-core --features online-index --bin khizana-search-index
+      - name: Bring the online search up to date
+        env:
+          KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
+        run: python3 server/search/fill.py sync --work "$RUNNER_TEMP/kz-search"
