@@ -64,8 +64,12 @@ fi
 # 2. test copy: main plus every open pull request (from khizana itself, oldest first), named by a key
 # made of the program trees of main and of each pull request's head; built when that key is new.
 MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
-PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
-  --jq "[.[] | select(.head.repo.full_name == \"$SRC\")] | sort_by(.number) | .[] | \"\\(.number) \\(.head.sha) \\(.head.ref)\"")
+# (SOURCE_TOKEN needs «Pull requests: Read-only» for this; without it the copy is main alone)
+if ! PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
+  --jq "[.[] | select(.head.repo.full_name == \"$SRC\")] | sort_by(.number) | .[] | \"\\(.number) \\(.head.sha) \\(.head.ref)\"" 2>&1); then
+  echo "::warning::can't list khizana's pull requests ($PRS): SOURCE_TOKEN needs «Pull requests: Read-only»; building main alone"
+  PRS=""
+fi
 KEYSRC="main $(program "$MAIN")" HEADS="" NAMES=""
 while read -r NUM SHA REF; do
   [ -n "$NUM" ] || continue
