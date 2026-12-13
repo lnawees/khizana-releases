@@ -7,7 +7,8 @@
 #      (Ali, 2026-12-13: «main plus all open PRs»; before, the newest push of any branch won and threads
 #      wiped out each other's work), when the program (app/, core/, Cargo.toml, Cargo.lock) of main or of
 #      an open pull request changed since the last test copy;
-#   3. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
+#   3. the online search of «مكتبة خزانة» brought up to date when the library's list changed (search.yml, SRCH-25);
+#   4. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
 #      off after 60 days without activity.
 # Reads khizana with SOURCE_TOKEN (read-only), and this repository with GH_TOKEN (this run's own).
 # DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
@@ -88,7 +89,29 @@ else
   build test-copy "$MAIN" "$N" "نسخة المطوّر $N from main ${MAIN:0:7}${NAMES} (key $KEY)" "$HEADS" "$KEY"
 fi
 
-# 3. keep the schedule alive
+# 3. SRCH-25 (Ali, 2026-12-13: «When I upload a new book … you update this»): the online search of «مكتبة خزانة»
+# takes in what was published: search.yml runs when the library's list (its ETag) is new since the last run that
+# didn't fail (a failed one is tried again up to three times for the same list). Asking costs nothing when the list
+# is the same (304).
+LIB=https://khizana-library.lnawees.workers.dev
+SRUNS=$(own "repos/$OWN/actions/workflows/search.yml/runs?per_page=50" 2>/dev/null || echo '{"workflow_runs":[]}')
+LASTTAG=$(jq -r '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "failure") | .display_title][0] // "" | sub("^search ?"; "")' <<<"$SRUNS")
+CODE=$(curl -s -o /dev/null -D /tmp/lib-head -w '%{http_code}' --max-time 120 ${LASTTAG:+-H "If-None-Match: $LASTTAG"} "$LIB/catalogue" || echo 000)
+TAG=$(tr -d '\r' </tmp/lib-head | awk -F': ' 'tolower($1) == "etag" { print $2 }')
+if [ "$CODE" = 304 ]; then
+  say "the online search has the library's list $LASTTAG."
+elif [ "$CODE" != 200 ] || [ -z "$TAG" ]; then
+  echo "::warning::the library's list did not answer ($CODE): the online search is looked at next time"
+elif [ "$(jq --arg t "search $TAG" '[.workflow_runs[] | select(.display_title == $t and .conclusion == "failure")] | length' <<<"$SRUNS")" -ge 3 ]; then
+  echo "::warning::bringing the online search up to $TAG failed three times: see Actions → search"
+elif [ -n "${DRY_RUN:-}" ]; then
+  say "would bring the online search up to the library's list $TAG (it has ${LASTTAG:-none})."
+else
+  own -X POST "repos/$OWN/actions/workflows/search.yml/dispatches" -f ref=main -f "inputs[tag]=$TAG"
+  say "started bringing the online search up to the library's list $TAG (it had ${LASTTAG:-none})."
+fi
+
+# 4. keep the schedule alive
 LASTCOMMIT=$(own "repos/$OWN/commits?per_page=1" --jq '.[0].commit.committer.date')
 DAYS=$((($(date +%s) - $(date -d "$LASTCOMMIT" +%s)) / 86400))
 if [ "$DAYS" -ge 45 ]; then
