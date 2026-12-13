@@ -2,7 +2,7 @@ name: search
 
 # SRCH-25 in lnawees/khizana docs/rules/search.md (Ali, 2026-12-13: «When I upload a new book, on the uploading
 # process, you update this … Only when I upload a new book»): brings the online search and reading of
-# «مكتبة خزانة» (khizana-search.lnawees.workers.dev) up to date with the library's list. watch.sh starts it when
+# «مكتبة خزانة» (search.khizanalibrary.org) up to date with the library's list. watch.sh starts it when
 # the list changed (a book published, changed or taken out), named by the list's ETag. A part of the index whose
 # books are the same costs one request; a part that changed is indexed again whole (about 7 minutes) and switched
 # to once complete, so searches never see half of it.

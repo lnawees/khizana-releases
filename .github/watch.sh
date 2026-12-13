@@ -93,7 +93,7 @@ fi
 # takes in what was published: search.yml runs when the library's list (its ETag) is new since the last run that
 # didn't fail (a failed one is tried again up to three times for the same list). Asking costs nothing when the list
 # is the same (304).
-LIB=https://khizana-library.lnawees.workers.dev
+LIB=https://api.khizanalibrary.org
 SRUNS=$(own "repos/$OWN/actions/workflows/search.yml/runs?per_page=50" 2>/dev/null || echo '{"workflow_runs":[]}')
 LASTTAG=$(jq -r '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "failure") | .display_title][0] // "" | sub("^search ?"; "")' <<<"$SRUNS")
 CODE=$(curl -s -o /dev/null -D /tmp/lib-head -w '%{http_code}' --max-time 120 ${LASTTAG:+-H "If-None-Match: $LASTTAG"} "$LIB/catalogue" || echo 000)
