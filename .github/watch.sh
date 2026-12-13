@@ -3,9 +3,10 @@
 # Notices new pushes to the private lnawees/khizana and starts build.yml here for them:
 #   1. the public release, when main carries a new version in tauri.conf.json together with
 #      app/release-notes/<version>.md and that version is not released here yet (UPD-6);
-#   2. the next «نسخة المطوّر» (UPD-7), from the newest push that changed the program (app/, core/,
-#      Cargo.toml, Cargo.lock), unless that commit's build has started already or its program is the
-#      same as the test copy's (a branch merged into main, say);
+#   2. the next «نسخة المطوّر» (UPD-7): main with every open pull request of khizana merged over it
+#      (Ali, 2026-12-13: «main plus all open PRs»; before, the newest push of any branch won and threads
+#      wiped out each other's work), when the program (app/, core/, Cargo.toml, Cargo.lock) of main or of
+#      an open pull request changed since the last test copy;
 #   3. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
 #      off after 60 days without activity.
 # Reads khizana with SOURCE_TOKEN (read-only), and this repository with GH_TOKEN (this run's own).
@@ -14,8 +15,6 @@ set -euo pipefail
 
 SRC=lnawees/khizana
 OWN=${GITHUB_REPOSITORY:-lnawees/khizana-releases}
-PROGRAM='^(app/|core/|Cargo\.toml$|Cargo\.lock$)'
-ZERO=0000000000000000000000000000000000000000
 
 src() { if [ -n "${SOURCE_TOKEN:-}" ]; then GH_TOKEN=$SOURCE_TOKEN gh api "$@"; else gh api "$@"; fi; }
 own() { gh api "$@"; }
@@ -29,10 +28,11 @@ exists() {
   echo "::error::$2: $err"
   exit 1
 }
-build() { # kind commit number-or-version what
+build() { # kind commit number-or-version what [commits to merge over it] [key]
   if [ -n "${DRY_RUN:-}" ]; then say "would start $4."; return; fi
   own -X POST "repos/$OWN/actions/workflows/build.yml/dispatches" \
-    -f ref=main -f "inputs[kind]=$1" -f "inputs[sha]=$2" -f "inputs[run]=$3"
+    -f ref=main -f "inputs[kind]=$1" -f "inputs[sha]=$2" -f "inputs[run]=$3" \
+    ${5:+-f "inputs[merge]=$5"} ${6:+-f "inputs[key]=$6"}
   say "started $4."
 }
 # the program's part of a commit: the tree ids of app/, core/, Cargo.toml and Cargo.lock
@@ -61,43 +61,27 @@ else
   build release "$MAIN" "$VERSION" "the public release $VERSION from main ${MAIN:0:7}"
 fi
 
-# 2. test copy: the newest push that changed the program
-EVENTS=$(src "repos/$SRC/activity?per_page=50" \
-  --jq '.[] | select(.activity_type != "branch_deletion" and (.ref | startswith("refs/heads/")))
-        | [.after, .before, (.ref | ltrimstr("refs/heads/"))] | @tsv')
-FOUND="" BRANCH=""
-while IFS=$'\t' read -r AFTER BEFORE REF; do
-  [ -n "$AFTER" ] && [ "$AFTER" != "$ZERO" ] || continue
-  BASE=$BEFORE
-  if [ "$BEFORE" = "$ZERO" ]; then BASE=main; fi # a new branch: what it adds to main
-  # if the comparison fails (a commit force-pushed away), take the push to be safe
-  if FILES=$(src "repos/$SRC/compare/$BASE...$AFTER" --jq '(.files // [])[].filename' 2>/dev/null); then
-    grep -qE "$PROGRAM" <<<"$FILES" || continue
-  fi
-  FOUND=$AFTER BRANCH=$REF
-  break
-done <<<"$EVENTS"
-# the commit of the newest test copy that is published or being built
-CURRENT=$(jq -r 'first(.workflow_runs[] | select((.display_title | startswith("test-copy "))
-  and (.status != "completed" or .conclusion == "success")) | .display_title | split(" ")[2]) // ""' <<<"$RUNS")
-if [ -z "$FOUND" ]; then
-  say "none of the last 50 pushes changed the program."
-elif started test-copy "$FOUND" 3; then
-  say "the newest change to the program, ${FOUND:0:7} ($BRANCH), has its test copy."
+# 2. test copy: main plus every open pull request (from khizana itself, oldest first), named by a key
+# made of the program trees of main and of each pull request's head; built when that key is new.
+MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
+PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
+  --jq "[.[] | select(.head.repo.full_name == \"$SRC\")] | sort_by(.number) | .[] | \"\\(.number) \\(.head.sha) \\(.head.ref)\"")
+KEYSRC="main $(program "$MAIN")" HEADS="" NAMES=""
+while read -r NUM SHA REF; do
+  [ -n "$NUM" ] || continue
+  KEYSRC+=$'\n'"#$NUM $(program "$SHA")"
+  HEADS+="${HEADS:+ }$SHA" NAMES+=" + #$NUM ($REF ${SHA:0:7})"
+done <<<"$PRS"
+KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
+if started test-copy "$KEY" 4; then
+  say "main ${MAIN:0:7}${NAMES} (key $KEY) has its test copy."
 else
-  NEW=$(program "$FOUND")
-  OLD=""
-  if [ -n "$CURRENT" ]; then OLD=$(program "$CURRENT"); fi
-  if [ -n "$NEW" ] && [ "$NEW" = "$OLD" ]; then
-    say "${FOUND:0:7} ($BRANCH) has the same program as the test copy from ${CURRENT:0:7}: nothing to build."
-  else
-    LAST=$(curl -fsSL "https://github.com/$OWN/releases/download/test/latest.json" | jq -r '.version // ""')
-    N=$(awk -v last="$LAST" '
-      BEGIN { if (match(last, /-test\.[0-9]+$/)) n = substr(last, RSTART + 6) + 0 }
-      $1 == "test-copy" && $2 ~ /^[0-9]+$/ && $2 + 0 > n { n = $2 + 0 }
-      END { print n + 1 }' <<<"$ALL")
-    build test-copy "$FOUND" "$N" "نسخة المطوّر $N from ${FOUND:0:7} ($BRANCH)"
-  fi
+  LAST=$(curl -fsSL "https://github.com/$OWN/releases/download/test/latest.json" | jq -r '.version // ""')
+  N=$(awk -v last="$LAST" '
+    BEGIN { if (match(last, /-test\.[0-9]+$/)) n = substr(last, RSTART + 6) + 0 }
+    $1 == "test-copy" && $2 ~ /^[0-9]+$/ && $2 + 0 > n { n = $2 + 0 }
+    END { print n + 1 }' <<<"$ALL")
+  build test-copy "$MAIN" "$N" "نسخة المطوّر $N from main ${MAIN:0:7}${NAMES} (key $KEY)" "$HEADS" "$KEY"
 fi
 
 # 3. keep the schedule alive
