@@ -13,7 +13,7 @@
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { basename } from 'node:path';
 
-const WORKER = process.env.KHIZANA_LIBRARY || 'https://khizana-library.lnawees.workers.dev';
+const WORKER = process.env.KHIZANA_LIBRARY || 'https://api.khizanalibrary.org';
 const PUBLIC = process.env.KHIZANA_FILES || 'https://files.khizanalibrary.org/';
 const auth = () => ({ Authorization: `Bearer ${process.env.SOURCE_TOKEN || ''}`, 'User-Agent': 'khizana-releases' });
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
