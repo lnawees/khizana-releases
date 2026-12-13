@@ -21,7 +21,7 @@ name: build
 # UPD-5) through the library Worker, which accepts SOURCE_TOKEN; latest.json points there, GitHub as the way back.
 #
 # Mac (PLAT-*, later): a macos job for «release» only goes beside windows and android.
-run-name: "${{ github.event.action || inputs.kind }} ${{ github.event.client_payload.run || github.event.client_payload.version || inputs.run }} ${{ github.event.client_payload.sha || inputs.sha }}"
+run-name: "${{ github.event.action || inputs.kind }} ${{ github.event.client_payload.run || github.event.client_payload.version || inputs.run }} ${{ github.event.client_payload.sha || inputs.sha }} ${{ inputs.key }}"
 
 on:
   repository_dispatch:
@@ -39,6 +39,12 @@ on:
       run:
         description: "Test copy number (higher than the last one); for a release, its version (names the run)"
         required: false
+      merge:
+        description: "Test copy: commits of khizana's open pull requests, merged over sha in this order (TEST-6)"
+        required: false
+      key:
+        description: "Test copy: the watcher's key for main plus the open pull requests (names the run)"
+        required: false
 
 permissions:
   contents: write
@@ -47,6 +53,7 @@ env:
   KIND: ${{ github.event.action || inputs.kind }}
   SHA: ${{ github.event.client_payload.sha || inputs.sha }}
   RUN: ${{ github.event.client_payload.run || inputs.run }}
+  MERGE: ${{ inputs.merge }}
 
 # only the newest test copy matters; a release is never cancelled
 concurrency:
@@ -64,6 +71,28 @@ jobs:
           repository: lnawees/khizana
           ref: ${{ env.SHA }}
           token: ${{ secrets.SOURCE_TOKEN }}
+          # the whole history when pull requests are merged over it (TEST-6)
+          fetch-depth: ${{ inputs.merge == '' && 1 || 0 }}
+      # TEST-6 (Ali, 2026-12-13: «main plus all open PRs»): every open pull request merged over main, the same
+      # way in every job; one that doesn't merge cleanly is left out and named. The release notes and the
+      # changelog only gather lines, so both sides' lines are kept (git's union merge).
+      - name: Merge the open pull requests
+        if: env.MERGE != ''
+        shell: bash
+        run: |
+          git config user.name "khizana build"
+          git config user.email "build@khizana.invalid"
+          printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
+          for c in $MERGE; do
+            git fetch -q origin "$c" 2>/dev/null || true
+            if git merge -q --no-edit "$c" >/dev/null 2>&1; then
+              echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              git merge --abort 2>/dev/null || true
+              echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
+              echo "left out ${c:0:7} (doesn't merge cleanly)" >>"$GITHUB_STEP_SUMMARY"
+            fi
+          done
       - name: Which version
         id: v
         env:
@@ -91,6 +120,28 @@ jobs:
           repository: lnawees/khizana
           ref: ${{ env.SHA }}
           token: ${{ secrets.SOURCE_TOKEN }}
+          # the whole history when pull requests are merged over it (TEST-6)
+          fetch-depth: ${{ inputs.merge == '' && 1 || 0 }}
+      # TEST-6 (Ali, 2026-12-13: «main plus all open PRs»): every open pull request merged over main, the same
+      # way in every job; one that doesn't merge cleanly is left out and named. The release notes and the
+      # changelog only gather lines, so both sides' lines are kept (git's union merge).
+      - name: Merge the open pull requests
+        if: env.MERGE != ''
+        shell: bash
+        run: |
+          git config user.name "khizana build"
+          git config user.email "build@khizana.invalid"
+          printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
+          for c in $MERGE; do
+            git fetch -q origin "$c" 2>/dev/null || true
+            if git merge -q --no-edit "$c" >/dev/null 2>&1; then
+              echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              git merge --abort 2>/dev/null || true
+              echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
+              echo "left out ${c:0:7} (doesn't merge cleanly)" >>"$GITHUB_STEP_SUMMARY"
+            fi
+          done
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -156,6 +207,28 @@ jobs:
           repository: lnawees/khizana
           ref: ${{ env.SHA }}
           token: ${{ secrets.SOURCE_TOKEN }}
+          # the whole history when pull requests are merged over it (TEST-6)
+          fetch-depth: ${{ inputs.merge == '' && 1 || 0 }}
+      # TEST-6 (Ali, 2026-12-13: «main plus all open PRs»): every open pull request merged over main, the same
+      # way in every job; one that doesn't merge cleanly is left out and named. The release notes and the
+      # changelog only gather lines, so both sides' lines are kept (git's union merge).
+      - name: Merge the open pull requests
+        if: env.MERGE != ''
+        shell: bash
+        run: |
+          git config user.name "khizana build"
+          git config user.email "build@khizana.invalid"
+          printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
+          for c in $MERGE; do
+            git fetch -q origin "$c" 2>/dev/null || true
+            if git merge -q --no-edit "$c" >/dev/null 2>&1; then
+              echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              git merge --abort 2>/dev/null || true
+              echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
+              echo "left out ${c:0:7} (doesn't merge cleanly)" >>"$GITHUB_STEP_SUMMARY"
+            fi
+          done
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -247,6 +320,28 @@ jobs:
           repository: lnawees/khizana
           ref: ${{ env.SHA }}
           token: ${{ secrets.SOURCE_TOKEN }}
+          # the whole history when pull requests are merged over it (TEST-6)
+          fetch-depth: ${{ inputs.merge == '' && 1 || 0 }}
+      # TEST-6 (Ali, 2026-12-13: «main plus all open PRs»): every open pull request merged over main, the same
+      # way in every job; one that doesn't merge cleanly is left out and named. The release notes and the
+      # changelog only gather lines, so both sides' lines are kept (git's union merge).
+      - name: Merge the open pull requests
+        if: env.MERGE != ''
+        shell: bash
+        run: |
+          git config user.name "khizana build"
+          git config user.email "build@khizana.invalid"
+          printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
+          for c in $MERGE; do
+            git fetch -q origin "$c" 2>/dev/null || true
+            if git merge -q --no-edit "$c" >/dev/null 2>&1; then
+              echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              git merge --abort 2>/dev/null || true
+              echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
+              echo "left out ${c:0:7} (doesn't merge cleanly)" >>"$GITHUB_STEP_SUMMARY"
+            fi
+          done
       # this repository's own .github/r2.mjs: the files go to Cloudflare R2 too (UPD-5)
       - uses: actions/checkout@v4
         with:
