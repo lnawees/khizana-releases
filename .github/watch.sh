@@ -46,7 +46,9 @@ program() { src "repos/$SRC/git/trees/$1" --jq '[.tree[] | select(.path | test("
 RUNS=$(own "repos/$OWN/actions/workflows/build.yml/runs?per_page=100")
 ALL=$(jq -r '.workflow_runs[].display_title' <<<"$RUNS")
 LIVE=$(jq -r '.workflow_runs[] | select(.conclusion != "cancelled") | .display_title' <<<"$RUNS")
-started() { awk -v k="$1" -v w="$2" -v f="$3" '$1 == k && $f == w { found = 1 } END { exit !found }' <<<"$LIVE"; }
+# (compared as text: awk compares two number-like words as numbers, and a key such as «55455851e871» reads as
+# 55455851×10^871, infinite like «9588e9955838», so a new test copy passed for built and never started)
+started() { awk -v k="$1" -v w="$2" -v f="$3" '$1 == k && ($f "") == (w "") { found = 1 } END { exit !found }' <<<"$LIVE"; }
 
 # 1. public release
 VERSION=$(src "repos/$SRC/contents/app/src-tauri/tauri.conf.json?ref=main" \
