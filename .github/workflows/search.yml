@@ -17,6 +17,17 @@ on:
         description: "the library list's ETag this run brings the search up to"
         required: false
         default: ""
+      # after a change to what the index keeps (lnawees/khizana server/search/README.md): the parts indexed again
+      # where they are, even when their books are the same
+      force:
+        description: "index the parts again even when nothing changed"
+        type: boolean
+        required: false
+        default: false
+      parts:
+        description: "only these parts (0-31, as «5» or «0-15» or «3,7»); empty: all"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -45,4 +56,15 @@ jobs:
       - name: Bring the online search up to date
         env:
           KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
-        run: python3 server/search/fill.py sync --work "$RUNNER_TEMP/kz-search"
+          FORCE: ${{ inputs.force }}
+          PARTS: ${{ inputs.parts }}
+        run: |
+          set -- sync --work "$RUNNER_TEMP/kz-search"
+          if [ "$FORCE" = "true" ]; then set -- "$@" --force; fi
+          if printf '%s' "$PARTS" | grep -Eq '^[0-9]+(-[0-9]+)?(,[0-9]+(-[0-9]+)?)*$'; then set -- "$@" --parts "$PARTS"; fi
+          python3 server/search/fill.py "$@"
+      # (shown in the log; a search that fails here does not start the run again)
+      - name: A few searches, as the app asks them
+        if: always()
+        continue-on-error: true
+        run: python3 server/search/fill.py check
