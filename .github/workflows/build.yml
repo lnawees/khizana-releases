@@ -304,6 +304,54 @@ jobs:
           path: out
           retention-days: 3
 
+  # TEST-5 in lnawees/khizana (2026-12-15): the core tests run here, where minutes are free, on the same
+  # code the copy is built from. A failure marks the run failed and doesn't hold back the copy (publish
+  # doesn't wait for this job). The log is public: test names and failures are shown in it.
+  tests:
+    needs: plan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ env.SHA }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          # the whole history when pull requests are merged over it (TEST-6)
+          fetch-depth: ${{ inputs.merge == '' && 1 || 0 }}
+      # TEST-6 (Ali, 2026-12-13: «main plus all open PRs»): every open pull request merged over main, the same
+      # way in every job; one that doesn't merge cleanly is left out and named. The release notes and the
+      # changelog only gather lines, so both sides' lines are kept (git's union merge).
+      - name: Merge the open pull requests
+        if: env.MERGE != ''
+        shell: bash
+        run: |
+          git config user.name "khizana build"
+          git config user.email "build@khizana.invalid"
+          printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
+          for c in $MERGE; do
+            git fetch -q origin "$c" 2>/dev/null || true
+            if git merge -q --no-edit "$c" >/dev/null 2>&1; then
+              echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              git merge --abort 2>/dev/null || true
+              echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
+              echo "left out ${c:0:7} (doesn't merge cleanly)" >>"$GITHUB_STEP_SUMMARY"
+            fi
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install generator dependencies
+        run: pip install fpdf2 uharfbuzz pillow pypdf cryptography arabic-reshaper
+      - name: Generate the test corpus (TEST-1)
+        run: python tools/make_samples.py
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: tests
+      - name: Test the core (TEST-2)
+        run: cargo test -p khizana-core
+
   # Windows must succeed; if Android fails, Windows is still published and Android waits for the next.
   publish:
     needs: [plan, windows, android]
