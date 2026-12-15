@@ -34,6 +34,13 @@ on:
         description: "only probe the parts with this search (nothing is indexed)"
         required: false
         default: ""
+      # instead of bringing the search up to date: fill.py's own commands, one after the other (« ; » between
+      # them), as written in lnawees/khizana server/search/README.md «A new engine»: the next index filled beside
+      # the one served and checked there before it is switched to
+      run:
+        description: "instead: fill.py commands, as «sync --index v4 --parts 0-15 ; probe --index v4 --parts 0-15»"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -60,7 +67,7 @@ jobs:
       - name: Build the indexer
         run: cargo build --release -q -p khizana-core --features online-index --bin khizana-search-index
       - name: Bring the online search up to date
-        if: inputs.probe == ''
+        if: inputs.probe == '' && inputs.run == ''
         env:
           KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
           FORCE: ${{ inputs.force }}
@@ -71,7 +78,7 @@ jobs:
           if printf '%s' "$PARTS" | grep -Eq '^[0-9]+(-[0-9]+)?(,[0-9]+(-[0-9]+)?)*$'; then set -- "$@" --parts "$PARTS"; fi
           python3 server/search/fill.py "$@"
       - name: Probe the parts
-        if: inputs.probe != ''
+        if: inputs.probe != '' && inputs.run == ''
         env:
           KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
           PROBE: ${{ inputs.probe }}
@@ -80,6 +87,29 @@ jobs:
           set -- probe --q "$PROBE"
           if printf '%s' "$PARTS" | grep -Eq '^[0-9]+(-[0-9]+)?(,[0-9]+(-[0-9]+)?)*$'; then set -- "$@" --parts "$PARTS"; fi
           python3 server/search/fill.py "$@"
+      # (the words are cut as a command line's, by Python: no shell reads them; a command that fails stops the rest)
+      - name: fill.py's own commands
+        if: inputs.run != ''
+        env:
+          KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
+          RUN: ${{ inputs.run }}
+        run: |
+          python3 - <<'PY'
+          import os, shlex, subprocess, sys
+          words, cmds = shlex.split(os.environ['RUN']), [[]]
+          for w in words:
+              if w == ';':
+                  cmds.append([])
+              else:
+                  cmds[-1].append(w)
+          for c in filter(None, cmds):
+              if c[0] == 'sync' and '--work' not in c:
+                  c += ['--work', os.path.join(os.environ['RUNNER_TEMP'], 'kz-search')]
+              print('fill.py ' + ' '.join(c), flush=True)
+              code = subprocess.call([sys.executable, 'server/search/fill.py', *c])
+              if code:
+                  sys.exit(code)
+          PY
       # (shown in the log; a search that fails here does not start the run again)
       - name: A few searches, as the app asks them
         if: always()
