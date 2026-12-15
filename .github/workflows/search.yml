@@ -28,6 +28,12 @@ on:
         description: "only these parts (0-31, as «5» or «0-15» or «3,7»); empty: all"
         required: false
         default: ""
+      # instead of bringing the search up to date: one search asked of each part by itself (time, counts, the
+      # memory its engine holds)
+      probe:
+        description: "only probe the parts with this search (nothing is indexed)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -54,6 +60,7 @@ jobs:
       - name: Build the indexer
         run: cargo build --release -q -p khizana-core --features online-index --bin khizana-search-index
       - name: Bring the online search up to date
+        if: inputs.probe == ''
         env:
           KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
           FORCE: ${{ inputs.force }}
@@ -61,6 +68,16 @@ jobs:
         run: |
           set -- sync --work "$RUNNER_TEMP/kz-search"
           if [ "$FORCE" = "true" ]; then set -- "$@" --force; fi
+          if printf '%s' "$PARTS" | grep -Eq '^[0-9]+(-[0-9]+)?(,[0-9]+(-[0-9]+)?)*$'; then set -- "$@" --parts "$PARTS"; fi
+          python3 server/search/fill.py "$@"
+      - name: Probe the parts
+        if: inputs.probe != ''
+        env:
+          KHIZANA_SEARCH_KEY: ${{ secrets.SOURCE_TOKEN }}
+          PROBE: ${{ inputs.probe }}
+          PARTS: ${{ inputs.parts }}
+        run: |
+          set -- probe --q "$PROBE"
           if printf '%s' "$PARTS" | grep -Eq '^[0-9]+(-[0-9]+)?(,[0-9]+(-[0-9]+)?)*$'; then set -- "$@" --parts "$PARTS"; fi
           python3 server/search/fill.py "$@"
       # (shown in the log; a search that fails here does not start the run again)
