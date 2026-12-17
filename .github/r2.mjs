@@ -6,7 +6,8 @@
 //
 //   node .github/r2.mjs put <file> <key>        → prints the public address, or nothing if it failed
 //   node .github/r2.mjs prune <prefix> [keep]   → keeps the newest <keep> (2) versions under <prefix>
-//   node .github/r2.mjs feed <out> <version> <notes-file> <github-base> <r2-prefix> <exe> [apk] [apk-arm64]
+//   node .github/r2.mjs feed <out> <version> <notes-file> <github-base> <r2-prefix> <exe> [apk] [apk-arm64] [app-apk] [app-apk-arm64]
+//        (the last two: ID-2, the new app's own files beside the old app's last update, as «app-android…»)
 //        → latest.json: each platform's url on R2 when the file is there, else GitHub's;
 //          `github` beside `platforms` names GitHub's copy (Android tries it when R2 fails)
 // Needs SOURCE_TOKEN in the environment (put, prune). Never fails the build: GitHub is the way back.
@@ -53,7 +54,7 @@ async function prune(prefix, keep = 2) {
   console.log(`R2 ${prefix}: kept ${[...kept].join(', ') || 'nothing'}`);
 }
 
-async function feed(out, version, notesFile, ghBase, r2Prefix, exe, apk, arm64) {
+async function feed(out, version, notesFile, ghBase, r2Prefix, exe, apk, arm64, appApk, appArm64) {
   const platforms = {}, github = {};
   const one = async (platform, file, signature) => {
     const name = basename(file), gh = ghBase + name;
@@ -66,6 +67,9 @@ async function feed(out, version, notesFile, ghBase, r2Prefix, exe, apk, arm64) 
   // UPD-8: read by Khizana on Android; Windows only reads its own entry
   if (apk && existsSync(apk)) await one('android', apk, '');
   if (arm64 && existsSync(arm64)) await one('android-arm64', arm64, '');
+  // ID-2 (lnawees/khizana, Ali 2026-12-17): the new app's own files, while the old apps take their last update above
+  if (appApk && existsSync(appApk)) await one('app-android', appApk, '');
+  if (appArm64 && existsSync(appArm64)) await one('app-android-arm64', appArm64, '');
   writeFileSync(out, JSON.stringify({ version, notes: readFileSync(notesFile, 'utf8').trim(), pub_date: new Date().toISOString(), platforms, github }, null, 2));
 }
 
