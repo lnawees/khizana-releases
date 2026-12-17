@@ -164,7 +164,7 @@ jobs:
             c.version = v;
             c.productName = "Khizana Test";
             c.mainBinaryName = "KhizanaTest";
-            c.identifier = "org.khizanalibrary.app.test"; // ID-1 (Ali, 2026-12-17): Khizana's own domain, was net.nawees.khizana.test
+            c.identifier = "org.khizanalibrary.app.test"; // ID-1 (Ali, 2026-12-17): the domain khizanalibrary.org, was net.nawees.khizana.test
             c.app.windows[0].title = "خزانة — نسخة المطوّر";
             c.bundle.shortDescription = "خزانة — نسخة المطوّر";
             c.plugins.updater.endpoints = ["https://github.com/lnawees/khizana-releases/releases/download/test/latest.json"];
@@ -263,7 +263,7 @@ jobs:
             c.version = v;
             c.productName = "Khizana Test";
             c.mainBinaryName = "KhizanaTest";
-            c.identifier = "org.khizanalibrary.app.test"; // ID-1 (Ali, 2026-12-17): Khizana's own domain, was net.nawees.khizana.test
+            c.identifier = "org.khizanalibrary.app.test"; // ID-1 (Ali, 2026-12-17): the domain khizanalibrary.org, was net.nawees.khizana.test
             c.app.windows[0].title = "خزانة — نسخة المطوّر";
             c.bundle.shortDescription = "خزانة — نسخة المطوّر";
             c.plugins.updater.endpoints = ["https://github.com/lnawees/khizana-releases/releases/download/test/latest.json"];
