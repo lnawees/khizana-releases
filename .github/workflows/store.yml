@@ -4,6 +4,9 @@
 # Android key (PLAT-4), which Play App Signing keeps as the app's key so the copies from the website update from Play.
 # Started by hand (it numbers no copy and publishes nothing): Actions › store › Run workflow, with the release's commit
 # and version. The .aab is the run's artifact; it goes to Play Console by hand.
+# Once, for Play App Signing («Use existing app signing key»): with «pepk» set to yes it also gives Khizana's key encrypted
+# with Google's public key (Play Console's encryption_public_key.pem, kept in .github/play/), made by Google's PEPK
+# tool; only Google can open it. Upload that .zip in Play Console › App signing.
 name: store
 run-name: "store ${{ inputs.version }} ${{ inputs.sha }}"
 
@@ -11,17 +14,22 @@ on:
   workflow_dispatch:
     inputs:
       sha:
-        description: "Commit of lnawees/khizana that a public release was built from"
-        required: true
+        description: "Commit of lnawees/khizana that a public release was built from (empty: no .aab)"
+        required: false
       version:
         description: "That release's version (names the file)"
-        required: true
+        required: false
+      pepk:
+        description: "yes: also Khizana's key encrypted for Play App Signing (needs .github/play/encryption_public_key.pem)"
+        required: false
+        default: "no"
 
 permissions:
   contents: read
 
 jobs:
   aab:
+    if: inputs.sha != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -80,3 +88,32 @@ jobs:
           name: Khizana-${{ inputs.version }}-aab
           path: out/*.aab
           retention-days: 90
+
+  pepk:
+    if: inputs.pepk == 'yes'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Khizana's key, encrypted for Google
+        shell: bash
+        env:
+          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          PEM=.github/play/encryption_public_key.pem
+          [ -f "$PEM" ] || { echo "::error::put Play Console's encryption_public_key.pem at $PEM first"; exit 1; }
+          echo "$ANDROID_KEYSTORE" | tr -d ' \n\r' | base64 -d > "$RUNNER_TEMP/khizana.jks"
+          curl -sSfLo pepk.jar https://www.gstatic.com/play-apps-publisher-rapid/signing-tool/prod/pepk.jar
+          mkdir -p out
+          printf '%s\n%s\n' "$ANDROID_KEYSTORE_PASSWORD" "$ANDROID_KEYSTORE_PASSWORD" | java -jar pepk.jar --keystore="$RUNNER_TEMP/khizana.jks" --alias=khizana --output=out/khizana-play-signing-key.zip --include-cert --rsa-aes-encryption --encryption-key-path="$PEM"
+          rm -f "$RUNNER_TEMP/khizana.jks"
+          ls -l out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: khizana-play-signing-key
+          path: out/khizana-play-signing-key.zip
+          retention-days: 7
