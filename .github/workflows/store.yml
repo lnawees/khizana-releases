@@ -1,0 +1,119 @@
+# PLAY-1 (Ali, 2026-12-18: «prepare for play store»): the Android App Bundle (.aab) that Google Play takes, built from a
+# public release's commit of lnawees/khizana under the app's own name (org.khizanalibrary.app, ID-1). It is the same
+# program as the release's APK: no update button of its own (UPD-11), Google's push on (PLAT-13), signed with Khizana's
+# Android key (PLAT-4), which Play App Signing keeps as the app's key so the copies from the website update from Play.
+# Started by hand (it numbers no copy and publishes nothing): Actions › store › Run workflow, with the release's commit
+# and version. The .aab is the run's artifact; it goes to Play Console by hand.
+# Once, for Play App Signing («Use existing app signing key»): with «pepk» set to yes it also gives Khizana's key encrypted
+# with Google's public key (Play Console's encryption_public_key.pem, kept in .github/play/), made by Google's PEPK
+# tool; only Google can open it. Upload that .zip in Play Console › App signing.
+name: store
+run-name: "store ${{ inputs.version }} ${{ inputs.sha }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: "Commit of lnawees/khizana that a public release was built from (empty: no .aab)"
+        required: false
+      version:
+        description: "That release's version (names the file)"
+        required: false
+      pepk:
+        description: "yes: also Khizana's key encrypted for Play App Signing (needs .github/play/encryption_public_key.pem)"
+        required: false
+        default: "no"
+
+permissions:
+  contents: read
+
+jobs:
+  aab:
+    if: inputs.sha != ''
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ inputs.sha }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      # Play's phones (arm64, older 32-bit ones) and Chromebooks (x86_64)
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-linux-android,armv7-linux-androideabi,x86_64-linux-android
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: android-aab
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-${{ hashFiles('app/package-lock.json', 'app/android/setup.mjs', 'app/src-tauri/Cargo.lock', 'Cargo.lock') }}
+          restore-keys: gradle-
+      - name: Build and sign the AAB
+        working-directory: app
+        shell: bash
+        env:
+          VERSION: ${{ inputs.version }}
+          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$ANDROID_KEYSTORE" ]; then echo "::error::No ANDROID_KEYSTORE secret here (PLAT-4)"; exit 1; fi
+          ID=$(node -p 'require("./src-tauri/tauri.conf.json").identifier')
+          V=$(node -p 'require("./src-tauri/tauri.conf.json").version')
+          if [ "$ID" != "org.khizanalibrary.app" ]; then echo "::error::this commit is not the app under its own name ($ID)"; exit 1; fi
+          if [ "$V" != "$VERSION" ]; then echo "::error::this commit is version $V, not $VERSION"; exit 1; fi
+          export NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          npm ci
+          npx tauri android init --ci
+          npx tauri icon android/icon.json
+          node android/setup.mjs
+          npx tauri android build --aab --target aarch64 armv7 x86_64
+          AAB=$(ls src-tauri/gen/android/app/build/outputs/bundle/*/*.aab | head -1)
+          [ -n "$AAB" ] || { echo "::error::no .aab came out"; exit 1; }
+          mkdir -p ../out
+          cp "$AAB" "../out/Khizana-$VERSION.aab"
+          ls -l ../out
+          echo "Khizana-$VERSION.aab: $(du -h "../out/Khizana-$VERSION.aab" | cut -f1)" >>"$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Khizana-${{ inputs.version }}-aab
+          path: out/*.aab
+          retention-days: 90
+
+  pepk:
+    if: inputs.pepk == 'yes'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+      - name: Khizana's key, encrypted for Google
+        shell: bash
+        env:
+          ANDROID_KEYSTORE: ${{ secrets.ANDROID_KEYSTORE }}
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          PEM=.github/play/encryption_public_key.pem
+          [ -f "$PEM" ] || { echo "::error::put Play Console's encryption_public_key.pem at $PEM first"; exit 1; }
+          echo "$ANDROID_KEYSTORE" | tr -d ' \n\r' | base64 -d > "$RUNNER_TEMP/khizana.jks"
+          curl -sSfLo pepk.jar https://www.gstatic.com/play-apps-publisher-rapid/signing-tool/prod/pepk.jar
+          mkdir -p out
+          printf '%s\n%s\n' "$ANDROID_KEYSTORE_PASSWORD" "$ANDROID_KEYSTORE_PASSWORD" | java -jar pepk.jar --keystore="$RUNNER_TEMP/khizana.jks" --alias=khizana --output=out/khizana-play-signing-key.zip --include-cert --rsa-aes-encryption --encryption-key-path="$PEM"
+          rm -f "$RUNNER_TEMP/khizana.jks"
+          ls -l out
+      - uses: actions/upload-artifact@v4
+        with:
+          name: khizana-play-signing-key
+          path: out/khizana-play-signing-key.zip
+          retention-days: 7
