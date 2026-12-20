@@ -49,6 +49,8 @@ LIVE=$(jq -r '.workflow_runs[] | select(.conclusion != "cancelled") | .display_t
 # (compared as text: awk compares two number-like words as numbers, and a key such as «55455851e871» reads as
 # 55455851×10^871, infinite like «9588e9955838», so a new test copy passed for built and never started)
 started() { awk -v k="$1" -v w="$2" -v f="$3" '$1 == k && ($f "") == (w "") { found = 1 } END { exit !found }' <<<"$LIVE"; }
+# the key of the newest test copy that was not replaced: the copy everyone gets by «البحث عن تحديث»
+newest_copy() { awk '$1 == "test-copy" { print $4; exit }' <<<"$LIVE"; }
 
 # 1. public release
 VERSION=$(src "repos/$SRC/contents/app/src-tauri/tauri.conf.json?ref=main" \
@@ -65,14 +67,18 @@ else
 fi
 
 # 2. test copy: main plus every open pull request (from khizana itself, oldest first), named by a key
-# made of the program trees of main and of each pull request's head; built when that key is new.
+# made of the program trees of main and of each pull request's head; built when the newest test copy has another key.
+# (2026-12-20: GitHub failed for a moment to list the pull requests, so copy 596 was built from main alone, replacing
+# 595, which had them all, and the watcher never built them again because 595 had their key. Now no copy is started
+# while the list can't be read, and a key counts as built only by the newest copy: the one everyone gets.)
 MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
-# (SOURCE_TOKEN needs «Pull requests: Read-only» for this; without it the copy is main alone)
+# (SOURCE_TOKEN needs «Pull requests: Read-only» for this)
 if ! PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
   --jq "[.[] | select(.head.repo.full_name == \"$SRC\")] | sort_by(.number) | .[] | \"\\(.number) \\(.head.sha) \\(.head.ref)\"" 2>&1); then
-  echo "::warning::can't list khizana's pull requests ($PRS): SOURCE_TOKEN needs «Pull requests: Read-only»; building main alone"
-  PRS=""
+  echo "::warning::can't list khizana's pull requests ($PRS): no test copy this time (from main alone it would leave out every open pull request); looked at again next time. If it lasts, SOURCE_TOKEN needs «Pull requests: Read-only»."
+  PRS=FAILED
 fi
+if [ "$PRS" != FAILED ]; then
 KEYSRC="main $(program "$MAIN")" HEADS="" NAMES=""
 while read -r NUM SHA REF; do
   [ -n "$NUM" ] || continue
@@ -80,7 +86,7 @@ while read -r NUM SHA REF; do
   HEADS+="${HEADS:+ }$SHA" NAMES+=" + #$NUM ($REF ${SHA:0:7})"
 done <<<"$PRS"
 KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
-if started test-copy "$KEY" 4; then
+if [ "$(newest_copy)" = "$KEY" ]; then
   say "main ${MAIN:0:7}${NAMES} (key $KEY) has its test copy."
 else
   LAST=$(curl -fsSL "https://github.com/$OWN/releases/download/test/latest.json" | jq -r '.version // ""')
@@ -89,6 +95,7 @@ else
     $1 == "test-copy" && $2 ~ /^[0-9]+$/ && $2 + 0 > n { n = $2 + 0 }
     END { print n + 1 }' <<<"$ALL")
   build test-copy "$MAIN" "$N" "نسخة المطوّر $N from main ${MAIN:0:7}${NAMES} (key $KEY)" "$HEADS" "$KEY"
+fi
 fi
 
 # 3. SRCH-25 (Ali, 2026-12-13: «When I upload a new book … you update this»): the online search of «مكتبة خزانة»
