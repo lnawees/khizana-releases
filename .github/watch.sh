@@ -8,7 +8,9 @@
 #      wiped out each other's work), when the program (app/, core/, Cargo.toml, Cargo.lock) of main or of
 #      an open pull request changed since the last test copy;
 #   3. the online search of «مكتبة خزانة» brought up to date when the library's list changed (search.yml, SRCH-25);
-#   4. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
+#   4. the links of a tool («شرح المتون الحوزوية», «مصحف القراءات والتفسير») carried over when one of its books was
+#      written again in the library (links.yml, SHR-32);
+#   5. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
 #      off after 60 days without activity.
 # Reads khizana with SOURCE_TOKEN (read-only), and this repository with GH_TOKEN (this run's own).
 # DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
@@ -120,7 +122,35 @@ else
   say "started bringing the online search up to the library's list $TAG (it had ${LASTTAG:-none})."
 fi
 
-# 4. keep the schedule alive
+# 4. SHR-32 (2026-12-23, after «شرح الكفاية» drew no شرح for ten hours): a tool's links name the volumes of its books
+# by their fingerprints, so a linked book written again needs its links carried over to the new volumes. The library
+# says which books wait (/shuruh/state: each with the volumes it is now); links.yml carries the links and puts them
+# (lnawees/khizana tools/shuruh/follow.py). A run is named by what waits. The same wait is tried three times at most:
+# links that cannot be carried by themselves need a person, and the library tells Ali in «التبليغات». A new change
+# in the library is a new name.
+STATE=$(curl -fsS --max-time 60 "$LIB/shuruh/state" 2>/dev/null || true)
+WAIT=$(jq -c '[.tools[] | select((.waiting | length) > 0) | {matn, books: [.waiting[] | {id, now}]}]' <<<"$STATE" 2>/dev/null || true)
+if [ -z "$WAIT" ]; then
+  say "the library did not say which tools' links wait: looked at again next time."
+elif [ "$WAIT" = "[]" ]; then
+  say "every tool's links name the library's volumes."
+else
+  LKEY=$(sha1sum <<<"$WAIT" | cut -c1-12)
+  WHAT=$(jq -r '[.[] | "\(.matn) (\(.books | length) of its books)"] | join(", ")' <<<"$WAIT")
+  LRUNS=$(own "repos/$OWN/actions/workflows/links.yml/runs?per_page=50" 2>/dev/null || echo '{"workflow_runs":[]}')
+  if [ "$(jq '[.workflow_runs[] | select(.status != "completed")] | length' <<<"$LRUNS")" -gt 0 ]; then
+    say "the links of $WHAT wait; a run of links.yml is at work."
+  elif [ "$(jq --arg t "links $LKEY" '[.workflow_runs[] | select(.display_title == $t and .conclusion != "cancelled")] | length' <<<"$LRUNS")" -ge 3 ]; then
+    echo "::warning::carrying the links of $WHAT was tried three times (links $LKEY): they need a person, see Actions → links"
+  elif [ -n "${DRY_RUN:-}" ]; then
+    say "would carry the links of $WHAT over (links $LKEY)."
+  else
+    own -X POST "repos/$OWN/actions/workflows/links.yml/dispatches" -f ref=main -f "inputs[key]=$LKEY"
+    say "started carrying the links of $WHAT over (links $LKEY)."
+  fi
+fi
+
+# 5. keep the schedule alive
 LASTCOMMIT=$(own "repos/$OWN/commits?per_page=1" --jq '.[0].commit.committer.date')
 DAYS=$((($(date +%s) - $(date -d "$LASTCOMMIT" +%s)) / 86400))
 if [ "$DAYS" -ge 45 ]; then
