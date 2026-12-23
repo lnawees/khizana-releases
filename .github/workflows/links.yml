@@ -1,0 +1,68 @@
+name: links
+
+# SHR-32 in lnawees/khizana docs/rules/shuruh.md (2026-12-23, after «شرح الكفاية» drew no شرح for ten hours because
+# seven of its books had been written again in the library): a tool's links («شرح المتون الحوزوية», «مصحف القراءات
+# والتفسير») name every volume of its books by the file's fingerprint and every place by its page and character.
+# When a linked book is written again (a correction, a sweep over the library, volumes added), the links are carried
+# over to its new volumes, place by place, and put in the library: lnawees/khizana tools/shuruh/follow.py. watch.sh
+# starts this when the library says a tool's book waits (https://api.khizanalibrary.org/shuruh/state), named by what
+# waits. Links that cannot be carried by themselves (a place whose words changed) fail the run and are left as they
+# are: the library tells Ali in «التبليغات».
+# The code stays private: it is fetched with SOURCE_TOKEN, which also reads the volumes and puts the links (a key
+# that reads lnawees/khizana, as the library takes it for the app's files). The log names books, volumes and pages,
+# never a book's words.
+run-name: "links ${{ inputs.key }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      key:
+        description: "what waits (the watcher's name for it)"
+        required: false
+        default: ""
+      dry:
+        description: "only say what would be carried (nothing is put)"
+        type: boolean
+        required: false
+        default: false
+      ref:
+        description: "the lnawees/khizana branch to run from (empty: main)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+# one at a time; a later change of the library waits for the run before it (it then carries from where that one ended)
+concurrency:
+  group: links
+  cancel-in-progress: false
+
+jobs:
+  carry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ inputs.ref || 'main' }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+        with:
+          shared-key: links-pages
+      - name: Build the reader of volumes
+        run: cargo build --release -q -p khizana-core --bin khizana-pages
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -m pip install --quiet brotli
+      - name: The carrying, tried on made-up books
+        run: python3 tools/shuruh/carry_test.py
+      - name: Carry the links over and put them
+        env:
+          KHIZANA_KEY: ${{ secrets.SOURCE_TOKEN }}
+          DRY: ${{ inputs.dry }}
+        run: |
+          if [ "$DRY" = "true" ]; then python3 tools/shuruh/follow.py --dry-run; else python3 tools/shuruh/follow.py; fi
