@@ -5,7 +5,7 @@ import { nap } from '../tools/drive.mjs';
 import { toBook } from './reader.mjs';
 
 const V = `const { S } = await import('/js/state.js'); return [S.view, document.querySelector('.ab-wins')?.innerText.trim(), document.documentElement.className, [...document.querySelectorAll('.overlay, .wsheet, .toast')].map((e) => e.className + ': ' + e.innerText.replace(/\\s+/g, ' ').slice(0, 160))]`;
-const film = async (d, name, f) => {
+export const film = async (d, name, f) => {
   if (d.local) return f();
   const p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', path.join(d.out, `${d.kind}-${name}.mp4`)], { stdio: 'ignore' });
   await nap(1500); const v = await f(); await nap(1500);
