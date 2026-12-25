@@ -12,3 +12,4 @@ memory: Khizana [21791]: 64-bit    Footprint: 89 MB (16384 bytes per page)     p
 == handles
 ok   a book: 525 (12399 ms)
 ok   into it: {"r":353.3999938964844,"x":323.0855407714844,"y":427.28125,"w":60.62890625,"h":34,"t":"ويضرب"} (6687 ms)
+ok   its first word of a line held: ["ويضرب",{"s":"ويضرب","first":[353,410,444],"last":[293,410,444],"bar":1,"page":"reader"}] (4551 ms)
