@@ -1179,3 +1179,9 @@ ok   the page pulled to look for news: {"ov":[" القرآن الكريم كتا
 FAIL the side menu, closed by a finger: not there: [data-act=drawer] «»
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0}] (9731 ms)
 FAIL from the edge a little: stays: not there: [data-act=drawer] «»
+ok   a flick through all the books: {"frames":271,"worst":401,"late":49,"from":0,"to":8708,"back":0,"backBy":0,"big":[[26,694],[27,535],[28,255],[29,213],[30,210],[48,195]]} (9419 ms)
+ok   what stands there: {"top":8708,"pics":[118,118,118,118,118,118,118,449,118]} (1073 ms)
+5 failed
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (12984 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (5606 ms)
