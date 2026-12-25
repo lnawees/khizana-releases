@@ -11,3 +11,8 @@ memory: Khizana [14485]: 64-bit    Footprint: 92 MB (16384 bytes per page)     p
 == zoom
 ok   a book: 578 (11625 ms)
 ok   as it stands: {"can":false,"size":1,"pz":"","words":[425.6,412.9,335.8,34],"page":[10,800],"wide":false,"left":0,"top":239990,"tr":"","idx":647} (27 ms)
+ok   bigger by two fingers: {"was":[425.6,412.9,335.8,34],"frames":187,"late":8,"worst":116,"jump":0,"back":0,"seen":["0 0 413 426","479 0 413 426","751 0 413 426","1068 0 413 426","1301 0 413 426","1534 0 413 426","1767 0 413 426","2000 0 413 426","2238 0 413 426","2466 0 413 426","2699 0 413 426","2933 0 413 426","3166 0 413 426","3399 0 413 426","3466 0 413 426"],"now":{"can":false,"size":1,"pz":"","words":[425.6,412.9,335.8,34],"page":[10,800],"wide":false,"left":0,"top":239990,"tr":"","idx":647}} (6840 ms)
+ok   bigger: {"can":false,"size":1,"pz":"","words":[425.6,412.9,335.8,34],"page":[10,800],"wide":false,"left":0,"top":239990,"tr":"","idx":647} (899 ms)
+ok   moved sideways: [0,0,647,647] (2774 ms)
+ok   down and up by flicks: [{"frames":391,"worst":80,"late":12,"from":239990,"to":240069,"back":5,"backBy":28,"big":[]},{"frames":339,"worst":92,"late":8,"from":240069,"to":236533,"back":0,"backBy":0,"big":[]}] (12855 ms)
+ok   a word held in it: {"held":{"x":543.4034423828125,"y":321.1875,"t":") من مكة إلى العراق ١٤٧"},"sel":{"s":"إلى","words":[541,304,22,34],"bar":[140,1050,540,61]}} (3939 ms)
