@@ -1,0 +1,1500 @@
+12-25 20:42:39.013  5697  5697 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-25 20:42:39.016  5641  6463 I Fitness : OnPackageChangedOperation got intent: Intent { act=android.intent.action.PACKAGE_CHANGED dat=package: flg=0x45000010 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) } [CONTEXT service_id=17 ]
+12-25 20:42:39.074  5641  5647 I .gms.persistent: Background young concurrent copying GC freed 195317(11MB) AllocSpace objects, 4(144KB) LOS objects, 45% free, 12MB/23MB, paused 35us,23us total 568.088ms
+12-25 20:42:39.079  5641  6699 I LockboxIntentOp: Completed task: true [CONTEXT service_id=26 ]
+12-25 20:42:39.108  5641  6751 I Fitness : FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_CHANGED [CONTEXT service_id=17 ]
+12-25 20:42:39.118  5641  6001 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-25 20:42:39.208  5641  5641 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.auth.proximity.devicesyncservice.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-25 20:42:39.230  5641  6001 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-25 20:42:39.263  5641  6001 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-25 20:42:39.264  1724  1724 E A       : disposing SearchServiceClient after timeout []
+12-25 20:42:39.292   480  5742 D BufferPoolAccessor2.0: bufferpool2 0x749f37d14628 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 284/286 (recycle/alloc) - 8/285 (fetch/transfer)
+12-25 20:42:39.502  5641  5641 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-25 20:42:39.582  5641  5641 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.presencemanager.service.INTERNAL_IDENTITY dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentApiService }
+12-25 20:42:39.707  3246  3363 D EGL_emulation: app_time_stats: avg=81.33ms min=18.54ms max=153.46ms count=8
+12-25 20:42:40.064  5697  6500 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-25 20:42:40.102  5697  5697 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.mdd.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+12-25 20:42:40.126  5697  6500 I Icing   : Indexing done com.google.android.gms-apps
+12-25 20:42:40.189  1724  2240 W NamedFutures: Timeout future task has been cancelled: 60000 milliseconds
+12-25 20:42:40.189  1724  1724 E A       : Task 255 failed or timed out. Client 7584030416314895 disconnecting from SearchService!
+12-25 20:42:40.189  1724  1724 E A       : java.util.concurrent.CancellationException: Task was cancelled.
+12-25 20:42:40.189  1724  1724 E A       : 	at com.google.common.util.concurrent.d.s(PG:3)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.google.common.util.concurrent.d.get(PG:4)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.google.android.apps.gsa.shared.util.c.a.ba.run(PG:1)
+12-25 20:42:40.189  1724  1724 E A       : 	at android.os.Handler.handleCallback(Handler.java:958)
+12-25 20:42:40.189  1724  1724 E A       : 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-25 20:42:40.189  1724  1724 E A       : 	at android.os.Looper.loopOnce(Looper.java:205)
+12-25 20:42:40.189  1724  1724 E A       : 	at android.os.Looper.loop(Looper.java:294)
+12-25 20:42:40.189  1724  1724 E A       : 	at android.app.ActivityThread.main(ActivityThread.java:8177)
+12-25 20:42:40.189  1724  1724 E A       : 	at java.lang.reflect.Method.invoke(Native Method)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:552)
+12-25 20:42:40.189  1724  1724 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 20:42:40.190  1724  3009 W SearchServiceCore: Abort, client detached.
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: EXCLUSIVE background task FETCH_CONFIGS_FROM_PHENOTYPE was cancelled.
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: java.util.concurrent.CancellationException: Task was cancelled.
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.s(PG:3)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.d.get(PG:4)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.eb.a(PG:1)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.ci.r(PG:2)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.common.util.concurrent.cb.run(PG:4)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.cf.b(PG:1)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.android.apps.gsa.shared.util.c.a.ci.run(PG:1)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.ae.run(PG:1)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.i.run(PG:2)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at com.google.android.libraries.i.p.run(PG:4)
+12-25 20:42:40.193  1724  2933 E BgTaskExecutorImpl: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 20:42:40.199   519  2154 W ProcessStats: Tracking association SourceState{a688f81 android.process.acore/10086 BFgs #9464} whose proc state 4 is better than process ProcessState{646e0a3 com.google.android.contacts/10154 pkg=com.google.android.contacts} proc state 13 (2360 skipped)
+12-25 20:42:40.199   519  2154 W JobScheduler: Job didn't exist in JobStore: 10383ab #u0a132/-43 com.google.android.googlequicksearchbox/com.google.android.apps.gsa.tasks.BackgroundTasksJobService
+12-25 20:42:40.265  5697  6500 I Icing   : Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+12-25 20:42:40.296  5697  6500 I Icing   : Indexing done com.google.android.gms-internal.3p:MobileApplication
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: Retrieving snapshot for com.google.android.gms.playlog.uploader failed
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at cfsz.o(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at bwch.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at bwch.j(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at bwch.h(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.uploader.QosUploaderChimeraService.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):19)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at com.google.android.gms.clearcut.uploader.QosUploaderChimeraService.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at avzs.call(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):7)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-25 20:42:40.340  5641  6538 E PhenotypeFlagCommitter: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 20:42:40.345   519  2113 D OomAdjuster: Not killing cached processes
+12-25 20:42:40.393  5641  6699 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.clearcut.uploader.QosUploaderService finished executing. cause:5 result: 1 elapsed_millis: 2246 uptime_millis: 2246 exec_start_elapsed_seconds: 220 [CONTEXT service_id=218 ]
+12-25 20:42:40.489   338  6762 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:40.490   338  6764 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:40.490   338  6764 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bd9e10
+12-25 20:42:40.490   338  6764 I resolv  : doQuery: rcode=0, ancount=2, return value=72
+12-25 20:42:40.490   338  6763 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:40.490   338  6763 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7be9450
+12-25 20:42:40.490   338  6763 I resolv  : doQuery: rcode=0, ancount=2, return value=96
+12-25 20:42:40.739  3246  3363 D EGL_emulation: app_time_stats: avg=101.63ms min=15.36ms max=139.78ms count=8
+12-25 20:42:40.853   338  6770 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:40.857   338  6771 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:40.858   338  6773 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:40.858   338  6772 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:40.858   338  6775 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:40.858   338  6775 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-25 20:42:40.858   338  6774 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:40.858   338  6774 I resolv  : resolv_cache_lookup: Waiting for previous request
+12-25 20:42:40.896   338  6773 I resolv  : res_nsend: used send_dg 74 terrno: 0
+12-25 20:42:40.896   338  6773 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:40.897   338  6772 I resolv  : res_nsend: used send_dg 98 terrno: 0
+12-25 20:42:40.897   338  6772 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:40.898   338  6775 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:40.898   338  6775 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:40.898   338  6774 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:40.898   338  6774 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:40.978   338  6777 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:40.984   338  6779 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:40.984   338  6779 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:40.984   338  6779 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:40.985   338  6778 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:40.985   338  6778 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:40.985   338  6778 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:41.628  5641  5647 I .gms.persistent: Background concurrent copying GC freed 194875(11MB) AllocSpace objects, 0(0B) LOS objects, 49% free, 12MB/24MB, paused 26us,19us total 343.301ms
+12-25 20:42:41.765  1045  1045 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=223986 mSleepTimeMs=0 mIdleTimeMs=218708 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-25 20:42:41.813  3246  3363 D EGL_emulation: app_time_stats: avg=151.26ms min=101.80ms max=264.33ms count=7
+12-25 20:42:42.578   519   610 D ActivityManager: freezing 5892 com.google.android.gms.ui
+12-25 20:42:42.942  3246  3363 D EGL_emulation: app_time_stats: avg=96.81ms min=54.48ms max=181.82ms count=9
+12-25 20:42:43.374  6722  6722 W AccessibilityNodeInfoDumper: Fetch time: 3009ms
+12-25 20:42:43.408  1606  2960 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-25 20:42:43.424   519  2622 W WindowMagnificationMgr: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-25 20:42:43.424  1606  1705 I AiAiEcho: Predicting[0]: 
+12-25 20:42:43.424  1606  1705 I AiAiEcho: EchoTargets: 
+12-25 20:42:43.424  1606  1705 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 20:42:43.424  1606  1705 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-25 20:42:43.424   519  2622 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-25 20:42:43.425  1606  1705 I AiAiEcho: Predicting[0]: 
+12-25 20:42:43.425  1606  1705 I AiAiEcho: EchoTargets: 
+12-25 20:42:43.425  1606  1705 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 20:42:43.425  1606  1705 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-25 20:42:43.425  1606  1705 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 20:42:43.425  1606  1705 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 20:42:43.426   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 20:42:43.473  1724  2175 I A       : NGA enabled in interactor.
+12-25 20:42:43.473  1724  2175 I A       : Nga state changed to NgaStateDetails{state=ENABLED, isSpecialExperience=false}
+12-25 20:42:43.476  1627  1711 I A       : Initializing all components
+12-25 20:42:43.479  1627  1711 I A       : APA or Classic session decision: SessionDecision(sessionVariance=CLASSIC, platformVariance=CLASSIC, justification=CURRENT_PLATFORM_VARIANCE).
+12-25 20:42:43.480   519   519 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-25 20:42:43.480  1627  1711 I A       : [Memory] eligibility: StashEligibility{6}
+12-25 20:42:43.490  1627  2238 I A       : on opa visibility changed false
+12-25 20:42:43.492  1627  2238 I A       : on opa visibility changed false
+12-25 20:42:43.494  1627  2238 I A       : State changed: IDLE => IDLE by NGA_STATE_CHANGED and N/A with Optional.empty
+12-25 20:42:43.498  1627  2238 I A       : Recognizer choice: (recognizer_type: 1, recognizer_mode: 1, choice_reason: 4)
+12-25 20:42:43.498  6722  6722 D AndroidRuntime: Shutting down VM
+12-25 20:42:43.499  1627  2238 I A       : onActiveStateChangeEvent: IDLE => IDLE
+12-25 20:42:43.499  1627  2238 I A       : #onActiveStateChangeEvent, newState: IDLE, previousState: IDLE.
+12-25 20:42:43.499  1627  2244 I A       : onIsEnabledChanged, isEnabled: false
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.500  1627  2244 I A       : onOpaVisibilityChanged: false
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 I A       : Setting session to type: NO_SESSION
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.501  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 I A       : setNavBarVisible: GestureNavBarVisible{navbarVisible=true}
+12-25 20:42:43.502  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 W A       : Disposing empty manager. Did you forgot to subscribe observables?
+12-25 20:42:43.502  1627  2244 I A       : onDisabled. Registered: false
+12-25 20:42:43.508  1627  2238 I NgaEntryPointEventSendr: setupConnection
+12-25 20:42:43.514  1724  1724 I A       : Creating pss binder().
+12-25 20:42:43.518  1627  2244 I A       : Initialize
+12-25 20:42:43.519  1627  2238 I NgaEntryPointEventSendr: State changed: Disconnected => Connecting
+12-25 20:42:43.519  1627  2238 I NgaEntryPointEventSendr: onServiceConnected
+12-25 20:42:43.519  1724  1942 I A       : Calling beginBinderSession().
+12-25 20:42:43.520  1724  1942 I A       : beginBinderSession(): calling binder
+12-25 20:42:43.521  1627  2238 I NgaEntryPointEventSendr: State changed: Connecting => Ready
+12-25 20:42:43.525  1627  2238 I A       : stopListening(NGA_PAUSED_UNKNOWN_REASON, NGA_CREATE), idleOverride=NOT_LISTENING
+12-25 20:42:43.564   519   908 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-25 20:42:43.609  1627  2238 I A       : Successfully initialized all components
+12-25 20:42:43.647  1724  3009 I PBSessionCacheImpl: Deleted sessionId[7584030416314921] from persistence.
+12-25 20:42:43.647  1724  3009 W A       : UiCallbackStub-onGenericEvent[ServiceEvent = 60] task was not run. Callback from Service received after client was disposed.
+12-25 20:42:43.650  1724  3009 W SearchServiceCore: Abort, client detached.
+12-25 20:42:43.650  1724  3009 W SearchServiceCore: Abort, client detached.
+12-25 20:42:43.650  1724  3009 W SearchServiceCore: Abort, client detached.
+12-25 20:42:43.658  1627  2244 I NgaEntryPointEventSendr: State changed: Ready => Disconnected (onOpaDisconnected)
+12-25 20:42:43.975  3246  3363 D EGL_emulation: app_time_stats: avg=111.30ms min=52.75ms max=159.59ms count=7
+12-25 20:42:44.230  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 20:42:44.232  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 20:42:44.232  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 20:42:44.232  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 20:42:44.232  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 20:42:44.232  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 20:42:44.232  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 20:42:44.233  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 20:42:44.274  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 20:42:44.274  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 20:42:44.274  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 20:42:44.309  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 20:42:44.310  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 20:42:44.310  3246  3408 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 20:42:44.343   480  5742 D BufferPoolAccessor2.0: bufferpool2 0x749f37d14628 : 2(7776000 size) total buffers - 1(3888000 size) used buffers - 317/319 (recycle/alloc) - 8/319 (fetch/transfer)
+12-25 20:42:44.644  5659  5794 I MPEG4Writer: setStartTimestampUs: 146475760
+12-25 20:42:44.644  5659  5795 I MPEG4Writer: setStartTimestampUs: 146475760
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: reset()
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Video track stopping. Stop source
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Video track source stopping
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Video track source stopped
+12-25 20:42:44.644  5659  5793 V MediaWriter: Track event err/info msg:101, trackId:1, type:1000,val:-1011
+12-25 20:42:44.644  5659  5793 I MPEG4Writer: Received total/0-length (321/0) buffers and encoded 321 frames. - Video
+12-25 20:42:44.644  5659  5794 V MediaWriter: Track event err/info msg:101, trackId:2, type:1000,val:-1011
+12-25 20:42:44.644  5659  5794 W MPEG4Writer: 0-duration samples found: 1
+12-25 20:42:44.644  5659  5794 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-25 20:42:44.644  5659  5795 V MediaWriter: Track event err/info msg:101, trackId:3, type:1000,val:-1011
+12-25 20:42:44.644  5659  5795 W MPEG4Writer: 0-duration samples found: 1
+12-25 20:42:44.644  5659  5795 I MPEG4Writer: Received total/0-length (1/0) buffers and encoded 1 frames. - Metadata
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Video track stopped. Status:0. Stop source
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track stopping. Stop source
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track source stopping
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track source stopped
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track stopping. Stop source
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track source stopping
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track source stopped
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Metadata track stopped. Status:0. Stop source
+12-25 20:42:44.644  5659  5659 D MPEG4Writer: Duration from tracks range is [0, 78524061] us
+12-25 20:42:44.644  5659  5790 D MPEG4Writer: 2 chunks are written in the last batch
+12-25 20:42:44.645  5659  5659 D MPEG4Writer: WriterThread stopped. Status:0
+12-25 20:42:44.645  5659  5659 I MPEG4Writer: Adjust the moov start time from 146475760 us -> 146475760 us
+12-25 20:42:44.645  5659  5659 I MPEG4Writer: The mp4 file will not be streamable.
+12-25 20:42:44.645  5659  5659 I MPEG4Writer: MOOV atom was written to the file
+12-25 20:42:44.645  5659  5659 D MPEG4Writer: release()
+12-25 20:42:44.645  5659  5659 D MPEG4Writer: ftruncate mPreAllocateFileEndOffset:4942080 mOffset:4940663 mMdatEndOffset:4934040 diff:1417
+12-25 20:42:44.657  5659  5659 D MPEG4Writer: final fsync() takes 8 ms, file size 4940663
+12-25 20:42:44.657  5659  5659 D MPEG4Writer: MP4WtrCtrlHlpLooper stopped
+12-25 20:42:44.657  5659  5659 D MPEG4Writer: Top 5 write durations(microseconds): #1:119 #2:167 #3:2429 #4:3077 #5:9858
+12-25 20:42:44.711  5659  5710 W GraphicBufferSource: released unpopulated slots: [18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+12-25 20:42:44.817  5659  6817 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-25 20:42:44.817   480   493 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-25 20:42:44.818   480   493 I hw-BpHwBinder: onLastStrongRef automatically unlinking death recipients
+12-25 20:42:44.823  5659  5659 D MediaCodec: flushMediametrics
+12-25 20:42:44.882   519  2622 I ActivityManager: Broadcasting: Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }
+12-25 20:42:44.887   519  2622 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x400000 }: 0
+12-25 20:42:44.898  1631  2326 I MediaProvider: Begin Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-25 20:42:44.898   519   539 I ActivityManager: Broadcast completed: result=0
+12-25 20:42:44.941  5659  5659 D ScreenRecord: success
+12-25 20:42:44.945  5659  5659 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-25 20:42:44.947  5659  5659 I BpBinder: onLastStrongRef automatically unlinking death recipients: 
+12-25 20:42:44.965   480   867 D BufferPoolAccessor2.0: Destruction - bufferpool2 0x749f37d14628 cached: 0/0M, 0/0% in use; allocs: 322, 99% recycled; transfers: 322, 98% unfetched
+12-25 20:42:44.998  3246  3363 D EGL_emulation: app_time_stats: avg=78.94ms min=32.58ms max=194.95ms count=8
+12-25 20:42:45.237  5697  6456 E WorkSourceUtil: Could not find package: com.google.android.gms.westworld
+12-25 20:42:45.288  1631  2326 I MediaProvider: End Intent { act=android.intent.action.MEDIA_SCANNER_SCAN_FILE dat=file:///... flg=0x1400010 cmp=com.google.android.providers.media.module/com.android.providers.media.MediaService }
+12-25 20:42:45.335  5697  5697 D BoundBrokerSvc: onUnbind: Intent { act=com.google.android.gms.pay.service.BIND dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsApiService }
+12-25 20:42:45.385   519   533 D OomAdjuster: Not killing cached processes
+12-25 20:42:45.434  5641  6699 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService started execution. cause:9 exec_start_elapsed_seconds: 227 [CONTEXT service_id=218 ]
+12-25 20:42:45.480  5641  6538 I NetworkScheduler.Stats: Task com.google.android.gms/com.google.android.gms.ipa.base.IpaGcmTaskService finished executing. cause:9 result: 1 elapsed_millis: 101 uptime_millis: 101 exec_start_elapsed_seconds: 227 [CONTEXT service_id=218 ]
+12-25 20:42:45.718   830   830 D StatusBarIconController: ignoring old pipeline callbacks, because the new mobile icons are enabled
+12-25 20:42:46.092  3246  3363 D EGL_emulation: app_time_stats: avg=97.81ms min=48.67ms max=162.71ms count=10
+12-25 20:42:46.662   519  2579 D CompatibilityChangeReporter: Compat change id reported: 170668199; UID 10192; state: ENABLED
+12-25 20:42:46.662   519  2579 I ActivityManager: Background started FGS: Allowed [callingPackage: org.khizanalibrary.app; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=org.khizanalibrary.app/.android.DownloadService }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:37; callerTargetSdkVersion:37; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 20:42:46.662   519  2579 D CompatibilityChangeReporter: Compat change id reported: 255659651; UID 10192; state: DISABLED
+12-25 20:42:46.662   519  2579 D CompatibilityChangeReporter: Compat change id reported: 255039210; UID 10192; state: DISABLED
+12-25 20:42:46.816   338  6823 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:46.820   338  6825 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:46.820   338  6825 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:46.821   338  6825 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:46.825   338  6826 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:46.825   338  6826 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:46.825   338  6826 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:46.833  1045  1045 D TelephonyManager: requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=229052 mSleepTimeMs=0 mIdleTimeMs=223788 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+12-25 20:42:47.058   338  6833 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:47.065   338  6835 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:47.065   338  6835 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:47.065   338  6835 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:47.066   338  6836 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:47.066   338  6836 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:47.066   338  6836 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:47.073   338  6841 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:47.077   338  6843 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:47.077   338  6843 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:47.077   338  6843 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:47.081   338  6844 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:47.085   338  6842 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:47.085   338  6845 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:47.085   338  6842 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:47.085   338  6842 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:47.085   338  6845 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:47.086   338  6846 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:47.086   338  6846 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:47.086   338  6846 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:47.086   338  6845 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:47.101   338  6847 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10192 0}
+12-25 20:42:47.105   338  6849 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:47.105   338  6849 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251c7bda350
+12-25 20:42:47.105   338  6849 I resolv  : doQuery: rcode=0, ancount=2, return value=74
+12-25 20:42:47.108   338  6848 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:47.108   338  6848 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x7251f7bedb30
+12-25 20:42:47.108   338  6848 I resolv  : doQuery: rcode=0, ancount=2, return value=98
+12-25 20:42:47.617  5641  5646 I .gms.persistent: Compiler allocated 4914KB to compile void bwhy.D(java.util.Set, java.util.List, dmtw, java.lang.String, boolean, dzew, bwhx, java.util.LinkedHashMap, dhlq, boolean, edam)
+12-25 20:42:47.623   338  6852 I resolv  : GetAddrInfoHandler::run: {101 786533 101 983141 10128 0}
+12-25 20:42:47.635   830   907 D EGL_emulation: app_time_stats: avg=20404.01ms min=20404.01ms max=20404.01ms count=1
+12-25 20:42:47.640   338  6853 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:47.640   338  6853 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x725027bdd010
+12-25 20:42:47.640   338  6853 I resolv  : doQuery: rcode=0, ancount=8, return value=260
+12-25 20:42:47.640   338  6854 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:47.640   338  6854 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x725047bea9d0
+12-25 20:42:47.640   338  6854 I resolv  : doQuery: rcode=0, ancount=8, return value=164
+12-25 20:42:47.701  5641  6167 D TrafficStats: tagSocket(203) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.735  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.736  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.736  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.737  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.737  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.738  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.740  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.745  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.746  5641  6167 D TrafficStats: tagSocket(196) with statsTag=0x1203, statsUid=10128
+12-25 20:42:47.790  5641  6459 W .gms.persistent: Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.PersistentIntentOperationChimeraService-Executor] processing com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener for action com.google.android.gms.phenotype.UPDATE (5973) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 22.946s
+12-25 20:42:47.823  5641  5689 E bwfc    : Phenotype API error. Event # edax@e69922d0, EventCode: 5 [CONTEXT service_id=51 ]
+12-25 20:42:47.823  5641  5689 E bwfc    : bwdx: 29501: Stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms(change count changed - expected 1  but was 0)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at bwfg.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):16)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at bwff.g(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-25 20:42:47.823  5641  5689 E bwfc    : 	at java.lang.Thread.run(Thread.java:1012)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: operation=CommitToConfigurationOperationCall, opStatusCode=29501 [CONTEXT service_id=51 ]
+12-25 20:42:47.825  5641  5689 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms(change count changed - expected 1  but was 0), resolution=null}]
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at bwfc.e(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at bwfc.f(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at avsy.eo(:com.google.android.gms@231818047@23.18.18 (190800-535401451):1)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at avtf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):14)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at aced.c(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at aced.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):8)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at acjn.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):0)
+12-25 20:42:47.825  5641  5689 W AsyncOperation: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 20:42:47.825  5697  5785 W MobStoreFlagStore: Failed to commit due to stale snapshot for com.google.android.gms.trustagent.activeunlock.primary#com.google.android.gms, triggering flag update. Experiments may be delayed til next app start.
+12-25 20:42:47.837  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.840  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.840  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.840  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.841  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.841  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.841  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.841  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.842  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.843  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.859  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.860  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.860  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.860  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.860  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.860  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.861  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.861  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.861  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.877  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.877  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.877  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.877  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.877  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.878  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.878  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.879  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.881  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.881  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.882  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.882  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.882  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.882  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.882  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.882  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.894  5641  6485 W CCTFlatFileLogStore: Excessive logging: 64 events, 110570 bytes from log source PHENOTYPE last 71s
+12-25 20:42:47.907  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.907  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.907  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.907  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.907  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.908  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.908  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.908  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.908  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.908  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.909  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.909  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.909  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.909  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.909  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.909  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.914   519   616 I RescueParty: Starting to observe: [android], updated namespace: wifi
+12-25 20:42:47.914   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:47.914   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:47.914   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:47.914   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:47.919   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:47.919   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:47.920   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:47.921   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:47.921   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:47.921   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:47.921   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:47.921   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:47.921   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:47.921   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:47.921   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:47.921   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:47.922   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.923  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.924  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.924  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.924  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.924  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.924  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.924  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.925  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.925  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.925  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.932  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.933  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.934  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.937  5641  6858 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.937  5641  6858 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.938  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.938  5641  6858 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.938  5641  6858 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.938  5641  6858 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.938  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.938  5641  6858 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.939  5641  6858 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.949  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.950  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.951  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.954  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.954  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.954  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.954  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.954  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.955  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.955  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.955  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.955  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.955  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.955  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.956  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.956  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.956  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.956  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.956  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.987  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.988  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.988  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.988  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.989  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.989  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.989  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.989  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.989  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.990   519   616 I RescueParty: Starting to observe: [android], updated namespace: appsearch
+12-25 20:42:47.990   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:47.991   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:47.991   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:47.991   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:47.991   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:47.991   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:47.991   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:47.992   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:47.993   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:47.993   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:47.993   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:47.993   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:47.993   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:47.993   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:47.993   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:47.993   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:47.993   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:47.993   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.995  5641  6856 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:47.996  5641  6856 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.002  5641  6858 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.003  5641  6858 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.004  5641  6858 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.010   519   616 I RescueParty: Starting to observe: [android, com.android.phone], updated namespace: telephony
+12-25 20:42:48.010   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.010   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.010   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.011   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.011   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.phone]
+12-25 20:42:48.011   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.011   519   519 I PackageWatchdog: Syncing health check requests for packages: {com.android.phone}
+12-25 20:42:48.011   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.011   519   519 I ExplicitHealthCheckController: Not binding to service, service already connecting
+12-25 20:42:48.011   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.011   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.011   519   519 I PackageWatchdog: Syncing health check requests for packages: {com.android.phone}
+12-25 20:42:48.012   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.012   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.012   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.013   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.013   519  2579 I PackageWatchdog: Updated health check state for package com.android.phone: INACTIVE -> PASSED
+12-25 20:42:48.013   519  2579 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.013   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.013   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.013   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.014   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.014   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.015  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.016   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.016  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.016   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.016   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.021   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.021   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.021   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.021   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.021   519   534 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.021   519   534 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.021   519   534 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.021   519   534 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.021   519   534 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.022   519   534 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.022  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.026  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.027  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.029   519   616 I RescueParty: Starting to observe: [com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui], updated namespace: interaction_jank_monitor
+12-25 20:42:48.029   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.029   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui]
+12-25 20:42:48.029   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.030   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.030   519   519 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui}
+12-25 20:42:48.030   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.030   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.034   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.034   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.034   519   519 I PackageWatchdog: Syncing health check requests for packages: {com.google.android.apps.nexuslauncher, com.android.settings, com.android.systemui}
+12-25 20:42:48.034   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.034   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.034   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.034   519  2579 I PackageWatchdog: Updated health check state for package com.google.android.apps.nexuslauncher: INACTIVE -> PASSED
+12-25 20:42:48.034   519  2579 I PackageWatchdog: Updated health check state for package com.android.settings: INACTIVE -> PASSED
+12-25 20:42:48.034   519  2579 I PackageWatchdog: Updated health check state for package com.android.systemui: INACTIVE -> PASSED
+12-25 20:42:48.034   519  2579 I PackageWatchdog: Syncing state, reason: updated health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.034   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.034   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.034   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.035   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.035   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.035   519  2579 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.035   519  2579 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.035   519  2579 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.038  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.038  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.038  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.038  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.038  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.039  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.039  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.039  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.039   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.039   519  2622 I ExplicitHealthCheckController: Service not ready to get health check requested packages. Binding...
+12-25 20:42:48.046   519  2622 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.046   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.046   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.046   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.046   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.046   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.046   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.046   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.047   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.047   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.047   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.047  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.052  5641  5647 I .gms.persistent: Background young concurrent copying GC freed 149063(6521KB) AllocSpace objects, 8(176KB) LOS objects, 17% free, 19MB/24MB, paused 81us,37us total 115.401ms
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.059  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.060  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.060  5641  6857 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.060  5641  6857 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.060  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.061  5641  6857 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.061  5641  6857 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.061  5641  6857 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.061  5641  6857 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.061  5641  6857 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.068  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.069  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.069  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.069  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.069  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.070  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.070  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.070  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.070  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.070  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.095  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.095  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.095  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.096  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.097  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.097  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.097  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.097  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.097  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.097  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.101   519   616 I RescueParty: Starting to observe: [android], updated namespace: app_standby
+12-25 20:42:48.101   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.101   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:48.101   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.101   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:48.101   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.104   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10087; state: ENABLED
+12-25 20:42:48.106  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.106  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.106   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10087; state: ENABLED
+12-25 20:42:48.106   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10127; state: ENABLED
+12-25 20:42:48.106  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.106  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.107  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.107   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10127; state: ENABLED
+12-25 20:42:48.107  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.107  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.107   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10085; state: ENABLED
+12-25 20:42:48.107   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10085; state: ENABLED
+12-25 20:42:48.108   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10129; state: ENABLED
+12-25 20:42:48.108  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.108   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10129; state: DISABLED
+12-25 20:42:48.109   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10138; state: ENABLED
+12-25 20:42:48.109   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10138; state: ENABLED
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.109  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.110  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.110   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10105; state: ENABLED
+12-25 20:42:48.110   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10105; state: ENABLED
+12-25 20:42:48.110   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10122; state: ENABLED
+12-25 20:42:48.113   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10122; state: ENABLED
+12-25 20:42:48.114   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10134; state: ENABLED
+12-25 20:42:48.114   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10134; state: ENABLED
+12-25 20:42:48.114   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10149; state: ENABLED
+12-25 20:42:48.114   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10149; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10093; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10093; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10128; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10086; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10086; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10099; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10099; state: ENABLED
+12-25 20:42:48.115   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10098; state: ENABLED
+12-25 20:42:48.116   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10098; state: ENABLED
+12-25 20:42:48.116   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10183; state: ENABLED
+12-25 20:42:48.116   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10183; state: ENABLED
+12-25 20:42:48.116   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10160; state: ENABLED
+12-25 20:42:48.116   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10160; state: ENABLED
+12-25 20:42:48.117   519   603 D CompatibilityChangeReporter: Compat change id reported: 218533173; UID 10112; state: ENABLED
+12-25 20:42:48.117   519   603 D CompatibilityChangeReporter: Compat change id reported: 262645982; UID 10112; state: DISABLED
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.118  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.119  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.125   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.125   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.126   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.129   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.129   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.129   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.129   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.129   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.129   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.129   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.129   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.129   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.130   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.133  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.133  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.133  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.133  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.133  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.134  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.134  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.134  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.134  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.137  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.137  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.137  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.137  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.137  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.138  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.138  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.143   519   616 I RescueParty: Starting to observe: [com.google.android.apps.nexuslauncher], updated namespace: launcher
+12-25 20:42:48.144   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.144   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.144   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.144   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.145   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.145   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.145   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.145   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.145   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.145   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.145   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.145   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.145   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.145   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.146   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [com.google.android.apps.nexuslauncher]
+12-25 20:42:48.146   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.146   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.146   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.146   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.146   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.146   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.147   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.147   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.147   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.147   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.147   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.147  1089  1089 I ActivityThread: Schedule relaunch activity: com.google.android.apps.nexuslauncher.NexusLauncherActivity
+12-25 20:42:48.147   519  2622 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.147   519  2622 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.149   519  2622 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.149   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.151  1089  1089 D b/254119092: clearActivity
+12-25 20:42:48.151  1089  1089 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-25 20:42:48.154   519  2622 D SearchUiPerUserService: Removing callback for session Id=com.google.android.apps.nexuslauncher:12d5a2a5-94e8-43fe-9579-f826913799fc,0 and callback=android.os.BinderProxy@3faca90
+12-25 20:42:48.154   519   534 D SearchUiPerUserService: Removing all callbacks for session Id=com.google.android.apps.nexuslauncher:12d5a2a5-94e8-43fe-9579-f826913799fc,0 and 0 callbacks.
+12-25 20:42:48.155  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.156  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.156  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.156  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.156  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.156  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.156  1089  1089 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@c1043f9
+12-25 20:42:48.161   519  2622 D CoreBackPreview: Window{99ecdcd u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback null
+12-25 20:42:48.161  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.161  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.162  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.164   519  2579 W InputManager-JNI: Input channel object '99ecdcd com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-25 20:42:48.171  1089  1089 W WindowOnBackDispatcher: OnBackInvokedCallback is not enabled for the application.
+12-25 20:42:48.171  1089  1089 W WindowOnBackDispatcher: Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.176  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.241  1089  1138 I AiAiSuggestUi: Connecting to system intelligence module.
+12-25 20:42:48.242  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.242  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.242  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.243  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.243  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.243  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.243  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.243  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.270  1089  1115 I AiAiSuggestUi: Successfully connected to system intelligence: 
+12-25 20:42:48.275  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.285  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.285  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.285  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.285  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.285  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.286  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.286  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.287  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.289  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.289  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.290  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.290  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.290  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.290  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.292  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.293  1089  1089 D AutofillManager: Fill dialog is enabled:false, hints=[]
+12-25 20:42:48.300  1089  1089 D DeviceSearchAlg: search timeout = %d200
+12-25 20:42:48.302  1089  1089 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 20:42:48.312  1089  1089 W BcSmartspaceView: Current card is not present in the Adapter; cannot log.
+12-25 20:42:48.314   338   368 I netd    : tetherGetStats() -> {[]} <0.43ms>
+12-25 20:42:48.314  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.314  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.315  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.315  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.316  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.316  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.316  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.316  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.316  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.316  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.317  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.317  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.317  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.317  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.317  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.317  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.318  1089  1089 I OverviewComponentObserver: updateOverviewTargets: mIsHomeDisabled=false, isDefaultHomeNull=false, mIsDefaultHome=true
+12-25 20:42:48.332   338   368 I netd    : bandwidthSetGlobalAlert(2097152) <0.09ms>
+12-25 20:42:48.337  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.338  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.339  5641  5973 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.339  5641  5973 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.339  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.339  5641  5973 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.340  5641  5973 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.340  5641  5973 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.340  5641  5973 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.343  5641  5973 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.362   519   616 I RescueParty: Starting to observe: [android], updated namespace: adservices
+12-25 20:42:48.362   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.363   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:48.363   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.363   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:48.363   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.370   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.370   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.372   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.378  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.378  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.378  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.378  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.378  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.379  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.379  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.379  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.379   519   519 D CompatibilityChangeReporter: Compat change id reported: 161145287; UID 1000; state: ENABLED
+12-25 20:42:48.381  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.381  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.381  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.381  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.381  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.381  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.389  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.389  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.393   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.393   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.393   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.393   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.393   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.393   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.393   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.393   519  2579 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.393   519  2579 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.394   519  2579 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.395   519   616 I RescueParty: Starting to observe: [android], updated namespace: package_manager_service
+12-25 20:42:48.395   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.404   519  2622 D SearchUiPerUserService: Creating SearchSessionInfo for session Id=com.google.android.apps.nexuslauncher:92fb899d-8cc6-44d2-9de1-67b6695cbd38,0
+12-25 20:42:48.404   519  2579 D SearchUiPerUserService: Storing callback for session Id=com.google.android.apps.nexuslauncher:92fb899d-8cc6-44d2-9de1-67b6695cbd38,0 and callback=android.os.BinderProxy@fbf1cd5
+12-25 20:42:48.404   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.404   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.404  1606  1606 I AiAiEcho: SearchContextManagerImpl::setSearchContext resultTypes=[141151] extras=[Bundle[mParcelledData.dataSize=684]] sessionId=[com.google.android.apps.nexuslauncher:92fb899d-8cc6-44d2-9de1-67b6695cbd38,0]
+12-25 20:42:48.405   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.405   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.405   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.405   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.405   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.406  1089  1138 D SearchTargetUtil:  query= size=1
+12-25 20:42:48.406  1089  1138 D SearchTargetUtil: layoutType=icon_row resultType=4096 packageName= extras=Bundle{icon_container_enabled=true,zero_state_all_apps_web_suggest_count=3,rank=1.0,key_ipc_start=230628,hide_subtitle=true,zero_state_qsb_web_suggest_count=10,}ParentID: null targetID: SESSION_INFO:0::zero_state_flags
+12-25 20:42:48.406   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.406   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.406   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.406   519  2579 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.406   519  2579 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.406   519  2579 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.407   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:48.407   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.408  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.408  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.408  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.408  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.408  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.409  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.409  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.409  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.414  5641  6861 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.414   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.414   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.415   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.421   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.421   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.421   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.421   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.421   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.421   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.421   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.421   519  2579 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.421   519  2579 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.422   519  2579 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.422   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.426  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.427  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.428  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.439  5641  6866 W CCTFlatFileLogStore: Excessive logging: 128 events, 138524 bytes from log source PHENOTYPE last 71s
+12-25 20:42:48.445   519   616 I RescueParty: Starting to observe: [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui], updated namespace: privacy
+12-25 20:42:48.453  1089  1089 I ContentCaptureHelper: Setting logging level to DEBUG
+12-25 20:42:48.453  1089  1089 D ContentCaptureManager: setFlushViewTreeAppearingEventDisabled(): setting to false
+12-25 20:42:48.453  1089  1089 D ContentCaptureManager: updateWindowAttributes(): window flags=-2137980672
+12-25 20:42:48.455   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.455   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.455   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.456   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.permissioncontroller, com.android.settings, com.android.systemui]
+12-25 20:42:48.456   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.456   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:48.456   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.457   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.465  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.465  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.465  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.465  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.466  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.467  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.467  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.473  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.473  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.473  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.527  1606  1908 I AiAiStatsd: Successfully logged feature usage for VISUAL_CORTEX.
+12-25 20:42:48.528   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.528   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.528   519   519 I ExplicitHealthCheckController: Not binding to service, service already connecting
+12-25 20:42:48.528   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.528   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.528   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.528   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.528   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.528   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.528   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.528   519  2579 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.529   519  2579 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.529   519  2579 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.539  1089  1138 I ImeTracker: com.google.android.apps.nexuslauncher:24c5f844: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-25 20:42:48.539  1089  1138 I ImeTracker: com.google.android.apps.nexuslauncher:24c5f844: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-25 20:42:48.539   519  2579 D CoreBackPreview: Window{5ed8fa7 u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d0acc9f, mPriority=0, mIsAnimationCallback=false}
+12-25 20:42:48.546  1089  1089 D TISBindHelper: TIS service connected
+12-25 20:42:48.546  1089  1089 D b/254119092: Set mActivity=com.google.android.apps.nexuslauncher.NexusLauncherActivity@7c5be74
+12-25 20:42:48.546  1089  1089 D b/254119092: mActivity and mContext agree taskbarIsPresent=false
+12-25 20:42:48.546  1089  1089 D MainContentCaptureSession: handleScheduleFlush(act:com.google.android.apps.nexuslauncher/.NexusLauncherActivity [state=1 (WAITING_FOR_SERVER), disabled=false], reason=FORCE_FLUSH): not a timeout reason because mDirectServiceInterface is not ready yet
+12-25 20:42:48.547   519  2579 I ActivityTaskManager: Activity reported stop, but no longer stopping: ActivityRecord{257f6c1 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-25 20:42:48.558  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.568  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.569  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.569  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.569  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.569  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.569  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.569  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.570  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.570  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.570  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.570  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.570  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.570  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.571  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.571  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.593  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.593  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.593  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.593  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.593  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.593  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.594  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.603   830   830 D NavigationModeController: getCurrentUserContext: contextUser=0 currentUser=0
+12-25 20:42:48.606   519   616 I RescueParty: Starting to observe: [android, com.google.android.as, com.android.systemui], updated namespace: systemui
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.609  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.610  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.613   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.613   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.google.android.as, com.android.systemui]
+12-25 20:42:48.613   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.613   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:48.613   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.616   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.616   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.617  1724  1724 I ImeTracker: com.google.android.googlequicksearchbox:search:6697b5cd: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-25 20:42:48.617  1724  1724 I ImeTracker: com.google.android.googlequicksearchbox:search:6697b5cd: onFailed at PHASE_CLIENT_VIEW_SERVED
+12-25 20:42:48.622   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.623   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.623   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.623   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.623   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.623   519  2087 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.623   519  2087 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.623   519  2087 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.623   519  2087 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.623   519  2087 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.624   519  2087 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.624   519   616 I RescueParty: Starting to observe: [android], updated namespace: media
+12-25 20:42:48.625   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.625  1606  2960 I AiAiEcho: Settings changed for uri: content://settings/secure/show_qr_code_scanner_setting
+12-25 20:42:48.625   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:48.625   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.625   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:48.625   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.626  1606  1705 I AiAiEcho: Predicting[0]: 
+12-25 20:42:48.626  1606  1705 I AiAiEcho: EchoTargets: 
+12-25 20:42:48.626  1606  1705 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 20:42:48.626  1606  1705 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-25 20:42:48.628  1724  1724 W PhoneWindow: Previously focused view reported id 2131435089 during save, but can't be found during restore.
+12-25 20:42:48.628   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.629   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.629  1724  1724 W WindowOnBackDispatcher: sendCancelIfRunning: isInProgress=falsecallback=android.view.ViewRootImpl$$ExternalSyntheticLambda17@f02015b
+12-25 20:42:48.629   519   533 W InputManager-JNI: Input channel object 'c5f086f com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity (client)' was disposed without first being removed with the input manager!
+12-25 20:42:48.633   519  2622 W WindowManager: Failed looking up window session=Session{1ff774a 1724:u0a10132} callers=com.android.server.wm.WindowManagerService.windowForClientLocked:6034 com.android.server.wm.Session.setOnBackInvokedCallbackInfo:944 android.view.IWindowSession$Stub.onTransact:1145 
+12-25 20:42:48.633   519  2622 I WindowManager: setOnBackInvokedCallback(): No window state for package:com.google.android.googlequicksearchbox
+12-25 20:42:48.633  1606  1705 I AiAiEcho: Predicting[0]: 
+12-25 20:42:48.634   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.634   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.634   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.634   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.634   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.634   519  2087 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.634   519  2087 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.634   519  2087 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.634   519  2087 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.634   519  2087 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.635   519  2087 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:48.640  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.640  1606  1705 I AiAiEcho: EchoTargets: 
+12-25 20:42:48.640  1606  1705 I AiAiEcho: Filtered by AiAi flag check: 
+12-25 20:42:48.640  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.641  1606  1705 I AiAiEcho: Ranked targets strategy: SORT, count: 0, ranking metadata: 
+12-25 20:42:48.641  1606  1705 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-25 20:42:48.641  1606  1705 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-25 20:42:48.650   830   830 W PageIndicator: Total number of pages invalid: 0. Assuming 1 page.
+12-25 20:42:48.673   519   533 D CoreBackPreview: Window{5285a6d u0 com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@12f6a25, mPriority=0, mIsAnimationCallback=false}
+12-25 20:42:48.675  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.676  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.676  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.676  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.676  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.676  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.688   830   906 I InterpreterImpl: Loaded native library: tensorflowlite_jni
+12-25 20:42:48.693  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.694   830   906 I InterpreterImpl: Didn't load native library: tensorflowlite_jni_gms_client
+12-25 20:42:48.694  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.694  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.694  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.695  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.695  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.695  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.695  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.707  5641  6459 I bwir    : updateFromConfigurations using legacy put method [CONTEXT service_id=204 ]
+12-25 20:42:48.723   519   539 I GnssBlocklistHelper: Update GNSS satellite blocklist: 
+12-25 20:42:48.727   519   548 W BatteryStatsImpl: Unexpected per uid modem model name ()
+12-25 20:42:48.755   830   906 I tflite  : Initialized TensorFlow Lite runtime.
+12-25 20:42:48.831  5641  5647 I .gms.persistent: Background concurrent copying GC freed 281185(9817KB) AllocSpace objects, 7(1772KB) LOS objects, 49% free, 17MB/34MB, paused 3.995ms,15us total 127.578ms
+12-25 20:42:48.859  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.861  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.861  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.861  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.861  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.861  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.861  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.862  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.863  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:48.863  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:48.863  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.864  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:48.864  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:48.864  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:48.864  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:48.864  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:48.868   519   616 I RescueParty: Starting to observe: [android], updated namespace: alarm_manager
+12-25 20:42:48.868   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:48.868   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:48.868   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:48.868   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:48.868   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:48.874   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.874   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:48.875   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:48.886   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:48.886   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:48.886   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:48.886   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:48.886   519  2418 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.886   519  2418 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:48.886   519  2418 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:48.887   519  2418 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:48.887   519  2418 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:48.887   519  2418 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:49.020  5641  5646 I .gms.persistent: Compiler allocated 5018KB to compile void bwhy.C(java.util.Set, long, dmuh, dmui, java.util.List, java.util.LinkedHashMap, dzew, bwhx, boolean)
+12-25 20:42:49.094  3246  3363 D EGL_emulation: app_time_stats: avg=589.37ms min=48.38ms max=2515.02ms count=5
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.234  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.236  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.236  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.236  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.236  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.236  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.237  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.237  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.237  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.249  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.249  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.250  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.250  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.250  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.255  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.256  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.256  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.256  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.257  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.257  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.257  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.257  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.257  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.257  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.259  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.321  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.324  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.324  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.324  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.324  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.324  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.324  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.325  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.325  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.329  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.330  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.330  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.330  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.330  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.330  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.330  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.339   519   549 D ActivityManager: sync unfroze 1803 com.google.android.partnersetup for 3
+12-25 20:42:49.348  1803  1803 I PhenotypeBackgroundRecv: Skipping com.google.android.partnersetup which doesn't use ProcessStable flags.
+12-25 20:42:49.348  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.349  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.349  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.349  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.349  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.349  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.349  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.350  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.350  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.350  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.351  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.351  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.351  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.351  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.351  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.351  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.364   519   549 D ActivityManager: sync unfroze 1559 com.google.android.apps.wellbeing for 3
+12-25 20:42:49.365   519   616 I RescueParty: Starting to observe: [android, com.android.settings], updated namespace: app_hibernation
+12-25 20:42:49.366   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:49.366   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android, com.android.settings]
+12-25 20:42:49.366   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:49.367   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:49.367   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:49.375   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:49.375   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:49.377   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:49.377   519   519 D AppHibernationService: App hibernation changed to enabled=true
+12-25 20:42:49.377   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:49.377   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:49.377   519   519 I ExplicitHealthCheckController: Not binding to service, service already connecting
+12-25 20:42:49.385   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:49.386   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:49.386   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:49.386   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:49.386   519  2579 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:49.386   519  2579 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:49.387   519  2579 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:49.387   519  2579 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:49.387   519  2579 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:49.392   519  2579 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:49.394  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.395  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.398  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.399  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.399  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.399  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.399  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.399  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.400  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.400  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.401  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.401  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.401  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.401  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.405  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.405  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.415   519   549 D ActivityManager: sync unfroze 2629 com.google.android.tts for 3
+12-25 20:42:49.430  2629  3154 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.libraries.consentverifier#com.google.android.tts
+12-25 20:42:49.435   519   549 D ActivityManager: sync unfroze 1692 com.google.android.apps.youtube.music for 3
+12-25 20:42:49.476   338  6920 I resolv  : GetAddrInfoHandler::run: {101 101 101 983141 10156 0}
+12-25 20:42:49.486   338  6921 I resolv  : res_nmkquery: (QUERY, IN, AAAA)
+12-25 20:42:49.486   338  6922 I resolv  : res_nmkquery: (QUERY, IN, A)
+12-25 20:42:49.486   338  6922 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x725047bea5b0
+12-25 20:42:49.486   338  6922 I resolv  : doQuery: rcode=0, ancount=8, return value=169
+12-25 20:42:49.487   338  6921 I resolv  : resolv_cache_lookup: FOUND IN CACHE entry=0x725027bde190
+12-25 20:42:49.487   338  6921 I resolv  : doQuery: rcode=0, ancount=8, return value=265
+12-25 20:42:49.531  2629  3154 I PhenotypeBackgroundRecv: Successfully updated snapshot for com.google.android.gms.clearcut_client#com.google.android.tts
+12-25 20:42:49.533  2629  2629 I PhenotypeBackgroundRecv: Skipping com.google.android.gms.icing.mdd#com.google.android.tts which doesn't use ProcessStable flags.
+12-25 20:42:49.552  5641  5647 I .gms.persistent: Background young concurrent copying GC freed 408120(12MB) AllocSpace objects, 5(152KB) LOS objects, 31% free, 23MB/34MB, paused 77us,19us total 205.742ms
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: Could not register for notifications with InnerTube: 
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: abqx: zvm: Precondition check failed.
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at abqn.apply(Unknown Source:4)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at yyi.r(PG:5)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at yyi.b(PG:2)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at abqp.d(PG:4)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at agsb.c(PG:63)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at agsb.j(PG:38)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at agsb.d(PG:3)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at agrz.run(Unknown Source:2)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at smg.run(PG:2)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at snu.run(PG:5)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: Caused by: zvm: Precondition check failed.
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at abpb.e(PG:5)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at zhp.f(PG:1)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at zhp.e(PG:1)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at zgl.run(PG:19)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at aosb.run(PG:3)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at yxr.run(PG:11)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at java.lang.Thread.run(Thread.java:1012)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: Caused by: efc
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	at zgl.run(PG:13)
+12-25 20:42:49.573  1692  2585 W YouTubeMusic: 	... 5 more
+12-25 20:42:49.586  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.588  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.589  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.590  1559  1559 I PhenotypeBackgroundRecv: Skipping com.google.android.apps.wellbeing.device#com.google.android.apps.wellbeing which doesn't use ProcessStable flags.
+12-25 20:42:49.591  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.591  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.591  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.592  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.592  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.600  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.606  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.606  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.607  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.607  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.608  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.608  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.608  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
+12-25 20:42:49.620   519   616 I RescueParty: Starting to observe: [android], updated namespace: tare
+12-25 20:42:49.623   519   548 I PackageWatchdog: Syncing state, reason: observing new packages
+12-25 20:42:49.623   519   548 D PackageWatchdog: rescue-party-observer added the following packages to monitor [android]
+12-25 20:42:49.623   519   548 I PackageWatchdog: Syncing state, reason: updated observers
+12-25 20:42:49.623   519   548 I PackageWatchdog: Not pruning observers, elapsed time: 0ms
+12-25 20:42:49.623   519   548 I PackageWatchdog: Saving observer state to file
+12-25 20:42:49.623   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:49.623   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:49.626   519   519 I ExplicitHealthCheckController: Explicit health check service is bound
+12-25 20:42:49.647   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:49.647   519   519 I ExplicitHealthCheckController: Service not ready to get health check supported packages. Binding...
+12-25 20:42:49.648   519   519 I ExplicitHealthCheckController: Not binding to service, service already connecting
+12-25 20:42:49.648   519   519 I ExplicitHealthCheckController: Explicit health check service is connected ComponentInfo{com.google.android.ext.services/android.ext.services.watchdog.ExplicitHealthCheckServiceImpl}
+12-25 20:42:49.648   519   519 I ExplicitHealthCheckController: Service initialized, syncing requests
+12-25 20:42:49.648   519   519 I PackageWatchdog: Syncing health check requests for packages: {}
+12-25 20:42:49.648   519   519 D ExplicitHealthCheckController: Getting health check supported packages
+12-25 20:42:49.650   519  2622 I ExplicitHealthCheckController: Explicit health check supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:49.650   519  2622 D PackageWatchdog: Received supported packages [PackageConfig{com.google.android.networkstack, 86400000}]
+12-25 20:42:49.651   519  2622 D ExplicitHealthCheckController: Getting health check requested packages
+12-25 20:42:49.658   519  1653 I ExplicitHealthCheckController: Explicit health check requested packages []
+12-25 20:42:49.662   519  1653 I ExplicitHealthCheckController: No more health check requests, unbinding...
+12-25 20:42:49.667   519  1653 I ExplicitHealthCheckController: Explicit health check service is unbound
+12-25 20:42:49.675  5641  6459 I NamespaceManager: Package com.android.refreshratecontrol name not found! Using module version.
+12-25 20:42:49.677  5641  6459 I NamespaceManager: Package com.google.oslo name not found! Using module version.
+12-25 20:42:49.680  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.681  5641  6459 I NamespaceManager: Package com.android.media.swcodec name not found! Using module version.
+12-25 20:42:49.685  5641  6459 I NamespaceManager: Package com.android.appsearch name not found! Using module version.
+12-25 20:42:49.686  5641  6459 I NamespaceManager: Package com.android.neuralnetworks name not found! Using module version.
+12-25 20:42:49.686  5641  6459 I NamespaceManager: Package com.android.media name not found! Using module version.
+12-25 20:42:49.687  5641  6459 I NamespaceManager: Package 1 name not found! Using module version.
