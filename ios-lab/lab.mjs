@@ -4,7 +4,7 @@
 //   ios-lab/out/<lab>/<lane>-<number>/     log.txt, exit.txt and whatever the script left in $OUT
 //   ios-lab/run/<lab>-stop                 ends it
 // (a script writes outside the repository's copy, which git takes away and puts back under it; what it wrote is copied in)
-import { execFileSync, spawn } from 'node:child_process';
+import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -14,13 +14,23 @@ const END = Date.now() + 5.4 * 3600e3;
 fs.mkdirSync(DESK, { recursive: true });
 if (!fs.existsSync(REL)) fs.cpSync(path.join(ROOT, 'rel'), REL, { recursive: true });
 const RUN = path.join(REL, 'ios-lab/run'), OUT = path.join(REL, 'ios-lab/out', LAB);
-const git = (...a) => execFileSync('git', a, { cwd: REL, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], timeout: 90e3 });
 const nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
-git('config', 'user.name', 'khizana lab');
-git('config', 'user.email', 'build@khizana.invalid');
-try { git('rebase', '--abort'); } catch { /* none was on */ }
-git('fetch', '-q', 'origin', BRANCH);
-git('checkout', '-q', '-f', '-B', 'lab', 'FETCH_HEAD');
+/** Git, with whatever it started itself, for two minutes at most (its helper held a lost connection for ever, and the lab with it). */
+const git = (...a) => new Promise((ok, no) => {
+  const c = spawn('git', ['-c', 'http.lowSpeedLimit=1', '-c', 'http.lowSpeedTime=40', ...a], { cwd: REL, stdio: ['ignore', 'pipe', 'pipe'], detached: true });
+  let out = '', err = '', ended = false;
+  const end = (e) => { if (ended) return; ended = true; clearTimeout(t); if (e) no(Object.assign(e, { stderr: err })); else ok(out); };
+  const t = setTimeout(() => { try { process.kill(-c.pid, 'SIGKILL'); } catch { /* gone */ } end(new Error(`git ${a[0]}: too long`)); }, 120e3);
+  c.stdout.on('data', (d) => { out += d; });
+  c.stderr.on('data', (d) => { err += d; });
+  c.on('error', end);
+  c.on('exit', (code) => { setTimeout(() => end(code ? new Error(`git ${a[0]}: ${code}`) : null), 30); });
+});
+await git('config', 'user.name', 'khizana lab');
+await git('config', 'user.email', 'build@khizana.invalid');
+await git('rebase', '--abort').catch(() => { /* none was on */ });
+await git('fetch', '-q', 'origin', BRANCH);
+await git('checkout', '-q', '-f', '-B', 'lab', 'FETCH_HEAD');
 
 const lanes = new Map(), began = new Set();
 let dirty = false, pushed = 0;
@@ -39,20 +49,24 @@ function bring() {
   }
 }
 /** What was pushed since, and what was written here, joined. */
-function sync(all) {
+async function sync(all) {
+  fs.rmSync(path.join(REL, '.git/index.lock'), { force: true });     // (one git at a time here: a lock found is one that was ended)
   try {
     if (all) {
+      dirty = false;     // (a script that ends meanwhile asks for the next one)
       bring();
-      git('add', '-A', 'ios-lab/out');
-      if (git('status', '--porcelain', 'ios-lab/out').trim()) git('commit', '-q', '-m', `lab ${LAB}: ${[...lanes.values()].map((x) => x.id).join(' ') || 'done'}`);
+      await git('add', '-A', 'ios-lab/out');
+      if ((await git('status', '--porcelain', 'ios-lab/out')).trim()) await git('commit', '-q', '-m', `lab ${LAB}: ${[...lanes.values()].map((x) => x.id).join(' ') || 'done'}`);
     }
-    git('fetch', '-q', 'origin', BRANCH);
-    if (git('rev-parse', 'HEAD') !== git('rev-parse', 'FETCH_HEAD')) git('rebase', '-q', 'FETCH_HEAD');
-    if (all) { if (git('rev-parse', 'HEAD') !== git('rev-parse', 'FETCH_HEAD')) git('push', '-q', 'origin', `HEAD:${BRANCH}`); dirty = false; pushed = Date.now(); }
+    await git('fetch', '-q', 'origin', BRANCH);
+    const same = async () => (await git('rev-parse', 'HEAD')) === (await git('rev-parse', 'FETCH_HEAD'));
+    if (!await same()) await git('rebase', '-q', 'FETCH_HEAD');
+    if (all) { if (!await same()) await git('push', '-q', 'origin', `HEAD:${BRANCH}`); pushed = Date.now(); }
     return true;
   } catch (e) {
     console.log(`sync: ${String(e.stderr || e.message).split('\n').slice(0, 3).join(' ').slice(0, 300)}`);
-    try { git('rebase', '--abort'); } catch { /* none was on */ }
+    await git('rebase', '--abort').catch(() => { /* none was on */ });
+    if (all) dirty = true;
     return false;
   }
 }
@@ -82,7 +96,7 @@ function start(file, id, lane) {
 }
 
 while (Date.now() < END) {
-  sync(dirty || (lanes.size > 0 && Date.now() - pushed > 20e3));
+  await sync(dirty || (lanes.size > 0 && Date.now() - pushed > 20e3));
   const files = fs.existsSync(RUN) ? fs.readdirSync(RUN).sort() : [];
   if (files.includes(`${LAB}-stop`) || files.includes('all-stop')) break;
   for (const f of files) {
@@ -97,5 +111,5 @@ while (Date.now() < END) {
 }
 for (const l of lanes.values()) { try { process.kill(-l.child.pid, 'SIGTERM'); } catch { /* gone */ } }
 await nap(2000);
-for (let i = 0; i < 5 && !sync(true); i++) await nap(3000);
+for (let i = 0; i < 5 && !await sync(true); i++) await nap(3000);
 process.exit(0);
