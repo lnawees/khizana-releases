@@ -1,2 +1,11 @@
 installed /tmp/given/Khizana.app
 == up
+ok   upright: ["",[820,1123]] (6445 ms)
+all well
+memory: Khizana [14124]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [14141]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+== zoomcap
+ok   home (7121 ms)
+ok   css zoom: {"cap":false,"supports":true,"ua":" X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","a":[0,66.7,200,300],"b":[10,106.7,50,30],"c":[20,156.7,50,30],"words":[16,70.7,16.7,14],"lines":[[16,70.7,16.7,14]],"off":[200,10,40,50,200],"box":[450,300,300],"css":"200px 20px","at":{"b as standard (52, 180)":"kzb","b as old (35, 122)":"kzs"},"caret":["#text",5],"scrolled":[0,26.7,200,300],"near":[10,66.7,50,30]} (345 ms)
+all well
+memory: Khizana [14485]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [14495]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== zoom
