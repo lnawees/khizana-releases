@@ -140,3 +140,4 @@ memory: Khizana [8232]: 64-bit    Footprint: 72 MB (16384 bytes per page)     ph
 ok   a book: 467 (10245 ms)
 ok   into it: {"r":381.9999694824219,"x":371.0644226074219,"y":331.6875,"w":21.87109375,"h":34,"t":"فلا"} (3812 ms)
 ok   its first word of a line held: ["فلا",{"s":"فقد","first":[382,325,359],"last":[355,325,359],"bar":1,"page":"reader"}] (4896 ms)
+ok   its beginning moved up: ["فقد",{"s":"فقد","first":[382,325,359],"last":[355,325,359],"bar":1,"page":"reader"}] (26852 ms)
