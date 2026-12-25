@@ -1709,3 +1709,96 @@ PhaseScriptExecution Build\ Rust\ Code /Users/runner/Library/Developer/Xcode/Der
 [1m[92m   Compiling[0m postscript v0.14.1
 [1m[92m   Compiling[0m typed-path v0.13.0
 [1m[92m   Compiling[0m census v0.4.2
+[1m[92m   Compiling[0m cff-parser v0.2.0
+[1m[92m   Compiling[0m datasketches v0.5.0
+[1m[92m   Compiling[0m zip v9.8.2
+[1m[92m   Compiling[0m tantivy v0.27.0
+[1m[92m   Compiling[0m pdf-extract v0.12.1
+[1m[92m   Compiling[0m rusqlite v0.43.0
+[1m[92m   Compiling[0m lopdf v0.47.0
+[1m[92m   Compiling[0m scraper v0.29.0
+[1m[92m   Compiling[0m ureq v3.5.2
+[1m[92m   Compiling[0m aes-gcm v0.10.3
+[1m[92m   Compiling[0m p256 v0.13.2
+[1m[92m   Compiling[0m zstd v0.13.6
+[1m[92m   Compiling[0m khizana v1.1.0 (/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri)
+[1m[92m   Compiling[0m chardetng v1.0.0
+[1m[92m   Compiling[0m cfb v0.17.0
+[1m[92m   Compiling[0m sha1_smol v1.0.1
+[1m[92m   Compiling[0m khizana-core v0.1.0 (/Users/runner/work/khizana-releases/khizana-releases/kz/core)
+[1m[33mwarning[0m[1m: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency[0m
+   [1m[94m--> [0mcore/src/net/http.rs:377:33
+    [1m[94m|[0m
+[1m[94m377[0m [1m[94m|[0m         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    [1m[94m|[0m                                 [1m[33m^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: `#[warn(deprecated)]` on by default
+[1m[96mhelp[0m: replace the use of the deprecated method
+    [1m[94m|[0m
+[1m[94m377[0m [91m- [0m        let _ = self.penalty_ms.[91mfetch_update[0m(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+[1m[94m377[0m [92m+ [0m        let _ = self.penalty_ms.[92mtry_update[0m(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency[0m
+   [1m[94m--> [0mcore/src/net/http.rs:380:33
+    [1m[94m|[0m
+[1m[94m380[0m [1m[94m|[0m [1m[94m...[0m   let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000[1m[94m...[0m
+    [1m[94m|[0m                               [1m[33m^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+[1m[96mhelp[0m: replace the use of the deprecated method
+    [1m[94m|[0m
+[1m[94m380[0m [91m- [0m        let _ = self.penalty_ms.[91mfetch_update[0m(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+[1m[94m380[0m [92m+ [0m        let _ = self.penalty_ms.[92mtry_update[0m(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+    [1m[94m|[0m
+
+[1m[33mwarning[0m[1m: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency[0m
+  [1m[94m--> [0mcore/src/par.rs:65:22
+   [1m[94m|[0m
+[1m[94m65[0m [1m[94m|[0m         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   [1m[94m|[0m                      [1m[33m^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+[1m[96mhelp[0m: replace the use of the deprecated method
+   [1m[94m|[0m
+[1m[94m65[0m [91m- [0m        let _ = BUSY.[91mfetch_update[0m(Ordering::AcqRel, Ordering::Acquire, |b| {
+[1m[94m65[0m [92m+ [0m        let _ = BUSY.[92mtry_update[0m(Ordering::AcqRel, Ordering::Acquire, |b| {
+   [1m[94m|[0m
+
+[1m[33mwarning[0m: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 22m 14s
+npm notice
+npm notice New major version of npm available! 10.9.8 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+
+GenerateAssetSymbols /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_dependencies --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.4 --platform iphonesimulator --bundle-identifier org.khizanalibrary.app --generate-objc-asset-symbols /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/DerivedSources/GeneratedAssetSymbols.h
+
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned
+
+MkDir /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/unthinned (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /bin/mkdir -p /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/unthinned
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/assets /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/assets (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/assets /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PrivacyInfo.xcprivacy /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana_iOS/PrivacyInfo.xcprivacy (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana_iOS/PrivacyInfo.xcprivacy /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+CompileStoryboard /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/LaunchScreen.storyboard (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Khizana --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/LaunchScreen-SBPartialInfo.plist --auto-activate-custom-fonts --target-device iphone --target-device ipad --minimum-deployment-target 16.4 --output-format human-readable-text /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/LaunchScreen.storyboard --compilation-directory /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build
+
+CompileAssetCatalogVariant thinned /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone14,6 --filter-for-device-os-version 26.2 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.4 --platform iphonesimulator
