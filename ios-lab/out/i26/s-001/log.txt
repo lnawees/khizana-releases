@@ -1,0 +1,26 @@
+21:33  up 14 mins, 1 user, load averages: 1017.24 762.51 386.92
+4
+15032385536
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 4096 bytes)
+Pages free:                                     4181.
+Pages active:                                1352684.
+Pages inactive:                              1349187.
+Pages speculative:                              3074.
+Pages throttled:                                   0.
+Pages wired down:                             839330.
+Pages purgeable:                                9482.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+root             11003  55.8  0.1 33659960  11676   ??  Rs    9:25PM   1:38.42 /usr/libexec/diagnosticd
+runner           12355  33.5  0.9 33725732 139172   ??  Rs    9:25PM   1:42.28 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/
+runner           10983  31.6  0.6 33680224  82952   ??  Ss    9:25PM   2:04.09 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/
+_windowserver      172  20.0  0.5 36038372  68428   ??  Rs    9:19PM   1:16.99 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+runner             483  18.8  0.3 34352832  50244   ??  R     9:19PM   0:56.48 /System/Library/CoreServices/ReportCrash agent
+runner           10997  16.9  0.3 33688488  49468   ??  Ss    9:25PM   0:47.84 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/
+root              1047  13.7  0.2 35493316  33164   ??  R<    9:20PM   0:35.42 /var/folders/sc/k_jj0cw97xl3c58x9snpn7480000gn/T/provjobd2996978865
+runner           12358  13.3  0.3 33689488  49452   ??  Ss    9:25PM   0:31.65 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/
+runner             443  12.3  0.1 33695308  11120   ??  R     9:19PM   0:30.04 /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+runner           14890  11.4  0.4 33681540  64264   ??  Rs    9:33PM   0:01.24 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/
+runner           12323   8.9  0.5 33771948  71132   ??  Rs    9:25PM   0:44.75 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/
+runner           12863   7.3  0.7 34496204  98688 s000  R     9:27PM   0:04.15 /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emi
+runner           11297   6.7  0.2 34319084  36572   ??  Ss    9:25PM   0:33.43 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/SimRenderingServices.simdeviceio/Conten
