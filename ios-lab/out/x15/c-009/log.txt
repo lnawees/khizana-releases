@@ -1183,3 +1183,7 @@ ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"pag
 ok   a flick through all the books: {"frames":321,"worst":287,"late":55,"from":0,"to":8807,"back":0,"backBy":0,"big":[[28,489],[29,578],[30,350],[31,308],[62,221],[101,185]]} (8678 ms)
 ok   what stands there: {"top":8807,"pics":[118,118,118,118,118,118,118,449,118]} (1457 ms)
 all well
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (12019 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (5300 ms)
+ok   books: {"off":[],"wide":0,"top":0} (9763 ms)
