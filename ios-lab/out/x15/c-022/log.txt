@@ -6,3 +6,43 @@ all well
 memory: Khizana [84733]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 133 MB com.apple.WebKit.WebContent [84806]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
 == twice
 ok   home: 1 (5236 ms)
+ok   scrollBy: ["l Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","(x, y) => window.scrollTo(to(x, y, windo",["page scrollBy 300: 300 at once, 300 after","page scrollBy {300}: 300 at once, 300 after","page scrollTo +300: 300 at once, 300 after","box scrollBy 300: 300 at once, 300 after","box scrollBy 300 again: 300 at once, 300 after","box scrollTop += 300: 300 at once, 300 after","box scrollBy smooth 300: 0 at once, 300 after","box scrollBy -300: -300 at once, -300 after"]] (3377 ms)
+all well
+memory: Khizana [85154]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [85172]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+== atlog
+ok   a book: 539 (8878 ms)
+ok   to 150: 
+  1: none 0 240390 over 0 el 0/230977 0-10 idx 150
+  50: 61 102259 343251 over 102270 el 102270/240000 150-150 idx 150
+  106: 61 102259 343251 over 102270 el 102270/235805 150-155 idx 150
+  170: 61 102259 343251 over 100524 el 100524/235805 148-155 idx 150
+  252: 61 102259 343251 over 96158 el 96158/235805 143-155 idx 150
+  361: 61 102259 343251 over 96195 el 96195/235805 143-155 idx 150
+  527: 61 102259 343251 over 96269 el 96269/235805 143-155 idx 150
+  691: 61 102259 343251 over 96306 el 96306/235805 143-155 idx 150
+  775: 61 102259 343251 over 96343 el 96343/235805 143-155 idx 150 (2618 ms)
+ok   to 40: 
+  0: none 102259 343251 over 96343 el 96343/235805 143-155 idx 40
+  34: 60 23891 264943 over 23901 el 23901/240000 40-40 idx 40
+  75: 60 23891 264942 over 23901 el 23901/235572 40-45 idx 40
+  119: 60 23891 264942 over 22301 el 22301/235572 38-45 idx 40
+  165: 60 23891 264942 over 18411 el 18411/235572 33-45 idx 40
+  269: 60 23891 264942 over 18448 el 18448/235572 33-45 idx 40
+  343: 60 23891 264942 over 18485 el 18485/235572 33-45 idx 40 (2617 ms)
+ok   to 6: 
+  1: none 23891 264942 over 18485 el 18485/235572 33-45 idx 6
+  40: 61 9895 251230 over 9906 el 9906/240000 6-6 idx 6
+  79: 61 9895 251230 over 9906 el 9906/234185 6-11 idx 6
+  116: 61 9895 251229 over 7751 el 7751/234184 4-11 idx 6
+  138: 61 9895 251230 over 6664 el 6664/234185 0-11 idx 6
+  170: 61 9895 251156 over 6664 el 6664/234185 0-11 idx 6
+  251: 61 9895 251082 over 6664 el 6664/234185 0-11 idx 6
+  327: 61 9895 251045 over 6664 el 6664/234185 0-11 idx 6
+  345: 61 3230 244381 over 0 el 0/234185 0-11 idx 6 (2617 ms)
+ok   to 3: 
+  0: -2226 3230 244381 over 0 el 0/234185 0-11 idx 3
+  21: 61 5010 245289 over 5021 el 5021/240000 3-3 idx 3
+  123: 61 5010 245289 over 5021 el 5021/234134 3-8 idx 3
+  165: 61 5010 245290 over 4385 el 4385/234135 1-8 idx 3
+  194: 61 5010 245290 over 4067 el 4067/234135 0-8 idx 3
+  393: 61 943 241223 over 0 el 0/234135 0-8 idx 3 (2617 ms)
