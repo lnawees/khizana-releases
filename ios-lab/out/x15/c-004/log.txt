@@ -51,3 +51,15 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":
 == reader
 FAIL open a book: /session/E51445B5-DE07-418A-9D50-746F0F097571/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   what is on it: {"cls":"touchsel","size":"402x778","zoom":1,"top":0,"acts":[]} (647 ms)
+ok   down slowly: {"frames":120,"worst":169,"late":5,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3833 ms)
+ok   down with a flick: {"frames":184,"worst":80,"late":5,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3431 ms)
+ok   and five more, one after the other: {"frames":442,"worst":22,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7371 ms)
+ok   where: ? |  (982 ms)
+ok   up with flicks: nothing jumps: {"frames":441,"worst":23,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7362 ms)
+FAIL at rest nothing moves: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top","touchsel android ios phone ptr-top","touchsel android ios phone ptr-top"] (2677 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
