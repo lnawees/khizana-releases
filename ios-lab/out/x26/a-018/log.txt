@@ -70,3 +70,7 @@ ok   to 0:
 all well
 memory: Khizana [62187]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 96 MB com.apple.WebKit.WebContent [62279]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
 == flow
+ok   a book: 564 (16033 ms)
+ok   at page 150: {"idx":150,"from":143,"to":155,"of":277,"over":76667,"under":68700,"tall":1210,"top":85040,"high":161251} (1568 ms)
+/tmp/lab/bin/a-018/run.sh: line 4: 61433 Terminated: 15          bash "$TOOLS/go.sh" phone -i twice atlog flow
+== film
