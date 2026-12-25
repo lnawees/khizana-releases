@@ -1,0 +1,320 @@
+12-25 21:18:23.123   525   817 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='org.khizanalibrary.app, mAppProcessToken='null'}
+12-25 21:18:23.178  5734  5734 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 21:18:23.182  5734  5734 I AndroidRuntime: Using default boot image
+12-25 21:18:23.182  5734  5734 I AndroidRuntime: Leaving lock profiling enabled
+12-25 21:18:23.279  5734  5734 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 21:18:23.284  1702  1702 I AiAiEcho: AppFetcherImpl onPackageChanged org.khizanalibrary.app.
+12-25 21:18:23.286  1702  3196 I AiAiEcho: AppIndexer Package:[org.khizanalibrary.app] UserProfile:[0] Enabled:[true].
+12-25 21:18:23.286  1702  3196 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.khizanalibrary.app], userId:[0], reason:[package is updated.].
+12-25 21:18:23.341  5734  5734 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-25 21:18:23.345  5734  5734 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-25 21:18:23.345  5734  5734 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-25 21:18:23.346  5734  5734 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-25 21:18:23.346  5734  5734 W Monkey  : args: [-p, org.khizanalibrary.app, -c, android.intent.category.LAUNCHER, 1]
+12-25 21:18:23.347  5734  5734 W Monkey  :  arg: "org.khizanalibrary.app"
+12-25 21:18:23.347  5734  5734 W Monkey  : data="org.khizanalibrary.app"
+12-25 21:18:23.399   525  2042 W ActivityManager: registerReceiverWithFeature: no app for null
+12-25 21:18:23.440   525  2042 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.khizanalibrary.app/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-25 21:18:23.455   846   878 V WindowManagerShell: Transition requested: android.os.BinderProxy@dc4dd14 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.khizanalibrary.app/.MainActivity } baseActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} topActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} origActivity=null realActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} numActivities=1 lastActiveTime=109512 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@9a669bd} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{540cbb2 org.khizanalibrary.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 21:18:23.532   338   338 D Zygote  : Forked child process 5752
+12-25 21:18:23.534   525   555 I ActivityManager: Start proc 5752:org.khizanalibrary.app/u0a192 for next-top-activity {org.khizanalibrary.app/org.khizanalibrary.app.MainActivity}
+12-25 21:18:23.537  5734  5734 I AndroidRuntime: VM exiting with result code 0.
+12-25 21:18:23.580   525   760 D CoreBackPreview: Window{5cadf9c u0 Splash Screen org.khizanalibrary.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c6b8a15, mPriority=0, mIsAnimationCallback=false}
+12-25 21:18:23.735   525   544 V WindowManager: Sent Transition #9 createdAt=12-25 21:18:23.424 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.khizanalibrary.app/.MainActivity } baseActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} topActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} origActivity=null realActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} numActivities=1 lastActiveTime=109512 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{363e6cd Task{de71404 #9 type=standard A=10192:org.khizanalibrary.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{c3de2d0 org.khizanalibrary.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 21:18:23.738   525   544 V WindowManager:     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{363e6cd Task{de71404 #9 type=standard A=10192:org.khizanalibrary.app}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x5565f6 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{b3d5809 Task{57b07a #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x809475a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-25 21:18:24.049  5752  5752 I zanalibrary.app: Failed to add image file: Failed to find OatDexFile for DexFile /data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/base.apk (canonical path /data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/base.apk) in OatFile /data/app/~~NexGi4FgqQ3yCvSUVZnJ4Q==/org.khizanalibrary.app-eq6IH9Dv_NTX9932K3VKOw==/oat/x86_64/base.odex
+12-25 21:18:24.050  5752  5752 D nativeloader: Configuring clns-6 for other apk /data/app/~~NexGi4FgqQ3yCvSUVZnJ4Q==/org.khizanalibrary.app-eq6IH9Dv_NTX9932K3VKOw==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~NexGi4FgqQ3yCvSUVZnJ4Q==/org.khizanalibrary.app-eq6IH9Dv_NTX9932K3VKOw==/lib/arm64:/data/app/~~NexGi4FgqQ3yCvSUVZnJ4Q==/org.khizanalibrary.app-eq6IH9Dv_NTX9932K3VKOw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/org.khizanalibrary.app
+12-25 21:18:24.075  5752  5752 V GraphicsEnvironment: ANGLE GameManagerService for org.khizanalibrary.app: false
+12-25 21:18:24.075  5752  5752 V GraphicsEnvironment: org.khizanalibrary.app is not listed in per-application setting
+12-25 21:18:24.079  5752  5752 W ComponentDiscovery: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:18:24.081  5752  5752 W ComponentDiscovery: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:18:24.113   525  2092 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 5752
+12-25 21:18:24.350  5396  5466 W SQLiteLog: (28) double-quoted string literal: "org.khizanalibrary.app"
+12-25 21:18:24.382   525  1968 D CoreBackPreview: Window{99531d7 u0 org.khizanalibrary.app/org.khizanalibrary.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a16ddad, mPriority=0, mIsAnimationCallback=false}
+12-25 21:18:24.587   525   544 W system_server: Failed to determine oat file name for dex location /data/app/~~NexGi4FgqQ3yCvSUVZnJ4Q==/org.khizanalibrary.app-eq6IH9Dv_NTX9932K3VKOw==/base.apk: Dalvik cache directory does not exist
+12-25 21:18:24.587   525   544 W ziparchive: Unable to open '/data/app/~~NexGi4FgqQ3yCvSUVZnJ4Q==/org.khizanalibrary.app-eq6IH9Dv_NTX9932K3VKOw==/base.dm': No such file or directory
+12-25 21:18:24.588   525   544 I ActivityTaskManager: Displayed org.khizanalibrary.app/.MainActivity for user 0: +1s169ms
+12-25 21:18:24.602   525  1650 D CoreBackPreview: Window{5cadf9c u0 Splash Screen org.khizanalibrary.app EXITING}: Setting back callback null
+12-25 21:18:24.602   525  1785 W InputManager-JNI: Input channel object '5cadf9c Splash Screen org.khizanalibrary.app (client)' was disposed without first being removed with the input manager!
+12-25 21:18:24.617   525   760 I ImeTracker: org.khizanalibrary.app:227cc1af: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-25 21:18:24.617   525   760 I ImeTracker: org.khizanalibrary.app:227cc1af: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 21:18:24.690  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=org.khizanalibrary.app fieldId=0 fieldName=null extras=null}, false)
+12-25 21:18:24.902  5752  5848 I cr_VariationsUtils: Failed reading seed file "/data/user/0/org.khizanalibrary.app/app_webview/variations_seed_new"
+12-25 21:18:24.902  5752  5848 I cr_VariationsUtils: Failed reading seed file "/data/user/0/org.khizanalibrary.app/app_webview/variations_seed"
+12-25 21:18:24.956   999   999 D Zygote  : Forked child process 5852
+12-25 21:18:24.976   525   555 I ActivityManager: Start proc 5852:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i1 for  {org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 21:18:25.020  5752  5854 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/org.khizanalibrary.app/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-25 21:18:25.021  5752  5828 I RustStdoutStderr: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/org.khizanalibrary.app/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-25 21:18:25.022  5752  5854 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-25 21:18:25.019  5752  5752 W zanalibrary.app: type=1400 audit(0.0:55): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=396 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=org.khizanalibrary.app
+12-25 21:18:25.026  5752  5828 I RustStdoutStderr: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-25 21:18:25.042  5852  5852 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 21:18:25.043   525  1968 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 99001. pid: 5852
+12-25 21:18:25.062   525  1968 D ConnectivityService: requestNetwork for uid/pid:10192/5752 activeRequest: null callbackRequest: 141 [NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 21:18:25.064   525   768 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:18:25.066   525   768 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:18:25.066   525   768 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:18:25.066   525   768 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=142, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:18:25.178  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:25.178  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:26.660   525   616 D ActivityManager: freezing 3924 com.google.android.rkpdapp
+12-25 21:18:26.753  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:26.754  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:26.754  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:18:26.857  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:18:26.858  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:18:26.858  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:18:26.858  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:18:26.858  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:18:26.859  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:18:26.859  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:18:26.859  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:18:27.094  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:27.094  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:27.094  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inTextureCoords
+12-25 21:18:27.183  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:27.183  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:27.184  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:18:27.250  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name a_vertex
+12-25 21:18:27.350  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:27.350  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:27.491  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:27.491  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:27.633  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:27.633  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:27.766  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:27.766  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:27.856  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:27.856  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:27.968  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:27.968  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:27.968  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:18:28.050  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name resolveLevel_and_idx
+12-25 21:18:28.050  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name p01
+12-25 21:18:28.050  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name p23
+12-25 21:18:28.050  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name fanPointAttrib
+12-25 21:18:28.286  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:28.286  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:28.427  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:28.427  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inCoverage
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:18:28.526  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:18:28.532   525   616 D ActivityManager: freezing 1765 com.google.android.apps.youtube.music
+12-25 21:18:28.735  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name fillBounds
+12-25 21:18:28.735  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:28.735  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name locations
+12-25 21:18:28.843  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:28.843  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:28.934  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:28.934  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:28.934  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCoverage
+12-25 21:18:29.029  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:29.030  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:29.030  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inEllipseOffset
+12-25 21:18:29.030  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name inEllipseRadii
+12-25 21:18:29.134  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:29.135  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:29.135  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inQuadEdge
+12-25 21:18:29.254  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:29.254  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:29.254  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:18:29.347  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:29.347  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:29.347  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:18:29.391   525   616 D ActivityManager: freezing 2694 com.android.chrome
+12-25 21:18:29.392   525   616 D ActivityManager: freezing 2980 com.google.android.partnersetup
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:18:29.431  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:18:29.617  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:29.618  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:29.691   525   616 D ActivityManager: freezing 1515 com.android.carrierconfig
+12-25 21:18:29.691   525   616 D ActivityManager: freezing 1321 com.android.cellbroadcastreceiver
+12-25 21:18:29.691   525   616 D ActivityManager: freezing 1149 com.android.bluetooth
+12-25 21:18:29.692   525   616 D ActivityManager: freezing 2354 com.android.localtransport
+12-25 21:18:29.692   525   616 D ActivityManager: freezing 1750 com.google.android.googlesdksetup
+12-25 21:18:29.692   525   616 D ActivityManager: freezing 2021 com.android.printspooler
+12-25 21:18:29.692   525   616 D ActivityManager: freezing 3253 com.google.android.webview:webview_apk
+12-25 21:18:29.693   525   616 D ActivityManager: freezing 3602 com.google.android.onetimeinitializer
+12-25 21:18:29.693   525   616 D ActivityManager: freezing 3628 com.android.carrierdefaultapp
+12-25 21:18:29.693   525   616 D ActivityManager: freezing 3696 com.android.camera2
+12-25 21:18:29.693   525   616 D ActivityManager: freezing 3728 com.android.dynsystem
+12-25 21:18:29.693   525   616 D ActivityManager: freezing 1777 com.android.imsserviceentitlement
+12-25 21:18:29.694   525   616 D ActivityManager: freezing 1273 com.google.android.cellbroadcastreceiver
+12-25 21:18:29.694   525   616 D ActivityManager: freezing 2454 com.google.android.apps.wallpaper
+12-25 21:18:29.694   525   616 D ActivityManager: freezing 3795 com.android.dynsystem:dynsystem
+12-25 21:18:29.694   525   616 D ActivityManager: freezing 1982 com.android.providers.calendar
+12-25 21:18:29.694   525   616 D ActivityManager: freezing 2174 com.android.externalstorage
+12-25 21:18:29.694   525   616 D ActivityManager: freezing 4538 com.google.android.healthconnect.controller
+12-25 21:18:29.695   525   616 D ActivityManager: freezing 5054 com.google.android.webview
+12-25 21:18:29.695   525   616 D ActivityManager: freezing 3211 com.google.android.documentsui
+12-25 21:18:29.777  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:29.777  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:29.777  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:18:29.889  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:18:29.889  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:18:29.889  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:18:29.936  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:29.937  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:29.937  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:18:29.985  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:29.986  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:30.149  5752  5966 D ProfileInstaller: Installing profile for org.khizanalibrary.app
+12-25 21:18:30.274  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:30.274  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:30.274  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:18:30.413  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:30.413  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:30.485  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:30.486  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:30.486  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:18:30.664  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:30.664  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:30.664  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:18:31.010  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:31.010  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:31.161  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:18:31.161  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:18:31.161  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:18:31.161  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:18:31.162  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:18:31.162  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:18:31.162  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:18:31.162  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:18:31.455  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name pts01Attr
+12-25 21:18:31.455  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name pts23Attr
+12-25 21:18:31.455  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name argsAttr
+12-25 21:18:32.305  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:32.305  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:32.425  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:32.426  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:32.484   525   616 D ActivityManager: freezing 2842 com.google.android.gms.unstable
+12-25 21:18:32.501   525  2171 D ActivityManager: sync unfroze 2842 com.google.android.gms.unstable for 5
+12-25 21:18:32.823  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:32.823  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:18:32.823  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name texSubset
+12-25 21:18:32.928   525  2170 D ActivityManager: sync unfroze 3924 com.google.android.rkpdapp for 6
+12-25 21:18:33.231   525   554 D ActivityManager: sync unfroze 2454 com.google.android.apps.wallpaper for 3
+12-25 21:18:33.315  2842  4701 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:18:33.315  2842  4701 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:18:33.333  5396  5972 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 21:18:35.117  2842  4701 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:18:35.121  2842  4701 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:18:35.323   525   616 D ActivityManager: freezing 2997 com.google.android.webview:webview_service
+12-25 21:18:35.872  2842  4701 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:18:35.877  2842  4701 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:18:36.190   525   609 D ActivityManager: sync unfroze 3795 com.android.dynsystem:dynsystem for 10
+12-25 21:18:36.190   525   609 D ActivityManager: sync unfroze 3728 com.android.dynsystem for 10
+12-25 21:18:36.191   525   609 D ActivityManager: sync unfroze 2354 com.android.localtransport for 10
+12-25 21:18:37.473   525   620 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-25 21:18:37.927  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:18:37.927  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:18:37.927  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:18:37.927  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:18:37.928  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:18:37.928  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:18:37.928  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:18:37.928  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:18:38.289  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:38.295  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:38.540  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:18:38.540  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:18:38.541  5752  5828 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:18:43.300   525   616 D ActivityManager: freezing 2454 com.google.android.apps.wallpaper
+12-25 21:18:44.808   525   554 D ActivityManager: sync unfroze 3309 com.google.android.tts for 3
+12-25 21:18:44.817   525   554 D ActivityManager: sync unfroze 1765 com.google.android.apps.youtube.music for 3
+12-25 21:18:44.996   525   554 D ActivityManager: sync unfroze 4820 com.google.android.googlequicksearchbox for 3
+12-25 21:18:45.138   525   616 D ActivityManager: freezing 2772 com.google.android.as.oss
+12-25 21:18:45.208   525   554 D ActivityManager: sync unfroze 3381 com.google.android.dialer for 3
+12-25 21:18:45.299   525   554 D ActivityManager: sync unfroze 4120 com.google.android.gm for 3
+12-25 21:18:45.496   525   616 D ActivityManager: freezing 3924 com.google.android.rkpdapp
+12-25 21:18:45.554   525   554 D ActivityManager: sync unfroze 4077 com.google.android.projection.gearhead:shared for 3
+12-25 21:18:45.680   525   554 D ActivityManager: sync unfroze 1773 com.google.android.youtube for 3
+12-25 21:18:45.683   525  2037 D ActivityManager: sync unfroze 2694 com.android.chrome for 27
+12-25 21:18:49.912   525   616 D ActivityManager: freezing 3966 com.google.android.configupdater
+12-25 21:18:51.058   525   616 D ActivityManager: freezing 5304 com.google.android.settings.intelligence
+12-25 21:18:51.098   525   616 D ActivityManager: freezing 2842 com.google.android.gms.unstable
+12-25 21:18:51.595   525   616 D ActivityManager: freezing 5522 com.google.android.gms.ui
+12-25 21:18:53.164   525   554 D ActivityManager: sync unfroze 5304 com.google.android.settings.intelligence for 3
+12-25 21:18:53.481   525   554 D ActivityManager: sync unfroze 4541 com.google.android.marvin.talkback for 3
+12-25 21:18:55.951   525   616 D ActivityManager: freezing 2694 com.android.chrome
+12-25 21:19:02.980   525   616 D ActivityManager: freezing 1060 com.android.settings
+12-25 21:19:02.980   525   616 D ActivityManager: freezing 2216 com.android.keychain
+12-25 21:19:02.980   525   616 D ActivityManager: freezing 3795 com.android.dynsystem:dynsystem
+12-25 21:19:02.981   525   616 D ActivityManager: freezing 3728 com.android.dynsystem
+12-25 21:19:02.981   525   616 D ActivityManager: freezing 2354 com.android.localtransport
+12-25 21:19:03.010   525   616 D ActivityManager: freezing 1765 com.google.android.apps.youtube.music
+12-25 21:19:03.233   525   616 D ActivityManager: freezing 3309 com.google.android.tts
+12-25 21:19:03.305   525   616 D ActivityManager: freezing 5304 com.google.android.settings.intelligence
+12-25 21:19:03.729   525   616 D ActivityManager: freezing 4541 com.google.android.marvin.talkback
+12-25 21:19:03.802   525   616 D ActivityManager: freezing 4820 com.google.android.googlequicksearchbox
+12-25 21:19:03.839   525   616 D ActivityManager: freezing 4120 com.google.android.gm
+12-25 21:19:03.881   525   616 D ActivityManager: freezing 4077 com.google.android.projection.gearhead:shared
+12-25 21:19:04.191   525   616 D ActivityManager: freezing 3381 com.google.android.dialer
+12-25 21:19:04.213   525   616 D ActivityManager: freezing 1773 com.google.android.youtube
+12-25 21:19:16.422   525  2415 D ActivityManager: sync unfroze 2842 com.google.android.gms.unstable for 6
+12-25 21:19:16.545  5396  6295 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 21:19:16.667   525   918 D ActivityManager: sync unfroze 3924 com.google.android.rkpdapp for 6
+12-25 21:19:16.959  2842  6306 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:19:16.959  2842  6306 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:19:26.693   525   616 D ActivityManager: freezing 3924 com.google.android.rkpdapp
+12-25 21:19:27.576   525   616 D ActivityManager: freezing 2842 com.google.android.gms.unstable
+12-25 21:19:37.095  1769  1769 E A       : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:19:46.391   525   616 D ActivityManager: freezing 2476 com.google.android.contacts
+12-25 21:19:49.897   525   616 D ActivityManager: freezing 848 com.google.android.permissioncontroller
+12-25 21:19:54.634   525  1785 D ActivityManager: freezer override set to true
+12-25 21:19:54.635   525  1785 D ActivityManager: sync unfroze 1515 com.android.carrierconfig for 19
+12-25 21:19:54.635   525  1785 D ActivityManager: sync unfroze 1321 com.android.cellbroadcastreceiver for 19
+12-25 21:19:54.635   525  1785 D ActivityManager: sync unfroze 1149 com.android.bluetooth for 19
+12-25 21:19:54.635   525  1785 D ActivityManager: sync unfroze 2354 com.android.localtransport for 19
+12-25 21:19:54.635   525  1785 D ActivityManager: sync unfroze 1750 com.google.android.googlesdksetup for 19
+12-25 21:19:54.636   525  1785 D ActivityManager: sync unfroze 2021 com.android.printspooler for 19
+12-25 21:19:54.636   525  1785 D ActivityManager: sync unfroze 3253 com.google.android.webview:webview_apk for 19
+12-25 21:19:54.636   525  1785 D ActivityManager: sync unfroze 3602 com.google.android.onetimeinitializer for 19
+12-25 21:19:54.638   525  1785 D ActivityManager: sync unfroze 3628 com.android.carrierdefaultapp for 19
+12-25 21:19:54.638   525  1785 D ActivityManager: sync unfroze 3696 com.android.camera2 for 19
+12-25 21:19:54.638   525  1785 D ActivityManager: sync unfroze 3728 com.android.dynsystem for 19
+12-25 21:19:54.639   525  1785 D ActivityManager: sync unfroze 1777 com.android.imsserviceentitlement for 19
+12-25 21:19:54.639   525  1785 D ActivityManager: sync unfroze 1273 com.google.android.cellbroadcastreceiver for 19
+12-25 21:19:54.639   525  1785 D ActivityManager: sync unfroze 3795 com.android.dynsystem:dynsystem for 19
+12-25 21:19:54.640   525  1785 D ActivityManager: sync unfroze 1982 com.android.providers.calendar for 19
+12-25 21:19:54.640   525  1785 D ActivityManager: sync unfroze 2174 com.android.externalstorage for 19
+12-25 21:19:54.640   525  1785 D ActivityManager: sync unfroze 4483 com.android.emergency for 19
+12-25 21:19:54.641   525  1785 D ActivityManager: sync unfroze 3461 com.android.traceur for 19
+12-25 21:19:54.642   525  1785 D ActivityManager: sync unfroze 4538 com.google.android.healthconnect.controller for 19
+12-25 21:19:54.648   525  1785 D ActivityManager: sync unfroze 5054 com.google.android.webview for 19
+12-25 21:19:54.648   525  1785 D ActivityManager: sync unfroze 2980 com.google.android.partnersetup for 19
+12-25 21:19:54.648   525  1785 D ActivityManager: sync unfroze 3966 com.google.android.configupdater for 19
+12-25 21:19:54.648   525  1785 D ActivityManager: sync unfroze 3211 com.google.android.documentsui for 19
+12-25 21:19:54.648   525  1785 D ActivityManager: sync unfroze 2216 com.android.keychain for 19
+12-25 21:19:54.649   525  1785 D ActivityManager: sync unfroze 2997 com.google.android.webview:webview_service for 19
+12-25 21:19:54.649   525  1785 D ActivityManager: sync unfroze 1060 com.android.settings for 19
+12-25 21:19:54.649   525  1785 D ActivityManager: sync unfroze 2454 com.google.android.apps.wallpaper for 19
+12-25 21:19:54.649   525  1785 D ActivityManager: sync unfroze 2772 com.google.android.as.oss for 19
+12-25 21:19:54.649   525  1785 D ActivityManager: sync unfroze 5522 com.google.android.gms.ui for 19
+12-25 21:19:54.649   525  1785 D ActivityManager: sync unfroze 2694 com.android.chrome for 19
+12-25 21:19:54.650   525  1785 D ActivityManager: sync unfroze 3309 com.google.android.tts for 19
+12-25 21:19:54.650   525  1785 D ActivityManager: sync unfroze 1765 com.google.android.apps.youtube.music for 19
+12-25 21:19:54.650   525  1785 D ActivityManager: sync unfroze 5304 com.google.android.settings.intelligence for 19
+12-25 21:19:54.650   525  1785 D ActivityManager: sync unfroze 4541 com.google.android.marvin.talkback for 19
+12-25 21:19:54.650   525  1785 D ActivityManager: sync unfroze 4120 com.google.android.gm for 19
+12-25 21:19:54.651   525  1785 D ActivityManager: sync unfroze 4077 com.google.android.projection.gearhead:shared for 19
+12-25 21:19:54.651   525  1785 D ActivityManager: sync unfroze 4820 com.google.android.googlequicksearchbox for 19
+12-25 21:19:54.651   525  1785 D ActivityManager: sync unfroze 1773 com.google.android.youtube for 19
+12-25 21:19:54.651   525  1785 D ActivityManager: sync unfroze 3381 com.google.android.dialer for 19
+12-25 21:19:54.651   525  1785 D ActivityManager: sync unfroze 3924 com.google.android.rkpdapp for 19
+12-25 21:19:54.652   525  1785 D ActivityManager: sync unfroze 2842 com.google.android.gms.unstable for 19
+12-25 21:19:54.652   525  1785 D ActivityManager: sync unfroze 2476 com.google.android.contacts for 19
+12-25 21:19:54.652   525  1785 D ActivityManager: sync unfroze 848 com.google.android.permissioncontroller for 19
+12-25 21:19:54.735   525  1785 D ActivityManager: freezer override set to false

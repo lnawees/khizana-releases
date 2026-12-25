@@ -1,0 +1,799 @@
+12-25 21:17:15.354   525  1968 W ActivityManager: Slow operation: 272ms so far, now at startProcess: done starting proc!
+12-25 21:17:15.354   525   555 W ActivityManager: Slow operation: 272ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:15.362   338   338 D Zygote  : Forked child process 2454
+12-25 21:17:15.362   525   555 W ActivityManager: Slow operation: 280ms so far, now at startProcess: returned from zygote!
+12-25 21:17:15.379   525   911 W system_server: Long monitor contention with owner binder:525_11 (1968) at android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int)(ContentProviderHelper.java:614) waiters=1 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 244ms
+12-25 21:17:15.380   525   902 W system_server: Long monitor contention with owner binder:525_11 (1968) at android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int)(ContentProviderHelper.java:614) waiters=6 in void com.android.server.am.ActivityManagerService.addPackageDependency(java.lang.String) for 173ms
+12-25 21:17:15.382   525  1965 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 2216
+12-25 21:17:15.433  1460  1656 I IntentFilterIntentOp: Verifying IntentFilter. verificationId:2 scheme:"https" hosts:"khizanalibrary.org www.khizanalibrary.org" package:"org.khizanalibrary.app". [CONTEXT service_id=244 ]
+12-25 21:17:15.440   525   555 W ActivityManager: Slow operation: 357ms so far, now at startProcess: done updating battery stats
+12-25 21:17:15.440   525   555 W ActivityManager: Slow operation: 357ms so far, now at startProcess: building log message
+12-25 21:17:15.440   525   555 I ActivityManager: Start proc 2454:com.google.android.apps.wallpaper/u0a160 for content provider {com.google.android.apps.wallpaper/com.google.android.apps.wallpaper.provider.RecentWallpapersProvider}
+12-25 21:17:15.440   525   555 W ActivityManager: Slow operation: 357ms so far, now at startProcess: starting to update pids map
+12-25 21:17:15.440   525   555 W ActivityManager: Slow operation: 357ms so far, now at startProcess: done updating pids map
+12-25 21:17:15.483   525   817 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='org.khizanalibrary.app, mAppProcessToken='null'}
+12-25 21:17:15.558   338   338 D Zygote  : Forked child process 2476
+12-25 21:17:15.571   525   555 W ActivityManager: Slow operation: 52ms so far, now at startProcess: returned from zygote!
+12-25 21:17:15.617   525   555 W ActivityManager: Slow operation: 98ms so far, now at startProcess: done updating battery stats
+12-25 21:17:15.617   525   555 W ActivityManager: Slow operation: 98ms so far, now at startProcess: building log message
+12-25 21:17:15.617   525   555 I ActivityManager: Start proc 2476:com.google.android.contacts/u0a155 for content provider {com.google.android.contacts/com.google.android.apps.contacts.othercontacts.OtherContactsProvider}
+12-25 21:17:15.617   525   555 W ActivityManager: Slow operation: 98ms so far, now at startProcess: starting to update pids map
+12-25 21:17:15.617   525   555 W ActivityManager: Slow operation: 98ms so far, now at startProcess: done updating pids map
+12-25 21:17:15.621  2456  2456 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-25 21:17:15.655  2456  2456 I AndroidRuntime: Using default boot image
+12-25 21:17:15.655  2456  2456 I AndroidRuntime: Leaving lock profiling enabled
+12-25 21:17:15.662   525  2037 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10086. pid: 1985
+12-25 21:17:15.852  2456  2456 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-25 21:17:15.880   525  1968 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 2354
+12-25 21:17:15.978   525  2171 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10120; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<9f4a7e9 android.intent.action.LOCKED_BOOT_COMPLETED/u0,reasonCode:LOCKED_BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 21:17:16.300   525  1968 W system_server: Long monitor contention with owner android.fg (544) at void com.android.server.am.ActivityManagerService.scheduleApplicationInfoChanged(java.util.List, int)(ActivityManagerService.java:19335) waiters=0 in void com.android.server.am.ProcessList.updateLruProcessLocked(com.android.server.am.ProcessRecord, boolean, com.android.server.am.ProcessRecord) for 245ms
+12-25 21:17:16.441  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.441  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.441  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.441  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.442  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.442  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.455  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.456  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.456  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.456  1816  1816 D StrictMode: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:16.877   848   848 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: org.khizanalibrary.app, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-25 21:17:16.918  2456  2456 W libc    : Access denied finding property "ro.product.name_for_attestation"
+12-25 21:17:16.918  2456  2456 W libc    : Access denied finding property "ro.product.brand_for_attestation"
+12-25 21:17:16.918  2456  2456 W libc    : Access denied finding property "ro.product.model_for_attestation"
+12-25 21:17:16.968   525   554 I ActivityManager: com.google.android.packageinstaller is exempt from freezer
+12-25 21:17:17.004  2456  2456 D AndroidRuntime: Calling main entry com.android.commands.monkey.Monkey
+12-25 21:17:17.004  2456  2456 W Monkey  : args: [-p, org.khizanalibrary.app, -c, android.intent.category.LAUNCHER, 1]
+12-25 21:17:17.004  2456  2456 W Monkey  :  arg: "org.khizanalibrary.app"
+12-25 21:17:17.004  2456  2456 W Monkey  : data="org.khizanalibrary.app"
+12-25 21:17:17.016   338   338 D Zygote  : Forked child process 2572
+12-25 21:17:17.090   525   555 W ActivityManager: Slow operation: 125ms so far, now at startProcess: returned from zygote!
+12-25 21:17:17.091   525   555 W ActivityManager: Slow operation: 125ms so far, now at startProcess: done updating battery stats
+12-25 21:17:17.091   525   555 W ActivityManager: Slow operation: 126ms so far, now at startProcess: building log message
+12-25 21:17:17.091   525   555 I ActivityManager: Start proc 2572:com.google.android.packageinstaller/u0a94 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}
+12-25 21:17:17.091   525   555 W ActivityManager: Slow operation: 126ms so far, now at startProcess: starting to update pids map
+12-25 21:17:17.091   525   555 W ActivityManager: Slow operation: 126ms so far, now at startProcess: done updating pids map
+12-25 21:17:17.138   525  1965 W ActivityManager: registerReceiverWithFeature: no app for null
+12-25 21:17:17.287   525  2041 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10160. pid: 2454
+12-25 21:17:17.296   846   878 V WindowManagerShell: Transition requested: android.os.BinderProxy@cdb8c34 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.khizanalibrary.app/.MainActivity } baseActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} topActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} origActivity=null realActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} numActivities=1 lastActiveTime=43369 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@26aba5d} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{d27dfd2 org.khizanalibrary.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 21:17:17.374   525   911 I ActivityTaskManager: START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.khizanalibrary.app/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-25 21:17:17.410   525   912 W system_server: Long monitor contention with owner backup-0 (1708) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int)(ActivityManagerService.java:13404) waiters=0 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 119ms
+12-25 21:17:17.424   525  1650 I ActivityManager: Broadcasting: Intent { act=com.android.emulator.multidisplay.START flg=0x400000 cmp=com.android.emulator.multidisplay/.MultiDisplayServiceReceiver }
+12-25 21:17:17.532   525   902 W ActivityManager: Slow operation: 116ms so far, now at attachApplicationLocked: before bindApplication
+12-25 21:17:17.553   525   555 W ActivityManager: Slow operation: 136ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:17.559   338   338 D Zygote  : Forked child process 2650
+12-25 21:17:17.560   525   555 W ActivityManager: Slow operation: 149ms so far, now at startProcess: returned from zygote!
+12-25 21:17:17.566   525   902 W ActivityManager: Slow operation: 150ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-25 21:17:17.567   525   902 W ActivityManager: Slow operation: 151ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-25 21:17:17.568   525   902 W ActivityManager: Slow operation: 152ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-25 21:17:17.584   525   912 W system_server: Long monitor contention with owner binder:525_6 (902) at void com.android.server.am.ActivityManagerService.finishAttachApplicationInner(long, int, int)(ActivityManagerService.java:4940) waiters=3 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 166ms
+12-25 21:17:17.584   525  2042 W system_server: Long monitor contention with owner binder:525_6 (902) at void com.android.server.am.ActivityManagerService.finishAttachApplicationInner(long, int, int)(ActivityManagerService.java:4940) waiters=5 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 158ms
+12-25 21:17:17.589   525  1650 I ActivityManager: Enqueued broadcast Intent { act=com.android.emulator.multidisplay.START flg=0x400000 cmp=com.android.emulator.multidisplay/.MultiDisplayServiceReceiver }: 0
+12-25 21:17:17.611   525   555 W ActivityManager: Slow operation: 200ms so far, now at startProcess: done updating battery stats
+12-25 21:17:17.611   525   555 W ActivityManager: Slow operation: 201ms so far, now at startProcess: building log message
+12-25 21:17:17.611   525   555 I ActivityManager: Start proc 2650:org.khizanalibrary.app/u0a192 for next-top-activity {org.khizanalibrary.app/org.khizanalibrary.app.MainActivity}
+12-25 21:17:17.611   525   555 W ActivityManager: Slow operation: 201ms so far, now at startProcess: starting to update pids map
+12-25 21:17:17.615   525   555 W ActivityManager: Slow operation: 204ms so far, now at startProcess: done updating pids map
+12-25 21:17:17.621  2456  2456 I AndroidRuntime: VM exiting with result code 0.
+12-25 21:17:17.837   525   608 W ActivityManager: Slow operation: 117ms so far, now at startProcess: done creating new process record
+12-25 21:17:17.838   525   608 W ActivityManager: Slow operation: 117ms so far, now at startProcess: stepping in to startProcess
+12-25 21:17:17.838   525   608 W ActivityManager: Slow operation: 118ms so far, now at startProcess: done starting proc!
+12-25 21:17:17.859   338   338 D Zygote  : Forked child process 2694
+12-25 21:17:17.865   525   555 I ActivityManager: Start proc 2694:com.android.chrome/u0a150 for service {com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService}
+12-25 21:17:17.873   525  2168 W system_server: Long monitor contention with owner binder:525_4 (608) at com.android.server.am.ProcessRecord com.android.server.am.ProcessList.removeProcessNameLocked(java.lang.String, int, com.android.server.am.ProcessRecord)(ProcessList.java:3283) waiters=0 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 109ms
+12-25 21:17:17.879   525  2172 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10094. pid: 2572
+12-25 21:17:17.986   525  2173 W system_server: Long monitor contention with owner binder:525_4 (608) at void com.android.server.am.OomAdjuster.performUpdateOomAdjPendingTargetsLocked(int)(OomAdjuster.java:920) waiters=1 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 206ms
+12-25 21:17:18.104   525   544 I ActivityManager: Broadcast completed: result=0
+12-25 21:17:18.132   525  1650 D CoreBackPreview: Window{aea066e u0 Splash Screen org.khizanalibrary.app}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@514e93, mPriority=0, mIsAnimationCallback=false}
+12-25 21:17:18.186  2650  2650 D nativeloader: Configuring clns-6 for other apk /data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/lib/arm64:/data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/org.khizanalibrary.app
+12-25 21:17:18.240   525   537 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-25 21:17:18.267   525   902 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=5 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int) for 109ms
+12-25 21:17:18.274   525   608 W ActivityManager: Unable to start service Intent { cmp=com.google.android.as/aig } U=0: not found
+12-25 21:17:18.338   338   338 D Zygote  : Forked child process 2772
+12-25 21:17:18.338   525   555 W ActivityManager: Slow operation: 69ms so far, now at startProcess: returned from zygote!
+12-25 21:17:18.341   525   555 W ActivityManager: Slow operation: 72ms so far, now at startProcess: done updating battery stats
+12-25 21:17:18.341   525   555 W ActivityManager: Slow operation: 72ms so far, now at startProcess: building log message
+12-25 21:17:18.341   525   555 I ActivityManager: Start proc 2772:com.google.android.as.oss/u0a121 for service {com.google.android.as.oss/com.google.android.apps.miphone.astrea.grpc.AstreaGrpcService}
+12-25 21:17:18.341   525   555 W ActivityManager: Slow operation: 72ms so far, now at startProcess: starting to update pids map
+12-25 21:17:18.341   525   555 W ActivityManager: Slow operation: 73ms so far, now at startProcess: done updating pids map
+12-25 21:17:18.445  2650  2650 V GraphicsEnvironment: ANGLE GameManagerService for org.khizanalibrary.app: false
+12-25 21:17:18.445  2650  2650 V GraphicsEnvironment: org.khizanalibrary.app is not listed in per-application setting
+12-25 21:17:18.462  2650  2650 W ComponentDiscovery: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:18.462  2650  2650 W ComponentDiscovery: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:18.597   525   544 V WindowManager: Sent Transition #7 createdAt=12-25 21:17:17.188 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=org.khizanalibrary.app/.MainActivity } baseActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} topActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} origActivity=null realActivity=ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity} numActivities=1 lastActiveTime=43369 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{73a75d3 Task{c833ad1 #8 type=standard A=10192:org.khizanalibrary.app}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{7fca510 org.khizanalibrary.app.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-25 21:17:18.597   525   544 V WindowManager:     info={id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{73a75d3 Task{c833ad1 #8 type=standard A=10192:org.khizanalibrary.app}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x17002a4 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{b3d5809 Task{57b07a #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x809475a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{123717a token=android.os.Binder@5c869a5})/@0xc8aa583 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-25 21:17:18.672  1496  1496 I KeyboardDefManager: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:19.002   525   608 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=3 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 611ms
+12-25 21:17:19.002   525  2168 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=4 in android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String) for 611ms
+12-25 21:17:19.017   338   338 D Zygote  : Forked child process 2842
+12-25 21:17:19.105   525  2168 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10192. pid: 2650
+12-25 21:17:19.138   525   555 W ActivityManager: Slow operation: 131ms so far, now at startProcess: done updating battery stats
+12-25 21:17:19.138   525   555 W ActivityManager: Slow operation: 131ms so far, now at startProcess: building log message
+12-25 21:17:19.138   525   555 I ActivityManager: Start proc 2842:com.google.android.gms.unstable/u0a132 for service {com.google.android.gms/com.google.android.gms.droidguard.DroidGuardService}
+12-25 21:17:19.138   525   555 W ActivityManager: Slow operation: 131ms so far, now at startProcess: starting to update pids map
+12-25 21:17:19.138   525   555 W ActivityManager: Slow operation: 131ms so far, now at startProcess: done updating pids map
+12-25 21:17:19.209   525  1965 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10150. pid: 2694
+12-25 21:17:19.386   525  1623 W system_server: Long monitor contention with owner binder:525_D (1650) at int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int)(ActivityManagerService.java:13404) waiters=4 in void com.android.server.am.ActivityManagerService.addPackageDependency(java.lang.String) for 102ms
+12-25 21:17:19.438   525   541 D CoreBackPreview: Window{74dd56c u0 org.khizanalibrary.app/org.khizanalibrary.app.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c303415, mPriority=0, mIsAnimationCallback=false}
+12-25 21:17:19.459   525   537 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-25 21:17:19.503   525   537 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-25 21:17:19.504   525   537 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-25 21:17:19.506   525   537 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-25 21:17:19.581   525  2173 W ActivityManager: Slow operation: 60ms so far, now at startProcess: done starting proc!
+12-25 21:17:19.746   338   338 D Zygote  : Forked child process 2950
+12-25 21:17:19.748   525   555 W ActivityManager: Slow operation: 177ms so far, now at startProcess: returned from zygote!
+12-25 21:17:19.748   525   918 I ImeTracker: org.khizanalibrary.app:553d6a45: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-25 21:17:19.748   525   918 I ImeTracker: org.khizanalibrary.app:553d6a45: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-25 21:17:19.767   525   555 W ActivityManager: Slow operation: 196ms so far, now at startProcess: done updating battery stats
+12-25 21:17:19.767   525   555 W ActivityManager: Slow operation: 196ms so far, now at startProcess: building log message
+12-25 21:17:19.767   525   555 I ActivityManager: Start proc 2950:com.google.android.gm/u0a141 for content provider {com.google.android.gm/com.android.exchange.provider.ExchangeDirectoryProvider}
+12-25 21:17:19.767   525   555 W ActivityManager: Slow operation: 196ms so far, now at startProcess: starting to update pids map
+12-25 21:17:19.767   525   555 W ActivityManager: Slow operation: 197ms so far, now at startProcess: done updating pids map
+12-25 21:17:19.775  1496  1496 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=org.khizanalibrary.app fieldId=0 fieldName=null extras=null}, false)
+12-25 21:17:19.974   525   998 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10121. pid: 2772
+12-25 21:17:20.026   525   544 W system_server: Failed to determine oat file name for dex location /data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/base.apk: Dalvik cache directory does not exist
+12-25 21:17:20.026   525   544 W ziparchive: Unable to open '/data/app/~~ZahoBj7RZS7709ye65O7pA==/org.khizanalibrary.app-YkeO5BpzwcWHP5vEohKlOw==/base.dm': No such file or directory
+12-25 21:17:20.037   525   544 I ActivityTaskManager: Displayed org.khizanalibrary.app/.MainActivity for user 0: +2s536ms
+12-25 21:17:20.164   338   338 D Zygote  : Forked child process 2980
+12-25 21:17:20.165   525   555 I ActivityManager: Start proc 2980:com.google.android.partnersetup/u0a124 for broadcast {com.google.android.partnersetup/com.google.android.partnersetup.PhoneStateReceiver}
+12-25 21:17:20.177  2650  2979 I cr_VariationsUtils: Failed reading seed file "/data/user/0/org.khizanalibrary.app/app_webview/variations_seed_new"
+12-25 21:17:20.177  2650  2979 I cr_VariationsUtils: Failed reading seed file "/data/user/0/org.khizanalibrary.app/app_webview/variations_seed"
+12-25 21:17:20.213   338   338 D Zygote  : Forked child process 2997
+12-25 21:17:20.221   525   555 I ActivityManager: Start proc 2997:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-25 21:17:20.269   525   918 D CoreBackPreview: Window{aea066e u0 Splash Screen org.khizanalibrary.app EXITING}: Setting back callback null
+12-25 21:17:20.270   525   555 W ActivityManager: Slow operation: 86ms so far, now at startProcess: done updating pids map
+12-25 21:17:20.273   525  1650 W InputManager-JNI: Input channel object 'aea066e Splash Screen org.khizanalibrary.app (client)' was disposed without first being removed with the input manager!
+12-25 21:17:20.367  1059  1059 D CarrierSvcBindHelper: onPackageAdded: org.khizanalibrary.app
+12-25 21:17:20.406  1059  1349 D ImsResolver: maybeAddedImsService, packageName: org.khizanalibrary.app
+12-25 21:17:20.422  1059  1059 D CarrierSvcBindHelper: onPackageModified: org.khizanalibrary.app
+12-25 21:17:20.499  1059  1349 D ImsResolver: maybeAddedImsService, packageName: org.khizanalibrary.app
+12-25 21:17:20.857   999   999 I Zygote  : Entering forkRepeatedly native zygote loop
+12-25 21:17:20.887   525   912 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10124. pid: 2980
+12-25 21:17:20.950   999   999 D Zygote  : Forked child process 3068
+12-25 21:17:20.951   525   597 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10155. pid: 2476
+12-25 21:17:20.951   525   555 W ActivityManager: Slow operation: 504ms so far, now at startProcess: returned from zygote!
+12-25 21:17:20.955   525   555 W ActivityManager: Slow operation: 509ms so far, now at startProcess: done updating battery stats
+12-25 21:17:20.955   525   555 W ActivityManager: Slow operation: 509ms so far, now at startProcess: building log message
+12-25 21:17:20.955   525   555 I ActivityManager: Start proc 3068:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0}
+12-25 21:17:20.955   525   555 W ActivityManager: Slow operation: 509ms so far, now at startProcess: starting to update pids map
+12-25 21:17:20.955   525   555 W ActivityManager: Slow operation: 509ms so far, now at startProcess: done updating pids map
+12-25 21:17:21.085   525   597 D ConnectivityService: requestNetwork for uid/pid:10192/2650 activeRequest: null callbackRequest: 73 [NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 21:17:21.087   525   768 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:21.087   525   768 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:21.087   525   768 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:21.087   525   768 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=74, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:21.191   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 21:17:21.192   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 21:17:21.192   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 21:17:21.221   525   918 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10134. pid: 2997
+12-25 21:17:21.264   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 21:17:21.264   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 21:17:21.264   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 21:17:21.291  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:21.292  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:21.635   525   616 D ActivityManager: freezing 1515 com.android.carrierconfig
+12-25 21:17:21.786   525  2169 W system_server: Long monitor contention with owner CachedAppOptimizerThread (616) at void com.android.server.am.CachedAppOptimizer$FreezeHandler.freezeProcess(com.android.server.am.ProcessRecord)(CachedAppOptimizer.java:2312) waiters=0 in int com.android.server.am.ActivityManagerService.getUidState(int) for 134ms
+12-25 21:17:21.868   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 21:17:21.868   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 21:17:21.868   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 21:17:21.933   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 21:17:21.933   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 21:17:21.933   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 21:17:21.291  2650  2650 W zanalibrary.app: type=1400 audit(0.0:18): avc:  denied  { getattr } for  path="/dev/pmsg0" dev="tmpfs" ino=396 scontext=u:r:untrusted_app:s0:c192,c256,c512,c768 tcontext=u:object_r:pmsg_device:s0 tclass=chr_file permissive=0 app=org.khizanalibrary.app
+12-25 21:17:21.966   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-25 21:17:21.966   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-25 21:17:21.966   525   553 D AppWidgetServiceImpl: Provider info from ComponentInfo{com.android.chrome/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-25 21:17:21.988  3068  3068 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-25 21:17:21.990   525   998 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 99000. pid: 3068
+12-25 21:17:22.259   525   918 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.ActivityManagerService$MainHandler.handleMessage(android.os.Message)(ActivityManagerService.java:1846) waiters=0 in boolean com.android.server.am.OomAdjuster.updateOomAdjLocked(com.android.server.am.ProcessRecord, int) for 251ms
+12-25 21:17:22.260   525  2041 W system_server: Long monitor contention with owner binder:525_9 (918) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=1 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 254ms
+12-25 21:17:22.268   525   764 W system_server: Long monitor contention with owner binder:525_9 (918) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=3 in int com.android.server.am.ActivityManagerService.broadcastIntentWithFeature(android.app.IApplicationThread, java.lang.String, android.content.Intent, java.lang.String, android.content.IIntentReceiver, int, java.lang.String, android.os.Bundle, java.lang.String[], java.lang.String[], java.lang.String[], int, android.os.Bundle, boolean, boolean, int) for 253ms
+12-25 21:17:22.284   525  2092 W system_server: Long monitor contention with owner binder:525_9 (918) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=8 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 230ms
+12-25 21:17:22.292   525  1650 W system_server: Long monitor contention with owner binder:525_9 (918) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=11 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 225ms
+12-25 21:17:22.355   525   554 W ActivityManager: Slow operation: 53ms so far, now at startProcess: done starting proc!
+12-25 21:17:22.355   525   555 W ActivityManager: Slow operation: 53ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:22.384   338   338 D Zygote  : Forked child process 3211
+12-25 21:17:22.384   525   555 W ActivityManager: Slow operation: 82ms so far, now at startProcess: returned from zygote!
+12-25 21:17:22.384   525   555 W ActivityManager: Slow operation: 83ms so far, now at startProcess: done updating battery stats
+12-25 21:17:22.384   525   555 W ActivityManager: Slow operation: 83ms so far, now at startProcess: building log message
+12-25 21:17:22.384   525   555 I ActivityManager: Start proc 3211:com.google.android.documentsui/u0a99 for broadcast {com.google.android.documentsui/com.android.documentsui.PreBootReceiver}
+12-25 21:17:22.384   525   555 W ActivityManager: Slow operation: 83ms so far, now at startProcess: starting to update pids map
+12-25 21:17:22.384   525   555 W ActivityManager: Slow operation: 83ms so far, now at startProcess: done updating pids map
+12-25 21:17:22.688   525   597 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 2842
+12-25 21:17:22.812   338   338 D Zygote  : Forked child process 3253
+12-25 21:17:22.905   525   555 W ActivityManager: Slow operation: 169ms so far, now at startProcess: returned from zygote!
+12-25 21:17:22.905   525   616 D ActivityManager: freezing 1777 com.android.imsserviceentitlement
+12-25 21:17:22.940   525   555 W ActivityManager: Slow operation: 204ms so far, now at startProcess: done updating battery stats
+12-25 21:17:22.946   525   555 W ActivityManager: Slow operation: 210ms so far, now at startProcess: building log message
+12-25 21:17:22.946   525   555 I ActivityManager: Start proc 3253:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-25 21:17:22.946   525   555 W ActivityManager: Slow operation: 210ms so far, now at startProcess: starting to update pids map
+12-25 21:17:22.946   525   555 W ActivityManager: Slow operation: 210ms so far, now at startProcess: done updating pids map
+12-25 21:17:23.116   525   616 D ActivityManager: freezing 1750 com.google.android.googlesdksetup
+12-25 21:17:23.134   338   338 D Zygote  : Forked child process 3309
+12-25 21:17:23.181   525   555 W ActivityManager: Slow operation: 74ms so far, now at startProcess: done updating battery stats
+12-25 21:17:23.181   525   555 W ActivityManager: Slow operation: 74ms so far, now at startProcess: building log message
+12-25 21:17:23.181   525   555 I ActivityManager: Start proc 3309:com.google.android.tts/u0a149 for service {com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTtsService}
+12-25 21:17:23.181   525   555 W ActivityManager: Slow operation: 74ms so far, now at startProcess: starting to update pids map
+12-25 21:17:23.181   525   555 W ActivityManager: Slow operation: 74ms so far, now at startProcess: done updating pids map
+12-25 21:17:23.443   525   616 D ActivityManager: freezing 1321 com.android.cellbroadcastreceiver
+12-25 21:17:23.492   525   616 D ActivityManager: freezing 1273 com.google.android.cellbroadcastreceiver
+12-25 21:17:23.520   525  2041 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10134. pid: 3253
+12-25 21:17:23.632   525  1968 W system_server: Long monitor contention with owner binder:525_17 (2092) at boolean com.android.server.am.ActivityManagerService.isUserAMonkey()(ActivityManagerService.java:7276) waiters=0 in void com.android.server.am.ActivityManagerService.attachApplicationLocked(android.app.IApplicationThread, int, int, long) for 112ms
+12-25 21:17:23.632   525  1968 W ActivityManager: Slow operation: 113ms so far, now at attachApplicationLocked: before bindApplication
+12-25 21:17:23.683   525  1968 W ActivityManager: Slow operation: 163ms so far, now at attachApplicationLocked: immediately before bindApplication
+12-25 21:17:23.683   525  1968 W ActivityManager: Slow operation: 163ms so far, now at attachApplicationLocked: immediately after bindApplication
+12-25 21:17:23.683   525  1968 W ActivityManager: Slow operation: 163ms so far, now at attachApplicationLocked: after updateLruProcessLocked
+12-25 21:17:23.716   525  2041 W system_server: Long monitor contention with owner binder:525_11 (1968) at void com.android.server.am.ActivityManagerService.finishAttachApplicationInner(long, int, int)(ActivityManagerService.java:4940) waiters=1 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 195ms
+12-25 21:17:23.716   525  2415 W system_server: Long monitor contention with owner binder:525_11 (1968) at void com.android.server.am.ActivityManagerService.finishAttachApplicationInner(long, int, int)(ActivityManagerService.java:4940) waiters=2 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 194ms
+12-25 21:17:23.779   338   338 D Zygote  : Forked child process 3381
+12-25 21:17:23.781   525  2415 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10099. pid: 3211
+12-25 21:17:23.785   525   555 I ActivityManager: Start proc 3381:com.google.android.dialer/u0a128 for broadcast {com.google.android.dialer/com.android.dialer.theme.base.ThemeSettingReceiver}
+12-25 21:17:23.909  1702  1702 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.khizanalibrary.app], userId:[0], reason:[package is added.].
+12-25 21:17:24.128   525   544 I ActivityManager: Posting BOOT_COMPLETED user #0
+12-25 21:17:24.146   525   554 D SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.am.ActivityManagerService$Lifecycle
+12-25 21:17:24.146   525   554 V SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.am.ActivityManagerService$Lifecycle took to complete: 0ms
+12-25 21:17:24.349  3253  3424 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-25 21:17:24.564  1429  1429 E GmsCoreLogger: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:24.628   338   338 D Zygote  : Forked child process 3461
+12-25 21:17:24.629   525   555 W ActivityManager: Slow operation: 191ms so far, now at startProcess: returned from zygote!
+12-25 21:17:24.629   525   555 W ActivityManager: Slow operation: 191ms so far, now at startProcess: done updating battery stats
+12-25 21:17:24.629   525   555 W ActivityManager: Slow operation: 191ms so far, now at startProcess: building log message
+12-25 21:17:24.629   525   555 I ActivityManager: Start proc 3461:com.android.traceur/u0a116 for broadcast {com.android.traceur/com.android.traceur.Receiver}
+12-25 21:17:24.629   525   555 W ActivityManager: Slow operation: 191ms so far, now at startProcess: starting to update pids map
+12-25 21:17:24.629   525   555 W ActivityManager: Slow operation: 191ms so far, now at startProcess: done updating pids map
+12-25 21:17:24.637  2650  3462 D ProfileInstaller: Installing profile for org.khizanalibrary.app
+12-25 21:17:24.646   525  2037 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10149. pid: 3309
+12-25 21:17:25.029  1101  1144 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity}
+12-25 21:17:25.149   525  1785 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10116. pid: 3461
+12-25 21:17:25.601   525  1785 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10128. pid: 3381
+12-25 21:17:25.664   525   608 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10141. pid: 2950
+12-25 21:17:25.759   338   338 D Zygote  : Forked child process 3602
+12-25 21:17:25.761   525   555 W ActivityManager: Slow operation: 144ms so far, now at startProcess: returned from zygote!
+12-25 21:17:25.786  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name resolveLevel_and_idx
+12-25 21:17:25.786  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name p01
+12-25 21:17:25.786  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name p23
+12-25 21:17:25.786  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name fanPointAttrib
+12-25 21:17:25.886   525   555 W ActivityManager: Slow operation: 269ms so far, now at startProcess: done updating battery stats
+12-25 21:17:25.886   525   555 W ActivityManager: Slow operation: 269ms so far, now at startProcess: building log message
+12-25 21:17:25.886   525   555 I ActivityManager: Start proc 3602:com.google.android.onetimeinitializer/u0a125 for broadcast {com.google.android.onetimeinitializer/com.google.android.onetimeinitializer.OneTimeInitializerReceiver}
+12-25 21:17:25.886   525   555 W ActivityManager: Slow operation: 269ms so far, now at startProcess: starting to update pids map
+12-25 21:17:25.886   525   555 W ActivityManager: Slow operation: 270ms so far, now at startProcess: done updating pids map
+12-25 21:17:25.932   338   338 D Zygote  : Forked child process 3628
+12-25 21:17:25.946   525   555 I ActivityManager: Start proc 3628:com.android.carrierdefaultapp/u0a106 for broadcast {com.android.carrierdefaultapp/com.android.carrierdefaultapp.CarrierDefaultBroadcastReceiver}
+12-25 21:17:26.033  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:26.033  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:26.232  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:26.232  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:26.321  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:17:26.321  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:17:26.321  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:17:26.321  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:17:26.321  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:17:26.322  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:17:26.322  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:17:26.322  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:17:26.530  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:26.531  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:26.531  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCoverage
+12-25 21:17:26.531   525  1650 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10125. pid: 3602
+12-25 21:17:26.647  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:26.647  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:26.647  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inEllipseOffset
+12-25 21:17:26.647  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name inEllipseRadii
+12-25 21:17:26.741   525  2171 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10106. pid: 3628
+12-25 21:17:26.774  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:26.774  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:26.774  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inQuadEdge
+12-25 21:17:26.895  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name fillBounds
+12-25 21:17:26.895  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:26.895  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name locations
+12-25 21:17:27.016  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:27.026  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:27.026  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:17:27.132  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:27.132  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:27.132  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:17:27.229  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:27.230  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:27.230  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:17:27.317  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:27.318  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inCoverage
+12-25 21:17:27.330   525   554 D ActivityManager: sync unfroze 1777 com.android.imsserviceentitlement for 3
+12-25 21:17:27.333   525  1650 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.CachedAppOptimizer.unfreezeTemporarily(com.android.server.am.ProcessRecord, int, long)(CachedAppOptimizer.java:1362) waiters=0 in com.android.server.am.ProcessRecord com.android.server.am.ActivityManagerService.findAppProcess(android.os.IBinder, java.lang.String) for 422ms
+12-25 21:17:27.333   525   541 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.CachedAppOptimizer.unfreezeTemporarily(com.android.server.am.ProcessRecord, int, long)(CachedAppOptimizer.java:1362) waiters=1 in boolean com.android.server.am.ActivityManagerService.isAppStartModeDisabled(int, java.lang.String) for 400ms
+12-25 21:17:27.334   525   760 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.CachedAppOptimizer.unfreezeTemporarily(com.android.server.am.ProcessRecord, int, long)(CachedAppOptimizer.java:1362) waiters=2 in int com.android.server.am.ActivityManagerService.getUidState(int) for 392ms
+12-25 21:17:27.336   525  2171 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=3 in boolean com.android.server.am.ActivityManagerService.unbindService(android.app.IServiceConnection) for 370ms
+12-25 21:17:27.336   525   608 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=4 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int) for 342ms
+12-25 21:17:27.417   525   554 D ActivityManager: sync unfroze 1273 com.google.android.cellbroadcastreceiver for 3
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:17:27.429  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:17:27.454   338   338 D Zygote  : Forked child process 3696
+12-25 21:17:27.459   525   555 I ActivityManager: Start proc 3696:com.android.camera2/u0a147 for broadcast {com.android.camera2/com.android.camera.SetActivitiesCameraReceiver}
+12-25 21:17:27.672  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:17:27.673  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:17:27.882   338   338 D Zygote  : Forked child process 3728
+12-25 21:17:27.885   525   555 I ActivityManager: Start proc 3728:com.android.dynsystem/1000 for broadcast {com.android.dynsystem/com.android.dynsystem.BootCompletedReceiver}
+12-25 21:17:27.892  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:27.892  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:17:28.051  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:28.051  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:17:28.146  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:28.146  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:17:28.211   525  1623 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10147. pid: 3696
+12-25 21:17:28.258   338   338 D Zygote  : Forked child process 3762
+12-25 21:17:28.327  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:28.327  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:28.327  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:17:28.460   525   597 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 3728
+12-25 21:17:28.465  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:28.469  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:28.469  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:17:28.623   846   933 E KeyguardUpdateMonitorLog: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:28.634  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:28.634  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:28.634  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name localCoord
+12-25 21:17:28.663   525   555 W ActivityManager: Slow operation: 423ms so far, now at startProcess: done updating battery stats
+12-25 21:17:28.663   525   555 W ActivityManager: Slow operation: 423ms so far, now at startProcess: building log message
+12-25 21:17:28.664   525   555 I ActivityManager: Start proc 3762:com.android.intentresolver/u0a92 for broadcast {com.android.intentresolver/com.android.intentresolver.ChooserActivityReEnabler}
+12-25 21:17:28.664   525   555 W ActivityManager: Slow operation: 423ms so far, now at startProcess: starting to update pids map
+12-25 21:17:28.664   525   555 W ActivityManager: Slow operation: 423ms so far, now at startProcess: done updating pids map
+12-25 21:17:28.675   338   338 D Zygote  : Forked child process 3795
+12-25 21:17:28.680   525   555 I ActivityManager: Start proc 3795:com.android.dynsystem:dynsystem/1000 for service {com.android.dynsystem/com.android.dynsystem.DynamicSystemInstallationService}
+12-25 21:17:28.687   338   338 D Zygote  : Forked child process 3797
+12-25 21:17:28.715  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:28.715  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:17:28.769   525   555 W ActivityManager: Slow operation: 100ms so far, now at startProcess: done updating battery stats
+12-25 21:17:28.769   525   555 W ActivityManager: Slow operation: 100ms so far, now at startProcess: building log message
+12-25 21:17:28.769   525   555 I ActivityManager: Start proc 3797:com.android.nfc/1027 for broadcast {com.android.nfc/com.android.nfc.NfcBootCompletedReceiver}
+12-25 21:17:28.769   525   555 W ActivityManager: Slow operation: 100ms so far, now at startProcess: starting to update pids map
+12-25 21:17:28.770   525   555 W ActivityManager: Slow operation: 101ms so far, now at startProcess: done updating pids map
+12-25 21:17:28.797   525   998 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10092. pid: 3762
+12-25 21:17:28.908   525  2040 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10120; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<f63593b com.google.android.apps.wellbeing.action.SCREEN_TURNING_OFF/u0,reasonCode:UNKNOWN,duration:20000,callingUid:10120>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 21:17:28.965  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:28.968  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:28.969  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inTextureCoords
+12-25 21:17:29.005   846   933 E KeyguardUpdateMonitorLog: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:29.220   525   579 I ActivityManager: Killing 3762:com.android.intentresolver/u0a92 (adj 905): change com.android.intentresolver
+12-25 21:17:29.228   525   554 I ActivityManager: reportOnUserCompletedEvent(0): stored=10, eligible=111
+12-25 21:17:29.236   525  2172 W system_server: Long monitor contention with owner PackageManager (579) at int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[], java.util.function.BiFunction, android.os.Bundle)(ActivityManagerService.java:18097) waiters=2 in void com.android.server.am.ActivityManagerService.publishService(android.os.IBinder, android.content.Intent, android.os.IBinder) for 228ms
+12-25 21:17:29.244   338   338 I Zygote  : Process 3762 exited due to signal 9 (Killed)
+12-25 21:17:29.253   525   918 V ActivityManager: Got obituary of 3762:com.android.intentresolver
+12-25 21:17:29.253   525   616 D ActivityManager: freezing 2021 com.android.printspooler
+12-25 21:17:29.326   525  3850 D SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.am.ActivityManagerService$Lifecycle
+12-25 21:17:29.326   525  3850 V SystemServerTimingAsync: ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.am.ActivityManagerService$Lifecycle took to complete: 0ms
+12-25 21:17:29.339   525   545 W Looper  : Slow dispatch took 236ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@42d7440 m=0
+12-25 21:17:29.362   525  1968 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1000. pid: 3795
+12-25 21:17:29.461   525  2170 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 1027. pid: 3797
+12-25 21:17:29.651  1702  1702 I AiAiEcho: AppFetcherImpl onPackageChanged org.khizanalibrary.app.
+12-25 21:17:29.656  1702  3196 I AiAiEcho: AppIndexer Package:[org.khizanalibrary.app] UserProfile:[0] Enabled:[true].
+12-25 21:17:29.656  1702  3196 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.khizanalibrary.app], userId:[0], reason:[package is updated.].
+12-25 21:17:29.674   525   911 D ConnectivityService: requestNetwork for uid/pid:10192/2650 activeRequest: null callbackRequest: 90 [NetworkRequest [ REQUEST id=91, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-25 21:17:29.687   525   768 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=91, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:29.687   525   768 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=91, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:29.687   525   768 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=91, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:29.687   525   768 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=91, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app UnderlyingNetworks: Null] ]
+12-25 21:17:29.689   525   609 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=0 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int) for 183ms
+12-25 21:17:29.690   525   998 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=1 in boolean com.android.server.am.ActivityManagerService.stopServiceToken(android.content.ComponentName, android.os.IBinder, int) for 181ms
+12-25 21:17:29.713  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name radii_selector
+12-25 21:17:29.714   525   918 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-25 21:17:29.731  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name corner_and_radius_outsets
+12-25 21:17:29.731  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name aa_bloat_and_coverage
+12-25 21:17:29.731  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name radii_x
+12-25 21:17:29.732  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 4 name radii_y
+12-25 21:17:29.732  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 5 name skew
+12-25 21:17:29.732  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 6 name translate_and_localrotate
+12-25 21:17:29.732  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 7 name color
+12-25 21:17:29.909   525   545 W Looper  : Slow dispatch took 194ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@42d7440 m=0
+12-25 21:17:29.931   525   616 W system_server: Long monitor contention with owner binder:525_13 (2039) at android.content.ComponentName com.android.server.am.ActivityManagerService$LocalService.startServiceInPackage(int, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, android.app.BackgroundStartPrivileges)(ActivityManagerService.java:18140) waiters=6 in void com.android.server.am.CachedAppOptimizer$FreezeHandler.handleMessage(android.os.Message) for 162ms
+12-25 21:17:29.931   525   616 D ActivityManager: freezing 2694 com.android.chrome
+12-25 21:17:29.934   525  1966 W system_server: Long monitor contention with owner binder:525_13 (2039) at android.content.ComponentName com.android.server.am.ActivityManagerService$LocalService.startServiceInPackage(int, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, android.app.BackgroundStartPrivileges)(ActivityManagerService.java:18140) waiters=9 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 129ms
+12-25 21:17:29.945   525   918 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@9a70fbc
+12-25 21:17:30.002  2650  2893 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=a0a37eb4-64f8-4f00-ac59-9e111f4c9408, tags={ org.khizanalibrary.app.android.NewsWorker } ]
+12-25 21:17:30.046  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name pts01Attr
+12-25 21:17:30.047  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name pts23Attr
+12-25 21:17:30.047  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name argsAttr
+12-25 21:17:30.190   525   554 I ActivityManager: com.android.shell is exempt from freezer
+12-25 21:17:30.245   338   338 D Zygote  : Forked child process 3895
+12-25 21:17:30.276   525   555 W ActivityManager: Slow operation: 86ms so far, now at startProcess: returned from zygote!
+12-25 21:17:30.308   525  2092 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:559) waiters=3 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 241ms
+12-25 21:17:30.312   525  1623 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:559) waiters=4 in void com.android.server.am.ActivityManagerService.publishService(android.os.IBinder, android.content.Intent, android.os.IBinder) for 244ms
+12-25 21:17:30.447  1059  1059 D CarrierSvcBindHelper: onPackageModified: org.khizanalibrary.app
+12-25 21:17:30.485  1059  1349 D ImsResolver: maybeAddedImsService, packageName: org.khizanalibrary.app
+12-25 21:17:30.658   525   545 W Looper  : Slow dispatch took 463ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=68
+12-25 21:17:30.659   525   545 W Looper  : Slow delivery took 351ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@42d7440 m=0
+12-25 21:17:30.835   525  1968 W ActivityManager: Slow operation: 645ms so far, now at startProcess: done updating battery stats
+12-25 21:17:30.835   525  1968 W ActivityManager: Slow operation: 645ms so far, now at startProcess: building log message
+12-25 21:17:30.835   525  1968 I ActivityManager: Start proc 3895:com.android.shell/2000 for broadcast {com.android.shell/com.android.shell.HeapDumpReceiver}
+12-25 21:17:30.835   525  1968 W ActivityManager: Slow operation: 645ms so far, now at startProcess: starting to update pids map
+12-25 21:17:30.835   525  1968 W ActivityManager: Slow operation: 645ms so far, now at startProcess: done updating pids map
+12-25 21:17:30.876   525   579 I ActivityManager: Killing 3797:com.android.nfc/1027 (adj 905): change com.android.nfc
+12-25 21:17:30.882   525  2092 V ActivityManager: Got obituary of 3797:com.android.nfc
+12-25 21:17:30.884   338   338 D Zygote  : Forked child process 3924
+12-25 21:17:30.884   338   338 I Zygote  : Process 3797 exited due to signal 9 (Killed)
+12-25 21:17:30.885  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name inPosition
+12-25 21:17:30.886  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name inColor
+12-25 21:17:30.886  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name inCircleEdge
+12-25 21:17:30.915   525   555 W ActivityManager: Slow operation: 76ms so far, now at startProcess: done updating battery stats
+12-25 21:17:30.915   525   555 W ActivityManager: Slow operation: 76ms so far, now at startProcess: building log message
+12-25 21:17:30.916   525   555 I ActivityManager: Start proc 3924:com.google.android.rkpdapp/u0a173 for service {com.google.android.rkpdapp/com.android.rkpdapp.service.RemoteProvisioningService}
+12-25 21:17:30.916   525   555 W ActivityManager: Slow operation: 76ms so far, now at startProcess: starting to update pids map
+12-25 21:17:30.916   525   555 W ActivityManager: Slow operation: 76ms so far, now at startProcess: done updating pids map
+12-25 21:17:30.974  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:30.975  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:17:30.983   525   902 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 2000. pid: 3895
+12-25 21:17:31.111  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:31.114  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name localCoord
+12-25 21:17:31.275   338   338 D Zygote  : Forked child process 3966
+12-25 21:17:31.275   525   555 I ActivityManager: Start proc 3966:com.google.android.configupdater/u0a129 for broadcast {com.google.android.configupdater/com.google.android.configupdater.MainReceiver}
+12-25 21:17:31.305  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name position
+12-25 21:17:31.305  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name color
+12-25 21:17:31.573   525   562 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:559) waiters=2 in boolean com.android.server.am.ActivityManagerService$LocalService.isProfileOwner(int) for 140ms
+12-25 21:17:31.573   525  2042 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:559) waiters=3 in android.app.ContentProviderHolder com.android.server.am.ContentProviderHelper.getContentProviderImpl(android.app.IApplicationThread, java.lang.String, android.os.IBinder, int, java.lang.String, java.lang.String, boolean, int) for 140ms
+12-25 21:17:31.589   525   545 W Looper  : Slow dispatch took 190ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=68
+12-25 21:17:31.630   525  2040 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10173. pid: 3924
+12-25 21:17:31.799   525   579 E ActivityManager: Unable to freeze binder for 2950: -11
+12-25 21:17:31.815   525   579 I ActivityManager: Killing 2950:com.google.android.gm/u0a141 (adj 0): change com.google.android.gm
+12-25 21:17:32.025   525   579 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.UpgradeJob$UpgradeJobService in 1000ms for connection
+12-25 21:17:32.025   525   579 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.BootCompletedJob$BootCompletedJobService in 10999ms for connection
+12-25 21:17:32.025   525   579 W ActivityManager: Scheduling restart of crashed service com.google.android.gm/com.android.email.job.MigrateDaJob$MigrateDaJobService in 20999ms for connection
+12-25 21:17:32.027   525  2415 W ActivityManager: finishReceiver: no app for android.os.BinderProxy@f03d0a9
+12-25 21:17:32.027   525  1221 W system_server: Long monitor contention with owner PackageManager (579) at android.util.Pair com.android.server.am.ProcessList.getNumForegroundServices()(ProcessList.java:5416) waiters=3 in android.content.Intent com.android.server.am.ActivityManagerService.registerReceiverWithFeature(android.app.IApplicationThread, java.lang.String, java.lang.String, java.lang.String, android.content.IIntentReceiver, android.content.IntentFilter, java.lang.String, int, int) for 226ms
+12-25 21:17:32.029   525   616 D ActivityManager: freezing 2980 com.google.android.partnersetup
+12-25 21:17:32.037   525   545 W Looper  : Slow dispatch took 447ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@42d7440 m=0
+12-25 21:17:32.260   525  2169 W system_server: Long monitor contention with owner CachedAppOptimizerThread (616) at void com.android.server.am.CachedAppOptimizer$FreezeHandler.freezeProcess(com.android.server.am.ProcessRecord)(CachedAppOptimizer.java:2312) waiters=0 in boolean com.android.server.am.ActivityManagerService.isUidActive(int, java.lang.String) for 219ms
+12-25 21:17:32.328   525   545 W Looper  : Slow delivery took 465ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=68
+12-25 21:17:32.328   525   545 W Looper  : Slow dispatch took 291ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=null m=68
+12-25 21:17:32.381   525  2415 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10129. pid: 3966
+12-25 21:17:32.499  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 0 name resolveLevel_and_idx
+12-25 21:17:32.593   525   554 D ActivityManager: sync unfroze 2980 com.google.android.partnersetup for 3
+12-25 21:17:32.629  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 1 name p01
+12-25 21:17:32.630  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 2 name p23
+12-25 21:17:32.630  2650  2903 I RustStdoutStderr: s_glBindAttribLocation: bind attrib 3 name fanPointAttrib
+12-25 21:17:32.646   525   537 W JavaBinder: BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-25 21:17:32.832   338   338 I Zygote  : Process 2950 exited due to signal 9 (Killed)
+12-25 21:17:32.832   525  2039 V ActivityManager: Got obituary of 2950:com.google.android.gm
+12-25 21:17:33.199   338   338 D Zygote  : Forked child process 4077
+12-25 21:17:33.205   525   555 I ActivityManager: Start proc 4077:com.google.android.projection.gearhead:shared/u0a123 for broadcast {com.google.android.projection.gearhead/com.google.android.apps.auto.components.app.fzero.FzeroReceiver}
+12-25 21:17:33.655  1460  1656 I IntentFilterIntentOp: Verifying IntentFilter. verificationId:5 scheme:"https" hosts:"khizanalibrary.org www.khizanalibrary.org" package:"org.khizanalibrary.app". [CONTEXT service_id=244 ]
+12-25 21:17:33.770   525  2042 W ActivityManager: Slow operation: 70ms so far, now at finishAttachApplicationInner: after dispatching broadcasts
+12-25 21:17:33.900   525  2158 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10123. pid: 4077
+12-25 21:17:33.916   525   554 D ActivityManager: sync unfroze 2694 com.android.chrome for 10
+12-25 21:17:33.951   338   338 D Zygote  : Forked child process 4120
+12-25 21:17:33.996   525   555 W ActivityManager: Slow operation: 56ms so far, now at startProcess: done updating battery stats
+12-25 21:17:33.996   525   555 W ActivityManager: Slow operation: 57ms so far, now at startProcess: building log message
+12-25 21:17:33.996   525   555 I ActivityManager: Start proc 4120:com.google.android.gm/u0a141 for broadcast {com.google.android.gm/com.google.android.libraries.internal.growth.growthkit.tiktok.GrowthKitBootCompletedListener_Receiver}
+12-25 21:17:33.996   525   555 W ActivityManager: Slow operation: 57ms so far, now at startProcess: starting to update pids map
+12-25 21:17:33.996   525   555 W ActivityManager: Slow operation: 57ms so far, now at startProcess: done updating pids map
+12-25 21:17:34.236   525   760 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10120; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<95865d1 android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 21:17:34.266  1460  3408 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 21:17:34.512  2842  2852 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:34.512  2842  2852 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:34.797   525   616 D ActivityManager: freezing 3253 com.google.android.webview:webview_apk
+12-25 21:17:34.813   525  1785 E ActivityManager: Sending non-protected broadcast com.android.settings.battery.action.PERIODIC_JOB_RECHECK from system 1060:com.android.settings/1000 pkg com.android.settings
+12-25 21:17:34.813   525  1785 E ActivityManager: java.lang.Throwable
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at com.android.server.am.ActivityManagerService.checkBroadcastFromSystem(ActivityManagerService.java:14306)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at com.android.server.am.ActivityManagerService.broadcastIntentLockedTraced(ActivityManagerService.java:15131)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at com.android.server.am.ActivityManagerService.broadcastIntentLocked(ActivityManagerService.java:14370)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at com.android.server.am.ActivityManagerService.broadcastIntentWithFeature(ActivityManagerService.java:15336)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at android.app.IActivityManager$Stub.onTransact(IActivityManager.java:2653)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at com.android.server.am.ActivityManagerService.onTransact(ActivityManagerService.java:2720)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at android.os.Binder.execTransactInternal(Binder.java:1339)
+12-25 21:17:34.813   525  1785 E ActivityManager: 	at android.os.Binder.execTransact(Binder.java:1275)
+12-25 21:17:34.990   525  2170 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10141. pid: 4120
+12-25 21:17:35.259   338   338 D Zygote  : Forked child process 4248
+12-25 21:17:35.265   525   555 I ActivityManager: Start proc 4248:com.google.android.settings.intelligence/u0a118 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}
+12-25 21:17:35.665  1769  1769 W SnapshotHandler: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:36.052   525   616 D ActivityManager: freezing 3381 com.google.android.dialer
+12-25 21:17:36.321  1702  1702 I AiAiEcho: AppFetcherImpl onPackageChanged org.khizanalibrary.app.
+12-25 21:17:36.323  1702  3872 I AiAiEcho: AppIndexer Package:[org.khizanalibrary.app] UserProfile:[0] Enabled:[true].
+12-25 21:17:36.323  1702  3872 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.khizanalibrary.app], userId:[0], reason:[package is updated.].
+12-25 21:17:36.383   525  2415 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 4248
+12-25 21:17:36.511   525   579 E ActivityManager: Unable to freeze binder for 4248: -11
+12-25 21:17:36.555   525   579 I ActivityManager: Killing 4248:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-25 21:17:36.569   525   597 W ActivityManager: finishReceiver: no app for android.os.BinderProxy@51443f
+12-25 21:17:36.570   338   338 I Zygote  : Process 4248 exited due to signal 9 (Killed)
+12-25 21:17:36.579   525   554 W ActivityManager: ProcessRecord{d48876c 0:com.google.android.settings.intelligence/u0a118} is attached to a previous process 4248
+12-25 21:17:36.581   525  2168 V ActivityManager: Got obituary of 4248:com.google.android.settings.intelligence
+12-25 21:17:36.588   525   579 I ActivityManager: Killing 0:com.google.android.settings.intelligence/u0a118 (adj -10000): change com.google.android.settings.intelligence
+12-25 21:17:36.602   338   338 D Zygote  : Forked child process 4350
+12-25 21:17:36.605   525   555 W ActivityManager: ProcessRecord{f6f2536 0:com.google.android.settings.intelligence/u0a118} start not valid, killing pid=4350, killedByAm=true;No entry in mProcessNames;pendingStart=false;
+12-25 21:17:36.626   338   338 D Zygote  : Forked child process 4354
+12-25 21:17:36.632   338   338 I Zygote  : Process 4350 exited due to signal 9 (Killed)
+12-25 21:17:36.632   525   555 I ActivityManager: Start proc 4354:com.google.android.settings.intelligence/u0a118 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.contextualcards.impl.JobBootBroadcastReceiver}
+12-25 21:17:36.815   525   616 D ActivityManager: freezing 3628 com.android.carrierdefaultapp
+12-25 21:17:36.929   525  2092 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 4354
+12-25 21:17:37.068  1460  4128 I BlockstoreStorage: Clearing Blockstore Data for package org.khizanalibrary.app [CONTEXT service_id=258 ]
+12-25 21:17:37.164  2842  2909 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:37.168  2842  2909 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:37.349   525   544 I ActivityManager: Finished processing BOOT_COMPLETED for u0
+12-25 21:17:37.496  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:37.642  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:37.659  2842  3571 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:37.659  2842  3571 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:37.664  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:38.360  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:38.369  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:38.440  1101  1144 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{org.khizanalibrary.app/org.khizanalibrary.app.MainActivity}
+12-25 21:17:38.635  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:38.669  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:39.067  2842  3594 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:39.071  2842  3594 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:39.264   525   616 D ActivityManager: freezing 2997 com.google.android.webview:webview_service
+12-25 21:17:39.465   525   579 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=0 in int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[], java.util.function.BiFunction, android.os.Bundle) for 190ms
+12-25 21:17:39.468   525  2042 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=1 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 181ms
+12-25 21:17:39.689  1059  1059 D CarrierSvcBindHelper: onPackageModified: org.khizanalibrary.app
+12-25 21:17:39.693  1059  1349 D ImsResolver: maybeAddedImsService, packageName: org.khizanalibrary.app
+12-25 21:17:39.758   338   338 D Zygote  : Forked child process 4483
+12-25 21:17:39.841   525   555 W ActivityManager: Slow operation: 97ms so far, now at startProcess: done updating battery stats
+12-25 21:17:39.870   525   555 W ActivityManager: Slow operation: 107ms so far, now at startProcess: building log message
+12-25 21:17:39.874   525   555 I ActivityManager: Start proc 4483:com.android.emergency/u0a167 for content provider {com.android.emergency/com.android.emergency.EmergencySearchIndexablesProvider}
+12-25 21:17:39.875   525   555 W ActivityManager: Slow operation: 131ms so far, now at startProcess: starting to update pids map
+12-25 21:17:39.875   525   555 W ActivityManager: Slow operation: 131ms so far, now at startProcess: done updating pids map
+12-25 21:17:39.875   525   555 W ActivityManager: Slow operation: 119ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:39.899   338   338 D Zygote  : Forked child process 4500
+12-25 21:17:39.901   525   555 W ActivityManager: Slow operation: 145ms so far, now at startProcess: returned from zygote!
+12-25 21:17:39.901   525   555 W ActivityManager: Slow operation: 145ms so far, now at startProcess: done updating battery stats
+12-25 21:17:39.901   525   555 W ActivityManager: Slow operation: 145ms so far, now at startProcess: building log message
+12-25 21:17:39.901   525   555 I ActivityManager: Start proc 4500:com.google.android.apps.messaging/u0a130 for content provider {com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}
+12-25 21:17:39.901   525   555 W ActivityManager: Slow operation: 146ms so far, now at startProcess: starting to update pids map
+12-25 21:17:39.901   525   555 W ActivityManager: Slow operation: 146ms so far, now at startProcess: done updating pids map
+12-25 21:17:39.901   525   555 W ActivityManager: Slow operation: 81ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:40.006   338   338 D Zygote  : Forked child process 4502
+12-25 21:17:40.008   525   555 W ActivityManager: Slow operation: 187ms so far, now at startProcess: returned from zygote!
+12-25 21:17:40.111   525   555 W ActivityManager: Slow operation: 290ms so far, now at startProcess: done updating battery stats
+12-25 21:17:40.111   525   555 W ActivityManager: Slow operation: 290ms so far, now at startProcess: building log message
+12-25 21:17:40.111   525   555 I ActivityManager: Start proc 4502:com.google.android.gms.ui/u0a132 for content provider {com.google.android.gms/com.google.android.gms.accountsettings.content.SettingsSearchContentProvider}
+12-25 21:17:40.111   525   555 W ActivityManager: Slow operation: 290ms so far, now at startProcess: starting to update pids map
+12-25 21:17:40.111   525   555 W ActivityManager: Slow operation: 290ms so far, now at startProcess: done updating pids map
+12-25 21:17:40.111   525   555 W ActivityManager: Slow operation: 287ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:40.120   338   338 D Zygote  : Forked child process 4538
+12-25 21:17:40.123   525   555 W ActivityManager: Slow operation: 299ms so far, now at startProcess: returned from zygote!
+12-25 21:17:40.135   525   555 W ActivityManager: Slow operation: 311ms so far, now at startProcess: done updating battery stats
+12-25 21:17:40.135   525   555 W ActivityManager: Slow operation: 311ms so far, now at startProcess: building log message
+12-25 21:17:40.135   525   555 I ActivityManager: Start proc 4538:com.google.android.healthconnect.controller/u0a176 for content provider {com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}
+12-25 21:17:40.135   525   555 W ActivityManager: Slow operation: 311ms so far, now at startProcess: starting to update pids map
+12-25 21:17:40.139   525   555 W ActivityManager: Slow operation: 315ms so far, now at startProcess: done updating pids map
+12-25 21:17:40.139   525   555 W ActivityManager: Slow operation: 309ms so far, now at startProcess: asking zygote to start proc
+12-25 21:17:40.165   338   338 D Zygote  : Forked child process 4541
+12-25 21:17:40.167   525   555 W ActivityManager: Slow operation: 338ms so far, now at startProcess: returned from zygote!
+12-25 21:17:40.171   525   555 W ActivityManager: Slow operation: 342ms so far, now at startProcess: done updating battery stats
+12-25 21:17:40.171   525   555 W ActivityManager: Slow operation: 342ms so far, now at startProcess: building log message
+12-25 21:17:40.171   525   555 I ActivityManager: Start proc 4541:com.google.android.marvin.talkback/u0a138 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+12-25 21:17:40.171   525   555 W ActivityManager: Slow operation: 342ms so far, now at startProcess: starting to update pids map
+12-25 21:17:40.171   525   555 W ActivityManager: Slow operation: 342ms so far, now at startProcess: done updating pids map
+12-25 21:17:40.176   525  1650 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10167. pid: 4483
+12-25 21:17:40.373  2842  3594 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:40.499  2842  3594 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:40.552   525  2040 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10130. pid: 4500
+12-25 21:17:40.680   525   912 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10176. pid: 4538
+12-25 21:17:40.784   525  2040 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 4502
+12-25 21:17:40.836   525  2170 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10138. pid: 4541
+12-25 21:17:41.241   525   545 W Looper  : Slow dispatch took 353ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@42d7440 m=0
+12-25 21:17:41.241   525   545 W Looper  : Slow delivery took 353ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@42d7440 m=0
+12-25 21:17:41.331   525  2040 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10130; uidState: CEM ; uidBFSL: n/a; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_FGS_PERMISSION; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 21:17:41.371   525   608 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-25 21:17:41.661   525   554 W system_server: Long monitor contention with owner binder:525_4 (608) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13195) waiters=0 in boolean com.android.server.am.BroadcastQueueModernImpl.lambda$new$0(android.os.Message) for 103ms
+12-25 21:17:42.660  1702  1702 I AiAiEcho: AppFetcherImpl onPackageChanged org.khizanalibrary.app.
+12-25 21:17:42.674  1702  3196 I AiAiEcho: AppIndexer Package:[org.khizanalibrary.app] UserProfile:[0] Enabled:[true].
+12-25 21:17:42.674  1702  3196 I AiAiEcho: AppFetcherImplV2 updateApps package:[org.khizanalibrary.app], userId:[0], reason:[package is updated.].
+12-25 21:17:43.332   525   616 D ActivityManager: freezing 3309 com.google.android.tts
+12-25 21:17:43.585  2842  3571 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:43.585  2842  3571 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:44.952   525   616 D ActivityManager: freezing 2174 com.android.externalstorage
+12-25 21:17:45.348  2842  3594 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:45.354  2842  3594 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:46.183  2842  2909 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:46.188  2842  2909 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:46.469  1460  3408 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 21:17:48.598  2842  2909 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:48.602  2842  2909 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:49.074  2842  3571 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:49.078  2842  3571 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:51.473  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:51.500  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:51.561  1060  1081 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:17:53.066   338   338 D Zygote  : Forked child process 4820
+12-25 21:17:53.075   525   555 I ActivityManager: Start proc 4820:com.google.android.googlequicksearchbox/u0a131 for broadcast {com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-25 21:17:53.108   525   554 D ActivityManager: sync unfroze 3309 com.google.android.tts for 3
+12-25 21:17:53.121   525   616 D ActivityManager: freezing 3211 com.google.android.documentsui
+12-25 21:17:53.128   525   616 D ActivityManager: freezing 1149 com.android.bluetooth
+12-25 21:17:53.236   525  2171 W ActivityManager: Receiver with filter android.content.IntentFilter@26483b7 already registered for pid 4820, callerPackage is com.google.android.googlequicksearchbox
+12-25 21:17:53.432   525   902 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10131. pid: 4820
+12-25 21:17:55.968   525   616 D ActivityManager: freezing 3602 com.google.android.onetimeinitializer
+12-25 21:17:57.141  2842  3571 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:17:57.141  2842  3571 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:17:57.266   525   616 D ActivityManager: freezing 4538 com.google.android.healthconnect.controller
+12-25 21:17:57.267   525   616 D ActivityManager: freezing 4541 com.google.android.marvin.talkback
+12-25 21:17:57.663   525   616 D ActivityManager: freezing 3696 com.android.camera2
+12-25 21:17:57.861   525   616 D ActivityManager: freezing 1273 com.google.android.cellbroadcastreceiver
+12-25 21:17:57.892   525   616 D ActivityManager: freezing 1777 com.android.imsserviceentitlement
+12-25 21:17:58.174  4500  4936 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@32cf66c
+12-25 21:17:58.684   525  2039 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-25 21:17:58.776   525   616 D ActivityManager: freezing 1982 com.android.providers.calendar
+12-25 21:17:58.780   525  2037 W ActivityManager: Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-25 21:17:58.937  1709  1709 E VS.BluetoothShim: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:17:59.021   525  1785 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.googlequicksearchbox; callingUid: 10131; uidState: BFGS; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.googlequicksearchbox/com.google.android.libraries.mdi.download.foreground.sting.ForegroundDownloadService (has extras) }; code:ACTIVITY_STARTER; tempAllowListReason:<null>; targetSdkVersion:31; callerTargetSdkVersion:31; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 21:17:59.428   525   616 D ActivityManager: freezing 3795 com.android.dynsystem:dynsystem
+12-25 21:17:59.446   525   616 D ActivityManager: freezing 3728 com.android.dynsystem
+12-25 21:17:59.446   525   616 D ActivityManager: freezing 2216 com.android.keychain
+12-25 21:17:59.447   525   616 D ActivityManager: freezing 2354 com.android.localtransport
+12-25 21:17:59.593   338   338 D Zygote  : Forked child process 4970
+12-25 21:17:59.597   525   555 I ActivityManager: Start proc 4970:com.google.android.apps.messaging:rcs/u0a130 for service {com.google.android.apps.messaging/com.google.android.ims.service.JibeService}
+12-25 21:17:59.844   525   998 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10130. pid: 4970
+12-25 21:18:00.471  4970  4970 E BugleRcsEngine: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:18:00.531   525   554 D ActivityManager: sync unfroze 3381 com.google.android.dialer for 3
+12-25 21:18:01.311  4970  4970 E BugleRcsEngine: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:971)
+12-25 21:18:01.645   525  2092 W ActivityManager: Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE pkg=com.android.vending } U=0: not found
+12-25 21:18:02.322   338   338 D Zygote  : Forked child process 5054
+12-25 21:18:02.350   525   555 I ActivityManager: Start proc 5054:com.google.android.webview/u0a134 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-25 21:18:02.501   525  2173 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10134. pid: 5054
+12-25 21:18:03.266   525   998 I ActivityManager: Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10142; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-25 21:18:03.302   525   998 W ActivityManager: Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-25 21:18:03.812   525   616 D ActivityManager: freezing 4077 com.google.android.projection.gearhead:shared
+12-25 21:18:04.003   525   616 D ActivityManager: freezing 2694 com.android.chrome
+12-25 21:18:04.005   525   616 D ActivityManager: freezing 1773 com.google.android.youtube
+12-25 21:18:04.993   525   554 D ActivityManager: sync unfroze 4541 com.google.android.marvin.talkback for 3
+12-25 21:18:04.996   525  2170 W system_server: Long monitor contention with owner ActivityManager (554) at void com.android.server.am.BroadcastQueueModernImpl.checkPendingColdStartValidity()(BroadcastQueueModernImpl.java:551) waiters=0 in void com.android.server.am.ActivityManagerService.serviceDoneExecuting(android.os.IBinder, int, int, int) for 113ms
+12-25 21:18:05.001   525   616 D ActivityManager: freezing 4502 com.google.android.gms.ui
+12-25 21:18:05.545   338   338 W Zygote  : forkRepeatedly terminated due to non-simple command
+12-25 21:18:05.545   338   338 D Zygote  : mbuffer starts with 1 , nice name is , mEnd = 35, mNext = 35, mLinesLeft = 0, mFd = 6
+12-25 21:18:05.686  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.702  1060  1092 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.738  1060  1092 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.754  1060  1092 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.762   525   912 W ActivityManager: Unable to start service Intent { act=android.settings.hats.START_SERVICE pkg=com.google.android.settings.intelligence (has extras) } U=0: not found
+12-25 21:18:05.793   525   579 E ActivityManager: Unable to freeze binder for 4354: -11
+12-25 21:18:05.793   525   579 I ActivityManager: Killing 4354:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-25 21:18:05.795   525   579 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
+12-25 21:18:05.795   525   579 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 11000ms for connection
+12-25 21:18:05.795   525   579 W ActivityManager: Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 21000ms for connection
+12-25 21:18:05.802  1060  1092 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.832   338   338 I Zygote  : Process 4354 exited due to signal 9 (Killed)
+12-25 21:18:05.852   525  2173 V ActivityManager: Got obituary of 4354:com.google.android.settings.intelligence
+12-25 21:18:05.858   525   525 E JobServiceContext: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:949)
+12-25 21:18:05.920  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.920  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.934  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:05.979  1060  1092 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:06.032  1060  1092 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:06.035  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:06.499   525   554 D ActivityManager: sync unfroze 4077 com.google.android.projection.gearhead:shared for 3
+12-25 21:18:06.918  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:07.048   525   554 D ActivityManager: sync unfroze 2694 com.android.chrome for 3
+12-25 21:18:07.049   525   616 D ActivityManager: freezing 3924 com.google.android.rkpdapp
+12-25 21:18:07.213  1060  1080 W libc    : Access denied finding property "ro.vendor.aware_available"
+12-25 21:18:07.967   525   554 D ActivityManager: sync unfroze 1773 com.google.android.youtube for 3
+12-25 21:18:08.188   525   616 D ActivityManager: freezing 3966 com.google.android.configupdater
+12-25 21:18:08.697   525   554 D ActivityManager: sync unfroze 3966 com.google.android.configupdater for 3
+12-25 21:18:11.145  1101  1101 I ContentCaptureHelper: Setting logging level to DEBUG
+12-25 21:18:12.056   525   541 D ActivityManager: sync unfroze 3924 com.google.android.rkpdapp for 6
+12-25 21:18:12.510   525   616 D ActivityManager: freezing 5054 com.google.android.webview
+12-25 21:18:12.609  2842  3571 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:18:12.614  2842  3571 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:18:12.872   131   131 I lowmemorykiller: lmkd data connection established
+12-25 21:18:12.904   131   131 I lowmemorykiller: Using psi monitors for memory pressure detection
+12-25 21:18:12.904   131   131 I lowmemorykiller: Properties reinitilized
+12-25 21:18:12.904  5265  5265 I lowmemorykiller: lmkd updated properties successfully
+12-25 21:18:12.904   131   131 I lowmemorykiller: lmkd data connection dropped
+12-25 21:18:12.904   131   131 I lowmemorykiller: closing lmkd data connection
+12-25 21:18:14.185   525   911 I ActivityManager: Process com.google.android.gms (pid 1460) has died: fg  BFGS
+12-25 21:18:14.187   338   338 I Zygote  : Process 1460 exited due to signal 9 (Killed)
+12-25 21:18:14.204   338   338 I Zygote  : Process 1429 exited due to signal 9 (Killed)
+12-25 21:18:14.207   525   911 W ActivityManager: Exception when unbinding service com.google.android.gms/.lockbox.service.LockboxBrokerService
+12-25 21:18:14.207   525   911 W ActivityManager: android.os.DeadObjectException
+12-25 21:18:14.207   525   911 W ActivityManager: 	at android.os.BinderProxy.transactNative(Native Method)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at android.app.IApplicationThread$Stub$Proxy.scheduleUnbindService(IApplicationThread.java:1419)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at com.android.server.am.ActiveServices.removeConnectionLocked(ActiveServices.java:5896)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at com.android.server.am.ActiveServices.killServicesLocked(ActiveServices.java:6432)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at com.android.server.am.ActivityManagerService.cleanUpApplicationRecordLocked(ActivityManagerService.java:12989)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at com.android.server.am.ActivityManagerService.handleAppDiedLocked(ActivityManagerService.java:3338)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at com.android.server.am.ActivityManagerService.appDiedLocked(ActivityManagerService.java:3453)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at com.android.server.am.ActivityManagerService$AppDeathRecipient.binderDied(ActivityManagerService.java:1583)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at android.os.IBinder$DeathRecipient.binderDied(IBinder.java:319)
+12-25 21:18:14.207   525   911 W ActivityManager: 	at android.os.BinderProxy.sendDeathNotice(BinderProxy.java:704)
+12-25 21:18:14.207   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.WakeUpService in 22587ms for connection
+12-25 21:18:14.207   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 32587ms for connection
+12-25 21:18:14.207   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 42587ms for start-requested
+12-25 21:18:14.207   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 52587ms for connection
+12-25 21:18:14.207   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 62587ms for connection
+12-25 21:18:14.208   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexWorkerService in 72587ms for start-requested
+12-25 21:18:14.208   525   911 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 82587ms for start-requested
+12-25 21:18:14.208   525   597 I ActivityManager: Process com.google.android.gms.persistent (pid 1429) has died: fg  BFGS
+12-25 21:18:14.209   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 92585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 102585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 112585ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 122585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 132585ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 142585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 152585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 162585ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 172585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 182585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 192585ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 202585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 212585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 222585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 232585ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 242585ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 252585ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 262584ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 272584ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 282584ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 292584ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 302584ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 312584ms for start-requested
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.auth.account.authenticator.GoogleAccountAuthenticatorService in 322584ms for connection
+12-25 21:18:14.210   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 332584ms for connection
+12-25 21:18:14.213   338   338 I Zygote  : Entering forkRepeatedly native zygote loop
+12-25 21:18:14.217   338   338 D Zygote  : Forked child process 5292
+12-25 21:18:14.217   525   555 I ActivityManager: Start proc 5292:com.google.android.gms.persistent/u0a132 for service {com.google.android.gms/com.google.android.gms.chimera.PersistentBoundBrokerService}
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 0ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 0ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 958ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 10958ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 20958ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 30958ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexWorkerService in 40958ms for other
+12-25 21:18:14.250   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 50958ms for other
+12-25 21:18:14.256   338   338 D Zygote  : Forked child process 5304
+12-25 21:18:14.257   525   555 I ActivityManager: Start proc 5304:com.google.android.settings.intelligence/u0a118 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.ComputeNewInferencesJobService}
+12-25 21:18:14.327   525   597 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 5292
+12-25 21:18:14.347   525   597 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 5304
+12-25 21:18:14.825   525  1623 D ActivityManager: sync unfroze 4502 com.google.android.gms.ui for 6
+12-25 21:18:14.845   525   597 I ActivityManager: Process com.google.android.gms.ui (pid 4502) has died: fg  SVC 
+12-25 21:18:14.845   338   338 I Zygote  : Process 4502 exited due to signal 9 (Killed)
+12-25 21:18:14.848   525   597 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 60360ms for start-requested
+12-25 21:18:14.974   338   338 D Zygote  : Forked child process 5396
+12-25 21:18:14.976   525   555 I ActivityManager: Start proc 5396:com.google.android.gms/u0a132 for service {com.google.android.gms/com.google.android.gms.checkin.CheckinApiService}
+12-25 21:18:15.005   525   554 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 843ms for other
+12-25 21:18:15.260   525   597 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 5396
+12-25 21:18:15.832   525   616 D ActivityManager: freezing 2454 com.google.android.apps.wallpaper
+12-25 21:18:15.855   338   338 D Zygote  : Forked child process 5522
+12-25 21:18:15.865   525   555 I ActivityManager: Start proc 5522:com.google.android.gms.ui/u0a132 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-25 21:18:16.119   525  2169 I ActivityManager: Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 5522
+12-25 21:18:16.227   525   998 W ActivityManager: Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-25 21:18:16.227   525   998 W ActivityManager: Unbind failed: could not find connection for android.os.BinderProxy@cca73c9
+12-25 21:18:16.549  5396  5479 W libc    : Access denied finding property "ro.hardware.chipname"
+12-25 21:18:17.288  2842  5291 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-25 21:18:17.288  2842  5291 W libc    : Access denied finding property "service.adb.tls.port"
+12-25 21:18:17.711   525   616 D ActivityManager: freezing 2694 com.android.chrome
+12-25 21:18:17.726   525   616 D ActivityManager: freezing 2980 com.google.android.partnersetup
+12-25 21:18:19.364   525   902 D ActivityManager: freezer override set to true
+12-25 21:18:19.370   525   902 D ActivityManager: sync unfroze 1515 com.android.carrierconfig for 19
+12-25 21:18:19.370   525   902 D ActivityManager: sync unfroze 1321 com.android.cellbroadcastreceiver for 19
+12-25 21:18:19.370   525   902 D ActivityManager: sync unfroze 1149 com.android.bluetooth for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 2354 com.android.localtransport for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 1750 com.google.android.googlesdksetup for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 2021 com.android.printspooler for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 2216 com.android.keychain for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 3253 com.google.android.webview:webview_apk for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 3602 com.google.android.onetimeinitializer for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 3628 com.android.carrierdefaultapp for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 3696 com.android.camera2 for 19
+12-25 21:18:19.374   525   902 D ActivityManager: sync unfroze 3728 com.android.dynsystem for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 1777 com.android.imsserviceentitlement for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 1273 com.google.android.cellbroadcastreceiver for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 2454 com.google.android.apps.wallpaper for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 2997 com.google.android.webview:webview_service for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 3795 com.android.dynsystem:dynsystem for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 1982 com.android.providers.calendar for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 2174 com.android.externalstorage for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 3211 com.google.android.documentsui for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 4538 com.google.android.healthconnect.controller for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 5054 com.google.android.webview for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 2694 com.android.chrome for 19
+12-25 21:18:19.375   525   902 D ActivityManager: sync unfroze 2980 com.google.android.partnersetup for 19
+12-25 21:18:19.690   525   902 D ActivityManager: freezer override set to false
