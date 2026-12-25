@@ -1,6 +1,8 @@
 #!/bin/bash
 # WebDriverAgent for the simulators, once.
-[ -d /tmp/wda/Build ] && exit 0
+R=$(ls -d /tmp/wda/Build/Products/*simulator/WebDriverAgentRunner-Runner.app 2>/dev/null)
+[ -n "$R" ] && [ -f "$R/Info.plist" ] && [ -f "$R/PlugIns/WebDriverAgentRunner.xctest/Info.plist" ] && exit 0
+rm -rf /tmp/wda
 mkdir -p /tmp/wda-src && cd /tmp/wda-src
 npm pack --silent appium-webdriveragent@latest && tar xzf appium-webdriveragent-*.tgz && cd package
 cat package.json | python3 -c 'import json,sys; print("wda", json.load(sys.stdin)["version"])'
