@@ -151,3 +151,8 @@ ok   ready: 1 (5780 ms)
 ok   start 1: {"launched":1023,"born":3553,"page":5084,"pics":7137,"first":486,"dom":196} (12494 ms)
 ok   start 2: {"launched":1152,"born":2754,"page":3741,"pics":6518,"first":460,"dom":211} (8805 ms)
 ok   start 3: {"launched":1122,"born":2934,"page":4039,"pics":6742,"first":518,"dom":287} (8735 ms)
+ok   start 4: {"launched":937,"born":3721,"page":5487,"pics":8484,"first":980,"dom":291} (10716 ms)
+all well
+memory: Khizana [52146]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [52263]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== bg
+ok   home: 9 (6871 ms)
