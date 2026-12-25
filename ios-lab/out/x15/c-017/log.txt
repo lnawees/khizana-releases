@@ -24,3 +24,8 @@ ok   on its side: ["",[1180,763,"touchsel android ios has-rail wbar ptr-top"]] (
 all well
 memory: Khizana [11682]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [11702]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
 == flow
+FAIL a book: not there: [data-act=drawer] «»
+FAIL at page 150: page: null is not an object (evaluating 'S.reader.part') @
+FAIL twelve flicks down: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+FAIL at rest: page: null is not an object (evaluating 'S.reader.flow') @
+FAIL twelve flicks up: page: null is not an object (evaluating 'm.getBoundingClientRect') @
