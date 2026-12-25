@@ -1,0 +1,14 @@
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to shutdown device in current state: Shutdown
+22:38  up  1:14, 1 user, load averages: 69.76 62.56 78.32
+System-wide memory free percentage: 35%
+runner           83277  51.8  0.3 410636240  21904   ??  Ss   10:26PM   4:09.20 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/C
+root             71325  40.2  0.1 426875808   6128   ??  Ss   10:22PM   3:48.30 /usr/libexec/diagnosticd
+runner           83286  23.3  0.6 410679040  45232   ??  Ss   10:26PM   1:50.66 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/C
+root               983  14.6  0.3 412081280  20128   ??  S<    9:25PM   3:27.30 /var/folders/q5/xlpmsm3s0x30clpb_kxky0lr0000gn/T/provjobd2000249630
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner           25448   4.0  3.1 429426944 224224   ??  Ss   10:37PM   0:03.87 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/C
+runner           25440   3.3  3.2 412871696 233744   ??  Ss   10:37PM   0:06.44 /Users/runner/Library/Developer/CoreSimulator/Devices/4C0C6407-9904-42
+runner           83380   3.3  0.7 410654368  51392   ??  Rs   10:26PM   0:19.56 /Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/C
+com.facebook.WebDriverAgentRunner.xctrunner: 28740
+Retired
