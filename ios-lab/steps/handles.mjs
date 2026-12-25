@@ -8,8 +8,8 @@ const FIRST = `const m = document.querySelector('[data-keep=main]'), w = documen
 const SEL = `const s = getSelection(); if (!s.rangeCount || s.isCollapsed) return { s: '' }; const q = [...s.getRangeAt(0).getClientRects()].filter((r) => r.width > 1); return { s: String(s).replace(/\\s+/g, ' ').slice(0, 80), first: q[0] && [Math.round(q[0].right), Math.round(q[0].top), Math.round(q[0].bottom)], last: q.at(-1) && [Math.round(q.at(-1).left), Math.round(q.at(-1).top), Math.round(q.at(-1).bottom)], bar: document.querySelectorAll('.selbar').length, page: document.querySelector('.reader') ? 'reader' : document.querySelector('main')?.className }`;
 export default (d) => [
   ['a book', () => toBook(d)],
-  ['into it', async () => { await d.draw([[200, 620], [205, 200, 90]]); await nap(1800); return d.js(FIRST); }],
-  ['its first word of a line held', async () => { const p = await d.js(FIRST); await d.press(Math.min(p.x, 396), p.y, 900); await nap(800); await d.shot('held'); return [p.t, await d.js(SEL)]; }],
+  ['into it', async () => { await d.draw([[200, 620], [205, 200, 90]]); await nap(3800); return d.js(FIRST); }],
+  ['its first word of a line held', async () => { const p = await d.js(FIRST); await d.press(p.r - 2, p.y, 900); await nap(800); await d.shot('held'); return [p.t, await d.js(SEL)]; }],
   ['its beginning moved up', async () => { const a = await d.js(SEL); const [x, t] = a.first; await d.draw(finger(x, x - 90, t - 4, t - 60, 500, 1), 200, 200); await nap(900); await d.shot('up'); return [a.s, await d.js(SEL)]; }],
   ['its end moved down and in', async () => { const a = await d.js(SEL); const [x, , b] = a.last; await d.draw(finger(x, x - 100, b + 4, b + 70, 500, 1), 200, 200); await nap(900); await d.shot('down'); return [a.s, await d.js(SEL)]; }],
   ['the beginning drawn in from the edge', async () => { const a = await d.js(SEL); const [x, t] = a.first; await d.draw(finger(x, x - 120, t - 4, t - 2, 400, 1), 100, 120); await nap(900); return [a.s, await d.js(SEL)]; }],

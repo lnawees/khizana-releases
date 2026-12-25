@@ -13,6 +13,6 @@ export default (d) => [
   ['into it', async () => { await d.draw([[200, 620], [205, 200, 90]]); await nap(3500); return d.js(SEL); }],
   held(d, 'in the middle, the page alone', 200),
   held(d, 'near the edge', 362),
-  held(d, 'at the edge', 372, 384),
+  held(d, 'at the edge', 372, 380),
   held(d, 'in the middle again', 200),
 ];
