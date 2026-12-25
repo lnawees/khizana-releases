@@ -1068,3 +1068,28 @@ real	1m28.717s
 user	0m0.206s
 sys	0m0.267s
 22:08  up 32 mins, 1 user, load averages: 22.03 83.41 62.66
+com.facebook.WebDriverAgentRunner.xctrunner: 79868
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 25 2026 22:01:56",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.8"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
