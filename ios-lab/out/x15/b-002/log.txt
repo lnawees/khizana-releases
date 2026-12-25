@@ -39,3 +39,11 @@ FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
 FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
 FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[69,""]] (20154 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["welgo:متابعة"]} (9161 ms)
+9 failed
+21:51:28.121 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+21:51:47.839 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+
+real	1m40.631s
+user	0m4.639s
+sys	0m4.162s
