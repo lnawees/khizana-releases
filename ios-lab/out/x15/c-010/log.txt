@@ -1188,3 +1188,27 @@ no session: fetch failed
 FAIL home upright: fetch failed
 FAIL on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
 FAIL my books: not there: [data-act=mybooks] «»
+FAIL a book: not there: main [data-act=open] «»
+FAIL scrolled: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL turned upright: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL and back on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL upright again: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL scrolled on, and turned again: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+9 failed
+memory: Khizana [23782]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [23817]: 64-bit    Footprint: 84 MB (16384 bytes per page) 
+== home
+no session: fetch failed
+FAIL home: fetch failed
+FAIL a slow drag down the page: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a flick: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a flick back: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+ok   the covers’ row moved by a finger: hrow hm-row 0 (26 ms)
+FAIL side menu: not there: [data-act=drawer] «»
+FAIL the menu goes by a tap beside it: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
+FAIL download it: not there: [data-act=dobundle] «نزّل»
