@@ -1071,3 +1071,8 @@ ok   the menu goes by a tap beside it: false (1114 ms)
 FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
 FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
 FAIL download it: not there: [data-act=dobundle] «نزّل»
+ok   until every book is here: [[12,""]] (20024 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة إبصار العين في أنصا","open:تابع القراءة","open:مقتل الحسين ص ١٣ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (8753 ms)
+3 failed
+memory: Khizana [33258]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [33261]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== handles
