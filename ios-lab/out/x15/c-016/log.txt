@@ -30,3 +30,9 @@ FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[11,""]] (20075 ms)
 ok   after: {"cls":"touchsel android ios has-rail wbar ptr-top","size":"1180x763","zoom":1,"top":0,"acts":["winto:الرئيسية ","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:الإشعارات","night:الوضع الليلي","menu:المزيد","open:تابع قراءة نفس المهموم في مصيب","open:تابع القراءة","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","soon:المزيد ","settings:الإعدادات "]} (8991 ms)
 4 failed
+memory: Khizana [33084]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [33094]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","soon:المزيد","settings:الإعدادات"] (13995 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (3395 ms)
+ok   books: {"off":[],"wide":0,"top":0} (3890 ms)
+ok   notes: {"off":[],"wide":0,"top":0} (2862 ms)
