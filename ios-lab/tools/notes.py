@@ -6,7 +6,7 @@ def put(after, line):
     global s
     assert after in s, after
     s = s.replace(after, after + '\n    NSLog("KZE ' + line + '")', 1)
-put('  func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {', r'lands \(touch.location(in: g.view)) of \(String(describing: web?.frame)) idle \(edgeIdle)')
+put('  func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {', r'lands \(touch.location(in: g.view)) of \(String(describing: web?.frame)) chosen \(wordsChosen) noback \(noBack)')
 put('  @objc private func edge(_ g: EdgeDraw) {', r'edge \(g.state.rawValue) far \(g.far) speed \(g.speed)')
 put('  override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {', r'began \(touches.count) state \(state.rawValue)')
 put('  override func touchesMoved(_ touches: Set<UITouch>, with event: UIEvent) {', r'moved \(touches.first!.location(in: view)) state \(state.rawValue)')
