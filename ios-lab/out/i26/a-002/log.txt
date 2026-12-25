@@ -69,3 +69,10 @@ victory: Project generated successfully!
 Created project at /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj
         Info Looking up installed tauri packages to check mismatched versions...
         Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+Command line invocation:
+    /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -allowProvisioningUpdates -destination "platform=iOS Simulator,name=iPhone Air" ARCHS=x86_64 -scheme khizana_iOS -workspace /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj/project.xcworkspace/ -sdk iphonesimulator -configuration release build
+
+Build settings from command line:
+    ARCHS = x86_64
+    SDKROOT = iphonesimulator26.5
+
