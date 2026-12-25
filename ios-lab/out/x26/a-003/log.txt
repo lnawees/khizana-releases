@@ -1104,3 +1104,14 @@ Underlying error (domain=NSPOSIXErrorDomain, code=3):
 	found nothing to terminate
 
 FAIL typed: page: no answer from the page
+FAIL the tap: page: no answer from the page
+3 failed
+== tap
+FAIL the welcome, new: Command failed: xcrun simctl terminate 8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F org.khizanalibrary.app
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate org.khizanalibrary.app.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "org.khizanalibrary.app" failed. found nothing to terminate
+	found nothing to terminate
+
