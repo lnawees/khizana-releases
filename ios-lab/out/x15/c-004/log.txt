@@ -36,3 +36,12 @@ eval@[native code]
 @tauri://localhost/js/lab-hook.js:19:55
 == home
 FAIL home: /session/5B5B254F-B1E8-4539-9CA1-B2DA9F17A97A/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   a slow drag down the page: {"frames":175,"worst":40,"late":1,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2990 ms)
+ok   a flick: {"frames":199,"worst":21,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3334 ms)
+ok   a flick back: {"frames":199,"worst":21,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3334 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (23 ms)
+FAIL side menu: not there: [data-act=drawer] «»
+ok   the menu goes by a tap beside it: false (1275 ms)
+FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
+FAIL download it: not there: [data-act=dobundle] «نزّل»
