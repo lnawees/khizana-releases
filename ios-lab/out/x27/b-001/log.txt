@@ -17,3 +17,52 @@ Xcode.app
 /dev/disk2s1s1   190Gi    13Gi    42Gi    24%    484k  439M    0%   /
 Xcode 27.1
 Build version 27A9275
+== Runtimes ==
+iOS 27.0 (27.0 - 24A434) - com.apple.CoreSimulator.SimRuntime.iOS-27-0
+iOS 27.1 (27.1 - 24A94425) - com.apple.CoreSimulator.SimRuntime.iOS-27-1
+iOS 27.2 (27.2 - 24B91016s) - com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4
+iOS 27.2 (27.2 - 24B8117) - com.apple.CoreSimulator.SimRuntime.iOS-27-2
+tvOS 27.0 (27.0 - 24J360) - com.apple.CoreSimulator.SimRuntime.tvOS-27-0
+tvOS 27.2 (27.2 - 24K150) - com.apple.CoreSimulator.SimRuntime.tvOS-27-2
+watchOS 27.0 (27.0 - 24R362) - com.apple.CoreSimulator.SimRuntime.watchOS-27-0
+watchOS 27.2 (27.2 - 24S118) - com.apple.CoreSimulator.SimRuntime.watchOS-27-2
+visionOS 27.0 (27.0 - 24M362) - com.apple.CoreSimulator.SimRuntime.xrOS-27-0
+visionOS 27.2 (27.2 - 24N120) - com.apple.CoreSimulator.SimRuntime.xrOS-27-2
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    v=[int(x) for x in rt.split("iOS-")[1].split("-")]
+       ~~~^^^
+ValueError: invalid literal for int() with base 10: 'iPhone19'
+phone: iPhone 17 
+Invalid device or device pair: 
+Traceback (most recent call last):
+  File "<string>", line 6, in <module>
+    v=[int(x) for x in rt.split("iOS-")[1].split("-")]
+       ~~~^^^
+ValueError: invalid literal for int() with base 10: 'iPhone19'
+pad: iPad (A16) 
+Invalid device or device pair: 
+Unable to find application named 'Simulator'
+Invalid device: 
+
+real	0m0.297s
+user	0m0.136s
+sys	0m0.132s
+Invalid device: 
+
+real	0m0.352s
+user	0m0.164s
+sys	0m0.163s
+== Devices ==
+-- iOS 27.0 --
+-- iOS 27.1 --
+-- iOS 27.2 --
+-- iOS 27.2 --
+-- tvOS 27.0 --
+-- tvOS 27.2 --
+-- watchOS 27.0 --
+-- watchOS 27.2 --
+-- visionOS 27.0 --
+-- visionOS 27.2 --
+appium-webdriveragent-17.7.1.tgz
+wda 17.7.1
