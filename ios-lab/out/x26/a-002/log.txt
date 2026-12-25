@@ -51,3 +51,207 @@ Updated CFBundleVersion in "khizana.xcodeproj/../khizana_iOS/Info.plist" to 1.1.
 { platform:iOS Simulator, arch:arm64, id:789839E7-CB1D-4DDE-8701-96FD8F0F6E4D, OS:26.4.1, name:iPhone Air }
 { platform:iOS Simulator, arch:arm64, id:6021438A-F2FE-4FAB-8823-F0743BA54C91, OS:26.5, name:iPhone Air }
         Info connection; remote_addr=127.0.0.1:49464 conn_id=0
+    Finished 1 iOS Bundle at:
+        /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/khizana_iOS.xcarchive
+
+
+real	6m27.599s
+user	0m2.101s
+sys	0m1.017s
+src-tauri/gen/apple/build
+src-tauri/gen/apple/build/arm64-sim
+src-tauri/gen/apple/build/arm64-sim/Khizana.app
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/_CodeSignature
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/_CodeSignature/CodeResources
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/AppIcon60x60@2x.png
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/Assets.car
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/AppIcon76x76@2x~ipad.png
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/Khizana
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/PrivacyInfo.xcprivacy
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/LaunchScreen.storyboardc
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/LaunchScreen.storyboardc/Y6W-OH-hqX-view-5EZ-qb-Rvc.nib
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/LaunchScreen.storyboardc/Info.plist
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/LaunchScreen.storyboardc/UIViewController-Y6W-OH-hqX.nib
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/assets
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/Info.plist
+src-tauri/gen/apple/build/arm64-sim/Khizana.app/PkgInfo
+src-tauri/gen/apple/build/khizana_iOS.xcarchive
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products/Applications
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products/Applications/Khizana.app
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/dSYMs
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/dSYMs/Khizana.app.dSYM
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/dSYMs/Khizana.app.dSYM/Contents
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/Info.plist
+total 66712
+drwxr-xr-x  11 runner  staff       352 Dec 25 21:59 .
+drwxr-xr-x   3 runner  staff        96 Dec 25 21:52 ..
+-rw-r--r--   1 runner  staff      3314 Dec 25 21:59 AppIcon60x60@2x.png
+-rw-r--r--   1 runner  staff      3714 Dec 25 21:59 AppIcon76x76@2x~ipad.png
+drwxr-xr-x   2 runner  staff        64 Dec 25 21:58 assets
+-rw-r--r--   1 runner  staff     83624 Dec 25 21:59 Assets.car
+-rw-r--r--   1 runner  staff      2400 Dec 25 21:59 Info.plist
+-rwxr-xr-x   1 runner  staff  34043896 Dec 25 21:59 Khizana
+drwxr-xr-x   5 runner  staff       160 Dec 25 21:59 LaunchScreen.storyboardc
+-rw-r--r--   1 runner  staff         8 Dec 25 21:59 PkgInfo
+-rw-r--r--   1 runner  staff      4458 Dec 25 21:58 PrivacyInfo.xcprivacy
+ 33M	src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products/Applications/Khizana.app
+{
+  "BGTaskSchedulerPermittedIdentifiers" => [
+    0 => "org.khizanalibrary.app.downloads.*"
+  ]
+  "BuildMachineOSBuild" => "25G342"
+  "CADisableMinimumFrameDurationOnPhone" => true
+  "CFBundleDevelopmentRegion" => "ar"
+  "CFBundleDisplayName" => "مكتبة خزانة"
+  "CFBundleDocumentTypes" => [
+    0 => {
+      "CFBundleTypeName" => "كتاب أو مستند"
+      "CFBundleTypeRole" => "Viewer"
+      "LSHandlerRank" => "Alternate"
+      "LSItemContentTypes" => [
+        0 => "com.adobe.pdf"
+        1 => "org.openxmlformats.wordprocessingml.document"
+        2 => "com.microsoft.word.doc"
+        3 => "org.idpf.epub-container"
+        4 => "public.rtf"
+        5 => "org.oasis-open.opendocument.text"
+        6 => "public.html"
+        7 => "public.plain-text"
+      ]
+    }
+  ]
+  "CFBundleExecutable" => "Khizana"
+  "CFBundleIcons" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIcons~ipad" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+        1 => "AppIcon76x76"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIdentifier" => "org.khizanalibrary.app"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleLocalizations" => [
+    0 => "ar"
+  ]
+  "CFBundleName" => "Khizana"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.1.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneOS"
+  ]
+  "CFBundleURLTypes" => [
+    0 => {
+      "CFBundleURLName" => "org.khizanalibrary.app.khizana"
+      "CFBundleURLSchemes" => [
+        0 => "khizana"
+      ]
+    }
+  ]
+  "CFBundleVersion" => "1.1.0.1"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "23F81a"
+  "DTPlatformName" => "iphoneos"
+  "DTPlatformVersion" => "26.5"
+  "DTSDKBuild" => "23F81a"
+  "DTSDKName" => "iphoneos26.5"
+  "DTXcode" => "2660"
+  "DTXcodeBuild" => "17F113"
+  "LSRequiresIPhoneOS" => true
+  "LSSupportsOpeningDocumentsInPlace" => false
+  "MinimumOSVersion" => "16.4"
+  "NSAppTransportSecurity" => {
+    "NSAllowsArbitraryLoads" => true
+  }
+  "NSCameraUsageDescription" => "لتصوير غلاف كتابك."
+  "NSPhotoLibraryUsageDescription" => "لاختيار صورة غلاف لكتابك."
+  "UIApplicationSceneManifest" => {
+    "UIApplicationSupportsMultipleScenes" => false
+  }
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchStoryboardName" => "LaunchScreen"
+  "UIRequiredDeviceCapabilities" => [
+    0 => "arm64"
+    1 => "metal"
+  ]
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UISupportedInterfaceOrientations~ipad" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationPortraitUpsideDown"
+    2 => "UIInterfaceOrientationLandscapeLeft"
+    3 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UIUserInterfaceStyle" => "Light"
+}
+Non-fat file: src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products/Applications/Khizana.app/Khizana is architecture: arm64
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products/Applications/Khizana.app/Khizana:
+	/System/Library/Frameworks/CoreGraphics.framework/CoreGraphics (compatibility version 64.0.0, current version 1965.5.1)
+	/System/Library/Frameworks/Metal.framework/Metal (compatibility version 1.0.0, current version 373.2.0)
+	/System/Library/Frameworks/MetalKit.framework/MetalKit (compatibility version 1.0.0, current version 173.7.0)
+	/System/Library/Frameworks/QuartzCore.framework/QuartzCore (compatibility version 1.2.0, current version 1195.14.4)
+	/System/Library/Frameworks/Security.framework/Security (compatibility version 1.0.0, current version 61901.120.67)
+	/System/Library/Frameworks/UIKit.framework/UIKit (compatibility version 1.0.0, current version 9126.5.5)
+	/System/Library/Frameworks/WebKit.framework/WebKit (compatibility version 1.0.0, current version 624.2.5)
+	/System/Library/Frameworks/Foundation.framework/Foundation (compatibility version 300.0.0, current version 5026.5.4)
+	/usr/lib/libobjc.A.dylib (compatibility version 1.0.0, current version 228.0.0)
+	/usr/lib/libc++.1.dylib (compatibility version 1.0.0, current version 2100.43.0)
+	/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1356.0.0)
+	/System/Library/Frameworks/AVFoundation.framework/AVFoundation (compatibility version 1.0.0, current version 2.0.0)
+	/System/Library/Frameworks/BackgroundTasks.framework/BackgroundTasks (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation (compatibility version 150.0.0, current version 5026.5.4)
+	/System/Library/Frameworks/CoreMedia.framework/CoreMedia (compatibility version 1.0.0, current version 3320.8.1)
+	/System/Library/Frameworks/CoreServices.framework/CoreServices (compatibility version 1.0.0, current version 1226.0.0)
+	/System/Library/Frameworks/ImageIO.framework/ImageIO (compatibility version 1.0.0, current version 1.0.0)
+	/System/Library/Frameworks/Photos.framework/Photos (compatibility version 1.0.0, current version 852.0.102)
+	/System/Library/Frameworks/PhotosUI.framework/PhotosUI (compatibility version 1.0.0, current version 852.0.102)
+	/System/Library/Frameworks/UserNotifications.framework/UserNotifications (compatibility version 1.0.0, current version 1.0.0)
+	/usr/lib/swift/libswiftAVFoundation.dylib (compatibility version 1.0.0, current version 2420.7.1, weak)
+	/usr/lib/swift/libswiftCore.dylib (compatibility version 0.0.0, current version 0.0.0)
+	/usr/lib/swift/libswiftCoreAudio.dylib (compatibility version 1.0.0, current version 411.255.0, weak)
+	/usr/lib/swift/libswiftCoreFoundation.dylib (compatibility version 1.0.0, current version 120.100.0)
+	/usr/lib/swift/libswiftCoreImage.dylib (compatibility version 1.0.0, current version 2.2.0, weak)
+	/usr/lib/swift/libswiftCoreLocation.dylib (compatibility version 1.0.0, current version 53.0.0, weak)
+	/usr/lib/swift/libswiftCoreMIDI.dylib (compatibility version 1.0.0, current version 6.0.0, weak)
+	/usr/lib/swift/libswiftCoreMedia.dylib (compatibility version 1.0.0, current version 3320.8.1, weak)
+	/usr/lib/swift/libswiftDarwin.dylib (compatibility version 1.0.0, current version 377.120.8, weak)
+	/usr/lib/swift/libswiftDispatch.dylib (compatibility version 1.0.0, current version 1542.100.32)
+	/usr/lib/swift/libswiftMetal.dylib (compatibility version 1.0.0, current version 373.2.0, weak)
+	/usr/lib/swift/libswiftOSLog.dylib (compatibility version 1.0.0, current version 10.0.0, weak)
+	/usr/lib/swift/libswiftObjectiveC.dylib (compatibility version 1.0.0, current version 951.7.0)
+	/usr/lib/swift/libswiftQuartzCore.dylib (compatibility version 1.0.0, current version 5.0.0, weak)
+	/usr/lib/swift/libswiftSpatial.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/swift/libswiftUniformTypeIdentifiers.dylib (compatibility version 1.0.0, current version 879.5.1)
+	/usr/lib/swift/libswiftXPC.dylib (compatibility version 1.0.0, current version 128.120.2, weak)
+	/usr/lib/swift/libswiftos.dylib (compatibility version 1.0.0, current version 1082.0.0)
+	/usr/lib/swift/libswiftsimd.dylib (compatibility version 1.0.0, current version 23.0.0, weak)
+	/usr/lib/swift/libswiftUIKit.dylib (compatibility version 1.0.0, current version 1.0.0, weak)
+	/usr/lib/swift/libswiftPhotosUI.dylib (compatibility version 1.0.0, current version 852.0.102)
+src-tauri/gen/apple/build/khizana_iOS.xcarchive/Products/Applications/Khizana.app: code object is not signed at all
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>applinks:khizanalibrary.org</string>
+		<string>applinks:www.khizanalibrary.org</string>
+	</array>
+</dict>
+</plist>
