@@ -1,1 +1,13 @@
 phone: iPhone 17 26.2 FC67E6B0-AA11-4A98-B330-1A05649FBB2D
+	Finished
+
+
+real	1m54.398s
+user	0m0.222s
+sys	0m0.266s
+An error was encountered processing the command (domain=IXErrorDomain, code=13):
+Simulator device failed to install the application.
+Missing bundle ID.
+Underlying error (domain=IXErrorDomain, code=13):
+	Failed to get bundle ID from /tmp/wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app
+	Missing bundle ID.
