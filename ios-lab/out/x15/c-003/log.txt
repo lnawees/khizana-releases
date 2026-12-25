@@ -81,3 +81,13 @@ eval@[native code]
 ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top","touchsel android ios phone ptr-top","touchsel android ios phone ptr-top"] (3018 ms)
 FAIL page by page: not there: [data-act=menu] «الخط»
 ok   turn it by a swipe: ["? | ","? | "] (2110 ms)
+ok   three more, quickly: ? |  (3463 ms)
+ok   a swipe taken back: stays (2152 ms)
+FAIL hold a word: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1069 ms)
