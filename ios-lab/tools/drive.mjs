@@ -72,6 +72,8 @@ export class Device {
   }
   at(x, y, ms = 0) { return { type: 'pointerMove', duration: ms, origin: 'viewport', x: Math.round((x + this.off.x) * 10) / 10, y: Math.round((y + this.off.y) * 10) / 10 }; }
   tap(x, y) { return this.press(x, y, 60); }
+  /** Twice quickly, in one go (two taps asked for one after the other come half a second apart). */
+  double(x, y) { const one = [{ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 50 }, { type: 'pointerUp', button: 0 }]; return this.fingers([this.at(x, y), ...one, { type: 'pause', duration: 90 }, ...one]); }
   press(x, y, ms) { return this.fingers([this.at(x, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: ms }, { type: 'pointerUp', button: 0 }]); }
   /** points: [[x, y, ms], …]: the finger goes down at the first, passes by each in its time, and leaves at the last after `rest` ms. */
   draw(points, rest = 0, first = 20) {

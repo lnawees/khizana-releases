@@ -24,5 +24,5 @@ export default (d) => [
   ['bigger by two fingers', async () => { await d.pinch(200, 400, 40, 130, 500); await nap(1500); await d.shot('pinched'); return d.js(P); }],
   ['moved about', () => follow(d, () => d.draw([[200, 500], [280, 300, 300]]), { css: BODY, rest: 1500 })],
   ['smaller by two fingers', async () => { await d.pinch(200, 400, 140, 40, 500); await nap(1500); await d.shot('back'); return d.js(P); }],
-  ['a double tap', async () => { await d.tap(200, 400); await d.tap(200, 400); await nap(1300); await d.shot('double'); return d.js(P); }],
+  ['a double tap', async () => { const a = await d.js(P); await d.double(200, 400); await nap(1300); await d.shot('double'); const b = await d.js(P); await d.double(200, 400); await nap(1300); return [a, b, await d.js(P)]; }],
 ];
