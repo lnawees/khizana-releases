@@ -1,3 +1,8 @@
 == film
 ok   a book: 690 (13205 ms)
 ok   down: {"frames":1090,"ms":33010,"from":9286,"to":16369,"cuts":[[15900,19954,20025,24,"195"],[29941,21881,22021,24,"200"]]} (34813 ms)
+ok   up: {"frames":1167,"ms":36826,"from":16369,"to":9023,"cuts":[[23800,2367,2289,24,"195"],[23907,2289,8212,24,"190"]]} (38663 ms)
+all well
+memory: Khizana [17773]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [17884]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== filmedge
+ok   home: 1 (6666 ms)
