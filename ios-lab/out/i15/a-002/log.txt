@@ -1877,3 +1877,24 @@ Updating CFBundleVersion in Info.plist(s)...
 Updated CFBundleVersion in "khizana.xcodeproj/../khizana_iOS/Info.plist" to 1.1.0
 
 
+2026-12-25 22:02:26.471 xcodebuild[94396:217529] [MT] DVTAssertions: Warning in IDEFrameworks/IDEFoundation/Execution/RunDestinations/IDERunDestinationManager.m:1085
+Details:  There are multiple run destinations that support deployment for the current scheme; selecting anyObject: (
+    "<IDERunDestination:'Any iOS Device' sdk:iphoneos26.2 variant:iphoneos arch:undefined_arch>",
+    "<IDERunDestination:'Any iOS Simulator Device' sdk:iphonesimulator26.2 variant:iphonesimulator arch:undefined_arch>"
+)
+Object:   <IDERunDestinationManager: 0x600000ec3a40>
+Method:   -genericRunDestinationForRunDestination:scheme:schemeCommands:executionEnvironment:requiresSupportsArchiving:requiresDeploymentPlatformMatches:allowMultipleRunDestinationMatches:allowNoRunDestinationMatches:error:
+Thread:   <_NSMainThread: 0x6000019e0280>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj: error: No Accounts: Add a new account in Accounts settings. (in target 'khizana_iOS' from project 'khizana')
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj: error: No profiles for 'org.khizanalibrary.app' were found: Xcode couldn't find any iOS App Development provisioning profiles matching 'org.khizanalibrary.app'. (in target 'khizana_iOS' from project 'khizana')
+warning: None of the architectures in ARCHS (x86_64) are valid. Consider setting ARCHS to $(ARCHS_STANDARD) or updating it to include at least one value from VALID_ARCHS (arm64, x86_64) which is not in EXCLUDED_ARCHS (x86_64). (in target 'khizana_iOS' from project 'khizana')
+note: Run script build phase 'Build Rust Code' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'khizana_iOS' from project 'khizana')
+** ARCHIVE FAILED **
+
+failed to archive iOS app: Failed to archive via `xcodebuild`: command ["xcodebuild"] exited with code 65
+       Error failed to archive iOS app: Failed to archive via `xcodebuild`: command ["xcodebuild"] exited with code 65
+
+real	28m17.741s
+user	0m57.782s
+sys	0m20.574s
