@@ -1174,3 +1174,8 @@ ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (20202 m
 ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (5118 ms)
 FAIL pulled a little: comes back: not there: .overlay h2, .overlay h3, .overlay b «»
 FAIL pulled down: goes: not there: .overlay h2, .overlay h3, .overlay b «»
+FAIL again, closed from beside it: not there: [data-act=homeklib], [data-act=card] «»
+ok   the page pulled to look for news: {"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0} (5812 ms)
+FAIL the side menu, closed by a finger: not there: [data-act=drawer] «»
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0}] (9731 ms)
+FAIL from the edge a little: stays: not there: [data-act=drawer] «»
