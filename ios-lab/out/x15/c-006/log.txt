@@ -14,3 +14,6 @@ ok   the system asks: “⁨مكتبة خزانة⁩” Would Like to Send You N
 Notifications may include alerts, sounds, and icon badges. These can be configured in Settings. (3225 ms)
 ok   the first lines: {"cls":"touchsel android ios phone","size":"402x778","zoom":1,"top":169,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (4134 ms)
 2 failed
+== home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل"]} (26443 ms)
