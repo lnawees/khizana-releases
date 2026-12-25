@@ -1180,3 +1180,11 @@ FAIL type: Failed to parse URL from http://127.0.0.1:8101undefined/wda/keys
 FAIL go on: Failed to parse URL from http://127.0.0.1:8101undefined/actions
 ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1128","zoom":1,"top":0,"acts":["welgo:متابعة"]} (16865 ms)
 ok   the lines one by one: [] (131 ms)
+ok   the system asks, after them: [false,null] (17543 ms)
+5 failed
+memory: Khizana [20882]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [20902]: 64-bit    Footprint: 86 MB (16384 bytes per page) 
+== turn
+no session: fetch failed
+FAIL home upright: fetch failed
+FAIL on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL my books: not there: [data-act=mybooks] «»
