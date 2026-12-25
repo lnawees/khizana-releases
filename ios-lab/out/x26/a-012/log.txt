@@ -16,3 +16,7 @@ ok   its first word of a line held: ["ويضرب",{"s":"ويضرب","first":[353
 ok   its beginning moved up: ["ويضرب",{"s":" فيه","first":[287,410,444],"last":[287,410,444],"bar":1,"page":"reader"}] (41050 ms)
 ok   its end moved down and in: [" فيه",{"s":" فيهم ويقول : إني أنا الحر ومأوى","first":[249,410,444],"last":[162,447,481],"bar":1,"page":"reader"}] (38388 ms)
 ok   the beginning drawn in from the edge: [" فيهم ويقول : إني أنا الحر ومأوى",{"s":""}] (29270 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (20132 ms)
+all well
+memory: Khizana [23057]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [23099]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== hold
