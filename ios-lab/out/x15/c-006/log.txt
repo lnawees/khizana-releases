@@ -34,3 +34,5 @@ ok   open a book: {"ms":580,"at":"١ / ٢٥٨ | لواعج الأشجان ١ ل�
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:لواعج الأشجان السيد محسن الأمي","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٢٥٨","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (21 ms)
 ok   down slowly: {"frames":126,"worst":197,"late":7,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2637 ms)
 ok   down with a flick: {"frames":203,"worst":90,"late":5,"from":277,"to":2032,"back":0,"backBy":0,"big":[]} (3599 ms)
+ok   and five more, one after the other: {"frames":569,"worst":349,"late":31,"from":2032,"to":13883,"back":0,"backBy":0,"big":[[67,202],[145,231],[221,238],[303,309]]} (12879 ms)
+ok   where: ? | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا (872 ms)
