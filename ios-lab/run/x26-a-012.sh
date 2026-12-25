@@ -1,1 +1,1 @@
-bash "$TOOLS/go.sh" phone film handles hold
+bash "$TOOLS/go.sh" phone film filmedge handles hold
