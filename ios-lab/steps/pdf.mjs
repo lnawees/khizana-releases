@@ -12,7 +12,7 @@ async function telling(d, code, done, most = 90e3) {
   for (;;) { const s = await d.js(code); if (s !== way.at(-1)?.[1]) way.push([Date.now() - t, s]); if (done(s) || Date.now() - t > most) return way; await nap(250); }
 }
 export default (d) => [
-  ['a link opens the book’s window', async () => { await d.open(); await d.place(); await past(d); d.sim('openurl', '$', 'khizana://book/10004'); const t = Date.now(); await d.until(`return document.querySelector('.overlay')?.innerText.includes('البحث')`, 20e3); const ms = Date.now() - t; await nap(900); await d.shot('link'); return [ms, await d.js(OV)]; }],
+  ['a link opens the book’s window', async () => { await d.open(); await d.place(); await past(d); d.sim('openurl', '$', 'khizana://book/10004'); console.log(`     asked: ${await d.allow(6e3)}`); const t = Date.now(); await d.until(`return document.querySelector('.overlay')?.innerText.includes('البحث')`, 20e3); const ms = Date.now() - t; await nap(900); await d.shot('link'); return [ms, await d.js(OV)]; }],
   ['the book brought', async () => { await d.tapOn('[data-act=netaddall]'); const w = await telling(d, OV, (s) => /اقرأ|افتح الكتاب|اكتمل/.test(s), 60e3); await d.shot('brought'); return w.slice(-4); }],
   ['opened', async () => { const ms = await toBook(d, 'البحث'); return ms; }],
   ['its PDF', async () => { if (!(await d.js(`return document.body.classList.contains('mbars')`))) { await d.tap(200, 420); await nap(700); } await d.tapOn('[data-act=rpdf]'); await nap(1500); await d.shot('sheet'); return d.js(LOOK); }],

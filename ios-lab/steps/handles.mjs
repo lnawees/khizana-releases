@@ -10,8 +10,8 @@ export default (d) => [
   ['a book', () => toBook(d)],
   ['into it', async () => { await d.draw([[200, 620], [205, 200, 90]]); await nap(3800); return d.js(FIRST); }],
   ['its first word of a line held', async () => { const p = await d.js(FIRST); await d.press(p.r - 2, p.y, 900); await nap(800); await d.shot('held'); return [p.t, await d.js(SEL)]; }],
-  ['its beginning moved up', async () => { const a = await d.js(SEL); const [x, t] = a.first; await d.draw(finger(x, x - 90, t - 4, t - 60, 500, 1), 200, 200); await nap(900); await d.shot('up'); return [a.s, await d.js(SEL)]; }],
-  ['its end moved down and in', async () => { const a = await d.js(SEL); const [x, , b] = a.last; await d.draw(finger(x, x - 100, b + 4, b + 70, 500, 1), 200, 200); await nap(900); await d.shot('down'); return [a.s, await d.js(SEL)]; }],
-  ['the beginning drawn in from the edge', async () => { const a = await d.js(SEL); const [x, t] = a.first; await d.draw(finger(x, x - 120, t - 4, t - 2, 400, 1), 100, 120); await nap(900); return [a.s, await d.js(SEL)]; }],
+  ['its beginning moved up', async () => { const a = await d.js(SEL); const [x, t] = a.first; await d.draw([[x + 1, t - 6], [x - 40, t - 34, 250], [x - 90, t - 66, 250]], 250, 220); await nap(900); await d.shot('up'); return [a.s, await d.js(SEL)]; }],
+  ['its end moved down and in', async () => { const a = await d.js(SEL); const [x, , b] = a.last; await d.draw([[x - 1, b + 6], [x - 50, b + 40, 250], [x - 100, b + 74, 250]], 250, 220); await nap(900); await d.shot('down'); return [a.s, await d.js(SEL)]; }],
+  ['the beginning drawn in from the edge', async () => { const a = await d.js(SEL); const [x, t] = a.first; await d.draw([[x + 1, t - 6], [x - 60, t - 5, 200], [x - 120, t - 4, 200]], 200, 160); await nap(900); return [a.s, await d.js(SEL)]; }],
   ['let go, and back from the edge', async () => { await d.tap(200, 640); await nap(900); const a = await d.js(SEL); await d.draw(finger(400, 200, 420, 440, 200), 0, 8); await nap(1200); return [a, await d.js(SEL)]; }],
 ];
