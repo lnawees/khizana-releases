@@ -1145,3 +1145,18 @@ ok   up with flicks: nothing jumps: {"frames":650,"worst":448,"late":22,"from":1
 ok   at rest nothing moves: [["ج - وفي بحر هذه الأمواج من الف",1054],["ج - وفي بحر هذه الأمواج من الف",1054]] (1543 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5258 ms)
 ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (10444 ms)
+ok   turn it by a swipe: ["? | ٦ مقتل الحسين مكتبات العالم الغربي في كبريات مدنه تزخر بأعدا","٧ / ٤٢٤ | مقتل الحسين ٧ فظيعة من البهتان والإفك في تزوير الحقائق ! ! و"] (2393 ms)
+ok   three more, quickly: ١٠ / ٤٢٤ | ١٠ مقتل الحسين جليلة ، وقد درس ردحا من الزمن في مدرسة الإمام (4038 ms)
+ok   a swipe taken back: stays (2203 ms)
+ok   hold a word: {"held":"مشايخه","sel":{"s":"مشايخه","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (3014 ms)
+ok   copy: {"s":"","toast":""} (1845 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1068 ms)
+ok   back to one long page: ? | ٨ مقتل الحسين « لذلك كان الواجب بعد الأصول الاعتقادية النظر  (5907 ms)
+all well
+22:14:01.293 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:14:16.594 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:16:26.472 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+
+real	8m23.947s
+user	0m6.349s
+sys	0m6.648s
