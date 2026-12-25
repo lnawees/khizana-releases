@@ -1,1 +1,27 @@
 == turn
+ok   home upright: [820,1123,"touchsel android ios phone ptr-top"] (6809 ms)
+FAIL on its side: /session/136B1F30-A046-491E-8E09-1B60E2D562D4/orientation: unknown error: Unable To Rotate Device
+FAIL my books: not there: [data-act=mybooks] «»
+FAIL a book: not there: main [data-act=open] «»
+ok   scrolled: {"frames":286,"worst":94,"late":5,"from":0,"to":378,"back":0,"backBy":0,"big":[[11,179],[12,199]]} (5084 ms)
+FAIL turned upright: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL and back on its side: /session/136B1F30-A046-491E-8E09-1B60E2D562D4/orientation: unknown error: Unable To Rotate Device
+FAIL upright again: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL scrolled on, and turned again: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+7 failed
+memory: Khizana [59918]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [59921]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":431,"at":"م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في "} (8698 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (12 ms)
