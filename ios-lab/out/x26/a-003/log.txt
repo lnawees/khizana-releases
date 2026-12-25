@@ -1131,3 +1131,7 @@ ok   the menu goes by a tap beside it: false (1416 ms)
 ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2806 ms)
 ok   the sheet pulled a little and let go: true (1636 ms)
 ok   download it: 2756 ms (2756 ms)
+ok   until every book is here: [[17,""]] (20060 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (13797 ms)
+all well
+== reader
