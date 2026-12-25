@@ -58,3 +58,12 @@ FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
 FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
 FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[8,""]] (20027 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1128","zoom":1,"top":0,"acts":["welgo:متابعة"]} (9612 ms)
+9 failed
+memory: Khizana [42127]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [42147]: 64-bit    Footprint: 87 MB (16384 bytes per page) 
+22:36:33.619 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:37:24.786 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:37:46.586 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:41:02.457 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:41:44.479 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:41:53.488 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
