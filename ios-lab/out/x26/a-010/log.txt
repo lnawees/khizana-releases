@@ -1132,3 +1132,8 @@ ok   its first word of a line held: ["كتاب",{"s":""}] (3997 ms)
 FAIL its beginning moved up: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
 FAIL its end moved down and in: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
 FAIL the beginning drawn in from the edge: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (9946 ms)
+3 failed
+memory: Khizana [82958]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [82968]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== hold
+ok   a book: 415 (11376 ms)
