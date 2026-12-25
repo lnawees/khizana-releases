@@ -6,3 +6,7 @@ all well
 memory: Khizana [17773]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [17884]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
 == filmedge
 ok   home: 1 (6666 ms)
+ok   filmed: ["page home","touchsel android ios phone ptr-top"] (25856 ms)
+all well
+memory: Khizana [21791]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [21842]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== handles
