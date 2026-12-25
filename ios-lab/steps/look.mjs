@@ -61,7 +61,9 @@ export async function skipLines(d, wait = 3000) {
 /** Back to the home page by «رجوع», as a reader goes. */
 export async function toHome(d) {
   for (let i = 0; i < 5 && !(await d.js(`return !!document.querySelector('main.home, .page.home') && !document.querySelector('.overlay')`)); i++) {
-    if (await d.js(`return !!document.querySelector('.overlay')`)) await d.tap(200, 30); else await d.tapOn('[data-act=back]');
+    if (await d.js(`return !!document.querySelector('.overlay')`)) await d.tap(200, 30);
+    else if (await d.js(`return !!document.querySelector('[data-act=drawer]')?.getClientRects().length`)) { await d.tapOn('[data-act=drawer]'); await nap(800); await d.tapOn('[data-act=drhome]'); }
+    else await d.tapOn('[data-act=back]');
     await nap(900);
   }
 }
