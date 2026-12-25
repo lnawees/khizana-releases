@@ -61,3 +61,22 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1128","zoom"
 == turn
 no session: fetch failed
 FAIL home upright: fetch failed
+FAIL on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL my books: not there: [data-act=mybooks] «»
+FAIL a book: not there: main [data-act=open] «»
+FAIL scrolled: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL turned upright: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL and back on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL upright again: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL scrolled on, and turned again: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+9 failed
+21:57:22.649 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+21:59:13.802 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:00:28.654 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+
+real	4m7.260s
+user	0m14.075s
+sys	0m15.741s
