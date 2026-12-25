@@ -14,10 +14,15 @@ plutil -insert NSAppTransportSecurity -json '{"NSAllowsArbitraryLoads":true}' sr
 [ -d src-tauri/gen/apple/khizana.xcodeproj ] || npx tauri ios init --ci
 node ios/setup.mjs
 export CARGO_TERM_COLOR=never
-npx tauri ios build --target $([ "$(uname -m)" = arm64 ] && echo aarch64-sim || echo x86_64) --ci
-ls src-tauri/gen/apple/build
-APP=$(ls -td src-tauri/gen/apple/build/*/*.app | head -1)
+if [ "$(uname -m)" = arm64 ]; then
+  npx tauri ios build --target aarch64-sim --ci
+  APP="$PWD/$(ls -td src-tauri/gen/apple/build/*/*.app | head -1)"
+else
+  # (for an Intel simulator Tauri goes on to an archive after the app is made, which has no signature here)
+  npx tauri ios build --target x86_64 --ci || true
+  APP=$(ls -td ~/Library/Developer/Xcode/DerivedData/khizana-*/Build/Products/release-iphonesimulator/Khizana.app | head -1)
+fi
 echo "built $APP"
 plutil -p "$APP/Info.plist"
 du -sh "$APP"; ls -la "$APP"
-echo "$KZ/app/$APP" > /tmp/app.path
+echo "$APP" > /tmp/app.path
