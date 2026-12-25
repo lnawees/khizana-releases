@@ -1,5 +1,6 @@
 #!/bin/bash
 # The app for a simulator, from khizana's branch as it is now, with the lab's ear in its page.
+. "$TOOLS/xcodegen.sh"
 set -e
 cd "$KZ"
 git fetch -q --depth=1 origin claude/project-thread-6phqo4
