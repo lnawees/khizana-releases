@@ -68,3 +68,6 @@ all well
 memory: Khizana [78343]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [78400]: 64-bit    Footprint: 142 MB (16384 bytes per page) 
 == flow
 ok   a book: 533 (13690 ms)
+ok   at page 150: {"idx":150,"from":143,"to":155,"of":277,"over":139816,"under":58544,"tall":1210,"top":148188,"high":214243} (1547 ms)
+ok   twelve flicks down: {"frames":1197,"moved":-35848,"pages":["149","177"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":634,"odd":[[1995,-266,"151",143,155,139816],[2238,-125,"151",143,155,139816],[3840,-487,"154",143,160,139816],[4248,-165,"154",143,160,139816],[6077,-545,"156",143,160,139816],[6511,-170,"156",143,160,139816],[8479,-425,"158",143,160,139816],[9103,-181,"159",143,165,139816]],"odds":22,"waits":48,"longest":499} (35152 ms)
+ok   at rest: {"idx":177,"from":157,"to":180,"of":277,"over":156807,"under":25798,"tall":1210,"top":184036,"high":213762} (26 ms)
