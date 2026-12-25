@@ -16,3 +16,12 @@ FAIL its PDF: not there: [data-act=rpdf] «»
 FAIL brought: not there: [data-act=rpdfdl] «»
 FAIL the reader with it: not there: [data-act=rpdf] «»
 ok   down slowly: {"frames":121,"worst":33,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2037 ms)
+ok   flicks down: {"frames":510,"worst":27,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (8516 ms)
+ok   sharp again: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (1271 ms)
+ok   bigger by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (3335 ms)
+ok   moved about: {"frames":144,"worst":75,"late":2,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2475 ms)
+ok   smaller by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (3168 ms)
+ok   a double tap: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (2797 ms)
+6 failed
+memory: Khizana [58718]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 80 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [58757]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== press
