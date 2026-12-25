@@ -1,0 +1,21 @@
+22:39  up  1:16, 1 user, load averages: 35.17 54.08 73.65
+PID    COMMAND          %CPU MEM    TIME    
+83277  diagnosticd      48.7 35M-   04:41.74
+71325  diagnosticd      36.7 2017K  04:12.89
+83286  apsd             25.7 16M    02:07.21
+83319  SpringBoard      4.2  151M   00:35.76
+34021  top              3.5  4081K+ 00:00.19
+83380  trustd           2.3  10M    00:21.44
+0      kernel_task      2.1  112K-  07:50.54
+83289  securityd        1.2  14M    00:08.82
+83227  logd             1.2  16M+   00:08.12
+83246  identityservices 0.9  10M    00:06.01
+182    symptomsd        0.9  6113K  00:18.94
+1726   com.apple.CoreSi 0.7  12M    00:23.18
+83262  remindd          0.7  17M    00:04.76
+83278  cfprefsd         0.7  11M    00:07.52
+runner           56155   0.0  0.3 421899056  20064   ??  S<    9:50PM   0:04.33 node /tmp/lab/bin/b-002/tools/serve.mjs
+runner            5230   0.0  0.2 411403040  15248   ??  S<    9:33PM   0:10.60 node /tmp/lab/lab.mjs x15
+runner            1397   0.0  0.2 411403040  13056   ??  S<    9:25PM   0:07.87 node rel/ios-lab/lab.mjs x15
+Wrote screenshot to: /tmp/lab/out/d-002/now.jpg
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
