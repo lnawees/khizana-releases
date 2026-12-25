@@ -8,7 +8,7 @@ let n = 0;
 const list = (m, k) => { if (!m.has(k)) m.set(k, []); return m.get(k); };
 const body = (q) => new Promise((r) => { const b = []; q.on('data', (c) => b.push(c)); q.on('end', () => r(Buffer.concat(b).toString())); });
 
-http.createServer(async (q, s) => {
+const server = http.createServer(async (q, s) => {
   const u = new URL(q.url, 'http://x'), d = u.searchParams.get('d') || 'phone';
   s.setHeader('Access-Control-Allow-Origin', '*');
   s.setHeader('Access-Control-Allow-Headers', '*');
@@ -36,4 +36,6 @@ http.createServer(async (q, s) => {
     return s.end(JSON.stringify(await answer));
   }
   s.statusCode = 404; return s.end();
-}).listen(9200, '127.0.0.1', () => console.log('ear on 9200'));
+});
+server.keepAliveTimeout = 300e3; // (else a question sent on a line just closed is lost)
+server.listen(9200, '127.0.0.1', () => console.log('ear on 9200'));

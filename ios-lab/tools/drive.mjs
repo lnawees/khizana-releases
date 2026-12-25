@@ -19,7 +19,8 @@ export class Device {
   }
 
   async ask(method, url, b) {
-    const r = await fetch(this.wda + url, { method, body: b ? JSON.stringify(b) : undefined, headers: { 'Content-Type': 'application/json' } });
+    const put = () => fetch(this.wda + url, { method, body: b ? JSON.stringify(b) : undefined, headers: { 'Content-Type': 'application/json' } });
+    const r = await put().catch(async (e) => { if (e.cause?.code !== 'ECONNRESET' && !/other side closed/.test(String(e.cause?.message))) throw e; return put(); });
     const j = await r.json();
     if (j.value?.error) throw new Error(`${url}: ${j.value.error}: ${String(j.value.message).slice(0, 300)}`);
     return j;
@@ -48,7 +49,8 @@ export class Device {
 
   /** Runs `code` (the body of an async function) in the page. */
   async js(code, t = 30e3) {
-    const r = await fetch(`http://127.0.0.1:9200/eval?d=${this.kind}&t=${t}`, { method: 'POST', body: code });
+    const put = () => fetch(`http://127.0.0.1:9200/eval?d=${this.kind}&t=${t}`, { method: 'POST', body: code });
+    const r = await put().catch(put);
     const j = await r.json();
     if (!j.ok) throw new Error(`page: ${j.e}`);
     return j.v;
