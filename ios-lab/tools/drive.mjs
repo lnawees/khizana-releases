@@ -38,7 +38,8 @@ export class Device {
   }
   /** Where the page stands in the window (points). */
   async place() {
-    const app = await this.ask('POST', `${this.s}/element`, { using: 'class name', value: 'XCUIElementTypeWebView' });
+    let app;
+    for (let i = 0; ; i++) { try { app = await this.ask('POST', `${this.s}/element`, { using: 'class name', value: 'XCUIElementTypeWebView' }); break; } catch (e) { if (i > 8) throw e; await nap(700); } }
     const id = app.value['element-6066-11e4-a52e-4f735466cecf'] || app.value.ELEMENT;
     const r = (await this.ask('GET', `${this.s}/element/${id}/rect`)).value;
     this.off = { x: r.x, y: r.y };

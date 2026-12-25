@@ -19,6 +19,8 @@ echo "$k: $name $ver $id"
 echo "$id" > /tmp/$k.udid
 xcrun simctl boot "$id" || true
 time xcrun simctl bootstatus "$id" -b | tail -2
+# (a first start goes on working for minutes after it says it is done, and nothing else gets a turn meanwhile)
+for i in $(seq 60); do L=$(sysctl -n vm.loadavg | awk '{print int($2)}'); [ "$L" -lt 12 ] && break; sleep 5; done; uptime
 R=$(ls -d /tmp/wda/Build/Products/*simulator/WebDriverAgentRunner-Runner.app)
 [ -n "$R" ] || { echo "no WebDriverAgent: wda.sh first"; exit 1; }
 xcrun simctl install "$id" "$R"
