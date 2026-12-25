@@ -58,12 +58,11 @@ export async function skipLines(d, wait = 3000) {
   for (const end = Date.now() + wait; Date.now() < end; await nap(200)) if (await d.js(`return !!document.querySelector('.fst-skip')`)) { await nap(500); await d.tapOn('.fst-skip'); await nap(500); return true; }
   return false;
 }
-/** Back to the home page by «رجوع», as a reader goes. */
+/** Back to the home page by «رجوع», or through the side menu, as a reader goes. */
 export async function toHome(d) {
-  for (let i = 0; i < 5 && !(await d.js(`return !!document.querySelector('main.home, .page.home') && !document.querySelector('.overlay')`)); i++) {
+  for (let i = 0; i < 6 && !(await d.js(`return !!document.querySelector('main.home, .page.home') && !document.querySelector('.overlay')`)); i++) {
     if (await d.js(`return !!document.querySelector('.overlay')`)) await d.tap(200, 30);
-    else if (await d.js(`return !!document.querySelector('[data-act=drawer]')?.getClientRects().length`)) { await d.tapOn('[data-act=drawer]'); await nap(800); await d.tapOn('[data-act=drhome]'); }
-    else await d.tapOn('[data-act=back]');
+    else if (await d.where('[data-act=back]').then((p) => d.tap(p.x, p.y)).catch(() => null) === null) { await d.tapOn('[data-act=drawer]'); await nap(800); await d.tapOn('[data-act=drhome]'); }
     await nap(900);
   }
 }
