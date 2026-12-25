@@ -148,3 +148,6 @@ memory: Khizana [49151]: 64-bit    Footprint: 91 MB (16384 bytes per page)     p
 23:38:28.623 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
 == start
 ok   ready: 1 (5780 ms)
+ok   start 1: {"launched":1023,"born":3553,"page":5084,"pics":7137,"first":486,"dom":196} (12494 ms)
+ok   start 2: {"launched":1152,"born":2754,"page":3741,"pics":6518,"first":460,"dom":211} (8805 ms)
+ok   start 3: {"launched":1122,"born":2934,"page":4039,"pics":6742,"first":518,"dom":287} (8735 ms)
