@@ -26,6 +26,8 @@ const git = (...a) => new Promise((ok, no) => {
   c.on('error', end);
   c.on('exit', (code) => { setTimeout(() => end(code ? new Error(`git ${a[0]}: ${code}`) : null), 30); });
 });
+await git('config', 'gc.auto', '0');
+await git('config', 'maintenance.auto', 'false');
 await git('config', 'user.name', 'khizana lab');
 await git('config', 'user.email', 'build@khizana.invalid');
 await git('rebase', '--abort').catch(() => { /* none was on */ });
