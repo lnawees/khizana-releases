@@ -1,0 +1,17 @@
+21:41  up 16 mins, 1 user, load averages: 569.02 461.68 252.82
+total = 1024.00M  used = 188.25M  free = 835.75M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 20.4  0.6   14:18 /usr/libexec/diskimagesiod
+ 17.1  0.3   08:08 /Library/Developer/CoreSimulator/Volumes/iOS_24A434/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/
+ 13.5  0.2   00:02 (diskutil)
+ 13.0  0.2   00:23 /Library/Developer/CoreSimulator/Volumes/iOS_24A434/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/
+ 12.7  0.2   01:44 /Library/Developer/CoreSimulator/Volumes/iOS_24A434/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/
+ 10.7  0.7   08:01 /Library/Developer/CoreSimulator/Volumes/iOS_24A434/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.0.simruntime/Contents/
+s-001 began
+s-001 ended: 1
+b-002 began
+sync: spawnSync git ETIMEDOUT
+s-002 began
+s-002 ended: 0
+s-003 began
+b-002 ended: 0
