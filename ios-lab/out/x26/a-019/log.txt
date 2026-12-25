@@ -8,3 +8,10 @@ drwxr-xr-x   5 runner  staff       160 Dec 25 23:47 LaunchScreen.storyboardc
 -rw-r--r--   1 runner  staff         8 Dec 25 23:48 PkgInfo
 -rw-r--r--   1 runner  staff      4458 Dec 25 23:47 PrivacyInfo.xcprivacy
 -rw-r--r--  1 runner  wheel  18162127 Dec 25 23:48 /tmp/lab/out/a-019/app.zip
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== twice
+ok   home: 1 (9528 ms)
+ok   scrollBy: ["OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","(x, y) => window.scrollTo(to(x, y, windo",["page scrollBy 300: 300 at once, 300 after","page scrollBy {300}: 300 at once, 300 after","page scrollTo +300: 300 at once, 300 after","box scrollBy 300: 300 at once, 300 after","box scrollBy 300 again: 300 at once, 300 after","box scrollTop += 300: 300 at once, 300 after","box scrollBy smooth 300: 0 at once, 300 after","box scrollBy -300: -300 at once, -300 after"]] (3458 ms)
+all well
+memory: Khizana [77787]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [77806]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== atlog
