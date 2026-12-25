@@ -932,3 +932,123 @@ Updated CFBundleVersion in "khizana.xcodeproj/../khizana_iOS/Info.plist" to 1.1.
 { platform:visionOS Simulator, arch:arm64, variant:Designed for [iPad,iPhone], id:7B5CA1FE-12DE-46A9-A94B-695C8B5A9EE3, OS:26.5, name:Apple Vision Pro }
 { platform:macOS, arch:arm64, variant:Designed for [iPad,iPhone], id:276c96a9a7176289f4b548d1a26dd1775473ac08, name:My Mac }
         Info connection; remote_addr=127.0.0.1:49620 conn_id=1
+    Finished 1 iOS Bundle at:
+        /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+
+built /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+{
+  "BGTaskSchedulerPermittedIdentifiers" => [
+    0 => "org.khizanalibrary.app.downloads.*"
+  ]
+  "BuildMachineOSBuild" => "25G342"
+  "CADisableMinimumFrameDurationOnPhone" => true
+  "CFBundleDevelopmentRegion" => "ar"
+  "CFBundleDisplayName" => "مكتبة خزانة"
+  "CFBundleDocumentTypes" => [
+    0 => {
+      "CFBundleTypeName" => "كتاب أو مستند"
+      "CFBundleTypeRole" => "Viewer"
+      "LSHandlerRank" => "Alternate"
+      "LSItemContentTypes" => [
+        0 => "com.adobe.pdf"
+        1 => "org.openxmlformats.wordprocessingml.document"
+        2 => "com.microsoft.word.doc"
+        3 => "org.idpf.epub-container"
+        4 => "public.rtf"
+        5 => "org.oasis-open.opendocument.text"
+        6 => "public.html"
+        7 => "public.plain-text"
+      ]
+    }
+  ]
+  "CFBundleExecutable" => "Khizana"
+  "CFBundleIcons" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIcons~ipad" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+        1 => "AppIcon76x76"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIdentifier" => "org.khizanalibrary.app"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleLocalizations" => [
+    0 => "ar"
+  ]
+  "CFBundleName" => "Khizana"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.1.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneSimulator"
+  ]
+  "CFBundleVersion" => "1.1.0"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "23F81a"
+  "DTPlatformName" => "iphonesimulator"
+  "DTPlatformVersion" => "26.5"
+  "DTSDKBuild" => "23F81a"
+  "DTSDKName" => "iphonesimulator26.5"
+  "DTXcode" => "2660"
+  "DTXcodeBuild" => "17F113"
+  "LSRequiresIPhoneOS" => true
+  "LSSupportsOpeningDocumentsInPlace" => false
+  "MinimumOSVersion" => "16.4"
+  "NSAppTransportSecurity" => {
+    "NSAllowsArbitraryLoads" => true
+  }
+  "NSCameraUsageDescription" => "لتصوير غلاف كتابك."
+  "NSPhotoLibraryUsageDescription" => "لاختيار صورة غلاف لكتابك."
+  "UIApplicationSceneManifest" => {
+    "UIApplicationSupportsMultipleScenes" => false
+  }
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchStoryboardName" => "LaunchScreen"
+  "UIRequiredDeviceCapabilities" => [
+    0 => "arm64"
+    1 => "metal"
+  ]
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UISupportedInterfaceOrientations~ipad" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationPortraitUpsideDown"
+    2 => "UIInterfaceOrientationLandscapeLeft"
+    3 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UIUserInterfaceStyle" => "Light"
+}
+ 33M	/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+total 66752
+drwxr-xr-x   3 runner  staff        96 Dec 25 22:01 _CodeSignature
+drwxr-xr-x  12 runner  staff       384 Dec 25 22:01 .
+drwxr-xr-x   3 runner  staff        96 Dec 25 22:01 ..
+-rw-r--r--   1 runner  staff      3096 Dec 25 22:01 AppIcon60x60@2x.png
+-rw-r--r--   1 runner  staff      3550 Dec 25 22:01 AppIcon76x76@2x~ipad.png
+drwxr-xr-x   2 runner  staff        64 Dec 25 22:01 assets
+-rw-r--r--   1 runner  staff     83624 Dec 25 22:01 Assets.car
+-rw-r--r--   1 runner  staff      2291 Dec 25 22:01 Info.plist
+-rwxr-xr-x   1 runner  staff  34063136 Dec 25 22:01 Khizana
+drwxr-xr-x   5 runner  staff       160 Dec 25 22:01 LaunchScreen.storyboardc
+-rw-r--r--   1 runner  staff         8 Dec 25 22:01 PkgInfo
+-rw-r--r--   1 runner  staff      4458 Dec 25 22:01 PrivacyInfo.xcprivacy
+
+real	0m52.864s
+user	0m5.862s
+sys	0m2.127s
+appium-webdriveragent-17.7.1.tgz
+wda 17.7.1
