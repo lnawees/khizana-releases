@@ -1093,3 +1093,13 @@ com.facebook.WebDriverAgentRunner.xctrunner: 79868
   },
   "sessionId" : null
 }
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== tap
+FAIL the welcome, new: Command failed: xcrun simctl terminate 8060E8D6-ADAF-40E7-B4A5-AB3667C76B6F org.khizanalibrary.app
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate org.khizanalibrary.app.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "org.khizanalibrary.app" failed. found nothing to terminate
+	found nothing to terminate
+
