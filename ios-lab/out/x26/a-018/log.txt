@@ -1,0 +1,16 @@
+
+real	0m6.682s
+user	0m2.958s
+sys	0m0.535s
+}
+
+Node.js v24.24.0
+  error: [Circular *1],
+-rw-r--r--  1 runner  wheel  18161187 Dec 25 23:42 /tmp/lab/out/a-018/app.zip
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== twice
+ok   home: 1 (6702 ms)
+ok   scrollBy: ["OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","function scrollBy() {\n    [native code]\n",["page scrollBy 300: 300 at once, 300 after","page scrollBy {300}: 300 at once, 300 after","page scrollTo +300: 300 at once, 300 after","box scrollBy 300: 300 at once, 600 after","box scrollBy 300 again: 300 at once, 600 after","box scrollTop += 300: 300 at once, 300 after","box scrollBy smooth 300: 0 at once, 300 after","box scrollBy -300: -300 at once, -300 after"]] (3805 ms)
+all well
+memory: Khizana [61658]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [61786]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+== atlog
