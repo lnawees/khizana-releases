@@ -6,3 +6,18 @@ ok   typed: ["قارئ",504,["touchstart@149 welname","touchend@193 welname","mo
 ok   the tap: {"p":{"x":201,"y":460.15625,"w":362,"h":48,"t":"متابعة"},"open":false,"ev":["touchstart@4315 welgo","touchend@4395 welgo","mousemove@4398 welgo y460","mousedown@4405 welgo y460","focusout@4406 welname","mouseup@4407 welgo y460","click@4407 welgo y460","dom@4424 29","resize@4542 778","dom@9422 37","dom@9523 1","dom@9524 1","dom@9525 1","dom@9537 1","dom@9548 1","dom@9564 1","dom@9641 1","dom@9665 1","dom@9760 1"]} (7190 ms)
 all well
 21:55:13.355 ["warn","[TAURI] Couldn't find callback id 3106069408. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+== tap
+     asked: null
+ok   the welcome, new: 1 (20761 ms)
+ok   typed: ["قارئ",504,["touchstart@647 welname","touchend@651 welname","mousemove@1181 welname y341","mousedown@1186 welname y341","focusin@1226 welname","mouseup@1239 welname y341","click@1240 welname y341","resize@2115 504","focusin@3112 welname","dom@3115 2"]] (4014 ms)
+ok   the tap: {"p":{"x":201,"y":460.15625,"w":362,"h":48,"t":"متابعة"},"open":false,"ev":["touchstart@4343 welgo","touchend@4404 welgo","mousemove@4407 welgo y460","mousedown@4408 welgo y460","focusout@4409 welname","mouseup@4410 welgo y460","click@4410 welgo y460","dom@4551 133","resize@5094 778"]} (5155 ms)
+all well
+21:55:13.355 ["warn","[TAURI] Couldn't find callback id 3106069408. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+== tap
+     asked: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
+Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
+ok   the welcome, new: 1 (14218 ms)
+ok   typed: ["قارئ",504,["touchstart@146 welname","touchend@197 welname","mousemove@540 welname y341","mousedown@543 welname y341","focusin@553 welname","mouseup@558 welname y341","click@558 welname y341","resize@1249 504","focusin@2487 welname","dom@2488 2"]] (3518 ms)
+ok   the tap: {"p":{"x":201,"y":460.15625,"w":362,"h":48,"t":"متابعة"},"open":false,"ev":["touchstart@3648 welgo","touchend@3732 welgo","mousemove@3734 welgo y460","mousedown@3739 welgo y460","focusout@3740 welname","mouseup@3740 welgo y460","click@3740 welgo y460","dom@3756 29","resize@3863 778"]} (3898 ms)
+all well
+21:55:13.355 ["warn","[TAURI] Couldn't find callback id 3106069408. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
