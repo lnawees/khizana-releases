@@ -1,1 +1,6 @@
 == edge
+ok   home: {"y":62,"x":0,"width":402,"height":778} (6198 ms)
+ok   the page’s own way: ["page netphone","page home"] (6297 ms)
+ok   from w-2, 200 ms: ["page netphone","page netphone"] (5330 ms)
+ok   from w-0.5, 300 ms: ["page netphone","page netphone"] (6376 ms)
+ok   from w-0.5, held first: ["page netphone","page home"] (7049 ms)
