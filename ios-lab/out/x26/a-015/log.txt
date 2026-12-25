@@ -11,3 +11,8 @@ memory: Khizana [56827]: 64-bit    Footprint: 74 MB (16384 bytes per page)     p
 == pdf
 FAIL a link opens the book’s window: waited 20000 ms: return document.querySelector('.overlay')?.innerText.includes('البحث')
 FAIL the book brought: not there: [data-act=netaddall] «»
+FAIL opened: /session/80056B2A-6B00-4234-90C6-51DAF9524095/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL its PDF: not there: [data-act=rpdf] «»
+FAIL brought: not there: [data-act=rpdfdl] «»
+FAIL the reader with it: not there: [data-act=rpdf] «»
+ok   down slowly: {"frames":121,"worst":33,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2037 ms)
