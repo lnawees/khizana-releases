@@ -1185,3 +1185,14 @@ ok   what stands there: {"top":8708,"pics":[118,118,118,118,118,118,118,449,118]
 == pages
 ok   home: ["drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (12984 ms)
 ok   mybooks: {"off":[],"wide":0,"top":0} (5606 ms)
+ok   books: {"off":[],"wide":0,"top":0} (8217 ms)
+FAIL notes: not there: [data-act=drawer] «»
+FAIL tools: not there: [data-act=drawer] «»
+FAIL news: not there: [data-act=drawer] «»
+FAIL settings: not there: [data-act=drawer] «»
+ok   settings to its end: {"off":[],"wide":0,"top":12036} (9883 ms)
+4 failed
+== long
+ok   my books: {"menus":[],"sel":"","ticks":1} (9950 ms)
+FAIL hold a cover: not there: main [data-act=open] «»
+ok   put it back: ["drawer:القائمة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","add:أضف كتابك الأول"] (15 ms)
