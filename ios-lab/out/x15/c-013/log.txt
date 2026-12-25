@@ -56,3 +56,13 @@ eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:19:55
 ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3518 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (6326 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0}] (2672 ms)
+FAIL all the books, and back from the edge: not there: [data-act=allbooks] «»
+FAIL from the edge a little: stays: not there: [data-act=allbooks] «»
+ok   a flick through all the books: {"frames":339,"worst":23,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (5680 ms)
+ok   what stands there: {"top":0,"pics":[320,900,640,320,320,600,320,320,82,82,320,320,82,320,82,82,320,82,320,82]} (409 ms)
+5 failed
+memory: Khizana [65904]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [65914]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n٨","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:السيرة والتاريخ\n٨","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (7601 ms)
