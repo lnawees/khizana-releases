@@ -21,6 +21,24 @@ export async function follow(d, move, { css = '', rest = 1500 } = {}) {
     return { frames: f.length, worst: Math.round(worst), late, from: f[0]?.[1], to: f.at(-1)?.[1], back, backBy: Math.round(backBy), big: big.slice(0, 6) };`);
 }
 
+/** As one who has just installed it: nothing kept from before. */
+export async function fresh(d) {
+  if (d.local) return d.open();
+  const fs = await import('node:fs');
+  try { d.sim('terminate', '$', 'org.khizanalibrary.app'); } catch { /* not on */ }
+  d.sim('uninstall', '$', 'org.khizanalibrary.app');
+  d.sim('install', '$', fs.readFileSync('/tmp/app.path', 'utf8').trim());
+  return d.open();
+}
+/** Everything the page hears of a finger, and what is drawn meanwhile: kept in window.__ev. */
+export const EAR = `window.__ev = []; const t0 = performance.now();
+  for (const k of ['touchstart', 'touchmove', 'touchend', 'touchcancel', 'mousemove', 'mousedown', 'mouseup', 'click', 'contextmenu', 'focusin', 'focusout', 'change'])
+    window.addEventListener(k, (e) => { __ev.push(k + '@' + Math.round(performance.now() - t0) + ' ' + (e.target.dataset?.act || e.target.dataset?.in || e.target.tagName || e.target.nodeName) + (e.clientY ? ' y' + Math.round(e.clientY) : '') + (e.defaultPrevented ? ' prevented' : '')); }, true);
+  window.addEventListener('resize', () => __ev.push('resize@' + Math.round(performance.now() - t0) + ' ' + innerHeight));
+  document.addEventListener('scroll', () => __ev.push('scroll@' + Math.round(performance.now() - t0) + ' ' + Math.round(scrollY)));
+  new MutationObserver((m) => __ev.push('dom@' + Math.round(performance.now() - t0) + ' ' + m.length)).observe(document.querySelector('#app') || document.body, { childList: true, subtree: true });
+  return 1;`;
+
 /** Through the welcome and the first lines, to the home page; the system's question about notifications answered. */
 export async function past(d) {
   await d.until('return document.body?.innerText.length > 20');
