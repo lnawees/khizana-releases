@@ -14,3 +14,9 @@ ok   filmed: ["page home","touchsel android ios phone ptr-top"] (26893 ms)
 all well
 memory: Khizana [33152]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [33476]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
 == handles
+ok   a book: 579 (12442 ms)
+ok   into it: {"r":382,"x":367.51953125,"y":313.8125,"w":28.9609375,"h":34,"t":"ونس"} (5459 ms)
+ok   its first word of a line held: ["ونس",{"s":"ونسوتكم","first":[382,297,331],"last":[307,297,331],"bar":1,"page":"reader"}] (5280 ms)
+ok   its beginning moved up: ["ونسوتكم",{"s":"يه رجالا ونسوة * على قلة الأنصار - فادحة الخطب فأنتم به للقتل والنبل والقنا * ون","first":[36,223,257],"last":[307,297,331],"bar":1,"page":"reader"}] (5083 ms)
+ok   its end moved down and in: ["يه رجالا ونسوة * على قلة الأنصار - فادحة الخطب فأنتم به للقتل والنبل والقنا * ون",{"s":"يه رجالا ونسوة * على قلة الأنصار - فادحة الخطب فأنتم به للقتل والنبل والقنا * ون","first":[36,223,257],"last":[321,334,368],"bar":1,"page":"reader"}] (4689 ms)
+ok   the beginning drawn in from the edge: ["يه رجالا ونسوة * على قلة الأنصار - فادحة الخطب فأنتم به للقتل والنبل والقنا * ون",{"s":"يه رجالا ونسوة * على قلة الأنصار - فادحة الخطب فأنتم به للقتل والنبل والقنا * ون","first":[36,223,257],"last":[321,334,368],"bar":1,"page":"reader"}] (3789 ms)
