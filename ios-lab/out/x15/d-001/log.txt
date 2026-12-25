@@ -1,0 +1,49 @@
+
+COMMAND   PID   USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    56155 runner   12u  IPv4 0x93fcd7a47825ff26      0t0  TCP 127.0.0.1:9200 (LISTEN)
+ps: Invalid process id: -o
+ps: illegal argument: pid,%cpu,%mem,etime,time,command
+usage: ps [-AaCcEefhjlMmrSTvwXx] [-O fmt | -o fmt] [-G gid[,gid...]]
+          [-g grp[,grp...]] [-u [uid,uid...]]
+          [-p pid[,pid...]] [-t tty[,tty...]] [-U user[,user...]]
+       ps [-L]
+2026-12-25 22:38:37.006 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:TrackingElementWindowController] Moving from placement: <UIInputViewSetPlacementOffScreenDown> to placement: <UIInputViewSetPlacementOffScreenDown> (currentPlacement: <UIInput
+2026-12-25 22:38:37.008 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:TrackingElementWindowController] updatePlacementWithPlacement: <UIInputViewSetPlacementOffScreenDown>
+2026-12-25 22:38:37.008 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:Application] Acting on addition of deactivation reason: 8; deactivation reasons: 4128
+2026-12-25 22:38:37.084 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default  persistentID: 66332430-2C59-4A55-9EFD-C2FCF27ACC1D
+2026-12-25 22:38:37.275 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default  persistentID: 66332430-2C59-4A55-9EFD-C2FCF27ACC1D
+2026-12-25 22:38:37.993 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10340c160> (66332430-2C59-4A55-9EFD-C2FCF27ACC1D)
+2026-12-25 22:38:37.994 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default  persistentID: 66332430-2C59-4A55-9EFD-C2FCF27ACC1D
+2026-12-25 22:38:37.994 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 22:38:37.994 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 22:38:37.994 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 22:38:41.161 Df WebDriverAgentRunner-Runner[28740:80ddc] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(com.apple.LaunchServices.database) fired for session key LSSessionKey(system: 0 uid: 501)
+2026-12-25 22:38:44.497 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default  persistentID: 66332430-2C59-4A55-9EFD-C2FCF27ACC1D
+2026-12-25 22:38:44.512 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default  persistentID: 66332430-2C59-4A55-9EFD-C2FCF27ACC1D
+2026-12-25 22:38:44.513 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:UIPeripheralHost] setDeactivatedKeyboard: 0 forScene: <UIWindowScene: 0x10340c160; role: UIWindowSceneSessionRoleApplication; persistentIdentifier: 66332430-2C59-4A55-9EFD-C2F
+2026-12-25 22:38:44.513 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:UIPeripheralHost] setDeactivatedKeyboard, shouldUpdatePlacement: 1
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder: <(null): 0x0; >, automaticKeyboard: 1, force: 0
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, found custom inputView: <(null): 0x0>, customInputViewController: <(null): 0x0>
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, found inputAccessoryView: <(null): 0x0>
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, responderRequiresKeyboard 0 (automaticKeyboardEnabled: 1, activeInstance: <(null): 0x0>, self.isOnScreen: 0, requiresKBWhenFirs
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, useKeyboard 0 (allowsSystemInputView: 1, !inputView <(null): 0x0>, responderRequiresKeyboard 0)
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, configuring _responderWithoutAutomaticAppearanceEnabled: <(null): 0x0> (_automaticAppearEnabled: 1)
+2026-12-25 22:38:44.515 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder, needsIVPlaceholder: 0, needsIAVPlaceholder: 0, needsInputSetWithPlaceholder: 0
+2026-12-25 22:38:44.516 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _inputViewsForResponder returning: <<UIInputViewSet: 0x600003711bc0>; (empty)>
+2026-12-25 22:38:44.516 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:UIPeripheralHost] endPlacementForInputViewSet: <<UIInputViewSet: 0x600003711bc0>; (empty)> windowScene: <UIWindowScene: 0x10340c160; role: UIWindowSceneSessionRoleApplication;
+2026-12-25 22:38:44.516 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyboardSceneDelegate] _placementForDeactivatedKeyboard, deactivated: 0, curPlacement: <UIInputViewSetPlacementOffScreenDown>, forSuppressionAssertion: 0 -> <UIInputViewSetPla
+2026-12-25 22:38:44.516 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:TrackingElementWindowController] setPlacementChangeDisabled: 0, placement: <UIInputViewSetPlacementOffScreenDown> (self: <UITrackingElementWindowController: 0x104831c00>)
+2026-12-25 22:38:44.516 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:TrackingElementWindowController] Moving from placement: <UIInputViewSetPlacementOffScreenDown> to placement: <UIInputViewSetPlacementOffScreenDown> (currentPlacement: <UIInput
+2026-12-25 22:38:44.517 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:TrackingElementWindowController] updatePlacementWithPlacement: <UIInputViewSetPlacementOffScreenDown>
+2026-12-25 22:38:44.517 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:Application] Acting on removal of deactivation reason: 8; deactivation reasons: 0
+2026-12-25 22:38:45.219 Df WebDriverAgentRunner-Runner[28740:80d96] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x6000026033c0; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.facebook.WebDriv
+2026-12-25 22:38:45.219 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10340c160; scene identity: com.apple.frontboard.systemappservices/FBScen
+2026-12-25 22:38:45.219 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:UIFocus] Focus system enabled
+2026-12-25 22:38:45.220 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x6000030054d0; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional in
+2026-12-25 22:38:45.220 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10340c160> (66332430-2C59-4A55-9EFD-C2FCF27ACC1D)
+2026-12-25 22:38:45.220 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:EventDeferring] [0x6000029113b0] Scene target of event deferring environments did update: scene: 0x10340c160; current systemShellManagesKeyboardFocus: 1; systemShellManagesKey
+2026-12-25 22:38:45.220 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10340c160; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:scene
+2026-12-25 22:38:45.253 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default  persistentID: 66332430-2C59-4A55-9EFD-C2FCF27ACC1D
+2026-12-25 22:39:07.100 E  WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.dt.xctest:Default] Failed to initialize for UI testing: Error Domain=com.apple.dt.xctest.ui-testing.error Code=10300 "Failed to background test runner within 30.0s." UserInfo={scree
+2026-12-25 22:39:07.101 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.CoreAnalytics:client] Entering exit handler.
+2026-12-25 22:39:07.102 Df WebDriverAgentRunner-Runner[28740:80d7c] [com.apple.CoreAnalytics:client] Exiting exit handler.
