@@ -63,3 +63,10 @@ ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoo
 FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
 FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[33,""]] (20124 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل"]} (10009 ms)
+2 failed
+== reader
+FAIL open a book: /session/23CCE871-8B31-4E9E-AE1E-BF1A21FFAAB6/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   what is on it: {"cls":"touchsel","size":"402x778","zoom":1,"top":0,"acts":[]} (2873 ms)
+ok   down slowly: {"frames":124,"worst":173,"late":3,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3630 ms)
+ok   down with a flick: {"frames":193,"worst":78,"late":5,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3751 ms)
