@@ -11,3 +11,11 @@ Underlying error (domain=NSPOSIXErrorDomain, code=3):
 	The request to terminate "com.facebook.WebDriverAgentRunner.xctrunner" failed. found nothing to terminate
 	found nothing to terminate
 com.facebook.WebDriverAgentRunner.xctrunner: 36302
+
+22:40  up  1:16, 1 user, load averages: 30.36 51.45 72.13
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-25 22:40:26.350 E  WebDriverAgentRunner-Runner[36302:84c62] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
+2026-12-25 22:40:27.121 E  WebDriverAgentRunner-Runner[36302:84c54] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
+Wrote screenshot to: /tmp/lab/out/d-003/after.jpg
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
