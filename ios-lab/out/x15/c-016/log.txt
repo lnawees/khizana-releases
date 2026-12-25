@@ -13,3 +13,17 @@ ok   scrolled on, and turned again: [["٤-الباقياتالصالحات،طب
 all well
 memory: Khizana [29235]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [29317]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
 == side
+ok   on its side: ["",[1180,763,"touchsel android ios has-rail wbar ptr-top"]] (8116 ms)
+all well
+memory: Khizana [32423]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [32442]: 64-bit    Footprint: 84 MB (16384 bytes per page) 
+== home
+ok   home: {"cls":"touchsel android ios has-rail wbar ptr-top","size":"1180x763","zoom":1,"top":0,"acts":["winto:الرئيسية ","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:الإشعارات","night:الوضع الليلي","menu:المزيد","open:تابع قراءة نفس المهموم في مصيب","open:تابع القراءة","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","soon:المزيد ","settings:الإعدادات "]} (5775 ms)
+ok   a slow drag down the page: {"frames":168,"worst":44,"late":2,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (2831 ms)
+ok   a flick: {"frames":168,"worst":142,"late":4,"from":469,"to":1607,"back":0,"backBy":0,"big":[[12,356],[13,286]]} (3227 ms)
+ok   a flick back: {"frames":185,"worst":96,"late":2,"from":1607,"to":0,"back":0,"backBy":0,"big":[[17,387],[18,169]]} (3206 ms)
+ok   the covers’ row moved by a finger: none (15 ms)
+FAIL side menu: not there: [data-act=drawer] «»
+ok   the menu goes by a tap beside it: false (1107 ms)
+FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
+FAIL download it: not there: [data-act=dobundle] «نزّل»
