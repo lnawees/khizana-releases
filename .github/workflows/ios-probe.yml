@@ -1,0 +1,23 @@
+name: ios-probe
+
+# Which of GitHub's Macs is free now, and what it has (for ios-lab; only on this branch).
+on:
+  push:
+    branches: [claude/project-thread-6phqo4]
+    paths: [.github/workflows/ios-probe.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    strategy:
+      fail-fast: false
+      matrix:
+        on: [macos-15, macos-latest, macos-14]
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 5
+    steps:
+      - run: |
+          sw_vers; sysctl -n hw.ncpu hw.memsize machdep.cpu.brand_string; ls /Applications | grep -i xcode; xcodebuild -version
+          xcrun simctl list runtimes | tail -20; df -h / | tail -1
