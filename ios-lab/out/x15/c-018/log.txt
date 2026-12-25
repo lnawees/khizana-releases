@@ -70,3 +70,29 @@ ok   to 0:
 all well
 memory: Khizana [26501]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [26523]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
 == turnlog
+ok   a book on its side: ["5","٣-السيداحمدالمشهوربالسيدآقاا",32,1180] (20627 ms)
+ok   turned PORTRAIT: ["5","٣-السيداحمدالمشهوربالسيدآقاا",32,1180]
+  2: 32 1180 top 7650 over 0 0-10 high 241211 raw 3 idx 5
+  364:     resize 820
+  366: 32 820 top 7650 over 34 0-10 high 241197 raw 3 idx 5
+  625:     orientationchange 820
+  679:     scroll main 7650
+  680: 32 820 top 7650 over 4467 0-10 high 238931 raw 7 idx 5
+  711: 32 820 top 7650 over 4467 0-10 high 238931 raw 7 idx 6
+  761: 32 820 top 7650 over 4467 0-10 high 238857 raw 6 idx 6
+  827: 32 820 top 7650 over 4467 0-10 high 238857 raw 5 idx 6
+  893: 32 820 top 7650 over 4467 0-10 high 238857 raw 4 idx 6
+  960: 32 820 top 7650 over 4467 0-10 high 238857 raw 3 idx 6
+  1038: 32 820 top 7650 over 4467 0-10 high 238783 raw 2 idx 6
+  1110: 32 820 top 7650 over 4467 0-10 high 238783 raw 1 idx 6
+  1178: 32 820 top 7650 over 4467 0-10 high 238746 raw 0 idx 6 (5264 ms)
+ok   turned LANDSCAPE: ["5","٣-السيداحمدالمشهوربالسيدآقاا",32,820]
+  1: 32 820 top 7650 over 4467 0-10 high 238746 raw 0 idx 6
+  273:     resize 1180
+  5559: 32 1180 top 7650 over 4429 0-10 high 238746 raw 0 idx 6
+  299: 32 1180 top 7650 over 4429 0-10 high 238746 raw 0 idx 6
+  5760: 456 1180 top 7650 over 4429 0-10 high 240045 raw 0 idx 6
+  501: 456 1180 top 7650 over 4429 0-10 high 240045 raw 0 idx 6
+  5818: 32 1180 top 7650 over 4005 0-10 high 239621 raw 0 idx 6
+  559: 32 1180 top 7650 over 4005 0-10 high 239621 raw 0 idx 6
+  594:     orientationchange 1180 (5225 ms)
