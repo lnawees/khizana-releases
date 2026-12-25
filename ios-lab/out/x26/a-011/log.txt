@@ -115,3 +115,6 @@ getpwuid_r did not find a match for uid 501
 ok   home: [402,778] (9352 ms)
 ok   at home: nothing to go back to: page home (3309 ms)
 ok   a quick flick, 90 ms: ["back","page home"] (6637 ms)
+ok   a flick, 130 ms: ["back","page home"] (6398 ms)
+ok   an easy one, 260 ms: ["back","page home"] (8018 ms)
+ok   slow and far, 700 ms: ["back","page home"] (13268 ms)
