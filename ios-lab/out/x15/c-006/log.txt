@@ -1,1 +1,16 @@
 == first
+ok   opens: 11371 ms (11371 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (831 ms)
+FAIL first screen: fetch failed
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":90,"box":{"x":38,"y":218.15625,"width":326,"height":44,"top":218.15625,"right":364,"bottom":262.15625,"left":38}} (4718 ms)
+ok   type: قارئ (2196 ms)
+FAIL go on: page: Can't find variable: __ev @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+ok   the home page: {"cls":"touchsel android ios phone","size":"402x778","zoom":1,"top":169,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (3422 ms)
+ok   the system asks: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
+Notifications may include alerts, sounds, and icon badges. These can be configured in Settings. (3225 ms)
+ok   the first lines: {"cls":"touchsel android ios phone","size":"402x778","zoom":1,"top":169,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (4134 ms)
+2 failed
