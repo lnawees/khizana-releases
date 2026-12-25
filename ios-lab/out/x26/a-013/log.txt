@@ -1,1 +1,8 @@
 == settle
+ok   a book: 583 (13894 ms)
+ok   flick 1: [null,[16011,null,"23 from 184","",""],[16016,null,"23 from 184","",""],[16016,null,"23 from 184","",""],[16016,null,"23 from 184","",""],[16016,null,"23 from 184","",""],[16016,null,"23 from 184","",""],[16016,null,"23 from 184","",""],[16016,null,"23 from 184","",""]] (8882 ms)
+FAIL a word held 1: page: null is not an object (evaluating 'l.getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+ok   flick 2: ["كان الحر شريفا في قو",[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""],[10916,292.8,"24 from 188","mbars",""]] (8133 ms)
