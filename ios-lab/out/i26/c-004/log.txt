@@ -12,3 +12,13 @@ FAIL go on: Failed to parse URL from http://127.0.0.1:8101undefined/actions
 5 failed
 == home
 no session: fetch failed
+FAIL home: fetch failed
+FAIL a slow drag down the page: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a flick: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a flick back: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+ok   the covers’ row moved by a finger: hrow hm-row 0 (52 ms)
+FAIL side menu: not there: [data-act=drawer] «»
+FAIL the menu goes by a tap beside it: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
+FAIL download it: not there: [data-act=dobundle] «نزّل»
