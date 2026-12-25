@@ -11,3 +11,8 @@ ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x
 FAIL brought: not there: [data-act=rpdfdl] «»
 FAIL the reader with it: not there: .rpdfsheet [data-act] «»
 ok   down slowly: {"frames":125,"worst":101,"late":5,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2291 ms)
+ok   flicks down: {"frames":537,"worst":136,"late":24,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (10618 ms)
+ok   sharp again: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (1832 ms)
+ok   bigger by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (4020 ms)
+ok   moved about: {"frames":151,"worst":118,"late":4,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2829 ms)
+ok   smaller by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (3700 ms)
