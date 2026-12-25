@@ -65,12 +65,14 @@ if tap(['الاسم'], 8):
     for _ in range(4):
         if not boxes(['أهلاً بك في خزانة']): break
         tap(['متابعة'], 2, exact=True); time.sleep(3); shot('welcome')
-time.sleep(4); tap(['Wait'], 1, exact=True); tree('home'); shot('home')
+time.sleep(4); tap(['Allow'], 6, exact=True); time.sleep(3)
+tap(['تخط'], 6); time.sleep(3); tap(['Wait'], 1, exact=True)
+time.sleep(6); tree('home'); shot('home')
 rec = subprocess.Popen(['adb', 'shell', 'screenrecord', '--bit-rate', '6000000', '--time-limit', '170', '/sdcard/raw1.mp4'])
 time.sleep(4)
 tap(['متون الدرس الحوزوي'], 5); time.sleep(4); shot('bundle'); tree('bundle')
-tap(['نزّل الحزمة'], 5); time.sleep(3); shot('download'); tree('download')
-tap(['Allow'], 5, exact=True); time.sleep(4); shot('allowed')
+tap(['نزّل الحزمة'], 5); time.sleep(4); shot('download')
+tap(['Allow'], 1, exact=True); time.sleep(2); shot('allowed')
 sh('shell', 'cmd', 'statusbar', 'expand-notifications'); time.sleep(6); shot('notice'); tree('notice')
 open(f'{OUT}/services.txt', 'wb').write(sh('shell', 'dumpsys', 'activity', 'services', PKG))
 sh('shell', 'cmd', 'statusbar', 'collapse'); time.sleep(3)
