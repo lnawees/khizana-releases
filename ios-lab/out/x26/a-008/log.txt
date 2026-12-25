@@ -1056,3 +1056,8 @@ ok   slow and far, 700 ms: ["STAYS","page netphone","page netphone"] (14058 ms)
 ok   bowed down: ["STAYS","page netphone","page netphone"] (9032 ms)
 ok   from 8 px inside: ["STAYS","page netphone","page netphone"] (8498 ms)
 ok   from 16 px inside: ["STAYS","page netphone","page netphone"] (8443 ms)
+ok   a little and let go: stays: ["STAYS","page netphone","page netphone"] (8345 ms)
+ok   seen half way: ["page netphone","page netphone"] (11524 ms)
+all well
+memory: Khizana [28383]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [28409]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== home
