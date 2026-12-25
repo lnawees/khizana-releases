@@ -25,3 +25,7 @@ memory: Khizana [59918]: 64-bit    Footprint: 95 MB (16384 bytes per page)     p
 == reader
 ok   open a book: {"ms":431,"at":"م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في "} (8698 ms)
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (12 ms)
+ok   down slowly: {"frames":120,"worst":114,"late":5,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2285 ms)
+ok   down with a flick: {"frames":202,"worst":80,"late":5,"from":277,"to":2073,"back":0,"backBy":0,"big":[]} (3531 ms)
+ok   and five more, one after the other: {"frames":512,"worst":228,"late":24,"from":2073,"to":10543,"back":1,"backBy":1553,"big":[[260,212],[314,1553]]} (10637 ms)
+ok   where: ١٠ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م٣ بسم الله الرحمن (1076 ms)
