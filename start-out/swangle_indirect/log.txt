@@ -1,0 +1,33 @@
+old install: Performing Streamed Install
+Success
+old-20s 59772
+old-60s 60262
+old version: ['versionName=1.0.1'] memory: TOTAL PSS:   220785
+old
+  faults:
+  0
+new install: Performing Streamed Install
+Success
+new-20s 60191
+new-90s 59460
+new version: ['versionName=1.1.0'] memory: TOTAL PSS:   250567
+new
+  faults:
+  0
+again install: Performing Streamed Install
+Success
+again-20s 60525
+again-40s 60525
+again version: ['versionName=1.1.0'] memory: TOTAL PSS:   245716
+again
+  faults:
+  0
+fresh install: Performing Streamed Install
+Success
+fresh-20s 59959
+fresh-60s 59959
+fresh version: ['versionName=1.1.0'] memory: TOTAL PSS:   280097
+fresh
+  faults:
+  0
+GOOD 0
