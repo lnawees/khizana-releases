@@ -5,3 +5,30 @@ pad: iPad (A16) 26.2 4C0C6407-9904-422E-BFAB-A20139697704
 real	0m46.967s
 user	0m0.206s
 sys	0m0.181s
+22:56  up  1:33, 1 user, load averages: 10.56 54.87 67.82
+com.facebook.WebDriverAgentRunner.xctrunner: 93282
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 25 2026 21:54:07",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.2",
+      "version" : "26.2"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "26.2",
+      "ip" : "192.168.64.5"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+== rot
