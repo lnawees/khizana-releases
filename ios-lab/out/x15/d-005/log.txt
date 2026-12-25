@@ -1,0 +1,68 @@
+{
+    FBLaunchWatchdogExceptions =     {
+        "com.apple.Spotlight" = 120;
+    };
+    SBBottomLeftCornerGestureTouchTypes = 3;
+    SBBottomRightCornerGestureTouchTypes = 3;
+    SBButtonForceFeel = 2;
+    SBDefaultKeyCommandTabPlistRepresentation =     (
+                {
+            bundleID = "org.khizanalibrary.app";
+            itemType = App;
+            uniqueID = "sceneID:org.khizanalibrary.app-default";
+        },
+                {
+            bundleID = "com.apple.springboard";
+            itemType = Homescreen;
+        },
+                {
+            bundleID = "com.facebook.WebDriverAgentRunner.xctrunner";
+            itemType = App;
+            uniqueID = "sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default";
+        }
+    );
+    SBDefaultKeyDockRecentsPlistRepresentation =     (
+                {
+            bundleID = "org.khizanalibrary.app";
+            itemType = App;
+            uniqueID = "sceneID:org.khizanalibrary.app-default";
+        },
+                {
+            bundleID = "com.facebook.WebDriverAgentRunner.xctrunner";
+            itemType = App;
+            uniqueID = "sceneID:com.facebook.WebDriverAgentRunner.xctrunner-default";
+        }
+    );
+    SBDisplayIDsWithBadgingEnabled =     (
+        "com.apple.MobileSMS",
+        "com.apple.NDO.FollowUp",
+        "com.apple.gamecenter",
+        "com.apple.AppleMediaServicesUI.engagement.notifications",
+        "com.apple.familynotifications",
+        "com.apple.mobilephone",
+        "com.apple.Preferences",
+        "com.apple.sosd.usernotification",
+        "com.apple.accountnotifications",
+        "com.apple.identityservicesd.firewall",
+        "com.apple.safetycheckd.notifications",
+        "com.apple.asktod",
+        "com.apple.facetime",
+        "com.apple.iCloudSettingsNotification",
+        "com.apple.appleaccount.notifications",
+        "com.apple.bird.usernotifications",
+        "com.apple.askpermission.notifications",
+        "com.apple.coreaudio.adam.hae",
+        "com.apple.iCloud.FollowUp",
+        "com.apple.ThreatNotification.FollowUp"
+    );
+    SBFWebClipUtilitiesLastSanitizedBuildVersionUserDefaultsKey = 23C54;
+    "SBGestureRequiresEducation-Corner" = 1;
+    SBHasEverUsedMultiAppConfiguration = 1;
+----
+com.apple.springboard.plist
+com.apple.springboard.SensitiveUIModule.plist
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime
+MultitaskingAndGesturesSettings.bundle
+SpringBoardFoundation.framework
+SystemUIWindowingKit.framework
+/Library/Developer/CoreSimulator/Volumes/iOS_23C54/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/SpringBoardFoundation.framework/SpringBoardFoundation
