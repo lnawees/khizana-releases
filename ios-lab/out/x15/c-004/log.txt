@@ -45,3 +45,9 @@ ok   the menu goes by a tap beside it: false (1275 ms)
 FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
 FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
 FAIL download it: not there: [data-act=dobundle] «نزّل»
+ok   until every book is here: [[16,""]] (20027 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["welgo:متابعة"]} (9309 ms)
+5 failed
+== reader
+FAIL open a book: /session/E51445B5-DE07-418A-9D50-746F0F097571/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   what is on it: {"cls":"touchsel","size":"402x778","zoom":1,"top":0,"acts":[]} (647 ms)
