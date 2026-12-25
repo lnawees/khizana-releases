@@ -10,3 +10,6 @@ drwxr-xr-x   5 runner  staff       160 Dec 25 22:46 LaunchScreen.storyboardc
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == edge
 ok   home: {"y":62,"x":0,"width":402,"height":778} (13261 ms)
+ok   a quick flick from the edge, 130 ms: ["back","page netphone","page home"] (9654 ms)
+ok   an easy one, 260 ms: ["back","page netphone","page home"] (8811 ms)
+ok   slow and far, 700 ms: ["back","page netphone","page home"] (14893 ms)
