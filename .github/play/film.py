@@ -26,6 +26,9 @@ def tree(save=None):
 def boxes(words, exact=False):
     r, got = tree(), []
     if r is None: return got
+    if words != ['Wait'] and any("isn't responding" in (e.get('text') or '') for e in r.iter('node')):
+        tap(['Wait'], 1, exact=True); time.sleep(2); r = tree()
+        if r is None: return got
     for e in r.iter('node'):
         s = (e.get('text') or '') + ' ' + (e.get('content-desc') or '')
         if (s.strip() in words) if exact else any(w in s for w in words):
@@ -50,6 +53,7 @@ if os.environ.get('WEB_FLAGS'):
     # the test image lets the page's engine take flags from a file (never a phone)
     sh('shell', f"echo '_ {os.environ['WEB_FLAGS']}' > /data/local/tmp/webview-command-line")
 print(sh('install', '-r', 'app.apk', t=240))
+sh('shell', 'settings', 'put', 'global', 'hide_error_dialogs', '1')
 sh('shell', 'settings', 'put', 'system', 'screen_off_timeout', '1800000')
 print(sh('shell', 'getprop', 'ro.product.cpu.abilist'))
 sh('shell', 'am', 'start', '-n', f'{PKG}/.MainActivity')
@@ -67,11 +71,15 @@ if tap(['الاسم'], 8):
         tap(['متابعة'], 2, exact=True); time.sleep(3); shot('welcome')
 time.sleep(4); tap(['Allow'], 6, exact=True); time.sleep(3)
 tap(['تخط'], 6); time.sleep(3); tap(['Wait'], 1, exact=True)
-time.sleep(6); tree('home'); shot('home')
+# the list of the library's books has come: «عرض الكل» stands over its first row
+for _ in range(60):
+    if boxes(['عرض الكل'], exact=True): break
+    time.sleep(3)
+time.sleep(15); tree('home'); shot('home')
 rec = subprocess.Popen(['adb', 'shell', 'screenrecord', '--bit-rate', '6000000', '--time-limit', '170', '/sdcard/raw1.mp4'])
 time.sleep(4)
 tap(['متون الدرس الحوزوي'], 5); time.sleep(4); shot('bundle'); tree('bundle')
-tap(['نزّل الحزمة'], 5); time.sleep(4); shot('download')
+tap(['نزّل الحزمة'], 5); time.sleep(6); shot('download'); tree('download')
 tap(['Allow'], 1, exact=True); time.sleep(2); shot('allowed')
 sh('shell', 'cmd', 'statusbar', 'expand-notifications'); time.sleep(6); shot('notice'); tree('notice')
 open(f'{OUT}/services.txt', 'wb').write(sh('shell', 'dumpsys', 'activity', 'services', PKG))
