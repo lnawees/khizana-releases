@@ -1122,3 +1122,7 @@ ok   an easy one, 260 ms: ["STAYS","page netphone"] (9102 ms)
 ok   slow and far, 700 ms: ["STAYS","page netphone"] (14567 ms)
 ok   bowed down: ["STAYS","page netphone"] (8872 ms)
 ok   from 16 px inside: ["STAYS","page netphone"] (9861 ms)
+ok   a little and let go: stays: ["STAYS","page netphone"] (10073 ms)
+/tmp/lab/bin/a-010/tools/go.sh: line 9: 78812 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [79062]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [79122]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== handles
