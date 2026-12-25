@@ -4,3 +4,6 @@ ok   a quick flick from the edge, 130 ms: ["STAYS","page netphone","page netphon
 ok   an easy one, 260 ms: ["STAYS","page netphone","page netphone"] (9340 ms)
 ok   slow and far, 700 ms: ["STAYS","page netphone","page netphone"] (13177 ms)
 ok   bowed down: ["STAYS","page netphone","page netphone"] (9498 ms)
+ok   from 8 px inside: ["STAYS","page netphone","page netphone"] (8308 ms)
+ok   from 16 px inside: ["STAYS","page netphone","page netphone"] (8849 ms)
+ok   a little and let go: stays: ["STAYS","page netphone","page netphone"] (8987 ms)
