@@ -1,0 +1,38 @@
+21:32  up 7 mins, 1 user, load averages: 26.21 35.39 23.09
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    47480.
+Pages active:                                 122069.
+Pages inactive:                               130306.
+Pages speculative:                              1362.
+Pages throttled:                                   0.
+Pages wired down:                              86093.
+Pages purgeable:                                  88.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner           14540  78.1  2.3 489224368 165920   ??  R<    9:32PM   0:01.00 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name serde_with --edition=2021 /Users/run
+runner           14544  51.6  2.1 489244576 157680   ??  R<    9:32PM   0:00.66 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name tracing_attributes --edition=2018 /U
+runner           12464  50.2 11.8 490120896 867840   ??  R<    9:31PM   0:42.11 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name objc2_ui_kit --edition=2021 /Users/r
+runner           14515   5.1  0.6 489603088  46208   ??  S<    9:32PM   0:00.13 node /tmp/lab/lab.mjs x27
+root               135   3.6  0.3 488783712  24640   ??  Ss    9:24PM   0:09.35 /usr/libexec/opendirectoryd
+runner           14586   2.7  0.0 488781360   2176   ??  S<s   9:32PM   0:00.01 bash /tmp/lab/bin/s-001/run.sh
+root               808   0.7  0.1 488741824   5120   ??  Ss    9:25PM   0:00.31 /usr/libexec/logd_helper
+runner             528   0.6  0.8 489035104  60112   ??  U     9:25PM   0:03.54 /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+runner            1064   0.6  0.2 490056816  18336   ??  S<    9:26PM   0:00.28 /opt/hca/hosted-compute-agent
+root               123   0.4  0.4 488818608  32720   ??  Rs    9:24PM   0:08.61 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+root               156   0.3  0.0 488742096   3552   ??  Ss    9:24PM   0:02.73 /usr/sbin/notifyd
+root                94   0.3  0.2 488889696  16800   ??  Ss    9:24PM   0:03.44 /usr/libexec/logd
+root                 1   0.3  0.2 488723968  17168   ??  Ss    9:24PM   0:14.75 /sbin/launchd
+assets
+Assets.xcassets
+ExportOptions.plist
+Externals
+khizana_iOS
+khizana.xcodeproj
+LaunchScreen.storyboard
+Podfile
+project.yml
+Sources
+/opt/homebrew/bin/xcodegen
+Version: 2.49.1
