@@ -1,0 +1,68 @@
+# Drives the app in the emulator by the words on its screen: install, open, download a bundle of books, show the notice.
+import os, re, subprocess, time, xml.etree.ElementTree as ET
+OUT = 'film-out'; PKG = 'org.khizanalibrary.app'
+os.makedirs(OUT, exist_ok=True)
+
+def sh(*a, t=60):
+    try: return subprocess.run(['adb', *a], capture_output=True, timeout=t).stdout
+    except subprocess.TimeoutExpired: return b''
+
+n = 0
+def shot(name):
+    global n; n += 1
+    open(f'{OUT}/{n:02d}-{name}.png', 'wb').write(sh('exec-out', 'screencap', '-p'))
+
+def tree(save=None):
+    for _ in range(4):
+        sh('shell', 'uiautomator', 'dump', '/sdcard/u.xml')
+        x = sh('exec-out', 'cat', '/sdcard/u.xml')
+        try:
+            r = ET.fromstring(x)
+            if save: open(f'{OUT}/{save}.xml', 'wb').write(x)
+            return r
+        except ET.ParseError: time.sleep(1)
+    return None
+
+def boxes(words, exact=False):
+    r, got = tree(), []
+    if r is None: return got
+    for e in r.iter('node'):
+        s = (e.get('text') or '') + ' ' + (e.get('content-desc') or '')
+        if (s.strip() in words) if exact else any(w in s for w in words):
+            m = list(map(int, re.findall(r'\d+', e.get('bounds'))))
+            if m[2] > m[0] and m[3] > m[1]: got.append((s.strip(), (m[0] + m[2]) // 2, (m[1] + m[3]) // 2))
+    return got
+
+def tap(words, tries=10, exact=False, which=0):
+    for _ in range(tries):
+        b = boxes(words, exact)
+        if b:
+            b = b[which] if which < len(b) else b[-1]
+            print('tap', b, flush=True); sh('shell', 'input', 'tap', str(b[1]), str(b[2])); return True
+        time.sleep(2)
+    print('not on the screen:', words, flush=True); return False
+
+print(sh('install', '-r', 'app.apk', t=240))
+sh('shell', 'settings', 'put', 'system', 'screen_off_timeout', '1800000')
+print(sh('shell', 'getprop', 'ro.product.cpu.abilist'))
+sh('shell', 'am', 'start', '-n', f'{PKG}/.MainActivity')
+for i in range(6):
+    time.sleep(8); shot(f'start{i}')
+tree('start')
+sh('shell', 'logcat', '-d', '-t', '300')
+rec = subprocess.Popen(['adb', 'shell', 'screenrecord', '--bit-rate', '6000000', '--time-limit', '150', '/sdcard/raw1.mp4'])
+time.sleep(2)
+tap(['نزّل'], 8); time.sleep(4); shot('pressed'); tree('pressed')
+tap(['نزّل'], 4, which=99); time.sleep(3); shot('download'); tree('download')
+tap(['Allow'], 4, exact=True); time.sleep(3); shot('allowed')
+sh('shell', 'cmd', 'statusbar', 'expand-notifications'); time.sleep(5); shot('notice'); tree('notice')
+time.sleep(6); shot('notice2')
+sh('shell', 'cmd', 'statusbar', 'collapse'); time.sleep(2)
+sh('shell', 'input', 'keyevent', 'KEYCODE_HOME'); time.sleep(3)
+sh('shell', 'cmd', 'statusbar', 'expand-notifications'); time.sleep(6); shot('notice-home')
+open(f'{OUT}/services.txt', 'wb').write(sh('shell', 'dumpsys', 'activity', 'services', PKG))
+sh('shell', 'cmd', 'statusbar', 'collapse'); time.sleep(1)
+sh('shell', 'am', 'start', '-n', f'{PKG}/.MainActivity'); time.sleep(6); shot('back'); tree('back')
+sh('shell', 'pkill', '-INT', 'screenrecord'); time.sleep(4)
+sh('pull', '/sdcard/raw1.mp4', f'{OUT}/raw1.mp4', t=120)
+open(f'{OUT}/log.txt', 'wb').write(b'\n'.join(sh('logcat', '-d', '-t', '4000').splitlines()[-1500:]))
