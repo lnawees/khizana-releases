@@ -1,1 +1,5 @@
 == long
+ok   my books: {"menus":[],"sel":"","ticks":2} (14591 ms)
+ok   hold a cover: {"menus":["menu bkmenu:  فتح الكتاب افتح في نافذة جديدة ثبّت أضف إلى رف… اقترح تعديلاً تغيير الغلاف PDF نسخة PDF… تصدير الكتاب… تحقق من نسخة أحدث ✓ هذه أحدث نسخة في خزانة (تحقّق الآن)."],"sel":"","ticks":2} (6063 ms)
+ok   put it back: ["open:فتح الكتاب ","winnewof:افتح في نافذة جديدة ","pin:ثبّت ","shelfpick:أضف إلى رف… ","suggestedit:اقترح تعديلاً ","recover:تغيير الغلاف ","pdfwin:PDF نسخة PDF… ","exportdlg:تصدير الكتاب… ","libcheck:تحقق من نسخة أحدث ✓ هذه أحدث ن","askdelete:حذف الكتاب "] (52 ms)
+ok   held, and taken away by a tap beside it: {"menus":[],"sel":"","ticks":2} (1316 ms)
