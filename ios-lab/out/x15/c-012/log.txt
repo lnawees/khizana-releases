@@ -12,3 +12,28 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [51344]: 64-bit    Footprint: 114 MB (16384 bytes per page)     phys_footprint: 114 MB     phys_footprint_peak: 135 MB com.apple.WebKit.WebContent [51385]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
 == turn
+     asked: null
+ok   home upright: [820,1123,"touchsel android ios phone ptr-top"] (21349 ms)
+FAIL on its side: /session/27DDFDFE-B81F-49EC-88EF-9E6686E4EA95/orientation: unknown error: Unable To Rotate Device
+FAIL my books: not there: [data-act=mybooks] «»
+FAIL a book: not there: main [data-act=open] «»
+ok   scrolled: {"frames":276,"worst":113,"late":6,"from":0,"to":762,"back":0,"backBy":0,"big":[[12,180],[13,480]]} (5027 ms)
+FAIL turned upright: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL and back on its side: /session/27DDFDFE-B81F-49EC-88EF-9E6686E4EA95/orientation: unknown error: Unable To Rotate Device
+FAIL upright again: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL scrolled on, and turned again: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+7 failed
+memory: Khizana [52947]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [52980]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== home
