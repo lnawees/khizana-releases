@@ -3,3 +3,12 @@ the finger is started again
 com.facebook.WebDriverAgentRunner.xctrunner: 98990
 == first
 no session: fetch failed
+FAIL opens: fetch failed
+FAIL place: Failed to parse URL from http://127.0.0.1:8101undefined/element
+ok   first screen (1177 ms)
+FAIL name box: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL type: Failed to parse URL from http://127.0.0.1:8101undefined/wda/keys
+FAIL go on: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+5 failed
+== home
+no session: fetch failed
