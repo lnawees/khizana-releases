@@ -15,3 +15,4 @@ ok   into it: {"r":353.3999938964844,"x":323.0855407714844,"y":427.28125,"w":60.
 ok   its first word of a line held: ["ويضرب",{"s":"ويضرب","first":[353,410,444],"last":[293,410,444],"bar":1,"page":"reader"}] (4551 ms)
 ok   its beginning moved up: ["ويضرب",{"s":" فيه","first":[287,410,444],"last":[287,410,444],"bar":1,"page":"reader"}] (41050 ms)
 ok   its end moved down and in: [" فيه",{"s":" فيهم ويقول : إني أنا الحر ومأوى","first":[249,410,444],"last":[162,447,481],"bar":1,"page":"reader"}] (38388 ms)
+ok   the beginning drawn in from the edge: [" فيهم ويقول : إني أنا الحر ومأوى",{"s":""}] (29270 ms)
