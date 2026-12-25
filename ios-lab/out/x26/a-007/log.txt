@@ -16,3 +16,25 @@ ok   sharp again: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} 
 ok   bigger by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (4020 ms)
 ok   moved about: {"frames":151,"worst":118,"late":4,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2829 ms)
 ok   smaller by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (3700 ms)
+ok   a double tap: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (2916 ms)
+5 failed
+memory: Khizana [11996]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [12034]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
+== long
+ok   my books: {"menus":[],"sel":"","ticks":2} (9441 ms)
+ok   hold a cover: {"menus":["menu bkmenu:  فتح الكتاب افتح في نافذة جديدة ثبّت أضف إلى رف… اقترح تعديلاً تغيير الغلاف PDF نسخة PDF… تصدير الكتاب… تحقق من نسخة أحدث ✓ هذه أحدث نسخة في خزانة (تحقّق الآن)."],"sel":"","ticks":2} (3534 ms)
+ok   put it back: ["open:فتح الكتاب ","winnewof:افتح في نافذة جديدة ","pin:ثبّت ","shelfpick:أضف إلى رف… ","suggestedit:اقترح تعديلاً ","recover:تغيير الغلاف ","pdfwin:PDF نسخة PDF… ","exportdlg:تصدير الكتاب… ","libcheck:تحقق من نسخة أحدث ✓ هذه أحدث ن","askdelete:حذف الكتاب "] (42 ms)
+FAIL home, the mushaf: not there: [data-act=homeklib] «القرآن»
+1 failed
+memory: Khizana [15878]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [15984]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+22:14:01.293 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:14:16.594 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:16:26.472 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:18:11.763 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:18:36.398 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:19:34.880 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:19:58.079 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:21:30.096 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:22:56.152 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:23:06.098 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:23:54.746 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:24:07.171 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
