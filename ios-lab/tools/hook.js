@@ -3,6 +3,8 @@
   const d = Math.min(screen.width, screen.height) < 600 ? 'phone' : 'pad', H = 'http://127.0.0.1:9200', nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
   const send = (p, b) => fetch(`${H}${p}?d=${d}`, { method: 'POST', body: JSON.stringify(b) }).catch(() => {});
   window.__t0 = performance.now();
+  // (USE-2: a copy under test is nobody's: it reports nothing)
+  try { const u = JSON.parse(localStorage.getItem('khizana.usage') || '{}'); u.off = true; localStorage.setItem('khizana.usage', JSON.stringify(u)); } catch { /* storage off */ }
   for (const k of ['log', 'info', 'warn', 'error']) { const was = console[k]; console[k] = (...a) => { was.apply(console, a); send('/log', [k, ...a.map((x) => String(x?.stack || x).slice(0, 1500))]); }; }
   addEventListener('error', (e) => send('/log', ['ERROR', e.message, `${e.filename}:${e.lineno}`, String(e.error?.stack || '').slice(0, 1500)]));
   addEventListener('unhandledrejection', (e) => send('/log', ['REJECTED', String(e.reason?.stack || e.reason?.message || e.reason).slice(0, 1500)]));

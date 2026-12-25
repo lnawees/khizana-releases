@@ -18,8 +18,9 @@ if [ "$1" = first ]; then
 fi
 node ios/setup.mjs
 export CARGO_TERM_COLOR=never
-npx tauri ios build --target aarch64-sim --ci
-APP=$(ls -d src-tauri/gen/apple/build/*sim*/*.app | head -1)
+npx tauri ios build --target $([ "$(uname -m)" = arm64 ] && echo aarch64-sim || echo x86_64) --ci
+ls src-tauri/gen/apple/build
+APP=$(ls -td src-tauri/gen/apple/build/*/*.app | head -1)
 echo "built $APP"
 plutil -p "$APP/Info.plist"
 du -sh "$APP"; ls -la "$APP"

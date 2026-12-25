@@ -79,11 +79,16 @@ export class Device {
     const one = (s) => [this.at(x + s * from, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 30 }, this.at(x + s * to, y, ms), { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }];
     return this.fingers(one(1), one(-1));
   }
-  /** The middle of the first element `css` (of those whose words hold `words`), scrolled into sight if it is not. */
+  /** The middle of the first element `css` (of those whose words hold `words`) a finger would reach, scrolled into sight if it is not. */
   async where(css, words = '') {
-    const p = await this.js(`const el = [...document.querySelectorAll(${JSON.stringify(css)})].find((x) => x.getClientRects().length && x.textContent.includes(${JSON.stringify(words)}));
-      if (!el) return null; let r = el.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) { el.scrollIntoView({ block: 'center' }); await new Promise((f) => setTimeout(f, 120)); r = el.getBoundingClientRect(); }
-      return { x: r.x + r.width / 2, y: r.y + r.height / 2, w: r.width, h: r.height, t: el.textContent.slice(0, 60) };`);
+    const p = await this.js(`const all = [...document.querySelectorAll(${JSON.stringify(css)})].filter((x) => x.getClientRects().length && (x.textContent + ' ' + (x.getAttribute('aria-label') || '')).includes(${JSON.stringify(words)}));
+      const at = (el) => { const r = el.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2, r]; };
+      const hit = (el) => { const [x, y] = at(el), t = document.elementFromPoint(x, y); return !!t && (el === t || el.contains(t) || t.contains(el)); };
+      let el = all.find(hit);
+      if (!el) for (const x of all) { x.scrollIntoView({ block: 'center' }); await new Promise((f) => setTimeout(f, 150)); if (hit(x)) { el = x; break; } }
+      if (!el) return null;
+      const [x, y, r] = at(el);
+      return { x, y, w: r.width, h: r.height, t: el.textContent.replace(/\\s+/g, ' ').slice(0, 60) };`);
     if (!p) throw new Error(`not there: ${css} «${words}»`);
     return p;
   }
@@ -110,7 +115,7 @@ export async function steps(d, list) {
   for (const [name, f] of list) {
     const t = Date.now();
     try { const v = await f(); console.log(`ok   ${name}${v === undefined ? '' : `: ${typeof v === 'string' ? v : JSON.stringify(v)}`} (${Date.now() - t} ms)`); }
-    catch (e) { bad++; console.log(`FAIL ${name}: ${e.message}`); try { d.shot(`fail-${name.replace(/[^\w]+/g, '-').slice(0, 30)}`); } catch { /* no picture */ } }
+    catch (e) { bad++; console.log(`FAIL ${name}: ${e.message}`); try { await d.shot(`fail-${name.replace(/[^\w]+/g, '-').slice(0, 30)}`); } catch { /* no picture */ } }
   }
   console.log(bad ? `${bad} failed` : 'all well');
   return bad;

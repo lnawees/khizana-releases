@@ -23,6 +23,9 @@ jobs:
         include:
           - { lab: x26, on: macos-26 }
           - { lab: x27, on: xcode-27 }
+          - { lab: x15, on: macos-15, xcode: '26.3' }
+          - { lab: i26, on: macos-26-intel }
+          - { lab: i15, on: macos-15-intel, xcode: '26.3' }
     runs-on: ${{ matrix.on }}
     timeout-minutes: 355
     steps:
@@ -39,7 +42,9 @@ jobs:
           path: kz
       - uses: dtolnay/rust-toolchain@stable
         with:
-          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
+      - if: matrix.xcode
+        run: sudo xcode-select -s /Applications/Xcode_${{ matrix.xcode }}.app
       - uses: Swatinem/rust-cache@v2
         with:
           workspaces: kz
