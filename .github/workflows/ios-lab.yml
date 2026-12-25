@@ -1,0 +1,47 @@
+name: ios-lab
+
+# Khizana on iPhone and iPad simulators (lnawees/khizana docs/rules/android.md PLAT-17), while it is being made: a Mac that
+# stays on for a few hours, builds the app, and tries it as asked in ios-lab/cmd/ (ios-lab/lab.mjs). Only on this branch; it
+# publishes nothing.
+on:
+  push:
+    branches: [claude/project-thread-6phqo4]
+    paths: [ios-lab/start.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-lab
+  cancel-in-progress: false
+
+jobs:
+  lab:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { lab: x26, on: macos-26 }
+          - { lab: x27, on: xcode-27 }
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-6phqo4
+          path: rel
+          fetch-depth: 0
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: claude/project-thread-6phqo4
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: kz
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: kz
+          key: ios
+      - run: node rel/ios-lab/lab.mjs ${{ matrix.lab }}

@@ -1,0 +1,22 @@
+// (the lab's build only: never in the repository of the app)
+(() => {
+  const d = Math.min(screen.width, screen.height) < 600 ? 'phone' : 'pad', H = 'http://127.0.0.1:9200', nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
+  const send = (p, b) => fetch(`${H}${p}?d=${d}`, { method: 'POST', body: JSON.stringify(b) }).catch(() => {});
+  window.__t0 = performance.now();
+  for (const k of ['log', 'info', 'warn', 'error']) { const was = console[k]; console[k] = (...a) => { was.apply(console, a); send('/log', [k, ...a.map((x) => String(x?.stack || x).slice(0, 1500))]); }; }
+  addEventListener('error', (e) => send('/log', ['ERROR', e.message, `${e.filename}:${e.lineno}`, String(e.error?.stack || '').slice(0, 1500)]));
+  addEventListener('unhandledrejection', (e) => send('/log', ['REJECTED', String(e.reason?.stack || e.reason?.message || e.reason).slice(0, 1500)]));
+  send('/log', ['page began', location.href, navigator.userAgent, `${innerWidth}x${innerHeight} screen ${screen.width}x${screen.height} dpr ${devicePixelRatio} vv ${visualViewport.scale}`]);
+  (async () => {
+    for (;;) {
+      try {
+        const r = await fetch(`${H}/next?d=${d}`);
+        if (r.status !== 200) { if (r.status !== 204) await nap(500); continue; }
+        const { id, code } = await r.json();
+        let out;
+        try { out = { id, ok: true, v: await (0, eval)(`(async () => { ${code}\n })()`) }; } catch (e) { out = { id, ok: false, e: `${e?.message || e} ${String(e?.stack || '').slice(0, 600)}` }; }
+        await fetch(`${H}/done?d=${d}`, { method: 'POST', body: JSON.stringify(out) });
+      } catch { await nap(700); }
+    }
+  })();
+})();

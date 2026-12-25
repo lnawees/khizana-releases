@@ -1,0 +1,117 @@
+// A finger and an eye on a simulator: real touches (WebDriverAgent), and questions put to the page itself (serve.mjs).
+import { execFileSync } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+
+export const nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
+const APP = 'org.khizanalibrary.app';
+const sim = (...a) => execFileSync('xcrun', ['simctl', ...a], { encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'], maxBuffer: 64e6 });
+
+export class Device {
+  /** kind: «phone» | «pad»; /tmp/<kind>.udid was written by boot.sh. */
+  constructor(kind) {
+    this.kind = kind;
+    this.udid = fs.readFileSync(`/tmp/${kind}.udid`, 'utf8').trim();
+    this.wda = `http://127.0.0.1:${kind === 'pad' ? 8101 : 8100}`;
+    this.out = process.env.OUT || '/tmp';
+    this.n = 0;
+    this.off = { x: 0, y: 0 };
+  }
+
+  async ask(method, url, b) {
+    const r = await fetch(this.wda + url, { method, body: b ? JSON.stringify(b) : undefined, headers: { 'Content-Type': 'application/json' } });
+    const j = await r.json();
+    if (j.value?.error) throw new Error(`${url}: ${j.value.error}: ${String(j.value.message).slice(0, 300)}`);
+    return j;
+  }
+
+  /** The app in front, and a session with it. */
+  async open({ fresh = true, args = [] } = {}) {
+    if (fresh) { try { sim('terminate', this.udid, APP); } catch { /* not on */ } }
+    sim('launch', this.udid, APP, ...args);
+    await this.session();
+  }
+  async session() {
+    const j = await this.ask('POST', '/session', { capabilities: { alwaysMatch: { shouldWaitForQuiescence: false, waitForIdleTimeout: 0, animationCoolOffTimeout: 0 } } });
+    this.s = `/session/${j.value.sessionId || j.sessionId}`;
+    await this.ask('POST', `${this.s}/appium/settings`, { settings: { waitForIdleTimeout: 0, animationCoolOffTimeout: 0, snapshotMaxDepth: 60 } }).catch(() => {});
+  }
+  /** Where the page stands in the window (points). */
+  async place() {
+    const app = await this.ask('POST', `${this.s}/element`, { using: 'class name', value: 'XCUIElementTypeWebView' });
+    const id = app.value['element-6066-11e4-a52e-4f735466cecf'] || app.value.ELEMENT;
+    const r = (await this.ask('GET', `${this.s}/element/${id}/rect`)).value;
+    this.off = { x: r.x, y: r.y };
+    return r;
+  }
+
+  /** Runs `code` (the body of an async function) in the page. */
+  async js(code, t = 30e3) {
+    const r = await fetch(`http://127.0.0.1:9200/eval?d=${this.kind}&t=${t}`, { method: 'POST', body: code });
+    const j = await r.json();
+    if (!j.ok) throw new Error(`page: ${j.e}`);
+    return j.v;
+  }
+  /** Until `code` answers something true. */
+  async until(code, t = 30e3, every = 200) {
+    const end = Date.now() + t;
+    for (;;) {
+      let v; try { v = await this.js(code, 8e3); } catch { v = null; }
+      if (v) return v;
+      if (Date.now() > end) throw new Error(`waited ${t} ms: ${code.slice(0, 160)}`);
+      await nap(every);
+    }
+  }
+
+  // ---- fingers, in the page's own points
+  fingers(...paths) {
+    return this.ask('POST', `${this.s}/actions`, { actions: paths.map((p, i) => ({ type: 'pointer', id: `f${i}`, parameters: { pointerType: 'touch' }, actions: p })) });
+  }
+  at(x, y, ms = 0) { return { type: 'pointerMove', duration: ms, origin: 'viewport', x: Math.round((x + this.off.x) * 10) / 10, y: Math.round((y + this.off.y) * 10) / 10 }; }
+  tap(x, y) { return this.press(x, y, 60); }
+  press(x, y, ms) { return this.fingers([this.at(x, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: ms }, { type: 'pointerUp', button: 0 }]); }
+  /** points: [[x, y, ms], …]: the finger goes down at the first, passes by each in its time, and leaves at the last after `rest` ms. */
+  draw(points, rest = 0, first = 20) {
+    const [a, ...b] = points;
+    return this.fingers([this.at(a[0], a[1]), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: first }, ...b.map(([x, y, ms]) => this.at(x, y, ms)), ...(rest ? [{ type: 'pause', duration: rest }] : []), { type: 'pointerUp', button: 0 }]);
+  }
+  pinch(x, y, from, to, ms = 400) {
+    const one = (s) => [this.at(x + s * from, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 30 }, this.at(x + s * to, y, ms), { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }];
+    return this.fingers(one(1), one(-1));
+  }
+  /** The middle of the first element `css` (of those whose words hold `words`), scrolled into sight if it is not. */
+  async where(css, words = '') {
+    const p = await this.js(`const el = [...document.querySelectorAll(${JSON.stringify(css)})].find((x) => x.getClientRects().length && x.textContent.includes(${JSON.stringify(words)}));
+      if (!el) return null; let r = el.getBoundingClientRect(); if (r.top < 0 || r.bottom > innerHeight) { el.scrollIntoView({ block: 'center' }); await new Promise((f) => setTimeout(f, 120)); r = el.getBoundingClientRect(); }
+      return { x: r.x + r.width / 2, y: r.y + r.height / 2, w: r.width, h: r.height, t: el.textContent.slice(0, 60) };`);
+    if (!p) throw new Error(`not there: ${css} «${words}»`);
+    return p;
+  }
+  async tapOn(css, words) { const p = await this.where(css, words); await this.tap(p.x, p.y); return p; }
+  async pressOn(css, words, ms = 800) { const p = await this.where(css, words); await this.press(p.x, p.y, ms); return p; }
+  type(text) { return this.ask('POST', `${this.s}/wda/keys`, { value: [...text] }); }
+
+  /** What the screen shows now. */
+  shot(name, width = 0) {
+    const f = path.join(this.out, `${this.kind}-${String(++this.n).padStart(2, '0')}-${name}.jpg`);
+    sim('io', this.udid, 'screenshot', '--type=jpeg', f);
+    execFileSync('sips', ['-Z', String(width || (this.kind === 'pad' ? 1500 : 1300)), '-s', 'formatOptions', '60', f], { stdio: 'ignore' });
+    return f;
+  }
+  home() { return this.ask('POST', '/wda/homescreen'); }
+  front() { sim('launch', this.udid, APP); }
+  turn(o) { return this.ask('POST', `${this.s}/orientation`, { orientation: o }); }
+  sim(...a) { return sim(...a.map((x) => (x === '$' ? this.udid : x))); }
+}
+
+/** Runs the steps one by one, telling each: a step that fails is told and the next goes on. */
+export async function steps(d, list) {
+  let bad = 0;
+  for (const [name, f] of list) {
+    const t = Date.now();
+    try { const v = await f(); console.log(`ok   ${name}${v === undefined ? '' : `: ${typeof v === 'string' ? v : JSON.stringify(v)}`} (${Date.now() - t} ms)`); }
+    catch (e) { bad++; console.log(`FAIL ${name}: ${e.message}`); try { d.shot(`fail-${name.replace(/[^\w]+/g, '-').slice(0, 30)}`); } catch { /* no picture */ } }
+  }
+  console.log(bad ? `${bad} failed` : 'all well');
+  return bad;
+}
