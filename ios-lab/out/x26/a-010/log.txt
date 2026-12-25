@@ -1116,3 +1116,6 @@ Timestamp               Ty Pro
 == edges
 ok   home: [402,778] (8044 ms)
 ok   at home: nothing to go back to: page home (3649 ms)
+ok   a quick flick, 90 ms: ["STAYS","page netphone"] (7051 ms)
+ok   a flick, 130 ms: ["STAYS","page netphone"] (7584 ms)
+ok   an easy one, 260 ms: ["STAYS","page netphone"] (9102 ms)
