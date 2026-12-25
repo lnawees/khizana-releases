@@ -5,3 +5,11 @@ Simulator device failed to open khizana://book/10004.
 Underlying error (domain=LSApplicationWorkspaceErrorDomain, code=115):
 	The operation couldn’t be completed. (LSApplicationWorkspaceErrorDomain error 115.)
 exit 115
+== khizana://book/31/1/20
+An error was encountered processing the command (domain=LSApplicationWorkspaceErrorDomain, code=115):
+Simulator device failed to open khizana://book/31/1/20.
+Underlying error (domain=LSApplicationWorkspaceErrorDomain, code=115):
+	The operation couldn’t be completed. (LSApplicationWorkspaceErrorDomain error 115.)
+exit 115
+Note: No display specified. Defaulting to display: 86BA38C5-4C0A-4FD8-991E-C651034AB691 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/lab/out/g-002/after.jpg
