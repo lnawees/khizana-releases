@@ -9,3 +9,5 @@ ok   its verse held: {"menus":["ctx: مقتل الحسين افتح افتح ف�
 1 failed
 memory: Khizana [56827]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [56861]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
 == pdf
+FAIL a link opens the book’s window: waited 20000 ms: return document.querySelector('.overlay')?.innerText.includes('البحث')
+FAIL the book brought: not there: [data-act=netaddall] «»
