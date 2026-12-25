@@ -1,0 +1,19 @@
+21:41  up 17 mins, 1 user, load averages: 19.65 143.35 460.90
+total = 1024.00M  used = 280.69M  free = 743.31M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 89.5  3.5   00:11 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name tantivy_columnar --edition=2024 /Users/runner/.
+ 80.2  6.4   00:30 /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -cc1 -triple arm64-apple-ios16.4.
+ 79.2  5.8   00:05 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name lopdf --edition=2024 /Users/runner/.cargo/regis
+  5.5  0.3   07:38 node /tmp/lab/lab.mjs x15
+  4.5  0.1   00:00 /opt/homebrew/opt/git/libexec/git-core/git-remote-https origin https://github.com/lnawees/khizana-releases
+  2.8  0.1   00:00 git fetch -q origin claude/project-thread-6phqo4
+s-001 began
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at 244b02178dbfeeacf76cb2f21dc620b619863c71 but expected e2d630faea4f5145de40c1ae135a71e8dd610853) error: failed to push some refs t
+s-001 ended: 1
+a-002 began
+sync: To https://github.com/lnawees/khizana-releases  ! [rejected]        HEAD -> claude/project-thread-6phqo4 (fetch first) error: failed to push some refs to 'https://github.com/lnawees/khizana-releases'
+s-002 began
+s-002 ended: 0
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at 043cbc9a188fcc541e8a4a5f6fcd793d384b98cf but expected 3b7d6dcc036dca8363b58beb382b90d889693356) error: failed to push some refs t
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at 1475b97f45912a6387556b11300dab83c395c3b7 but expected 043cbc9a188fcc541e8a4a5f6fcd793d384b98cf) error: failed to push some refs t
+s-003 began
