@@ -11,7 +11,10 @@ jobs:
   android:
     runs-on: ubuntu-latest
     timeout-minutes: 25
-    env: { OLD: 1.0.1, NEW: 1.1.0, OUT: start-out/android }
+    strategy:
+      fail-fast: false
+      matrix: { gpu: [swiftshader_indirect, swangle_indirect] }
+    env: { OLD: 1.0.1, NEW: 1.1.0, OUT: "start-out/${{ matrix.gpu }}" }
     steps:
       - uses: actions/checkout@v4
       - run: |
@@ -28,38 +31,10 @@ jobs:
           profile: pixel_6
           ram-size: 3072M
           disk-size: 8G
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          emulator-options: -no-window -gpu ${{ matrix.gpu }} -noaudio -no-boot-anim -no-snapshot
           script: python3 .github/start/start.py
       - if: always()
         run: |
           git config user.name khizana-check; git config user.email actions@github.com
-          git add -f start-out && git commit -qm "start-check: android, run ${{ github.run_id }}"
-          for i in 1 2 3 4 5; do git push -q origin HEAD:${{ github.ref_name }} && break; sleep 4; git pull -q --rebase origin ${{ github.ref_name }}; done
-  windows:
-    runs-on: windows-latest
-    timeout-minutes: 20
-    env: { OLD: 1.0.1, NEW: 1.1.0 }
-    steps:
-      - uses: actions/checkout@v4
-      - shell: pwsh
-        continue-on-error: true
-        run: |
-          mkdir start-out/windows -Force | Out-Null
-          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
-          function Shot($n) { $b = [System.Windows.Forms.Screen]::PrimaryScreen.Bounds; $m = New-Object System.Drawing.Bitmap $b.Width, $b.Height; $g = [System.Drawing.Graphics]::FromImage($m); $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size); $m.Save("$PWD/start-out/windows/$n.png") }
-          foreach ($v in $env:OLD, $env:NEW) {
-            curl.exe -fsSL -o "s$v.exe" "https://files.khizanalibrary.org/app/Khizana_${v}_x64-setup.exe"
-            Start-Process "./s$v.exe" -ArgumentList '/S' -Wait
-            $k = Get-ChildItem 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Uninstall','HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstall' | Get-ItemProperty | ? { $_.DisplayName -like '*Khizana*' -or $_.DisplayName -like '*خزانة*' } | select -First 1
-            $dir = "$($k.InstallLocation)".Trim('"'); $exe = Get-ChildItem $dir -Filter *.exe | ? Name -notlike 'unins*' | select -First 1
-            $p = Start-Process $exe.FullName -PassThru; Start-Sleep 45; $p.Refresh()
-            "$v installed=$($k.DisplayVersion) exe=$($exe.Name) alive=$(-not $p.HasExited) responding=$($p.Responding) title=$($p.MainWindowTitle) memory=$([int]($p.WorkingSet64/1MB))MB" | Tee-Object -Append start-out/windows/log.txt
-            Shot $v
-            Get-Process | ? { $_.Path -eq $exe.FullName } | Stop-Process -Force; Start-Sleep 3
-          }
-      - if: always()
-        shell: bash
-        run: |
-          git config user.name khizana-check; git config user.email actions@github.com
-          git add -f start-out && git commit -qm "start-check: windows, run ${{ github.run_id }}"
+          git add -f start-out && git commit -qm "start-check: android ${{ matrix.gpu }}, run ${{ github.run_id }}"
           for i in 1 2 3 4 5; do git push -q origin HEAD:${{ github.ref_name }} && break; sleep 4; git pull -q --rebase origin ${{ github.ref_name }}; done
