@@ -95,3 +95,81 @@ ok   turned LANDSCAPE: ["5","٢-السيداحمدالموسويالمستنبط
   426: 45 1180 top 7596 over 4007 0-10 high 239623 raw 0 idx 6
   544:     orientationchange 1180 (4823 ms)
 ok   farther: ["61","كلشيءحتىالوحشفيالفلواتوالحيت",36,1180] (7418 ms)
+ok   turned PORTRAIT: ["61","كلشيءحتىالوحشفيالفلواتوالحيت",36,1180]
+  1: 36 1180 top 67736 over 62935 58-65 high 306966 raw 1 idx 61
+  220:     resize 820
+  319: 36 820 top 67736 over 62907 58-65 high 307018 raw 1 idx 61
+  494: 36 820 top 67736 over 63499 58-65 high 306859 raw 0 idx 61
+  550:     orientationchange 820 (5051 ms)
+ok   turned LANDSCAPE: ["61","كلشيءحتىالوحشفيالفلواتوالحيت",36,820]
+  1: 36 820 top 67736 over 63499 58-65 high 306859 raw 0 idx 61
+  260:     resize 1180
+  484:     scroll tree 2567
+  484:     scroll main 67736
+  5561: -1 1180 top 67736 over 64436 58-65 high 305136 raw 5 idx 61
+  485: -1 1180 top 67736 over 64436 58-65 high 305136 raw 5 idx 61
+  601:     orientationchange 1180
+  5774: -7 1180 top 67736 over 63798 58-65 high 305652 raw 3 idx 61
+  699: -7 1180 top 67736 over 63798 58-65 high 305652 raw 3 idx 61
+  5856: -7 1180 top 67736 over 63884 58-65 high 305652 raw 2 idx 61
+  780: -7 1180 top 67736 over 63884 58-65 high 305652 raw 2 idx 61
+  5935: -7 1180 top 67736 over 63884 58-65 high 305566 raw 1 idx 61
+  860: -7 1180 top 67736 over 63884 58-65 high 305566 raw 1 idx 61
+  6020: -7 1180 top 67736 over 64013 58-65 high 305566 raw 0 idx 61
+  944: -7 1180 top 67736 over 64013 58-65 high 305566 raw 0 idx 61 (5313 ms)
+ok   turned PORTRAIT: ["61","شيءحتىالوحشفيالفلواتوالحيتان",36,1180]
+  0: 36 1180 top 67736 over 64013 58-65 high 305566 raw 0 idx 61
+  277:     resize 820
+  518:     scroll tree 2567
+  518:     scroll main 67736
+  5800: 36 820 top 67736 over 62907 58-65 high 307018 raw 0 idx 61
+  519: 36 820 top 67736 over 62907 58-65 high 307018 raw 0 idx 61
+  661:     orientationchange 820
+  5975: 36 820 top 67736 over 63499 58-65 high 306859 raw 0 idx 61
+  693: 36 820 top 67736 over 63499 58-65 high 306859 raw 0 idx 61 (5267 ms)
+all well
+memory: Khizana [87501]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [87551]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
+22:36:33.619 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:37:24.786 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:37:46.586 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:41:02.457 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:41:44.479 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:41:53.488 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1128 screen 820x1180 dpr 2 vv 1"]
+22:44:04.081 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:44:49.968 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:45:25.044 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:45:26.685 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:45:27.839 ["warn","[TAURI] Couldn't find callback id 1211712635. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+22:45:28.080 ["warn","[TAURI] Couldn't find callback id 2653628054. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+22:45:28.081 ["warn","[TAURI] Couldn't find callback id 1200941702. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+22:45:58.419 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:46:59.004 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:47:18.249 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:48:26.651 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:48:56.086 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:50:20.961 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+22:57:28.109 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:07:10.484 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:08:04.853 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:08:12.757 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:09:05.353 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:29:18.255 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:29:46.921 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:30:00.679 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:33:45.588 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:34:16.386 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:35:16.035 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:36:36.042 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:38:20.403 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:43:46.741 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:43:57.703 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:44:27.194 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:48:48.658 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1180x763 screen 820x1180 dpr 2 vv 1"]
+23:48:58.249 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:49:07.561 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+23:49:35.865 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","820x1123 screen 820x1180 dpr 2 vv 1"]
+== up
+ok   upright: ["",[820,1123]] (7740 ms)
+all well
+memory: Khizana [90542]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [90558]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== flow
