@@ -1060,3 +1060,5 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == edge
 ok   home: {"y":62,"x":0,"width":402,"height":778} (10035 ms)
 ok   a quick flick from the edge, 130 ms: ["STAYS","page netphone","page netphone"] (8142 ms)
+ok   an easy one, 260 ms: ["STAYS","page netphone","page netphone"] (8759 ms)
+ok   slow and far, 700 ms: ["STAYS","page netphone","page netphone"] (14115 ms)
