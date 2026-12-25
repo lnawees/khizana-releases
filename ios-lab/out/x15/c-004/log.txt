@@ -22,3 +22,17 @@ FAIL the tap: page: Can't find variable: __ev @
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:19:55
+== tap
+FAIL the welcome, new: /session/7CCEA994-D985-45DD-A8F7-9399EEAE78B8/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL typed: page: Can't find variable: __ev @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL the tap: page: Can't find variable: __ev @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+== home
+FAIL home: /session/5B5B254F-B1E8-4539-9CA1-B2DA9F17A97A/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
