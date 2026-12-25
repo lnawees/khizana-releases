@@ -1,0 +1,20 @@
+sync: spawnSync git ETIMEDOUT
+s-002 ended: 0
+c-001 ended: 0
+sync: To https://github.com/lnawees/khizana-releases  ! [rejected]        HEAD -> claude/project-thread-6phqo4 (fetch first) error: failed to push some refs to 'https://github.com/lnawees/khizana-releases'
+s-003 began
+s-003 ended: 1
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at beb9528ecd2293c4c94487cae6fa233edf8af750 but expected 19c0209f8404ccaf1f18856893ec379eec0c8403) error: failed to push some refs t
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at 9c46504d38ce457f32f20100c162a90fafa5b11d but expected beb9528ecd2293c4c94487cae6fa233edf8af750) error: failed to push some refs t
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at 6bc08cc6100f4978bd57ab4920414d76ca849e71 but expected 9c46504d38ce457f32f20100c162a90fafa5b11d) error: failed to push some refs t
+s-004 began
+s-004 ended: 1
+sync: To https://github.com/lnawees/khizana-releases  ! [rejected]        HEAD -> claude/project-thread-6phqo4 (fetch first) error: failed to push some refs to 'https://github.com/lnawees/khizana-releases'
+a-002 ended: 1
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at b5398250dab4607ce085f4bb4239bb7548a7b882 but expected 756b9c6e161fd211f5ed24e9e3eeb56f321d34df) error: failed to push some refs t
+c-002 began
+sync: To https://github.com/lnawees/khizana-releases  ! [rejected]        HEAD -> claude/project-thread-6phqo4 (fetch first) error: failed to push some refs to 'https://github.com/lnawees/khizana-releases'
+sync: To https://github.com/lnawees/khizana-releases  ! [remote rejected] HEAD -> claude/project-thread-6phqo4 (cannot lock ref 'refs/heads/claude/project-thread-6phqo4': is at 5bb5ae0daa0750df37246e91f507ba4a9bc6b525 but expected 7638947db7ee99c89340b6688d3d61f480dc1873) error: failed to push some refs t
+sync: To https://github.com/lnawees/khizana-releases  ! [rejected]        HEAD -> claude/project-thread-6phqo4 (fetch first) error: failed to push some refs to 'https://github.com/lnawees/khizana-releases'
+sync: To https://github.com/lnawees/khizana-releases  ! [rejected]        HEAD -> claude/project-thread-6phqo4 (fetch first) error: failed to push some refs to 'https://github.com/lnawees/khizana-releases'
+c-002 ended: SIGTERM
