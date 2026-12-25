@@ -1061,3 +1061,13 @@ ok   seen half way: ["page netphone","page netphone"] (11524 ms)
 all well
 memory: Khizana [28383]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [28409]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
 == home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة إبصار العين في أنصا","open:تابع القراءة","open:مقتل الحسين ص ١٣ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (9017 ms)
+ok   a slow drag down the page: {"frames":157,"worst":126,"late":4,"from":0,"to":477,"back":0,"backBy":0,"big":[]} (2831 ms)
+ok   a flick: {"frames":171,"worst":145,"late":3,"from":477,"to":1037,"back":0,"backBy":0,"big":[[11,183],[12,330]]} (3144 ms)
+ok   a flick back: {"frames":178,"worst":80,"late":3,"from":1037,"to":0,"back":0,"backBy":0,"big":[[12,268],[13,302]]} (3143 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (15 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ٨ ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","drcat:السيرة والتاريخ ٨ ","refreshall:تحديث قائمة الكتب "]} (2265 ms)
+ok   the menu goes by a tap beside it: false (1114 ms)
+FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
+FAIL download it: not there: [data-act=dobundle] «نزّل»
