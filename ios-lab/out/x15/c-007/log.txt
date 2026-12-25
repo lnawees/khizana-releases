@@ -1195,3 +1195,6 @@ ok   down slowly: {"frames":119,"worst":189,"late":10,"from":0,"to":277,"back":0
 ok   down with a flick: {"frames":212,"worst":184,"late":5,"from":277,"to":2017,"back":0,"backBy":0,"big":[]} (4138 ms)
 ok   and five more, one after the other: {"frames":627,"worst":513,"late":31,"from":2017,"to":14038,"back":0,"backBy":0,"big":[[75,232],[151,361],[215,193],[239,341],[348,310]]} (16986 ms)
 ok   where: ? | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار (1621 ms)
+ok   up with flicks: nothing jumps: {"frames":747,"worst":537,"late":23,"from":14038,"to":1871,"back":0,"backBy":0,"big":[[74,269],[108,374],[223,341],[341,356],[462,381]]} (20880 ms)
+ok   at rest nothing moves: [["وبعد نجاح هذه الثورة المباركة ",217],["وبعد نجاح هذه الثورة المباركة ",217]] (1553 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5841 ms)
