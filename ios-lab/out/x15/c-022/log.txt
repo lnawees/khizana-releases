@@ -185,3 +185,10 @@ ok   at page 40: {"idx":40,"from":33,"to":45,"of":648,"over":18307,"under":23557
 ok   up to the beginning: {"frames":1187,"moved":31634,"pages":["39","0"],"drawn":24,"blank":1335,"blankMost":1335,"wall":737,"fast":870,"odd":[[1612,633,"35",28,45,14215],[1886,302,"35",28,45,14316],[2132,146,"34",28,45,14316],[3267,629,"30",23,45,10163],[3646,354,"29",23,45,10227],[3980,153,"29",23,45,10227],[5174,650,"25",18,41,7388],[5516,323,"24",18,41,7388]],"odds":168,"waits":66,"longest":343} (31506 ms)
 ok   the beginning: {"idx":0,"from":0,"to":23,"of":648,"over":0,"under":253600,"tall":786,"top":0,"high":272611} (1559 ms)
 ok   at page 6: {"idx":6,"from":0,"to":11,"of":648,"over":0,"under":234370,"tall":837,"top":3230,"high":244566} (2236 ms)
+ok   three flicks up: {"frames":314,"moved":3230,"pages":["5","0"],"drawn":12,"blank":0,"blankMost":0,"wall":250,"fast":324,"odd":[[1607,-8,"0",0,11,0],[1734,-5,"0",0,11,0],[1736,-29,"0",0,11,0],[1773,-7,"0",0,11,0],[1904,-9,"0",0,11,0],[2157,-13,"0",0,11,0],[2174,-18,"0",0,11,0],[2207,-46,"0",0,11,0]],"odds":43,"waits":12,"longest":165} (6155 ms)
+ok   the beginning again: {"idx":0,"from":0,"to":11,"of":648,"over":0,"under":234370,"tall":837,"top":0,"high":244566} (699 ms)
+ok   to the end: {"frames":707,"moved":-10095,"pages":["635","647"],"drawn":19,"blank":0,"blankMost":0,"wall":0,"fast":371,"odd":[[1466,-290,"639",629,646,235435],[2744,-194,"643",629,647,235435],[3805,35,"647",629,647,235435],[3830,10,"647",629,647,235435],[3848,17,"647",629,647,235435],[3864,8,"647",629,647,235435],[3990,7,"647",629,647,235435],[3994,32,"647",629,647,235435]],"odds":129,"waits":40,"longest":162} (16945 ms)
+ok   the end: {"idx":647,"from":629,"to":647,"of":648,"over":235435,"under":0,"tall":822,"top":250085,"high":251208} (580 ms)
+all well
+memory: Khizana [91230]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [91255]: 64-bit    Footprint: 145 MB (16384 bytes per page) 
+== side
