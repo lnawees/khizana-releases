@@ -9,7 +9,8 @@ const EYE = `const m = document.querySelector('[data-keep=main]').getBoundingCli
 
 export async function toBook(d, words = '') {
   await d.open(); await d.place(); await past(d);
-  await d.tapOn('[data-act=drawer]'); await nap(800); await d.tapOn('[data-act=mybooks]'); await nap(1200);
+  if (await d.js(`return innerWidth < 840`)) { await d.tapOn('[data-act=drawer]'); await nap(800); } // (on its side an iPad has them in its rail)
+  await d.tapOn('[data-act=mybooks]'); await nap(1200);
   const t = Date.now();
   await d.tapOn('main [data-act=open]', words);
   await d.until(`return !!document.querySelector('.reader ${MAIN}')?.innerText.trim()`, 20e3, 60);
