@@ -25,3 +25,34 @@ FAIL type: Failed to parse URL from http://127.0.0.1:8101undefined/wda/keys
 FAIL go on: Failed to parse URL from http://127.0.0.1:8101undefined/actions
 ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1128","zoom":1,"top":0,"acts":["welgo:متابعة"]} (9616 ms)
 ok   the lines one by one: [] (11 ms)
+ok   the system asks, after them: [false,null] (13371 ms)
+5 failed
+memory: Khizana [37943]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [38013]: 64-bit    Footprint: 83 MB (16384 bytes per page) 
+== turn
+no session: fetch failed
+FAIL home upright: fetch failed
+FAIL on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL my books: not there: [data-act=mybooks] «»
+FAIL a book: not there: main [data-act=open] «»
+FAIL scrolled: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL turned upright: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL and back on its side: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL upright again: Failed to parse URL from http://127.0.0.1:8101undefined/orientation
+FAIL scrolled on, and turned again: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+9 failed
+memory: Khizana [41409]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 87 MB com.apple.WebKit.WebContent [41436]: 64-bit    Footprint: 84 MB (16384 bytes per page) 
+== home
+no session: fetch failed
+FAIL home: fetch failed
+FAIL a slow drag down the page: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a flick: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a flick back: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+ok   the covers’ row moved by a finger: hrow hm-row 0 (10 ms)
+FAIL side menu: not there: [data-act=drawer] «»
+FAIL the menu goes by a tap beside it: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL a bundle: not there: [data-act=homebundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
