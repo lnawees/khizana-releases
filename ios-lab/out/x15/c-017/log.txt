@@ -1,3 +1,10 @@
 /tmp/given/Khizana.app
 installed /tmp/given/Khizana.app
 == flow
+FAIL a book: not there: [data-act=drawer] «»
+FAIL at page 150: page: null is not an object (evaluating 'S.reader.part') @
+FAIL twelve flicks down: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+FAIL at rest: page: null is not an object (evaluating 'S.reader.flow') @
+FAIL twelve flicks up: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+FAIL at rest again: page: null is not an object (evaluating 'S.reader.flow') @
+FAIL to and fro: page: null is not an object (evaluating 'm.getBoundingClientRect') @
