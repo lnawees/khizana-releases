@@ -22,3 +22,11 @@ ok   a double tap: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1}
 == press
 ok   the tool: {"cls":"touchsel android ios phone","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","prbig:","prturn:السابق","prturn:التالي","prbig:تكبير","prname:تعديل الاسم","pradd:إضافة ملفات","prpaper:وزيري ١٧ × ٢٤ سم حجم الكتب ","prpaper:A4 ٢١ × ٢٩٫٧ سم ورق الطابعات ","prset:١ الكلاسيكي ","prset:٢ المحقق ","prset:٣ البيروتي ","prset:٤ الحديث ","prpdf:إنشاء PDF","prword:إنشاء Word","prfull:الخيارات المتقدمة"]} (11716 ms)
 ok   PDF: {"cls":"touchsel android ios phone","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","ixyes:نعم","ixfix:تعديل الفهرس"]} (2067 ms)
+ok   and its window: {"cls":"touchsel android ios phone","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","ixyes:نعم","ixfix:تعديل الفهرس"]} (6448 ms)
+all well
+22:14:01.293 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:14:16.594 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:16:26.472 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:18:11.763 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:18:36.398 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+22:19:34.880 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
