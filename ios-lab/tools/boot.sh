@@ -21,6 +21,11 @@ xcrun simctl boot "$id" || true
 time xcrun simctl bootstatus "$id" -b | tail -2
 # (a first start goes on working for minutes after it says it is done, and nothing else gets a turn meanwhile)
 for i in $(seq 60); do L=$(sysctl -n vm.loadavg | awk '{print int($2)}'); [ "$L" -lt 12 ] && break; sleep 5; done; uptime
+# (iPadOS 26 opens every app in a window of its own, and the finger's app then never leaves the front: full screen first)
+if [ "$k" = pad ]; then
+  for w in SBChamoisWindowingEnabled SBMedusaMultitaskingEnabled; do xcrun simctl spawn "$id" defaults write com.apple.springboard $w -bool false; done
+  xcrun simctl spawn "$id" launchctl kickstart -k system/com.apple.SpringBoard 2>/dev/null; sleep 12
+fi
 R=$(ls -d /tmp/wda/Build/Products/*simulator/WebDriverAgentRunner-Runner.app)
 [ -n "$R" ] || { echo "no WebDriverAgent: wda.sh first"; exit 1; }
 xcrun simctl install "$id" "$R"
