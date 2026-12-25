@@ -1158,3 +1158,15 @@ real	1m59.671s
 user	0m5.967s
 sys	0m4.390s
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== first
+ok   opens: 9107 ms (9107 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (556 ms)
+ok   first screen: 1 (3133 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (3353 ms)
+ok   type: قارئ (1576 ms)
+ok   go on: {"still":false,"ev":["touchstart@147 welname","touchend@203 welname","mousemove@486 welname y341","mousedown@489 welname y341","focusin@495 welname","mouseup@500 welname y341","click@500 welname y341","resize@1076 504","focusin@4173 welname","dom@4174 2","touchstart@5047 welgo","touchend@5117 welgo","mousemove@5121 welgo y460","mousedown@5122 welgo y460","focusout@5123 welname","mouseup@5123 welgo y460","click@5123 welgo y460","dom@5141 29","resize@5227 778"]} (1419 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2186 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (3892 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (4140 ms)
+all well
+== sheets
