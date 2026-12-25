@@ -1,0 +1,12 @@
+== tap
+FAIL the welcome, new: /session/A402C934-A4CD-46BC-A10D-79994F3E9775/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL typed: page: Can't find variable: __ev @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL the tap: page: Can't find variable: __ev @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
