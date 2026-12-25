@@ -11,6 +11,15 @@ jobs:
   film:
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: a35-sw, api: 35, gpu: swiftshader_indirect, web: '' }
+          - { name: a35-swweb, api: 35, gpu: swiftshader_indirect, web: '--disable-gpu' }
+          - { name: a34-sw, api: 34, gpu: swiftshader_indirect, web: '' }
+          - { name: a34-swangle, api: 34, gpu: swangle_indirect, web: '' }
+          - { name: a33-swweb, api: 33, gpu: swiftshader_indirect, web: '--disable-gpu' }
     steps:
       - uses: actions/checkout@v4
       - name: Let the emulator use the machine's virtualisation
@@ -23,23 +32,28 @@ jobs:
           curl -fsSL -o app.apk "https://files.khizanalibrary.org/app/Khizana-$(cat .github/play/version).apk"
           ls -l app.apk
       - uses: reactivecircus/android-emulator-runner@v2
+        continue-on-error: true
+        env:
+          WEB_FLAGS: ${{ matrix.web }}
+          OUT: film-out/${{ matrix.name }}
         with:
-          api-level: 35
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           profile: pixel_6
-          ram-size: 4096M
+          ram-size: 3072M
           disk-size: 8G
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -no-snapshot
+          emulator-options: -no-window -gpu ${{ matrix.gpu }} -noaudio -no-boot-anim -no-snapshot
           disable-animations: false
           script: python3 .github/play/film.py
       - name: Keep the pictures and the video on this branch
         if: always()
         run: |
           sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
-          cd film-out || exit 0
+          cd film-out/${{ matrix.name }} || exit 0
           for f in raw*.mp4; do [ -f "$f" ] && ffmpeg -y -loglevel error -i "$f" -vf "scale=-2:1280,fps=20" -c:v libx264 -crf 27 -preset medium -pix_fmt yuv420p -movflags +faststart "small-$f"; done
           rm -f raw*.mp4; ls -l
-          cd ..
+          cd ../..
           git config user.name khizana-film; git config user.email actions@github.com
-          git add -f film-out && git commit -qm "film: pictures and video of run ${{ github.run_id }}" && git push -q origin HEAD:${{ github.ref_name }}
+          git add -f film-out && git commit -qm "film: pictures and video of run ${{ github.run_id }}" 
+          for i in 1 2 3 4 5 6; do git push -q origin HEAD:${{ github.ref_name }} && break; sleep $((RANDOM % 6 + 2)); git pull -q --rebase origin ${{ github.ref_name }}; done

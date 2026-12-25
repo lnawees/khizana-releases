@@ -1,6 +1,6 @@
 # Drives the app in the emulator by the words on its screen: install, open, download a bundle of books, show the notice.
 import os, re, subprocess, time, xml.etree.ElementTree as ET
-OUT = 'film-out'; PKG = 'org.khizanalibrary.app'
+OUT = os.environ.get('OUT', 'film-out'); PKG = 'org.khizanalibrary.app'
 os.makedirs(OUT, exist_ok=True)
 
 def sh(*a, t=60):
@@ -42,12 +42,19 @@ def tap(words, tries=10, exact=False, which=0):
         time.sleep(2)
     print('not on the screen:', words, flush=True); return False
 
+def alive():
+    if b'device' in sh('get-state', t=10): return
+    print('the emulator is gone', flush=True); raise SystemExit(1)
+
+if os.environ.get('WEB_FLAGS'):
+    # the test image lets the page's engine take flags from a file (never a phone)
+    sh('shell', f"echo '_ {os.environ['WEB_FLAGS']}' > /data/local/tmp/webview-command-line")
 print(sh('install', '-r', 'app.apk', t=240))
 sh('shell', 'settings', 'put', 'system', 'screen_off_timeout', '1800000')
 print(sh('shell', 'getprop', 'ro.product.cpu.abilist'))
 sh('shell', 'am', 'start', '-n', f'{PKG}/.MainActivity')
 for i in range(6):
-    time.sleep(8); shot(f'start{i}')
+    time.sleep(8); alive(); shot(f'start{i}')
 tree('start')
 sh('shell', 'logcat', '-d', '-t', '300')
 rec = subprocess.Popen(['adb', 'shell', 'screenrecord', '--bit-rate', '6000000', '--time-limit', '150', '/sdcard/raw1.mp4'])
