@@ -18,3 +18,10 @@ com.facebook.WebDriverAgentRunner.xctrunner: 28740
 == first
 no session: fetch failed
 FAIL opens: fetch failed
+FAIL place: Failed to parse URL from http://127.0.0.1:8101undefined/element
+ok   first screen: 1 (505 ms)
+FAIL name box: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+FAIL type: Failed to parse URL from http://127.0.0.1:8101undefined/wda/keys
+FAIL go on: Failed to parse URL from http://127.0.0.1:8101undefined/actions
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1128","zoom":1,"top":0,"acts":["welgo:متابعة"]} (9616 ms)
+ok   the lines one by one: [] (11 ms)
