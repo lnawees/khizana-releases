@@ -173,3 +173,5 @@ ok   upright: ["",[820,1123]] (7740 ms)
 all well
 memory: Khizana [90542]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [90558]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
 == flow
+ok   a book: 549 (10571 ms)
+ok   at page 150: {"idx":150,"from":143,"to":155,"of":648,"over":95516,"under":235805,"tall":854,"top":101433,"high":342424} (1528 ms)
