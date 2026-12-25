@@ -12,3 +12,6 @@ ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x
 FAIL brought: not there: [data-act=rpdfdl], [data-act=pdf], [data-act=pdftoggle], [data-act=pdfopen] «»
 ok   opened: [["dialogbg:نسخة PDF نسخة PDF من هذا الكتا","pdfgetfile:أضف ملف PDF من جهازك… ","pdfgetlink:نزّل","pdfsrcopen:مصادر نسخ PDF…","pdfgetclose:إغلاق"],{"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1}] (2978 ms)
 ok   down slowly: {"frames":146,"worst":302,"late":4,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3362 ms)
+ok   flicks down: {"frames":627,"worst":299,"late":24,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (15255 ms)
+ok   sharp again: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (1725 ms)
+ok   bigger by two fingers: {"top":null,"left":null,"h":null,"w":null,"pics":[],"zoom":1} (5983 ms)
