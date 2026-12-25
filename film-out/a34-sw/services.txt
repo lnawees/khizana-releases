@@ -1,0 +1,39 @@
+ACTIVITY MANAGER SERVICES (dumpsys activity services)
+  User 0 active services:
+  * ServiceRecord{55ede58 u0 org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0}
+    intent={cmp=org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0}
+    packageName=org.khizanalibrary.app
+    processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+    baseDir=/data/app/~~MP8ZaoDVALaSEN8pe5k2gQ==/com.google.android.webview-GLBiXIEiehm2m8tOIX5qtA==/WebViewGoogle.apk
+    dataDir=/data/user/0/com.google.android.webview
+    app=ProcessRecord{1ba1597 4004:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    isolationHostProc=ProcessRecord{1ba1597 4004:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a192i0}
+    mAllowWhileInUsePermissionInFgsReason=PROC_STATE_TOP
+    allowUiJobScheduling=false
+    recentCallingPackage=org.khizanalibrary.app
+    recentCallingUid=10192
+    allowStartForeground=PROC_STATE_TOP
+    startForegroundCount=0
+    infoAllowStartForeground=[callingPackage: org.khizanalibrary.app; callingUid: 10192; uidState: TOP ; uidBFSL: [BFSL]; intent: Intent { cmp=org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0 (has extras) }; code:PROC_STATE_TOP; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:37; startForegroundCount:0; bindFromPackage:null: isBindService:true]
+    createTime=-3m24s524ms startingBgTimeout=--
+    lastActivity=-3m23s299ms restartTime=-3m23s477ms createdFromFg=true
+    Bindings:
+    * IntentBindRecord{2db4a3d CREATE}:
+      intent={cmp=org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0}
+      binder=android.os.BinderProxy@2b6232
+      requested=true received=true hasBound=true doRebind=false
+      * Client AppBindRecord{f103b83 ProcessRecord{b04294c 3770:org.khizanalibrary.app/u0a192}}
+        Per-process Connections:
+          ConnectionRecord{5b59287 u0 CR WPRI org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:@2b62c6 flags=0x80000021}
+          ConnectionRecord{fff44a8 u0 CR IMP org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:@d9bf4cb flags=0x80000041}
+    All Connections:
+      ConnectionRecord{5b59287 u0 CR WPRI org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:@2b62c6 flags=0x80000021}
+      ConnectionRecord{fff44a8 u0 CR IMP org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:@d9bf4cb flags=0x80000041}
+
+  Connection bindings to services:
+  * ConnectionRecord{5b59287 u0 CR WPRI org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:@2b62c6 flags=0x80000021}
+    binding=AppBindRecord{f103b83 org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:org.khizanalibrary.app}
+    conn=android.os.BinderProxy@2b62c6 flags=0x80000021
+  * ConnectionRecord{fff44a8 u0 CR IMP org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:@d9bf4cb flags=0x80000041}
+    binding=AppBindRecord{f103b83 org.khizanalibrary.app/org.chromium.content.app.SandboxedProcessService0:0:org.khizanalibrary.app}
+    conn=android.os.BinderProxy@d9bf4cb flags=0x80000041
