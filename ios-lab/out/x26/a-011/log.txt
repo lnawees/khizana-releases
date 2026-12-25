@@ -133,3 +133,10 @@ ok   into it again, page by page: ٢٠٨ / ٣٠٢ | main (18442 ms)
 ok   a page turned back from the middle: ["٢٠٨ / ٣٠٢ | main","٢٠٧ / ٣٠٢ | main"] (1915 ms)
 ok   drawn from the edge and let go: neither back nor a turn: ["٢٠٧ / ٣٠٢ | main","٢٠٧ / ٣٠٢ | main",["touchstart@3235","touchmove@3236","touchmove@3252","touchmove@3259","touchcancel@3260"]] (4676 ms)
 ok   and back: ? | page (3748 ms)
+ok   as it was: one long page: 1 (13799 ms)
+all well
+memory: Khizana [8232]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [8259]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== handles
+ok   a book: 467 (10245 ms)
+ok   into it: {"r":381.9999694824219,"x":371.0644226074219,"y":331.6875,"w":21.87109375,"h":34,"t":"فلا"} (3812 ms)
+ok   its first word of a line held: ["فلا",{"s":"فقد","first":[382,325,359],"last":[355,325,359],"bar":1,"page":"reader"}] (4896 ms)
