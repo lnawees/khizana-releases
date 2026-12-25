@@ -13,8 +13,8 @@ export default (d) => [
   go(d, 'libraries', '[data-act=soon]', 'المكتبات', 2200),
   go(d, 'more', '[data-act=soon]', 'المزيد', 1500),
   go(d, 'downloads', '[data-act=downloads]'),
-  go(d, 'add', '[data-act=add]'),
   go(d, 'news', '[data-act=news], [data-act=inbox]'),
   go(d, 'settings', '[data-act=settings]'),
   ['settings to its end', async () => { const [w, h] = await d.js('return [innerWidth, innerHeight]'); for (let i = 0; i < 6; i++) { await d.draw([[w / 2, h * 0.8], [w / 2, h * 0.2, 110]]); await nap(350); } await nap(1500); await d.shot('settings-end'); return d.js(OFF); }],
+  go(d, 'add', '[data-act=add]'),
 ];
