@@ -36,7 +36,7 @@ class Local {
   async press(x, y, ms) { await this.touch('touchStart', [[x, y]]); await nap(ms); await this.touch('touchEnd', []); }
   async type(t) { await p.keyboard.type(t); }
   async shot(name) { const f = path.join(this.out, `${this.kind}-${String(++this.n).padStart(2, '0')}-${name}.jpg`); await p.screenshot({ path: f, type: 'jpeg', quality: 70 }); return f; }
-  async session() {} async home() {} front() {} async turn(o) { await p.setViewportSize(o === 'LANDSCAPE' ? { width: VP.height + 40, height: VP.width - 40 } : VP); }
+  async session() {} async allow() { return null; } async home() {} front() {} async turn(o) { await p.setViewportSize(o === 'LANDSCAPE' ? { width: VP.height + 40, height: VP.width - 40 } : VP); }
   sim() { return ''; }
 }
 const { Device } = await import('./drive.mjs');

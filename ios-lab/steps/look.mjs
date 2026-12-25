@@ -21,7 +21,7 @@ export async function follow(d, move, { css = '', rest = 1500 } = {}) {
     return { frames: f.length, worst: Math.round(worst), late, from: f[0]?.[1], to: f.at(-1)?.[1], back, backBy: Math.round(backBy), big: big.slice(0, 6) };`);
 }
 
-/** Through the welcome and the first lines, to the home page. */
+/** Through the welcome and the first lines, to the home page; the system's question about notifications answered. */
 export async function past(d) {
   await d.until('return document.body?.innerText.length > 20');
   if (await d.js(`return !!document.querySelector('[data-in=welname]')`)) {
@@ -33,6 +33,7 @@ export async function past(d) {
     await nap(1500);
     await d.until('return document.body?.innerText.length > 20');
     await nap(800);
+    console.log(`     asked: ${await d.allow(12e3)}`);
   }
 }
 export async function skipLines(d, wait = 3000) {

@@ -103,6 +103,13 @@ export class Device {
     execFileSync('sips', ['-Z', String(width || (this.kind === 'pad' ? 1500 : 1300)), '-s', 'formatOptions', '60', f], { stdio: 'ignore' });
     return f;
   }
+  /** A question of the system's over the app («… Would Like to Send You Notifications»): yes. Its words, or null. */
+  async allow(wait = 0) {
+    for (const end = Date.now() + wait; ; await nap(400)) {
+      try { const t = (await this.ask('GET', `${this.s}/alert/text`)).value; await this.ask('POST', `${this.s}/alert/accept`); return t || 'yes'; } catch { /* none */ }
+      if (Date.now() >= end) return null;
+    }
+  }
   home() { return this.ask('POST', '/wda/homescreen'); }
   front() { sim('launch', this.udid, APP); }
   turn(o) { return this.ask('POST', `${this.s}/orientation`, { orientation: o }); }
