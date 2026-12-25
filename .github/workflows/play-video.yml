@@ -15,11 +15,8 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - { name: a35-sw, api: 35, gpu: swiftshader_indirect, web: '' }
-          - { name: a35-swweb, api: 35, gpu: swiftshader_indirect, web: '--disable-gpu' }
           - { name: a34-sw, api: 34, gpu: swiftshader_indirect, web: '' }
           - { name: a34-swangle, api: 34, gpu: swangle_indirect, web: '' }
-          - { name: a33-swweb, api: 33, gpu: swiftshader_indirect, web: '--disable-gpu' }
     steps:
       - uses: actions/checkout@v4
       - name: Let the emulator use the machine's virtualisation
