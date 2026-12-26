@@ -156,3 +156,7 @@ ok   notes: {"off":[],"wide":0,"top":0} (3824 ms)
 ok   tools: {"off":[],"wide":0,"top":0} (3467 ms)
 ok   libraries: {"off":[],"wide":0,"top":0} (3450 ms)
 ok   more: {"off":[],"wide":0,"top":0} (2758 ms)
+FAIL downloads: not there: [data-act=downloads] «»
+FAIL news: not there: [data-act=news], [data-act=inbox] «»
+ok   settings: {"off":[],"wide":0,"top":0} (2963 ms)
+ok   settings to its end: {"off":[],"wide":0,"top":2064} (10188 ms)
