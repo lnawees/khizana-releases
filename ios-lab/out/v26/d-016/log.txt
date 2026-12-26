@@ -50,3 +50,8 @@ memory: Khizana [76918]: 64-bit    Footprint: 84 MB (16384 bytes per page)     p
 == switchcost
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (9547 ms)
 ok   covers → list: covers 360 at 28684 → list 72   js 2589   18 572 2 33 17 20   insertBefore 1332 in 936, replaceWith 435 in 144, remove 312 in 360, scrollY 44 in 1, setAttributeNS 5 in 364, innerHTML 2 in 1, data 1 in 172, isEqualNode 1 in 84 (8038 ms)
+ok   list → covers: list 384 at 25101 → covers 72   js 3813   33 3044 33 15 17 17   remove 2231 in 1248, replaceWith 598 in 144, scrollY 198 in 1, insertBefore 155 in 72, innerHTML 4 in 1, setAttributeNS 3 in 291, isEqualNode 2 in 84, querySelectorAll 1 in 5, removeAttributeNS 1 in 73 (11310 ms)
+ok   covers → list, again: covers 360 at 28684 → list 72   js 3184   17 466 17 18 17 18   insertBefore 1714 in 936, replaceWith 501 in 144, remove 409 in 360, scrollY 46 in 1, setAttributeNS 6 in 364, innerHTML 4 in 1, querySelectorAll 1 in 5, querySelector 1 in 5, scrollTo 1 in 1 (8602 ms)
+ok   covers → list, 72 rows: covers 120 at 7884 → list 72   js 715   57 437 16 17 17 16   insertBefore 374 in 936, replaceWith 112 in 144, remove 45 in 120, scrollY 36 in 1, setAttributeNS 4 in 364, innerHTML 3 in 1, querySelectorAll 1 in 5, scrollTo 1 in 1 (5373 ms)
+ok   covers → list, nothing painted: covers 360 at 28684 → list 72   js 3365   18 34 16 33 20 13   insertBefore 1696 in 936, replaceWith 556 in 144, remove 468 in 360, scrollY 61 in 1, setAttributeNS 8 in 364, innerHTML 4 in 1 (8698 ms)
+ok   covers → list, no rule with :has: covers 360 at 28684 → list 72   js 65   7 518 17 17 16 17   scrollY 40 in 1, remove 6 in 360, replaceWith 3 in 144, innerHTML 2 in 1, querySelector 2 in 5, setAttributeNS 1 in 364 (5447 ms)
