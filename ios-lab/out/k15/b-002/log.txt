@@ -73,3 +73,10 @@ ok   downloads: {"off":[],"wide":0,"top":0} (8206 ms)
 ok   news: {"off":[],"wide":0,"top":0} (7948 ms)
 ok   settings: {"off":[],"wide":0,"top":0} (8086 ms)
 ok   settings to its end: {"off":[],"wide":0,"top":1990} (10344 ms)
+ok   add: {"off":[],"wide":0,"top":0} (8450 ms)
+all well
+memory: Khizana [89400]: 64-bit    Footprint: 100 MB (4096 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [89463]: 64-bit    Footprint: 110 MB (4096 bytes per page) 
+== reader
+ok   open a book: {"ms":653,"at":"م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في "} (14171 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"390x763","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (18 ms)
+ok   down slowly: {"frames":151,"worst":548,"late":9,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (4240 ms)
