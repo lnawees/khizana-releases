@@ -1,0 +1,28 @@
+ 2:13  up 2 mins, 1 user, load averages: 103.59 55.49 22.97
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    15143.
+Pages active:                                 164144.
+Pages inactive:                               183037.
+Pages speculative:                              5685.
+Pages throttled:                                   0.
+Pages wired down:                              62093.
+Pages purgeable:                                 941.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner             976  46.2  0.9 488850592  63232   ??  Us    2:13AM   0:02.18 /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc/Contents/MacOS/Backgrou
+runner             564  21.4  1.2 488981408  91216   ??  S     2:12AM   0:03.48 /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+root               135   8.7  0.4 488785600  29616   ??  Ss    2:12AM   0:06.72 /usr/libexec/opendirectoryd
+root               123   2.3  0.8 488818816  61648   ??  Rs    2:12AM   0:04.28 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+root                99   2.2  0.1 488745904  10672   ??  Ss    2:12AM   0:05.10 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+runner            1096   2.1  1.5 490461712 109312   ??  S<    2:13AM   0:04.87 /Users/runner/actions-runner/cached/bin/Runner.Worker spawnclient 143 146
+runner            1734   1.6  0.7 489606880  51392   ??  S<    2:13AM   0:00.26 node rel/ios-lab/lab.mjs u27
+runner             346   1.4  0.7 488816560  49056   ??  S     2:12AM   0:01.84 /usr/libexec/linkd
+_locationd         141   1.1  0.5 488802304  34224   ??  Ss    2:12AM   0:00.76 /usr/libexec/locationd
+runner             331   1.0  0.4 488777488  26864   ??  S     2:12AM   0:00.98 /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+root                94   0.9  0.5 488880208  36688   ??  Ss    2:12AM   0:01.88 /usr/libexec/logd
+root                 1   0.7  0.3 488719536  21648   ??  Ss    2:11AM   0:07.87 /sbin/launchd
+runner             407   0.7  0.9 491726448  67136   ??  U     2:12AM   0:02.52 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotli
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
