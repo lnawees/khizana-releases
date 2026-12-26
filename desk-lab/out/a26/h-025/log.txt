@@ -7,3 +7,4 @@ the first start again
 5 undefined
 25 no number
 -1520, 50, 1440, 900
+  (waited in vain) () => [...document.images].every((i) => i.complete || /^https:/.test(i.src))
