@@ -1,0 +1,9 @@
+13:44  up 3 mins, 1 user, load averages: 19.02 29.64 14.80
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+105.4  1.5   00:02 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+ 63.1  1.1   00:01 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/M
+ 42.2  1.4   00:01 npm pack appium-webdriveragent@latest    
+ 13.7  0.6   00:38 node rel/ios-lab/lab.mjs u26
+  8.4  0.3   03:19 /sbin/launchd
+  5.1  0.3   03:14 /usr/libexec/runningboardd
