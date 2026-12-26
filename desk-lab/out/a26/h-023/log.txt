@@ -5,3 +5,6 @@ WhenScrolling
 25 no number
 -1520, 50, 1440, 900
 - home 4 s e.png pixelWidth: 2880 pixelHeight: 1800 -1520,50,1440,900 pictures from outside: 0 
+  (waited in vain) () => [...document.images].every((i) => i.complete || /^https:/.test(i.src))
+- search 33 s h.png pixelWidth: 2880 pixelHeight: 1800 -1520,50,1440,900 pictures from outside: 0 
+- read 8 s d.png pixelWidth: 2880 pixelHeight: 1800 -1520,50,1440,900 pictures from outside: 0 
