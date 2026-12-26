@@ -37,3 +37,8 @@ all well
 memory: Khizana [82527]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [82540]: 64-bit    Footprint: 166 MB (16384 bytes per page) 
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (23394 ms)
+ok   read at once: [1465,["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],[]] (6264 ms)
+ok   its pages turned: [["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],21,22,23,24] (8335 ms)
+ok   a tap: the bars: [["reader",24,"٢٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٢٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة "]] (1945 ms)
+ok   a verse held: {"menus":[],"sel":"إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْ"} (2996 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ١٦٤ على هذه الآية ١٧ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد ال"],"sel":""}] (4776 ms)
