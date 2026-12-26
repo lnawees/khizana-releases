@@ -68,3 +68,6 @@ installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputs
 FAIL opens: waited 60000 ms: return !!document.querySelector("[data-in=welname]")
 ok   place: {"y":32,"x":0,"width":820,"height":1123} (2472 ms)
 ok   first screen: 1 (17822 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (61483 ms)
+ok   type: قارئ (14276 ms)
+ok   go on: {"still":false,"ev":["touchstart@1422 welname","touchend@1608 welname","mousemove@3159 welname y355","mousedown@3177 welname y355","focusin@3208 welname","mouseup@3220 welname y355","click@3220 welname y355","resize@8037 811","dom@62782 1","touchstart@76300 welgo","touchend@76363 welgo","mousemove@76370 welgo y767","mousedown@76372 welgo y767","change@76373 welname","focusout@76374 welname","mouseup@76376 welgo y767","click@76376 welgo y767","dom@76704 130","resize@77294 1123"]} (3779 ms)
