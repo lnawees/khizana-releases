@@ -44,10 +44,34 @@ const PARTS = {
     'again': '',
   },
 };
-const waysOf = (v) => (process.env.SET === 'parts' ? PARTS[v] : WAYS), AT = +(process.env.AT || 0);
+// (SET=cure: nothing cut to the round corners; the shadow of a cover that of a square; and the same for covers that are pictures)
+const FREE = 'main .cvb { overflow: visible !important; } main .cvb > i { border-radius: inherit; }', SOFT = '0 3px 10px rgba(17,24,39,.25)', RING = '0 0 0 1px rgba(17,24,39,.06)';
+const SQUARE = (own, before) => `${FREE} main .cvb { box-shadow: ${own} !important; } main .cvb::before { content: ''; position: absolute; inset: 0; box-shadow: ${before}; }`;
+const drawnWays = {
+  'as it is': '',
+  'nothing cut': FREE,
+  'nothing cut, the ornament square': 'main .cvb { overflow: visible !important; }',
+  'nothing cut, its shadow a square one, the ring round': SQUARE(RING, SOFT),
+  'nothing cut, shadow and ring square': SQUARE('none', `${SOFT}, ${RING}`),
+  'nothing cut, all corners alike': `${FREE} main .cvb { border-radius: 3px !important; }`,
+  'nothing cut, no shadow': `${FREE} main .cvb { box-shadow: none !important; }`,
+  'nothing cut, shadow and ring square, the words with none': `${SQUARE('none', `${SOFT}, ${RING}`)} main .cvt { text-shadow: none !important; }`,
+  'no round corners': 'main .cvb { border-radius: 0 !important; }',
+  'again': '',
+};
+const picWays = {
+  'as it is': '',
+  'no shadow': 'main .cover.pic img { box-shadow: none !important; }',
+  'no round corners': 'main .cover.pic img { border-radius: 0 !important; }',
+  'neither': 'main .cover.pic img { box-shadow: none !important; border-radius: 0 !important; }',
+  'nothing painted': 'main, main * { visibility: hidden !important; }',
+};
+const CURES = { covers: drawnWays, list: drawnWays, 'pictures covers': picWays, 'pictures list': picWays };
+const PICS = `window.__pics ||= Array.from({ length: 40 }, (_, i) => { const c = document.createElement('canvas'); c.width = 320; c.height = 480; const x = c.getContext('2d'), g = x.createLinearGradient(0, 0, 320, 480); g.addColorStop(0, 'hsl(' + i * 9 + ' 50% 30%)'); g.addColorStop(1, 'hsl(' + (i * 9 + 40) + ' 50% 50%)'); x.fillStyle = g; x.fillRect(0, 0, 320, 480); x.fillStyle = '#ffd'; x.font = '700 40px serif'; x.textAlign = 'center'; for (let k = 0; k < 6; k++) x.fillText('كتاب ' + (i * 7 + k), 160, 80 + k * 60); return c.toDataURL('image/jpeg', .8); }); S.books.forEach((b, i) => { b.cover = { image: window.__pics[i % 40] }; });`;
+const waysOf = (v) => (process.env.SET === 'parts' ? PARTS[v] : process.env.SET === 'cure' ? CURES[v] : WAYS), AT = +(process.env.AT || 0);
 const some = (process.env.WAYS || '').split('|').filter(Boolean);
 const roll = (view, css) => `${P} document.querySelector('#labcss')?.remove(); const st = document.createElement('style'); st.id = 'labcss'; st.textContent = ${JSON.stringify(css)}; document.head.append(st);
-  home({ ask: false }); await nap(700); for (let i = 0; i < 9 && S.books.length !== 1000; i++) { ${BOOKS} await nap(400); } S.libView = '${view}'; let t = performance.now(); act('mybooks'); const js = Math.round(performance.now() - t), first = await gaps(4); await nap(700); if (${AT}) { S.libMax = ${AT}; (await import('/js/app.js')).render(); await nap(900); scrollTo(0, document.documentElement.scrollHeight - 5200); await nap(700); }
+  home({ ask: false }); await nap(700); for (let i = 0; i < 9 && S.books.length !== 1000; i++) { ${BOOKS} ${view.startsWith('pictures') ? PICS : ''} await nap(400); } S.libView = '${view.split(' ').pop()}'; let t = performance.now(); act('mybooks'); const js = Math.round(performance.now() - t), first = await gaps(4); await nap(700); if (${AT}) { S.libMax = ${AT}; (await import('/js/app.js')).render(); await nap(900); scrollTo(0, document.documentElement.scrollHeight - 5200); await nap(700); }
   const plain = [], grown = []; let n = rows().length; t = performance.now(); const t0 = t;
   for (let i = 0; i < 170; i++) { scrollTo(0, scrollY + 90); await new Promise((r) => requestAnimationFrame(r)); const x = performance.now(), m = rows().length; (m === n ? plain : grown).push(Math.round(x - t)); n = m; t = performance.now(); }
   const mid = (l) => l.slice().sort((a, b) => a - b)[l.length >> 1], sum = (l) => l.reduce((a, b) => a + b, 0);
