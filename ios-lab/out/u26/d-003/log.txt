@@ -31,3 +31,10 @@ memory: Khizana [91838]: 64-bit    Footprint: 99 MB (16384 bytes per page)     p
 ok   the reader: it was here (38307 ms)
 ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":1116,"marks":17,"tool":"browse","drawing":false}] (11767 ms)
 ok   apart, a dozen times: [1.83,1.83,1.83,1.83,1.83,1.83,1.83,1.83,1.83,1.83,1.83,1.83] (71628 ms)
+ok   further apart: [3,3,3,3,3,3] (36980 ms)
+ok   the text: 22 1 (63 ms)
+all well
+memory: Khizana [95612]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [95716]: 64-bit    Footprint: 182 MB (16384 bytes per page) com.apple.WebKit.WebContent [95748]: 64-bit    Footprint: 164 MB (16384 bytes per page) 
+== start
+ok   ready: 1 (19819 ms)
+ok   start 1: {"launched":5874,"born":4452,"page":6768,"pics":6965,"drawn":[[1394,true,"page home","72 120 316 583 840 1128"],[2702,true,"page home","72 120 316 583 840 1128 1395"]],"first":1396,"dom":475} (13459 ms)
