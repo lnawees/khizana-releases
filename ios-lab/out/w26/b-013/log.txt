@@ -113,3 +113,9 @@ ok   half a second later: {"widths":[393,734],"before":43.26,"first":43.28,"end"
 ok   and back, going up: {"widths":[734,393],"before":42.27,"first":42.26,"end":42.3,"far":[42.3,96],"speed":-0.38,"frames":243} (6078 ms)
 ok   a second and a half later: {"widths":[393,734],"before":43.75,"first":43.77,"end":43.75,"far":[43.78,65],"speed":0.1,"frames":316} (7075 ms)
 ok   and back: {"widths":[734,393],"before":42.66,"first":42.65,"end":42.66,"far":[42.65,0],"speed":-0.05,"frames":319} (7536 ms)
+ok   at rest: {"widths":[393,734],"before":44.12,"first":44.13,"end":44.13,"far":[44.13,0],"speed":0,"frames":507} (10779 ms)
+ok   and back at rest: {"widths":[734,393],"before":45.44,"first":45.5,"end":45.5,"far":[45.5,0],"speed":0,"frames":500} (10548 ms)
+all well
+memory: Khizana [46609]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [46644]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (8411 ms)
