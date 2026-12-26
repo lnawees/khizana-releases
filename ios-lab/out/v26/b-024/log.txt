@@ -10,3 +10,13 @@ memory: Khizana [63664]: 64-bit    Footprint: 97 MB (16384 bytes per page)     p
 ok   a book: 531 (13819 ms)
      65641 420816 0.1
 Sampling process 65641 for 8 seconds with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 65641 written to file /tmp/fk-down-65641.txt
+ok   four flicks down: {"long":[[5,264,0,18],[340,125,0,18],[538,119,0,18],[705,170,0,18],[1889,169,17,18],[2131,284,128,23],[2491,249,5,23],[2855,164,2,23],[4039,215,34,23],[4355,225,19,23],[4721,224,9,24],[5073,267,2,24],[6372,173,34,24],[6640,189,10,24],[6938,169,11,24],[7204,192,7,24]],"e":["touchstart 966 19","touchmove 990 10","touchend 1082 18"],"frames":400} (13360 ms)
+     65641 420560 0.0
+Sampling process 65641 for 8 seconds with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 65641 written to file /tmp/fk-up-65641.txt
+ok   four up: {"long":[[47,200,0,24],[349,156,0,24],[597,173,0,24],[863,153,0,24],[2065,211,-16,24],[2381,193,-8,24],[2663,182,-10,24],[2948,187,-3,24],[4199,174,-16,24],[4482,212,-20,24],[4814,188,-10,24],[5097,185,-6,24],[5680,86,-123,24],[6347,242,-32,24],[6697,195,-16,24],[6998,188,-9,24],[7298,213,-3,24],[7934,94,-59,24]],"e":["touchstart 1118 7","touchmove 1149 22","touchend 1248 21"],"frames":434} (13984 ms)
+     65641 421296 0.0
+Sampling process 65641 for 8 seconds with 1 millisecond of run time between samples
