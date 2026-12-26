@@ -202,3 +202,6 @@ memory: Khizana [56582]: 64-bit    Footprint: 68 MB (4096 bytes per page)     ph
 == zoom
 ok   a book: 760 (13302 ms)
 ok   as it stands: {"can":true,"size":1,"pz":"","words":[20,413,353,34],"page":[0,393],"wide":false,"left":0,"top":243064,"tr":"","idx":221} (46 ms)
+ok   bigger by two fingers: {"was":[20,413,353,34],"frames":224,"late":23,"worst":818,"jump":1,"back":0,"seen":["0 0 413 20","1052 0 413 20","1335 0 413 20","2051 0 413 20","2935 0 413 20","3936 0 413 20","4567 0 413 20","5218 0 413 20","5900 0 413 20","6413 1.23 411 -21","6944 1.56 409 -81","7618 0 410 -81","7884 0 410 -81","8150 0 410 -81","8401 0 410 -81"],"now":{"can":true,"size":1.56,"pz":"1.56","words":[-80.9,409.7,550.7,53],"page":[-112.1,613.1],"wide":true,"left":-108,"top":244928,"tr":"","idx":221}} (13592 ms)
+ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[-80.9,409.7,550.7,53],"page":[-112.1,613.1],"wide":true,"left":-108,"top":244928,"tr":"","idx":221} (1161 ms)
+ok   moved sideways: [-108,-181,221,221] (4819 ms)
