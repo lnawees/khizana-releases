@@ -23,3 +23,6 @@ all well
 memory: Khizana [4710]: 64-bit    Footprint: 63 MB (16384 bytes per page)     phys_footprint: 63 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [4943]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
 == slide
 ok   a book: {"value":63,"max":205,"label":"٦٤ / ٧","page":63,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[566,1050]} (19077 ms)
+ok   a tap at a quarter of the way: {"value":50,"max":205,"label":"٥١ / ٧","page":50,"focus":false,"jump":"عُد إلى ص ٦٤","box":[116,1035,654,30],"thumb":[606,1050]} (5426 ms)
+ok   drawn by its circle to the middle: {"value":103,"max":205,"label":"١٠٤ / ٧","page":103,"focus":false,"jump":"عُد إلى ص ٥١","box":[116,1035,654,30],"thumb":[441,1050]} (5168 ms)
+ok   drawn from beside its circle: {"value":165,"max":205,"label":"١٦٦ / ٧","page":165,"focus":false,"jump":"عُد إلى ص ١٠٤","box":[116,1035,654,30],"thumb":[248,1050]} (7444 ms)
