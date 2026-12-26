@@ -1,0 +1,36 @@
+AllowList81.xml
+AllowedLibs.xml
+AppContainerCheck.dll
+AppXManifestValidationRules.xml
+AppXManifestValidationRulesUap.xml
+AppXManifestValidationRulesWP.xml
+BinScopeLib.dll
+BundleManifestValidationRulesWP.xml
+CommonChecks.dll
+CoreLibrary.dll
+DbgHelp.dll
+DebugInfo.dll
+DefaultAppImages
+FrameworkBinaries.xml
+JsonManifestSchema.json
+ManagedCollector.dll
+ManagedMD.dll
+ManifestValidationRules.xsd
+Microsoft.AE.Windows.dll
+Microsoft.Deployment.Compression.Cab.dll
+19:55:22 taken away
+Successfully reset the testing configuration.
+Sat Dec 26 19:55:22 UTC 2026
+    Beginning execution of task Detect app type from package.
+    Task Detect app type from package execution result was success.
+    Note: Test application type - Centennial.
+    Note: Running tests without application deployment.
+    Beginning execution of task Clear the network isolation loopback exemption.
+    Beginning execution of task Extract files from package.
+    Task Clear the network isolation loopback exemption execution result was success.
+    Task Extract files from package execution result was success.
+    Beginning execution of task Performs app package deployment/cleanup in the IDE scenario..
+    Beginning execution of task Modify status of the TAEF service.
+    Task Modify status of the TAEF service execution result was success.
+    Task Performs app package deployment/cleanup in the IDE scenario. execution result was success.
+    Beginning execution of task Program inventory.
