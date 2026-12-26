@@ -3,3 +3,6 @@ ok   Khizana: {"page":[1180,763],"screen":[820,1180],"cls":"touchsel android ios
 FAIL upright: the Quran, its page alone: page: no answer from the page
 ok   a tap: its bars: {"page":[820,1123],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull mbars","calm":false,"fit":false,"scroll":false} (168928 ms)
 ok   upright: a book, «صفحة كاملة»: {"page":[820,1148],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull","calm":false,"fit":true,"scroll":false} (79341 ms)
+ok   upright: a book read by scrolling: {"page":[820,1123],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mbars","calm":false,"fit":false,"scroll":true} (131257 ms)
+ok   on its side: a book: {"page":[1180,763],"screen":[820,1180],"cls":"touchsel android ios fixed wbar","calm":false,"fit":false,"scroll":true} (330489 ms)
+ok   on its side: «ملء الشاشة»: {"page":[1180,788],"screen":[820,1180],"cls":"touchsel android ios fixed calm","calm":true,"fit":false,"scroll":true} (43224 ms)
