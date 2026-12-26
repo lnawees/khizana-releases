@@ -93,3 +93,10 @@ ok   the reader with it: [["pdf:الصفحة في نسخة PDF"],{"bar":"× › 
 ok   down slowly: {"frames":121,"worst":119,"late":7,"from":2295,"to":2572,"back":0,"backBy":0,"big":[]} (2473 ms)
 ok   flicks down: {"frames":606,"worst":274,"late":54,"from":2572,"to":16984,"back":0,"backBy":0,"big":[[33,188],[43,331],[49,175],[50,177],[88,165],[93,210]]} (15199 ms)
 ok   sharp again: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":16984,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1} (4846 ms)
+ok   bigger by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":55875,"left":-1395,"h":1089139,"w":[820,2665],"msg":"","pics":[["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626]],"zoom":1} (5820 ms)
+ok   moved about: {"frames":154,"worst":134,"late":5,"from":55875,"to":56324,"back":0,"backBy":0,"big":[]} (3040 ms)
+ok   smaller by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":15878,"left":0,"h":311183,"w":[820,820],"msg":"","pics":[["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750]],"zoom":1} (6417 ms)
+ok   a double tap: [{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":15878,"left":0,"h":311183,"w":[820,820],"msg":"","pics":[["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750]],"zoom":1},{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":38030,"left":-780,"h":737263,"w":[820,1805],"msg":"","pics":[["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778]],"zoom":1},{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":17122,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1}] (7366 ms)
+all well
+memory: Khizana [44804]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 60 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [45102]: 64-bit    Footprint: 192 MB (16384 bytes per page) 
+== own
