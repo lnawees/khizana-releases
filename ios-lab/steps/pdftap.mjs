@@ -21,7 +21,10 @@ const CSS = (way) => [[/nosvg/, '.pdfpages .pg svg.pmk { display: none !importan
 const SET = (way) => `const A = window.__A ||= Element.prototype.animate; const s = (k) => +/scale\\(([\\d.]+)\\)/.exec(k.transform)[1];
   document.getElementById('lab-css')?.remove(); { const c = document.createElement('style'); c.id = 'lab-css'; c.textContent = ${JSON.stringify(CSS(way))}; document.head.append(c); }
   let m = document.getElementById('lab-mark'); if (!m) { m = document.createElement('div'); m.id = 'lab-mark'; m.style.cssText = 'position:fixed;left:0;bottom:0;width:60px;height:60px;z-index:99999;background:#fff;will-change:transform'; document.body.append(m); }
-  Element.prototype.animate = ${/^css/.test(way) ? 'A' : /held/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages') || s(k[1]) > s(k[0])) return A.call(this, k, o);
+  Element.prototype.animate = ${/^css/.test(way) ? 'A' : /held|once/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages') || s(k[1]) > s(k[0])) return A.call(this, k, o);
+    if (${/up/.test(way)}) this.style.transform = this.style.transform.replace(/scale\\(([\\d.]+)\\)/, (x, v) => 'scale(' + v * 1.01 + ')');
+    if (${/out/.test(way)}) { const v = this.parentElement.getBoundingClientRect(), all = [...this.querySelectorAll('.pg')], end = this.style.transform; const inIt = all.filter((g) => { const r = g.getBoundingClientRect(); return r.bottom > v.top && r.top < v.bottom; }); for (const g of all) if (!inIt.includes(g)) { g.style.display = 'none'; setTimeout(() => { g.style.display = ''; }, 900); } }
+    if (${/^once/.test(way)}) return A.call(this, k, o);
     const pe = this, h = A.call(pe, [k[0], k[0]], { duration: 5000, fill: 'both' }), r = { onfinish: null, cancel() { r.off = true; h.cancel(); r.an?.cancel(); } };
     requestAnimationFrame(() => requestAnimationFrame(() => { if (r.off) return; r.an = A.call(pe, k, o); r.an.onfinish = () => r.onfinish?.({ target: r }); h.cancel(); }));
     return r; }` : way === 'now' ? 'A' : /bare|alone|still|nowill|nofine/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
