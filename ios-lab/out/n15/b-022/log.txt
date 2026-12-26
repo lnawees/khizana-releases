@@ -93,3 +93,10 @@ memory: Khizana [83898]: 64-bit    Footprint: 157 MB (4096 bytes per page)     p
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (27633 ms)
 ok   read at once: [2045,["reader",0,"","touchsel android ios phone fixed bover mfull"],[]] (7357 ms)
 ok   its pages turned: [["reader",0,"","touchsel android ios phone fixed bover mfull"],1,1,2,3] (11081 ms)
+ok   a tap: the bars: [["reader",3,"٤ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٤ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2974 ms)
+ok   a verse held: {"menus":[],"sel":"يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ"} (4201 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢٠ على هذه الآية ١٧ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (8069 ms)
+ok   back: ["reader",3,"٤ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (4389 ms)
+all well
+memory: Khizana [87862]: 64-bit    Footprint: 194 MB (4096 bytes per page)     phys_footprint: 194 MB     phys_footprint_peak: 208 MB com.apple.WebKit.WebContent [87898]: 64-bit    Footprint: 189 MB (4096 bytes per page) 
+== press
