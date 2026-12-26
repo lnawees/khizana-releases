@@ -7,3 +7,10 @@ ok   its pages turned: [["reader",3,"","touchsel android ios phone fixed bover m
 ok   a tap: the bars: [["reader",5,"٦ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٦ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2075 ms)
 ok   a verse held: {"menus":[],"sel":"وَعَلَّمَ آَدَمَ الْأَسْمَاءَ كُلَّهَا ث"} (3195 ms)
 ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٣١ على هذه الآية ١٧ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (4786 ms)
+ok   back: ["reader",5,"٦ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (2657 ms)
+all well
+memory: Khizana [31166]: 64-bit    Footprint: 126 MB (16384 bytes per page)     phys_footprint: 126 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [31565]: 64-bit    Footprint: 166 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (6474 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (8141 ms)
+ok   read down: {"frames":364,"worst":112,"late":18,"from":0,"to":3009,"back":0,"backBy":0,"big":[[23,271]]} (6799 ms)
