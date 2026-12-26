@@ -11,5 +11,6 @@ cd app
 [ -d node_modules/@tauri-apps/cli ] || npm ci --no-audit --no-fund
 npx tauri build --no-bundle
 node windows-store/pack.mjs ../target/release/Khizana.exe "$DESK/pkg" "${BUILD:-0}"
-powershell -NoProfile -ExecutionPolicy Bypass -File "$(cygpath -w "$TOOLS/win-sign.ps1")" -Folder "$(cygpath -w "$DESK/pkg")"
+# (the workflow's own PowerShell is the newer one, and leaves the older its modules)
+env -u PSModulePath powershell -NoProfile -ExecutionPolicy Bypass -File "$(cygpath -w "$TOOLS/win-sign.ps1")" -Folder "$(cygpath -w "$DESK/pkg")"
 ls -la "$DESK/pkg"
