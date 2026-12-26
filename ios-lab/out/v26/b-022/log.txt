@@ -85,3 +85,6 @@ ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size"
 ok   down slowly: {"frames":122,"worst":127,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2275 ms)
 ok   down with a flick: {"frames":203,"worst":77,"late":5,"from":277,"to":2109,"back":0,"backBy":0,"big":[]} (3611 ms)
 ok   and five more, one after the other: {"frames":610,"worst":379,"late":33,"from":2109,"to":13976,"back":0,"backBy":0,"big":[[43,170],[132,171],[151,194],[293,195],[330,177]]} (13934 ms)
+ok   where: ? | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا (1206 ms)
+ok   up with flicks: nothing jumps: {"frames":636,"worst":406,"late":26,"from":13976,"to":1905,"back":0,"backBy":0,"big":[[52,338],[53,189],[85,312],[183,253],[276,271],[368,277]]} (16254 ms)
+ok   at rest nothing moves: [["لا يرى ضاحكا وكانت الكآبة تغلب",263],["لا يرى ضاحكا وكانت الكآبة تغلب",263]] (1600 ms)
