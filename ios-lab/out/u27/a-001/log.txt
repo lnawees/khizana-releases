@@ -121,3 +121,33 @@ all well
 memory: Khizana [28695]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 60 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [29106]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
 == turnlog
 ok   a book on its side: ["6","ولكنهوجدالتأليفأحقبأنيقصرفيب",25,1180] (31194 ms)
+ok   turned PORTRAIT: ["6","ولكنهوجدالتأليفأحقبأنيقصرفيب",25,1180]
+  2: 25 1180 top 7755 over 0 0-10 high 241210 raw 2 idx 6
+  368:     resize 820
+  375: 25 820 top 7755 over 34 0-10 high 241196 raw 2 idx 6
+  764:     orientationchange 820
+  893:     scroll main 7755
+  924: 25 820 top 7755 over 5233 0-10 high 238944 raw 6 idx 6
+  1027: 25 820 top 7755 over 5270 0-15 high 238944 raw 10 idx 6
+  1087: 25 820 top 7755 over 5270 0-15 high 238944 raw 9 idx 6
+  1132: 25 820 top 7755 over 5270 0-15 high 238907 raw 8 idx 6
+  1201: 25 820 top 7755 over 5270 0-15 high 238907 raw 7 idx 6
+  1268: 25 820 top 7755 over 5270 0-15 high 238907 raw 6 idx 6
+  1334: 25 820 top 7755 over 5270 0-15 high 238907 raw 5 idx 6
+  1406: 25 820 top 7755 over 5270 0-15 high 238870 raw 4 idx 6
+  1481: 25 820 top 7755 over 5270 0-15 high 238833 raw 3 idx 6
+  1564: 25 820 top 7755 over 5270 0-15 high 238796 raw 2 idx 6 (5771 ms)
+ok   turned LANDSCAPE: ["6","ولكنهوجدالتأليفأحقبأنيقصرفيب",25,820]
+  1: 25 820 top 7755 over 5270 0-15 high 238796 raw 2 idx 6
+  549:     resize 1180
+  6371: 25 1180 top 7755 over 5256 0-15 high 238796 raw 2 idx 6
+  588: 25 1180 top 7755 over 5256 0-15 high 238796 raw 2 idx 6
+  955:     orientationchange 1180
+  1040: 25 1180 top 7755 over 4950 0-15 high 240200 raw 2 idx 6 (5760 ms)
+ok   farther: ["61","اقترنبالنهيمنالشارعنهيتحريمو",40,1180] (7995 ms)
+ok   turned PORTRAIT: ["61","اقترنبالنهيمنالشارعنهيتحريمو",40,1180]
+  2: 40 1180 top 59039 over 54217 58-65 high 298315 raw 1 idx 61
+  281:     resize 820
+  431: 40 820 top 59039 over 54228 58-65 high 298329 raw 1 idx 61
+  640:     orientationchange 820
+  760: 40 820 top 59039 over 54847 58-65 high 297573 raw 0 idx 61 (5441 ms)
