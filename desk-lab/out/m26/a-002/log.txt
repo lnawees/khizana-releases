@@ -39,3 +39,63 @@ lrwxr-xr-x   1 runner  staff   47 Dec 26 20:48 SyncServices -> ../../../../../Ap
 /Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Caches/WebKit/AlternativeServices/AlternativeService.sqlite-shm
 /Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Caches/WebKit/AlternativeServices/AlternativeService.sqlite-wal
 20:48:43.941 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1280x860 dpr 1","KHIZANA_MAC left","visible"]
+}
+2026-12-26 20:48:42.685 E  Khizana[48718:2064e] (WebKit) WebContent[48817] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple
+2026-12-26 20:48:37.048 E  Khizana[48718:206d8] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.apple.linkd.
+2026-12-26 20:48:37.076 E  Khizana[48718:206e0] [com.apple.appintents:Connection] Unable to re-register with Process Instance Registry, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service named com.ap
+2026-12-26 20:48:42.499 E  Khizana[48718:2064e] [com.apple.appintents:Connection] WebContent[48817] Missing com.apple.linkd.application-service / com.apple.linkd.autoShortcut mach-lookup entitlement, will NOT register th
+2026-12-26 20:48:37.101 E  Khizana[48718:206d8] [com.apple.appintents:Connection] Will NOT re-try to establish the connection
+2026-12-26 20:48:37.049 E  Khizana[48718:206d8] [com.apple.AppKit:Application] Error registering app with intents framework: Error Domain=NSCocoaErrorDomain Code=4097 UserInfo={NSDebugDescription=<private>}
+2026-12-26 20:48:42.499 E  Khizana[48718:2064e] [com.apple.AppKit:Application] WebContent[48817] Error registering app with intents framework: Error Domain=LNProcessInstanceRegistryClientErrorDomain Code=1
+2026-12-26 20:48:49.527 E  Khizana[48718:206d7] [com.apple.BaseBoard:Common] Unable to obtain a task name port right for pid 166: (os/kern) failure (0x5)
+2026-12-26 20:48:42.266 E  Khizana[48718:2064e] [com.apple.CarbonCore:sharedcache] WebContent[48817] checkinWithServer Failed bootstrap_lookup2 for name of coreservicesd, kern_return_t=#1100/0x44c Permission denied name=
+2026-12-26 20:48:42.193 E  Khizana[48718:2064e] [com.apple.CFPasteboard:general] WebContent[48817] Connection to 'pboard' server had an error: <dictionary: 0x7ff84017ddd0> { count = 1, transaction: 0, voucher = 0x0, cont
+2026-12-26 20:48:42.194 E  Khizana[48718:2064e] [com.apple.CFPasteboard:general] WebContent[48817] Failed to set up CFPasteboardRef 'Apple CFPasteboard general'. Error: <dictionary: 0x7ff84017ddd0> { count = 1, transacti
+2026-12-26 20:48:42.759 E  Khizana[48718:2064e] [com.apple.coreaudio:audiocomp] WebContent[48817] AudioComponentPluginMgr.mm:591   reg server remote proxy error Error Domain=NSCocoaErrorDomain Code=4099 "The connection t
+2026-12-26 20:48:46.058 E  Khizana[48718:208c4] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[48817] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 20:48:42.248 E  Khizana[48718:2064e] [com.apple.launchservices:cas] WebContent[48817] CONNECT: Attempt to connect to launchservicesd prohibited because kLSServerConnectionStatusProcessIsDaemonMask is set.
+2026-12-26 20:48:42.252 E  Khizana[48718:2064e] [com.apple.launchservices:cas] WebContent[48817] CRASHSTRING: rdar://problem/28724618 Couldn't connect to launchservicesd.
+2026-12-26 20:48:36.849 Df Khizana[48718:206d7] [com.apple.runningboard:connection] Identity resolved as app<application.org.khizanalibrary.app.12887931286.12887931309.CC077ABA-20C8-416A-9820-945C516A64A8(501)>
+2026-12-26 20:48:42.280 E  Khizana[48718:2064e] [com.apple.runningboard:connection] WebContent[48817] Handshake aborted as the connection has been invalidated
+2026-12-26 20:48:42.280 E  Khizana[48718:2064e] [com.apple.runningboard:connection] WebContent[48817] The sandbox in this process does not allow access to RunningBoard.
+2026-12-26 20:48:42.738 E  Khizana[48718:206d7] [com.apple.Safari.SafeBrowsing:Database] Encountered error when trying to get databases: Connection invalid
+2026-12-26 20:48:42.738 E  Khizana[48718:206d7] [com.apple.Safari.SafeBrowsing:Database] Encountered xpc error for GetDatabases response with error: Connection invalid
+2026-12-26 20:48:42.737 E  Khizana[48718:206d7] [com.apple.Safari.SafeBrowsing:XPC] Encountered xpc error for GetSafeBrowsingEnabledState response with error: Connection invalid
+2026-12-26 20:48:42.737 E  Khizana[48718:206d7] [com.apple.Safari.SafeBrowsing:XPC] Handle connection with error: Connection invalid
+2026-12-26 20:48:43.791 E  kernel[0:1ef64] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: com.apple.WebKit.GPU(48807) deny(1) iokit-get-properties iokit-class:IOService property:apple-coprocessor
+2026-12-26 20:48:42.682 E  kernel[0:207ae] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: com.apple.WebKit.Networking(48810) deny(1) mach-lookup com.apple.metadata.mds
+2026-12-26 20:48:38.839 Df kernel[0:20688] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: ContextStoreAgent(496) allow file-read-data /Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS
+2026-12-26 20:48:45.763 E  kernel[0:2063c] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: duetexpertd(585) deny(1) user-preference-read com.apple.triald
+2026-12-26 20:47:05.412 E  kernel[0:1e03d] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: iconservicesagent(45287) deny(1) mach-lookup com.apple.tccd.system
+2026-12-26 20:47:08.975 E  kernel[0:83fc] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: iconservicesagent(45287) deny(1) mach-lookup com.apple.windowserver.active
+2026-12-26 20:48:45.008 E  kernel[0:1ef64] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: intelligencecontextd(48984) deny(1) mach-lookup com.apple.tccd.system
+2026-12-26 20:48:50.226 E  kernel[0:206bd] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: SetStoreUpdateService(48865) deny(1) mach-lookup com.apple.DiskArbitration.diskarbitrationd
+2026-12-26 20:48:50.308 E  kernel[0:20a70] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: tccd(160) deny(1) system-fsctl (_IO "h" 47)
+2026-12-26 20:46:06.007 E  kernel[0:1d656] [com.apple.sandbox.reporting:violation] 1 duplicate report for Sandbox: TrialArchivingService(695) deny(1) mach-lookup com.apple.accountsd.accountmanager
+2026-12-26 20:46:13.344 E  kernel[0:1da04] [com.apple.sandbox.reporting:violation] 2 duplicate reports for Sandbox: assistant_cdmd(592) deny(1) user-preference-read com.apple.triald
+2026-12-26 20:46:19.846 E  kernel[0:1cbd6] [com.apple.sandbox.reporting:violation] 2 duplicate reports for Sandbox: biomesyncd(43492) deny(1) user-preference-read com.apple.triald
+2026-12-26 20:47:53.633 E  kernel[0:1e81c] [com.apple.sandbox.reporting:violation] 2 duplicate reports for Sandbox: tccd(160) deny(1) system-fsctl (_IO "h" 47)
+2026-12-26 20:48:37.870 E  kernel[0:20688] [com.apple.sandbox.reporting:violation] 28 duplicate reports for Sandbox: sharingd(510) deny(1) syscall-unix 545
+2026-12-26 20:48:50.056 E  kernel[0:1ef64] [com.apple.sandbox.reporting:violation] 3 duplicate reports for Sandbox: tccd(160) deny(1) system-fsctl (_IO "h" 47)
+2026-12-26 20:48:29.377 E  kernel[0:2022d] [com.apple.sandbox.reporting:violation] 5 duplicate reports for Sandbox: nesessionmanager(139) deny(1) system-fsctl (_IO "h" 47)
+2026-12-26 20:47:20.452 E  kernel[0:1ed16] [com.apple.sandbox.reporting:violation] 9 duplicate reports for Sandbox: assistant_cdmd(592) deny(1) file-read-data /Library/Application Support/CrashReporter/DiagnosticMessages
+2026-12-26 20:48:52.726 E  kernel[0:8d73] [com.apple.sandbox.reporting:violation] Sandbox: assetsubscriptiond(1114) deny(1) iokit-get-properties iokit-class:IOPlatformExpertDevice property:ane-type
+2026-12-26 20:48:52.727 E  kernel[0:8d73] [com.apple.sandbox.reporting:violation] Sandbox: assetsubscriptiond(1114) deny(1) iokit-get-properties iokit-class:IOPlatformExpertDevice property:platform-name
+2026-12-26 20:47:08.975 E  kernel[0:83fc] [com.apple.sandbox.reporting:violation] Sandbox: assistant_cdmd(592) deny(1) file-read-data /Library/Application Support/CrashReporter/DiagnosticMessagesHistory.plist
+2026-12-26 20:46:07.606 E  kernel[0:16fca] [com.apple.sandbox.reporting:violation] Sandbox: assistant_cdmd(592) deny(1) user-preference-read com.apple.triald
+2026-12-26 20:46:19.846 E  kernel[0:1cbd6] [com.apple.sandbox.reporting:violation] Sandbox: AuthenticationServicesAgent(6751) deny(1) mach-lookup com.apple.AuthenticationServices.AutoFill
+2026-12-26 20:46:13.344 E  kernel[0:1da04] [com.apple.sandbox.reporting:violation] Sandbox: biomesyncd(43492) deny(1) iokit-open-user-client RootDomainUserClient
+2026-12-26 20:46:14.190 E  kernel[0:16fca] [com.apple.sandbox.reporting:violation] Sandbox: biomesyncd(43492) deny(1) user-preference-read com.apple.triald
+2026-12-26 20:48:42.791 E  kernel[0:20790] [com.apple.sandbox.reporting:violation] Sandbox: com.apple.WebKit.GPU(48807) deny(1) iokit-get-properties iokit-class:IOService property:apple-coprocessor-version
+2026-12-26 20:48:43.791 E  kernel[0:1ef64] [com.apple.sandbox.reporting:violation] Sandbox: com.apple.WebKit.GPU(48807) deny(1) mach-lookup com.apple.analyticsd
+2026-12-26 20:48:41.940 E  kernel[0:1e03d] [com.apple.sandbox.reporting:violation] Sandbox: com.apple.WebKit.Networking(48810) deny(1) mach-lookup com.apple.analyticsd
+2026-12-26 20:48:41.984 E  kernel[0:1e03d] [com.apple.sandbox.reporting:violation] Sandbox: com.apple.WebKit.Networking(48810) deny(1) mach-lookup com.apple.metadata.mds
+2026-12-26 20:48:42.682 E  kernel[0:207ae] [com.apple.sandbox.reporting:violation] Sandbox: com.apple.WebKit.WebContent(48817) deny(1) syscall-unix 97
+2026-12-26 20:48:37.870 Df kernel[0:20688] [com.apple.sandbox.reporting:violation] Sandbox: ContextStoreAgent(496) allow file-read-data /Users/runner/work/_temp/lab/app-1/Khizana.app
+2026-12-26 20:48:38.564 Df kernel[0:20688] [com.apple.sandbox.reporting:violation] Sandbox: ContextStoreAgent(496) allow file-read-data /Users/runner/work/_temp/lab/app-1/Khizana.app/Contents
+2026-12-26 20:48:38.564 Df kernel[0:20688] [com.apple.sandbox.reporting:violation] Sandbox: ContextStoreAgent(496) allow file-read-data /Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Info.plist
+2026-12-26 20:48:38.565 Df kernel[0:20688] [com.apple.sandbox.reporting:violation] Sandbox: ContextStoreAgent(496) allow file-read-data /Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana
+2026-12-26 20:48:38.839 Df kernel[0:20688] [com.apple.sandbox.reporting:violation] Sandbox: ContextStoreAgent(496) allow file-read-xattr /Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana
+2026-12-26 20:48:45.631 E  kernel[0:16fca] [com.apple.sandbox.reporting:violation] Sandbox: duetexpertd(585) deny(1) user-preference-read com.apple.triald
+2026-12-26 20:48:31.637 E  kernel[0:20387] [com.apple.sandbox.reporting:violation] Sandbox: GamePolicyAgent(5007) deny(1) file-read-xattr /Applications/Firefox.app
+2026-12-26 20:48:31.733 E  kernel[0:20387] [com.apple.sandbox.reporting:violation] Sandbox: GamePolicyAgent(5007) deny(1) file-read-xattr /Applications/Google Chrome for Testing.app
