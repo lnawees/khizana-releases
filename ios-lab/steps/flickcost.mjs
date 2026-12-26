@@ -20,7 +20,7 @@ const LOG = `const m = document.querySelector('[data-keep=main]'), F = window.__
   let t = performance.now(), y = m.scrollTop; const s = () => { const x = performance.now(); F.f.push([Math.round(t - F.t0), Math.round(x - t), Math.round(m.scrollTop - y), m.querySelectorAll('article[data-pidx]').length]); t = x; y = m.scrollTop; if (F.on) requestAnimationFrame(s); }; requestAnimationFrame(s); return 1`;
 const run = async (d, name, flicks) => {
   const l = pids(), files = l.map((p) => `/tmp/fk-${name}-${p}.txt`), s = l.map((p, i) => spawn('sample', [p, '8', '1', '-mayDie', '-file', files[i]], { stdio: ['ignore', 'pipe', 'pipe'] }));
-  await Promise.all(s.map((p) => new Promise((f) => { const on = (x) => { if (/Sampling process/.test(x)) f(); }; p.stdout.on('data', on); p.stderr.on('data', on); p.on('exit', f); setTimeout(f, 30e3); }))); await d.js(LOG); await flicks(); await nap(1200);
+  await nap(2500); await d.js(LOG); await flicks(); await nap(1200);
   const r = await d.js(`const F = window.__fk; F.on = false; return { long: F.f.filter((x) => x[1] > 60), e: F.e.map((x) => x.join(' ')), frames: F.f.length };`);
   await Promise.all(s.map((p) => new Promise((f) => { if (p.exitCode != null) f(); p.on('exit', f); setTimeout(f, 60e3); })));
   files.forEach((f, i) => { if (!fs.existsSync(f)) return; const o = short(f); if (o.length > 3) fs.writeFileSync(path.join(d.out, `${name}-${i}.txt`), o.join('\n')); });
