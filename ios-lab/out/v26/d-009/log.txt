@@ -80,3 +80,5 @@ memory: Khizana [89433]: 64-bit    Footprint: 77 MB (16384 bytes per page)     p
 12:48:51.367 ["resize","402x504"]
 12:48:52.607 ["resize","402x778"]
 == flow
+ok   a book: 1216 (68999 ms)
+ok   at page 150: {"idx":150,"from":148,"to":155,"of":401,"over":172602,"under":161741,"tall":1441,"top":175510,"high":346023} (2180 ms)
