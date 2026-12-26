@@ -59,3 +59,6 @@ all well
 memory: Khizana [23152]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [23437]: 64-bit    Footprint: 90 MB (16384 bytes per page) 
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay: القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب"],"sel":""}] (25233 ms)
+ok   read at once: [1621,["reader",0,"","touchsel android ios phone fixed bover mfull"],[]] (8052 ms)
+ok   its pages turned: [["reader",0,"","touchsel android ios phone fixed bover mfull"],1,2,3,4] (10068 ms)
+ok   a tap: the bars: [["reader",4,"٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٠٤","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF"]] (3608 ms)
