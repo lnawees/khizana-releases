@@ -41,3 +41,7 @@ ok   down slowly: {"frames":132,"worst":256,"late":4,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":205,"worst":168,"late":8,"from":277,"to":2037,"back":0,"backBy":0,"big":[]} (3871 ms)
 ok   and five more, one after the other: {"frames":562,"worst":356,"late":36,"from":2037,"to":13984,"back":0,"backBy":0,"big":[[41,213],[65,183],[141,195],[218,297],[307,306],[359,199]]} (14262 ms)
 ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (542 ms)
+ok   up with flicks: nothing jumps: {"frames":641,"worst":420,"late":21,"from":13984,"to":1918,"back":0,"backBy":0,"big":[[86,375],[177,294],[273,308],[366,374]]} (16904 ms)
+ok   at rest nothing moves: [["فظيعة من البهتان والإفك في تزو",318],["فظيعة من البهتان والإفك في تزو",318]] (1538 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4620 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (6743 ms)
