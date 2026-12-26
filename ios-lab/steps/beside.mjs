@@ -7,16 +7,18 @@ import base from './pdfdraw.mjs';
 const ST = `const q = (s) => document.querySelector(s), r = (s) => q(s).getBoundingClientRect(), n = (s) => document.querySelectorAll('.pdfpages ' + s).length, g = r('.pdfgrip'), p = r('.pdfpane'), m = q('[data-keep=main]'), c = q('.pmcard')?.getBoundingClientRect(), R = Math.round;
   return { w: innerWidth, h: innerHeight, pane: R(p.width), full: p.width >= innerWidth - 1, top: R(q('.pdfbody').scrollTop), pg: R(r('.pdfpages .pg').width), grip: [g.x + g.width / 2, g.y + g.height / 2], strokes: n('svg path[data-id]:not(.live)'), words: getSelection().toString().trim(), text: R(m.scrollHeight > m.clientHeight ? m.scrollTop : document.scrollingElement.scrollTop), letters: R(q('[data-keep=main] .paper')?.getBoundingClientRect().width || 0), tx: (({ left, right }) => R((left + right) / 2))((q('[data-keep=main] .paper') || m).getBoundingClientRect()), at: q('.pager input')?.value, tool: q('.pdfpages').dataset.tool, zoom: visualViewport.scale, card: c && [R(c.left), R(c.top), R(c.right), R(c.bottom)], on: document.activeElement?.tagName, pens: window.__pens?.p.size || 0 }`;
 // (asked of each touch as it lands, by its place; kept by its number)
-const PENS = `if (window.__pens) return 0; const pens = window.__pens = { p: new Set(), t: new Set() }, here = (e) => window.pen?.some(([x, y]) => Math.hypot(e.clientX - x, e.clientY - y) < 4);
+export const PENS = `if (window.__pens) return 0; const pens = window.__pens = { p: new Set(), t: new Set() }, here = (e) => window.pen?.some(([x, y]) => Math.hypot(e.clientX - x, e.clientY - y) < 4);
   const kind = Object.getOwnPropertyDescriptor(PointerEvent.prototype, 'pointerType').get, of = Object.getOwnPropertyDescriptor(Touch.prototype, 'touchType')?.get;
   window.addEventListener('pointerdown', (e) => { if (here(e)) pens.p.add(e.pointerId); }, true);
   window.addEventListener('touchstart', (e) => { for (const t of e.changedTouches) if (here(t)) pens.t.add(t.identifier); }, { capture: true, passive: true });
   Object.defineProperty(PointerEvent.prototype, 'pointerType', { configurable: true, get() { return pens.p.has(this.pointerId) ? 'pen' : kind.call(this); } });
   Object.defineProperty(Touch.prototype, 'touchType', { configurable: true, get() { return pens.t.has(this.identifier) || here(this) ? 'stylus' : of ? of.call(this) : 'direct'; } });
   return 1`;
-const say = (x) => JSON.stringify(x), need = (ok, x) => { if (!ok) throw new Error(say(x)); return x; };
+export const say = (x) => JSON.stringify(x), need = (ok, x) => { if (!ok) throw new Error(say(x)); return x; };
 
-export default (d) => {
+export const EARS = `window.__told ||= []; __told.length = 0; if (!window.__ears2) { __ears2 = 1; const last = {}; for (const k of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel', 'touchstart', 'touchmove', 'touchend', 'touchcancel', 'mousedown', 'click']) window.addEventListener(k, (e) => { const p = e.changedTouches ? [...e.changedTouches].map((t) => t.identifier + (t.touchType === 'stylus' ? 'pen' : '') + '@' + Math.round(t.clientX) + ',' + Math.round(t.clientY)).join('+') : e.pointerId + e.pointerType + '@' + Math.round(e.clientX) + ',' + Math.round(e.clientY); if (/move/.test(k)) { if (last.k === k) { last.n++; last.to = p; return; } } if (last.n) __told.push('   … ' + last.n + ' more, to ' + last.to); last.k = k; last.n = 0; __told.push(Math.round(performance.now()) + ' ' + k + ' ' + p + ' ' + (e.target.closest?.('.pdfpane') ? 'pdf' : 'text')); }, true); } return 1`;
+/** The page's state, its tool, and a pen that writes while a hand rests. */
+export const hands = (d) => {
   const st = () => d.js(ST), tool = async (k) => { if (await d.js(`return document.querySelector('.pdftools').hidden`)) { await d.tapOn('.pdfbar [data-p=tools]'); await nap(600); } await d.tapOn(`[data-p=tool][data-v=${k}]`); await nap(500); };
   /** The hand lands at (x, y) and rests; three strokes of the pen, the hand going along with each; it leaves. Each moment is as long for both. (The
    *  driver's finger is on the glass from its first place on: whoever comes later begins with pauses, and is put in its place as it lands.) */
@@ -33,7 +35,11 @@ export default (d) => {
     both(none(150), none(150)); both(up, none(0));
     await d.fingers(hand, pen); await d.js('window.pen = null; return 1');
   };
-  const EARS = `window.__told ||= []; __told.length = 0; if (!window.__ears2) { __ears2 = 1; const last = {}; for (const k of ['pointerdown', 'pointermove', 'pointerup', 'pointercancel', 'touchstart', 'touchmove', 'touchend', 'touchcancel', 'mousedown', 'click']) window.addEventListener(k, (e) => { const p = e.changedTouches ? [...e.changedTouches].map((t) => t.identifier + (t.touchType === 'stylus' ? 'pen' : '') + '@' + Math.round(t.clientX) + ',' + Math.round(t.clientY)).join('+') : e.pointerId + e.pointerType + '@' + Math.round(e.clientX) + ',' + Math.round(e.clientY); if (/move/.test(k)) { if (last.k === k) { last.n++; last.to = p; return; } } if (last.n) __told.push('   … ' + last.n + ' more, to ' + last.to); last.k = k; last.n = 0; __told.push(Math.round(performance.now()) + ' ' + k + ' ' + p + ' ' + (e.target.closest?.('.pdfpane') ? 'pdf' : 'text')); }, true); } return 1`;
+  return { st, tool, write };
+};
+
+export default (d) => {
+  const { st, tool, write } = hands(d);
   const MARKS = `const { S } = await import('/js/state.js'); const r = S.reader; const m = [...document.querySelectorAll('.pdfpages svg path[data-id]:not(.live)')]; return m.map((p) => [p.dataset.id, p.closest('.pg')?.dataset.g, (p.getAttribute('d') || '').slice(0, 40), (p.getAttribute('d') || '').length])`;
   const same = (a, b, n) => a.pane === b.pane && a.top === b.top && a.pg === b.pg && a.letters === b.letters && a.text === b.text && a.at === b.at && !b.words && b.strokes >= a.strokes + n && b.strokes - a.strokes === b.pens - a.pens; // (as many strokes as the pen came down: the driver presses once more now and then)
   let F;
