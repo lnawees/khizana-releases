@@ -43,3 +43,5 @@ FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
 memory: Khizana [46920]: 64-bit    Footprint: 97 MB (4096 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [46953]: 64-bit    Footprint: 100 MB (4096 bytes per page) 
 == turnglide
 ok   a book: [390,763] (18235 ms)
+FAIL at once: other words: {"widths":[390,750],"before":44.34,"first":41.93,"end":41.85,"far":[41.85,262],"speed":2.82,"frames":306}
+FAIL and back at once: other words: {"widths":[750,390],"before":43.47,"first":38.21,"end":43.45,"far":[38.21,0],"speed":0.6,"frames":317}
