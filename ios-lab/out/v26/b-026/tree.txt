@@ -1,0 +1,4 @@
+samples 2970
+    2970 -[NSRunLoop(NSRunLoop) run] [Foundation]
+     2969 _CFRunLoopRunSpecificWithOptions [CoreFoundation]
+        2940 mach_msg2_trap [libsystem_kernel.dylib]
