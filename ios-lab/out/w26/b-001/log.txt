@@ -105,3 +105,9 @@ ok   downloads: {"off":[],"wide":0,"top":0} (7683 ms)
 ok   news: {"off":[],"wide":0,"top":0} (8517 ms)
 ok   settings: {"off":[],"wide":0,"top":0} (8235 ms)
 ok   settings to its end: {"off":[],"wide":0,"top":1900} (8145 ms)
+ok   add: {"off":[],"wide":0,"top":0} (7795 ms)
+all well
+memory: Khizana [62727]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [62751]: 64-bit    Footprint: 140 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":582,"at":"١ / ٤٢٤ | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"} (22873 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (52 ms)
