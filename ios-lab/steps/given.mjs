@@ -8,10 +8,10 @@ import { past } from './look.mjs';
 const FILES = 'com.apple.DocumentsApp', APP = 'org.khizanalibrary.app';
 const ID = 'element-6066-11e4-a52e-4f735466cecf';
 /** A thing of the system's own screens, by its words. */
-async function thing(d, words, t = 12e3, kinds = '') {
+async function thing(d, words, t = 12e3, whole = false) {
   for (const end = Date.now() + t; ; await nap(400)) {
     try {
-      const list = (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: `(label CONTAINS "${words}" OR name CONTAINS "${words}")${kinds ? ` AND type IN {${kinds.split(' ').map((k) => `"XCUIElementType${k}"`).join(', ')}}` : ''}` })).value;
+      const list = (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: whole ? `label == "${words}"` : `label CONTAINS "${words}" OR name CONTAINS "${words}"` })).value;
       const seen = []; for (const e of list.slice(0, 6)) { const r = (await d.ask('GET', `${d.s}/element/${e[ID] || e.ELEMENT}/rect`)).value; if (r.width > 1 && r.height > 1 && r.y >= 0) seen.push(r); }
       if (seen.length) return seen.at(-1);
     } catch (e) { if (Date.now() > end) throw e; }
@@ -32,14 +32,14 @@ function lay(d) {
   try { fs.writeFileSync(path.join(to, NAMES.pdf), execFileSync('cupsfilter', ['-i', 'text/plain', '-m', 'application/pdf', path.join(to, NAMES.txt)], { stdio: ['ignore', 'pipe', 'ignore'], maxBuffer: 64e6 })); } catch (e) { console.log(`     no PDF made: ${String(e.message).slice(0, 80)}`); }
   return fs.readdirSync(to).map((f) => `${f} ${fs.statSync(path.join(to, f)).size}`);
 }
-async function share(d, file, name) {
+async function share(d, file, name, by = 'Share') {
   await d.ask('POST', `${d.s}/wda/apps/terminate`, { bundleId: FILES }).catch(() => {});
   await d.ask('POST', `${d.s}/wda/apps/launch`, { bundleId: FILES }); await nap(2500);
   await bare(d, async () => {
     for (const w of ['On My iPhone', 'On My iPad']) { try { const r = await thing(d, w, 1500); await d.tap(...mid(r)); await nap(1500); break; } catch { /* there already */ } }
-    let r; try { r = await thing(d, file.replace(/\.\w+$/, ''), 6000); } catch (e) { const b = await thing(d, 'Browse', 3000, 'Button').catch(() => null); if (b) { await d.tap(...mid(b)); await nap(1200); } r = await thing(d, file.replace(/\.\w+$/, ''), 6000); }
+    let r; try { r = await thing(d, file.replace(/\.\w+$/, ''), 6000); } catch (e) { const b = await thing(d, 'Browse', 3000, true).catch(() => null); if (b) { await d.tap(...mid(b)); await nap(1200); } r = await thing(d, file.replace(/\.\w+$/, ''), 6000); }
     await d.press(...mid(r), 1100); await nap(1200); await d.shot(`${name}-held`);
-    await d.tap(...mid(await thing(d, 'Share', 6000, 'Button Cell MenuItem'))); await nap(2500); await d.shot(`${name}-sheet`);
+    await d.tap(...mid(await thing(d, by, 6000, true))); await nap(2500); await d.shot(`${name}-sheet`);
     await d.tap(...mid(await thing(d, 'خزانة', 9000))); await nap(3500);
   });
   await d.shot(`${name}-given`);
@@ -48,7 +48,7 @@ export default (d) => [
   ['ready', async () => { await d.open(); await d.place(); await past(d); return lay(d); }],
   ['a text, Khizana open behind', async () => { await share(d, NAMES.txt, 'txt'); return d.js(SEEN); }],
   ['to the library', async () => { await d.tapOn('[data-act=sharein][data-v=books]'); await nap(3000); await d.shot('books'); return d.js(SEEN); }],
-  ['a Word file, Khizana closed', async () => { d.sim('terminate', '$', APP); await share(d, NAMES.docx, 'docx'); await d.until(`return document.body?.innerText.length > 20`, 40e3); await nap(2500); await d.shot('docx-open'); return d.js(SEEN); }],
+  ['a Word file, Khizana closed', async () => { d.sim('terminate', '$', APP); await share(d, NAMES.docx, 'docx', 'Open With'); await d.until(`return document.body?.innerText.length > 20`, 40e3); await nap(2500); await d.shot('docx-open'); return d.js(SEEN); }],
   ['to «المطبعة»', async () => { await d.tapOn('[data-act=sharein][data-v=press]'); await nap(6000); await d.shot('press'); return d.js(SEEN); }],
   ['a PDF, after it', async () => { await share(d, NAMES.pdf, 'pdf'); return d.js(SEEN); }],
 ];
