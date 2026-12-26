@@ -144,3 +144,7 @@ ok   home: 1 (5751 ms)
 ok   the window of files: {"y":57,"x":0,"width":390,"height":108} (10354 ms)
 ok   drawn down: [{"r":{"y":57,"x":0,"width":390,"height":108},"size":{"width":390,"height":844},"from":[195,41],"to":674},"waiting"] (8201 ms)
 ok   again, and its own button: ["waiting","Cancel",[]] (8665 ms)
+ok   «حفظ باسم», drawn down: [{"r":{"y":57,"x":0,"width":390,"height":108},"size":{"width":390,"height":844},"from":[195,41],"to":674},"waiting","its file is still there"] (16778 ms)
+ok   «حفظ باسم», kept: ["Save",{"saved":false},"its file is still there"] (12372 ms)
+ok   the page answers: [390,763,"visible"] (21 ms)
+all well
