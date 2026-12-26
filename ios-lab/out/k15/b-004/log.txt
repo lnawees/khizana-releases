@@ -76,3 +76,12 @@ ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3225 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (16772 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5569 ms)
+ok   a flick through all the books: {"frames":141,"worst":1411,"late":26,"from":0,"to":4879,"back":0,"backBy":0,"big":[[41,270],[132,808],[133,1280],[134,172],[138,1348],[139,848]]} (14842 ms)
+ok   what stands there: {"top":4888,"pics":[114,114,114,114,114,114,114,114,114]} (3699 ms)
+3 failed
+memory: Khizana [60643]: 64-bit    Footprint: 112 MB (4096 bytes per page)     phys_footprint: 112 MB     phys_footprint_peak: 136 MB com.apple.WebKit.WebContent [60660]: 64-bit    Footprint: 128 MB (4096 bytes per page) 
+== keys
+ok   home: {"h":763,"vh":763,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,763]} (7114 ms)
+ok   the search box: {"h":506,"vh":506,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":""} (9060 ms)
+ok   words: [{"h":506,"vh":506,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي"]] (2985 ms)
+ok   search: [1110,{"h":763,"vh":763,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,763]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال"]] (3126 ms)
