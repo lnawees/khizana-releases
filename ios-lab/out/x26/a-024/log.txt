@@ -7,3 +7,6 @@ ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","
 ok   read in the card: ["",{"frames":333,"worst":259,"late":16,"from":0,"to":4656,"back":0,"backBy":0,"big":[[33,412],[51,189],[119,205]]}] (9833 ms)
 ok   put away by a finger: [[140.046875,637.953125],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402}] (3568 ms)
 ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":402} (13213 ms)
+ok   down in it: {"frames":348,"worst":43,"late":1,"from":0,"to":1598,"back":0,"backBy":0,"big":[]} (5819 ms)
+ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":402,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (12314 ms)
+ok   its mushaf: {"ms":5728,"view":"reader","main":"main","over":[],"wide":402,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (5773 ms)
