@@ -24,3 +24,15 @@ ok   400 ms: yes touchstart@206 touchend@616 mousedown@618 mouseup@620 click@620
      yes touchstart@143 touchend@569 mousedown@573 mouseup@575 click@575
      yes touchstart@189 touchend@602 mousedown@609 mouseup@612 click@612
      yes touchstart@177 touchend@610 mousedown@614 mouseup@616 click@616 (12846 ms)
+ok   450 ms: yes touchstart@145 touchend@591 mousedown@593 mouseup@594 click@594
+     yes touchstart@154 touchend@597 mousedown@600 mouseup@603 click@603
+     yes touchstart@151 touchend@607 mousedown@609 mouseup@610 click@610
+     yes touchstart@248 touchend@698 mousedown@700 mouseup@702 click@702 (15007 ms)
+ok   500 ms: yes touchstart@118 contextmenu*@622 touchend@633 mousedown@634 mouseup@635 click@635
+     yes touchstart@116 contextmenu*@619 touchend@625 mousedown@630 mouseup@631 click@631
+     yes touchstart@163 contextmenu*@664 touchend@667 mousedown@670 mouseup@671 click@671
+     yes touchstart@173 touchend@669 mousedown@673 mouseup@674 click@674 (12262 ms)
+ok   550 ms: yes touchstart@123 contextmenu*@625 touchend@687 mousedown@691 mouseup@692 click@692
+     yes touchstart@170 contextmenu*@671 touchend@735 mousedown@738 mouseup@739 click@739
+     yes touchstart@85 contextmenu*@588 touchend@642 mousedown@645 mouseup@647 click@647
+     yes touchstart@110 contextmenu*@613 touchend@667 mousedown@669 mouseup@670 click@670 (12651 ms)
