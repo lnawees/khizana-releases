@@ -45,3 +45,10 @@ ok   A4, ended 1900 ms after: {"killed":1,"took":4075,"was":{"inner":"820x1123",
        03:33:37.137 ["hidden","820x1123","{\"run\":1798256006498,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
        03:33:44.747 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256006498,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 ok   B5, ended 1900 ms after: {"killed":1,"took":4329,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":143,"born":6011138,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":143,"born":6024586,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":143,"born":6024586,"vis":"visible"}} (29131 ms)
+       03:34:17.724 '
+       03:34:03.394 ["hidden","820x1123","{\"run\":1798256035059,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:34:12.064 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256035059,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B6, ended 2400 ms after: {"killed":1,"took":5021,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":143,"born":6038277,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":143,"born":6051846,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":143,"born":6051846,"vis":"visible"}} (28267 ms)
+all well
+memory: Khizana [39481]: 64-bit    Footprint: 40 MB (16384 bytes per page)     phys_footprint: 40 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [40374]: 64-bit    Footprint: 78 MB (16384 bytes per page) 
+== killed
