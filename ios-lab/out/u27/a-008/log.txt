@@ -87,3 +87,7 @@ memory: Khizana [17502]: 64-bit    Footprint: 88 MB (16384 bytes per page)     p
 ok   home: 1 (20035 ms)
 ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (23673 ms)
 ok   read down: {"frames":364,"worst":242,"late":25,"from":0,"to":3782,"back":0,"backBy":0,"big":[[27,457]]} (8266 ms)
+ok   read up: {"frames":329,"worst":307,"late":14,"from":3782,"to":0,"back":0,"backBy":0,"big":[[30,360],[55,305]]} (8341 ms)
+ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":820} (8537 ms)
+ok   read in the card: ["",{"frames":334,"worst":268,"late":12,"from":0,"to":0,"back":0,"backBy":0,"big":[]}] (9932 ms)
+ok   put away by a finger: [[202.140625,920.859375],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820}] (4874 ms)
