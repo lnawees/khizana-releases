@@ -55,3 +55,11 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [25007]: 64-bit    Footprint: 116 MB (4096 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 137 MB com.apple.WebKit.WebContent [25107]: 64-bit    Footprint: 100 MB (4096 bytes per page) 
 == home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب ","wins:١ ","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل","homeklib: الأزهار الأرجية الشيخ فرج آل ","homeklib: الرياض البديعة في أصول الدين ","homeklib: تاريخ مكة المشرفة والمسجد الح","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: سيرتنا وسنتنا الشيخ عبد الحسي","homeklib: تمام نهج البلاغة السيد صادق ا","homeklib: رجال حول أهل البيت: من الإمام"]} (24694 ms)
+ok   a slow drag down the page: {"frames":150,"worst":198,"late":10,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (3179 ms)
+ok   a flick: {"frames":204,"worst":81,"late":5,"from":469,"to":600,"back":0,"backBy":0,"big":[]} (3518 ms)
+ok   a flick back: {"frames":191,"worst":169,"late":7,"from":600,"to":0,"back":0,"backBy":0,"big":[[28,410],[29,190]]} (3632 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (51 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"810x1060","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ١ ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات ","firsthelp:كيف أستعمل هذه الصفحة؟ ","whatsnew:ما الجديد ","about:عن خزانة "]} (2899 ms)
+ok   the menu goes by a tap beside it: false (1328 ms)
