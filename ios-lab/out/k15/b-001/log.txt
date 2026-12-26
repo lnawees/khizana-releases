@@ -124,3 +124,4 @@ ok   a book: {"value":4,"max":647,"label":"١ / ٦٤٤","page":4,"focus":false,"
 ok   a tap at a quarter of the way: {"value":148,"max":647,"label":"١٤٥ / ٦٤٤","page":148,"focus":false,"jump":"عُد إلى ص ١ ","box":[116,559,209,30],"thumb":[273,574]} (4449 ms)
 ok   drawn by its circle to the middle: {"value":324,"max":647,"label":"٣٢١ / ٦٤٤","page":324,"focus":false,"jump":"عُد إلى ص ١٤٥ ","box":[116,559,209,30],"thumb":[220,574]} (10031 ms)
 ok   drawn from beside its circle: {"value":533,"max":647,"label":"٥٣٠ / ٦٤٤","page":533,"focus":false,"jump":"عُد إلى ص ٣٢١ ","box":[116,559,209,30],"thumb":[158,574]} (8604 ms)
+ok   read on: it follows: [533,{"value":537,"max":647,"label":"","page":537,"focus":false,"jump":"","box":[116,680,209,30],"thumb":[157,695]}] (24712 ms)
