@@ -130,3 +130,8 @@ all well
 memory: Khizana [34910]: 64-bit    Footprint: 67 MB (4096 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [35095]: 64-bit    Footprint: 97 MB (4096 bytes per page) 
 == looks
 ok   home at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top night","letters":"14px"} (15545 ms)
+ok   a book at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mbars","letters":"22px"} (13873 ms)
+ok   its page alone: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mfull","letters":"13.5px"} (6063 ms)
+ok   by day: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull","letters":"13.5px"} (1704 ms)
+ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull mbars","letters":"13.5px"} (2211 ms)
+ok   and off: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"} (2478 ms)
