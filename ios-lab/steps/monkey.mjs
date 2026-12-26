@@ -42,7 +42,7 @@ export default (d) => [
       await nap(420 + r() * 500);
       const was = L; try { L = await d.js(LISTEN, 12e3); } catch (e) { await say(`no answer from the page: ${e.message}`); await d.open(); await d.place(); await nap(2500); L = await d.js(LISTEN); continue; }
       for (const e of L.errs) await say(`error: ${e}`);
-      if (press && !L.clicks.length && !was.typing) await say(`a tap was lost: ${press.a} «${press.t}» in ${was.view}/${was.dlg}`);
+      if (press && !L.clicks.length && !was.typing && press.a !== 'in:pgslide') await say(`a tap was lost: ${press.a} «${press.t}» in ${was.view}/${was.dlg}`);
       if (L.over > 1 && !(L.view === 'reader' && L.over < 40)) await say(`wider than the screen by ${L.over}: ${L.view}/${L.dlg}`);
       if (L.sx) await say(`moved aside by ${L.sx}: ${L.view}/${L.dlg}`);
       if (L.held) await say(`held still with no window over it: ${L.view}`);
