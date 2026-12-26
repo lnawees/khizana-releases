@@ -1,0 +1,243 @@
+Sat Dec 26 09:06:47 UTC 2026
+   14056 /tmp/then.txt
+8315 apsd
+1085 
+ 991 backboardd
+ 235 Khizana
+ 215 testmanagerd
+ 199 identityservicesd
+ 193 trustd
+ 189 com.apple.WebKit.Networking
+ 164 remindd
+ 163 SpringBoard
+ 152 swcd
+ 123 followupd
+ 123 dataaccessd
+  82 fileproviderd
+  82 callservicesd
+  57 appleaccountd
+  47 packets
+  47 Eligible
+  47 (Path
+  45 assistantd
+---
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_hello_retry_request
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_server_hello
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_encrypted_extensions
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_certificate_request
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_server_certificate
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_server_certificate_verify
+08:59:04.905 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async(2249) [C44800.1.1:1][0x1039f0060] Performing external trust evaluation
+08:59:04.905 A  apsd[9301:a81e9] (Security) SecKeyCopyPublicBytes
+08:59:04.905 A  apsd[9301:a81e9] (Security) SecKeyCopyAttributes
+08:59:04.906 A  apsd[9301:a81e9] (Security) SecKeyCopyPublicBytes
+08:59:04.907 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external(2234) [C44800.1.1:1][0x1039f0060] Asyncing for external verify block
+08:59:04.908 Df apsd[9301:7a11] [com.apple.securityd:pinningQA] could not disable pinning: not an internal release
+08:59:04.908 A  apsd[9301:7a11] (Security) SecTrustEvaluateIfNecessary
+08:59:04.908 Df apsd[9301:7a11] [com.apple.xpc:connection] [0x106e42bc0] activating connection: mach=true listener=false peer=false name=com.apple.trustd
+08:59:04.909 Df trustd[9606:2be66] [com.apple.xpc:connection] [0x10551aa80] activating connection: mach=false listener=false peer=true name=com.apple.trustd.peer[9301].0x10551aa80
+08:59:04.909 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Got snapshot for <AXUIElementRef 0x101892610> {pid=2265} {uid=[ID:9999 hash:0xf31211435a6b6261]}
+08:59:04.909 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Restored original AX timeout 60
+08:59:04.910 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 1 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:NSObject 146297454600
+08:59:04.910 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute.
+08:59:04.910 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 9 from class WebAccessibilityObjectWrapper:NSObject, traits 146297454600, but AXAutomationType returned 0 which maps to 1
+08:59:04.910 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 1 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:NSObject 146297454592
+08:59:04.910 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed Button from legacy attributes vs Other from modern attribute.
+08:59:04.910 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 9 from class WebAccessibilityObjectWrapper:NSObject, traits 146297454592, but AXAutomationType returned 0 which maps to 1
+08:59:04.911 A  trustd[9606:2be66] (Security) SecKeyVerifySignature
+08:59:04.912 A  trustd[9606:2be66] (Security) SecKeyVerifySignature
+08:59:04.913 Df apsd[9301:7a11] [com.apple.xpc:connection] [0x106e42bc0] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_evaluate_trust_async_external_block_invoke_3(2148) [C44800.1.1:1][0x1039f0060] Returning from external verify block with result: true
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_certificate_verify_callback(2430) [C44800.1.1:1][0x1039f0060] Certificate verification result: OK
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client read_server_finished
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client send_end_of_early_data
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client send_client_encrypted_extensions
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client send_client_certificate
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client complete_second_flight
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS 1.3 client done
+08:59:04.913 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS client finish_client_handshake
+08:59:04.914 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2823) [C44800.1.1:1][0x1039f0060] Client handshake state: TLS client done
+08:59:04.914 Df apsd[9301:a81e9] [com.apple.network:boringssl] boringssl_context_info_handler(2812) [C44800.1.1:1][0x1039f0060] Client handshake done
+08:59:04.914 A  apsd[9301:a81e9] (Security) SecKeyCopyPublicBytes
+08:59:04.914 A  apsd[9301:a81e9] (Security) SecKeyCopyAttributes
+08:59:04.914 A  apsd[9301:a81e9] (Security) SecKeyCopyPublicBytes
+08:59:04.914 Df apsd[9301:a81e9] [com.apple.network:boringssl] nw_protocol_boringssl_signal_connected(895) [C44800.1.1:1][0x1039f0060] TLS connected [server(0) version(0x0304) ciphersuite(TLS_AES_256_GCM_SHA384) group(0x11ec) signature_alg(0x0403) alpn(apns-pack-v1:4096:4096) resumed(0) offered_ticket(0) in_early_data(0) early_data_accepted(0) false_started(0) ocsp_received(0) sct_received(0) connect_time(
+08:59:04.914 Df apsd[9301:a81e9] [com.apple.network:connection] nw_flow_connected [C44800.1.1 IPv4#b1399c2a:5223 in_progress socket-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (tls)
+08:59:04.914 Df apsd[9301:a81e9] [com.apple.network:connection] [C44800.1.1 IPv4#b1399c2a:5223 ready socket-flow (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.105s
+08:59:04.915 Df apsd[9301:a81e9] [com.apple.network:connection] [C44800.1 Hostname#8907c937:5223 ready resolver (satisfied (Path is satisfied), interface: en0)] event: flow:child_finish_connect @0.105s
+08:59:04.915 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 1 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:UISlider 146029023232
+08:59:04.915 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed Slider from legacy attributes vs Other from modern attribute.
+08:59:04.915 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 33 from class WebAccessibilityObjectWrapper:UISlider, traits 146029023232, but AXAutomationType returned 0 which maps to 1
+08:59:04.915 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 9 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:NSObject 9007345283760129
+08:59:04.915 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed Switch from legacy attributes vs Button from modern attribute.
+08:59:04.915 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 40 from class WebAccessibilityObjectWrapper:NSObject, traits 9007345283760129, but AXAutomationType returned 9 which maps to 9
+08:59:04.915 Df apsd[9301:a81e9] [com.apple.network:connection] nw_flow_connected [C44800 IPv4#b1399c2a:5223 in_progress parent-flow (satisfied (Path is satisfied), interface: en0)] Output protocol connected (endpoint_flow)
+08:59:04.915 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 9 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:NSObject 9007345283760129
+08:59:04.915 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed Switch from legacy attributes vs Button from modern attribute.
+08:59:04.915 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 40 from class WebAccessibilityObjectWrapper:NSObject, traits 9007345283760129, but AXAutomationType returned 9 which maps to 9
+08:59:04.915 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 9 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:NSObject 9007345283760129
+08:59:04.916 Df apsd[9301:a81e9] [com.apple.network:connection] [C44800 IPv4#b1399c2a:5223 ready parent-flow (satisfied (Path is satisfied), interface: en0)] event: flow:finish_connect @0.106s
+08:59:04.916 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed Switch from legacy attributes vs Button from modern attribute.
+08:59:04.916 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 40 from class WebAccessibilityObjectWrapper:NSObject, traits 9007345283760129, but AXAutomationType returned 9 which maps to 9
+08:59:04.916 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Preferring automation type 1 instead of legacy element type OTHER derived from class/trait: WebAccessibilityObjectWrapper:NSObject 140883517636608
+08:59:04.916 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Uncaptured runtime issue reported: Automation type mismatch: computed TextView from legacy attributes vs Other from modern attribute.
+08:59:04.916 E  testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Automation type mismatch; legacy system derived element type 52 from class WebAccessibilityObjectWrapper:NSObject, traits 140883517636608, but AXAutomationType returned 0 which maps to 1
+08:59:04.916 Df apsd[9301:a81e9] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C44800] reporting state ready
+08:59:04.916 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] StaticText is not actually a child of TextView, including at this point anyway (rdar://problem/20738636)
+08:59:04.916 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d0240> negotiatedProtocol: apns-pack-v1:4096:4096
+08:59:04.916 Df apsd[9301:7a11] [com.apple.apsd:stream] Negotiated protocol components: (
+08:59:04.916 Df apsd[9301:7a11] [com.apple.apsd:stream] connectionStatistics: {
+08:59:04.916 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: Connected to courier 3-courier.sandbox.push.apple.com (17.188.168.145) connection: <APSCourierConnection: 0x103914000> usingPackedFormat YES secureHandshakeEnabled YES onInterface: NonCellular
+08:59:04.916 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d0240>: Current connection is offloaded? NO
+08:59:04.917 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> begin tracking protocol connection <APSCourierConnectionProtocolConnection: 0x107122fd0; NonCellular>
+08:59:04.917 Df apsd[9301:7a11] [com.apple.apsd:courier-oversized] [STATEDUMP] <APSUserCourier 0x1031d22e0 development 0> protocol connections: (
+08:59:04.917 Df apsd[9301:7a11] [com.apple.apsd:courier] APSTokenStore fetching system token from keychain, environment: development
+08:59:04.917 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSTokenStore:0x1031c9c70; development>: copyTokenForDomain sandbox.push.apple.com (null)
+08:59:04.917 A  apsd[9301:7a11] (Security) SecItemCopyMatching_ios
+08:59:04.918 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] App orientation is 0 (not portrait) and UITextEffectsWindow window Window is not main window
+08:59:04.919 Df testmanagerd[46514:a5d22] [com.apple.dt.xctest:Default] Leaving frame unchanged for Window: either already correct or we can't detect it.
+08:59:04.919 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSTokenStore:0x1031c9c70; development>: copyTokenForDomain sandbox.push.apple.com (null)
+08:59:04.919 A  apsd[9301:7a11] (Security) SecItemCopyMatching_ios
+08:59:04.920 Df apsd[9301:7a11] [com.apple.apsd:courier] APSSystemTokenInfo no token info found in keychain
+08:59:04.920 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> Sending presence message for 0 with token [length = 0, token = (null)] on interface: <APSCourierConnectionProtocolConnection: 0x107122fd0; NonCellular> user: <APSUser: 0x1031c3df0; name: 0>
+08:59:04.920 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourierInterfaceState: 0x103920960> Setting user state from: 3 to: 2
+08:59:04.921 Df apsd[9301:a81e9] [com.apple.apsd:simulator] Could not get certificate from simulator with error Error Domain=com.apple.MobileActivation.ErrorDomain Code=-25 "Client is not supported." UserInfo={NSLocalizedDescription=Client is not supported.}! Aborting...
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourierInterfaceState: 0x103920960> Setting user state from: 2 to: 1
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> Refreshing cert/nonce/sig failed, not sending a presence
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d0240>: Current connection is offloaded? NO
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:courier] Sending PushConnectionDisconnected event to CA: {
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d0240>: Current connection is offloaded? NO
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> _disconnectStream for interface: NonCellular with reason: 14
+08:59:04.921 Df apsd[9301:7a11] <APSOutgoingQueue 0x10387c940>: Outgoing Connect Message Queue: Removing 0 unsent items from the of queue
+08:59:04.921 Df apsd[9301:7a11] <APSOutgoingQueue 0x10387c900>: Outgoing Send Message Queue: Removing 0 unsent items from the of queue
+08:59:04.921 Df apsd[9301:7a11] <APSOutgoingQueue 0x10387c980>: Token Generate Response Queue: Removing 0 unsent items from the of queue
+08:59:04.921 Df apsd[9301:7a11] <APSOutgoingQueue 0x10387c9c0>: Outgoing Filter Queue: Removing 0 unsent items from the of queue
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d0240> asked to change isSuspended=NO to NO
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:stream] Closing <APSNWTCPStream: 0x1070d0240> with environment <APSEnvironment: 0x103851140: development>[development]
+08:59:04.921 Df apsd[9301:7a11] <APSCourierConnection: 0x103914000>: Setting is connected 0 on interface NonCellular with reason 14
+08:59:04.921 Df apsd[9301:7a11] [com.apple.PersistentConnection:com.apple.apsd(sandbox.push.apple.com)-NonCellular] <PCConnectionManager: 0x1039a4000>: enableNonCellularConnections changed to NO
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:courier] Connection closed development NonCellular
+08:59:04.921 Df apsd[9301:7a11] [com.apple.apsd:daemon] <APSDaemon: 0x1031c5a60> received courierConnectionStatusDidChange from <APSUserCourier 0x1031d22e0 development 0>.
+08:59:04.921 Df apsd[9301:a81e9] [com.apple.network:connection] [C44800 C74CC19B-F02E-41CC-8107-1BD63B1F4D3A Hostname#8907c937:5223 tcp, url: https://3-courier.sandbox.push.apple.com:5223, traffic class: 300, tls, prefer no proxy, attribution: developer] cancel
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:daemon] <APSDaemon: 0x1031c5a60> updating network guidance isConnected? NO
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:activityTracking] Attempting to roll activity presence salt. Self:<APSUserCourier 0x1031d22e0 development 0>
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:activityTracking] It has not been long enough since the last roll. Time:5633 -- Min Interval:21600
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0>: Disconnect token 0 with reason 14
+08:59:04.922 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourierInterfaceState: 0x103920960> Setting user state from: 1 to: 3
+08:59:04.923 Df apsd[9301:a81e9] [com.apple.network:connection] [C44800 C74CC19B-F02E-41CC-8107-1BD63B1F4D3A Hostname#8907c937:5223 tcp, url: https://3-courier.sandbox.push.apple.com:5223, traffic class: 300, tls, prefer no proxy, attribution: developer] cancelled
+08:59:04.924 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103914780; development/com.apple.aps.nanotimekit.facesupport/nanotimekitcompaniond 0>
+08:59:04.924 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> clearing tracking of protocol connection <APSCourierConnectionProtocolConnection: 0x107122fd0; NonCellular>
+08:59:04.924 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x1039148c0; development/com.apple.aps.suggestd/suggestd 0>
+08:59:04.925 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103914f00; development/com.apple.SafariBookmarksSyncAgent.Push/SafariBookmarksSyncAgent 0>
+08:59:04.926 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103914b40; development/com.apple.aps.kvsd/syncdefaultsd 0>
+08:59:04.926 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103914a00; development/com.apple.findmy.push.com.apple.findmy.container/findmylocated 0>
+08:59:04.926 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103ade1c0; development/com.apple.fileprovider.extension.push.development/fileproviderd 0>
+08:59:04.926 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adc280; development/com.apple.fileprovider.extension.push/fileproviderd 0>
+08:59:04.926 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e42440; development/(null)/ProtectedCloudKeySyncing 0>
+08:59:04.926 Df apsd[9301:7a11] [com.apple.apsd:courier-oversized] [STATEDUMP] <APSUserCourier 0x1031d22e0 development 0> protocol connections: () filter version state: <highestSentVersion: 0; highestAckedVersion: 0; stateByInterface: [:]> proxy clients: ()
+08:59:04.926 Df apsd[9301:7a11] [com.apple.apsd:courier] APSUserCourier <APSCourierConnectionManager: 0x1031ca310; development> adjusting connection. Connected on 0 interfaces. Current link quality: wwan is good; wifi is good
+08:59:04.926 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.926 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> calling _connectStream with interface preference None
+08:59:04.926 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> attempting to _connectStream. currently onInterface None consecutiveFailures 1 preference None shouldUseDualChannel NO. Connected on 0 interfaces.
+08:59:04.926 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: _connectStream - We have no connections, stopping the connectionManager on all interfaces
+08:59:04.926 Df apsd[9301:7a11] <APSCourierConnection: 0x103914000> asked to stopManager on None, stopping on all interfaces.
+08:59:04.926 Df apsd[9301:7a11] [com.apple.PersistentConnection:com.apple.apsd(sandbox.push.apple.com)-WWAN] PCConnectionManager was stopped by client
+08:59:04.927 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e408c0; development/com.apple.aps.coreidvd/coreidvd 0>
+08:59:04.927 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e42300; development/com.apple.aps.storekitservice/storekitd 0>
+08:59:04.927 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103917c00; development/com.apple.telephonyutilities.callservicesdaemon.voip.push/callservicesd 0>
+08:59:04.927 Df nanotimekitcompaniond[9385:f709] [com.apple.apsd:connection] <APSConnection: 0x103950100> Delivering connectionStatusChange from apsd: NO
+08:59:04.928 Df syncdefaultsd[9330:1d9c4] [com.apple.apsd:connection] <APSConnection: 0x105cdc000> Delivering connectionStatusChange from apsd: NO
+08:59:04.928 Df suggestd[9386:a62a0] [com.apple.apsd:connection] <APSConnection: 0x10416df00> Delivering connectionStatusChange from apsd: NO
+08:59:04.928 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103917980; development/com.apple.telephonyutilities.callservicesdaemon.voip.push.development/callservicesd 0>
+08:59:04.928 Df apsd[9301:a7754] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103914140; development/com.apple.aps.family/familycircled 0>
+08:59:04.928 Df apsd[9301:7a11] [com.apple.PersistentConnection:com.apple.apsd(sandbox.push.apple.com)-NonCellular] PCConnectionManager was stopped by client
+08:59:04.928 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x1039157c0; development/com.apple.aps.aa/appleaccountd 0>
+08:59:04.928 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915400; development/com.apple.aps.managedassetsd/managedassetsd 0>
+08:59:04.929 Df apsd[9301:a7f57] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915180; development/com.apple.aps.itunescloudd/itunescloudd 0>
+08:59:04.929 Df apsd[9301:a81e0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915040; development/com.apple.coreservices.appleid.aps/sharingd 0>
+08:59:04.929 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e41e00; development/com.apple.aps.FamilyControlsAgent/FamilyControlsAgent 0>
+08:59:04.929 Df apsd[9301:a81e0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adc8c0; development/com.apple.aps.remindd/remindd 0>
+08:59:04.929 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> _connectStream - Stopping the connectionManager on our attemptInterface NonCellular
+08:59:04.930 Df apsd[9301:a7f57] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103add7c0; development/com.apple.aps.appstored/appstored 0>
+08:59:04.930 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x1039152c0; development/com.apple.securityd.aps/securityd 0>
+08:59:04.930 Df apsd[9301:7a11] [com.apple.PersistentConnection:com.apple.apsd(sandbox.push.apple.com)-NonCellular] PCConnectionManager was stopped by client
+08:59:04.930 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103addcc0; development/com.apple.aps.ScreenTime/ScreenTimeAgent 0>
+08:59:04.930 Df apsd[9301:a81e0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103add2c0; development/com.apple.aps.financed/financed 0>
+08:59:04.930 Df sharingd[9264:793f] [com.apple.apsd:connection] <APSConnection: 0x102970900> Delivering connectionStatusChange from apsd: NO
+08:59:04.930 Df managedassetsd[9391:97dc0] [com.apple.apsd:connection] <APSConnection: 0x105928100> Delivering connectionStatusChange from apsd: NO
+08:59:04.931 Df apsd[9301:a7f63] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adc640; development/com.apple.ak.aps.sim/akd 0>
+08:59:04.931 Df apsd[9301:a7f57] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adde00; development/com.apple.aps.remindd.dataaccess/remindd 0>
+08:59:04.931 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103917e80; development/com.apple.aps.icloud.mcc/icloudmailagent 0>
+08:59:04.931 Df itunescloudd[9390:7cf8] [com.apple.apsd:connection] <APSConnection: 0x101921000> Delivering connectionStatusChange from apsd: NO
+08:59:04.931 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adef80; development/com.apple.aps.remindd.dataaccess.demo/remindd 0>
+08:59:04.931 Df apsd[9301:a81e0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915cc0; development/com.apple.aps.remindd.dataaccess.dev/remindd 0>
+08:59:04.931 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: isWWANUsable NO  isWiFiUsable YES onInterface NonCellular
+08:59:04.931 Df apsd[9301:a7f63] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103add040; development/(null)/homed 0>
+08:59:04.931 Df securityd[9303:a0223] [com.apple.apsd:connection] <APSConnection: 0x101d6c100> Delivering connectionStatusChange from apsd: NO
+08:59:04.931 Df apsd[9301:a7f57] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x1039166c0; development/(null)/identityservicesd 0>
+08:59:04.931 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103916580; development/(null)/identityservicesd 0>
+08:59:04.931 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adfc00; development/(null)/identityservicesd 0>
+08:59:04.931 Df apsd[9301:7a11] [com.apple.PersistentConnection:com.apple.apsd(sandbox.push.apple.com)-NonCellular] <PCConnectionManager: 0x1039a4000>: enableNonCellularConnections changed to YES
+08:59:04.932 Df apsd[9301:a7f63] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915680; development/com.apple.aps.triald/triald 0>
+08:59:04.932 Df apsd[9301:a81e0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e41b80; development/com.apple.dataaccess.dataaccessd.aps.demo/dataaccessd 0>
+08:59:04.932 Df apsd[9301:a7f57] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e41680; development/com.apple.dataaccess.dataaccessd.aps/dataaccessd 0>
+08:59:04.932 Df apsd[9301:7a11] <APSCourierConnection: 0x103914000> Opening stream on interface NonCellular
+08:59:04.932 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e412c0; development/com.apple.aps.parsecd/parsecd 0>
+08:59:04.932 Df apsd[9301:a7f63] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103917700; development/com.apple.aps.deviceaccessd/deviceaccessd 0>
+08:59:04.932 Df apsd[9301:a81e0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915a40; development/com.apple.aps.mobileassetd/mobileassetd 0>
+08:59:04.932 Df apsd[9301:a7bef] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103916f80; development/(null)/identityservicesd 0>
+08:59:04.932 Df apsd[9301:a81e2] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x106e41900; development/com.apple.dataaccess.dataaccessd.aps.dev/dataaccessd 0>
+08:59:04.932 Df apsd[9301:7a11] [com.apple.apsd:stream] Opening <APSNWTCPStream: 0x1070d1bc0> with environment <APSEnvironment: 0x103851140: development>[development]
+08:59:04.932 Df identityservicesd[9258:7939] [com.apple.apsd:connection] <APSConnection: 0x105134000> Delivering connectionStatusChange from apsd: NO
+08:59:04.933 Df identityservicesd[9258:7939] [com.apple.apsd:connection] <APSConnection: 0x105134e00> Delivering connectionStatusChange from apsd: NO
+08:59:04.933 Df apsd[9301:a8265] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915540; development/com.apple.aps.amsprivateidentifiers/amsaccountsd 0>
+08:59:04.933 Df apsd[9301:a7bf0] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103915900; development/com.apple.aps.routined/routined 0>
+08:59:04.933 Df apsd[9301:a7f57] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103adf980; development/(null)/identityservicesd 0>
+08:59:04.933 Df apsd[9301:a7f63] [com.apple.apsd:connectionServer] Dispatching low priority message on server: <APSConnectionServer: 0x103914dc0; development/com.apple.aps.assistantd.fmip/assistantd 0>
+08:59:04.933 Df identityservicesd[9258:7939] [com.apple.apsd:connection] <APSConnection: 0x1039574e0> Delivering connectionStatusChange from apsd: NO
+08:59:04.933 Df apsd[9301:7a11] loadConfigurationForEnvironment: <APSEnvironment: 0x103851140: development> development interface: NonCellular
+08:59:04.933 Df identityservicesd[9258:7939] [com.apple.apsd:connection] <APSConnection: 0x105134500> Delivering connectionStatusChange from apsd: NO
+08:59:04.933 Df apsd[9301:a81e9] [com.apple.network:connection] nw_connection_report_state_with_handler_on_nw_queue [C44800] reporting state cancelled
+08:59:04.933 Df apsd[9301:7a11] [com.apple.apsd:courier] Opening stream onInterface: NonCellular, development
+08:59:04.934 Df identityservicesd[9258:7939] [com.apple.apsd:connection] <APSConnection: 0x105134a00> Delivering connectionStatusChange from apsd: NO
+08:59:04.934 Df routined[9250:a3e9b] [com.apple.apsd:connection] <APSConnection: 0x101968700> Delivering connectionStatusChange from apsd: NO
+08:59:04.934 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: Connecting courier stream using configuration bag at https://init.sandbox.push.apple.com/bag and port TCP 5223
+08:59:04.934 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> is no longer in proxy mode.
+08:59:04.935 Df apsd[9301:a7f57] <APSConfiguration: 0x1031d2970> Calling configuration completion blocks, expiration date Sat Dec 26 10:25:11 2026 error: (null)
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] APSUserCourier <APSCourierConnectionManager: 0x1031ca310; development> adjusting connection. Connected on 0 interfaces. Current link quality: wwan is good; wifi is good
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> calling _connectStream with interface preference None
+08:59:04.935 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> attempting to _connectStream. currently onInterface None consecutiveFailures 1 preference None shouldUseDualChannel NO. Connected on 0 interfaces.
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development> _connectStream - caller is ensuring that we are connected. We are so there's nothing to do here. - Connected on 0 interfaces.
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> is no longer in proxy mode.
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> _hasListeningTopics YES
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:stream] APSNWTCPStream <APSNWTCPStream: 0x1070d1bc0> got config <APSConfiguration: 0x1031d2970>  -- opened? YES
+08:59:04.936 Df apsd[9301:7a11] <APSNetworkMonitor: 0x1038b0640> setDisableCostDrivenDualChannelAttempts: changing from NO to NO (got number 0)
+08:59:04.936 Df apsd[9301:7a11] <APSNetworkMonitor: 0x1038b0640> setPiggybackDualChannelAttempts: changing from 50 to 50 (got number 50)
+08:59:04.936 Df apsd[9301:7a11] <APSNetworkMonitor: 0x1038b0640> setCostDrivenDualChannelAttempts: changing from 100 to 100 (got number 100)
+08:59:04.936 Df apsd[9301:7a11] <APSNetworkMonitor: 0x1038b0640> setDisableDualModePiggybackTimer: changing from NO to NO (got number (null))
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: keepAliveV2TimeDriftMaximum = 30
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: lastIPCachingPercentage = 0
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>:  lastIPCachingTTLMinutes = 1440
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>: minimumIntervalFallbackEnabled = YES
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>:  delayedReconnectTLSIntervalTrigger = 50
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourierConnectionManager: 0x1031ca310; development>:  delayedReconnectTLSInterval = 120
+08:59:04.936 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> user courier processing updated APSConfig
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0>:  filterOptimizationsEnabled = YES
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0>: Identity provider has processed server bag update, user courier finished processing config
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourier 0x1031c9e90 development numCouriers: 1> user courier finished processing server bag (1/1)
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourier 0x1031c9e90 development numCouriers: 1> all couriers have finished processing server bag
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d1bc0>: Delegates have processed server bag update, checking if stream should connect
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourier 0x1031c9e90 development numCouriers: 1> checking if main user courier is ready to connect
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSUserCourier 0x1031d22e0 development 0> checking if identity provider has identity to connect
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:courier] <APSCourier 0x1031c9e90 development numCouriers: 1> user courier ready to connect? YES
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d1bc0>: we have an identity available, connect to server!
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d1bc0>: nagleEnabled is not available from config bag, default NO
+08:59:04.937 Df apsd[9301:7a11] [com.apple.apsd:stream] <APSNWTCPStream: 0x1070d1bc0> env isLoadBalanced, using server count 10 and hostname courier.sandbox.push.apple.com
