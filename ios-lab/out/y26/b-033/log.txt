@@ -66,3 +66,8 @@ ok   a tap at a quarter of the way: {"value":25,"max":101,"label":"١٩ / ٩٥",
 ok   drawn by its circle to the middle: {"value":51,"max":101,"label":"٤٥ / ٩٥","page":51,"focus":false,"jump":"عُد إلى ص ١٩ ","box":[116,1035,654,30],"thumb":[440,1050]} (4027 ms)
 ok   drawn from beside its circle: {"value":82,"max":101,"label":"٧٦ / ٩٥","page":82,"focus":false,"jump":"عُد إلى ص ٤٥ ","box":[116,1035,654,30],"thumb":[244,1050]} (5163 ms)
 ok   read on: it follows: [82,{"value":100,"max":101,"label":"٩٤ / ٩٥","page":100,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[130,1050]}] (10959 ms)
+FAIL the first page and the last: [{"value":100,"max":101,"label":"","page":100,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[130,1165]},{"value":100,"max":101,"label":"","page":100,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[130,1165]}]
+ok   drawn quickly from far beside its circle: {"value":31,"max":101,"label":"٢٥ / ٩٥","page":31,"focus":false,"jump":"عُد إلى ص ٩٤ ","box":[116,1035,654,30],"thumb":[566,1050]} (4905 ms)
+ok   a flick up that begins on the line: {"page":[31,31],"value":[31,31],"went":0} (3868 ms)
+ok   a slow finger up from the line: {"page":[31,31],"value":[31,31],"went":0} (4189 ms)
+ok   a flick up that begins on its circle: {"page":[31,31],"value":[31,31],"went":0} (3665 ms)
