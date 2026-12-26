@@ -25,7 +25,7 @@ export default (d) => Object.entries(WAYS).filter(([n]) => !ONLY.length || ONLY.
   if (css.js) await d.js(css.js + ' return 1');
   await d.js(`const st = document.createElement('style'); st.textContent = ${JSON.stringify(css.js ? '' : css)}; document.head.append(st); const { actions } = await import('/js/actions.js'); const b = document.createElement('b'); actions.allbooks(b, {}); return 1`);
   await nap(3500);
-  let s = []; if (!i || process.env.EACH) { const l = pids(); s = l.map((p, k) => [spawn('sample', [p, '6', '1', '-mayDie', '-file', `/tmp/kc-${i}-${p}.txt`], { stdio: ['ignore', 'ignore', 'inherit'] }), p, k]); await nap(700); }
+  let s = []; if (!i || process.env.EACH) { const l = pids(); s = l.map((p, k) => [spawn('sample', [p, '14', '1', '-mayDie', '-file', `/tmp/kc-${i}-${p}.txt`], { stdio: ['ignore', 'ignore', 'inherit'] }), p, k]); await nap(700); }
   await d.js(LOG); await flicks(d, 4); await nap(1800); const a = await d.js(SAID);
   if (!i) d.shot('klib-flicked');
   await Promise.all(s.map(([p]) => new Promise((f) => { if (p.exitCode != null) f(); p.on('exit', f); setTimeout(f, 60e3); })));
