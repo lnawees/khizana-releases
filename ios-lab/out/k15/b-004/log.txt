@@ -54,3 +54,8 @@ ok   a short window: {"box":{"x":0,"y":340,"w":390,"h":423,"sh":423,"ch":423},"f
 ok   a notice: {"box":{"x":0,"y":647,"w":390,"h":116,"sh":116,"ch":116},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (10546 ms)
 ok   a book’s window: {"box":{"x":0,"y":476,"w":390,"h":287,"sh":287,"ch":287},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15108 ms)
 ok   the side menu: {"box":{"x":80,"y":0,"w":310,"h":763,"sh":763,"ch":763},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (13540 ms)
+ok   a menu: {"box":{"x":0,"y":584,"w":390,"h":179,"sh":179,"ch":179},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15729 ms)
+ok   a held book’s menu: {"box":{"x":0,"y":299,"w":390,"h":464,"sh":464,"ch":464},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15806 ms)
+all well
+memory: Khizana [54967]: 64-bit    Footprint: 99 MB (4096 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [55023]: 64-bit    Footprint: 100 MB (4096 bytes per page) 
+== sheets
