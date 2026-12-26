@@ -165,3 +165,7 @@ all well
 memory: Khizana [73505]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [73532]: 64-bit    Footprint: 127 MB (16384 bytes per page) com.apple.WebKit.WebContent [77922]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
 == quick
 ok   home: 1 (19369 ms)
+ok   a book of the library’s: its window, and close: NOT WELL 2
+     70:dialogbg no click 70 touchstart dialogbg | 133 touchend dialogbg
+     514:netcardclose no click 514 touchstart netcardclose | 630 touchend netcardclose
+     (ms after the opening) -148:hrow hm-row click homeklib; -67:hrow hm-row click homeklib; -1:hrow hm-row no click; 13:dialogbg click netcardclose; 70:dialogbg no click; 146:netcardclose; 150:netcardclose; 166:netcardclose; 166:netcardclose; 193:netcardclose; 274:netcardclose; 292:netcardclose; 321:netcardclose; 397:nededsel; 401:netcardclose; 408:netcardclose; 442:netcardclose; 463:netcardclose; 480:netcardclose; 490:netcardclose; 503:netcardclose; 514:netcardclose no click; 734:nededsel; 803:nededsel; 942:nededsel; 957:nededsel (91057 ms)
