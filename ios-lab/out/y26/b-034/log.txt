@@ -67,3 +67,12 @@ all well
 memory: Khizana [56518]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [56628]: 64-bit    Footprint: 148 MB (16384 bytes per page) 
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (17153 ms)
+ok   read at once: [917,["reader",0,"","touchsel android ios phone fixed bover mfull"],[]] (5547 ms)
+ok   its pages turned: [["reader",0,"","touchsel android ios phone fixed bover mfull"],1,2,3,3] (7872 ms)
+ok   a tap: the bars: [["reader",3,"٤ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٤ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (1777 ms)
+ok   a verse held: {"menus":[],"sel":"يَكَادُ الْبَرْقُ يَخْطَفُ أَبْصَارَهُمْ"} (2873 ms)
+FAIL what it opens: not there: [data-act=BUTTON] «»
+ok   back: ["reader",3,"٤ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars sel-live sel-page"] (2817 ms)
+1 failed
+memory: Khizana [63566]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [63569]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== duas
