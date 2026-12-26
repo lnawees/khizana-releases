@@ -63,3 +63,15 @@ all well
 memory: Khizana [17213]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [17392]: 64-bit    Footprint: 158 MB (16384 bytes per page) com.apple.WebKit.WebContent [20506]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
 == comeback
 FAIL a book: waited 30000 ms: return document.body?.innerText.length > 20
+FAIL one long page: «التنزيلات», and back: {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false,"mid":"downloads"}
+     {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false}
+FAIL another book over it, and back: page: null is not an object (evaluating 'S.reader.detail') @
+find@[native code]
+@
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL the other way chosen in the book over it, and back: page: null is not an object (evaluating 'S.reader.detail') @
+find@[native code]
+@
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL chosen again in it: the words stay: {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false}
+     {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false}
