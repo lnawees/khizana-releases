@@ -1,1 +1,5 @@
 == seltap
+ok   the Quran, page 5: [820,1180] (12488 ms)
+ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","66 pointerup mw","68 click mw","69 touchend mw","86 selectionchange 0"],"sel":0,"bars":"main"} (4619 ms)
+ok   a chosen verse tapped for 160 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","159 pointerup mw","160 click mw","160 touchend mw","160 selectionchange 0"],"sel":0,"bars":"main"} (4638 ms)
+ok   the margin tapped: {"was":329,"ev":["0 pointerdown mw","2 touchstart mw","60 pointerup mw","61 touchend mw","99 mousedown mw","102 mouseup mw","102 click mw","102 selectionchange 630"],"sel":630,"bars":"main"} (4066 ms)
