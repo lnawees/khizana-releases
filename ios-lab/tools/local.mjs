@@ -35,6 +35,7 @@ class Local {
     await this.touch('touchEnd', []);
   }
   tap(x, y) { return p.touchscreen.tap(x, y); }
+  async double(x, y) { await this.press(x, y, 50); await nap(90); await this.press(x, y, 50); }
   at(x, y, ms = 0) { return { type: 'pointerMove', duration: ms, x, y }; }
   async fingers(path) { let x = 0, y = 0, on = false; for (const a of path) { if (a.type === 'pointerMove') { ({ x, y } = a); if (on) await this.touch('touchMove', [[x, y]]); if (a.duration) await nap(a.duration); } else if (a.type === 'pause') await nap(a.duration); else { on = a.type === 'pointerDown'; await this.touch(on ? 'touchStart' : 'touchEnd', on ? [[x, y]] : []); } } }
   async press(x, y, ms) { await this.touch('touchStart', [[x, y]]); await nap(ms); await this.touch('touchEnd', []); }
