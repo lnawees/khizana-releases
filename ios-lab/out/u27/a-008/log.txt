@@ -49,3 +49,6 @@ ok   back to one long page: ? | اللهوف في قتلى الطفوف ١ مق�
 2 failed
 memory: Khizana [97811]: 64-bit    Footprint: 44 MB (16384 bytes per page)     phys_footprint: 44 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [98082]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
 == turnglide
+ok   a book: [820,1123] (23011 ms)
+ok   at once: {"widths":[820,1180],"before":44.23,"first":44.17,"end":44.17,"far":[44.17,0],"speed":5.13,"frames":208} (7050 ms)
+ok   and back at once: {"widths":[1180,820],"before":45.57,"first":45.57,"end":45.57,"far":[45.57,0],"speed":1.8,"frames":244} (8338 ms)
