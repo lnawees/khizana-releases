@@ -28,11 +28,15 @@ async function tries(d, name, css) {
 }
 const home = async (d, y = 300) => { await d.js(`const { S } = await import('/js/state.js'); const { render } = await import('/js/app.js'); S.dialog = null; S.menu = null; S.ctx = null; render(); return 1`); await d.js(`const { show } = await import('/js/app.js').catch(() => ({})); return 1`); await nap(500); await d.js(`scrollTo(0, ${y})`); await nap(400); };
 export default (d) => [
-  ['home', async () => { await d.open(); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, document.documentElement.scrollHeight]'); }],
+  ['home', async () => { await d.open(); if (process.env.WIDE && !d.local) { await d.turn('LANDSCAPE'); await nap(1800); } await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, document.documentElement.scrollHeight]'); }],
   ['a short window', async () => { await home(d); await act(d, 'backupdlg'); return tries(d, 'backup', '.overlay > .dialog'); }],
   ['a notice', async () => { await home(d); await d.js(`const { S } = await import('/js/state.js'); const { render } = await import('/js/app.js'); S.dialog = { kind: 'notice', text: 'كلمة قصيرة' }; render(); return 1`); return tries(d, 'notice', '.overlay > .dialog'); }],
   ['a book’s window', async () => { await home(d, 200); await d.tapOn('[data-act=homeklib], [data-act=card]'); await nap(2500); return tries(d, 'book', '.overlay > .dialog'); }],
   ['the side menu', async () => { await home(d); if (await d.js('return innerWidth >= 840')) return 'a wide page has none'; await d.js('scrollTo(0, 60)'); await act(d, 'drawer'); return tries(d, 'drawer', '.drawer'); }],
   ['a menu', async () => { await home(d); await d.js(`const { setDrawer } = await import('/js/pieces.js'); setDrawer(false); return 1`); await nap(500); await act(d, 'mybooks'); await nap(1200); await d.js('scrollTo(0, 120)'); await nap(300); await d.tapOn('.ddbtn'); return tries(d, 'menu', '.menu'); }],
   ['a held book’s menu', async () => { await home(d); await d.js('scrollTo(0, 60)'); await nap(300); const b = await box(d, '.shelfbook, .card, [data-act=open], [data-ctx]'); if (!b) return 'no book seen'; await d.press(b.x + b.w / 2, b.y + 40, 800); return tries(d, 'ctx', '.ctx, .menu'); }],
+  // (an iPad on its side: what opens beside the page and not over all of it)
+  ['the search’s suggestions', async () => { if (await d.js('return innerWidth < 840')) return 'only on a wide page'; await home(d); await d.js('scrollTo(0, 120)'); await d.tapOn('.search input'); await nap(900); await d.type('الاستصحاب'); await nap(2500); const r = await tries(d, 'finder', '.finder, .sugg'); await d.js('document.activeElement?.blur?.(); return 1'); return r; }],
+  ['the page still moves', async () => { await home(d, 0); await act(d, 'home'); await nap(900); const [w, h] = await d.js('return [innerWidth, innerHeight]'), a = await d.js(Y); await d.draw([[w / 2, h * 0.8], [w / 2, h * 0.3, 130]]); await nap(1300); const b = await d.js(Y); if (b - a < 60) throw new Error(`it stays: ${a} ${b}`); return [a, b]; }],
+  ...(process.env.WIDE ? [['left upright', async () => { await d.turn('PORTRAIT'); await nap(1500); return 1; }]] : []),
 ];
