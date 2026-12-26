@@ -181,3 +181,48 @@ ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7581 ms)
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3302 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (17780 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5316 ms)
+ok   a flick through all the books: {"frames":73,"worst":2782,"late":22,"from":0,"to":9674,"back":0,"backBy":0,"big":[[38,177],[39,182],[61,2875],[62,289],[66,2690],[67,296]]} (20109 ms)
+ok   what stands there: {"top":9674,"pics":[184,184,184,184,184,184,184,184,184,184,184,184,100,320,184,184]} (3704 ms)
+all well
+memory: Khizana [47857]: 64-bit    Footprint: 110 MB (4096 bytes per page)     phys_footprint: 110 MB     phys_footprint_peak: 133 MB com.apple.WebKit.WebContent [47919]: 64-bit    Footprint: 160 MB (4096 bytes per page) 
+06:52:15.028 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:52:18.853 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:52:25.483 ["warn","[TAURI] Couldn't find callback id 3412394891. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:52:26.116 ["warn","[TAURI] Couldn't find callback id 2802039400. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:52:26.724 ["warn","[TAURI] Couldn't find callback id 1858730818. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:53:55.040 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:54:12.058 ["resize","810x1060"]
+06:54:21.743 ["resize","810x1060"]
+06:54:40.737 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:55:04.040 ["resize","810x1060"]
+06:55:13.518 ["resize","810x1060"]
+06:55:20.360 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:56:32.640 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:56:58.084 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:57:13.573 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:57:24.861 ["resize","810x790"]
+06:58:06.656 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:58:21.093 ["resize","1080x790"]
+06:58:30.946 ["resize","1080x790"]
+06:58:33.086 ["resize","810x1060"]
+06:58:41.894 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:01:10.505 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:01:29.489 ["resize","810x790"]
+07:01:45.044 ["resize","810x790"]
+07:01:47.657 ["ERROR","Script error.",":0",""]
+07:01:47.781 ["ERROR","Script error.",":0",""]
+07:02:04.200 ["resize","810x790"]
+07:02:06.249 ["ERROR","Script error.",":0",""]
+07:02:19.803 ["resize","810x790"]
+07:02:21.990 ["ERROR","Script error.",":0",""]
+07:02:22.141 ["ERROR","Script error.",":0",""]
+07:02:22.318 ["ERROR","Script error.",":0",""]
+07:02:38.042 ["resize","810x790"]
+07:02:55.713 ["resize","810x790"]
+07:02:57.787 ["ERROR","Script error.",":0",""]
+07:02:57.937 ["ERROR","Script error.",":0",""]
+07:02:58.103 ["ERROR","Script error.",":0",""]
+07:03:20.421 ["resize","810x790"]
+07:03:44.195 ["resize","810x790"]
+07:04:02.868 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
