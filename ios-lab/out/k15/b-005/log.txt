@@ -180,3 +180,10 @@ ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"734x3
 ok   scrolled: {"frames":422,"worst":540,"late":12,"from":4167,"to":4167,"back":0,"backBy":0,"big":[]} (10157 ms)
 ok   turned upright: the same words: [["بسماللهالرحمنالرحيممقدمةالتح",118,734],["بسماللهالرحمنالرحيممقدمةالتح",118,393]] (8359 ms)
 ok   and back on its side: ["بسماللهالرحمنالرحيممقدمةالتح",118,734] (7536 ms)
+ok   upright again: ["بسماللهالرحمنالرحيممقدمةالتح",118,393] (7291 ms)
+ok   scrolled on, and turned again: [["بيتي،فجزاكماللهجميعاعنيخيرا.",7,393],["بيتي،فجزاكماللهجميعاعنيخيرا.",13,734]] (12243 ms)
+ok   left upright: [393,759] (7260 ms)
+all well
+memory: Khizana [52057]: 64-bit    Footprint: 67 MB (4096 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [52154]: 64-bit    Footprint: 95 MB (4096 bytes per page) 
+== slide
+ok   a book: {"value":11,"max":290,"label":"١٢ / ٣٠٢","page":11,"focus":false,"jump":"","box":[116,671,227,30],"thumb":[327,686]} (11853 ms)
