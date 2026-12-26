@@ -4,3 +4,30 @@ installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputs
 FAIL the reader: waited 60000 ms: return !!document.querySelector('.overlay [data-act=open]')
 FAIL its PDF: not there: [data-act=rpdf] «»
 FAIL «اكتب»: not there: .pdfbar [data-p=tools], [data-p=tools] «»
+FAIL the page: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL the pen by a finger: not there: [data-p=tool][data-v=pen] «»
+FAIL two quick dots: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL two fingers: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL a note low on the page: not there: [data-p=tool][data-v=note] «»
+FAIL what is typed in it: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL a tap outside: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
