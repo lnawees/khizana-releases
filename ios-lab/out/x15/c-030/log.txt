@@ -60,3 +60,8 @@ ok   gone to them:
   {"asked":394,"idx":394,"page":[60,1558],"top":239990,"left":31298,"over":237078,"under":21726,"pages":"392-399","says":"٣٩٥ / ٤٢٤"} (11649 ms)
 ok   to the very end by flicks: [{"frames":837,"worst":562,"late":49,"from":239990,"to":256759,"back":0,"backBy":0,"big":[[36,213],[71,259],[153,250],[231,418],[237,264],[299,195]]},{"asked":0,"idx":406,"top":256759,"left":21214,"over":237078,"under":16944,"pages":"392-409","says":""}] (28198 ms)
 ok   pulled past the end and let go: [{"frames":229,"worst":558,"late":9,"from":256759,"to":257228,"back":0,"backBy":0,"big":[]},{"asked":0,"idx":406,"top":257228,"left":20745,"over":237078,"under":16944,"pages":"392-409","says":""}] (5858 ms)
+ok   and up again: [{"frames":672,"worst":634,"late":24,"from":257228,"to":247592,"back":0,"backBy":0,"big":[[86,409],[120,436],[254,390],[376,443]]},{"asked":0,"idx":399,"top":247592,"left":30381,"over":237078,"under":16944,"pages":"392-409","says":"٤٠٠ / ٤٢٤"}] (23467 ms)
+all well
+memory: Khizana [12961]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 129 MB com.apple.WebKit.WebContent [13004]: 64-bit    Footprint: 144 MB (16384 bytes per page) com.apple.WebKit.WebContent [82361]: 64-bit    Footprint: 149 MB (16384 bytes per page) 
+== pdf
+     asked: Open in “مكتبة خزانة”?
