@@ -22,3 +22,8 @@ memory: Khizana [34035]: 64-bit    Footprint: 85 MB (16384 bytes per page)     p
 ok   a book: 1066 (28954 ms)
 ok   moved sideways, by two fingers first: ["9: -331 -331 -2 9 9 true pan-x pan-y 1248/820 bars bars | -331 -331 -3 9 9 true pan-x pan-y 1248/820 bars bars","9: -331 -404 -2 9 9 true pan-x pan-y 1248/820 bars bars | -404 -428 -4 9 9 true pan-x pan-y 1248/820 bars bars","9: -331 -404 -2 9 9 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 9 9 true pan-x pan-y 1248/820 bars bars","9: -331 -404 -2 9 9 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 9 9 true pan-x pan-y 1248/820 bars bars"] (43096 ms)
 ok   moved sideways, by the buttons: ["0 0 -2 9 9 true pan-x pan-y 1200/820 bars bars | 0 0 -3 9 9 true pan-x pan-y 1200/820 bars bars","0 0 -2 9 9 true pan-x pan-y 1200/820 bars bars | 0 0 -3 9 9 true pan-x pan-y 1200/820 bars bars","0 0 -2 9 9 true pan-x pan-y 1200/820 bars bars | 0 0 -3 9 9 true pan-x pan-y 1200/820 bars bars"] (23715 ms)
+ok   smaller from bigger: the same page: ["9 9 9 9 · 4602 7345 3547 4375","9 9 9 9 · 4375 6985 3257 4139","9 9 8 8 · 4139 6617 3076 3906"] (22471 ms)
+all well
+memory: Khizana [38191]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [38284]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
+== pinchhome
+ok   home: {"scale":1,"w":820,"inner":820,"ua":"Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/60","touch":5} (1595 ms)
