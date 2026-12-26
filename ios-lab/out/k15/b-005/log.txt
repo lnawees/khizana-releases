@@ -253,3 +253,7 @@ ok   the search box: {"h":502,"vh":502,"top":0,"page":0,"zoom":1,"in":"INPUT.","
 ok   words: [{"h":502,"vh":502,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي"]] (3796 ms)
 ok   search: [1067,{"h":759,"vh":759,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,759]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال"]] (3163 ms)
 ok   scroll the results: {"frames":167,"worst":124,"late":11,"from":0,"to":1700,"back":0,"backBy":0,"big":[[30,276]]} (3156 ms)
+ok   back: {"h":759,"vh":759,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,759]} (2692 ms)
+all well
+memory: Khizana [87203]: 64-bit    Footprint: 116 MB (4096 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [87213]: 64-bit    Footprint: 98 MB (4096 bytes per page) 
+== inside
