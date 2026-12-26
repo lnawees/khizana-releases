@@ -279,3 +279,8 @@ memory: Khizana [43653]: 64-bit    Footprint: 74 MB (16384 bytes per page)     p
 ok   a book: 579 (12400 ms)
 ok   moved sideways, by two fingers first: ["13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars","13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars","13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars","13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars"] (36500 ms)
 ok   moved sideways, by the buttons: ["0 -73 -2 13 13 true pan-x pan-y 1201/820 bars bars | -73 -145 -3 13 13 true pan-x pan-y 1201/820 bars bars","0 -73 -2 13 13 true pan-x pan-y 1201/820 bars bars | -73 -145 -3 13 13 true pan-x pan-y 1201/820 bars bars","0 -73 -2 13 13 true pan-x pan-y 1201/820 bars bars | -73 -145 -3 13 13 true pan-x pan-y 1201/820 bars bars"] (20812 ms)
+ok   smaller from bigger: the same page: ["14 13 13 13 · 6179 10092 4630 5920","13 13 13 13 · 5920 9672 4432 5665","13 13 12 12 · 5665 9256 4228 5409"] (20246 ms)
+all well
+memory: Khizana [46326]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [46338]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== turn
+ok   home upright: [820,1123,"touchsel android ios phone ptr-top"] (7089 ms)
