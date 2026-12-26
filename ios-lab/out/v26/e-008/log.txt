@@ -1,0 +1,10 @@
+
+== Devices ==
+    iPhone 17 (2842ADE0-EA39-4B18-B79F-3874B9EB5ECE) (Booted) 
+5085 node /tmp/lab/bin/b-014/tools/serve.mjs
+68360 bash /tmp/lab/bin/a-004/run.sh
+68362 bash /tmp/lab/bin/a-004/tools/build.sh
+68383 bash /tmp/lab/bin/d-023/run.sh
+68387 bash /tmp/lab/bin/d-023/tools/go.sh phone frames
+68417 node /tmp/lab/bin/d-023/tools/go.mjs phone /tmp/lab/bin/d-023/steps/frames.mjs
+21:13  up  1:59, 1 user, load averages: 148.65 182.39 147.94
