@@ -3,3 +3,7 @@ ok   home: [810,1060,1494] (9397 ms)
 FAIL a window: [{"after":0,"open":true,"first":0,"second":696,"log":"6315 touchend | 8703 touchstart | 8938 touchend"},{"after":500,"open":false,"first":0,"second":696,"log":"21156 touchstart | 21301 touchend"},{"after":1500,"open":false,"first":0,"second":696,"log":"31313 touchstart | 31453 touchend"}]
 FAIL a notice: [{"after":0,"open":false,"first":0,"second":696,"log":"42219 touchstart | 42362 touchend"},{"after":500,"open":false,"first":0,"second":696,"log":"51049 touchstart | 51202 touchend"},{"after":1500,"open":false,"first":0,"second":696,"log":"60800 touchstart | 60947 touchend"}]
 ok   a held book’s menu: [[0,"did not open"],[500,"did not open"],[1500,"did not open"]] (14749 ms)
+ok   the side menu: [{"after":0,"open":true,"first":0,"second":0,"log":"86974 touchstart | 87121 touchend"},{"after":500,"open":true,"first":0,"second":0,"log":"96073 touchstart | 96220 touchend"},{"after":1500,"open":true,"first":0,"second":0,"log":"105887 touchstart | 106024 touchend"}] (28674 ms)
+2 failed
+memory: Khizana [71147]: 64-bit    Footprint: 171 MB (4096 bytes per page)     phys_footprint: 171 MB     phys_footprint_peak: 203 MB com.apple.WebKit.WebContent [71177]: 64-bit    Footprint: 152 MB (4096 bytes per page) 
+== own
