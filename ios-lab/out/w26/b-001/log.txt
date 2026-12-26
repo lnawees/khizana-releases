@@ -129,3 +129,7 @@ ok   back to one long page: ? | مقتل الحسين ١ مقتل الحسين �
 all well
 memory: Khizana [68083]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [68222]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
 == slide
+ok   a book: {"value":9,"max":423,"label":"١٠ / ٤٢٤","page":9,"focus":false,"jump":"","box":[116,690,236,30],"thumb":[339,705]} (16389 ms)
+ok   a tap at a quarter of the way: {"value":98,"max":423,"label":"٩٩ / ٤٢٤","page":98,"focus":false,"jump":"عُد إلى ص ١٠ ","box":[116,690,236,30],"thumb":[293,705]} (4491 ms)
+ok   drawn by its circle to the middle: {"value":212,"max":423,"label":"٢١٣ / ٤٢٤","page":212,"focus":false,"jump":"عُد إلى ص ٩٩ ","box":[116,690,236,30],"thumb":[234,705]} (4173 ms)
+ok   drawn from beside its circle: {"value":347,"max":423,"label":"٣٤٨ / ٤٢٤","page":347,"focus":false,"jump":"عُد إلى ص ٢١٣ ","box":[116,690,236,30],"thumb":[164,705]} (5375 ms)
