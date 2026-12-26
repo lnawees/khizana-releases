@@ -1,3 +1,17 @@
 /tmp/given/Khizana.app
 installed /tmp/given/Khizana.app
 == lost2
+ok   home: {"x":0,"y":32} (40859 ms)
+  -- shelf 0 200: heard; typing took 447; the place before 1118, after 1118; 1078 pointerdown, 1089 touchstart, 1229 touchend, 1809 mousedown, 1812 click
+       08:51:37.312 touch 0 at (246.5, 1118.0) window TaoUIWindow view UIView
+       08:51:37.313   window TaoUIWindow level 0.0 hidden false hit UIView
+       08:51:37.328   window UITextEffectsWindow level 10.0 hidden false hit none
+       08:51:37.500   heard by UITapAndAHalfRecognizer:0 UITextTapRecognizer:0 UITextTapRecognizer:0 UIVariableDelayLoupeGesture:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKTouchEventsGestureRecognizer:0 WKSyntheticTapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 WKHighlightLongPressGestureRecognizer:0 UITapGestureRecognizer:0 _UITouchDurationObservingGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 WKImageAnalysisGestureRecognizer:0 UIPanGestureRecognizer:0 _UISystemGestureGateGestureRecognizer:0
+       08:51:37.509 touch 3 at (246.5, 1118.0) window TaoUIWindow view none
+       08:51:38.086   heard by UITapAndAHalfRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 UITapGestureRecognizer:0 _UISystemGestureGateGestureRecognizer:0
+       08:51:38.922 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 843}, {820, 337}})
+       08:51:39.337 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 1180}, {820, 0}})
+       08:51:39.347 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 1180}, {820, 0}})
+       08:51:39.357 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 1180}, {820, 0}})
+       08:51:39.384 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 1180}, {820, 0}})
+       08:51:50.878 '
