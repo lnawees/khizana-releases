@@ -130,3 +130,11 @@ FAIL a flick up that begins on the line: page: no answer from the page
 FAIL a slow finger up from the line: page: no answer from the page
 FAIL a flick up that begins on its circle: page: no answer from the page
 FAIL a tap on the line, the finger slipping a little: page: no answer from the page
+11 failed
+memory: Khizana [51644]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [51655]: 64-bit    Footprint: 136 MB (16384 bytes per page) 
+== zoom
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
