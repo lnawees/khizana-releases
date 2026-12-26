@@ -56,3 +56,8 @@ ok   let go, and back from the edge: [{"s":""},{"s":""}] (4088 ms)
 memory: Khizana [43923]: 64-bit    Footprint: 148 MB (4096 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 192 MB com.apple.WebKit.WebContent [43954]: 64-bit    Footprint: 115 MB (4096 bytes per page) 
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (21547 ms)
+ok   read at once: [728,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (5460 ms)
+ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,7,7] (9863 ms)
+ok   a tap: the bars: [["reader",7,"٨ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٨ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2290 ms)
+ok   a verse held: {"menus":[],"sel":"وَإِذْ وَاعَدْنَا مُوسَى أَرْبَعِينَ لَي"} (3333 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٥١ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (5114 ms)
