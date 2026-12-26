@@ -122,3 +122,8 @@ memory: Khizana [57161]: 64-bit    Footprint: 127 MB (16384 bytes per page)     
 12:33:38.631 ["resize","1180x763"]
 12:33:52.394 ["resize","820x1123"]
 == pdfwrite
+     asked: null
+ok   the reader: it was here (27425 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":41,"tool":"browse","drawing":false}] (8776 ms)
+ok   «اكتب»: {"top":2295,"marks":41,"tool":"browse","drawing":false,"undo":true} (2581 ms)
+ok   the page: {"top":2295,"w":808,"strokes":41,"live":0,"notes":3,"on":"BODY","h":1123,"cls":"pdfpages"} (31 ms)
