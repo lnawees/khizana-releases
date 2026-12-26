@@ -33,3 +33,5 @@ ok   at once: {"widths":[402,750],"before":41.27,"first":41.22,"end":41.25,"far"
 ok   and back at once: {"widths":[750,402],"before":42.46,"first":42.65,"end":42.45,"far":[42.66,25],"speed":1.71,"frames":256} (7476 ms)
 ok   half a second later: {"widths":[402,750],"before":44.35,"first":44.57,"end":44.32,"far":[44.58,45],"speed":0.58,"frames":285} (7221 ms)
 ok   and back, going up: {"widths":[750,402],"before":42.98,"first":42.87,"end":42.98,"far":[42.86,47],"speed":-0.57,"frames":284} (7835 ms)
+ok   a second and a half later: {"widths":[402,750],"before":44.85,"first":44.89,"end":44.85,"far":[44.89,0],"speed":0.05,"frames":342} (8164 ms)
+ok   and back: {"widths":[750,402],"before":43.49,"first":43.48,"end":43.49,"far":[43.48,0],"speed":-0.05,"frames":353} (9329 ms)
