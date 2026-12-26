@@ -208,3 +208,11 @@ ok   moved sideways: [-108,-181,221,221] (4819 ms)
 ok   down and up by flicks: [{"frames":493,"worst":940,"late":30,"from":244925,"to":250288,"back":0,"backBy":0,"big":[[59,171],[88,343],[159,187],[182,163],[183,344],[263,167]]},{"frames":408,"worst":1029,"late":25,"from":250288,"to":246583,"back":0,"backBy":0,"big":[[72,208],[73,373],[74,188],[75,268],[101,267]]}] (27343 ms)
 ok   a word held in it: {"held":{"x":175.72884887695312,"y":320.2343909454346,"t":"، علي بن"},"sel":{"s":"علي","words":[162,294,46,53],"bar":[10,686,373,61]}} (4509 ms)
 ok   let go:  (2228 ms)
+ok   smaller by two fingers: {"was":[33.7,500.6,548.1,53],"frames":189,"late":19,"worst":670,"jump":6,"back":7,"seen":["0 0 501 34","834 0 501 34","1500 0 501 34","2183 0 501 34","2883 0 501 34","3649 0 501 34","4297 0 501 34","4898 0 501 34","5519 0 501 34","5732 0 501 34","6208 0.7179 478 24","7418 0 460 60","7649 0 460 60","7883 0 460 60","7983 0 460 60"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[60.1,459.7,274.1,27],"page":[43.2,306.5],"wide":false,"left":0,"top":243049,"tr":"","idx":221}} (8083 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[60.1,459.7,274.1,27],"page":[43.2,306.5],"wide":false,"left":0,"top":243049,"tr":"","idx":221} (708 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[21.6,1547.9,351.4,34],"page":[0,393],"wide":false,"left":0,"top":243061,"tr":"","idx":221} (889 ms)
+all well
+memory: Khizana [62239]: 64-bit    Footprint: 67 MB (4096 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [62254]: 64-bit    Footprint: 82 MB (4096 bytes per page) 
+== handles
+ok   a book: 736 (10904 ms)
+ok   into it: {"r":373,"x":354.8134765625,"y":291.9375,"w":36.373046875,"h":34,"t":"وعبد"} (7916 ms)
