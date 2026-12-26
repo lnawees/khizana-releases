@@ -68,3 +68,5 @@ ok   as it was: 1 (5187 ms)
 memory: Khizana [54619]: 64-bit    Footprint: 20 MB (16384 bytes per page)     phys_footprint: 20 MB     phys_footprint_peak: 20 MB 
 == behind
 ok   home: [402,778,1474] (12298 ms)
+ok   a short window: {"box":{"x":0,"y":379,"w":402,"h":399,"sh":399,"ch":399},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (16017 ms)
+ok   a notice: {"box":{"x":0,"y":663,"w":402,"h":115,"sh":115,"ch":115},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (10794 ms)
