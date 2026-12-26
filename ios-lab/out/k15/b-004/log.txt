@@ -123,3 +123,5 @@ ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"390x
 FAIL brought: not there: [data-act=rpdfdl] «»
 ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":"× › من ٢٩٢ ‹ ","top":3246,"left":0,"h":158024,"w":[390,390],"msg":"","pics":[["IMG",1134,378],["IMG",1134,378],["IMG",1134,378]],"zoom":1}] (18996 ms)
 ok   down slowly: {"frames":62,"worst":724,"late":5,"from":3246,"to":3251,"back":0,"backBy":0,"big":[]} (4828 ms)
+ok   flicks down: {"frames":418,"worst":6014,"late":53,"from":3662,"to":18070,"back":0,"backBy":0,"big":[[21,607],[22,481],[23,927],[39,1951],[99,2438],[116,1303]]} (32987 ms)
+ok   sharp again: {"bar":"× › من ٢٩٢ ‹ ","top":18070,"left":0,"h":158024,"w":[390,390],"msg":"","pics":[["IMG",1134,378],["CANVAS",0,378]],"zoom":1} (4747 ms)
