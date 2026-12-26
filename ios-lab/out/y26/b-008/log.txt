@@ -12,3 +12,6 @@ memory: Khizana [69137]: 64-bit    Footprint: 101 MB (16384 bytes per page)     
 == slide
 ok   a book: {"value":41,"max":205,"label":"٤٢ / ٧","page":41,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[634,1050]} (17908 ms)
 ok   a tap at a quarter of the way: {"value":50,"max":205,"label":"٥١ / ٧","page":50,"focus":false,"jump":"عُد إلى ص ٤٢ ","box":[116,1035,654,30],"thumb":[606,1050]} (3516 ms)
+ok   drawn by its circle to the middle: {"value":103,"max":205,"label":"١٠٤ / ٧","page":103,"focus":false,"jump":"عُد إلى ص ٥١ ","box":[116,1035,654,30],"thumb":[441,1050]} (4104 ms)
+ok   drawn from beside its circle: {"value":165,"max":205,"label":"١٦٦ / ٧","page":165,"focus":false,"jump":"عُد إلى ص ١٠٤ ","box":[116,1035,654,30],"thumb":[248,1050]} (5149 ms)
+ok   read on: it follows: [165,{"value":189,"max":205,"label":"","page":189,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[174,1165]}] (10187 ms)
