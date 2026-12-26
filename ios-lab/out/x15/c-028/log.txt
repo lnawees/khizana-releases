@@ -40,3 +40,23 @@ FAIL at rest nothing moves: page: null is not an object (evaluating 'document.qu
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:19:55
+ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top drawer-open","touchsel android ios phone","touchsel android ios phone"] (3378 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
+ok   turn it by a swipe: ["? | ","? | "] (2237 ms)
+ok   three more, quickly: ? |  (3369 ms)
+ok   a swipe taken back: stays (1944 ms)
+FAIL hold a word: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1059 ms)
+FAIL back to one long page: not there: [data-act=menu] «الخط»
+6 failed
+memory: Khizana [38191]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [38284]: 64-bit    Footprint: 145 MB (16384 bytes per page) com.apple.WebKit.WebContent [55670]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+== zoomcap
+ok   home (11214 ms)
+ok   css zoom: {"cap":true,"supports":true,"ua":"pleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","a":[0,66.7,200,300],"b":[10,106.7,50,30],"c":[20,156.7,50,30],"words":[24,66,24.7,20.7],"lines":[[24,66,24.7,20.7]],"off":[200,10,40,50,200],"box":[450,300,300],"css":"200px 20px","at":{"b as standard (52, 180)":"kzb","b as old (35, 122)":"kzs"},"caret":null,"scrolled":[0,26.7,200,300],"near":[10,66.7,50,30]} (489 ms)
+all well
