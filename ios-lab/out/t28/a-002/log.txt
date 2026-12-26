@@ -5,3 +5,11 @@ FAIL one long page: «التنزيلات», and back: {"view":"reader","id":1,"r
      {"view":"reader","id":1,"read":38,"page":38,"o":38,"y":195,"flow":true,"n":23,"w":820,"whole":false}
 FAIL another book over it, and back: page: undefined is not an object (evaluating 'o.id') @
 @tauri://localhost/js/lab-hook.js:23:55
+FAIL the other way chosen in the book over it, and back: page: undefined is not an object (evaluating 'o.id') @
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL chosen again in it: the words stay: {"view":"reader","id":1,"read":44,"page":44,"o":19,"y":1,"flow":true,"n":24,"w":820,"whole":false}
+     {"view":"reader","id":1,"read":44,"page":44,"o":6,"y":107,"flow":false,"n":1,"w":820,"whole":false}
+ok   page by page: «التنزيلات», and back: {"view":"reader","id":1,"read":44,"page":44,"o":6,"y":107,"flow":false,"n":1,"w":820,"whole":false,"mid":"downloads"}
+     {"view":"reader","id":1,"read":44,"page":44,"o":6,"y":107,"flow":false,"n":1,"w":820,"whole":false} (6130 ms)
+FAIL another book over it, and back: page: undefined is not an object (evaluating 'o.id') @
+@tauri://localhost/js/lab-hook.js:23:55
