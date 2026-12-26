@@ -149,3 +149,8 @@ ok   the search box: {"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","
 ok   words: [{"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي","BUTTON:ذكر مقتل الحسين (عليه السلام) ","BUTTON:كتاب اللطيف في التصنيف: مقتل ا","BUTTON:ابحث عن «مقتل الحسين» في نصوص "]] (2946 ms)
 ok   search: [993,{"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,1123]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit: مقتل الحسين الموفق الخوارزمي "]] (2926 ms)
 ok   scroll the results: {"frames":153,"worst":281,"late":6,"from":0,"to":1661,"back":0,"backBy":0,"big":[]} (2945 ms)
+ok   back: {"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,1123]} (2296 ms)
+all well
+memory: Khizana [18281]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [18366]: 64-bit    Footprint: 134 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (5846 ms)
