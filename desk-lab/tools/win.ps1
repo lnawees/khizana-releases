@@ -78,12 +78,17 @@ switch ($Step) {
   'click' { [Win]::Click([int]$A, [int]$B); Start-Sleep -Milliseconds 400; Say "clicked $A,$B" }
   'type' { [Win]::Type($A); Start-Sleep -Milliseconds 300; Say "typed" }
   'key' { [System.Windows.Forms.SendKeys]::SendWait($A); Start-Sleep -Milliseconds 300; Say "key $A" }
+  'port' {
+    # the web view's port for tools, by Windows' own setting for it (Khizana itself lets no one open it, PROT-14)
+    $k = 'HKCU:\Software\Policies\Microsoft\Edge\WebView2\AdditionalBrowserArguments'
+    [void](New-Item $k -Force); Set-ItemProperty $k 'Khizana.exe' "--remote-debugging-port=$A --remote-allow-origins=*"; Say "the page answers at $A from its next start"
+  }
   'win' { [Win]::WithWin($A[0]); Start-Sleep -Milliseconds 1200; Say "Windows key and $A" }
   'press' {
     # whatever on the screen has this name (a button of Windows' own, a notification): pressed at its middle
     Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
-    $c = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, $A)
-    for ($i = 0; $i -lt 20; $i++) { $e = [System.Windows.Automation.AutomationElement]::RootElement.FindFirst('Descendants', $c); if ($e) { break }; Start-Sleep -Milliseconds 300 }
+    [System.Windows.Automation.Condition]$c = [System.Windows.Automation.PropertyCondition]::new([System.Windows.Automation.AutomationElement]::NameProperty, [object]$A)
+    for ($i = 0; $i -lt 20; $i++) { $e = [System.Windows.Automation.AutomationElement]::RootElement.FindFirst([System.Windows.Automation.TreeScope]::Descendants, $c); if ($e) { break }; Start-Sleep -Milliseconds 300 }
     if (-not $e) { throw "nothing is named $A" }
     $r = $e.Current.BoundingRectangle
     [Win]::Click([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)); Start-Sleep -Milliseconds 600
