@@ -143,3 +143,10 @@ all well
 memory: Khizana [58697]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [58702]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
 == held
 ok   the Quran, page 5: 130 (15441 ms)
+ok   still 800 at 0.25,0.36: [[2,26],1,7] (3511 ms)
+ok   still 800 at 0.52,0.36: [[2,26],1,7] (3327 ms)
+ok   still 800 at 0.37,0.58: [[2,27],1,7] (3345 ms)
+ok   still 1600 at 0.25,0.36: [[2,26],1,7] (4174 ms)
+ok   still 1600 at 0.52,0.36: [[2,26],1,7] (4151 ms)
+ok   still 1600 at 0.37,0.58: [[2,27],1,7] (4138 ms)
+ok   trembling 900 at 0.25,0.36: [[2,26],1,7] (4664 ms)
