@@ -23,3 +23,9 @@ ok   its whole pages: [{"top":6,"ps":"16.5px","leaf":true,"tall":[759,759,759],"
 all well
 memory: Khizana [71674]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [71679]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
 == held
+ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (13328 ms)
+ok   read at once: [522,["reader",2,"","touchsel android ios phone fixed bover mfull"],[]] (4877 ms)
+ok   page 5: 130 (2536 ms)
+ok   still 800 at 0.25,0.36: [[2,26],5,7] (3318 ms)
+ok   still 800 at 0.52,0.36: [[2,26],4,7] (3291 ms)
+ok   still 800 at 0.37,0.58: [[2,27],5,7] (3300 ms)
