@@ -151,3 +151,5 @@ ok   a press with the tools never opened: [{"top":2295,"w":808,"strokes":58,"liv
 memory: Khizana [65025]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [65075]: 64-bit    Footprint: 201 MB (16384 bytes per page) com.apple.WebKit.WebContent [70859]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == behind
 ok   home: [820,1123,1697] (68396 ms)
+ok   a short window: {"box":{"x":90,"y":724,"w":640,"h":399,"sh":399,"ch":399},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (47143 ms)
+ok   a notice: {"box":{"x":90,"y":1008,"w":640,"h":115,"sh":115,"ch":115},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (12656 ms)
