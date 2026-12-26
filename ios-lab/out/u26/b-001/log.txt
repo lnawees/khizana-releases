@@ -306,3 +306,4 @@ ok   a press with the tools never opened: [{"top":2295,"w":808,"strokes":17,"liv
 memory: Khizana [74498]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [74693]: 64-bit    Footprint: 198 MB (16384 bytes per page) com.apple.WebKit.WebContent [82054]: 64-bit    Footprint: 140 MB (16384 bytes per page) 
 == after
 ok   home: [820,1123,1697] (67524 ms)
+ok   a window: [{"after":0,"open":true,"first":424,"second":424,"log":"7178 touchstart | 7241 scroll | 7362 touchend | 7600 scroll"},{"after":500,"open":false,"first":424,"second":424,"log":"18155 touchstart | 18309 touchend | 18602 scroll"},{"after":1500,"open":false,"first":424,"second":424,"log":"27737 touchstart | 27946 touchend | 28026 scroll"}] (32753 ms)
