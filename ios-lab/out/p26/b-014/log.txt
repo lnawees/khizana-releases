@@ -186,3 +186,12 @@ ok   its whole pages: [{"top":6,"ps":"21px","leaf":true,"tall":[754,1148,1148],"
 all well
 memory: Khizana [17435]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [17508]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
 == lines
+ok   a book: 392 (11365 ms)
+ok   its lines: {"lines":235,"full":142,"past":0,"short":0,"most":[]} (2499 ms)
+ok   further on: {"lines":230,"full":136,"past":0,"short":0,"most":[]} (2349 ms)
+ok   its footnotes: {"lines":104,"full":74,"past":0,"short":0,"most":[]} (2325 ms)
+ok   a prayer: {"lines":231,"full":185,"past":0,"short":0,"most":[]} (2155 ms)
+ok   the press: {"lines":47,"pages":9,"off":0,"most":[]} (13290 ms)
+all well
+memory: Khizana [19430]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [19446]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+== monkey
