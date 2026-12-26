@@ -149,3 +149,10 @@ ok   smaller from bigger: the same page: ["6 6 6 6 · 7175 11493 5577 6972","6 6
 all well
 memory: Khizana [4781]: 64-bit    Footprint: 76 MB (4096 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [4836]: 64-bit    Footprint: 93 MB (4096 bytes per page) 
 == pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:جديد\nالأدوات العلمية","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","soon:المزيد","settings:الإعدادات"] (16116 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (2785 ms)
+ok   books: {"off":[],"wide":0,"top":0} (4604 ms)
+ok   notes: {"off":[],"wide":0,"top":0} (3824 ms)
+ok   tools: {"off":[],"wide":0,"top":0} (3467 ms)
+ok   libraries: {"off":[],"wide":0,"top":0} (3450 ms)
+ok   more: {"off":[],"wide":0,"top":0} (2758 ms)
