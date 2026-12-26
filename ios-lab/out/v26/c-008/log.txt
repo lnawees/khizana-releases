@@ -1,0 +1,74 @@
+== /tmp/kc-48912.txt     1150
+24:    3650 Thread_817276   DispatchQueue_1: com.apple.main-thread  (serial)
+101:    3650 Thread_817285
+105:    3650 Thread_817287: JavaScriptCore libpas scavenger
+121:    3555 Thread_821856: JIT Worklist Helper Thread
+131:    1110 Thread_821334: Heap Helper Thread
+144:    1110 Thread_821335: Heap Helper Thread
+== /tmp/kc-63692.txt     2475
+24:    248 Thread_850760: Main Thread   DispatchQueue_<multiple>
+1105:    248 Thread_850767: JavaScriptCore libpas scavenger
+1111:    248 Thread_850768
+1115:    248 Thread_850826: JIT Worklist Helper Thread
+1125:    248 Thread_850859: Heap Helper Thread
+1135:    248 Thread_850860: Heap Helper Thread
+1145:    248 Thread_850915
+1149:    247 Thread_850765
+1154:    247 Thread_850766
+1159:    245 Thread_850870
+1164:    243 Thread_850901
+1169:    233 Thread_850914
+1173:    226 Thread_850857: JIT Worklist Helper Thread
+1183:    214 Thread_850821
+1187:    211 Thread_850858: JIT Worklist Helper Thread
+1197:    210 Thread_850822
+1202:    106 Thread_850902
+1206:    7 Thread_<multiple>   DispatchQueue_65: com.apple.WebKit.WebContent.RemoteLayerTreeDrawingArea.CommitQueue  (serial)
+1222:    2 Thread_850821   DispatchQueue_1138: org.webkit.ImageDecoder  (serial)
+1236:    2 Thread_850822   DispatchQueue_1141: org.webkit.ImageDecoder  (serial)
+1250:    2 Thread_850901   DispatchQueue_1140: org.webkit.ImageDecoder  (serial)
+1264:    2 Thread_850901   DispatchQueue_1137: org.webkit.ImageDecoder  (serial)
+1305:    2 Thread_850902   DispatchQueue_1139: org.webkit.ImageDecoder  (serial)
+1319:    2 Thread_850902   DispatchQueue_1136: org.webkit.ImageDecoder  (serial)
+1364:    1 Thread_850870   DispatchQueue_1151: org.webkit.ImageDecoder  (serial)
+1378:    1 Thread_850870   DispatchQueue_1150: org.webkit.ImageDecoder  (serial)
+1392:    1 Thread_850901   DispatchQueue_1153: org.webkit.ImageDecoder  (serial)
+1406:    1 Thread_850902   DispatchQueue_1142: org.webkit.ImageDecoder  (serial)
+== /tmp/fk-down-60217.txt     4742
+24:    3302 Thread_843105: Main Thread   DispatchQueue_<multiple>
+3430:    3302 Thread_843111
+3435:    3302 Thread_843113: JavaScriptCore libpas scavenger
+3458:    3302 Thread_843141: JIT Worklist Helper Thread
+3478:    3302 Thread_843152: Heap Helper Thread
+3488:    3302 Thread_843153: Heap Helper Thread
+3498:    3302 Thread_843291
+3502:    3300 Thread_843114
+3507:    3298 Thread_843198
+3512:    3292 Thread_843154
+3517:    551 Thread_843147: JIT Worklist Helper Thread
+3527:    9 Thread_<multiple>   DispatchQueue_65: com.apple.WebKit.WebContent.RemoteLayerTreeDrawingArea.CommitQueue  (serial)
+3549:    6 Thread_<multiple>   DispatchQueue_40: com.apple.IPC.ReceiveQueue  (serial)
+3594:    1 Thread_843154   DispatchQueue_90: com.apple.IPC.ReceiveQueue  (serial)
+== /tmp/fk-down-65641.txt     6828
+24:    2800 Thread_855121: Main Thread   DispatchQueue_<multiple>
+5337:    2800 Thread_855129: JavaScriptCore libpas scavenger
+5350:    2800 Thread_855198: JIT Worklist Helper Thread
+5374:    2800 Thread_855222: Heap Helper Thread
+5397:    2800 Thread_855223: Heap Helper Thread
+5425:    2800 Thread_855296
+5429:    2793 Thread_855127
+5434:    2791 Thread_855206
+5439:    2791 Thread_855279
+5444:    2790 Thread_855295
+5449:    2430 Thread_855210: JIT Worklist Helper Thread
+5459:    1123 Thread_855211: JIT Worklist Helper Thread
+5469:    25 Thread_<multiple>   DispatchQueue_65: com.apple.WebKit.WebContent.RemoteLayerTreeDrawingArea.CommitQueue  (serial)
+5490:    8 Thread_<multiple>   DispatchQueue_40: com.apple.IPC.ReceiveQueue  (serial)
+5525:    1 Thread_855206   DispatchQueue_14: com.apple.root.default-qos.overcommit  (concurrent)
+5535:    1 Thread_855295   DispatchQueue_90: com.apple.IPC.ReceiveQueue  (serial)
+total 3432
+drwxr-xr-x   5 runner  wheel      160 Dec 26 21:57 .
+drwxr-xr-x  43 runner  wheel     1376 Dec 26 21:57 ..
+-rw-r--r--   1 runner  wheel     3724 Dec 26 21:57 log.txt
+-rw-r--r--   1 runner  wheel  1314505 Dec 26 21:57 raw-down.txt
+-rw-r--r--   1 runner  wheel   435953 Dec 26 21:57 raw-klib.txt
