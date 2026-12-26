@@ -18,11 +18,12 @@ async function sheet(d) {
   }
   return null;
 }
+// (by the top of the system's window, in its middle: slowly at first, as a finger does)
 const down = async (d) => {
   const r = await sheet(d), size = (await d.ask('GET', `${d.s}/window/size`)).value;
-  const x = r ? r.x + r.width / 2 : size.width / 2, y = r ? Math.max(r.y + 4, 20) : 70;
-  await d.draw([[x - d.off.x, y - d.off.y], [x - d.off.x, Math.min(size.height - 10, y + 620) - d.off.y, 260]]);
-  return { r, size };
+  const x = size.width / 2, y = r ? Math.max(r.y - 16, 30) : 60, to = Math.min(size.height - 10, y + size.height * 0.75);
+  await d.draw([[x - d.off.x, y - d.off.y], [x - d.off.x, y + 40 - d.off.y, 160], [x - d.off.x, to - d.off.y, 320]]);
+  return { r, size, from: [x, y], to };
 };
 const button = async (d, names) => {
   for (const n of names) {
