@@ -10,3 +10,7 @@ memory: Khizana [68827]: 64-bit    Footprint: 121 MB (16384 bytes per page)     
 == duas
 ok   the tool: 1 (9502 ms)
 ok   a long text: [36,12878] (2760 ms)
+ok   ten flicks down: {"frames":802,"from":0,"to":11755,"moved":-11755,"fast":325,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":235} (17026 ms)
+ok   seen: 1 (799 ms)
+ok   ten flicks up: {"frames":814,"from":11755,"to":0,"moved":11755,"fast":355,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":170} (17005 ms)
+ok   to its end at once: 0 (1488 ms)
