@@ -1,3 +1,16 @@
 System Integrity Protection status: disabled.
 13:44  up 3 mins, 1 user, load averages: 23.67 31.03 15.01
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+13:44  up 3 mins, 1 user, load averages: 19.02 29.64 14.80
+ %CPU %MEM ELAPSED COMM
+ 96.1 11.1   00:07 /opt/homebrew/opt/ruby@3.4/bin/ruby
+ 44.8  0.4   00:44 /System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+ 22.9  0.3   00:10 /System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+  2.5  0.4   03:12 /usr/libexec/dasd
+  1.7  0.3   00:44 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+  1.6  0.5   00:05 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents
+  1.2  0.2   03:00 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  0.9  0.3   03:05 /usr/libexec/secd
+  0.9  0.1   03:12 /usr/sbin/cfprefsd
+  0.8  0.1   03:12 /usr/libexec/warmd
+  0.6  0.0   00:14 bash
