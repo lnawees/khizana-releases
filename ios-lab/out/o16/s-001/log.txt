@@ -1,0 +1,28 @@
+21:43  up 6 mins, 1 user, load averages: 11.00 19.30 12.52
+4
+15032385536
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 4096 bytes)
+Pages free:                               46544.
+Pages active:                            815726.
+Pages inactive:                         1674076.
+Pages speculative:                       798659.
+Pages throttled:                              0.
+Pages wired down:                        334374.
+Pages purgeable:                          16285.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner            3126  38.3  0.2 34814796  33092   ??  R<    9:42PM   0:34.12 node rel/ios-lab/lab.mjs o16
+runner            3580  32.7  0.1 33752040  15124   ??  U     9:42PM   0:01.62 /usr/libexec/duetexpertd
+root               111  19.8  0.3 33813064  44036   ??  Us    9:37PM   0:25.67 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+root               122  14.9  0.1 33707020  14500   ??  Ss    9:37PM   0:12.67 /usr/libexec/opendirectoryd
+root               279  13.5  1.1 40620832 157944   ??  Us    9:37PM   0:22.99 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root                88  12.5  0.1 33668440   7948   ??  Ss    9:37PM   0:13.89 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+runner             494   7.1  0.1 33694400  12412   ??  U     9:37PM   0:02.21 /usr/libexec/triald
+runner            2967   3.9  0.1 33711988  17156   ??  S     9:41PM   0:02.37 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdw
+runner            2620   3.3  0.1 33712040  16092   ??  S     9:41PM   0:03.81 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdw
+runner            4447   3.2  0.1 33711960  13504   ??  S     9:43PM   0:00.31 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdw
+runner            4529   2.7  0.0 34130872   1052   ??  S<s   9:43PM   0:00.01 bash /tmp/lab/bin/s-001/run.sh
+runner            3277   2.7  0.1 33711988  15748   ??  S     9:42PM   0:02.38 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdw
+runner            3452   2.6  0.1 33711988  15396   ??  S     9:42PM   0:00.96 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdw
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
