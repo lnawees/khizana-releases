@@ -104,3 +104,13 @@ FAIL a press with the tools never opened: page: null is not an object (evaluatin
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:21:55
+24 failed
+memory: Khizana [32366]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [32455]: 64-bit    Footprint: 138 MB (16384 bytes per page) com.apple.WebKit.WebContent [55097]: 64-bit    Footprint: 154 MB (16384 bytes per page) 
+11:14:49.133 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:55.399 ["resize","820x811"]
+11:14:58.535 ["resize","820x1123"]
+11:15:03.539 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:03.573 ["warn","[TAURI] Couldn't find callback id 1065312190. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+== killedlog
+ok   the program: 1 (16564 ms)
+ok   a long prayer: 1 (4740 ms)
