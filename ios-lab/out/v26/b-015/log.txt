@@ -106,3 +106,21 @@ ok   the bars away, a page turned: {"page":[820,1180],"screen":[820,1180],"env":
 ok   on its side: {"page":[1180,763],"screen":[820,1180],"env":"0px 0px 0px 0px","cls":"touchsel android ios fixed wbar","mushaf":"241,-11825,619,-11252","drawn":null,"foot":"281,-11276,579,-11261","pager":"32,695,828,763","top":"0,38,1180,102","sheet":null,"sizes":["40356:1180x820","41299:1180x763"]} (8402 ms)
 ok   upright again: {"page":[820,1180],"screen":[820,1180],"env":"0px 0px 25px 0px","cls":"touchsel android ios fixed phone bover mfull mglass","mushaf":"0,0,820,1180","drawn":"21|||01white|mph||@820x1180@2","foot":"111,1151,695,1166","pager":"0,1180,820,1304","top":"0,-56,820,0","sheet":null,"sizes":["48908:820x1123","49699:820x1123"]} (7730 ms)
 ok   another book, «صفحة كاملة»: {"page":[820,1148],"screen":[820,1180],"env":"0px 0px 0px 0px","cls":"touchsel android ios fixed phone bover mfull","mushaf":null,"drawn":null,"foot":null,"pager":"0,1148,820,1247","top":"0,-56,820,0","sheet":null,"sizes":["56379:820x1148"]} (5227 ms)
+ok   the home page: {"page":[820,1123],"screen":[820,1180],"env":"0px 0px 0px 0px","cls":"touchsel android ios phone ptr-top","mushaf":null,"drawn":null,"foot":null,"pager":null,"top":"0,0,820,58","sheet":null,"sizes":["61908:820x1123"]} (5306 ms)
+all well
+memory: Khizana [60389]: 64-bit    Footprint: 118 MB (16384 bytes per page)     phys_footprint: 118 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [60410]: 64-bit    Footprint: 162 MB (16384 bytes per page) 
+19:43:33.083 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+19:43:42.878 ["resize","820x811"]
+19:43:59.394 ["resize","820x1123"]
+19:44:19.454 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+19:44:31.344 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+19:45:42.898 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+19:45:54.262 ["resize","820x1180"]
+19:46:14.377 ["resize","820x843"]
+19:46:19.585 ["resize","820x1180"]
+19:46:27.671 ["resize","1180x820"]
+19:46:28.608 ["resize","1180x763"]
+19:46:35.813 ["resize","820x1123"]
+19:46:35.925 ["resize","820x1123"]
+19:46:42.633 ["resize","820x1148"]
+19:46:48.138 ["resize","820x1123"]
