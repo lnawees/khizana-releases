@@ -347,3 +347,10 @@ memory: Khizana [47233]: 64-bit    Footprint: 95 MB (16384 bytes per page)     p
 == wins
 ok   a book: 690 (20975 ms)
 ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5776 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي مثير الأحزان المقصد الثالث في الأمور اللاحقة لقتله وشرح سبى ذريته وأهله صفحة ٩٤ ( وقد ختمت كتابي هذا بأبيات ابن زيدون المغربي فهي ) ( تنفذ في كبد ا"]] (3823 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:مثير الأحزان المقصد الثالث في الأمور الل","winclose:","winto:المقصد الثالث في الأمور اللاحقة لقتله وش"],["reader","٢","finger",[]]] (3567 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «مثير الأحزان» أعده "]] (3534 ms)
+all well
+memory: Khizana [47233]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [47241]: 64-bit    Footprint: 176 MB (16384 bytes per page) com.apple.WebKit.WebContent [52829]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (24645 ms)
