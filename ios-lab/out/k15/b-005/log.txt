@@ -322,3 +322,5 @@ memory: Khizana [17853]: 64-bit    Footprint: 76 MB (4096 bytes per page)     ph
 ok   home: 1 (5262 ms)
 ok   the window of files: {"y":69,"x":0,"width":393,"height":108} (9731 ms)
 ok   drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting"] (5913 ms)
+ok   again, and its own button: ["waiting","إلغاء",[]] (8190 ms)
+ok   «حفظ باسم», drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting","its file is still there"] (10828 ms)
