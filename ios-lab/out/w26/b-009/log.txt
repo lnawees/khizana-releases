@@ -14,3 +14,13 @@ ok   its lines: {"lines":282,"full":233,"past":0,"short":0,"most":[]} (2631 ms)
 ok   further on: {"lines":166,"full":133,"past":0,"short":0,"most":[]} (2634 ms)
 ok   its footnotes: {"lines":122,"full":109,"past":0,"short":0,"most":[]} (2678 ms)
 ok   a prayer: {"lines":373,"full":327,"past":0,"short":0,"most":[]} (2711 ms)
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+1 failed
+memory: Khizana [80777]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [80826]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== first
+ok   opens: 9676 ms (9676 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (778 ms)
+ok   first screen: 1 (2396 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (3554 ms)
+ok   type: قارئ (2372 ms)
+ok   go on: {"still":false,"ev":["touchstart@157 welname","touchend@212 welname","mousemove@392 welname y341","mousedown@394 welname y341","focusin@400 welname","mouseup@404 welname y341","click@404 welname y341","resize@944 504","focusin@4430 welname","dom@4431 2","touchstart@6155 welgo","touchend@6226 welgo","mousemove@6229 welgo y460","mousedown@6230 welgo y460","focusout@6231 welname","mouseup@6232 welgo y460","click@6232 welgo y460","dom@6254 29","resize@6344 778"]} (1197 ms)
