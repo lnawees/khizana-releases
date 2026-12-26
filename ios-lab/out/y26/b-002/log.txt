@@ -83,3 +83,46 @@ all well
 memory: Khizana [23127]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [23152]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == turnlog
 ok   a book on its side: ["6","عاريةمنالثياب،والأجسادالمكرم",37,1180] (19762 ms)
+ok   turned PORTRAIT: ["6","عاريةمنالثياب،والأجسادالمكرم",37,1180]
+  3: 37 1180 top 7613 over 0 0-10 high 123228 raw 1 idx 6
+  400:     resize 820
+  701: 37 820 top 7613 over 5222 0-10 high 120099 raw 7 idx 6
+  805:     scroll main 7613
+  805: 37 820 top 7613 over 5222 0-10 high 120099 raw 6 idx 6
+  863: 37 820 top 7613 over 5222 0-15 high 120099 raw 9 idx 7
+  891: 37 820 top 7613 over 5222 0-15 high 120099 raw 8 idx 7
+  948: 37 820 top 7613 over 5222 0-15 high 120099 raw 7 idx 7
+  1023: 37 820 top 7613 over 5222 0-15 high 120099 raw 6 idx 7
+  1091: 37 820 top 7613 over 5222 0-15 high 120099 raw 5 idx 7
+  1157: 37 820 top 7613 over 5222 0-15 high 120099 raw 4 idx 7
+  1224: 37 820 top 7613 over 5222 0-15 high 120099 raw 3 idx 7
+  1296: 37 820 top 7613 over 5222 0-15 high 120099 raw 2 idx 7
+  1369: 37 820 top 7613 over 5222 0-15 high 120062 raw 1 idx 7
+  1446: 37 820 top 7613 over 5222 0-15 high 120062 raw 0 idx 7 (5387 ms)
+ok   turned LANDSCAPE: ["6","المعظمةعاريةمنالثياب،والأجسا",37,820]
+  1: 37 820 top 7613 over 5222 0-15 high 120062 raw 0 idx 7
+  415:     resize 1180
+  6208: -5 1180 top 7637 over 0 0-15 high 125899 raw 6 idx 7
+  845: -5 1180 top 7637 over 0 0-15 high 125899 raw 6 idx 7
+  911:     orientationchange 1180
+  1072:     scroll main 7637
+  1106: -5 1180 top 7637 over 0 0-15 high 125899 raw 6 idx 6 (5573 ms)
+ok   farther: ["62","عابدافخرجإليهيزيدبنالمغفلفات",281,1180] (7220 ms)
+ok   turned PORTRAIT: ["62","عابدافخرجإليهيزيدبنالمغفلفات",281,1180]
+  1: 281 1180 top 54094 over 43824 53-65 high 195361 raw 5 idx 61
+  432:     resize 820
+  802: 281 820 top 54094 over 48908 53-65 high 193110 raw 9 idx 61
+  862:     orientationchange 820
+  927:     scroll main 54094
+  928: 281 820 top 54094 over 48908 53-65 high 193110 raw 8 idx 61
+  1017: 281 820 top 54094 over 48908 53-70 high 193073 raw 11 idx 61
+  1051: 281 820 top 54094 over 48945 53-70 high 193073 raw 10 idx 61
+  1126: 281 820 top 54094 over 48945 53-70 high 193073 raw 9 idx 61
+  1200: 281 820 top 54094 over 48945 53-70 high 193073 raw 8 idx 61
+  1270: 281 820 top 54094 over 48945 53-70 high 193073 raw 7 idx 61
+  1348: 281 820 top 54094 over 48945 53-70 high 193073 raw 6 idx 61
+  1429: 281 820 top 54094 over 48945 53-70 high 193073 raw 5 idx 61
+  1501: 281 820 top 54094 over 48945 53-70 high 193073 raw 4 idx 61
+  1574: 281 820 top 54094 over 48982 53-70 high 193073 raw 3 idx 61
+  1679: 281 820 top 54094 over 48982 53-70 high 193073 raw 2 idx 61
+  1754: 281 820 top 54094 over 48982 53-70 high 193073 raw 1 idx 61 (5455 ms)
