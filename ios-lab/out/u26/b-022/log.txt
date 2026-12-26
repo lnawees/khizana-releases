@@ -12,3 +12,7 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [37964]: 64-bit    Footprint: 109 MB (16384 bytes per page)     phys_footprint: 109 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [38021]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
 == glass
+     asked: null
+ok   Khizana: {"page":[820,1123],"screen":[820,1180],"env":"0px 0px 0px 0px","cls":"touchsel android ios phone ptr-top","mushaf":null,"drawn":null,"foot":null,"pager":null,"top":"0,0,820,58","sheet":null,"sizes":[]} (26282 ms)
+ok   the Quran, its page alone: {"page":[820,1180],"screen":[820,1180],"env":"0px 0px 25px 0px","cls":"touchsel android ios phone fixed bover mfull mglass","mushaf":"0,0,820,1180","drawn":"21|||01white|mph||@820x1180@2","foot":"111,1151,695,1166","pager":"0,1180,820,1304","top":"0,-56,820,0","sheet":null,"sizes":["5798:820x1180"]} (6717 ms)
+ok   a tap: its bars: {"page":[820,1180],"screen":[820,1180],"env":"0px 0px 25px 0px","cls":"touchsel android ios phone fixed bover mfull mglass mbars","mushaf":"0,0,820,1180","drawn":"21|||01white|mph||@820x1180@2","foot":"111,1151,695,1166","pager":"0,1056,820,1180","top":"0,0,820,56","sheet":null,"sizes":[]} (3649 ms)
