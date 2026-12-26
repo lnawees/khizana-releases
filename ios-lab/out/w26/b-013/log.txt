@@ -85,3 +85,10 @@ ok   back: ["library",null,null,"touchsel android ios phone ptr-top"] (2143 ms)
 2 failed
 memory: Khizana [37339]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [37401]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":410,"at":"١٥٢ / ٤٢٤ | ١٥٠ مقتل الحسين واستقبله الناس بهتاف واحد : مرحبا بابن رسول "} (16323 ms)
+ok   its lines: {"lines":243,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3728 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"393x759","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (10 ms)
+ok   down slowly: {"frames":119,"worst":84,"late":4,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (2063 ms)
+ok   down with a flick: {"frames":195,"worst":58,"late":7,"from":282,"to":2085,"back":0,"backBy":0,"big":[]} (3349 ms)
+ok   and five more, one after the other: {"frames":494,"worst":199,"late":21,"from":2085,"to":13742,"back":0,"backBy":0,"big":[[64,187]]} (10273 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (799 ms)
