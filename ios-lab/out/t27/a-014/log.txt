@@ -98,3 +98,13 @@ ok   allbooks, again:
        401 ms: 51 there; 20 came [coverbig:20641@647 | netpickall:20641@933 | coverbig:21610@647 | netpickall:21610@933 | coverbig:1534@647]; 1 went; 0 moved (5915 ms)
 ok   mybooks: 
        39 ms: 16 there (5870 ms)
+ok   notes: 
+       1 ms: 16 there
+       17 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 16 went; 0 moved (5805 ms)
+ok   news: 
+       7 ms: 1 there (5834 ms)
+ok   downloads: 
+       25 ms: 20 there (5661 ms)
+ok   settings: 
+       41 ms: 35 there
+       113 ms: 35 there; 1 came [pdfdelall:حذفها كلها@1672]; 1 went; 0 moved (5820 ms)
