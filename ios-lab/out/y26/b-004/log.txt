@@ -32,3 +32,19 @@ ok   A0, ended 700 ms after: {"killed":1,"took":1313,"was":{"inner":"820x1123","
        03:01:51.831 '
        03:01:47.574 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798254094277,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 ok   B1, ended 700 ms after: {"killed":1,"took":2881,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4096954,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4107380,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4107380,"vis":"visible"}} (19661 ms)
+       03:02:02.262 ended 820.0x1123.0 of 820.0 state 2
+       03:02:05.160 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:02:05.164 reload 820.0x1123.0 of 820.0 state 2
+       03:02:05.395 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       03:02:07.612 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:02:11.583 '
+       03:02:07.132 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798254113756,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   A2, ended 1300 ms after: {"killed":1,"took":1981,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4115930,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4126993,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4126993,"vis":"visible"}} (19823 ms)
+       03:02:22.120 ended 820.0x1123.0 of 820.0 state 2
+       03:02:24.943 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:02:25.192 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:02:25.195 reload 820.0x1123.0 of 820.0 state 0
+       03:02:27.473 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:02:31.329 '
+       03:02:27.045 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798254133694,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B3, ended 1300 ms after: {"killed":1,"took":2714,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4136108,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4146915,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4146915,"vis":"visible"}} (19751 ms)
