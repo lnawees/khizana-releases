@@ -119,3 +119,7 @@ ok   scrolled: {"frames":343,"worst":239,"late":15,"from":85557,"to":91603,"back
 ok   turned upright: the same words: [["المصائبوالمآتموكانتزينببنتعق",4,1180],["المصائبوالمآتموكانتزينببنتعق",4,820]] (7192 ms)
 ok   and back on its side: ["المصائبوالمآتموكانتزينببنتعق",4,1180] (6674 ms)
 ok   upright again: ["المصائبوالمآتموكانتزينببنتعق",4,820] (4501 ms)
+ok   scrolled on, and turned again: [["قالالراوي:وجاءشيخودنامننساءا",32,820],["قالالراوي:وجاءشيخودنامننساءا",6632,1180]] (8801 ms)
+all well
+memory: Khizana [57995]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [58273]: 64-bit    Footprint: 95 MB (16384 bytes per page) 
+== asleep
