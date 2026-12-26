@@ -51,3 +51,5 @@ memory: Khizana [47140]: 64-bit    Footprint: 81 MB (16384 bytes per page)     p
 00:44:55.945 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
 == given
 ok   ready: ["kz-one.txt 5501","kz-three.pdf 36413","kz-two.docx 4201"] (15311 ms)
+FAIL a text, Khizana open behind: the system shows no «خزانة»
+FAIL to the library: not there: [data-act=sharein][data-v=books] «»
