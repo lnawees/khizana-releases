@@ -134,3 +134,10 @@ ok   a tap and a double tap of it write nothing and zoom nothing: [{"top":2100,"
 ok   two fingers zoom: [{"top":2100,"w":305,"strokes":5,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages drawing bypen"},{"top":5671,"w":762,"strokes":5,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages drawing bypen"}] (8647 ms)
 ok   the pen again, in the middle of the page: [{"top":1579,"w":238,"strokes":5,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages drawing bypen"},{"top":1579,"w":238,"strokes":6,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages drawing bypen"}] (1888 ms)
 ok   a pen's strokes one after another: {"the pages alone":[5,1579,1579,1579,1579,1579,1579],"the document too":[5,1579,1579,1579,1579,1579,1579]} (23662 ms)
+ok   a tool chosen by a finger: it writes: [{"top":1579,"w":238,"strokes":16,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages drawing"},{"top":1579,"w":238,"strokes":17,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages drawing"}] (5277 ms)
+ok   the tools closed: a finger only moves: [{"top":1579,"w":238,"strokes":17,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages"},{"top":1148,"w":238,"strokes":17,"live":0,"notes":2,"on":"DIV","h":778,"cls":"pdfpages"}] (5253 ms)
+ok   closed and opened again: all of it is in the file: [{"top":1147,"w":238,"strokes":17,"live":0,"notes":2,"on":"DIV","h":778,"cls":"pdfpages"},"١٩",{"top":1116,"w":390,"strokes":17,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages"}] (8883 ms)
+ok   a press with the tools never opened: [{"top":1116,"w":390,"strokes":17,"live":0,"notes":2,"on":"BODY","h":778,"cls":"pdfpages"},{"top":1116,"w":390,"strokes":17,"live":0,"notes":2,"on":"DIV","h":778,"cls":"pdfpages"}] (1526 ms)
+2 failed
+memory: Khizana [62872]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [62985]: 64-bit    Footprint: 205 MB (16384 bytes per page) com.apple.WebKit.WebContent [63940]: 64-bit    Footprint: 171 MB (16384 bytes per page) 
+== held
