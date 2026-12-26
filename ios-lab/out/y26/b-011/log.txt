@@ -56,3 +56,7 @@ all well
 memory: Khizana [90218]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [90273]: 64-bit    Footprint: 100 MB (16384 bytes per page) 
 == turnglide
 ok   a book: [820,1123] (15717 ms)
+ok   at once: {"widths":[820,1180],"before":42.88,"first":42.79,"end":42.79,"far":[42.79,0],"speed":3.15,"frames":208} (6298 ms)
+ok   and back at once: {"widths":[1180,820],"before":43.94,"first":43.83,"end":43.83,"far":[43.83,0],"speed":1.48,"frames":210} (6566 ms)
+ok   half a second later: {"widths":[820,1180],"before":47.34,"first":47.3,"end":47.3,"far":[47.3,0],"speed":1.38,"frames":258} (7395 ms)
+ok   and back, going up: {"widths":[1180,820],"before":45.89,"first":45.9,"end":45.9,"far":[45.9,0],"speed":-0.6,"frames":269} (8353 ms)
