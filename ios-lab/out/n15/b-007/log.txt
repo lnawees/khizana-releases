@@ -35,3 +35,23 @@ FAIL a word of a book: its end drawn after 900 ms: no line
 2 failed
 memory: Khizana [42497]: 64-bit    Footprint: 148 MB (4096 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 193 MB com.apple.WebKit.WebContent [42646]: 64-bit    Footprint: 116 MB (4096 bytes per page) 
 == handles
+FAIL a book: not there: main [data-act=open] «»
+FAIL into it: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL its first word of a line held: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL its beginning moved up: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL its end moved down and in: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL the beginning drawn in from the edge: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (4088 ms)
+6 failed
+memory: Khizana [43923]: 64-bit    Footprint: 148 MB (4096 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 192 MB com.apple.WebKit.WebContent [43954]: 64-bit    Footprint: 115 MB (4096 bytes per page) 
+== mushaf
