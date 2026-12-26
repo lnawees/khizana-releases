@@ -72,3 +72,10 @@ ok   a short window: {"box":{"x":0,"y":379,"w":402,"h":399,"sh":399,"ch":399},"f
 ok   a notice: {"box":{"x":0,"y":663,"w":402,"h":115,"sh":115,"ch":115},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (10794 ms)
 ok   a book’s window: {"box":{"x":0,"y":491,"w":402,"h":287,"sh":287,"ch":287},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15221 ms)
 ok   the side menu: {"box":{"x":92,"y":0,"w":310,"h":778,"sh":778,"ch":778},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (12669 ms)
+FAIL a menu: not there: .ddbtn «»
+ok   a held book’s menu: no book seen (1326 ms)
+ok   the search’s suggestions: only on a wide page (29 ms)
+ok   the page still moves: [0,1107] (4381 ms)
+1 failed
+memory: Khizana [55174]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [55274]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+== home
