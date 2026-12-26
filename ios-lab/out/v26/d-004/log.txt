@@ -44,3 +44,4 @@ installed /tmp/given/Khizana.app
      asked: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
 Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
      asked: Open in “مكتبة خزانة”?
+FAIL the reader: waited 60000 ms: return !!document.querySelector('.overlay [data-act=open]')
