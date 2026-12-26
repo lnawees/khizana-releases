@@ -21,3 +21,9 @@ ok   a book: 613 (12000 ms)
 ok   into it: 1 (5586 ms)
 ok   a word: ["دقيق",{"s":"دقيق","n":4,"first":[531,352,386],"last":[496,352,386]}] (2765 ms)
 ok   the end down: {"finger":13669,"page":{"frames":500,"ms":14394,"worst":174,"at":8651,"late":64,"sel":0,"sels":[]},"from":"دقيق","n":[4,4],"to":"دقيق"} (15477 ms)
+ok   the end down, three points: {"finger":2295,"page":{"frames":140,"ms":3047,"worst":162,"at":612,"late":6,"sel":4,"sels":[1458,1609,1791,1873,1609,1791,1873]},"from":"دقيق","n":[4,72],"to":"دقيق يهدف إلى اكتشاف حقائق و قواعد عامة يمكن التأكد من صحتها"} (3972 ms)
+ok   the beginning up: {"finger":13599,"page":{"frames":501,"ms":14330,"worst":164,"at":8314,"late":65,"sel":1,"sels":[13391,13391]},"from":"دقيق يهدف إلى اكتشاف حقائق و قواعد عامة يمكن التأكد من صحتها","n":[72,null],"to":""} (15436 ms)
+ok   a tap: let go: [673,{"s":""}] (1294 ms)
+all well
+memory: Khizana [96483]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [96509]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+== marks
