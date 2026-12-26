@@ -197,3 +197,7 @@ memory: Khizana [75451]: 64-bit    Footprint: 63 MB (16384 bytes per page)     p
 == looks
 ok   home at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top night","letters":"14px"} (14277 ms)
 ok   a book at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mbars","letters":"22px"} (12891 ms)
+ok   its page alone: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mfull","letters":"18.25px"} (4759 ms)
+ok   by day: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull","letters":"21.25px"} (1364 ms)
+ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull mbars","letters":"21.25px"} (1791 ms)
+ok   and off: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"} (2056 ms)
