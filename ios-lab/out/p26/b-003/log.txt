@@ -108,3 +108,6 @@ ok   back to one long page: ? | المقصد الأول على سبيل التف
 all well
 memory: Khizana [72779]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 148 MB com.apple.WebKit.WebContent [72800]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
 == turnglide
+ok   a book: [820,1123] (23853 ms)
+ok   at once: {"widths":[820,860],"before":45.28,"first":45.24,"end":45.24,"far":[45.24,0],"speed":0.59,"frames":283} (8655 ms)
+ok   and back at once: {"widths":[860,820],"before":46.75,"first":46.68,"end":46.68,"far":[46.68,0],"speed":1.47,"frames":241} (6893 ms)
