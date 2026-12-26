@@ -12,6 +12,8 @@ const b = await chromium.launch();
 const c = await b.newContext({ viewport: VP, hasTouch: true, isMobile: true, deviceScaleFactor: 1 });
 await c.addInitScript(() => { const u = JSON.parse(localStorage.getItem('khizana.usage') || '{}'); u.off = true; localStorage.setItem('khizana.usage', JSON.stringify(u)); });
 const p = await c.newPage(), cdp = await c.newCDPSession(p);
+// (LATE=1: as an older iPhone: the pages move, and say so, before the page hears of a turn)
+if (process.env.LATE) await p.addInitScript(() => window.addEventListener('resize', () => document.querySelector('.reader [data-keep=main]')?.dispatchEvent(new Event('scroll')), true));
 p.on('pageerror', (e) => console.log('PAGE ERROR', e.message, String(e.stack).split('\n').slice(0, 3).join(' | ')));
 class Local {
   constructor() { this.kind = kind === 'wide' ? 'pad' : kind; this.n = 0; this.off = { x: 0, y: 0 }; this.local = true; this.out = process.env.OUT || '/tmp/lab-local'; }
