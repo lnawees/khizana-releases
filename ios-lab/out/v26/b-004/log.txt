@@ -88,3 +88,5 @@ ok   its whole pages, measured: [[6,"17px",777.42,778],[7,"16px",777.77,778],[8,
 all well
 memory: Khizana [53287]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 101 MB com.apple.WebKit.WebContent [53295]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
 == whole
+ok   a book: 478 (22463 ms)
+ok   its pages by scrolling: [{"whole":false,"i":30,"by":{"22.00":[174,0,0,0],"22.00 (last)":[24,0,0,0]}},{"whole":false,"i":90,"by":{"22.00":[115,0,0,0],"22.00 (last)":[52,0,0,0]}},{"whole":false,"i":150,"by":{"22.00":[109,0,0,0],"22.00 (last)":[13,0,0,0]}}] (7467 ms)
