@@ -48,3 +48,6 @@ memory: Khizana [17660]: 64-bit    Footprint: 94 MB (16384 bytes per page)     p
 23:21:06.770 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 23:24:25.750 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == pdflayers
+ok   Khizana: [820,1123,2] (6548 ms)
+ok   a PDF of a hundred pages: 18 (4611 ms)
+ok   as at 2.2: {"in":{"to":1778,"steps":9,"took":230,"gaps":[111,16,3,16,16,18,16,17,17,16,21,41,17,9,14,16,16,176,8,2,30]},"thrown":{"from":28248,"to":40801,"frames":331,"over34":26,"over100":1,"longest":109},"back":{"to":808,"steps":1,"took":63,"gaps":[63,31,7,15,17,16,18,16,16,17,17,16,17]}} (21013 ms)
