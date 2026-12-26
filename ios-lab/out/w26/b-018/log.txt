@@ -5,3 +5,54 @@ ok   the word: ["still: 502 hold | 504 329 | 1504 touchend -> [[2,26]]","trembli
 ok   the word, 40 ms later: ["still: 550 hold | 552 329 | 1504 touchend -> [[2,26]]","trembling: 543 hold | 545 329 | 1632 touchend -> [[2,26]]"] (9245 ms)
 ok   the page: ["still: 504 hold | 579 329 | 1505 touchend -> [[2,26]]","trembling: 501 hold | 579 329 | 1630 touchend -> [[2,26]]"] (9635 ms)
 ok   the page, 40 ms later: ["still: 542 hold | 612 329 | 1501 touchend -> [[2,26]]","trembling: 544 hold | 613 329 | 1640 touchend -> [[2,26]]"] (9569 ms)
+ok   the page, 90 ms later: ["still: 598 hold | 684 329 | 1499 touchend -> [[2,26]]","trembling: 595 hold | 681 329 | 1635 touchend -> [[2,26]]"] (9666 ms)
+ok   chosen already, held again: the word: [{"log":"548 hold | 550 329 | 905 touchend","verses":[[2,26]]},{"log":"543 hold | 927 touchend","verses":[[2,26]]}] (4658 ms)
+all well
+memory: Khizana [46052]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [46054]: 64-bit    Footprint: 94 MB (16384 bytes per page) 
+07:41:50.402 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.339 ["resize","750x364"]
+07:41:59.714 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.718 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.720 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.753 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.870 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.917 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.919 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.922 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.001 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.001 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.202 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.204 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.233 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:06.901 ["resize","402x778"]
+07:42:07.179 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:07.728 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:07.750 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:18.340 ["resize","750x364"]
+07:42:18.955 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.032 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.080 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.081 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.081 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.122 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.170 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:26.554 ["resize","402x778"]
+07:42:26.873 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:27.188 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:27.457 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:41.231 ["resize","750x364"]
+07:42:53.147 ["resize","402x778"]
+07:43:11.948 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:43:49.465 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:44:12.606 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:48:27.248 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:49:01.742 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:49:22.313 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:49:36.570 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+phone: iPhone 17 26.5 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
+Device already booted, nothing to do.
+
+
+real	0m45.829s
+user	0m0.192s
+sys	0m0.187s
