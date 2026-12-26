@@ -92,3 +92,11 @@ FAIL «صفحة كاملة», and the screen turned: page: null is not an object
 @tauri://localhost/js/lab-hook.js:23:55
 ok   home: {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false} (1129 ms)
 9 failed
+memory: Khizana [19654]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 94 MB com.apple.WebKit.WebContent [20506]: 64-bit    Footprint: 125 MB (16384 bytes per page) com.apple.WebKit.WebContent [23711]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+16:26:56.515 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+16:27:26.319 ["resize","402x511"]
+16:27:55.138 ["resize","402x778"]
+16:28:51.381 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+16:28:57.573 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+16:38:57.893 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== reader
