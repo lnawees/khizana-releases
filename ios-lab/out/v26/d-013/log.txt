@@ -8,3 +8,7 @@ ok   «كتبي» as a list: opens 3908 | 5 897 9 14 10 18 19 14, 72 rows (5663 
 ok   «كتبي» as a list, thrown on and on: {"went":28190,"rows":408,"left":1400,"twice":0,"empty":0,"frames":362,"over34":70,"longest":491} (16060 ms)
 ok   «كتبي» as a list: the menu of a book down there: {"opens":"86 | 3 127 36 15 16 17 16 17","same":true,"moved":0} (1677 ms)
 ok   «ملاحظاتي», a thousand notes: opens 164 | 2 371 24 19 17 17 17 17, 72 rows (1368 ms)
+ok   «ملاحظاتي», thrown on and on: {"went":30700,"rows":216,"left":1452,"twice":0,"empty":0,"frames":412,"over34":36,"longest":219} (9246 ms)
+ok   «أضف كتباً» of a shelf: opens 195 | 121 259 238 196 188 5 15 19, 72 rows (1953 ms)
+ok   its list thrown: {"rows":360,"at":14843,"of":18720,"open":true} (10911 ms)
+FAIL a tick there: {"ticked":true,"same":true,"moved":-8}
