@@ -51,3 +51,10 @@ ok   the tool: 1 (17369 ms)
 ok   a long text: [36,13080] (3547 ms)
 ok   ten flicks down: {"frames":824,"from":0,"to":11957,"moved":-11957,"fast":484,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":386} (22070 ms)
 ok   seen: 1 (2071 ms)
+ok   ten flicks up: {"frames":835,"from":11957,"to":0,"moved":11957,"fast":599,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":324} (22477 ms)
+ok   to its end at once: 0 (2934 ms)
+ok   up from its end: {"frames":693,"from":11957,"to":0,"moved":11957,"fast":546,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":316} (17955 ms)
+ok   seen again: 1 (2095 ms)
+all well
+memory: Khizana [23152]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [23437]: 64-bit    Footprint: 90 MB (16384 bytes per page) 
+== mushaf
