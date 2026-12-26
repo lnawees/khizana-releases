@@ -113,3 +113,7 @@ ok   back to one long page: ? | ٣٤ مقتل الحسين (ج١) جدّه ، ع
 2 failed
 memory: Khizana [1677]: 64-bit    Footprint: 66 MB (16384 bytes per page)     phys_footprint: 66 MB     phys_footprint_peak: 101 MB com.apple.WebKit.WebContent [1698]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
 == slide
+ok   a book: {"value":40,"max":357,"label":"٤١ / ٣٥٨","page":40,"focus":false,"jump":"","box":[116,690,236,30],"thumb":[319,705]} (14284 ms)
+ok   a tap at a quarter of the way: {"value":83,"max":357,"label":"٨٤ / ٣٥٨","page":83,"focus":false,"jump":"عُد إلى ص ٤١ ","box":[116,690,236,30],"thumb":[293,705]} (3529 ms)
+ok   drawn by its circle to the middle: {"value":179,"max":357,"label":"١٨٠ / ٣٥٨","page":179,"focus":false,"jump":"عُد إلى ص ٨٤ ","box":[116,690,236,30],"thumb":[234,705]} (3915 ms)
+ok   drawn from beside its circle: {"value":293,"max":357,"label":"٢٩٤ / ٣٥٨","page":293,"focus":false,"jump":"عُد إلى ص ١٨٠ ","box":[116,690,236,30],"thumb":[163,705]} (4937 ms)
