@@ -18,3 +18,8 @@ FAIL with all: {"full":668,"ks":1823,"ms":64,"off":328,"most":[[-1.674,"﴿فَ�
 4 failed
 memory: Khizana [29220]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 92 MB com.apple.WebKit.WebContent [29493]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":417,"at":"١٥١ / ٧ | ١٤٤ اللهوف في قتلى الطفوف السفر ثم إنه لبس ثوب ديبقي مرتفعا "} (13624 ms)
+ok   its lines: {"lines":221,"stretched":106,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3737 ms)
+ok   what is on it: {"cls":"touchsel night android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اللهوف في قتلى الطفوف السيد اب","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٢","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٧","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (17 ms)
+ok   down slowly: {"frames":128,"worst":106,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2346 ms)
+ok   down with a flick: {"frames":198,"worst":184,"late":4,"from":277,"to":2037,"back":0,"backBy":0,"big":[]} (3875 ms)
