@@ -36,3 +36,21 @@ ok   550 ms: yes touchstart@123 contextmenu*@625 touchend@687 mousedown@691 mous
      yes touchstart@170 contextmenu*@671 touchend@735 mousedown@738 mouseup@739 click@739
      yes touchstart@85 contextmenu*@588 touchend@642 mousedown@645 mouseup@647 click@647
      yes touchstart@110 contextmenu*@613 touchend@667 mousedown@669 mouseup@670 click@670 (12651 ms)
+ok   650 ms: yes touchstart@116 contextmenu*@618 touchend@772 mousedown@776 mouseup@777 click@777
+     yes touchstart@156 contextmenu*@657 touchend@805 mousedown@809 mouseup@811 click@812
+     yes touchstart@145 contextmenu*@645 touchend@804 mousedown@806 mouseup@807 click@807
+     yes touchstart@112 contextmenu*@625 touchend@759 mousedown@762 mouseup@763 click@763 (13114 ms)
+all well
+memory: Khizana [38138]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [38167]: 64-bit    Footprint: 142 MB (16384 bytes per page) 
+02:09:03.170 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:11:00.693 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:11:06.295 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:13:04.907 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:14:10.312 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:15:18.964 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:15:49.737 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:16:54.857 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:24:41.146 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:25:51.049 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:26:50.631 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1"]
+02:27:06.906 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1"]
