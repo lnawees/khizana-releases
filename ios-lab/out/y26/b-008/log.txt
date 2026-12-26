@@ -135,3 +135,8 @@ all well
 memory: clang++ [15281]: 64-bit    Footprint: 2433 KB (16384 bytes per page)     phys_footprint: 2449 KB     phys_footprint_peak: 2449 KB com.apple.WebKit.WebContent [15314]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
 == handles
 ok   a book: 603 (12810 ms)
+ok   into it: {"r":790,"x":772.8876953125,"y":277.015625,"w":34.224609375,"h":34,"t":"إليك"} (5549 ms)
+ok   its first word of a line held: ["إليك",{"s":"إليك","first":[790,260,294],"last":[756,260,294],"bar":1,"page":"reader"}] (6247 ms)
+ok   its beginning moved up: ["إليك",{"s":" إليك","first":[790,260,294],"last":[756,260,294],"bar":1,"page":"reader"}] (6995 ms)
+ok   its end moved down and in: [" إليك",{"s":" إليك لترضعيه . قالت : فجرى ا","first":[790,259,296],"last":[718,297,331],"bar":1,"page":"reader"}] (5066 ms)
+ok   the beginning drawn in from the edge: [" إليك لترضعيه . قالت : فجرى ا",{"s":" إليك لترضعيه . قالت : فجرى ا","first":[790,259,296],"last":[718,297,331],"bar":1,"page":"reader"}] (3401 ms)
