@@ -45,3 +45,8 @@ ok   ten flicks down: {"frames":778,"from":0,"to":11755,"moved":-11755,"fast":35
 ok   seen: 1 (634 ms)
 ok   ten flicks up: {"frames":758,"from":11755,"to":0,"moved":11755,"fast":266,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":145} (15537 ms)
 ok   to its end at once: 0 (1390 ms)
+ok   up from its end: {"frames":662,"from":11755,"to":0,"moved":11755,"fast":299,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":187} (13659 ms)
+ok   seen again: 1 (764 ms)
+all well
+memory: Khizana [62992]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [63000]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== press
