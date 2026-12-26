@@ -47,3 +47,6 @@ ok   in the side menu: {"lost":{"down":13,"up":13,"right":13},"all":{"down":[0,2
 ok   beside the side menu: {"lost":{},"all":{"down":[0,2,4,6,8,10,13],"up":[0,2,4,6,8,10,13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (44039 ms)
 ok   as it was: 1 (2803 ms)
 all well
+memory: Khizana [54380]: 64-bit    Footprint: 68 MB (4096 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 69 MB com.apple.WebKit.WebContent [54487]: 64-bit    Footprint: 70 MB (4096 bytes per page) 
+== behind
+ok   home: [390,763,1494] (7520 ms)
