@@ -64,7 +64,11 @@ jobs:
           (umask 077; printf '%s\n' "$KEY" | tr -d '\r' > "$P8")
           # (altool ends well even where Apple refuses it: what it says decides)
           xcrun altool --list-apps --filter-bundle-id org.khizanalibrary.app --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > "$RUNNER_TEMP/said.txt" 2>&1 || true
-          if grep "ERROR" "$RUNNER_TEMP/said.txt" | grep -v logKpi > "$RUNNER_TEMP/errors.txt"; then cut -c1-200 "$RUNNER_TEMP/errors.txt" | head -5; echo "::error::the key does not open App Store Connect"; exit 1; fi
+          if grep "ERROR" "$RUNNER_TEMP/said.txt" | grep -v logKpi > "$RUNNER_TEMP/errors.txt"; then
+            cut -c1-200 "$RUNNER_TEMP/errors.txt" | head -5
+            # (an account with no app yet may be told of as an error too)
+            if grep -qiE "401|403|authori[sz]|authenticat|credential|forbidden|private key" "$RUNNER_TEMP/errors.txt"; then echo "::error::the key does not open App Store Connect"; exit 1; fi
+          fi
           grep -q org.khizanalibrary.app "$RUNNER_TEMP/said.txt" || echo "::warning::the app has no page in App Store Connect yet (Apps › New App): it is waited for once the app is built"
       - uses: dtolnay/rust-toolchain@stable
         with:
