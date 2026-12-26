@@ -1,2 +1,11 @@
 == keys3
 ok   the Simulator’s window in front: ["Simulator","iPad (A16) – iOS 26.5, iPhone 17 – iOS 26.5"] (17733 ms)
+ok   home, nothing touched: 
+     down: [0,"library",null,"",false] → [0,"library",null,"",false] [] (false touchsel android ios phone ptr-top)
+     pagedown: [0,"library",null,"",false] → [0,"library",null,"",false] [] (false touchsel android ios phone ptr-top)
+     tab: [0,"library",null,"",false] → [0,"library",null,"",false] [] (false touchsel android ios phone ptr-top) (20501 ms)
+ok   after a finger on nothing: 
+     down: [0,"library",null,"",false] → [40,"library",null,"",false] [keydown ArrowDown, keyup ArrowDown] (true touchsel android ios phone ptr-top)
+     pagedown: [40,"library",null,"",false] → [574,"library",null,"",false] [keydown PageDown, keyup PageDown] (true touchsel android ios phone)
+     tab: [574,"library",null,"",false] → [574,"library",null,"",false] [keydown Tab, focus, focusin, blur, focus, focusin, keyup Tab] (true touchsel android ios phone)
+     command+f: [574,"library",null,"",false] → [574,"library",null,"",false] [keydown Meta cmd, keydown f cmd, keyup Meta] (true INPUT) (10944 ms)
