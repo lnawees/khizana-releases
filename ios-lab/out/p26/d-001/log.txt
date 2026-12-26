@@ -1,0 +1,27 @@
+cat: /tmp/app.path: No such file or directory
+cat: /tmp/app.path: No such file or directory
+*** Terminating app due to uncaught exception 'NSInternalInconsistencyException', reason: 'Invalid parameter not satisfying: installURL'
+*** First throw call stack:
+(
+	0   CoreFoundation                      0x000000018e360240 __exceptionPreprocess + 176
+	1   libobjc.A.dylib                     0x000000018ddda91c objc_exception_throw + 88
+	2   Foundation                          0x000000018fbf10b0 -[NSCalendarDate initWithCoder:] + 0
+	3   CoreSimulator                       0x00000001055791dc -[SimDevice installApplication:withOptions:error:].cold.1 + 64
+	4   CoreSimulator                       0x0000000105535044 -[SimDevice installApplication:withOptions:error:] + 1280
+	5   simctl                              0x0000000104ee897c simctl + 149884
+	6   simctl                              0x0000000104ef597c simctl + 203132
+	7   libdispatch.dylib                   0x000000018e078a28 _dispatch_call_block_and_release + 32
+	8   libdispatch.dylib                   0x000000018e0924b0 _dispatch_client_callout + 16
+	9   libdispatch.dylib                   0x000000018e0afd6c _dispatch_channel_invoke.cold.9 + 28
+	10  libdispatch.dylib                   0x000000018e08aadc _dispatch_root_queue_drain + 708
+	11  libdispatch.dylib                   0x000000018e08b120 _dispatch_worker_thread2 + 184
+	12  libsystem_pthread.dylib             0x000000018e230e84 _pthread_wqthread + 232
+	13  libsystem_pthread.dylib             0x000000018e22fc10 start_wqthread + 8
+)
+libc++abi: terminating due to uncaught exception of type NSException
+/tmp/lab/bin/d-001/tools/go.sh: line 5: 24426 Abort trap: 6           xcrun simctl install "$(cat /tmp/$k.udid)" "$(cat /tmp/app.path)"
+the finger is started again
+An error was encountered processing the command (domain=FBSOpenApplicationServiceErrorDomain, code=4):
+Simulator device failed to launch com.facebook.WebDriverAgentRunner.xctrunner.
+Underlying error (domain=FBSOpenApplicationServiceErrorDomain, code=4):
+	The request to open "com.facebook.WebDriverAgentRunner.xctrunner" failed.
