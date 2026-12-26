@@ -6,3 +6,7 @@ ok   covers: no shadow under the covers: 490|2 371 2 32   rows 144   plain: midd
 ok   covers: no round corners: 171|2 119 32 17   rows 168   plain: middle 16, over 34: 8 of 166, longest 75   as rows come: 134 109 92 85   all 3499 (6197 ms)
 ok   covers: no clip: 141|9 142 17 17   rows 168   plain: middle 16, over 34: 18 of 166, longest 151   as rows come: 202 161 116 75   all 4411 (7032 ms)
 ok   covers: no blend: 160|3 200 14 18   rows 168   plain: middle 16, over 34: 17 of 166, longest 174   as rows come: 204 191 170 105   all 5115 (7760 ms)
+ok   covers: a hard shadow of the words: 187|12 419 14 17   rows 168   plain: middle 16, over 34: 18 of 166, longest 284   as rows come: 379 208 262 91   all 6554 (9643 ms)
+ok   covers: no shadow of either: 162|11 242 16 17   rows 168   plain: middle 16, over 34: 18 of 166, longest 220   as rows come: 183 183 212 134   all 4951 (7727 ms)
+ok   covers: words not balanced: 232|15 338 15 33   rows 168   plain: middle 16, over 34: 17 of 166, longest 277   as rows come: 305 296 255 140   all 6834 (9971 ms)
+ok   covers: nothing painted: 174|11 31 17 17   rows 168   plain: middle 16, over 34: 0 of 166, longest 28   as rows come: 102 114 110 129   all 3185 (5938 ms)
