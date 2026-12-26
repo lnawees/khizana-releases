@@ -74,3 +74,8 @@ ok   held, trembling: [[2,26]] (14639 ms)
 all well
 memory: Khizana [20356]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [20406]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
 == handles
+ok   a book: 474 (9246 ms)
+ok   into it: {"r":373,"x":359.3681640625,"y":284.1875,"w":27.263671875,"h":34,"t":"كما"} (4967 ms)
+ok   its first word of a line held: ["كما",{"s":"كما","first":[373,267,301],"last":[346,267,301],"bar":1,"page":"reader"}] (2817 ms)
+ok   its beginning moved up: ["كما",{"s":"ظم من المولى تعالت آلاؤه سجل الشيخ الصدوق اعتقاده في الوحي والغشية « ١٠ » كما","first":[61,193,227],"last":[346,267,301],"bar":1,"page":"reader"}] (3637 ms)
+ok   its end moved down and in: ["ظم من المولى تعالت آلاؤه سجل الشيخ الصدوق اعتقاده في الوحي والغشية « ١٠ » كما",{"s":"ظم من المولى تعالت آلاؤه سجل الشيخ الصدوق اعتقاده في الوحي والغشية « ١٠ » كما لم","first":[61,193,227],"last":[346,267,301],"bar":1,"page":"reader"}] (3365 ms)
