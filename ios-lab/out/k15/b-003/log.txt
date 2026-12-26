@@ -81,3 +81,5 @@ memory: Khizana [52934]: 64-bit    Footprint: 109 MB (4096 bytes per page)     p
 == picker
 ok   home: 1 (6668 ms)
 ok   the window of files: {"y":0,"x":0,"width":844,"height":84} (12373 ms)
+ok   drawn down: [{"r":{"y":0,"x":0,"width":844,"height":84},"size":{"width":844,"height":390},"from":[422,30],"to":322.5},"waiting"] (10323 ms)
+ok   again, and its own button: ["waiting","Cancel",[]] (9016 ms)
