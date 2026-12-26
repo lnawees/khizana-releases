@@ -73,3 +73,11 @@ FAIL a double tap for another: page: null is not an object (evaluating 'b.scroll
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:21:55
+FAIL its icon, read again and more written: not there: [data-p=tool][data-v=browse] «»
+FAIL a press beside the pages puts it away: not there: [data-p=tool][data-v=browse] «»
+FAIL the eraser, and undone: not there: [data-p=tool][data-v=eraser] «»
+FAIL a pen writes: not there: [data-p=tool][data-v=pen] «»
+FAIL a finger then moves the pages: page: null is not an object (evaluating 'b.scrollTop') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
