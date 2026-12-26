@@ -19,3 +19,36 @@ ok   after a hand a second on the text, on the line, on the page, 1:
    a hand a second on the text, on the line, on the page, first: 268 px
    a hand a second on the text, on the line, on the page, second: 268 px
    a hand a second on the text, on the line, on the page, the pages: 636 px (27552 ms)
+ok   after a finger a second on the text, 1: 
+   a finger a second on the text, first: 268 px
+   a finger a second on the text, second: 268 px
+   a finger a second on the text, the pages: 0 px
+     126525 pointerdown -946085869touch@291,534 pdf
+     126538 touchstart -946085869@291,534 pdf
+     126545 pointermove -946085869touch@291,523 pdf
+     126546 touchmove -946085869@291,523 pdf
+     126547 pointermove -946085869touch@291,523 pdf
+        … 1 more, to -946085869touch@291,495
+     126600 touchmove -946085869@291,495 pdf
+     126605 pointermove -946085869touch@291,480 pdf
+     126605 touchmove -946085869@291,480 pdf
+     126653 pointermove -946085869touch@291,430 pdf
+     126653 touchmove -946085869@291,430 pdf
+     126678 pointermove -946085869touch@291,396 pdf
+     126678 touchmove -946085869@291,396 pdf
+     126711 pointermove -946085869touch@291,363 pdf
+     126711 touchmove -946085869@291,363 pdf
+     126745 pointermove -946085869touch@291,346 pdf
+     126745 touchmove -946085869@291,346 pdf
+     126762 pointermove -946085869touch@291,315 pdf
+     126763 touchmove -946085869@291,315 pdf
+     126829 pointermove -946085869touch@291,301 pdf
+     126830 touchmove -946085869@291,301 pdf
+     126830 pointermove -946085869touch@291,276 pdf
+     126830 touchmove -946085869@291,276 pdf
+     126830 pointerup -946085869touch@291,267 pdf
+     126865 touchend -946085869@291,276 pdf (12685 ms)
+ok   after a hand a second on the text, 2: 
+   a hand a second on the text, first: 268 px
+   a hand a second on the text, second: 268 px
+   a hand a second on the text, the pages: 638 px (16004 ms)
