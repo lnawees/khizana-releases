@@ -170,3 +170,7 @@ ok   trembling 1800 at 0.52,0.36: [[2,26],1,7] (8916 ms)
 ok   trembling 1800 at 0.37,0.58: [[2,27],1,7] (9047 ms)
 ok   a tap on another verse takes in those between: [[[2,26]],[[2,26],[2,27]],0] (8659 ms)
 1 failed
+memory: Khizana [20898]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [20908]: 64-bit    Footprint: 175 MB (16384 bytes per page) com.apple.WebKit.WebContent [20923]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== seltap
+ok   the Quran, page 5: [402,778] (19429 ms)
+ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","2 touchstart mw","64 pointerup mw","64 click mw","65 touchend mw","67 selectionchange 0"],"sel":0,"bars":"main"} (6206 ms)
