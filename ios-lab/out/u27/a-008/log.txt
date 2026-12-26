@@ -29,3 +29,7 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom"
 all well
 memory: Khizana [93159]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 84 MB com.apple.WebKit.WebContent [93345]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":441,"at":"١ / ٧ | اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله"} (20749 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اللهوف في قتلى الطفوف السيد اب","aboutbook:عن الكتاب","wins:١","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٧","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (17 ms)
+ok   down slowly: {"frames":123,"worst":235,"late":5,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2661 ms)
+ok   down with a flick: {"frames":201,"worst":307,"late":4,"from":277,"to":2137,"back":0,"backBy":0,"big":[]} (4111 ms)
