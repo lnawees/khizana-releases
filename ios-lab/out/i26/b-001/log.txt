@@ -105,3 +105,6 @@ all well
 memory: Khizana [77956]: 64-bit    Footprint: 84 MB (4096 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [77981]: 64-bit    Footprint: 120 MB (4096 bytes per page) 
 == dbl
 ok   home: 1 (458278 ms)
+FAIL twice on a book of the library’s: ["{\"view\":\"library\",\"side\":false,\"dl\":0}",[{"time":1,"same":false,"now":"{\"view\":\"library\",\"window\":\"book\",\"side\":false,\"dl\":0}","told":"0 touchstart homeklib | 62 touchend homeklib | 68 touchstart homeklib | 114 touchend homeklib | 119 click2 homeklib"},{"time":2,"same":false,"now":"{\"view\":\"library\",\"window\":\"book\",\"side\":false,\"dl\":0}","told":"0 touchstart homeklib | 69 touchend homeklib | 75 touchstart homeklib | 115 touchend homeklib | 118 click2 homeklib"},{"time":3,"same":false,"now":"{\"view\":\"library\",\"window\":\"book\",\"side\":false,\"dl\":0}","told":"0 touchstart homeklib | 63 touchend homeklib | 68 touchstart homeklib | 111 touchend homeklib | 114 click2 homeklib"}]]
+FAIL twice on the side menu’s button: page: no answer from the page
+ok   twice on a menu’s button: none here (7883 ms)
