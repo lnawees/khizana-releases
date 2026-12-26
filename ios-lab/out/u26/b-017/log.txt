@@ -51,3 +51,8 @@ memory: Khizana [31710]: 64-bit    Footprint: 89 MB (16384 bytes per page)     p
 18:04:18.284 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == homecost2
 ok   Khizana: {"c":{"320x480 seen https sync":5,"51x77 seen kzcover sync":5,"51x77 near kzcover sync":1,"320x480 near https sync":1,"186x279 seen kzcover async":7,"320x480 seen https async":1,"320x471 near https async":1,"320x480 near https async":2,"186x279 near kzcover async":3,"0x0 far kzcover async":2,"320x480 far https async":2},"g":{"cloth.webp":20,"band.webp":6,"medal.webp":5,"sidemed.webp":2,"vine.webp":3,"mark.webp":14,"star.webp":1,"sun.webp":1,"side.webp":2},"high":12339} (11414 ms)
+ok   as it is: ["25 | 12 253 538 21 17 16 17 17 16","19 | 5 240 961 322 11 16 17 17 16","20 | 5 259 526 22 16 18 16 16 17"] (6864 ms)
+ok   no background pictures nor pictures: ["17 | 4 189 285 63 15 16 17 16 20","24 | 5 184 341 89 23 17 17 17 17","25 | 5 217 254 71 19 16 17 17 19"] (5413 ms)
+ok   its pictures kept: ["25 | 8 233 778 308 12 16 17 17 16","28 | 4 262 509 19 16 17 16 17 17","24 | 5 238 536 21 20 14 17 16 17"] (7029 ms)
+ok   its very elements kept: ["21 | 5 287 806 316 19 17 17 19 14","23 | 5 294 847 331 2 20 16 17 16","22 | 5 247 825 307 23 18 16 16 18"] (8560 ms)
+ok   those away again: 1 (32 ms)
