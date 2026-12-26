@@ -84,3 +84,10 @@ ok   and back at rest: {"widths":[734,393],"before":45.39,"first":45.45,"end":45
 all well
 memory: Khizana [83316]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [83340]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
 == sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (4988 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (4098 ms)
+ok   pulled a little: comes back: [{"frames":89,"way":[472,479,485,489,495,499,502,508,511,517,519,494,482,481,477,476,474,473,472]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1576 ms)
+ok   pulled down: goes: [{"frames":93,"way":[472,495,521,548,577,605,634,662,690,716,741,749,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1596 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3444 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (6402 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2855 ms)
