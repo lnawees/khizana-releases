@@ -19,6 +19,39 @@ if which == 'size':
     assert s.count('KZE') == 4 and s.count('kzv') == 2, (s.count('KZE'), s.count('kzv'))
     open(p, 'w').write(s)
     sys.exit()
+if which == 'touch':
+    # every finger as the app itself hears of it: where it lands, on what, and what became of those who listen
+    s = s.replace('  @objc public override func load(webview: WKWebView) {\n    guard web == nil else { return }\n', '  @objc public override func load(webview: WKWebView) {\n    guard web == nil else { return }\n    UIApplication.kzEars()\n', 1)
+    s += r'''
+extension UIApplication {
+  static func kzEars() {
+    guard let a = class_getInstanceMethod(UIApplication.self, #selector(UIApplication.sendEvent(_:))), let b = class_getInstanceMethod(UIApplication.self, #selector(UIApplication.kzSend(_:))) else { return }
+    method_exchangeImplementations(a, b)
+    for n in [UIResponder.keyboardWillChangeFrameNotification, UIResponder.keyboardDidChangeFrameNotification] {
+      NotificationCenter.default.addObserver(forName: n, object: nil, queue: nil) { m in NSLog("KZE keyboard \(n.rawValue) \(String(describing: m.userInfo?[UIResponder.keyboardFrameEndUserInfoKey]))") }
+    }
+  }
+  @objc func kzSend(_ e: UIEvent) {
+    let named = { (x: Any?) -> String in x.map { String(describing: type(of: $0)) } ?? "none" }
+    let all = e.type == .touches ? Array(e.allTouches ?? []) : []
+    for t in all where t.phase != .moved && t.phase != .stationary {
+      NSLog("KZE touch \(t.phase.rawValue) at \(t.location(in: nil)) window \(named(t.window)) view \(named(t.view))")
+      if t.phase == .began {
+        for sc in connectedScenes { for w in (sc as? UIWindowScene)?.windows ?? [] { NSLog("KZE   window \(named(w)) level \(w.windowLevel.rawValue) hidden \(w.isHidden) hit \(named(w.hitTest(t.location(in: w), with: e)))") } }
+      }
+    }
+    if e.type != .touches { NSLog("KZE event \(e.type.rawValue) \(e.subtype.rawValue)") }
+    kzSend(e)
+    for t in all where t.phase != .moved && t.phase != .stationary {
+      NSLog("KZE   heard by \((t.gestureRecognizers ?? []).map { "\(named($0)):\($0.state.rawValue)" }.joined(separator: " "))")
+    }
+  }
+}
+'''
+    assert 'kzEars()' in s.split('extension UIApplication')[0]
+    if 'import ObjectiveC' not in s: s = 'import ObjectiveC\n' + s
+    open(p, 'w').write(s)
+    sys.exit()
 put('  func gestureRecognizer(_ g: UIGestureRecognizer, shouldReceive touch: UITouch) -> Bool {', r'lands \(touch.location(in: g.view)) of \(String(describing: web?.frame)) chosen \(wordsChosen) noback \(noBack)')
 put('  @objc private func edge(_ g: EdgeDraw) {', r'edge \(g.state.rawValue) far \(g.far) speed \(g.speed)')
 put('  override func touchesBegan(_ touches: Set<UITouch>, with event: UIEvent) {', r'began \(touches.count) state \(state.rawValue)')
