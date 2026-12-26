@@ -10,3 +10,7 @@ ok   list: square: 38|2 40 14 38   rows 180   plain: middle 16, over 34: 0 of 15
 ok   list: blur 5: 48|4 99 15 18   rows 180   plain: middle 16, over 34: 21 of 158, longest 80   as rows come: 26 23 22 26 24 25 24 24 38 34 26 27   all 3665 (5941 ms)
 ok   list: blur 5, corners alike: 35|3 49 17 17   rows 180   plain: middle 16, over 34: 1 of 158, longest 35   as rows come: 26 21 23 28 27 32 24 26 27 32 35 25   all 2935 (5159 ms)
 ok   list: blur 5, square: 44|1 47 17 20   rows 180   plain: middle 16, over 34: 0 of 158, longest 27   as rows come: 25 19 17 19 21 18 17 21 21 18 17 18   all 2834 (5013 ms)
+ok   list: blur 3, corners alike: 18|0 43 14 19   rows 180   plain: middle 17, over 34: 0 of 158, longest 23   as rows come: 16 16 16 16 16 17 16 32 21 16 15 17   all 2813 (4888 ms)
+ok   list: no blur: 25|3 71 16 17   rows 168   plain: middle 17, over 34: 0 of 159, longest 24   as rows come: 16 17 18 24 19 18 21 25 21 26 19   all 2814 (4969 ms)
+ok   list: again: 21|0 68 33 17   rows 168   plain: middle 16, over 34: 21 of 159, longest 88   as rows come: 18 20 22 23 22 31 19 26 22 19 25   all 3715 (5882 ms)
+ok   pictures list: as it is: 52|14 154 33 17   rows 168   plain: middle 16, over 34: 20 of 159, longest 83   as rows come: 29 23 27 29 27 23 17 20 18 24 17   all 3646 (6333 ms)
