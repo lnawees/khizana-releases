@@ -64,3 +64,5 @@ memory: Khizana [32366]: 64-bit    Footprint: 78 MB (16384 bytes per page)     p
 /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUICoordinate.h:91:- (void)scrollByDeltaX:(CGFloat)deltaX deltaY:(CGFloat)
 /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUICoordinate.h:95:#endif // TARGET_OS_OSX || TARGET_OS_MACCATALYST || TAR
 com.facebook.WebDriverAgentRunner.xctrunner: 95920
+== rclick
+ok   home: {"x":0,"y":32} (12385 ms)
