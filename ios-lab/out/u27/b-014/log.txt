@@ -32,3 +32,50 @@ ok   read in the card: ["",{"frames":347,"worst":364,"late":13,"from":0,"to":0,"
 ok   put away by a finger: [[203,920],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820}] (5113 ms)
 ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":820} (15477 ms)
 ok   down in it: {"frames":362,"worst":54,"late":3,"from":0,"to":611,"back":0,"backBy":0,"big":[[21,226]]} (6166 ms)
+ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":820,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (16953 ms)
+ok   its mushaf: {"ms":7351,"view":"reader","main":"main","over":[],"wide":820,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (7397 ms)
+ok   a verse: {"view":"reader","main":"main","over":[],"wide":820} (6222 ms)
+ok   put away: [null,{"view":"reader","main":"main","over":[],"wide":820}] (3447 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":820} (4956 ms)
+all well
+memory: Khizana [32837]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [32919]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+06:22:20.097 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:23:17.184 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:23:32.369 ["hidden","820x1123","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,31,34],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:23:40.555 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,31,34],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:24:02.472 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,33,284],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,12],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:24:27.725 ["hidden","820x1123","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,33,284],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5303,\"n\":11,\"dy\":-134.25},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,"]
+06:24:36.654 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,33,284],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5303,\"n\":11,\"dy
+06:24:52.630 ["hidden","820x1123","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,33,284],\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+06:25:00.911 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798266190853,\"list\":[{\"at\":[10,0,33,284],\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+06:25:10.107 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:25:30.404 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:25:40.295 ["hidden","820x1123","{\"run\":1798266324291,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:25:49.950 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798266324291,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:26:05.354 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:26:17.884 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:26:26.081 ["hidden","820x1123","{\"run\":1798266373023,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:26:34.443 ["visible","820x1123","null"]
+06:26:34.448 ["resize","820x1123"]
+06:26:52.965 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:27:01.449 ["hidden","820x1123","{\"run\":1798266407877,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:27:09.127 ["visible","820x1123","null"]
+06:27:09.259 ["resize","820x1123"]
+06:27:27.882 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:27:36.331 ["hidden","820x1123","{\"run\":1798266442721,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:27:44.631 ["visible","820x1123","{\"run\":1798266442721,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:27:44.665 ["resize","820x1123"]
+06:28:03.626 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:28:18.860 ["hidden","820x1123","{\"run\":1798266478048,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+06:28:20.429 ["visible","820x1123","null"]
+06:28:20.434 ["resize","820x1123"]
+06:43:05.487 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:43:24.873 ["resize","820x1148"]
+06:43:35.898 ["resize","820x1123"]
+06:44:04.247 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:44:16.792 ["resize","820x1123"]
+06:44:27.633 ["resize","820x1123"]
+06:44:40.405 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:45:50.916 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+06:46:53.797 ["resize","820x811"]
+06:46:56.802 ["resize","820x811"]
