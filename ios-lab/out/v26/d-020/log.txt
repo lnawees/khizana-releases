@@ -4,3 +4,7 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (11275 ms)
 ok   list: as it is: 71|4 459 32 16   rows 180   plain: middle 16, over 34: 21 of 158, longest 108   as rows come: 34 22 34 17 27 20 27 30 40 31 34 19   all 3935 (6389 ms)
 ok   list: no covers: 32|2 38 17 16   rows 180   plain: middle 16, over 34: 0 of 158, longest 28   as rows come: 23 26 19 18 17 22 34 30 25 30 20 32   all 2831 (4921 ms)
+ok   list: no words: 28|2 84 15 41   rows 180   plain: middle 16, over 34: 20 of 158, longest 101   as rows come: 21 41 31 19 21 22 25 26 21 30 19 38   all 3648 (5908 ms)
+ok   list: no dots: 23|1 90 32 17   rows 168   plain: middle 16, over 34: 21 of 159, longest 92   as rows come: 25 20 34 28 24 31 20 19 27 34 20   all 3641 (5889 ms)
+ok   list: no edges: 28|0 109 17 19   rows 180   plain: middle 16, over 34: 18 of 158, longest 84   as rows come: 18 20 20 21 35 54 21 19 22 89 18 24   all 3632 (5936 ms)
+ok   list: words not cut: 26|3 85 34 17   rows 180   plain: middle 16, over 34: 21 of 158, longest 82   as rows come: 32 18 17 19 28 22 24 23 24 30 20 31   all 3598 (5831 ms)
