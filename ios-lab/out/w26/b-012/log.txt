@@ -51,3 +51,13 @@ memory: Khizana [90357]: 64-bit    Footprint: 77 MB (16384 bytes per page)     p
 06:56:14.159 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 installed /tmp/given/Khizana.app
 == first
+ok   opens: 10291 ms (10291 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (930 ms)
+ok   first screen: 1 (3021 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (4015 ms)
+ok   type: قارئ (3008 ms)
+ok   go on: {"still":false,"ev":["touchstart@222 welname","touchend@281 welname","mousemove@411 welname y341","mousedown@411 welname y341","focusin@414 welname","mouseup@415 welname y341","click@415 welname y341","resize@749 504","focusin@4872 welname","dom@4873 2","touchstart@7199 welgo","touchend@7263 welgo","mousemove@7265 welgo y460","mousedown@7270 welgo y460","focusout@7272 welname","mouseup@7273 welgo y460","click@7273 welgo y460","dom@7297 26","resize@7519 778"]} (1581 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (3584 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (4989 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (5635 ms)
+all well
