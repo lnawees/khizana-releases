@@ -53,3 +53,8 @@ FAIL home: fetch failed
 /tmp/lab/bin/a-002/tools/go.sh: line 9: 30301 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
 /tmp/lab/bin/a-002/run.sh: line 3: 10629 Terminated: 15          bash "$TOOLS/go.sh" pad -i comeback reader sheets
 == monkey
+FAIL at random: Command failed: xcrun simctl launch 6B8BB7FC-886A-41FC-BC7D-EA9DDDEAA624 org.khizanalibrary.app
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
+Error returned in reply from CoreSimulatorService: Connection interrupted
+Software caused connection abort
+
