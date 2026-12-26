@@ -103,3 +103,8 @@ memory: Khizana [32366]: 64-bit    Footprint: 78 MB (16384 bytes per page)     p
 11:29:32.321 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798284248837,\"list\":[{\"at\":[1,0,11,-61],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 11:29:47.632 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == pdfwrite
+     asked: null
+ok   the reader: it was here (25629 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (15081 ms)
+ok   «اكتب»: {"top":2295,"marks":0,"tool":"browse","drawing":false,"undo":true} (1999 ms)
+ok   the page: {"top":2295,"w":808,"strokes":0,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages"} (48 ms)
