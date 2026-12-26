@@ -2,3 +2,28 @@
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == boxlog
 ok   home: 1 (10017 ms)
+ok   the last box, 1: 1 658,702,0,555,555,223,778 | touchstart sgnote | touchend sgnote | focusin sgnote | click sgnote | resize 504 in sgnote | 1474 658,702,0,555,555,223,504 | into sgnote {"block":"nearest"} at 658-702 | 1968 467,511,0,555,472,32,504 (7568 ms)
+ok   the last box, 2: 0 658,702,0,555,555,223,778 | touchstart sgnote | touchend sgnote | focusin sgnote | click sgnote | resize 504 in sgnote | 449 658,702,0,555,555,223,504 | into sgnote {"block":"nearest"} at 658-702 | 784 467,511,0,555,472,32,504 (5831 ms)
+all well
+memory: Khizana [78539]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [78588]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== lost2
+ok   home: {"x":0,"y":62} (6969 ms)
+  -- shelf 0 200: heard; typing took 324; 643 pointerdown, 645 touchstart, 740 touchend, 835 mousedown, 838 click
+       08:36:51.134 touch 0 at (97.0, 803.0) window TaoUIWindow view UIView
+       08:36:51.135   window TaoUIWindow level 0.0 hidden false hit UIView
+       08:36:51.141   window UITextEffectsWindow level 10.0 hidden false hit none
+       08:36:51.238   heard by UITapAndAHalfRecognizer:0 UITextTapRecognizer:0 UITextTapRecognizer:0 UIVariableDelayLoupeGesture:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKTouchEventsGestureRecognizer:0 WKSyntheticTapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 WKHighlightLongPressGestureRecognizer:0 UITapGestureRecognizer:0 _UITouchDurationObservingGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 WKImageAnalysisGestureRecognizer:0 UIPanGestureRecognizer:0 _UISystemGestureGateGestureRecognizer:0
+       08:36:51.240 touch 3 at (97.0, 803.0) window TaoUIWindow view none
+       08:36:51.332   heard by UITapAndAHalfRecognizer:0 UITextTapRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 _UISystemGestureGateGestureRecognizer:0
+       08:36:51.527 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 566}, {402, 308}})
+       08:36:51.621 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       08:36:51.624 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       08:36:51.627 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       08:36:51.633 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       08:36:52.869 '
+  -- shelf 0 400: LOST; typing took 420; 118 beforeinput, 156 input, 169 beforeinput, 170 input, 194 beforeinput, 198 input, 220 beforeinput, 223 input, 247 beforeinput, 249 input, 266 beforeinput, 268 input, 274 beforeinput, 275 input
+       08:36:56.435 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 566}, {402, 308}})
+       08:36:56.437 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 566}, {402, 308}})
+       08:36:57.414 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 566}, {402, 308}})
+       08:36:57.415 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 566}, {402, 308}})
+       08:36:59.244 '
