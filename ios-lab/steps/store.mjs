@@ -15,6 +15,7 @@ const settled = async (d, ms = 60e3) => {
 };
 const wait = (d, css, ms = 90e3) => d.until(`return !!document.querySelector(${JSON.stringify(css)})`, ms);
 const home = async (d) => {
+  for (let i = 0; i < 3; i++) { await d.js(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true, cancelable: true })); return 1`); await nap(350); } // (a sheet or a window of the scene before)
   await d.js(`localStorage.setItem('khizana.keepBack', JSON.stringify('close')); return 1`);
   await act(d, 'home'); await nap(500);
   await d.js(`localStorage.removeItem('khizana.keepBack'); const { S } = await import('/js/state.js'); S.winNote = null; S.scroll = true; document.querySelector('.toast.winnote')?.remove(); return 1`);
