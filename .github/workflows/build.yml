@@ -297,34 +297,10 @@ jobs:
             A64=$(ls src-tauri/gen/android/app/build/outputs/apk/arm64/release/*.apk 2>/dev/null | head -1 || true)
           fi
           if [ -n "$A64" ]; then cp "$A64" "../out/$N-arm64.apk"; else echo "::warning::the 64-bit-only APK was not built; phones take the APK for all"; fi
-          # ID-2 (lnawees/khizana docs/rules/program.md; Ali, 2026-12-17: «in the same moment you update the web page with
-          # the new URL of the new update and push an update only with this specific moving card»): while readers move to
-          # the app's new name, the same program is built a second time under the old identifier: the old app's last
-          # update, installed over the old app, its move card in it. Its files are <name>-move.apk (and -move-arm64.apk);
-          # latest.json gives them to the old apps («android…») and the new app's own to the website and the new app
-          # («app-android…»). If it fails, the old apps get the new app as their update (the app handles that too).
-          # Take this out when the move ends (2027-03-01 at the latest).
-          NEWID=$(node -p 'require("./src-tauri/tauri.conf.json").identifier')
-          OLDID="${NEWID/org.khizanalibrary.app/net.nawees.khizana}"
-          move_build() {
-            node -e 'const fs=require("fs");const f="src-tauri/tauri.conf.json";const c=JSON.parse(fs.readFileSync(f,"utf8"));c.identifier=process.argv[1];fs.writeFileSync(f,JSON.stringify(c,null,2));' "$OLDID" || return 1
-            rm -rf src-tauri/gen/android
-            npx tauri android init --ci || return 1
-            npx tauri icon android/icon.json || return 1
-            node android/setup.mjs || return 1
-            npx tauri android build --apk --target aarch64 armv7 || return 1
-            MAPK=$(ls src-tauri/gen/android/app/build/outputs/apk/universal/release/*.apk 2>/dev/null | head -1 || true)
-            [ -n "$MAPK" ] || return 1
-            cp "$MAPK" "../out/$N-move.apk" || return 1
-            if npx tauri android build --apk --split-per-abi --target aarch64; then
-              M64=$(ls src-tauri/gen/android/app/build/outputs/apk/arm64/release/*.apk 2>/dev/null | head -1 || true)
-              if [ -n "$M64" ]; then cp "$M64" "../out/$N-move-arm64.apk"; fi
-            fi
-          }
-          if [ "$OLDID" != "$NEWID" ]; then
-            if move_build; then echo "the old name's last update built ($OLDID)"
-            else echo "::warning::the old name's last update ($OLDID) was not built: the old apps get the new app as their update"; rm -f "../out/$N-move.apk" "../out/$N-move-arm64.apk"; fi
-          fi
+          # ID-2 (lnawees/khizana docs/rules/program.md): the app was built a second time here under its old identifier
+          # (net.nawees.khizana), the old app's update with its move card in it. Ali, 2026-12-22 («Do it»): the release
+          # that made that card firm was the old name's last update, and nothing is built for the old name after it. The
+          # feed keeps that last file for the old apps («android…», carried over at each release: r2.mjs feed).
           ls -l ../out
       - uses: actions/upload-artifact@v4
         with:
@@ -484,17 +460,15 @@ jobs:
             FILES+=("out/android/Khizana-$VERSION.apk" Khizana.apk)
           fi
           if [ -f "out/android/Khizana-$VERSION-arm64.apk" ]; then FILES+=("out/android/Khizana-$VERSION-arm64.apk"); fi
-          # ID-2: with the old name's last update built, the old apps take it («android…») and the new app its own files
-          # («app-android…»); the website offers the new app; Khizana.apk above stays the new app
-          A="out/android/Khizana-$VERSION.apk"; A64="out/android/Khizana-$VERSION-arm64.apk"; NA=""; NA64=""
-          if [ -f "out/android/Khizana-$VERSION-move.apk" ]; then
-            NA="$A"; NA64="$A64"; A="out/android/Khizana-$VERSION-move.apk"; A64="out/android/Khizana-$VERSION-move-arm64.apk"
-            FILES+=("$A"); if [ -f "$A64" ]; then FILES+=("$A64"); fi
-          fi
+          # ID-2: the new app's own files are «app-android…» (the website and the new app read those); «android…» stays
+          # the old name's last update, which is no longer built: its entries are carried over from the feed that is live
+          # now (OLD_APP_FEED, read before this release becomes the latest), on GitHub's copy, with the version they are
+          NA="out/android/Khizana-$VERSION.apk"; NA64="out/android/Khizana-$VERSION-arm64.apk"
           # UPD-5: the files on Cloudflare R2 (app/), latest.json pointing there (GitHub if that failed)
+          OLD_APP_FEED="https://github.com/$GITHUB_REPOSITORY/releases/latest/download/latest.json" \
           node rel/.github/r2.mjs feed latest.json "$VERSION" "app/release-notes/$VERSION.md" \
             "https://github.com/$GITHUB_REPOSITORY/releases/download/v$VERSION/" app/ \
-            "$EXE" "$A" "$A64" "$NA" "$NA64"
+            "$EXE" "" "" "$NA" "$NA64"
           gh release create "v$VERSION" --repo "$GITHUB_REPOSITORY" \
             --title "خزانة $VERSION" --notes-file "app/release-notes/$VERSION.md" "${FILES[@]}" latest.json
           # R2 keeps the newest 2 public versions (UPD-5), so a download under way still finishes
