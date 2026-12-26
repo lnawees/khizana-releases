@@ -17,3 +17,26 @@ a word at 535 229
 ctrl+click: {"menu": false, "chosen": "", "shown": ["هذا الكتاب", ""]}
 right: {"menu": false, "chosen": "", "shown": ["هذا الكتاب", ""]}
 chosen: {"menu": false, "chosen": "\n", "shown": ["هذا الكتاب", ""]}
+right over the chosen: {"menu": false, "chosen": "\n", "shown": ["هذا الكتاب", ""]}
+esc: {"menu": false, "chosen": "\n", "shown": ["هذا الكتاب", ""]}
+ctrl over them: {"menu": false, "chosen": "\n", "shown": ["هذا الكتاب", ""]}
+-- a change, and the end at once
+set 1
+set 2
+ended after 1.24
+{"trial": 2}
+set 3
+{"trial": 3}
+104, 131, 1024, 674
+2026-12-26 21:12:42.703 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:42.708 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:42.708 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:42.709 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:42.709 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:42.796 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:43.168 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:43.186 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:43.186 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:43.187 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:43.189 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-26 21:12:43.190 E  Khizana[12295:41bb3] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[12329] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
