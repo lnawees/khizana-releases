@@ -16,3 +16,16 @@ ok   allbooks:
        228 ms: 17 there; 10 came [H2:حزم الكتب@184 | bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219]; 0 went; 5 moved (menu:تصفية 184→318; menu:اسم الكتاب 184→318; libview:covers 230→364)
        1598 ms: 18 there; 1 came [bookstab:l:تقريرات@130]; 0 went; 0 moved
        3545 ms: 45 there; 28 came [coverbig:20641@418 | netpickall:20641@704 | coverbig:21610@418 | netpickall:21610@704 | coverbig:1534@418]; 1 went; 0 moved (6964 ms)
+ok   drhome: 
+       64 ms: 59 there (5632 ms)
+ok   allbooks, again: 
+       10 ms: 8 there
+       97 ms: 18 there; 10 came [H2:حزم الكتب@184 | bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219]; 0 went; 5 moved (menu:تصفية 184→318; menu:اسم الكتاب 184→318; libview:covers 230→364)
+       1129 ms: 45 there; 28 came [coverbig:20641@418 | netpickall:20641@704 | coverbig:21610@418 | netpickall:21610@704 | coverbig:1534@418]; 1 went; 0 moved
+       1632 ms: 51 there; 14 came [H2:أحدث الإضافات@318 | kshelfall:عرض الكل@314 | netpickall:23688@353 | netpickall:23687@353 | netpickall:23684@353]; 8 went; 24 moved (menu:تصفية 318→547; menu:اسم الكتاب 318→547; libview:covers 364→593) (5658 ms)
+ok   mybooks: 
+       24 ms: 17 there
+       293 ms: 17 there; 0 came []; 0 went; 1 moved (add: 1121→1051) (5930 ms)
+ok   notes: 
+       1 ms: 17 there
+       18 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 17 went; 0 moved (5903 ms)
