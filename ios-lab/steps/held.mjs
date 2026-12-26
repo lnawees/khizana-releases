@@ -21,4 +21,10 @@ export default (d) => [
     if (!want) return ['no word there', r.sel.slice(0, 40)];
     if (r.verses?.length !== 1 || String(r.verses[0]) !== String(want)) throw new Error(JSON.stringify({ want, got: r.verses, sel: r.sel.slice(0, 80) }));
     return [want, r.log.filter((l) => l[1] === 'selectionchange').length, r.bar]; }])),
+  ['a tap on another verse takes in those between', async () => {
+    const [w, h] = await d.js('return [innerWidth, innerHeight]'), at = (x, y) => d.js(`const w = document.elementFromPoint(${x}, ${y})?.closest('.mw'), C = await import('/js/mushaf-core.js'); return w && w.dataset.v != null ? C.pageVerses(+w.closest('.mushaf').dataset.mn)[+w.dataset.v] : null`);
+    await d.press(w * 0.25, h * 0.36, 800); await nap(1200); const a = (await d.js(VERSE)).verses, want = await at(w * 0.37, h * 0.58);
+    await d.tap(w * 0.37, h * 0.58); await nap(1100); const b = (await d.js(VERSE)).verses; await d.shot('verses');
+    if (a?.length !== 1 || !(b?.length > 1) || String(b[0]) !== String(a[0]) || String(b.at(-1)) !== String(want)) throw new Error(JSON.stringify({ a, b, want }));
+    await d.tap(w * 0.25, h * 0.36); await nap(900); const c = await d.js('return String(getSelection()).length'); if (c) throw new Error(`still chosen: ${c}`); return [a, b, c]; }],
 ];
