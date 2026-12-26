@@ -103,3 +103,10 @@ ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","
 ok   turn it by a swipe: ["? | المقدمة ٧ لبسنا لتلك النعمة الكبرى أثواب المسرة والبشرى . وح","? | ٨ اللهوف في قتلى الطفوف مصائب بددت شمل النبي ففي * قلب الهدى"] (3172 ms)
 ok   three more, quickly: ? | المقدمة ١١ أرباب الإيمان فإننا وضعنا في أجساد مغناه روح ما ي (4121 ms)
 ok   a swipe taken back: stays (2168 ms)
+ok   hold a word: {"held":"وذكر المفيد ","sel":{"s":"وذكر","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (5669 ms)
+ok   copy: {"s":"","toast":""} (3029 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1087 ms)
+ok   back to one long page: ? | ٣٤ اللهوف في قتلى الطفوف بايعه إلى حرب عبيد الله بن زياد فتح (5254 ms)
+all well
+memory: Khizana [60746]: 64-bit    Footprint: 142 MB (4096 bytes per page)     phys_footprint: 142 MB     phys_footprint_peak: 218 MB com.apple.WebKit.WebContent [60910]: 64-bit    Footprint: 130 MB (4096 bytes per page) 
+== handles
