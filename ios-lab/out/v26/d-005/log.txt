@@ -17,3 +17,18 @@ ok   a book, opened by the page itself:
      right: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
      end: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
      home: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars) (39458 ms)
+ok   after a finger in the middle of it: 
+     down: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     pagedown: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     space: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     left: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     right: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     end: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     home: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover) (17562 ms)
+ok   cmd and a letter: 
+     command+f: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     esc: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     command+equal: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     command+zero: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     control+f: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover)
+     esc: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover) (10950 ms)
