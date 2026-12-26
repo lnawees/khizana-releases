@@ -102,3 +102,6 @@ FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null'
 FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
 @
 ok   prayers: [{"id":"m126.4","whole":true,"by":{"15.00":[3,0,0,0],"15.00 (last)":[8,0,0,0],"22.00":[175,0,0,0.3],"22.00 (last)":[34,0,0,0],"18.00":[7,0,0,0],"18.00 (last)":[4,0,0,0]}},{"id":"m914.3","whole":true,"by":{"15.00":[2,0,0,0],"15.00 (last)":[4,0,0,0],"18.00":[16,0,0,0],"18.00 (last)":[21,0,0,0],"22.00 (last)":[11,0,0,0],"22.00":[6,0,0,0]}},{"id":"m1062.4","whole":true,"by":{"15.00":[4,0,0,0],"15.00 (last)":[2,0,0,0],"18.00":[7,0,0,0],"18.00 (last)":[13,0,0,0],"22.00 (last)":[13,0,0,0],"22.00":[11,0,0,0]}},{"id":"m497.6","whole":true,"by":{"15.00":[3,0,0,0],"15.00 (last)":[1,0,0,0]}}] (13479 ms)
+FAIL home: /session/77E70BAF-B49C-4177-A5A3-9A84BB8DBC93/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL the متن: not there: [data-act=shrtoc] «»
+ok   the متن by scrolling: {"whole":true,"by":{}} (11 ms)
