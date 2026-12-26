@@ -86,3 +86,48 @@ ok   home: 1 (8485 ms)
 ok   a backup: ["Save",{"kind":"backup","busy":false,"done":"حُفظت النسخة الاحتياطية: ٩ كتب و٠ ملاحظات.","words":"نسخة احتياطية آخر نسخة احتياطية: ٢٦ كانون الأول، ٢٠٢٦. كل شيء كل الكتب كما تحفظها خزانة، مع الملاحظات والتظليل والعلامات المرجعية ومواضع القراءة. لا تحتاج إلى ملفات الكتب الأصلية. نحو ٢٫١ م.ب ملاحظاتي فقط الملاحظات والتظ"}] (17589 ms)
 FAIL brought back: the system shows none of خزانة - نسخة احتياطية 
 FAIL into the library: not there: [data-act=dorestore] «»
+FAIL a book’s own cover: the system shows none of Photo Library,مكتبة الصور 
+FAIL the first picture: no pictures seen
+ok   «مشاركة»: ["",["shown",820,1123]] (9724 ms)
+4 failed
+memory: Khizana [42212]: 64-bit    Footprint: 111 MB (16384 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [42346]: 64-bit    Footprint: 100 MB (16384 bytes per page) 
+02:51:39.454 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:51:44.160 ["resize","1180x763"]
+02:51:59.192 ["resize","820x1123"]
+02:52:04.295 ["resize","1180x763"]
+02:52:09.151 ["resize","820x1123"]
+02:52:16.003 ["resize","1180x763"]
+02:52:24.598 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:52:40.605 ["resize","820x1123"]
+02:52:45.994 ["resize","1180x763"]
+02:52:58.794 ["resize","820x1123"]
+02:53:04.155 ["resize","1180x763"]
+02:53:09.513 ["resize","820x1123"]
+02:53:22.885 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:53:30.723 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:53:36.119 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","490x1123 screen 820x1180 dpr 2 vv 1","hidden","null"]
+02:53:39.996 ["visible","820x1123","null"]
+02:53:50.505 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:54:03.041 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:54:14.572 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:54:26.318 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","490x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:54:26.908 ["resize","490x1123"]
+02:54:37.026 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:54:47.865 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","490x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:54:48.284 ["resize","490x1123"]
+02:54:48.608 ["resize","490x1123"]
+02:54:58.141 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:55:05.033 ["hidden","490x1123","{\"run\":1798253695437,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+02:55:09.976 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","490x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798253695437,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+02:55:10.400 ["resize","490x1123"]
+02:55:19.743 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:55:30.903 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","490x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:55:31.401 ["resize","490x1123"]
+02:55:32.656 ["resize","820x1123"]
+02:55:41.161 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:55:47.134 ["hidden","490x1123","{\"run\":1798253738797,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+02:55:52.583 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","980x1342 screen 820x1180 dpr 2 vv 0.8368107080459595","visible","{\"run\":1798253738797,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+02:56:03.245 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:56:30.992 ["resize","820x811"]
+02:56:35.884 ["resize","820x1123"]
+02:57:07.228 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
