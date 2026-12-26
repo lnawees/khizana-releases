@@ -83,3 +83,9 @@ ok   home: 1 (6668 ms)
 ok   the window of files: {"y":0,"x":0,"width":844,"height":84} (12373 ms)
 ok   drawn down: [{"r":{"y":0,"x":0,"width":844,"height":84},"size":{"width":844,"height":390},"from":[422,30],"to":322.5},"waiting"] (10323 ms)
 ok   again, and its own button: ["waiting","Cancel",[]] (9016 ms)
+ok   «حفظ باسم», drawn down: [{"r":{"y":0,"x":0,"width":844,"height":84},"size":{"width":844,"height":390},"from":[422,30],"to":322.5},"waiting","its file is still there"] (15161 ms)
+ok   «حفظ باسم», kept: ["Save",{"saved":false},"its file is still there"] (12953 ms)
+ok   the page answers: [750,369,"visible"] (24 ms)
+all well
+memory: Khizana [54985]: 64-bit    Footprint: 99 MB (4096 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [55003]: 64-bit    Footprint: 76 MB (4096 bytes per page) 
+== killed
