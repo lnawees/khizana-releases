@@ -53,3 +53,7 @@ ok   down slowly: {"frames":128,"worst":166,"late":4,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":197,"worst":105,"late":6,"from":277,"to":2032,"back":0,"backBy":0,"big":[]} (3635 ms)
 ok   and five more, one after the other: {"frames":622,"worst":506,"late":22,"from":2032,"to":13975,"back":0,"backBy":0,"big":[[86,276],[174,231],[260,259],[345,235]]} (15502 ms)
 ok   where: ? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (876 ms)
+ok   up with flicks: nothing jumps: {"frames":659,"worst":430,"late":20,"from":13975,"to":1971,"back":0,"backBy":0,"big":[[100,341],[209,311],[299,335],[391,341]]} (17262 ms)
+ok   at rest nothing moves: [["وفي سنة ١٣٢٢ عاد إلى إيران ، ف",130],["وفي سنة ١٣٢٢ عاد إلى إيران ، ف",130]] (1541 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5009 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (8349 ms)
