@@ -41,3 +41,9 @@ com.facebook.WebDriverAgentRunner.xctrunner: 73715
 }
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == first
+ok   opens: 14982 ms (14982 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (899 ms)
+ok   first screen: 1 (4744 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (9269 ms)
+ok   type: قارئ (2291 ms)
+ok   go on: {"still":false,"ev":["touchstart@215 welname","touchend@269 welname","mousemove@787 welname y355","mousedown@789 welname y355","focusin@799 welname","mouseup@806 welname y355","click@806 welname y355","resize@1733 811","focusin@10235 welname","dom@10236 39","touchstart@11748 welgo","touchend@11817 welgo","mousemove@11819 welgo y767","mousedown@11820 welgo y767","focusout@11821 welname","mouseup@11822 welgo y767","click@11822 welgo y767","dom@11972 133","resize@12368 1123"]} (1029 ms)
