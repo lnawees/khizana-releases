@@ -30,3 +30,5 @@ memory: Khizana [45180]: 64-bit    Footprint: 181 MB (4096 bytes per page)     p
 == flow
 ok   a book: 1035 (17296 ms)
 ok   at page 150: {"idx":150,"from":143,"to":155,"of":648,"over":96620,"under":235773,"tall":854,"top":102580,"high":343544} (1707 ms)
+ok   twelve flicks down: {"frames":1265,"moved":-51197,"pages":["149","210"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":2171,"odd":[],"odds":0,"waits":128,"longest":2044} (91564 ms)
+ok   at rest: {"idx":210,"from":192,"to":215,"of":648,"over":138152,"under":183798,"tall":845,"top":153778,"high":342539} (32 ms)
