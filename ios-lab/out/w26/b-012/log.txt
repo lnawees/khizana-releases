@@ -88,3 +88,11 @@ ok   prayers: [{"id":"m126.4","whole":false,"by":{"15.40":[6,0,0,0],"15.40 (last
 ok   home: 1 (7025 ms)
 ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402} (18559 ms)
 ok   the متن by scrolling: {"whole":false,"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[12,0,0,0],"21.00":[40,0,0,0],"14.70 (last)":[3,0,0,0],"14.70":[1,0,0,0]}} (30 ms)
+FAIL its whole pages: [{"top":6,"ps":"17px","leaf":true,"tall":[790,778,790],"by":{"18.02 (last)":[1,0,0,0],"17.00 (last)":[7,0,0,0],"17.00":[13,0,0,0]}},{"top":7,"ps":"16px","leaf":true,"tall":[769,778,778],"by":{"16.00":[16,0,0,0],"16.00 (last)":[5,0,0,0],"14.70 (last)":[3,0,0,0],"14.70":[1,0,0,0]}},{"top":8,"ps":"15.75px","leaf":true,"tall":[782,778,782],"by":{"16.70 (last)":[2,0,0,0],"15.75 (last)":[6,0,0,0],"15.75":[13,0,0,0],"14.70 (last)":[1,0,0,0]}},{"top":9,"ps":"16px","leaf":true,"tall":[775,778,778],"by":{"16.96 (last)":[1,0,0,0],"16.00":[16,0,0,0],"16.00 (last)":[4,0,0,0],"14.70":[1,0,0,0],"14.70 (last)":[5,0,0,0]}},{"top":10,"ps":"15.75px","leaf":true,"tall":[772,778,778],"by":{"16.70 (last)":[3,0,0,0],"15.75 (last)":[2,0,0,0],"15.75":[18,0,0,0],"14.70 (last)":[4,0,0,0],"14.70":[1,0,0,0]}}]
+2 failed
+memory: Khizana [99865]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [99910]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":498,"at":"١٥٢ / ٣٥٨ | ١٥٠ مقتل الحسين (ج١) الزبير ، عن جابر - ح - قال أبو عبد اللّ"} (15561 ms)
+ok   its lines: {"lines":179,"stretched":408,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3766 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين الموفق الخوارزمي (","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٥٨","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (40 ms)
+ok   down slowly: {"frames":137,"worst":166,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2585 ms)
