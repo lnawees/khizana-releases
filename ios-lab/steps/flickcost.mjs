@@ -6,7 +6,8 @@ import path from 'node:path';
 import { nap } from '../tools/drive.mjs';
 import { flowing, toBook } from './reader.mjs';
 
-export const pids = () => { try { return execFileSync('pgrep', ['-f', 'com.apple.WebKit.WebContent'], { encoding: 'utf8' }).trim().split('\n').filter(Boolean); } catch { return []; } };
+/** The page's process: the one that holds the most (another stands ready beside it, empty). */
+export const pids = () => { try { const l = execFileSync('ps', ['-Ao', 'pid,rss,pcpu,command'], { encoding: 'utf8', maxBuffer: 9e6 }).split('\n').filter((x) => x.includes('com.apple.WebKit.WebContent')).map((x) => x.trim().split(/\s+/)).sort((a, z) => z[1] - a[1]); console.log(`     ${l.map((x) => x.slice(0, 3).join(' ')).join(' | ')}`); return l.slice(0, 1).map((x) => x[0]); } catch { return []; } };
 /** The main thread's lines with a good part of the samples. */
 export function short(f) {
   const t = fs.readFileSync(f, 'utf8'), at = t.indexOf('Call graph:'), l = t.slice(at).split('\n'), from = l.findIndex((x) => /com\.apple\.main-thread/.test(x)); if (from < 0) return [];
@@ -18,7 +19,7 @@ const LOG = `const m = document.querySelector('[data-keep=main]'), F = window.__
   for (const k of ['touchstart', 'touchmove', 'touchend', 'touchcancel']) addEventListener(k, (ev) => { if (F.on && F.e.at(-1)?.[0] !== k) F.e.push([k, now(), Math.round(performance.now() - ev.timeStamp)]); }, { capture: true, passive: true });
   let t = performance.now(), y = m.scrollTop; const s = () => { const x = performance.now(); F.f.push([Math.round(t - F.t0), Math.round(x - t), Math.round(m.scrollTop - y), m.querySelectorAll('article[data-pidx]').length]); t = x; y = m.scrollTop; if (F.on) requestAnimationFrame(s); }; requestAnimationFrame(s); return 1`;
 const run = async (d, name, flicks) => {
-  const l = pids(), files = l.map((p) => `/tmp/fk-${name}-${p}.txt`), s = l.map((p, i) => spawn('sample', [p, '8', '1', '-mayDie', '-file', files[i]], { stdio: 'ignore' }));
+  const l = pids(), files = l.map((p) => `/tmp/fk-${name}-${p}.txt`), s = l.map((p, i) => spawn('sample', [p, '8', '1', '-mayDie', '-file', files[i]], { stdio: ['ignore', 'ignore', 'inherit'] }));
   await nap(900); await d.js(LOG); await flicks(); await nap(1200);
   const r = await d.js(`const F = window.__fk; F.on = false; return { long: F.f.filter((x) => x[1] > 60), e: F.e.map((x) => x.join(' ')), frames: F.f.length };`);
   await Promise.all(s.map((p) => new Promise((f) => { if (p.exitCode != null) f(); p.on('exit', f); setTimeout(f, 60e3); })));
