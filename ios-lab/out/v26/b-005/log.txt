@@ -40,3 +40,8 @@ ok   a page gone to, and its button: NOT WELL 15
      NaN:NO TOUCH no click 30 focusin gotopage
      NaN:NO TOUCH no click 30 focusin gotopage
      (ms after the opening) -341:SPAN; -308:SPAN; -171:SPAN; -120:SPAN; -109:SPAN; 842:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 641:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 518:dogoto; 672:dogoto; 739:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 780:dogoto; NaN:NO TOUCH no click (82426 ms)
+FAIL about the book, and close: not there: [data-act=aboutbook] «»
+3 failed
+memory: Khizana [92710]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [92784]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 778 (13738 ms)
