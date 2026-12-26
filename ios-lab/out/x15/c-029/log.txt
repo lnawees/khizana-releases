@@ -6,3 +6,12 @@ ok   as it stands: {"can":true,"size":1,"pz":"","wide":false,"left":0,"top":39,"
 ok   bigger by two fingers: {"frames":0,"late":0,"worst":0,"jump":0,"back":0,"seen":[],"now":{"can":true,"size":1.56,"pz":"1.56","wide":true,"left":-331,"top":264,"tr":"","idx":1}} (11022 ms)
 ok   bigger: {"can":true,"size":1.56,"pz":"1.56","wide":true,"left":-331,"top":264,"tr":"","idx":1} (5350 ms)
 ok   moved sideways: [-331,-404,1,1] (6739 ms)
+ok   down and up by flicks: [{"frames":463,"worst":364,"late":17,"from":262,"to":5612,"back":0,"backBy":0,"big":[[55,552],[81,230],[176,191]]},{"frames":409,"worst":423,"late":12,"from":5612,"to":1947,"back":0,"backBy":0,"big":[[53,201],[54,560],[85,184]]}] (20707 ms)
+ok   a word held in it: {"held":{"x":301.2616996765137,"y":336.45314460754395,"t":"د فأخذت في تحقيق المؤلفات واستخرجتها من"},"sel":{"s":"المؤلفات","words":[225,310,108,53],"bar":[140,1050,540,61]}} (7034 ms)
+ok   let go:  (1743 ms)
+ok   smaller by two fingers: {"was":[31.2,367,0,53],"frames":169,"late":13,"worst":370,"jump":8,"back":5,"seen":["0 0 367 31","463 0 367 31","1095 0 367 31","1645 0 367 31","2095 0 367 31","2545 0 367 31","2962 0 367 31","3450 0.6603 385 21","3714 0.5 393 114","4361 0 393 114","4578 0 393 114","4795 0 393 114","5012 0 393 114","5211 0 393 114"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[113.6,393.3,0,27],"page":[98,624],"wide":false,"left":0,"top":772,"tr":"","idx":4}} (5350 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[113.6,393.3,0,27],"page":[98,624],"wide":false,"left":0,"top":772,"tr":"","idx":4} (1601 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[30,506.6,0,34],"page":[10,800],"wide":false,"left":0,"top":1005,"tr":"","idx":4} (827 ms)
+all well
+memory: Khizana [60546]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [60605]: 64-bit    Footprint: 119 MB (16384 bytes per page) com.apple.WebKit.WebContent [65267]: 64-bit    Footprint: 136 MB (16384 bytes per page) 
+== sideways
