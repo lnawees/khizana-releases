@@ -112,3 +112,12 @@ FAIL hold a word: page: no answer from the page
 FAIL copy: page: no answer from the page
 FAIL the choice goes by a tap: Failed to parse URL from http://127.0.0.1:8100undefined/actions
 FAIL back to one long page: page: no answer from the page
+17 failed
+memory: Khizana [82609]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [82611]: 64-bit    Footprint: 139 MB (16384 bytes per page) com.apple.WebKit.WebContent [85509]: 64-bit    Footprint: 12 MB (16384 bytes per page) 
+== slide
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL a tap at a quarter of the way: page: no answer from the page
