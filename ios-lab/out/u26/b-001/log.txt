@@ -307,3 +307,5 @@ memory: Khizana [74498]: 64-bit    Footprint: 77 MB (16384 bytes per page)     p
 == after
 ok   home: [820,1123,1697] (67524 ms)
 ok   a window: [{"after":0,"open":true,"first":424,"second":424,"log":"7178 touchstart | 7241 scroll | 7362 touchend | 7600 scroll"},{"after":500,"open":false,"first":424,"second":424,"log":"18155 touchstart | 18309 touchend | 18602 scroll"},{"after":1500,"open":false,"first":424,"second":424,"log":"27737 touchstart | 27946 touchend | 28026 scroll"}] (32753 ms)
+ok   a notice: [{"after":0,"open":false,"first":424,"second":424,"log":"37230 touchstart | 37393 touchend | 37657 scroll"},{"after":500,"open":false,"first":424,"second":424,"log":"45877 touchstart | 46040 touchend | 46103 scroll"},{"after":1500,"open":false,"first":424,"second":424,"log":"55563 touchstart | 55727 touchend | 55883 scroll"}] (26967 ms)
+FAIL a held book’s menu: Cannot read properties of null (reading 'x')

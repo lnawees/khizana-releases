@@ -173,3 +173,7 @@ ok   a page gone to, and its button: NOT WELL 5
      NaN:NO TOUCH no click 42 focusin gotopage
      NaN:NO TOUCH no click 23 focusin gotopage
      (ms after the opening) -517:SPAN; -441:SPAN; -341:SPAN; -334:SPAN; -239:SPAN; -228:SPAN; -207:SPAN; -61:SPAN no click; -42:SPAN no click; -9:SPAN no click; -8:SPAN no click; 32:dialogbg; 694:dogoto; 740:dialogbg; 793:dogoto; 890:dogoto; 955:dogoto; 965:dogoto; 969:dialogbg click dogoto; 985:dogoto; 1683:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click (114361 ms)
+FAIL about the book, and close: not there: [data-act=aboutbook] «»
+1 failed
+memory: Khizana [82003]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [82054]: 64-bit    Footprint: 141 MB (16384 bytes per page) com.apple.WebKit.WebContent [83138]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+== after
