@@ -37,3 +37,12 @@ ok   B1: {"killed":1,"ms":2567,"was":{"inner":"820x1123","doc":820,"app":820,"vi
        02:48:27.391 ["hidden","490x1123","{\"run\":1798253297132,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
        02:48:33.958 ["page began","tauri://localhost","980x1342 screen 820x1180 dpr 2 vv 0.8368107080459595","visible","{\"run\":1798253297132,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 ok   A2: {"killed":1,"ms":2680,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3300189,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3313805,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3313805,"vis":"visible"}} (25479 ms)
+       02:48:53.447 ended 820.0x1123.0 of 820.0 state 2
+       02:48:56.391 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       02:48:56.679 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       02:48:56.680 reload 820.0x1123.0 of 820.0 state 0
+       02:48:59.151 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       02:49:03.510 '
+       02:48:52.169 ["hidden","490x1123","{\"run\":1798253321990,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       02:48:58.517 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798253321990,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B3: {"killed":1,"ms":3171,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3324738,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3338386,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3338386,"vis":"visible"}} (24352 ms)
