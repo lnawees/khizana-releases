@@ -11,3 +11,6 @@ ok   list: corners alike in px: 48|4 64 17 32   rows 168   plain: middle 16, ove
 ok   list: the ring alone: 64|4 54 12 33   rows 168   plain: middle 17, over 34: 7 of 159, longest 101   as rows come: 44 85 40 29 33 46 52 44 36 46 47   all 3832 (9079 ms)
 ok   list: no shadow: 60|3 64 32 17   rows 168   plain: middle 16, over 34: 0 of 159, longest 31   as rows come: 39 23 27 23 41 30 36 43 43 26 28   all 2985 (7195 ms)
 ok   list: a picture of the shadow, again: 49|4 68 31 17   rows 180   plain: middle 16, over 34: 1 of 158, longest 35   as rows come: 34 41 29 32 21 24 24 37 37 37 30 29   all 3051 (7251 ms)
+ok   list: again: 41|3 91 16 16   rows 180   plain: middle 16, over 34: 20 of 158, longest 97   as rows come: 34 21 24 26 22 27 26 33 27 24 29 26   all 3852 (7695 ms)
+ok   pictures list: as it is: 45|2 67 115 1   rows 180   plain: middle 16, over 34: 20 of 158, longest 94   as rows come: 33 22 40 18 21 33 21 24 20 35 23 22   all 3661 (7606 ms)
+ok   pictures list: a picture of the shadow: 30|2 91 14 34   rows 168   plain: middle 16, over 34: 11 of 159, longest 44   as rows come: 25 17 21 18 20 18 21 19 22 19 22   all 3017 (6601 ms)
