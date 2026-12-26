@@ -300,3 +300,8 @@ ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","ov
 ok   the متن by scrolling: {"whole":false,"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[12,0,0,0],"21.00":[40,0,0,0],"14.70 (last)":[3,0,0,0],"14.70":[1,0,0,0]}} (30 ms)
 ok   its whole pages: [{"top":6,"ps":"17px","leaf":true,"tall":[777,778,778],"by":{"18.02 (last)":[1,0,0,0],"17.00 (last)":[7,0,0,0],"17.00":[13,0,0,0]}},{"top":7,"ps":"16px","leaf":true,"tall":[778,778,778],"by":{"16.00":[16,0,0,0],"16.00 (last)":[5,0,0,0],"14.70 (last)":[3,0,0,0],"14.70":[1,0,0,0]}},{"top":8,"ps":"15.75px","leaf":true,"tall":[778,778,778],"by":{"16.70 (last)":[2,0,0,0],"15.75 (last)":[6,0,0,0],"15.75":[13,0,0,0],"14.70 (last)":[1,0,0,0]}},{"top":9,"ps":"16px","leaf":true,"tall":[778,778,778],"by":{"16.96 (last)":[1,0,0,0],"16.00":[16,0,0,0],"16.00 (last)":[4,0,0,0],"14.70":[1,0,0,0],"14.70 (last)":[5,0,0,0]}},{"top":10,"ps":"15.75px","leaf":true,"tall":[778,778,778],"by":{"16.70 (last)":[3,0,0,0],"15.75 (last)":[2,0,0,0],"15.75":[18,0,0,0],"14.70 (last)":[4,0,0,0],"14.70":[1,0,0,0]}}] (11547 ms)
 all well
+memory: Khizana [35329]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [35530]: 64-bit    Footprint: 138 MB (16384 bytes per page) com.apple.WebKit.WebContent [35729]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== edge
+ok   home: {"y":62,"x":0,"width":402,"height":778} (11658 ms)
+ok   a quick flick from the edge, 130 ms: ["back","page netphone","page home"] (15708 ms)
+ok   an easy one, 260 ms: ["back","page netphone","page home"] (10550 ms)
