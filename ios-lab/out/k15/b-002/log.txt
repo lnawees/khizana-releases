@@ -138,3 +138,37 @@ ok   its first word of a line held: ["العجلي",{"s":""}] (11091 ms)
 FAIL its beginning moved up: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
 FAIL its end moved down and in: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
 FAIL the beginning drawn in from the edge: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (17553 ms)
+3 failed
+memory: Khizana [17007]: 64-bit    Footprint: 102 MB (4096 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 136 MB com.apple.WebKit.WebContent [17062]: 64-bit    Footprint: 90 MB (4096 bytes per page) 
+02:46:48.002 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:48:49.942 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:48:51.314 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:48:55.479 ["warn","[TAURI] Couldn't find callback id 1080287731. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:48:55.695 ["warn","[TAURI] Couldn't find callback id 1107842014. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:48:55.875 ["warn","[TAURI] Couldn't find callback id 2593392394. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:50:10.129 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:52:01.428 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:53:45.830 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:55:11.936 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:55:25.980 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:56:09.045 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:56:38.672 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:57:19.605 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:57:55.984 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:59:06.455 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:59:29.377 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+03:11:41.039 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1"]
+03:12:24.381 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1"]
+03:12:26.276 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1"]
+03:12:26.575 ["warn","[TAURI] Couldn't find callback id 1715238493. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+03:12:26.586 ["warn","[TAURI] Couldn't find callback id 881254751. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+03:12:26.593 ["warn","[TAURI] Couldn't find callback id 1064532548. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+03:13:45.680 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1"]
+03:15:44.122 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1"]
+03:18:24.642 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1"]
+03:20:04.884 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x369 screen 390x844 dpr 3 vv 1"]
+03:21:06.093 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x369 screen 390x844 dpr 3 vv 1"]
+03:21:15.023 ["ERROR","ReferenceError: Can't find variable: __held","undefined:1","go@"]
+03:21:58.673 ["ERROR","ReferenceError: Can't find variable: __held","undefined:1","go@"]
+03:22:17.605 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x369 screen 390x844 dpr 3 vv 1"]
