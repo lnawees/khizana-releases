@@ -77,3 +77,18 @@ FAIL chosen again in it: the words stay: {"view":"library","page":null,"y":null,
      {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false}
 FAIL page by page: «التنزيلات», and back: {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false,"mid":"downloads"}
      {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false}
+FAIL another book over it, and back: page: null is not an object (evaluating 'S.reader.detail') @
+find@[native code]
+@
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL the other way chosen in the book over it, and back: page: null is not an object (evaluating 'S.reader.detail') @
+find@[native code]
+@
+@tauri://localhost/js/lab-hook.js:23:55
+ok   chosen again in it: the words stay: {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false}
+     {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false} (3704 ms)
+FAIL «صفحة كاملة», and the screen turned: page: null is not an object (evaluating 'r.detail') gotoPage@tauri://localhost/js/reader.js:626:18
+@
+@tauri://localhost/js/lab-hook.js:23:55
+ok   home: {"view":"library","page":null,"y":null,"flow":false,"n":0,"w":402,"whole":false} (1129 ms)
+9 failed
