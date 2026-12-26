@@ -105,3 +105,7 @@ ok   its lines: {"lines":179,"full":150,"past":0,"short":0,"most":[]} (3960 ms)
 ok   further on: {"lines":166,"full":133,"past":0,"short":0,"most":[]} (2732 ms)
 ok   its footnotes: {"lines":122,"full":109,"past":0,"short":0,"most":[]} (2694 ms)
 ok   a prayer: {"lines":368,"full":327,"past":0,"short":0,"most":[]} (2827 ms)
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+1 failed
+memory: Khizana [60020]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [60086]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
+== monkey
