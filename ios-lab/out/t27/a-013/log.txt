@@ -31,3 +31,5 @@ memory: Khizana [70043]: 64-bit    Footprint: 57 MB (16384 bytes per page)     p
 == start
 ok   ready: 1 (14014 ms)
 ok   start 1: {"launched":766,"born":8422,"page":9801,"pics":14087,"drawn":[[659,true,"page home","72 120 450 717 974 1262"]],"first":659,"dom":235} (21099 ms)
+ok   start 2: {"launched":1633,"born":9100,"page":9919,"pics":13979,"drawn":[[655,true,"page home","72 120 450 717 974 1262"]],"first":656,"dom":295} (18318 ms)
+ok   start 3: {"launched":703,"born":7498,"page":8266,"pics":11061,"drawn":[[580,true,"page home","72 120 450 717 974 1262"],[3886,true,"page home","72 120 450 717 974 1262 1529"]],"first":581,"dom":259} (15428 ms)
