@@ -17,3 +17,15 @@ ok   notes:
        17 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 16 went; 0 moved (5816 ms)
 ok   news: 
        9 ms: 1 there (5895 ms)
+ok   downloads: 
+       13 ms: 20 there (5968 ms)
+ok   settings: 
+       79 ms: 35 there
+       155 ms: 35 there; 1 came [pdfdelall:حذفها كلها@1672]; 1 went; 0 moved (5839 ms)
+ok   soon: 
+       16 ms: 5 there (5885 ms)
+ok   drhome, again: 
+       89 ms: 59 there (5975 ms)
+all well
+memory: Khizana [5784]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [6163]: 64-bit    Footprint: 134 MB (16384 bytes per page) 
+== start
