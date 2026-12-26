@@ -1,3 +1,32 @@
 2026-12-26 06:43:32.849 ERROR: [altool.101126E30] Failed to load AuthKey file. (-43) The file 'AuthKey_.p8' could not be found in any of these locations: '~/work/khizana-releases/khizana-releases/priv
 ::error::the key does not open App Store Connect
 -> 1
+Running altool at path '/Applications/Xcode_26.6.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources/altool'...
+
+2026-12-26 06:43:41.209 ERROR: [altool.100D0EE30] GET APP SETTINGS: failed to authenticate. The server response was: {
+    errors =     (
+                {
+            code = "NOT_AUTHORIZED";
+            detail = "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens";
+            status = 401;
+            title = "Authentication credentials are missing or invalid.";
+        }
+    );
+}
+2026-12-26 06:43:41.210 ERROR: [altool.100D0EE30] GET APP SETTINGS: received status code 401, auth issue.
+2026-12-26 06:43:41.416 ERROR: [CDASCAPI.8A2C2C300] APP STORE CONNECT API list-apps: failed to authenticate. The server response was: {
+    errors =     (
+                {
+            code = "NOT_AUTHORIZED";
+            detail = "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens";
+            status = 401;
+            title = "Authentication credentials are missing or invalid.";
+        }
+    );
+}
+2026-12-26 06:43:41.417 ERROR: [CDASCAPI.8A2C2C300] APP STORE CONNECT API list-apps: received status code 401, auth issue.
+2026-12-26 06:43:41.423 ERROR: [altool.8A2C2C300] Cannot determine the Apple ID from Bundle ID 'org.khizanalibrary.app' and platform 'IOS'. (19)
+2026-12-26 06:43:41.426 ERROR: [altool.100D0EE30] ExitFailure (31)
+ERROR: altool ended with 1
+::error::Apple did not take it
+-> 1
