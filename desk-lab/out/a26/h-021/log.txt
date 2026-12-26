@@ -3,3 +3,10 @@ covers again
 فرائد الأصول
 1 two books open: {"view":"reader","book":"فرائد الأصول","part":0,"idx":2,"menu":null,"tabs":["المكاسب","*فرائد الأصول"]}
 -- ended, then started by a book's link
+2 the link's book beside them: {"view":"reader","book":"تراثنا","part":0,"idx":9,"menu":null,"tabs":["*تراثنا","المكاسب","فرائد الأصول"]}
+-- the same link again, Khizana open
+3 again: {"view":"reader","book":"تراثنا","part":0,"idx":9,"menu":null,"tabs":["*تراثنا","المكاسب","فرائد الأصول"]}
+-- ended, then started from the Dock
+4 opened by itself: {"view":"reader","book":"تراثنا","part":0,"idx":9,"menu":null,"tabs":["*تراثنا","المكاسب","فرائد الأصول"]}
+-- ended, then started by a notice's link
+notice 10
