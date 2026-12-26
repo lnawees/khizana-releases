@@ -27,3 +27,7 @@ ok   the Quran, page 5: [810,1060] (24239 ms)
 ok   a chosen verse tapped for 60 ms: {"was":328,"ev":["0 pointerdown mw","1 touchstart mw","59 pointerup mw","60 touchend mw"],"sel":328,"bars":"main"} (5110 ms)
 ok   a chosen verse tapped for 160 ms: {"was":328,"ev":["0 pointerdown mw","0 touchstart mw","160 pointerup mw","160 touchend mw","196 mousedown mw","198 mouseup mw","198 click mw","199 selectionchange 0"],"sel":0,"bars":"main"} (5109 ms)
 ok   the margin tapped: {"was":328,"ev":["0 pointerdown mw","1 touchstart mw","62 pointerup mw","63 touchend mw","103 mousedown mw","105 mouseup mw","105 click mw","105 selectionchange 629","105 selectionchange 629"],"sel":629,"bars":"main"} (4428 ms)
+FAIL words chosen in a book, tapped: not there: main [data-act=open] «»
+1 failed
+memory: Khizana [97115]: 64-bit    Footprint: 150 MB (4096 bytes per page)     phys_footprint: 150 MB     phys_footprint_peak: 184 MB com.apple.WebKit.WebContent [97155]: 64-bit    Footprint: 113 MB (4096 bytes per page) 
+== mushaf
