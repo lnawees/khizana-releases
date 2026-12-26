@@ -1,0 +1,283 @@
+08:59:04.998 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 2097. Attributes: (
+08:59:04.998 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+08:59:04.998 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+08:59:04.998 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+08:59:04.998 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeFrame, XC_kAXXCAttributeWindowDisplayId, XC_kAXXCAttributeWindowContextId for App element pid: 2097
+08:59:04.998 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+08:59:04.998 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+08:59:04.999 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+08:59:04.999 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Replying with attribute values: {
+08:59:05.000 Df WebDriverAgentRunner-Runner[46419:1d563] [com.apple.dt.xctest:Default] App element pid: 2097 (App element pid: 2097) faulted in {
+08:59:05.000 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 2097. Attributes: (
+08:59:05.001 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+08:59:05.001 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+08:59:05.001 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+08:59:05.001 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+08:59:05.001 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+08:59:05.001 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeElementType, XC_kAXXCAttributeElementBaseType, XC_kAXXCAttributeTraits, XC_kAXXCAttributeAutomationType for App element pid: 2097
+08:59:05.001 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+08:59:05.001 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] Replying with attribute values: {
+08:59:05.001 Df WebDriverAgentRunner-Runner[46419:1d563] [com.apple.dt.xctest:Default] App element pid: 2097 (App element pid: 2097) faulted in {
+08:59:05.001 Df WebDriverAgentRunner-Runner[46419:1d563] [com.apple.dt.xctest:Default] Computed elementType Application.
+08:59:05.003 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 2097. Attributes: (
+08:59:05.003 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+08:59:05.003 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+08:59:05.003 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+08:59:05.003 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+08:59:05.003 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeWindowDisplayId for App element pid: 2097
+08:59:05.003 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+08:59:05.003 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+08:59:05.004 Df Khizana[2097:a6424] [com.apple.dt.xctest:Default] Replying with attribute values: {
+08:59:05.005 Df WebDriverAgentRunner-Runner[46419:1d563] [com.apple.dt.xctest:Default] Application, pid: 2097 (App element pid: 2097) faulted in {
+08:59:05.005 Df WebDriverAgentRunner-Runner[46419:1d563] [com.apple.dt.xctest:Default] Fetched display ID for Application, pid: 2097 was 0, checked nearest remote ancestor (null), got (null)
+08:59:05.012 Df backboardd[9263:a82fb] [com.apple.iohid:default] Connection added: IOHIDEventSystemConnection uuid:61F7AA36-385A-4667-9668-4A8D2E3E1247 pid:46514 process:testmanagerd type:Simple entitlements:0x1c caller:HID: -[HIDEventSystemClient initWithType:andAttributes:] + 96 attributes:(null) state:0x0 events:0 mask:0x0 dropped:0 dropStatus:0 droppedMask:0x0 lastDroppedTime:NONE
+08:59:05.013 Df backboardd[9263:a7b9e] [com.apple.iohid:connection] 61F7AA36-385A-4667-9668-4A8D2E3E1247: HIDVS ID:1032b020001c4 create
+08:59:05.014 Df backboardd[9263:a82fb] [com.apple.iohid:default] Add filter:IOHIDServiceFilter uuid:B48AD9BD-95DF-4717-8E4B-3F7BD334DE25 name:com.apple.iokit.hid.IOHIDEventProcessorFilter  for service:0x1032b020001c4
+08:59:05.015 Df backboardd[9263:a82fb] [com.apple.iohid:default] Service added: IOHIDService name: id:0x1032b020001c4 primaryUsagePage:0xd primaryUsage:0x4 transport:Recap locationID:recap-bus-0 reportInterval:0 batchInterval:0 events:0 mask:0x0 sensorcontrols:7
+08:59:05.017 Df backboardd[9263:a82fb] [com.apple.iohid:connection] 994E3A95-4BFC-48DB-9792-2EC77BB00426: iohideventsystem_client_dispatch_notification_results:0x10000004
+08:59:05.017 Df backboardd[9263:a82fb] [com.apple.iohid:connection] A3CDA1BC-E7C8-47FE-986D-F279FEABD07C: iohideventsystem_client_dispatch_notification_results:0x10000004
+08:59:05.021 Df backboardd[9263:a82fb] [com.apple.BackBoard:HID] unknown senderID: 0x1032B020001C4
+08:59:05.021 Df backboardd[9263:a7b9f] [com.apple.BackBoard:HID] cache sender info for senderID:1032B020001C4 -- BKIOHIDService
+08:59:05.022 Df backboardd[9263:a82fb] [com.apple.BackBoard:HID] we already have a service for senderID:1032B020001C4
+08:59:05.022 Df backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] digitizer attached (sender 1032B020001C4) service:<BKIOHIDService: 0x1158ed880; serviceStatus: matched; IOHIDService: IOHIDService name: id:0x1032b020001c4 primaryUsagePage:0xd primaryUsage:0x4 transport:Recap locationID:recap-bus-0 reportInterval:0 batchInterval:0 events:1 mask:0x800 sensorcontrols:7; senderID: 0x1032B020001C4; displayUUID: 0x0; eventSource: builtin; primaryUsagePage: 0xD; primaryUsage: 0x4; authenticated: YES; bui
+08:59:05.022 E  backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] *** already have a main display digitizer
+08:59:05.022 Df backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] service 1032B020001C4 setProperty:320 forKey:QuantizationDPI
+08:59:05.022 Df backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] service 1032B020001C4 restore persistent props {
+08:59:05.022 Df backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] init: <BKDirectTouchState: 0x11580a060; touchScreen; builtin; senderID: 0x1032B020001C4; contacts: contacts: []; destinations: []; latentSystemGestureDestinations: ()>
+08:59:05.022 E  backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] *** unknown digitizer <BKIOHIDService: 0x1158ec400; serviceStatus: <unknown>; IOHIDService: IOHIDService name: id:0x1032b020001c4 primaryUsagePage:0xd primaryUsage:0x4 transport:Recap locationID:recap-bus-0 reportInterval:0 batchInterval:0 events:1 mask:0x800 sensorcontrols:7; senderID: 0x1032B020001C4; displayUUID: 0x0; eventSource: builtin; primaryUsagePage: 0xD; primaryUsage: 0x4; authenticated: YES; builtIn: YES> -- initializing
+08:59:05.022 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] service 1032B020001C4 setProperty:320 forKey:QuantizationDPI
+08:59:05.022 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] service 1032B020001C4 restore persistent props {
+08:59:05.023 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] init: <BKDirectTouchState: 0x11580bb80; touchScreen; builtin; senderID: 0x1032B020001C4; contacts: contacts: []; destinations: []; latentSystemGestureDestinations: ()>
+08:59:05.023 E  backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] touch down without previous range event: 2
+08:59:05.023 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] contact 2 presence: touching
+08:59:05.023 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] Touch entered (insideExclusive) <BKSHitTestRegion: 0x109532d10; {{0, 0}, {820, 1180}}; exclusive: {{0, 0}, {820, 1180}}>
+08:59:05.023 E  backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.023 E  backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.024 Df backboardd[9263:a7b9f] [com.apple.AttentionAwareness:AttentionAwareness]    6129.25012: notify client com.apple.siri.AttentionAwareness.Touch of <AWDigitizerButtonKeyboardAttentionEvent: 0x10b525680> (timestamp:    6129.24655 sender 4484151840 displayUUID (null) tagIndex 0 (tag not present in server))
+08:59:05.024 Df backboardd[9263:a7b9f] [com.apple.AttentionAwareness:AttentionAwareness]    6129.25037: notify client com.apple.SpringBoard.HomeGrabberView-1 of <AWDigitizerButtonKeyboardAttentionEvent: 0x10b527140> (timestamp:    6129.24655 sender 4484151840 displayUUID (null) tagIndex 0 (tag not present in server))
+08:59:05.025 Df backboardd[9263:a7b9f] [com.apple.AttentionAwareness:AttentionAwareness]    6129.25074: notify client com.apple.SpringBoard.HomeGrabberView-2 of <AWDigitizerButtonKeyboardAttentionEvent: 0x10b525140> (timestamp:    6129.24655 sender 4484151840 displayUUID (null) tagIndex 0 (tag not present in server))
+08:59:05.025 Df backboardd[9263:a7b9f] [com.apple.AttentionAwareness:AttentionAwareness]    6129.25090: notify client com.apple.SpringBoard.HomeGrabberView-3 of <AWDigitizerButtonKeyboardAttentionEvent: 0x10b525d40> (timestamp:    6129.24655 sender 4484151840 displayUUID (null) tagIndex 0 (tag not present in server))
+08:59:05.025 Df backboardd[9263:a7b9f] [com.apple.AttentionAwareness:AttentionAwareness]    6129.25101: notify client com.apple.SpringBoard.HomeGrabberView-38 of <AWDigitizerButtonKeyboardAttentionEvent: 0x10b5249c0> (timestamp:    6129.24655 sender 4484151840 displayUUID (null) tagIndex 0 (tag not present in server))
+08:59:05.027 Df SpringBoard[9316:7a06] [com.apple.purplebuddy:launch] BYSetupAssistantNeedsToRun is NO in the simulator.
+08:59:05.027 Df SpringBoard[9316:7a06] [com.apple.purplebuddy:launch] BYSetupAssistantNeedsToRun is NO in the simulator.
+08:59:05.029 Df Khizana[2097:a63ec] [com.apple.KeyboardArbiter:Client] TX focusApplication (peekAppEvent) stealKB:Y scene:org.khizanalibrary.app-default
+08:59:05.029 Df SpringBoard[9316:7a06] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x119ecaf00; type: 0; subtype: 0; backing type: 11; shouldSend: 1; ignoreInteractionEvents: 0, systemGestureStateChange: 0
+08:59:05.029 Df SpringBoard[9316:7a06] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to windows: 1
+08:59:05.030 Df Khizana[2097:a63ec] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x105590a00; type: 0; subtype: 0; backing type: 11; shouldSend: 1; ignoreInteractionEvents: 0, systemGestureStateChange: 0
+08:59:05.030 Df SpringBoard[9316:7a06] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to window: <_UISystemGestureWindow: 0x106a50f00>; contextId: 0x2C4B093C
+08:59:05.030 Df SpringBoard[9316:a5d10] [com.apple.KeyboardArbiter:Handle] RX org.khizanalibrary.app(2097) focusApplicationWithPID:2097 stealKeyboard:Y
+08:59:05.030 Df Khizana[2097:a63ec] (Foundation) KZE touch 0 at (410.0, 1008.5) window TaoUIWindow view UIView
+08:59:05.032 Df Khizana[2097:a63ec] (Foundation) KZE   window TaoUIWindow level 0.0 hidden false hit UIView
+08:59:05.032 Df Khizana[2097:a63ec] (Foundation) KZE   window UITextEffectsWindow level 10.0 hidden false hit none
+08:59:05.032 Df Khizana[2097:a63ec] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to windows: 1
+08:59:05.032 Df Khizana[2097:a63ec] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to window: <TaoUIWindow: 0x105710800>; contextId: 0x96A4DCEE
+08:59:05.040 E  backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.041 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.042 Df Khizana[2097:a63ec] (Foundation) KZE   heard by UITapAndAHalfRecognizer:0 UITextTapRecognizer:0 UITextTapRecognizer:0 UIVariableDelayLoupeGesture:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKTouchEventsGestureRecognizer:0 WKSyntheticTapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 WKHighlightLongPressGestureRecognizer:0 UITapGes
+08:59:05.042 A  SpringBoard[9316:7a06] (UIKitCore) send gesture actions
+08:59:05.044 Df SpringBoard[9316:7a06] [com.apple.SpringBoard:InputUI] Focused scene identity did change to: (null)
+08:59:05.054 E  backboardd[9263:a7b9f] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.054 F  com.apple.WebKit.GPU[2319:a81df] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.054 A  com.apple.WebKit.GPU[2319:a81df] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.073 E  backboardd[9263:a7ba7] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.079 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.079 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.079 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.079 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.079 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.079 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.079 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.079 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.080 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.080 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.080 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.080 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.081 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.081 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.081 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.081 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.082 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.082 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.091 E  backboardd[9263:a7ba7] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.091 E  backboardd[9263:a7ba7] [com.apple.BackBoard:TouchEvents] didn't see a previous touch down or range-in event for pathIndex:2; skipping event
+08:59:05.157 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.157 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.182 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.182 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.183 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.183 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.184 Df Khizana[2097:a63ec] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x174cb8dc0; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+08:59:05.188 Df backboardd[9263:a6403] [com.apple.AttentionAwareness:AttentionAwareness]    6129.41427: notify client com.apple.siri.AttentionAwareness.Touch of <AWAttentionLostEvent: 0x10b526300> (timestamp:    6129.41425 attentionLostTimeout       0.10000 tagIndex 0 (tag not present in server))
+08:59:05.188 Df backboardd[9263:a6403] [com.apple.AttentionAwareness:AttentionAwareness]    6129.41441: notify client com.apple.siri.AttentionAwareness.ButtonPress of <AWAttentionLostEvent: 0x10b525680> (timestamp:    6129.41425 attentionLostTimeout       0.10000 tagIndex 0 (tag not present in server))
+08:59:05.189 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.190 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.193 Df backboardd[9263:a7b9e] [com.apple.iohid:default] Connection removed: IOHIDEventSystemConnection uuid:61F7AA36-385A-4667-9668-4A8D2E3E1247 pid:46514 process:testmanagerd type:Simple entitlements:0x1c caller:HID: -[HIDEventSystemClient initWithType:andAttributes:] + 96 attributes:(null) state:0x3 events:0 mask:0x0 dropped:0 dropStatus:0 droppedMask:0x0 lastDroppedTime:NONE
+08:59:05.193 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] digitizer detached (sender 1032B020001C4) builtIn:1
+08:59:05.194 E  backboardd[9263:a6403] [com.apple.iohid:connection] 61F7AA36-385A-4667-9668-4A8D2E3E1247: HIDVS ID:1032b020001c4 iohideventsystem_client_dispatch_virtual_service_notification:10000003
+08:59:05.194 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] cancel -- digitizer did disappear:<BKDirectTouchState: 0x11580bb80; touchScreen; builtin; senderID: 0x1032B020001C4; contacts: contacts: [pathIndex: 2; touchIdentifier: 393; touching; locked; destinations: ((hitTest); contextID: 0x96A4DCEE; clientPort: 0x1BBAB; inheritedSceneHostSettings: <identifier: sceneID:org.khizanalibrary.app-default; touchBehavior: foreground>, (touchStream|filterDetachedTouches); contextID: 0x2C4B093C; clien
+08:59:05.194 E  backboardd[9263:a6403] [com.apple.iohid:connection] 61F7AA36-385A-4667-9668-4A8D2E3E1247: HIDVS ID:1032b020001c4 iohideventsystem_client_dispatch_virtual_service_notification:10000003
+08:59:05.194 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] invalidate: <BKDirectTouchState: 0x11580bb80; touchScreen; builtin; senderID: 0x1032B020001C4; contacts: contacts: [pathIndex: 2; touchIdentifier: 393; touching; locked; destinations: ((hitTest); contextID: 0x96A4DCEE; clientPort: 0x1BBAB; inheritedSceneHostSettings: <identifier: sceneID:org.khizanalibrary.app-default; touchBehavior: foreground>, (touchStream|filterDetachedTouches); contextID: 0x2C4B093C; clientPort: 0x4613)]; desti
+08:59:05.194 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] canceling paths contacts: [pathIndex: 2; touchIdentifier: 393; touching; locked; destinations: ((hitTest); contextID: 0x96A4DCEE; clientPort: 0x1BBAB; inheritedSceneHostSettings: <identifier: sceneID:org.khizanalibrary.app-default; touchBehavior: foreground>, (touchStream|filterDetachedTouches); contextID: 0x2C4B093C; clientPort: 0x4613)] -- HID (ts:(null))
+08:59:05.194 Df backboardd[9263:a6403] [com.apple.iohid:default] Service removed: IOHIDService name: id:0x1032b020001c4 primaryUsagePage:0xd primaryUsage:0x4 transport:Recap locationID:recap-bus-0 reportInterval:0 batchInterval:0 events:9 mask:0x801 sensorcontrols:7 {
+08:59:05.195 Df backboardd[9263:793e] [com.apple.BackBoard:HID] purge sender info for senderID:1032B020001C4 -- BKIOHIDService
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] not removing destination (external): <BKTouchDestination: 0x10953e070; (hitTest); contextID: 0xC2034BC; clientPort: 0x4613; externalReferences: 1>
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] not removing destination (external): <BKTouchDestination: 0x10953e010; (hitTest); contextID: 0xEF7F5D1A; clientPort: 0x4613; externalReferences: 1>
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] not removing destination (external): <BKTouchDestination: 0x10953e6d0; (hitTest); contextID: 0x96A4DCEE; clientPort: 0x1BBAB; inheritedSceneHostSettings: <identifier: sceneID:org.khizanalibrary.app-default; touchBehavior: foreground>; externalReferences: 1>
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] not removing destination (external): <BKTouchDestination: 0x10953dcb0; (touchStream|filterDetachedTouches); contextID: 0x2C4B093C; clientPort: 0x4613; externalReferences: 1>
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] digitizer detached (sender 1032B020001C4) builtIn:1
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] cancel -- digitizer did disappear:<BKDirectTouchState: 0x11580a060; touchScreen; builtin; senderID: 0x1032B020001C4; contacts: contacts: []; destinations: []; latentSystemGestureDestinations: ()>
+08:59:05.196 Df backboardd[9263:a82fb] [com.apple.BackBoard:TouchEvents] invalidate: <BKDirectTouchState: 0x11580a060; touchScreen; builtin; senderID: 0x1032B020001C4; contacts: contacts: []; destinations: []; latentSystemGestureDestinations: ()>
+08:59:05.196 Df backboardd[9263:a82fb] (HIDAnalytics) HIDAnalytics Unregister Send event com.apple.hid.queueUsage
+08:59:05.196 Df SpringBoard[9316:7a06] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x119ecaf00; type: 0; subtype: 0; backing type: 11; shouldSend: 1; ignoreInteractionEvents: 0, systemGestureStateChange: 0
+08:59:05.196 Df backboardd[9263:a6403] [com.apple.BackBoard:TouchEvents] touchstats 1032B020001C4-<main> events starting 0.172863s ago: [averageProcessingTime (µs): 55.43]
+08:59:05.196 Df SpringBoard[9316:7a06] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to windows: 1
+08:59:05.197 Df SpringBoard[9316:7a06] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to window: <_UISystemGestureWindow: 0x106a50f00>; contextId: 0x2C4B093C
+08:59:05.197 Df backboardd[9263:a82fb] (HIDAnalytics) HIDAnalytics Unregister Send event com.apple.hid.analytics.service
+08:59:05.197 Df backboardd[9263:a6403] [com.apple.BackBoard:TouchEvents] touchstats 1032B020001C4-<main> events starting 0.17463s ago: [
+08:59:05.198 Df backboardd[9263:a82fb] (HIDAnalytics) HIDAnalytics Unregister Send event com.apple.hid.analytics.service.dispatchEvent
+08:59:05.208 Df Khizana[2097:a63ec] [com.apple.UIKit:EventDispatch] Evaluating dispatch of UIEvent: 0x105590a00; type: 0; subtype: 0; backing type: 11; shouldSend: 1; ignoreInteractionEvents: 0, systemGestureStateChange: 0
+08:59:05.210 Df Khizana[2097:a63ec] (Foundation) KZE touch 4 at (410.0, 1008.5) window TaoUIWindow view none
+08:59:05.210 Df Khizana[2097:a63ec] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to windows: 1
+08:59:05.211 Df Khizana[2097:a63ec] [com.apple.UIKit:EventDispatch] Sending UIEvent type: 0; subtype: 0; to window: <TaoUIWindow: 0x105710800>; contextId: 0x96A4DCEE
+08:59:05.214 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.214 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.214 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.216 A  Khizana[2097:a63ec] (UIKitCore) send gesture actions
+08:59:05.218 Df Khizana[2097:a63ec] (Foundation) KZE   heard by
+08:59:05.219 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.219 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.219 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.219 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.219 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.219 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.220 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.220 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.220 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.220 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.220 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.220 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.220 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.220 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.221 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.221 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.221 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.221 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.221 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.221 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.244 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.244 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.244 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.244 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.244 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.244 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.244 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.244 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.245 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.245 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.245 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.245 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.245 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.245 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.245 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.245 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.245 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.245 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.246 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.246 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.380 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.380 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.380 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.380 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.380 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.380 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.380 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.380 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.381 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.381 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.381 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.381 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.381 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.381 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.382 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.382 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.382 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.382 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.382 F  backboardd[9263:79b6] (IOSurface) IOSurfaceQueryTransactionList got non-success return from kernel
+08:59:05.382 A  backboardd[9263:79b6] (libsystem_trace.dylib) Activity for state dumps
+08:59:05.393 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14098] ResourceLoader::willSendRequestInternal: calling completion handler
+08:59:05.394 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14098 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+08:59:05.394 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265] 0x10f0680e0 - [resourceLoader=0x1108ec800, frameLoader=0x10f0e45d0, frame=0x10f057400, webPageID=9, frameID=4294967297, resourceID=14098] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+08:59:05.394 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=14098] WebURLSchemeTaskProxy::startLoading
+08:59:05.404 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=14098] WebURLSchemeTaskProxy::didComplete
+08:59:05.404 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14098 SubResourceLoader::didFinishLoading
+08:59:05.405 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14099] ResourceLoader::willSendRequestInternal: calling completion handler
+08:59:05.405 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14099 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+----
+08:59:04.219 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=10560] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=10560] WebResourceLoader::didReceiveData: Started receiving data
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=10560] WebResourceLoader::didFinishResourceLoad: (length=665)
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=10560 SubResourceLoader::didFinishLoading
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14080] ResourceLoader::willSendRequestInternal: calling completion handler
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14080 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14080] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+08:59:04.220 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14080] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+08:59:04.221 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14080] WebResourceLoader::WebResourceLoader
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14080] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14080] WebResourceLoader::didFinishResourceLoad: (length=0)
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14080 SubResourceLoader::didFinishLoading
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14081] ResourceLoader::willSendRequestInternal: calling completion handler
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14081 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14081] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14081] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+08:59:04.232 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14081] WebResourceLoader::WebResourceLoader
+08:59:04.243 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14081] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+08:59:04.244 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14081] WebResourceLoader::didReceiveData: Started receiving data
+08:59:04.244 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14081] WebResourceLoader::didFinishResourceLoad: (length=834)
+08:59:04.244 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14081 SubResourceLoader::didFinishLoading
+08:59:04.245 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14082] ResourceLoader::willSendRequestInternal: calling completion handler
+08:59:04.245 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14082 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+08:59:04.245 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14082] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+08:59:04.245 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14082] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+08:59:04.245 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14082] WebResourceLoader::WebResourceLoader
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14082] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14083] ResourceLoader::willSendRequestInternal: calling completion handler
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14083 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14083] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14083] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14083] WebResourceLoader::WebResourceLoader
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:Network] WebContent[2265]: [webPageID=9, frameID=4294967297, resourceID=14082] WebResourceLoader::didFinishResourceLoad: (length=0)
+08:59:04.257 Df Khizana[2097:a659f] [com.apple.WebKit:ResourceLoading] WebContent[2265]: [pageID=9, frameID=4294967297, resourceID=14082 SubResourceLoader::didFinishLoading
+08:59:04.606 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 2097. Attributes: (
+08:59:04.606 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+08:59:04.606 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+08:59:04.606 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+08:59:04.606 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+08:59:04.606 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeFrame, XC_kAXXCAttributeWindowDisplayId, XC_kAXXCAttributeWindowContextId for App element pid: 2097
+08:59:04.606 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+08:59:04.606 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+08:59:04.607 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Replying with attribute values: {
+08:59:04.608 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Received attributes request for element: App element pid: 2097. Attributes: (
+08:59:04.609 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: about to CFRunLoopPerform
+08:59:04.609 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting with 30.00s responsiveness timeout
+08:59:04.609 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: inside CFRunLoopPerform
+08:59:04.609 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[MT]: MT responded in time (won the race to the busy flag)
+08:59:04.609 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Fetching AX attributes XC_kAXXCAttributeElementType, XC_kAXXCAttributeElementBaseType, XC_kAXXCAttributeTraits, XC_kAXXCAttributeAutomationType for App element pid: 2097
+08:59:04.609 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] XCTPerformOnMainRunLoop[not MT]: waiting 60.00s for work to complete
+08:59:04.609 Df Khizana[2097:a63ec] [com.apple.dt.xctest:Default] Got attributes, transferring to dictionary for return.
+08:59:04.609 Df Khizana[2097:a7baf] [com.apple.dt.xctest:Default] Replying with attribute values: {
