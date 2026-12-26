@@ -1,24 +1,33 @@
-// A tap soon after a flick: is one that nothing hears only the system's own, which takes a touch on what still glides as «stop»?
-// (the monkey's two lost taps of u26 d-006 came after «draw up», once two looks 80 ms apart had found the page at rest)
+// A page still gliding as it is told to stand somewhere: does it stand there, or does the glide take it on? In a book (its own scroller) the bars
+// lie beside what glides, so a tap on their arrows comes to the page while it still goes; and the page of a list, changed as it glides.
 import { nap } from '../tools/drive.mjs';
-import { past } from './look.mjs';
-const EAR = `if (!window.__g) { window.__g = []; for (const k of ['touchstart', 'touchend', 'touchcancel', 'click', 'scroll']) window.addEventListener(k, (e) => { const m = document.querySelector('[data-keep=main]'); window.__g.push(k + '@' + Math.round(performance.now()) + ':' + (scrollY || m?.scrollTop || 0)); }, true); } window.__g.length = 0; return 1`;
-const REST = `const at = () => scrollY + '|' + (document.querySelector('[data-keep=main]')?.scrollTop ?? ''); let n = 0; for (let a = at(); n < 60; n++) { await new Promise((f) => setTimeout(f, 80)); const b = at(); if (a === b) break; a = b; } window.__rest = performance.now(); return n * 80`;
+import { flowing, toBook } from './reader.mjs';
+import { BOOKS, P } from './longs.mjs';
+
+const MAIN = '[data-keep=main]';
+/** A flick, and `after` ms later a tap on `p`, by one finger in one go. */
+const flickTap = (d, a, b, after, p) => d.fingers([d.at(...a), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 20 }, d.at(b[0], b[1], 90), { type: 'pointerUp', button: 0 }, { type: 'pause', duration: after }, d.at(p.x, p.y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }]);
+const LISTEN = `window.__g = []; if (!window.__gl) { window.__gl = 1; const t0 = performance.now(); window.__g0 = t0; document.addEventListener('click', (e) => { const m = document.querySelector('${MAIN}'); window.__g.push('click ' + (e.target.closest('[data-act]')?.dataset.act || e.target.tagName) + ' at ' + Math.round(m ? m.scrollTop : scrollY)); }, true); } return 1`;
+const WHERE = `const { S } = await import('/js/state.js'), m = document.querySelector('${MAIN}'), a = m?.querySelector('article[data-pidx="' + S.reader.idx + '"]'); return { idx: S.reader.idx, y: Math.round(m.scrollTop), page: a && Math.round(a.getBoundingClientRect().top - m.getBoundingClientRect().top), said: window.__g }`;
+const track = (d) => d.js(`const m = document.querySelector('${MAIN}'); window.__y = []; const t0 = performance.now(); const f = () => { const t = performance.now() - t0; window.__y.push([Math.round(t), Math.round(m.isConnected ? m.scrollTop : -1)]); if (t < 6500) requestAnimationFrame(f); }; f(); return 1`);
+const ARROW = '[data-act=pg][data-v="1"]';
 export default (d) => [
-  ['home', async () => { await d.open(); await d.place(); await past(d); return 1; }],
-  ...[0, 250, 700].map((more) => [`tapped ${more} ms after two looks found it at rest`, async () => {
-    const said = []; let lost = 0;
-    for (let i = 0; i < 10; i++) {
-      await d.js(`const s = await import('/js/state.js'); s.home({ ask: false }); return 1`); await nap(900);
-      await d.js(EAR);
-      const y = i % 2 ? 640 : 560; await d.draw([[200, y], [204, y - 260 - 20 * (i % 3), 70 + 40 * (i % 4)]]);
-      const ms = await d.js(REST), p = await d.where('[data-act=allbooks], [data-in=search]'); await nap(more);
-      await d.tap(p.x, p.y); await nap(900);
-      const g = await d.js(`return { r: Math.round(window.__rest), g: window.__g.slice() }`), down = g.g.findLastIndex((x) => x.startsWith('touchstart')), heard = g.g.slice(down).some((x) => x.startsWith('click'));
-      const t = (x) => +x.split('@')[1].split(':')[0], last = g.g.slice(0, down).filter((x) => x.startsWith('scroll')).at(-1);
-      if (!heard) lost++;
-      said.push(`${heard ? 'heard' : 'LOST '} rest after ${ms}; finger ${t(g.g[down]) - g.r} ms after it; last movement ${last ? t(g.g[down]) - t(last) : '-'} ms before the finger; then ${g.g.slice(down).map((x) => x.replace(/@\d+/, '')).join(' ')}`);
-      await d.js(`document.activeElement?.blur(); return 1`);
-    }
-    return `${lost} lost of 10\n     ` + said.join('\n     '); }]),
+  ['a book', async () => { const ms = await toBook(d); await flowing(d); await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 60, true); await new Promise((f) => setTimeout(f, 1500)); ${LISTEN}`); return ms; }],
+  ['the arrow at rest', async () => {
+    // (a slow drag up the page brings the bars)
+    await d.draw([[300, 500], [302, 620, 400]], 200); await nap(900);
+    const p = await d.where(ARROW); await d.tap(p.x, p.y); await nap(1800); return { p: [Math.round(p.x), Math.round(p.y)], ...(await d.js(WHERE)) }; }],
+  ...[80, 350, 900].map((after) => [`the arrow ${after} ms after a flick`, async () => {
+    await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 60, true); await new Promise((f) => setTimeout(f, 1200)); window.__g = []; return 1`);
+    await d.draw([[300, 500], [302, 620, 400]], 200); await nap(900);
+    const p = await d.where(ARROW); await track(d);
+    await flickTap(d, [300, 300], [304, 700], after, p); await nap(3200);
+    const y = await d.js(`return window.__y`), r = await d.js(WHERE); d.shot(`glidetap-${after}`);
+    const steps = y.filter((x, i) => i && Math.abs(x[1] - y[i - 1][1]) > 0).filter((x, i, l) => !(i % Math.ceil(l.length / 14)));
+    return { ...r, way: steps.map((x) => x.join(':')).join(' ') }; }]),
+  ['a list, thrown, and another place asked for by the page', async () => {
+    await d.js(`${P} ${BOOKS} S.libView = 'list'; act('mybooks'); await nap(900); return 1`);
+    const [w, h] = await d.js('return [innerWidth, innerHeight]'); await d.draw([[w / 2, h * 0.8], [w / 2 + 4, h * 0.22, 60]]);
+    await d.js(`${P} act('settings'); return 1`); await nap(2500);
+    return d.js(`return { y: Math.round(scrollY), tall: document.documentElement.scrollHeight }`); }],
 ];
