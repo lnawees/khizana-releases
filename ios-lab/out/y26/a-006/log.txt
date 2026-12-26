@@ -7,3 +7,8 @@ ok   scrolled: {"frames":344,"worst":203,"late":25,"from":66103,"to":72174,"back
 ok   turned upright: the same words: [["المناياوالبلايا«١»وكانيخبرال",530,1180],["المناياوالبلايا«١»وكانيخبرال",347,820]] (5476 ms)
 ok   and back on its side: ["المناياوالبلايا«١»وكانيخبرال",379,1180] (4846 ms)
 ok   upright again: ["المناياوالبلايا«١»وكانيخبرال",479,820] (5657 ms)
+ok   scrolled on, and turned again: [["الحجرات،الآية٩:وَإِنْطائِفَت",20,820],["الحجرات،الآية٩:وَإِنْطائِفَت",727,1180]] (9793 ms)
+all well
+memory: Khizana [44687]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [44696]: 64-bit    Footprint: 144 MB (16384 bytes per page) 
+== killsize
+ok   before: {"inner":"1180x763","outer":"1180x763","screen":"820x1180","vv":"1180 763 1 0","doc":"1180 of 1180","app":"0 0 1180 1844","main":"8 102 1080 1685","paper":null,"sx":0,"ua":"Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/60","born":1798252217475,"rot":false,"hidden":"visible"} (7614 ms)
