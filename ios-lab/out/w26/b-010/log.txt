@@ -35,3 +35,11 @@ ok   down slowly: {"frames":125,"worst":127,"late":4,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":200,"worst":77,"late":5,"from":277,"to":2072,"back":0,"backBy":0,"big":[]} (3535 ms)
 ok   and five more, one after the other: {"frames":595,"worst":394,"late":25,"from":2073,"to":14094,"back":0,"backBy":0,"big":[[81,193],[155,340],[246,260],[330,276],[380,213]]} (14478 ms)
 ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (706 ms)
+ok   up with flicks: nothing jumps: {"frames":663,"worst":413,"late":21,"from":14094,"to":2045,"back":0,"backBy":0,"big":[[95,330],[194,341],[288,342],[382,309]]} (17419 ms)
+ok   at rest nothing moves: [["( وكانت الحلة مركز نهضة ثقافية",88],["( وكانت الحلة مركز نهضة ثقافية",88]] (1546 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4666 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (7403 ms)
+ok   turn it by a swipe: ["? | م٤ مثير الأحزان ما حلة ابن دبيس * إلا كحصن حصين للقلب فيها ق","م٥ / ٩٥ | مثير الأحزان م٥ والأدباء والشعراء ما لا يحصون عدا لكثرتهم ، "] (2317 ms)
+ok   three more, quickly: ١ / ٩٥ | مثير الأحزان ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشور (3536 ms)
+ok   a swipe taken back: stays (1833 ms)
+FAIL hold a word: no word in sight
