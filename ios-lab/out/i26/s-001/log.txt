@@ -1,0 +1,28 @@
+13:35  up 9 mins, 1 user, load averages: 16.25 27.24 21.06
+4
+15032385536
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 4096 bytes)
+Pages free:                                    42964.
+Pages active:                                1057111.
+Pages inactive:                              1405053.
+Pages speculative:                            813489.
+Pages throttled:                                   0.
+Pages wired down:                             350385.
+Pages purgeable:                               10833.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner            6926  54.0  0.2 33888484  28104   ??  R     1:35PM   0:00.47 /System/Library/PrivateFrameworks/Noticeboard.framework/Versions/A/Resources/nbagent.app/Contents/MacOS/nbagent
+runner            4980  40.2  0.3 35236748  42832   ??  R<    1:33PM   0:52.62 node rel/ios-lab/lab.mjs i26
+runner            6946  32.3  0.0 33714820   5988   ??  R     1:35PM   0:00.15 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_sh
+root               119  20.5  0.3 33799084  41612   ??  Ss    1:27PM   0:48.67 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+runner            6937  15.3  0.0 33705604   5868   ??  R     1:35PM   0:00.15 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_sh
+_mds_stores        297  10.7  0.9 42478296 136280   ??  Rs    1:27PM   1:39.54 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root               142   9.1  0.1 33705048  18468   ??  Ss    1:27PM   0:32.11 /usr/libexec/dasd
+runner             577   9.0  0.1 33697136  13108   ??  R     1:27PM   0:02.18 /usr/libexec/triald
+runner             567   8.7  0.2 33733660  30420   ??  S     1:27PM   0:02.29 /usr/libexec/linkd
+runner            1119   7.2  0.4 36603472  65292   ??  R<    1:29PM   0:05.59 /Users/runner/actions-runner/cached/bin/Runner.Listener run
+root              1105   6.6  0.2 35493572  33452   ??  S<    1:29PM   0:53.17 /var/folders/sc/k_jj0cw97xl3c58x9snpn7480000gn/T/provjobd1107687414
+runner             440   6.2  0.1 33696608   8300   ??  S     1:27PM   0:00.29 /System/Library/CoreServices/sharedfilelistd
+root                95   5.6  0.1 33669220   8100   ??  Ss    1:27PM   0:22.57 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
