@@ -1,6 +1,5 @@
-xcrun simctl list runtimes | tail -9; xcodebuild -version
+xcrun simctl list runtimes | tail -9; xcodebuild -version; df -h / | tail -1
 bash "$TOOLS/wda.sh"
-xcrun simctl list devices available | grep -A14 "iOS 18" | head -40
-bash "$TOOLS/boot.sh" phone "iPhone 16" 18.6 || bash "$TOOLS/boot.sh" phone "iPhone 16" 18.5
-bash "$TOOLS/app.sh" take x26/b-002
-bash "$TOOLS/go.sh" phone -i first home reader
+for v in 17.5 16.4; do echo "== iOS $v"; time xcodebuild -downloadPlatform iOS -buildVersion $v 2>&1 | tr '\r' '\n' | tail -3; done
+xcrun simctl list runtimes | tail -9; df -h / | tail -1
+xcrun simctl list devicetypes | grep -i "iphone 1[1-5]\|iphone 8\|SE" | head -20
