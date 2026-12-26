@@ -40,3 +40,26 @@ help: replace the use of the deprecated method
 
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
    Compiling khizana v1.1.0 (D:\a\khizana-releases\khizana-releases\app\src-tauri)
+    Finished `release` profile [optimized] target(s) in 59.27s
+       Built application at: D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe
+D:\a\_temp\lab\pkg\Khizana-1.1.0-23-store.msix: package 1.1.23.0, 20.7 MB
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-21-store.msix
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-22-store.msix
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-23-store.msix
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-7-store.msix
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
+total 105932
+drwxr-xr-x 1 runneradmin 197121        0 Dec 26 22:39 .
+drwxr-xr-x 1 runneradmin 197121        0 Dec 26 22:10 ..
+-rw-r--r-- 1 runneradmin 197121 21712500 Dec 26 22:39 Khizana-1.1.0-21-store.msix
+-rw-r--r-- 1 runneradmin 197121 21712498 Dec 26 22:39 Khizana-1.1.0-22-store.msix
+-rw-r--r-- 1 runneradmin 197121 21712817 Dec 26 22:39 Khizana-1.1.0-23-store.msix
+-rw-r--r-- 1 runneradmin 197121 21662495 Dec 26 22:39 Khizana-1.1.0-7-store.msix
+-rw-r--r-- 1 runneradmin 197121 21662495 Dec 26 22:39 Khizana-1.1.0-store.msix
+-rw-r--r-- 1 runneradmin 197121      832 Dec 26 19:47 lab.cer
+22:39:13 installed: KhizanaLibrary.KhizanaLibrary_1.1.23.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.23.0_x64__zfdfbthvpa2fy
