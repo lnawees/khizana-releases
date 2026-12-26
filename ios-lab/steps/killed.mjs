@@ -11,7 +11,9 @@ const kill = () => { const p = execSync('pgrep -f "com.apple.WebKit.WebContent" 
 const READ = `const m = document.querySelector('.adprint .adp, .reader .paper, main'); return !!m && m.innerText.trim().length > 20`;
 /** Khizana out of sight, its page ended, and seen again. */
 async function away(d, name, same = true) {
-  const was = await d.js(AT()); await d.home(); await nap(2000); const n = kill(); await nap(2000); d.front(); const t = Date.now(); await nap(300); await d.shot(`${name}-front`);
+  // (on a slow Mac a page still glides seconds after the last flick: where it rests is where it was)
+  let was = await d.js(AT()); for (let i = 0; i < 20; i++) { await nap(500); const at = await d.js(AT()), rests = at.dy === was.dy && at.n === was.n; was = at; if (rests) break; }
+  await d.home(); await nap(2000); const n = kill(); await nap(2000); d.front(); const t = Date.now(); await nap(300); await d.shot(`${name}-front`);
   await d.until(READ, 30e3, 100); const ms = Date.now() - t; await nap(1800); await d.shot(name); const at = await d.js(AT(was.n < 0 ? 'null' : was.n, was.idx)); // (of short pages another may be the one read now: where the same one stands decides)
   if (!n || at.born === was.born) throw new Error('its page was not ended');
   if (same && (at.view !== was.view || at.book !== was.book || at.idx !== was.idx || at.n !== was.n || Math.abs(at.dy - was.dy) > 14)) throw new Error(`not where it was: ${JSON.stringify({ was, at })}`);
