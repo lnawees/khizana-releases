@@ -11,3 +11,10 @@ memory: Khizana [90839]: 64-bit    Footprint: 74 MB (16384 bytes per page)     p
 == lines
 ok   a book: 498 (12980 ms)
 ok   its lines: {"lines":349,"full":245,"past":0,"short":0,"most":[]} (2708 ms)
+ok   further on: {"lines":174,"full":134,"past":0,"short":0,"most":[]} (2431 ms)
+ok   its footnotes: {"lines":197,"full":157,"past":0,"short":0,"most":[]} (2373 ms)
+ok   a prayer: {"lines":368,"full":327,"past":0,"short":0,"most":[]} (3505 ms)
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+1 failed
+memory: Khizana [93006]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 80 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [93099]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+== verses
