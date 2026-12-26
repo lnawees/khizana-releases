@@ -71,3 +71,12 @@ ok   drawn quickly from far beside its circle: {"value":31,"max":101,"label":"٢
 ok   a flick up that begins on the line: {"page":[31,31],"value":[31,31],"went":0} (3868 ms)
 ok   a slow finger up from the line: {"page":[31,31],"value":[31,31],"went":0} (4189 ms)
 ok   a flick up that begins on its circle: {"page":[31,31],"value":[31,31],"went":0} (3665 ms)
+ok   a tap on the line, the finger slipping a little: {"value":76,"max":101,"label":"٧٠ / ٩٥","page":76,"focus":false,"jump":"عُد إلى ص ٢٥ ","box":[116,1035,654,30],"thumb":[282,1050]} (3075 ms)
+1 failed
+memory: Khizana [81443]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [81447]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (6369 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (5495 ms)
+ok   pulled a little: comes back: [{"frames":82,"way":[836,840,846,853,856,863,869,875,881,854,845,844,842,840,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1552 ms)
+ok   pulled down: goes: [{"frames":86,"way":[836,860,913,998,1027,1054,1104,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1706 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3500 ms)
