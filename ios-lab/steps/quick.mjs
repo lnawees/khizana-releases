@@ -30,9 +30,10 @@ async function quick(d, open, target) {
 }
 export default (d) => [
   ['home', async () => { await d.open(); await d.place(); await past(d); await nap(1200); return 1; }],
-  ['a book of the library’s: its window, and close', () => quick(d, 'main [data-act=homeklib]', '.overlay [data-act=netcardclose]')],
-  ['the side menu, and a place in it', async () => { if (!(await d.js(`return !!document.querySelector('[data-act=drawer]')?.getClientRects().length`))) return 'none here'; return quick(d, '[data-act=drawer]', '.drawer [data-act=notes]'); }],
+  // (not «القرآن الكريم», which opens a page of its own)
+  ['a book of the library’s: its window, and close', () => quick(d, 'main .hm-tile[data-act=homeklib]:not([data-id="3442"])', '.overlay [data-act=netcardclose]')],
+  ['the side menu, and a place in it', async () => { await d.js(`const s = await import('/js/state.js'); s.home({ ask: false }); return 1`); await nap(900); if (!(await d.js(`return !!document.querySelector('[data-act=drawer]')?.getClientRects().length`))) return 'none here'; return quick(d, '[data-act=drawer]', '.drawer [data-act=notes]'); }],
   ['a book, at a page of text', async () => { await toBook(d); await flowing(d); await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 11, true); return 1`); await nap(2000); if (!(await d.js(`return document.body.classList.contains('mbars')`))) { await d.tap(200, 420); await nap(700); } return 1; }],
   ['a page gone to, and its button', () => quick(d, '[data-act=gotodlg]', '.overlay [data-act=dogoto]')],
-  ['about the book, and close', () => quick(d, '[data-act=aboutbook]', '.overlay [data-act=closedialog]')],
+  ['about the book, and close', async () => (await d.js(`return ![...document.querySelectorAll('[data-act=aboutbook]')].some((e) => e.getClientRects().length)`)) ? 'none here' : quick(d, '[data-act=aboutbook]', '.overlay [data-act=closedialog]')],
 ];
