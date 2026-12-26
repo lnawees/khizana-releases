@@ -1,1 +1,12 @@
 /Users/runner/work/_temp/lab/app-5/Khizana.app
+quiet
+0, 31, 1024, 679
+-- the bar beside a print
+open
+at rest: {"w": 40, "caret": "BODY", "typed": "", "menu": null, "scope": "book", "bar": ["bar-1000", "bar-800", "bar-600"]}
+pressed: {"w": 344, "caret": "reader", "typed": "", "menu": null, "scope": "book", "bar": ["bar-1000", "bar-800", "bar-600"]}
+its choice: {"w": 344, "caret": "reader", "typed": "", "menu": "rscope", "scope": "book", "bar": ["bar-1000", "bar-800", "bar-600"]}
+in all books: {"w": 344, "caret": "reader", "typed": "", "menu": null, "scope": "all", "bar": ["bar-1000", "bar-800", "bar-600"]}
+in this book: {"w": 344, "caret": "reader", "typed": "", "menu": null, "scope": "book", "bar": ["bar-1000", "bar-800", "bar-600"]}
+true
+found: {"w": 344, "caret": "reader", "typed": "المهر", "menu": null, "scope": "book", "found": 16, "bar": ["bar-1000", "bar-800", "bar-600"]}
