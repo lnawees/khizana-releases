@@ -72,3 +72,4 @@ ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x
 FAIL brought: not there: [data-act=rpdfdl] «»
 ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":"× › من ٢٩٢ ‹ مع النص ","top":92640,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390]],"zoom":1}] (9281 ms)
 ok   down slowly: {"frames":136,"worst":186,"late":5,"from":92640,"to":92917,"back":0,"backBy":0,"big":[]} (2881 ms)
+ok   flicks down: {"frames":495,"worst":295,"late":79,"from":92917,"to":107747,"back":0,"backBy":0,"big":[[33,212],[34,392],[35,567],[41,539],[85,284],[86,481]]} (15948 ms)
