@@ -7,3 +7,95 @@ FAIL turned on its side: page: null is not an object (evaluating 'q(s).getBoundi
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, 1: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, then one on the page, 1: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, on the line, on the page, 1: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a finger a second on the text, 1: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, 2: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, then one on the page, 2: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, on the line, on the page, 2: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a finger a second on the text, 2: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, 3: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, then one on the page, 3: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a hand a second on the text, on the line, on the page, 3: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL after a finger a second on the text, 3: page: null is not an object (evaluating 'document.querySelector('.pdftools').hidden') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+ok   all of it: 
+      (0 ms)
+14 failed
+memory: Khizana [25435]: 64-bit    Footprint: 70 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [25445]: 64-bit    Footprint: 184 MB (16384 bytes per page) com.apple.WebKit.WebContent [59324]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+14:36:22.403 ["resize","820x811"]
+14:36:24.186 ["resize","820x1123"]
+14:36:25.207 ["resize","820x811"]
+14:36:27.641 ["resize","820x1123"]
+14:36:29.176 ["resize","820x811"]
+14:36:30.697 ["resize","820x1123"]
+14:36:31.873 ["resize","820x811"]
+14:36:34.055 ["resize","820x1123"]
+14:36:35.432 ["resize","820x811"]
+14:36:37.293 ["resize","820x1123"]
+14:36:48.357 ["resize","820x1148"]
+14:36:53.686 ["resize","820x1123"]
+14:37:16.654 ["resize","820x1148"]
+14:37:22.592 ["resize","820x1123"]
+14:38:06.772 ["resize","820x1148"]
+14:38:34.477 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:42:22.033 ["resize","820x1148"]
+14:42:25.919 ["resize","820x1123"]
+14:42:29.310 ["resize","820x1148"]
+14:42:33.824 ["resize","820x1123"]
+14:43:06.046 ["resize","820x1148"]
+14:43:08.423 ["resize","820x1123"]
+14:43:11.602 ["resize","820x1148"]
+14:43:13.680 ["resize","820x1123"]
+14:43:17.925 ["resize","820x1148"]
+14:44:11.424 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:44:48.302 ["resize","820x1148"]
+14:47:07.755 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:50:08.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:50:18.823 ["resize","820x1148"]
+14:51:06.520 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:51:19.935 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:51:36.825 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:51:52.730 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:52:07.628 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:52:27.961 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:52:49.232 ["resize","820x1148"]
+14:53:02.479 ["resize","1180x763"]
+14:53:21.094 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+14:57:12.927 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
