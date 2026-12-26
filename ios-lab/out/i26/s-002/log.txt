@@ -1,0 +1,12 @@
+13:35  up 9 mins, 1 user, load averages: 15.59 26.92 20.98
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 57.9  0.1   00:01 /usr/libexec/mdmclient agent
+ 26.2  0.0   00:02 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination generic/platform=iOS Simulator
+ 24.0  0.2   08:24 /usr/sbin/coreaudiod
+ 22.1  0.1   08:27 /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+ 13.6  0.3   01:49 node rel/ios-lab/lab.mjs i26
+ 11.7  0.2   08:07 /System/Library/PrivateFrameworks/HearingCore.framework/heard
+  9.0  0.2   08:41 /sbin/launchd
+  9.0  0.2   06:33 /var/folders/sc/k_jj0cw97xl3c58x9snpn7480000gn/T/provjobd1107687414
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/x86_64-apple-ios/release
