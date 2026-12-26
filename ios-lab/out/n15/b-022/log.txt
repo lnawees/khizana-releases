@@ -76,3 +76,7 @@ ok   a tap on the line, the finger slipping a little: {"value":488,"max":647,"la
 all well
 memory: Khizana [78562]: 64-bit    Footprint: 140 MB (4096 bytes per page)     phys_footprint: 140 MB     phys_footprint_peak: 223 MB com.apple.WebKit.WebContent [78604]: 64-bit    Footprint: 138 MB (4096 bytes per page) 
 == sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (11371 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (12554 ms)
+ok   pulled a little: comes back: [{"frames":81,"way":[773,783,790,796,806,815,820,783,775,774,773]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1763 ms)
+ok   pulled down: goes: [{"frames":70,"way":[773,822,906,991,1016,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1779 ms)
