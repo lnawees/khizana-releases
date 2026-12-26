@@ -118,3 +118,182 @@ ok   the reader: brought (27304 ms)
 ok   no marks on it from before: نسخة PDF ليست على جهازك بعد. (62 ms)
 ok   its PDF: [["pdf:الصفحة في نسخة PDF"],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (19114 ms)
 ok   turned on its side: the PDF stands beside the text: {"w":1180,"h":763,"pane":590,"full":false,"top":1590,"pg":557,"grip":[589,400.5],"strokes":0,"words":"","text":12,"letters":510,"tx":877,"at":"م١","tool":"browse","zoom":1,"on":"BODY","pens":0} (7308 ms)
+ok   what the page is told: 
+     53638 pointerdown 1952121026touch@877,229 text
+     53639 touchstart 1952121026@877,229 text
+     53646 pointerdown 1952121027pen@207,458 pdf
+     53650 touchstart 1952121027pen@207,458 pdf
+     53650 pointerup 1952121027pen@207,458 pdf
+     53656 touchend 1952121027pen@207,458 pdf
+     53679 pointermove 1952121026touch@878,229 text
+        … 3 more, to 1952121026touch@879,228
+     53794 pointerdown 1952121028pen@207,458 pdf
+     53795 touchstart 1952121028pen@207,458 pdf
+     53809 pointermove 1952121028pen@208,462 pdf
+     53810 touchmove 1952121028pen@208,462 pdf
+     53825 pointermove 1952121028pen@210,468 pdf
+     53826 touchmove 1952121028pen@210,468 pdf
+     53842 pointermove 1952121028pen@212,473 pdf
+     53842 touchmove 1952121028pen@212,473 pdf
+     53842 pointermove 1952121026touch@879,227 text
+        … 1 more, to 1952121028pen@214,478
+     53859 touchmove 1952121028pen@214,478 pdf
+     53859 pointermove 1952121026touch@879,227 text
+        … 1 more, to 1952121028pen@215,483
+     53875 touchmove 1952121028pen@215,483 pdf
+     53892 pointermove 1952121028pen@216,484 pdf
+     53892 touchmove 1952121028pen@216,484 pdf
+     53909 pointermove 1952121028pen@218,477 pdf
+     53909 touchmove 1952121028pen@218,477 pdf
+     53909 pointermove 1952121026touch@880,227 text
+        … 1 more, to 1952121028pen@221,469
+     53925 touchmove 1952121028pen@221,469 pdf
+     53925 pointermove 1952121026touch@880,226 text
+        … 1 more, to 1952121028pen@224,461
+     53942 touchmove 1952121028pen@224,461 pdf
+     53942 pointermove 1952121026touch@881,225 text
+        … 1 more, to 1952121028pen@225,458
+     53959 touchmove 1952121028pen@225,458 pdf
+     53975 pointermove 1952121028pen@227,465 pdf
+     53975 touchmove 1952121028pen@227,465 pdf
+     53975 pointermove 1952121026touch@882,225 text
+        … 1 more, to 1952121028pen@230,473
+     53992 touchmove 1952121028pen@230,473 pdf
+     53992 pointermove 1952121026touch@882,224 text
+        … 1 more, to 1952121028pen@233,481
+     54009 touchmove 1952121028pen@233,481 pdf
+     54009 pointermove 1952121026touch@883,223 text
+        … 1 more, to 1952121028pen@234,484
+     54026 touchmove 1952121028pen@234,484 pdf
+     54042 pointermove 1952121028pen@236,477 pdf
+     54042 touchmove 1952121028pen@236,477 pdf
+     54042 pointermove 1952121026touch@884,223 text
+        … 1 more, to 1952121028pen@239,469
+     54059 touchmove 1952121028pen@239,469 pdf
+     54059 pointermove 1952121026touch@884,222 text
+        … 1 more, to 1952121028pen@242,461
+     54076 touchmove 1952121028pen@242,461 pdf
+     54076 pointermove 1952121026touch@885,221 text
+        … 1 more, to 1952121028pen@243,458
+     54092 touchmove 1952121028pen@243,458 pdf
+     54092 pointerup 1952121028pen@243,458 pdf
+     54097 touchend 1952121028pen@243,458 pdf
+     54098 pointerdown 1952121029pen@262,458 pdf
+     54098 touchstart 1952121029pen@262,458 pdf
+     54103 pointerup 1952121029pen@262,458 pdf
+     54109 touchend 1952121029pen@262,458 pdf
+     54109 pointermove 1952121026touch@886,221 text
+        … 5 more, to 1952121026touch@888,219
+     54227 pointerdown 1952121030pen@262,458 pdf
+     54228 touchstart 1952121030pen@262,458 pdf
+     54242 pointermove 1952121030pen@366,418 pdf
+     54242 touchmove 1952121030pen@366,418 pdf
+     54242 pointermove 1952121026touch@785,263 text
+        … 1 more, to 1952121030pen@493,369
+     54258 touchmove 1952121030pen@493,369 pdf
+     54258 pointermove 1952121026touch@660,317 text
+        … 1 more, to 1952121030pen@626,318
+     54275 touchmove 1952121030pen@626,318 pdf
+     54276 pointermove 1952121026touch@529,373 text
+        … 1 more, to 1952121030pen@754,269
+     54292 touchmove 1952121030pen@754,269 pdf
+     54292 pointermove 1952121026touch@404,427 text
+        … 1 more, to 1952121030pen@861,228
+     54309 touchmove 1952121030pen@861,228 pdf
+     54309 pointermove 1952121026touch@299,472 text
+        … 1 more, to 1952121030pen@889,217
+     54325 touchmove 1952121030pen@889,217 pdf
+     54325 pointermove 1952121026touch@271,484 text
+        … 1 more, to 1952121030pen@890,217
+     54342 touchmove 1952121030pen@890,217 pdf
+     54342 pointermove 1952121026touch@273,477 text
+        … 1 more, to 1952121030pen@890,216
+     54358 touchmove 1952121030pen@890,216 pdf
+     54359 pointermove 1952121026touch@276,469 text
+        … 1 more, to 1952121030pen@891,215
+     54375 touchmove 1952121030pen@891,215 pdf
+     54375 pointermove 1952121026touch@279,461 text
+        … 2 more, to 1952121030pen@892,215
+     54409 touchmove 1952121030pen@892,215 pdf
+     54409 pointermove 1952121026touch@282,465 text
+        … 1 more, to 1952121030pen@892,214
+     54425 touchmove 1952121030pen@892,214 pdf
+     54425 pointermove 1952121026touch@285,473 text
+        … 1 more, to 1952121030pen@893,213
+     54442 touchmove 1952121030pen@893,213 pdf
+     54442 pointermove 1952121026touch@288,481 text
+        … 2 more, to 1952121030pen@894,213
+     54475 touchmove 1952121030pen@894,213 pdf
+     54475 pointermove 1952121026touch@291,477 text
+        … 1 more, to 1952121030pen@894,212
+     54492 touchmove 1952121030pen@894,212 pdf
+     54492 pointermove 1952121026touch@294,469 text
+        … 1 more, to 1952121030pen@895,211
+     54509 touchmove 1952121030pen@895,211 pdf
+     54509 pointermove 1952121026touch@297,461 text
+        … 1 more, to 1952121026touch@298,458
+     54526 pointerup 1952121030pen@298,458 pdf
+     54529 touchend 1952121030pen@895,211 pdf
+     54530 pointerdown 1952121031pen@317,458 pdf
+     54530 touchstart 1952121031pen@317,458 pdf
+     54533 pointerup 1952121031pen@317,458 pdf
+     54538 touchend 1952121031pen@317,458 pdf
+     54542 pointermove 1952121026touch@369,428 text
+        … 7 more, to 1952121026touch@898,209
+     54660 pointerdown 1952121032pen@317,458 pdf
+     54660 touchstart 1952121032pen@317,458 pdf
+     54675 pointermove 1952121032pen@318,462 pdf
+     54675 touchmove 1952121032pen@318,462 pdf
+     54692 pointermove 1952121032pen@320,468 pdf
+     54692 touchmove 1952121032pen@320,468 pdf
+     54692 pointermove 1952121026touch@898,208 text
+        … 1 more, to 1952121032pen@322,473
+     54709 touchmove 1952121032pen@322,473 pdf
+     54709 pointermove 1952121026touch@899,208 text
+        … 1 more, to 1952121032pen@324,478
+     54726 touchmove 1952121032pen@324,478 pdf
+     54742 pointermove 1952121032pen@325,483 pdf
+     54742 touchmove 1952121032pen@325,483 pdf
+     54742 pointermove 1952121026touch@899,207 text
+        … 1 more, to 1952121032pen@326,484
+     54758 touchmove 1952121032pen@326,484 pdf
+     54775 pointermove 1952121032pen@328,477 pdf
+     54775 touchmove 1952121032pen@328,477 pdf
+     54776 pointermove 1952121026touch@900,207 text
+        … 1 more, to 1952121032pen@331,469
+     54792 touchmove 1952121032pen@331,469 pdf
+     54792 pointermove 1952121026touch@900,206 text
+        … 1 more, to 1952121032pen@334,461
+     54810 touchmove 1952121032pen@334,461 pdf
+     54810 pointermove 1952121026touch@901,205 text
+        … 1 more, to 1952121032pen@335,458
+     54825 touchmove 1952121032pen@335,458 pdf
+     54842 pointermove 1952121032pen@337,465 pdf
+     54842 touchmove 1952121032pen@337,465 pdf
+     54842 pointermove 1952121026touch@902,205 text
+        … 1 more, to 1952121032pen@340,473
+     54859 touchmove 1952121032pen@340,473 pdf
+     54859 pointermove 1952121026touch@902,204 text
+        … 1 more, to 1952121032pen@343,481
+     54876 touchmove 1952121032pen@343,481 pdf
+     54876 pointermove 1952121026touch@903,203 text
+        … 1 more, to 1952121032pen@344,484
+     54892 touchmove 1952121032pen@344,484 pdf
+     54925 pointermove 1952121032pen@349,469 pdf
+     54925 touchmove 1952121032pen@349,469 pdf
+     54926 pointermove 1952121026touch@904,202 text
+        … 1 more, to 1952121032pen@352,461
+     54944 touchmove 1952121032pen@352,461 pdf
+     54944 pointermove 1952121026touch@905,201 text
+        … 1 more, to 1952121032pen@353,458
+     54976 touchmove 1952121032pen@353,458 pdf
+     54977 pointerup 1952121032pen@353,458 pdf
+     54982 touchend 1952121032pen@353,458 pdf
+     55125 pointerup 1952121026touch@905,201 text
+     55125 touchend 1952121026@905,201 text
+     ["kz-4g4b3c1x5v0o44",null,"M175.99 268.7l0.01 0",20]
+     ["kz-4u230m1h615c3o",null,"M175.99 268.7L184.3 292.7L192.61 268.7L2",64]
+     ["kz-1u3d0q3f5i3j4d",null,"M226.79 268.7l0.01 0",20]
+     ["kz-2c07201i5y6039",null,"M226.79 268.7L806.48 46.17L812.03 40.63",39]
+     ["kz-1r0f6y463g4e2g",null,"M277.6 268.7l0.01 0",19]
+     ["kz-57300g2m271a1h",null,"M277.6 268.7L285.92 292.7L294.23 268.7L3",64] (12130 ms)
