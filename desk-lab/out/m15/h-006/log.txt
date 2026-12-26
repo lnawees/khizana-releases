@@ -15,3 +15,16 @@ copied
 asked
 Finder, Khizana
 77:106: execution error: System Events got an error: Can’t get process "NotificationCenter". (-1728)
+	[xpcservice<com.apple.textkit.nsattributedstringagent([osservice<com.apple.SoftwareUpdateNotificationManager(501)>:559])(501)>{vt hash: 0}:2290:2290],
+	[osservice<com.apple.SoftwareUpdateNotificationManager(501)>:559],
+	[osservice<com.apple.usernoted(501)>:475],
+	[osservice<com.apple.usernotificationsd(501)>:419],
+	}><RBConnectionClient| 419 name:osservice<com.apple.usernotificationsd(501)> entitlements:<RBEntitlements| [
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 475 name:osservice<com.apple.usernoted(501)> entitlements:<RBEntitlements| [
+2026-12-26 20:55:38.674 Df Khizana[41865:1bfa9] [com.apple.UserNotifications:Connections] [org.khizanalibrary.app] Requesting authorization with options 6
+2026-12-26 20:55:38.676 Df Khizana[41865:2241a] [com.apple.UserNotifications:Connections] [org.khizanalibrary.app] Requested authorization [ didGrant: 0 hasError: 1 hasCompletionHandler: 1 ]
+20:51:47.087 ["visible","1024x674"]
+20:52:09.909 ["hidden","1024x674"]
+20:52:12.390 ["visible","1024x674"]
+20:52:13.811 ["hidden","1024x674"]
+20:52:15.879 ["visible","1024x674"]
