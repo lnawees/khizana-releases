@@ -4,3 +4,4 @@ the finger is started again
 com.facebook.WebDriverAgentRunner.xctrunner: 17015
 == after
 ok   home: [820,1123,1711] (172876 ms)
+FAIL a window: [{"after":0,"open":true,"first":0,"second":438,"log":"51674 touchstart | 51842 touchend"},{"after":500,"open":false,"first":0,"second":438,"log":"67447 touchstart | 67610 touchend"},{"after":1500,"open":false,"first":0,"second":438,"log":"86063 touchstart | 86234 touchend"}]
