@@ -196,3 +196,7 @@ ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"pag
 ok   a flick through all the books: {"frames":238,"worst":808,"late":37,"from":0,"to":8095,"back":0,"backBy":0,"big":[[36,169],[37,594],[38,859],[59,178],[60,599],[61,578]]} (13680 ms)
 ok   what stands there: {"top":8095,"pics":[228,228,228,228,228,228,228,228,228,228,228,228]} (1202 ms)
 2 failed
+memory: Khizana [25001]: 64-bit    Footprint: 84 MB (4096 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [25157]: 64-bit    Footprint: 134 MB (4096 bytes per page) 
+== wins
+ok   a book: 1486 (14184 ms)
+ok   left by «رجوع»: [["library",null,"finger",[]],[],["library",null,"finger",[]]] (6599 ms)
