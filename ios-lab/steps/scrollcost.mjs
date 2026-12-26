@@ -66,9 +66,26 @@ const picWays = {
   'neither': 'main .cover.pic img { box-shadow: none !important; border-radius: 0 !important; }',
   'nothing painted': 'main, main * { visibility: hidden !important; }',
 };
+// (SET=row: what else a row of the list costs; a picture's shadow with its four corners alike)
+const ALIKE = 'main .cover.pic img { border-radius: 2px !important; }', UNCUT = 'main .bookrow .rowmain .t, main .bookrow .rowmain .m { overflow: visible !important; text-overflow: clip !important; white-space: nowrap !important; display: block !important; -webkit-line-clamp: none !important; }';
+const rowWays = {
+  'as it is': '',
+  'no covers': 'main .bookrow .cover-btn { visibility: hidden !important; }',
+  'no words': 'main .bookrow .rowmain { visibility: hidden !important; }',
+  'no dots': 'main .bookrow > span:last-child { visibility: hidden !important; }',
+  'no edges': 'main .booklist { border: 0 !important; border-radius: 0 !important; } main .bookrow { border-top: 0 !important; }',
+  'words not cut': UNCUT,
+  'names in the plain font': 'main .bookrow .rowmain .t { font-family: system-ui !important; }',
+  'corners alike': ALIKE,
+  'corners alike, words not cut': `${ALIKE} ${UNCUT}`,
+  'no shadow': 'main .cover.pic img, main .cvl::before { box-shadow: none !important; }',
+  'no covers, no words': 'main .bookrow .cover-btn, main .bookrow .rowmain { visibility: hidden !important; }',
+  'again': '',
+};
+const ROWS = { covers: { 'as it is': '', again: '' }, list: rowWays, 'pictures covers': { 'as it is': '', 'corners alike': ALIKE, 'no shadow': picWays['no shadow'], again: '' }, 'pictures list': rowWays };
 const CURES = { covers: drawnWays, list: drawnWays, 'pictures covers': picWays, 'pictures list': picWays };
 const PICS = `window.__pics ||= Array.from({ length: 40 }, (_, i) => { const c = document.createElement('canvas'); c.width = 320; c.height = 480; const x = c.getContext('2d'), g = x.createLinearGradient(0, 0, 320, 480); g.addColorStop(0, 'hsl(' + i * 9 + ' 50% 30%)'); g.addColorStop(1, 'hsl(' + (i * 9 + 40) + ' 50% 50%)'); x.fillStyle = g; x.fillRect(0, 0, 320, 480); x.fillStyle = '#ffd'; x.font = '700 40px serif'; x.textAlign = 'center'; for (let k = 0; k < 6; k++) x.fillText('كتاب ' + (i * 7 + k), 160, 80 + k * 60); return c.toDataURL('image/jpeg', .8); }); S.books.forEach((b, i) => { b.cover = { image: window.__pics[i % 40] }; });`;
-const waysOf = (v) => (process.env.SET === 'parts' ? PARTS[v] : process.env.SET === 'cure' ? CURES[v] : WAYS), AT = +(process.env.AT || 0);
+const waysOf = (v) => (process.env.SET === 'parts' ? PARTS[v] : process.env.SET === 'cure' ? CURES[v] : process.env.SET === 'row' ? ROWS[v] : WAYS), AT = +(process.env.AT || 0);
 const some = (process.env.WAYS || '').split('|').filter(Boolean);
 const roll = (view, css) => `${P} document.querySelector('#labcss')?.remove(); const st = document.createElement('style'); st.id = 'labcss'; st.textContent = ${JSON.stringify(css)}; document.head.append(st);
   home({ ask: false }); await nap(700); for (let i = 0; i < 9 && S.books.length !== 1000; i++) { ${BOOKS} ${view.startsWith('pictures') ? PICS : ''} await nap(400); } S.libView = '${view.split(' ').pop()}'; let t = performance.now(); act('mybooks'); const js = Math.round(performance.now() - t), first = await gaps(4); await nap(700); if (${AT}) { S.libMax = ${AT}; (await import('/js/app.js')).render(); await nap(900); scrollTo(0, document.documentElement.scrollHeight - 5200); await nap(700); }
