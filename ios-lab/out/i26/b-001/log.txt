@@ -77,3 +77,10 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 1 failed
 memory: Khizana [73087]: 64-bit    Footprint: 77 MB (4096 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [73114]: 64-bit    Footprint: 108 MB (4096 bytes per page) 
 == shift
+     asked: null
+ok   home: 1 (60584 ms)
+ok   allbooks: 
+       171 ms: 11 there
+       832 ms: 19 there; 9 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 1 went; 0 moved (28089 ms)
+ok   drhome: 
+       344 ms: 58 there (8083 ms)
