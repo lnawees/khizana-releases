@@ -11,6 +11,7 @@ const WAYS = {
   red: '.in-sheet .shr-nav { box-shadow: 0 1px 0 red !important; }',
   red3: '.in-sheet .shr-nav { box-shadow: 0 3px 0 red !important; }',
   whole: '.dialog.shrdlg { height: round(down, 86vh, 1px) !important; max-height: none !important; }',
+  final: '.dialog.shrdlg { height: round(down, 86vh, 1px) !important; max-height: none !important; } .qt-fl { margin: 0; padding: 0; list-style: none; counter-reset: way; } .qt-fl li { display: flex; align-items: baseline; padding: 2px 0; counter-increment: way; } .qt-fl li::before { content: counter(way, arabic-indic) "."; flex: none; box-sizing: border-box; width: 26px; padding-inline-end: 8px; text-align: end; color: var(--muted); font-size: 13.5px; } .qt-fi { flex: 1 1 0; min-width: 0; display: flex; align-items: baseline; flex-wrap: wrap; gap: 0 14px; }',
   wholenone: '.dialog.shrdlg { height: round(down, 86vh, 1px) !important; max-height: none !important; } .in-sheet .shr-nav { box-shadow: none !important; }',
 };
 export default (d) => {
@@ -37,7 +38,7 @@ export default (d) => {
     }],
     ...(process.env.PICTURE ? [] : Object.keys(WAYS)).map((k) => [k, way(k)]),
     ['a little further', async () => { await d.js(`document.getElementById('footway')?.remove(); document.querySelector('.dialog.shrdlg').scrollTop = 57; return 1`); await nap(800); return [rows('further'), await d.js(`return document.querySelector('.dialog.shrdlg').scrollTop`)]; }],
-    ['the picture', async () => { if (!process.env.PICTURE) return 'not now'; await way('whole')(); await d.js(`document.querySelector('.dialog.shrdlg').scrollTop = 0; return 1`); await nap(1500); d.sim('io', '$', 'screenshot', '--type=png', path.join(d.out, `store-${d.kind}-qiraat.png`)); return 1; }],
+    ['the picture', async () => { if (!process.env.PICTURE) return 'not now'; await way('final')(); await d.js(`document.querySelector('.dialog.shrdlg').scrollTop = 0; return 1`); await nap(1500); d.sim('io', '$', 'screenshot', '--type=png', path.join(d.out, `store-${d.kind}-qiraat.png`)); return 1; }],
     ['and with whole sizes', async () => { await way('whole')(); await d.js(`document.querySelector('.dialog.shrdlg').scrollTop = 57; return 1`); await nap(800); return rows('further-whole'); }],
   ];
 };
