@@ -1,1 +1,9 @@
 == keys2
+ok   home, nothing touched: 
+     DownArrow: [false,"BODY"] [] [[0,"","visible"],[0,"","visible"]]
+     PageDown: [false,"BODY"] [] [[0,"","visible"],[0,"","visible"]]
+     Tab: [false,"BODY"] [] [[0,"","visible"],[0,"","visible"]] (11591 ms)
+ok   after a finger on nothing: 
+     DownArrow: [true,"BODY"] [] [[0,"","visible"],[0,"","visible"]]
+     PageDown: [true,"BODY"] [] [[0,"","visible"],[0,"","visible"]]
+     Tab: [true,"BODY"] [] [[0,"","visible"],[0,"","visible"]] (5133 ms)
