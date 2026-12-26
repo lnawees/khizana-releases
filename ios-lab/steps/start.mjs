@@ -9,7 +9,7 @@ const ONE = async (d) => {
   const born = await d.until('return performance.timeOrigin', 40e3, 60) - t;
   await d.until(`return document.querySelector('main')?.innerText.length > 40`, 40e3, 40); const page = Date.now() - t;
   await d.until(`const i = [...document.querySelectorAll('main img')].filter((x) => x.getBoundingClientRect().top < innerHeight && x.getClientRects().length); return i.length > 2 && i.every((x) => x.complete && x.naturalWidth)`, 40e3, 60).catch(() => {}); const pics = Date.now() - t;
-  const marks = await d.js(`return { first: Math.round(performance.getEntriesByType('paint').find((x) => x.name === 'first-contentful-paint')?.startTime || 0), dom: Math.round(performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd || 0) }`);
+  await nap(2500); const marks = await d.js(`return { drawn: window.__first, first: Math.round(performance.getEntriesByType('paint').find((x) => x.name === 'first-contentful-paint')?.startTime || 0), dom: Math.round(performance.getEntriesByType('navigation')[0]?.domContentLoadedEventEnd || 0) }`);
   return { launched: up, born: Math.round(born), page, pics, ...marks };
 };
 export default (d) => [
