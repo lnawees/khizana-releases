@@ -23,3 +23,5 @@ ok   its lines: {"lines":199,"stretched":104,"joins":true,"w":[79.58984375,79.58
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:إبصار العين في أنصار الحسين ال","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٢","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٠٢","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (26 ms)
 ok   down slowly: {"frames":130,"worst":200,"late":6,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2684 ms)
 ok   down with a flick: {"frames":204,"worst":168,"late":5,"from":277,"to":2084,"back":0,"backBy":0,"big":[[32,187]]} (3888 ms)
+ok   and five more, one after the other: {"frames":523,"worst":1947,"late":40,"from":2084,"to":14010,"back":0,"backBy":0,"big":[[71,401],[150,437],[180,186],[209,525],[275,520],[319,195]]} (31068 ms)
+ok   where: ? | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار (2264 ms)
