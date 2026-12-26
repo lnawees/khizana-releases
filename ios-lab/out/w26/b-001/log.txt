@@ -111,3 +111,7 @@ memory: Khizana [62727]: 64-bit    Footprint: 82 MB (16384 bytes per page)     p
 == reader
 ok   open a book: {"ms":582,"at":"١ / ٤٢٤ | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"} (22873 ms)
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (52 ms)
+ok   down slowly: {"frames":128,"worst":147,"late":6,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2494 ms)
+ok   down with a flick: {"frames":202,"worst":108,"late":8,"from":277,"to":2045,"back":0,"backBy":0,"big":[]} (3679 ms)
+ok   and five more, one after the other: {"frames":566,"worst":391,"late":29,"from":2045,"to":13839,"back":0,"backBy":0,"big":[[74,176],[143,263],[218,289],[299,389]]} (14074 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (1121 ms)
