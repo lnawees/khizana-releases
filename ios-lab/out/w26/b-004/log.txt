@@ -73,3 +73,7 @@ ok   back to one long page: ? | الجزء الأول ١ مقتل الحسين �
 2 failed
 memory: Khizana [13489]: 64-bit    Footprint: 63 MB (16384 bytes per page)     phys_footprint: 63 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [13534]: 64-bit    Footprint: 90 MB (16384 bytes per page) 
 == killed
+ok   a book: {"view":"reader","book":"مقتل الحسين","idx":2,"dy":-856,"n":-1,"back":"library","wins":["*here"],"words":"الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا","run":1798260901297,"born":1798260903671} (14108 ms)
+ok   out of sight, ended, seen again: {"ms":2041,"was":{"view":"reader","book":"مقتل الحسين","idx":3,"dy":95,"n":-1,"back":"library","wins":["*here"],"words":"الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا","run":1798260901297,"born":1798260903671},"at":{"view":"reader","book":"مقتل الحسين","idx":3,"dy":93,"n":-1,"back":"","wins":["*here"],"words":"الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا","run":1798260901297,"born":1798260920131}} (9790 ms)
+ok   and it answers a finger: {"view":"reader","book":"مقتل الحسين","idx":3,"dy":-1132,"n":-1,"back":"","wins":["*here"],"words":"الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا","run":1798260901297,"born":1798260920131} (4438 ms)
+ok   another book opened in a window behind it: ["*here","waits: مثير الأحزان"] (9916 ms)
