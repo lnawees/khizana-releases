@@ -68,3 +68,7 @@ memory: Khizana [25008]: 64-bit    Footprint: 77 MB (16384 bytes per page)     p
 ok   a link opens the book’s window: [26," اصول البحث الشيخ عبد الهادي الفضلي مؤسسة دار الكتاب الإسلامي - قم - ايران له نسخة PDF (٥٫٢ م.ب) عن الكتاب مشاركة كل أجزاء الكتاب في خزانتك. افتح الكتاب من خزانتك "] (18708 ms)
 FAIL the book brought: not there: [data-act=netaddall] «»
 ok   opened: 565 (11660 ms)
+ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["pdf:الصفحة في نسخة PDF "]} (3403 ms)
+FAIL brought: not there: [data-act=rpdfdl] «»
+ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":"× › من ٢٩٢ ‹ مع النص ","top":92640,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390]],"zoom":1}] (9281 ms)
+ok   down slowly: {"frames":136,"worst":186,"late":5,"from":92640,"to":92917,"back":0,"backBy":0,"big":[]} (2881 ms)
