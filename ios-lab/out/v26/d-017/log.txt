@@ -24,3 +24,7 @@ ok   list: again: 88|1 73 33 16   rows 192   plain: middle 16, over 34: 20 of 16
 ok   pictures covers: as it is: 74|15 65 17 16   rows 144   plain: middle 17, over 34: 6 of 167, longest 49   as rows come: 65 54 50   all 3068 (5503 ms)
 ok   pictures covers: no shadow: 63|4 39 16 17   rows 168   plain: middle 17, over 34: 0 of 166, longest 31   as rows come: 67 50 55 49   all 2968 (5052 ms)
 ok   pictures covers: no round corners: 64|1 39 10 21   rows 168   plain: middle 16, over 34: 0 of 166, longest 32   as rows come: 37 54 40 36   all 2910 (5086 ms)
+ok   pictures covers: neither: 53|0 51 32 17   rows 168   plain: middle 17, over 34: 0 of 166, longest 29   as rows come: 46 42 61 66   all 2952 (5181 ms)
+ok   pictures covers: nothing painted: 65|7 33 32 17   rows 168   plain: middle 16, over 34: 0 of 166, longest 20   as rows come: 47 37 47 39   all 2891 (5214 ms)
+ok   pictures list: as it is: 64|4 91 15 33   rows 168   plain: middle 16, over 34: 20 of 166, longest 74   as rows come: 151 160 182 159   all 4101 (6392 ms)
+ok   pictures list: no shadow: 84|6 61 16 17   rows 168   plain: middle 16, over 34: 12 of 166, longest 48   as rows come: 33 60 49 72   all 3153 (5259 ms)
