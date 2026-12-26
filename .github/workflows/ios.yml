@@ -51,8 +51,8 @@ jobs:
           ref: ${{ inputs.sha }}
           token: ${{ secrets.SOURCE_TOKEN }}
           persist-credentials: false
-      # (before the long building: the key opens App Store Connect, and the app has its page there)
-      - name: The key, and the app's page
+      # (before the long building: the key opens App Store Connect)
+      - name: The key
         if: inputs.build != ''
         env:
           KEY: ${{ secrets.APPLE_API_KEY }}
@@ -65,7 +65,7 @@ jobs:
           # (altool ends well even where Apple refuses it: what it says decides)
           xcrun altool --list-apps --filter-bundle-id org.khizanalibrary.app --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > "$RUNNER_TEMP/said.txt" 2>&1 || true
           if grep "ERROR" "$RUNNER_TEMP/said.txt" | grep -v logKpi > "$RUNNER_TEMP/errors.txt"; then cut -c1-200 "$RUNNER_TEMP/errors.txt" | head -5; echo "::error::the key does not open App Store Connect"; exit 1; fi
-          grep -q org.khizanalibrary.app "$RUNNER_TEMP/said.txt" || { echo "::error::the app has no page in App Store Connect yet (Apps › New App)"; exit 1; }
+          grep -q org.khizanalibrary.app "$RUNNER_TEMP/said.txt" || echo "::warning::the app has no page in App Store Connect yet (Apps › New App): it is waited for once the app is built"
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
@@ -108,6 +108,13 @@ jobs:
           P8=~/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8
           trap 'rm -f "$P8"' EXIT
           (umask 077; printf '%s\n' "$KEY" | tr -d '\r' > "$P8")
+          # (its page there may still be being made: twenty minutes)
+          for i in $(seq 40); do
+            xcrun altool --list-apps --filter-bundle-id org.khizanalibrary.app --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > "$RUNNER_TEMP/said.txt" 2>&1 || true
+            grep -q org.khizanalibrary.app "$RUNNER_TEMP/said.txt" && break
+            [ "$i" = 40 ] && { echo "::error::the app has no page in App Store Connect (Apps › New App)"; exit 1; }
+            sleep 30
+          done
           cat > "$RUNNER_TEMP/export.plist" <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
