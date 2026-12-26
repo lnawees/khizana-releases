@@ -98,3 +98,4 @@ all well
 memory: Khizana [88438]: 64-bit    Footprint: 125 MB (16384 bytes per page)     phys_footprint: 125 MB     phys_footprint_peak: 168 MB com.apple.WebKit.WebContent [88443]: 64-bit    Footprint: 202 MB (16384 bytes per page) 
 == slip
 ok   home: 1 (9507 ms)
+ok   on a page: {"lost":{"down":13,"up":13},"all":{"down":[0,2,4,6,8,10,-13],"up":[0,2,4,6,8,10,-13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (38629 ms)
