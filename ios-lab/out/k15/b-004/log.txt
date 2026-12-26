@@ -50,3 +50,5 @@ all well
 memory: Khizana [54380]: 64-bit    Footprint: 68 MB (4096 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 69 MB com.apple.WebKit.WebContent [54487]: 64-bit    Footprint: 70 MB (4096 bytes per page) 
 == behind
 ok   home: [390,763,1494] (7520 ms)
+ok   a short window: {"box":{"x":0,"y":340,"w":390,"h":423,"sh":423,"ch":423},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (21044 ms)
+ok   a notice: {"box":{"x":0,"y":647,"w":390,"h":116,"sh":116,"ch":116},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (10546 ms)
