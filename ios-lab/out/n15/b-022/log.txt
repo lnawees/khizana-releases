@@ -146,3 +146,8 @@ ok   asleep at «_beginLiveResize»: {"was":{"inner":"810x1060","doc":810,"view"
 ok   asleep at «didCompleteSnapshotSequence»: {"was":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5906337,"vis":"visible"},"at":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5906337,"vis":"visible"}} (38451 ms)
      asleep 2330 ms after: view visibility state changed 1 -> 0
 ok   asleep at «view visibility state changed 1 -> 0»: {"was":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5945057,"vis":"visible"},"at":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5945057,"vis":"visible"}} (41448 ms)
+     asleep 1009 ms after: willBeginSnapshotSequence
+ok   asleep at «willBeginSnapshotSequence»: {"was":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5984391,"vis":"visible"},"at":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5984391,"vis":"visible"}} (38718 ms)
+all well
+memory: Khizana [21755]: 64-bit    Footprint: 139 MB (4096 bytes per page)     phys_footprint: 139 MB     phys_footprint_peak: 173 MB com.apple.WebKit.WebContent [21815]: 64-bit    Footprint: 129 MB (4096 bytes per page) 
+== behind
