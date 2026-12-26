@@ -12,3 +12,14 @@ drwxr-xr-x   5 runner  staff       160 Dec 26 03:00 LaunchScreen.storyboardc
 -rw-r--r--  1 runner  wheel   3177020 Dec 26 03:00 /tmp/lab/out/b-004/app.zip.ab
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == killsize
+       03:01:22.959 ended 820.0x1123.0 of 820.0 state 1
+       03:01:22.959 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       03:01:22.962 reload 820.0x1123.0 of 820.0 state 1
+       03:01:24.369 fit 0: the page Optional(490) its place 820.0x1123.0 of 820.0 state 2
+       03:01:26.508 readAgain ended false inUse false 820.0x1123.0 of 820.0 state 2
+       03:01:26.589 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       03:01:31.888 '
+       03:01:24.122 ["page began","tauri://localhost","490x1123 screen 820x1180 dpr 2 vv 1","hidden","{\"run\":1798254074097,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:01:26.319 ["resize","820x1123"]
+       03:01:27.637 ["visible","820x1123","null"]
+ok   A0, ended 700 ms after: {"killed":1,"took":1313,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4076737,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4084050,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4084050,"vis":"visible"}} (33536 ms)
