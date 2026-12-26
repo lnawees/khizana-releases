@@ -75,3 +75,14 @@ memory: Khizana [24749]: 64-bit    Footprint: 94 MB (16384 bytes per page)     p
      asked: null
 ok   home: {"x":0,"y":62} (24051 ms)
 /tmp/lab/bin/b-001/tools/go.sh: line 9: 26799 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [27016]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [27207]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
+09:02:24.220 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:02:41.819 ["resize","402x504"]
+09:02:47.656 ["resize","402x778"]
+09:03:08.189 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:03:10.274 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:03:12.249 ["warn","[TAURI] Couldn't find callback id 1166202609. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+09:03:12.331 ["warn","[TAURI] Couldn't find callback id 3685186057. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+09:03:12.331 ["warn","[TAURI] Couldn't find callback id 962327253. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+09:03:29.581 ["resize","402x504"]
+09:03:39.071 ["resize","402x778"]
