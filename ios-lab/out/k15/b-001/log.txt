@@ -79,3 +79,5 @@ ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"
 ok   the menu goes by a tap beside it: false (1309 ms)
 ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"375x647","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2516 ms)
 ok   the sheet pulled a little and let go: true (1818 ms)
+ok   download it: 5186 ms (5186 ms)
+ok   until every book is here: [[30,""]] (20018 ms)
