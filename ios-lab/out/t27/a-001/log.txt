@@ -116,3 +116,7 @@ ok   two fingers: [{"top":2295,"w":808,"strokes":3,"live":0,"notes":0,"on":"BODY
 ok   a note low on the page: {"top":1680,"w":631,"strokes":3,"live":0,"notes":0,"card":[352,564,612,803],"on":"TEXTAREA","typed":"","h":811,"cls":"pdfpages drawing"} (4901 ms)
 ok   what is typed in it: {"top":1680,"w":631,"strokes":3,"live":0,"notes":0,"card":[352,564,612,803],"on":"TEXTAREA","typed":"ملاحظة أولى","h":811,"cls":"pdfpages drawing"} (959 ms)
 ok   a tap outside: {"top":1680,"w":631,"strokes":3,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"} (4466 ms)
+ok   a double tap for another: [{"top":1680,"w":631,"strokes":3,"live":0,"notes":1,"card":[270,391,530,630],"on":"TEXTAREA","typed":"","h":811,"cls":"pdfpages drawing"},{"top":1680,"w":631,"strokes":3,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (5355 ms)
+ok   its icon, read again and more written: {"top":1680,"w":631,"strokes":3,"live":0,"notes":2,"card":[352,564,612,803],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة","h":811,"cls":"pdfpages"} (7971 ms)
+ok   a press beside the pages puts it away: [[410,221],{"top":1680,"w":631,"strokes":3,"live":0,"notes":2,"card":[352,564,612,803],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة","h":811,"cls":"pdfpages"},{"top":1680,"w":631,"strokes":3,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (8837 ms)
+ok   the eraser, and undone: [3,2,3] (4281 ms)
