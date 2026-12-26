@@ -3,3 +3,10 @@ ok   the Quran, page 5: [820,1180] (12488 ms)
 ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","66 pointerup mw","68 click mw","69 touchend mw","86 selectionchange 0"],"sel":0,"bars":"main"} (4619 ms)
 ok   a chosen verse tapped for 160 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","159 pointerup mw","160 click mw","160 touchend mw","160 selectionchange 0"],"sel":0,"bars":"main"} (4638 ms)
 ok   the margin tapped: {"was":329,"ev":["0 pointerdown mw","2 touchstart mw","60 pointerup mw","61 touchend mw","99 mousedown mw","102 mouseup mw","102 click mw","102 selectionchange 630"],"sel":630,"bars":"main"} (4066 ms)
+ok   words chosen in a book, tapped: {"was":"المقدمة","ev":["0 pointerdown SPAN","2 touchstart SPAN","65 pointerup SPAN","65 touchend SPAN"],"sel":7,"bars":"main"} (17583 ms)
+all well
+memory: Khizana [93816]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [93833]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+== handles
+ok   a book: 491 (10731 ms)
+ok   into it: {"r":790,"x":765.314453125,"y":508.890625,"w":49.37109375,"h":34,"t":"التوسع"} (4877 ms)
+ok   its first word of a line held: ["التوسع",{"s":"التوسع","first":[790,492,526],"last":[741,492,526],"bar":1,"page":"reader"}] (2833 ms)
