@@ -47,3 +47,7 @@ memory: Khizana [73819]: 64-bit    Footprint: 76 MB (16384 bytes per page)     p
 08:10:36.106 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 08:14:21.215 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == boxes
+ok   a book, at a page of text: 1123 (12546 ms)
+ok   a word marked: ["الله",{"marks":[["ann-hl","الله","var(--hl-green)"]],"sel":"","over":""}] (4525 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","الله","var(--hl-green)"]],"sel":"","over":"لون التظليل «الله» إضافة ملاحظة إزالة التظليل "} (2211 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","الله","var(--hl-purple)"]],"sel":"","over":""}] (2262 ms)
