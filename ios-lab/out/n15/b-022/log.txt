@@ -70,3 +70,9 @@ ok   read on: it follows: [522,{"value":536,"max":647,"label":"","page":537,"foc
 ok   the first page and the last: [{"value":0,"max":647,"label":"م١ / ٦٤٤","page":0,"focus":false,"jump":"عُد إلى ص ٥٣٤ ","box":[116,972,644,30],"thumb":[752,987]},{"value":647,"max":647,"label":"٦٤٤ / ٦٤٤","page":647,"focus":false,"jump":"عُد إلى ص م١ ","box":[116,972,644,30],"thumb":[124,987]}] (16829 ms)
 ok   drawn quickly from far beside its circle: {"value":202,"max":647,"label":"١٩٩ / ٦٤٤","page":202,"focus":false,"jump":"عُد إلى ص ٦٤٤ ","box":[116,972,644,30],"thumb":[556,987]} (4530 ms)
 ok   a flick up that begins on the line: {"page":[202,202],"value":[202,202],"went":0} (6718 ms)
+ok   a slow finger up from the line: {"page":[202,202],"value":[202,202],"went":0} (6464 ms)
+ok   a flick up that begins on its circle: {"page":[202,202],"value":[202,202],"went":0} (8695 ms)
+ok   a tap on the line, the finger slipping a little: {"value":488,"max":647,"label":"٤٨٥ / ٦٤٤","page":488,"focus":false,"jump":"عُد إلى ص ١٩٩ ","box":[116,972,644,30],"thumb":[278,987]} (5216 ms)
+all well
+memory: Khizana [78562]: 64-bit    Footprint: 140 MB (4096 bytes per page)     phys_footprint: 140 MB     phys_footprint_peak: 223 MB com.apple.WebKit.WebContent [78604]: 64-bit    Footprint: 138 MB (4096 bytes per page) 
+== sheets
