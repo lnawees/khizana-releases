@@ -120,3 +120,11 @@ ok   brought: [2,[25,"نسخة PDF لـ«اصول البحث» جارٍ التن
 ok   the reader with it: [["pdf:الصفحة في نسخة PDF"],{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":2295,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1}] (12919 ms)
 ok   down slowly: {"frames":128,"worst":195,"late":10,"from":2295,"to":2572,"back":0,"backBy":0,"big":[]} (2803 ms)
 ok   flicks down: {"frames":507,"worst":340,"late":59,"from":2572,"to":17102,"back":0,"backBy":0,"big":[[35,188],[36,246],[59,198],[89,174],[93,272],[159,532]]} (14581 ms)
+ok   sharp again: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":17102,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1} (3415 ms)
+ok   bigger by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":56258,"left":-1395,"h":1089139,"w":[820,2665],"msg":"","pics":[["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626]],"zoom":1} (5565 ms)
+ok   moved about: {"frames":152,"worst":114,"late":5,"from":56258,"to":56707,"back":0,"backBy":0,"big":[]} (2811 ms)
+ok   smaller by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":17413,"left":-9,"h":338411,"w":[820,829],"msg":"","pics":[["IMG",1616,816],["IMG",1616,816],["IMG",1616,816],["IMG",1616,816],["IMG",1616,816]],"zoom":1} (4976 ms)
+ok   a double tap: [{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":17413,"left":-9,"h":338411,"w":[820,829],"msg":"","pics":[["IMG",1616,816],["IMG",1616,816],["IMG",1616,816],["IMG",1616,816],["IMG",1616,816]],"zoom":1},{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":38290,"left":-749,"h":737263,"w":[820,1805],"msg":"","pics":[["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778]],"zoom":1},{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب","top":17240,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1}] (7013 ms)
+all well
+memory: Khizana [26301]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 60 MB     phys_footprint_peak: 91 MB com.apple.WebKit.WebContent [26358]: 64-bit    Footprint: 191 MB (16384 bytes per page) 
+== press
