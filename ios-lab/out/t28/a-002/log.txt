@@ -32,3 +32,5 @@ ok   open a book: {"ms":914,"at":"٣٧ / ٢٨١ | ٣٠ اصول البحث حَ�
 ok   its lines: {"lines":257,"stretched":84,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3759 ms)
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اصول البحث الشيخ عبد الهادي ال","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٥","jumpclose:إخفاء «عُد إلى ص ١٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٢٨١","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF ✓","fitpage:صفحة كاملة"]} (28 ms)
 ok   down slowly: {"frames":135,"worst":208,"late":4,"from":0,"to":388,"back":0,"backBy":0,"big":[]} (2676 ms)
+ok   down with a flick: {"frames":210,"worst":155,"late":5,"from":390,"to":2206,"back":0,"backBy":0,"big":[]} (3984 ms)
+ok   and five more, one after the other: {"frames":644,"worst":443,"late":31,"from":2206,"to":14022,"back":0,"backBy":0,"big":[[40,208],[66,358],[138,308],[184,181],[223,229],[294,298]]} (16736 ms)
