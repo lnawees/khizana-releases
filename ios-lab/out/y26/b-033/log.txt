@@ -35,3 +35,8 @@ ok   down slowly: {"frames":130,"worst":156,"late":4,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":204,"worst":102,"late":7,"from":277,"to":2037,"back":0,"backBy":0,"big":[]} (3689 ms)
 ok   and five more, one after the other: {"frames":545,"worst":348,"late":27,"from":2037,"to":13742,"back":0,"backBy":0,"big":[[71,171],[142,165],[213,231],[290,309]]} (12646 ms)
 ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (593 ms)
+ok   up with flicks: nothing jumps: {"frames":606,"worst":435,"late":20,"from":13742,"to":1683,"back":0,"backBy":0,"big":[[79,284],[167,224],[255,262],[343,296]]} (15016 ms)
+ok   at rest nothing moves: [["والأدباء والشعراء ما لا يحصون ",102],["والأدباء والشعراء ما لا يحصون ",102]] (1528 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5204 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (6893 ms)
+ok   turn it by a swipe: ["? | مثير الأحزان م٥ والأدباء والشعراء ما لا يحصون عدا لكثرتهم ، ","? | م٦ مثير الأحزان \" محمد بن جعفر \" هو نجم الملة والدين الملقب "] (1933 ms)
