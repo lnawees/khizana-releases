@@ -1,0 +1,30 @@
+ 7:28  up 24 mins, 1 user, load averages: 1.71 5.48 9.91
+07:28:53
+ %CPU ELAPSED COMMAND
+  9.3   17:51 node rel/ios-lab/lab.mjs n15
+  2.6   23:31 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+  1.5   23:31 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  0.8   23:23 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  0.6   22:51 /usr/libexec/taskgated
+  0.1   21:59 /var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/T/provjobd3548691358
+  0.1   23:18 /usr/sbin/netbiosd
+  0.1   23:31 /usr/sbin/notifyd
+    iPad (10th generation) (48194B05-9E52-43F2-9739-16C4A143AA65) (Shutdown) 
+-- tvOS 18.5 --
+    Apple TV 4K (3rd generation) (12061DE8-E0E0-4A05-BE6B-D1439CF7DF97) (Shutdown) 
+    Apple TV 4K (3rd generation) (at 1080p) (498538E0-EB28-4D7E-A26A-B5614370E19E) (Shutdown) 
+    Apple TV (8246FA44-B53F-4533-ACB3-72E4E38855AD) (Shutdown) 
+--
+    Apple Watch Series 10 (42mm) (254849B0-8416-4201-B9A0-FFF667EEB9CC) (Shutdown) 
+    Apple Watch Ultra 3 (49mm) (8057CEB9-3FE5-4B1C-BEE6-908124AF73AC) (Shutdown) 
+    Apple Watch Ultra 2 (49mm) (E904786A-97F7-4E75-A579-BC988C84FD2A) (Shutdown) 
+    Apple Watch SE 3 (44mm) (F683A458-24E1-4EDF-A2D7-345626B2B5FE) (Shutdown) 
+    Apple Watch SE 3 (40mm) (9875CFBD-54A1-41EC-A14D-405CD5D98DB4) (Shutdown) 
+/tmp/lab/out/b-001:
+total 8
+drwxr-xr-x   3 runner  wheel   96 Dec 26 07:12 .
+drwxr-xr-x  10 runner  wheel  320 Dec 26 07:28 ..
+-rw-r--r--   1 runner  wheel  934 Dec 26 07:17 log.txt
+** TEST BUILD SUCCEEDED **
+
+/tmp/wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app
