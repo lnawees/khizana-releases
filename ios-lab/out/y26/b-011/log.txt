@@ -35,3 +35,5 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom"
 all well
 memory: Khizana [86645]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [86711]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":564,"at":"١ / ٤٢٤ | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"} (12644 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (35 ms)
