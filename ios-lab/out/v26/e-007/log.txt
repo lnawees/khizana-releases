@@ -1,0 +1,9 @@
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to shutdown device in current state: Shutdown
+5085 node /tmp/lab/bin/b-014/tools/serve.mjs
+68360 bash /tmp/lab/bin/a-004/run.sh
+68362 bash /tmp/lab/bin/a-004/tools/build.sh
+68383 bash /tmp/lab/bin/d-023/run.sh
+68387 bash /tmp/lab/bin/d-023/tools/go.sh phone frames
+68417 node /tmp/lab/bin/d-023/tools/go.mjs phone /tmp/lab/bin/d-023/steps/frames.mjs
+21:12  up  1:57, 1 user, load averages: 147.47 206.91 152.25

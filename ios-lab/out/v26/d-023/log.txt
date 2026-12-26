@@ -1,2 +1,7 @@
 21:11  up  1:57, 1 user, load averages: 112.00 201.03 149.88
 == frames
+no session: fetch failed
+FAIL Khizana: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
