@@ -10,3 +10,8 @@ ok   all again: [2,5] (644 ms)
 all well
 memory: Khizana [18479]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [18711]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
 == switchcost
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (9878 ms)
+ok   covers → list: covers 348 at 27644 → list 36   js 60   3 412 13 32 18 17   scrollY 26 in 1, remove 12 in 348, innerHTML 3 in 1, setAttributeNS 3 in 124, querySelectorAll 2 in 5, replaceWith 1 in 48 (5262 ms)
+ok   list → covers: list 360 at 24189 → covers 36   js 76   7 200 16 17 18 15   scrollY 45 in 1, remove 12 in 648, setAttributeNS 3 in 99, querySelectorAll 2 in 5, insertBefore 2 in 24, innerHTML 1 in 1 (4509 ms)
+ok   covers → list, again: covers 348 at 27644 → list 36   js 104   8 282 17 16 17 16   scrollY 52 in 1, remove 33 in 348, setAttributeNS 4 in 124, innerHTML 2 in 1, querySelectorAll 1 in 5, insertBefore 1 in 312 (5071 ms)
+ok   covers → list, 72 rows: covers 108 at 6844 → list 36   js 30   0 247 17 16 18 15   scrollY 15 in 1, innerHTML 2 in 1, remove 2 in 108, isEqualNode 1 in 36 (4337 ms)
