@@ -1,8 +1,0 @@
-
-getpwuid_r did not find a match for uid 501
-Timestamp               Ty Process[PID:TID]
-2026-12-25 22:40:26.308 Df WebDriverAgentRunner-Runner[36302:84c32] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x600003000630; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
-2026-12-25 22:40:26.348 Df WebDriverAgentRunner-Runner[36302:84c32] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x600003004b40; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
-2026-12-25 22:40:26.350 E  WebDriverAgentRunner-Runner[36302:84c62] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 0 event_name: com.apple.app_launch_measurement.FirstFramePresentationMetric
-2026-12-25 22:40:27.121 E  WebDriverAgentRunner-Runner[36302:84c54] [com.apple.app_launch_measurement:General] Failed to send CA Event for app launch measurements for ca_event_type: 1 event_name: com.apple.app_launch_measurement.ExtendedLaunchMetrics
-2026-12-25 22:40:57.967 E  WebDriverAgentRunner-Runner[36302:84c32] [com.apple.dt.xctest:Default] Failed to initialize for UI testing: Error Domain=com.apple.dt.xctest.ui-testing.error Code=10300 "Failed to background test runner within 30.0s." UserInfo={screenshot-data={length = 116915, bytes = 0xf
