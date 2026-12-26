@@ -25,3 +25,8 @@ ok   ⋮ of the book: ["opens 16 | 0 6 12 16 16 17 19 15 16 20   goes 25 | 1 8 1
 ok   «عن الكتاب»: ["opens 46 | 1 117 9 14 25 12 13 19 16 16   goes 32 | 1 79 4 17 18 16 18 16 17 17","opens 59 | 1 61 11 15 16 17 20 14 22 22   goes 31 | 1 78 15 16 14 20 14 19 15 18","opens 36 | 13 50 6 9 17 24 14 17 14 17   goes 28 | 1 73 15 15 16 17 21 14 21 35"] (6343 ms)
 ok   «النوافذ»: ["opens 81 | 16 102 5 17 15 20 24 20 33 16   goes 30 | 0 68 79 9 19 17 19 23 16 28","opens 57 | 4 45 6 14 17 16 37 11 13 13   goes 31 | 0 51 40 5 15 15 20 17 18 17","opens 60 | 2 42 9 18 15 16 17 18 23 14   goes 31 | 0 47 32 4 17 16 16 20 14 17"] (6385 ms)
 ok   the bars come and go: ["opens 18 | 0 13 15 16 18 17 16 16 17 16   goes 20 | 1 13 17 15 17 17 17 16 17 17","opens 17 | 2 14 18 15 17 16 17 16 17 17   goes 17 | 0 3 14 17 15 17 17 17 17 16","opens 21 | 0 1 10 17 17 17 16 19 14 17   goes 22 | 0 1 9 17 17 16 17 18 16 17"] (5771 ms)
+ok   the home page and back: ["opens 255 | 10 541 21 10 19 15 16 17 17 17   goes 9 | 22 2 17 16 17 16 16 17 17 18","opens 8 | 10 13 18 16 16 18 16 17 16 17   goes 6 | 0 10 17 17 15 17 17 18 15 17","opens 7 | 0 9 16 17 17 16 18 16 16 17   goes 6 | 12 15 18 14 17 17 16 19 15 17"] (6558 ms)
+all well
+memory: Khizana [11639]: 64-bit    Footprint: 150 MB (4096 bytes per page)     phys_footprint: 150 MB     phys_footprint_peak: 169 MB com.apple.WebKit.WebContent [11652]: 64-bit    Footprint: 166 MB (4096 bytes per page) 
+== tools
+ok   home: ["qiraat:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر","press:المطبعة","soon:رجال الحديث: قريباً"] (16139 ms)
