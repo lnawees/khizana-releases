@@ -38,3 +38,8 @@ ok   where: ? | اللهوف في قتلى الطفوف ١ مقتل الحسين
 ok   up with flicks: nothing jumps: {"frames":527,"worst":1506,"late":21,"from":14350,"to":2314,"back":0,"backBy":0,"big":[[69,565],[136,585],[204,620],[273,593]]} (32193 ms)
 ok   at rest nothing moves: [["مصائب بددت شمل النبي ففي * \nقل",261],["مصائب بددت شمل النبي ففي * \nقل",261]] (1555 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (10815 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي","notetint:تمييز الملاحظات","windup:افتح الكتاب في نافذة جديدة","share:مشاركة","rdeds:الموضع نفسه في طبعة أخرى ٣ طبع"] (13438 ms)
+ok   turn it by a swipe: ["? | المقدمة ٧ لبسنا لتلك النعمة الكبرى أثواب المسرة والبشرى . وح","? | ٨ اللهوف في قتلى الطفوف مصائب بددت شمل النبي ففي * قلب الهدى"] (3402 ms)
+ok   three more, quickly: ? | المقدمة ١١ أرباب الإيمان فإننا وضعنا في أجساد مغناه روح ما ي (3304 ms)
+ok   a swipe taken back: stays (1967 ms)
+FAIL hold a word: no word in sight
