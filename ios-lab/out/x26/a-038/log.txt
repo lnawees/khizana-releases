@@ -2,3 +2,4 @@
 ok   ready: ["kz-one.txt 5501","kz-three.pdf 36413","kz-two.docx 4201"] (14453 ms)
 ok   a text, Khizana open behind: {"view":"library","dialog":"sharein","state":"ask","files":["kz-one.txt"],"words":"أين تريد إضافة هذا الملفّ؟ kz-one.txt إضافة كتاب لخزانتك لتقرأه وتبحث فيه إضافة للمطبعة ليصير كتابًا جاهزًا للطباعة إلغاء "} (28969 ms)
 ok   to the library: {"view":"bulk","dialog":null,"state":null,"files":null,"words":"أضفناها كما رأيناها في أسماء الملفات ومحتواها. أخطأنا في كتاب؟ اضغط أي جزء لتنقله إلى كتابه الصحيح أو تجعله كتاباً وحده. kz one kz one جزء واحد ١ اختر ملفات تمّ تراجع عن إضافتها كلها "} (4141 ms)
+ok   a Word file, Khizana closed: {"view":"library","dialog":"sharein","state":"ask","files":["kz-two.docx"],"words":"أين تريد إضافة هذا الملفّ؟ kz-two.docx إضافة كتاب لخزانتك لتقرأه وتبحث فيه إضافة للمطبعة ليصير كتابًا جاهزًا للطباعة إلغاء "} (36703 ms)
