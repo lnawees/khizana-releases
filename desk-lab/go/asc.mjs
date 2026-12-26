@@ -15,10 +15,14 @@ export async function ask(path, method = 'GET', data) {
 }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
-const app = await ask(`/v1/apps/${APP}?include=appInfos,appStoreVersions&fields[apps]=name,bundleId,sku,primaryLocale,contentRightsDeclaration,appInfos,appStoreVersions&fields[appStoreVersions]=platform,versionString,appVersionState,releaseType,createdDate`);
-show('app', app.data.attributes);
-show('parts', (app.included || []).map((x) => ({ type: x.type, id: x.id, ...x.attributes })));
-const builds = await ask(`/v1/builds?filter[app]=${APP}&limit=20&sort=-uploadedDate&include=preReleaseVersion&fields[builds]=version,uploadedDate,processingState,usesNonExemptEncryption,expired,preReleaseVersion&fields[preReleaseVersions]=version,platform`);
-show('builds', builds.data.map((b) => ({ ...b.attributes, pre: (builds.included || []).find((i) => i.id === b.relationships?.preReleaseVersion?.data?.id)?.attributes })));
-const groups = await ask(`/v1/betaGroups?filter[app]=${APP}&fields[betaGroups]=name,isInternalGroup,hasAccessToAllBuilds`);
-show('groups', groups.data.map((g) => ({ id: g.id, ...g.attributes })));
+// the Mac's own place in the same record: its version made once, let out by hand after Apple's yes
+const now = async () => (await ask(`/v1/apps/${APP}/appStoreVersions?fields[appStoreVersions]=platform,versionString,appVersionState,releaseType,createdDate`)).data;
+let all = await now();
+if (!all.some((v) => v.attributes.platform === 'MAC_OS')) {
+  const made = await ask('/v1/appStoreVersions', 'POST', { data: { type: 'appStoreVersions', attributes: { platform: 'MAC_OS', versionString: '1.1.0', releaseType: 'MANUAL' }, relationships: { app: { data: { type: 'apps', id: APP } } } } });
+  show('made', { id: made.data.id, ...made.data.attributes });
+  all = await now();
+}
+show('versions', all.map((v) => ({ id: v.id, ...v.attributes })));
+const mac = all.find((v) => v.attributes.platform === 'MAC_OS');
+if (mac) show('its page', (await ask(`/v1/appStoreVersions/${mac.id}/appStoreVersionLocalizations`)).data.map((l) => ({ id: l.id, ...l.attributes })));
