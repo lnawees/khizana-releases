@@ -43,3 +43,8 @@ all well
 memory: Khizana [54319]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [54322]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == handles
 ok   a book: 486 (12412 ms)
+ok   into it: {"r":790,"x":767.81201171875,"y":429.6875,"w":44.3759765625,"h":34,"t":"عرض"} (5015 ms)
+ok   its first word of a line held: ["عرض",{"s":"عرض","first":[790,413,447],"last":[746,413,447],"bar":1,"page":"reader"}] (3051 ms)
+ok   its beginning moved up: ["عرض",{"s":"فخرجن هاربات وهن كما قال الشاعر فترى اليتامى صارخين بعولة * تحثو التراب لفقد خير","first":[476,339,373],"last":[746,413,447],"bar":1,"page":"reader"}] (3526 ms)
+ok   its end moved down and in: ["فخرجن هاربات وهن كما قال الشاعر فترى اليتامى صارخين بعولة * تحثو التراب لفقد خير",{"s":"فخرجن هاربات وهن كما قال الشاعر فترى اليتامى صارخين بعولة * تحثو التراب لفقد خير","first":[476,339,373],"last":[723,450,484],"bar":1,"page":"reader"}] (3559 ms)
+ok   the beginning drawn in from the edge: ["فخرجن هاربات وهن كما قال الشاعر فترى اليتامى صارخين بعولة * تحثو التراب لفقد خير",{"s":"فخرجن هاربات وهن كما قال الشاعر فترى اليتامى صارخين بعولة * تحثو التراب لفقد خير","first":[476,339,373],"last":[723,450,484],"bar":1,"page":"reader"}] (2937 ms)
