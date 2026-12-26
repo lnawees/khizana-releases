@@ -92,3 +92,16 @@ ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"820x112
 ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨)"]} (4585 ms)
 ok   the sheet pulled a little and let go: true (1945 ms)
 ok   download it: 4239 ms (4241 ms)
+ok   until every book is here: [[28,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب"]] (20094 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (11310 ms)
+all well
+memory: Khizana [21816]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [21983]: 64-bit    Footprint: 166 MB (16384 bytes per page) 
+12:01:49.837 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:02:16.097 ["resize","820x811"]
+12:02:25.681 ["resize","820x1123"]
+12:02:56.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:02:58.218 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:03:01.367 ["warn","[TAURI] Couldn't find callback id 828177286. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+12:03:01.369 ["warn","[TAURI] Couldn't find callback id 4285632008. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+12:03:01.863 ["warn","[TAURI] Couldn't find callback id 414496701. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+== pdfwrite
