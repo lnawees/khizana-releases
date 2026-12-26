@@ -1,6 +1,6 @@
 // A PDF's pages, made bigger by a double tap and thrown, filmed with one change after another: what makes them come late (grey until they are
 // painted), and what a double tap's frames cost (made by the page itself, no finger: WebDriverAgent's own work is not in it).
-//   WAYS=as,noshadow,canvas,both   ZOOM=2.2,1
+//   WAYS=as,noshadow,canvas,both,small,flat,hold   ZOOMS=2.2,1
 import { execFileSync, spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,11 +18,19 @@ const film = async (d, name, move) => {
 };
 const SET = (way) => `document.getElementById('lab-way')?.remove(); window.__mo?.disconnect(); document.querySelectorAll('.pg canvas.swap').forEach((c) => c.remove()); document.querySelectorAll('.pg img').forEach((i) => { i.style.visibility = ''; });
   const s = document.createElement('style'); s.id = 'lab-way'; let css = '';
-  if (${/noshadow|both/.test(way)}) css += '.pdfpages .pg { box-shadow: 0 0 0 .5px rgba(17,24,39,.22) !important; } ';
+  if (${/noshadow|both|small|flat/.test(way)}) css += '.pdfpages .pg { box-shadow: 0 0 0 .5px rgba(17,24,39,.22) !important; } ';
   if (${/canvas|both/.test(way)}) { css += '.pdfpages .pg svg.pmk:empty { display: none; } ';
     const swap = (i) => { if (i.__c?.isConnected) return; const c = document.createElement('canvas'); c.className = 'swap'; c.width = i.naturalWidth; c.height = i.naturalHeight; c.getContext('2d', { alpha: false }).drawImage(i, 0, 0); i.style.visibility = 'hidden'; i.after(c); i.__c = c; };
     document.querySelectorAll('.pdfpages .pg img').forEach(swap);
     window.__mo = new MutationObserver((l) => { for (const m of l) { for (const n of m.addedNodes) { if (n.tagName === 'IMG') swap(n); else if (n.querySelectorAll) n.querySelectorAll('img').forEach(swap); } for (const n of m.removedNodes) if (n.tagName === 'IMG' && n.__c) { n.__c.remove(); n.__c.width = n.__c.height = 0; } else if (n.classList?.contains('pg')) n.querySelectorAll('canvas.swap').forEach((c) => { c.width = c.height = 0; }); } });
+    window.__mo.observe(document.querySelector('.pdfpages'), { childList: true, subtree: true }); }
+  if (${/hold/.test(way)}) css += '.pdfpages { will-change: transform; } ';
+  if (${/small|flat/.test(way)}) { css += '.pdfpages .pg svg.pmk:empty { display: none; } .pdfpages .pg canvas.swap { inset: auto; left: 0; top: 0; right: auto; bottom: auto; transform-origin: 0 0; will-change: transform; } ';
+    const K = devicePixelRatio, set = (c) => { const p = c.parentElement; if (p) c.style.transform = 'scale(' + p.clientWidth / (c.width / K) + ',' + p.clientHeight / (c.height / K) + ')${/flat/.test(way) ? ' rotateX(.001deg) perspective(100000px)' : ''}'; };
+    const RO = window.__ro ||= new ResizeObserver((l) => { for (const e of l) for (const c of e.target.querySelectorAll('canvas.swap')) set(c); });
+    const swap = (i) => { if (i.__c?.isConnected) return; const c = document.createElement('canvas'); c.className = 'swap'; c.width = i.naturalWidth; c.height = i.naturalHeight; c.style.width = c.width / K + 'px'; c.style.height = c.height / K + 'px'; c.getContext('2d', { alpha: false }).drawImage(i, 0, 0); i.style.visibility = 'hidden'; i.after(c); i.__c = c; set(c); RO.observe(c.parentElement); };
+    document.querySelectorAll('.pdfpages .pg img').forEach(swap);
+    window.__mo = new MutationObserver((l) => { for (const m of l) { for (const n of m.addedNodes) { if (n.tagName === 'IMG') swap(n); else if (n.querySelectorAll) n.querySelectorAll('img').forEach(swap); } for (const n of m.removedNodes) if (n.tagName === 'IMG' && n.__c) { n.__c.remove(); n.__c.width = n.__c.height = 0; } else if (n.classList?.contains('pg')) { RO.unobserve(n); n.querySelectorAll('canvas.swap').forEach((c) => { c.width = c.height = 0; }); } } });
     window.__mo.observe(document.querySelector('.pdfpages'), { childList: true, subtree: true }); }
   s.textContent = css; document.head.append(s); return 1;`;
 const START = `const F = window.__f = { on: true, a: [] }; const s = () => { const p = document.querySelector('.pdfpages .pg')?.getBoundingClientRect(); F.a.push([Math.round(performance.now()), p ? Math.round(p.width) : 0, Math.round(document.querySelector('.pdfbody').scrollTop)]); if (F.on) requestAnimationFrame(s); }; s(); return 1;`;
