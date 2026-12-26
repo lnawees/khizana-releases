@@ -137,3 +137,20 @@ ok   turned LANDSCAPE: ["61","الوقتالمعدودوالأجلالمحدود
   1100: -16 1180 top 58441 over 54639 58-65 high 296342 raw 2 idx 61
   1178: -16 1180 top 58441 over 54639 58-65 high 296256 raw 1 idx 61
   1253: -16 1180 top 58441 over 54725 58-65 high 296256 raw 0 idx 61 (5540 ms)
+ok   turned PORTRAIT: ["61","والأجلالمحدودفلايصلإليهممنهش",27,1180]
+  1: 27 1180 top 58441 over 54725 58-65 high 296256 raw 0 idx 61
+  373:     resize 820
+  682:     scroll main 58441
+  6231: 27 820 top 58441 over 53552 58-65 high 297693 raw 0 idx 61
+  684: 27 820 top 58441 over 53552 58-65 high 297693 raw 0 idx 61
+  895:     orientationchange 820
+  955: 27 820 top 58441 over 54231 58-65 high 297027 raw 0 idx 61 (5487 ms)
+all well
+memory: Khizana [91411]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [91492]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+== zoom
+/tmp/lab/bin/a-002/run.sh: line 3: 74210 Terminated: 15          bash "$TOOLS/go.sh" pad -i first home turn turnlog zoom sideways flow
+
+real	6m25.581s
+user	0m7.524s
+sys	0m7.153s
+== killsize
