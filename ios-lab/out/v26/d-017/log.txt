@@ -19,3 +19,8 @@ ok   list: nothing cut, shadow and ring square: 82|1 45 17 17   rows 168   plain
 ok   list: nothing cut, all corners alike: 65|1 38 15 18   rows 192   plain: middle 16, over 34: 0 of 165, longest 33   as rows come: 62 86 78 94 79   all 3097 (5263 ms)
 ok   list: nothing cut, no shadow: 66|6 36 17 17   rows 192   plain: middle 16, over 34: 0 of 165, longest 24   as rows come: 48 29 38 39 48   all 2887 (5073 ms)
 ok   list: nothing cut, shadow and ring square, the words with none: 66|0 34 34 18   rows 192   plain: middle 16, over 34: 0 of 165, longest 24   as rows come: 47 59 61 61 62   all 2980 (5153 ms)
+ok   list: no round corners: 60|4 38 15 18   rows 192   plain: middle 16, over 34: 0 of 165, longest 33   as rows come: 52 66 78 80 62   all 3031 (5199 ms)
+ok   list: again: 88|1 73 33 16   rows 192   plain: middle 16, over 34: 20 of 165, longest 82   as rows come: 154 161 172 182 164   all 4229 (6520 ms)
+ok   pictures covers: as it is: 74|15 65 17 16   rows 144   plain: middle 17, over 34: 6 of 167, longest 49   as rows come: 65 54 50   all 3068 (5503 ms)
+ok   pictures covers: no shadow: 63|4 39 16 17   rows 168   plain: middle 17, over 34: 0 of 166, longest 31   as rows come: 67 50 55 49   all 2968 (5052 ms)
+ok   pictures covers: no round corners: 64|1 39 10 21   rows 168   plain: middle 16, over 34: 0 of 166, longest 32   as rows come: 37 54 40 36   all 2910 (5086 ms)
