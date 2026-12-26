@@ -18,3 +18,6 @@ ok   turned and turned back: [{"inner":"1180x763","outer":"1180x763","screen":"8
 all well
 memory: Khizana [47670]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 133 MB com.apple.WebKit.WebContent [49660]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == killed
+ok   a book: {"view":"reader","book":"مقتل الحسين","idx":73,"dy":-55,"n":-1,"back":"library","wins":["*here"],"words":"مقتل الحسين ٦٥ المتعوس كانت استغاثاته واستنصاراته يوم الطف ق","run":1798252261951,"born":1798252264643} (16164 ms)
+FAIL out of sight, ended, seen again: not where it was: {"was":{"view":"reader","book":"مقتل الحسين","idx":73,"dy":-56,"n":-1,"back":"library","wins":["*here"],"words":"مقتل الحسين ٦٥ المتعوس كانت استغاثاته واستنصاراته يوم الطف ق","run":1798252261951,"born":1798252264643},"at":{"view":"reader","book":"مقتل الحسين","idx":72,"dy":-704,"n":-1,"back":"","wins":["*here"],"words":"مقتل الحسين ٦٧ يوم نهضنا كأمثال الأسود به * وأقبلت كالدبا زح","run":1798252261951,"born":1798252282153}}
+ok   and it answers a finger: {"view":"reader","book":"مقتل الحسين","idx":74,"dy":-100,"n":-1,"back":"","wins":["*here"],"words":"مقتل الحسين ٦٧ يوم نهضنا كأمثال الأسود به * وأقبلت كالدبا زح","run":1798252261951,"born":1798252282153} (5763 ms)
