@@ -5,3 +5,9 @@ ok   the word: ["still: 501 hold | 503 329 | 1517 touchend -> [[2,26]]","trembli
 ok   the word, 40 ms later: ["still: 543 hold | 544 329 | 1499 touchend -> [[2,26]]","trembling: 544 hold | 546 329 | 1652 touchend | 1654 71 -> [[2,25],[2,26]]"] (9852 ms)
 ok   the page: ["still: 503 hold | 628 71 | 631 329 | 1516 touchend | 1521 71 | 1522 329 -> [[2,26]]","trembling: 503 hold | 674 329 | 1627 touchend -> [[2,26]]"] (10723 ms)
 ok   the page, 40 ms later: ["still: 544 hold | 698 329 | 1502 touchend -> [[2,26]]","trembling: 543 hold | 692 329 | 1629 touchend -> [[2,26]]"] (10402 ms)
+ok   the page, 90 ms later: ["still: 593 hold | 735 329 | 1499 touchend -> [[2,26]]","trembling: 594 hold | 790 329 | 1625 touchend -> [[2,26]]"] (10812 ms)
+ok   chosen already, held again: the word: [{"log":"543 hold | 545 329 | 895 touchend","verses":[[2,26]]},{"log":"505 57 | 573 hold | 574 329 | 901 touchend | 993 57 | 994 329","verses":[[2,26]]}] (4807 ms)
+all well
+memory: Khizana [86205]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [86280]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== seltap
+ok   the Quran, page 5: [820,1123] (12201 ms)
