@@ -137,3 +137,8 @@ ok   a book: {"cls":"touchsel android ios wbar fixed","size":"1133x687","zoom":1
 ok   scrolled: {"frames":353,"worst":246,"late":27,"from":30,"to":5674,"back":0,"backBy":0,"big":[[122,177],[140,178],[189,301],[190,247]]} (7748 ms)
 ok   turned upright: the same words: [["المؤلفاتالجليلةوالمصنفاتالعت",12,1133],["المؤلفاتالجليلةوالمصنفاتالعت",-25,744]] (7003 ms)
 ok   and back on its side: ["المؤلفاتالجليلةوالمصنفاتالعت",-31,1133] (6869 ms)
+ok   upright again: ["المؤلفاتالجليلةوالمصنفاتالعت",-25,744] (5837 ms)
+ok   scrolled on, and turned again: [["«لذلككانالواجببعدالأصولالاعت",94,744],["«لذلككانالواجببعدالأصولالاعت",506,1133]] (11585 ms)
+all well
+memory: Khizana [1380]: 64-bit    Footprint: 75 MB (4096 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [1558]: 64-bit    Footprint: 111 MB (4096 bytes per page) 
+== sideways
