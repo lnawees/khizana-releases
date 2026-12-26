@@ -12,3 +12,9 @@ ok   trembling 900 at 0.25,0.36: [[2,26],1,7] (4515 ms)
 ok   trembling 900 at 0.52,0.36: [[2,26],1,7] (4479 ms)
 ok   trembling 900 at 0.37,0.58: [[2,27],1,7] (4411 ms)
 ok   trembling 1800 at 0.25,0.36: [[2,26],1,7] (7254 ms)
+ok   trembling 1800 at 0.52,0.36: [[2,26],1,7] (7192 ms)
+ok   trembling 1800 at 0.37,0.58: [[2,27],1,7] (7210 ms)
+ok   a tap on another verse takes in those between: [[[2,26]],[[2,26],[2,27]],0] (7874 ms)
+all well
+memory: Khizana [42437]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [42611]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+== seltap
