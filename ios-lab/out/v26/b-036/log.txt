@@ -149,3 +149,9 @@ ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zo
 ok   the sheet pulled a little and let go: true (1833 ms)
 FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[15,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20104 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (9134 ms)
+1 failed
+memory: Khizana [73799]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [73828]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== wins
+ok   a book: 635 (12730 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5175 ms)
