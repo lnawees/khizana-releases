@@ -4,3 +4,27 @@ total 24
 drwxr-xr-x  4 runner  staff   128 Dec 26 20:55 .
 drwx------+ 4 runner  staff   128 Dec 26 20:55 ..
 [{"kind": "sharein", "files": ["كتاب نصي.txt", "كتاب وورد.docx"], "state": "ask", "paths": null}, "library"]
+["bulk", null, null, "أُضيف كتابان إلى خزانتك\n    أضفناها كما رأيناها في أسماء الملفات ومحتواها. أخطأنا في كتاب؟ اسحب أي جزء إلى كتابه الصحيح أو إلى «كتاب جديد»، أو اضغطه لتختار أين يذهب.\n    \n    \n    \n    كتاب نصي\n    كتاب نصي\n    جزء واحد\n    ١\n    \n    \n    \n    \n      اجمعه مع…«كتاب وورد»\n  \n    كتاب وورد\n    كتاب وورد\n    جزء واحد\n    ١\n    \n    \n    \n    \n      اجمعه مع…«كتاب نصي»\n  \n      كتاب جديداسحب جزءاً إل"]
+shut
+["bulk", "book", null, "{\"kind\":\"book\"}"]
+copied
+«class utf8», 41, «class RTF », 36, «class ut16», 16, string, 0, Unicode text, 50
+نص للتجربة(١)
+
+(١) حاشية.
+asked
+Finder, Khizana
+77:106: execution error: System Events got an error: Can’t get process "NotificationCenter". (-1728)
+	xpcservice<com.apple.textkit.nsattributedstringagent([osservice<com.apple.SoftwareUpdateNotificationManager(501)>:452])(501)>{vt hash: 0}{definition:com.apple.textkit.nsattributedstringagent[standard][client]}:22398:22398
+	osservice<com.apple.security.keychain-circle-notification(501)>:34093
+	osservice<com.apple.SoftwareUpdateNotificationManager(501)>:452
+	}><RBAssertion| identifier:161-127-73 target:[osservice<com.apple.SoftwareUpdateNotificationManager(501)>:452] explanation:"uielement:452" active originator:[osservice<com.apple.coreservices.launchservicesd>:127] transientState:<RBAssertionTransientState| pol
+			]> inheritanceManager:<RBClientInheritanceManager| >><RBConnectionClient| 452 name:osservice<com.apple.SoftwareUpdateNotificationManager(501)> entitlements:<RBEntitlements| [
+	]><RBAssertion| identifier:161-127-1127 target:[osservice<com.apple.security.keychain-circle-notification(501)>:34093] explanation:"uielement:34093" active originator:[osservice<com.apple.coreservices.launchservicesd>:127] transientState:<RBAssertionTransient
+2026-12-26 20:55:42.346 Df Khizana[37836:1b71e] [com.apple.UserNotifications:Connections] [org.khizanalibrary.app] Requesting authorization with options 6
+2026-12-26 20:55:42.366 Df Khizana[37836:22e38] [com.apple.UserNotifications:Connections] [org.khizanalibrary.app] Requested authorization [ didGrant: 0 hasError: 1 hasCompletionHandler: 1 ]
+20:51:58.152 ["visible","1024x674"]
+20:52:00.484 ["hidden","1024x674"]
+20:52:02.618 ["visible","1024x674"]
+20:52:03.755 ["hidden","1024x674"]
+20:52:05.315 ["visible","1024x674"]
