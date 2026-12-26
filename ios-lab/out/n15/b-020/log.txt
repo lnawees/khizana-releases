@@ -61,3 +61,6 @@ ok   what is typed in it: {"top":1752,"w":648,"strokes":3,"live":0,"notes":0,"ca
 ok   a tap outside: {"top":1752,"w":648,"strokes":3,"live":0,"notes":1,"on":"BODY","h":1060,"cls":"pdfpages drawing"} (3897 ms)
 ok   a double tap for another: [{"top":1752,"w":648,"strokes":3,"live":0,"notes":1,"card":[266,368,526,603],"on":"TEXTAREA","typed":"","h":740,"cls":"pdfpages drawing"},{"top":1752,"w":648,"strokes":3,"live":0,"notes":2,"on":"BODY","h":740,"cls":"pdfpages drawing"}] (5698 ms)
 ok   its icon, read again and more written: {"top":1752,"w":648,"strokes":3,"live":0,"notes":2,"card":[347,497,607,732],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة","h":740,"cls":"pdfpages"} (7499 ms)
+ok   a press beside the pages puts it away: [[405,197],{"top":1752,"w":648,"strokes":3,"live":0,"notes":2,"card":[347,497,607,732],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة","h":740,"cls":"pdfpages"},{"top":1752,"w":648,"strokes":3,"live":0,"notes":2,"on":"DIV","h":1060,"cls":"pdfpages"}] (8036 ms)
+ok   the eraser, and undone: [3,2,3] (4750 ms)
+ok   a pen writes: [{"top":1752,"w":648,"strokes":3,"live":0,"notes":2,"on":"BODY","h":1060,"cls":"pdfpages drawing"},{"top":1752,"w":648,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1060,"cls":"pdfpages drawing bypen"}] (6335 ms)
