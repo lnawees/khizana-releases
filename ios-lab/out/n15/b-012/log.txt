@@ -1,2 +1,10 @@
 == notefix
 ok   a book, at a page of text: {"x":0,"y":20} (25065 ms)
+ok   as it is: 
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740}
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740}
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740} (11418 ms)
+ok   at focusin: ranges taken away, the caret set: 
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740}
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740}
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740} (11155 ms)
