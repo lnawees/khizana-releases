@@ -45,3 +45,7 @@ all well
 memory: Khizana [33184]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [33261]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == picker
 ok   home: 1 (12544 ms)
+ok   the window of files: {"y":88,"x":0,"width":402,"height":114} (11300 ms)
+ok   drawn down: [{"r":{"y":88,"x":0,"width":402,"height":114},"size":{"width":402,"height":874},"from":[201,72],"to":727.5},[]] (5841 ms)
+ok   again, and its own button: [[],"إلغاء",[]] (6739 ms)
+ok   «حفظ باسم», drawn down: [{"r":{"y":88,"x":0,"width":402,"height":114},"size":{"width":402,"height":874},"from":[201,72],"to":727.5},{"saved":false},"its file is gone"] (10376 ms)
