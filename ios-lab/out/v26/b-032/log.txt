@@ -60,3 +60,8 @@ ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x
 FAIL brought: not there: [data-act=rpdfdl] «»
 ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":" صفحة من ٢٩٢ مع النص اكتب ","top":14919,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1}] (8580 ms)
 ok   down slowly: {"frames":118,"worst":156,"late":6,"from":14919,"to":15196,"back":0,"backBy":0,"big":[]} (2463 ms)
+ok   flicks down: {"frames":543,"worst":278,"late":81,"from":15196,"to":29866,"back":0,"backBy":0,"big":[[41,249],[42,306],[45,268],[46,524],[106,186],[119,430]]} (15445 ms)
+ok   sharp again: {"bar":" صفحة من ٢٩٢ مع النص اكتب ","top":29866,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1} (5476 ms)
+ok   bigger by two fingers: {"bar":" صفحة من ٢٩٢ مع النص اكتب ","top":97741,"left":-1395,"h":1089139,"w":[820,2665],"msg":"","pics":[["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626]],"zoom":1} (5297 ms)
+ok   moved about: {"frames":153,"worst":164,"late":5,"from":97741,"to":98186,"back":0,"backBy":0,"big":[]} (3040 ms)
+ok   smaller by two fingers: {"bar":" صفحة من ٢٩٢ مع النص اكتب ","top":27839,"left":0,"h":311183,"w":[820,820],"msg":"","pics":[["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750]],"zoom":1} (5565 ms)
