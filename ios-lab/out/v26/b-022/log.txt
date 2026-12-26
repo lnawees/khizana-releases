@@ -94,3 +94,14 @@ ok   turn it by a swipe: ["? | ٤ لواعج الأشجان الله بها في
 ok   three more, quickly: ? | ٨ لواعج الأشجان السلام سنة كاملة هبط على رسول الله صلى الله  (3323 ms)
 ok   a swipe taken back: stays (1944 ms)
 ok   hold a word: {"held":"الجواب فتكلم","sel":{"s":"الجواب","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (4874 ms)
+ok   copy: {"s":"","toast":""} (2638 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1041 ms)
+ok   back to one long page: ? | ٣٤ لواعج الأشجان رضا منها ثم قتل خيارها واستسقى شرارها وجعل  (4261 ms)
+all well
+memory: Khizana [29379]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [29424]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7413 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (4297 ms)
+ok   pulled a little: comes back: [{"frames":80,"way":[836,863,872,883,841,839,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1669 ms)
+ok   pulled down: goes: [{"frames":70,"way":[836,860,1027,1081,1104,1125,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1785 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3500 ms)
