@@ -93,4 +93,40 @@ _OBJC_METACLASS_$_UIPrintPageRenderer
 _OBJC_METACLASS_$_UIView
 _OBJC_METACLASS_$__TtCs12_SwiftObject
 calls with a reason:
-_fstat _fstatat _fstatfs _lstat _stat _statfs _statvfs 
+_fstat _fstatat _fstatfs _lstat _stat _statfs _statvfs Info.plist:
+  "DTSDKName" => "iphonesimulator26.2"
+  "DTXcode" => "2630"
+  "DTXcodeBuild" => "17C529"
+  "LSRequiresIPhoneOS" => 1
+  "LSSupportsOpeningDocumentsInPlace" => 0
+  "MinimumOSVersion" => "16.4"
+  "NSAppTransportSecurity" => {
+    "NSAllowsArbitraryLoads" => 1
+  }
+  "NSCameraUsageDescription" => "لتصوير غلاف كتابك."
+  "NSPhotoLibraryUsageDescription" => "لاختيار صورة غلاف لكتابك."
+  "UIApplicationSceneManifest" => {
+    "UIApplicationSupportsMultipleScenes" => 0
+  }
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchStoryboardName" => "LaunchScreen"
+  "UIRequiredDeviceCapabilities" => [
+    0 => "arm64"
+    1 => "metal"
+  ]
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UISupportedInterfaceOrientations~ipad" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationPortraitUpsideDown"
+    2 => "UIInterfaceOrientationLandscapeLeft"
+    3 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UIUserInterfaceStyle" => "Light"
+}
