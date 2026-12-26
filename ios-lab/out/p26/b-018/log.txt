@@ -19,3 +19,15 @@ ok   after a finger in the middle of it:
       : [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]]
      LeftArrow: [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]]
      RightArrow: [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]] (9365 ms)
+ok   after a click of the mouse: 
+     DownArrow: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     PageDown: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+      : [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     LeftArrow: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     RightArrow: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]] (16503 ms)
+ok   cmd and a letter: 
+     cmd+f: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     Escape: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     cmd+=: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     cmd+0: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     cmd+t: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]] (7778 ms)
