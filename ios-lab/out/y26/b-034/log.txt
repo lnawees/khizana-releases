@@ -101,3 +101,10 @@ ok   the beginning: {"idx":0,"from":0,"to":23,"of":424,"over":0,"under":254636,"
 ok   at page 6: {"idx":6,"from":0,"to":11,"of":424,"over":0,"under":235808,"tall":592,"top":2119,"high":243068} (2254 ms)
 ok   three flicks up: {"frames":317,"moved":2119,"pages":["5","0"],"drawn":12,"blank":0,"blankMost":0,"wall":262,"fast":369,"odd":[[1564,-13,"0",0,11,0],[1733,-9,"0",0,11,0],[1738,-80,"0",0,11,0],[1762,-11,"0",0,11,0],[1796,-10,"0",0,11,0],[1935,-15,"0",0,11,0],[2578,-9,"0",0,11,0],[2595,-14,"0",0,11,0]],"odds":41,"waits":12,"longest":239} (6607 ms)
 ok   the beginning again: {"idx":0,"from":0,"to":11,"of":424,"over":0,"under":235808,"tall":592,"top":0,"high":243068} (713 ms)
+ok   to the end: {"frames":832,"moved":-10813,"pages":["411","423"],"drawn":19,"blank":0,"blankMost":0,"wall":0,"fast":548,"odd":[[2070,-548,"416",405,422,199230],[2332,-254,"417",405,422,199230],[2627,-163,"418",405,422,199230],[4441,-221,"422",405,423,199230],[6214,10,"423",405,423,199230],[6233,5,"423",405,423,199230],[6269,18,"423",405,423,199230],[6293,6,"423",405,423,199230]],"odds":129,"waits":43,"longest":336} (23365 ms)
+ok   the end: {"idx":423,"from":405,"to":423,"of":424,"over":199230,"under":0,"tall":861,"top":214626,"high":215749} (865 ms)
+all well
+memory: Khizana [70457]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [70473]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
+== pdf
+     asked: null
+ok   a link opens the book’s window: [13," اصول البحث الشيخ عبد الهادي الفضلي مؤسسة دار الكتاب الإسلامي - قم - ايران له نسخة PDF (٥٫٢ م.ب) عن الكتاب مشاركة ٢٧٨ صفحة · نحو ١ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "] (15840 ms)
