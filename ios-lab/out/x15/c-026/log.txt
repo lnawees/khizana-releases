@@ -47,3 +47,37 @@ user	0m0.246s
 sys	0m0.307s
  0:30  up  3:07, 1 user, load averages: 139.92 206.79 131.73
 com.facebook.WebDriverAgentRunner.xctrunner: 30971
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 25 2026 21:54:07",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.2",
+      "version" : "18.6"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "18.6",
+      "ip" : "192.168.64.5"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+
+real	8m14.687s
+user	0m1.292s
+sys	0m2.704s
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                4147.
+Pages active:                             52681.
+Pages inactive:                           47512.
+Pages speculative:                         4848.
+vm.swapusage: total = 2048.00M  used = 1512.56M  free = 535.44M  (encrypted)
