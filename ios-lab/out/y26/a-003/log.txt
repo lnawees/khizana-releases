@@ -66,3 +66,5 @@ memory: Khizana [97492]: 64-bit    Footprint: 92 MB (16384 bytes per page)     p
 ok   home: 1 (7285 ms)
 ok   the menu asked for: [[4429,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}],[4994,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}],[5415,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}],[5795,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}]] (5809 ms)
 ok   its lines: ["الرئيسية","كتبي ٨","الكتب","الأدوات العلمية جديد","المكتبات التخصّصية","الرسائل العملية","ملاحظاتي","التنزيلات","الإشعارات","إضافة كتاب","المزيد","السيرة والتاريخ ٨","تحديث قائمة الكتب","الوضع الليلي","الإعدادات","كيف أستعمل هذه الصفحة؟","ما الجديد","عن خزانة"] (15 ms)
+ok   away by a tap beside it: {"drawer":false,"cls":"touchsel android ios phone ptr-top","box":[851,0,310,1123]} (1739 ms)
+ok   again, and away by a finger: {"drawer":false,"cls":"touchsel android ios phone ptr-top","box":[851,0,310,1123]} (4508 ms)
