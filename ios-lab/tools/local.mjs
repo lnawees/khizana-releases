@@ -15,7 +15,7 @@ const p = await c.newPage(), cdp = await c.newCDPSession(p);
 p.on('pageerror', (e) => console.log('PAGE ERROR', e.message, String(e.stack).split('\n').slice(0, 3).join(' | ')));
 class Local {
   constructor() { this.kind = kind === 'wide' ? 'pad' : kind; this.n = 0; this.off = { x: 0, y: 0 }; this.local = true; this.out = process.env.OUT || '/tmp/lab-local'; }
-  async open() { await p.goto('http://127.0.0.1:8765/?ios'); await nap(900); }
+  async open() { await p.goto(`http://127.0.0.1:${process.env.AT_PORT || 8765}/?ios`); await nap(900); }
   async place() { return { x: 0, y: 0, width: VP.width, height: VP.height }; }
   js(code) { return p.evaluate(async (k) => (0, eval)(`(async () => { ${k}\n })()`), code); }
   touch(type, pts) { return cdp.send('Input.dispatchTouchEvent', { type, touchPoints: pts.map(([x, y], i) => ({ x, y, id: i })) }); }

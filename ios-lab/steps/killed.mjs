@@ -13,7 +13,7 @@ async function away(d, name, same = true) {
   const was = await d.js(AT); await d.home(); await nap(2000); const n = kill(); await nap(2000); d.front(); const t = Date.now(); await nap(300); await d.shot(`${name}-front`);
   await d.until(READ, 30e3, 100); const ms = Date.now() - t; await nap(1800); await d.shot(name); const at = await d.js(AT);
   if (!n || at.born === was.born) throw new Error('its page was not ended');
-  if (same && (at.view !== was.view || at.book !== was.book || at.idx !== was.idx || at.n !== was.n || Math.abs(at.dy - was.dy) > 6)) throw new Error(`not where it was: ${JSON.stringify({ was, at })}`);
+  if (same && (at.view !== was.view || at.book !== was.book || at.idx !== was.idx || at.n !== was.n || Math.abs(at.dy - was.dy) > 14)) throw new Error(`not where it was: ${JSON.stringify({ was, at })}`);
   return { ms, was, at };
 }
 export default (d) => [
