@@ -27,7 +27,12 @@ const OUT = [
   ['«التنزيلات»', `act('downloads')`, `home({ ask: false })`],
   ['«الإشعارات»', `act('news')`, `home({ ask: false })`],
   ['«الإعدادات»', `act('settings')`, `home({ ask: false })`],
-  ['«إضافة كتاب»', `act('addbook')`, SHUT],
+  ['«إضافة كتاب»', `act('add')`, SHUT],
+  ['«المعاجم اللغوية»', `act('lexicon')`, `home({ ask: false })`],
+  ['«القرآن الكريم بالقراءات»', `act('qtool')`, `home({ ask: false })`],
+  ['«صفحة المصادر»', `act('sources')`, `home({ ask: false })`],
+  ['«المطبعة»', `act('press')`, `home({ ask: false })`],
+  ['«الأدعية والأعمال»', `act('adiya')`, `home({ ask: false })`],
 ];
 const time = ([n, open, close]) => [n, (d) => d.js(DO(`const o = []; for (let i = 0; i < 3; i++) { let t = now(); { ${open} } const j1 = Math.round(now() - t), a = await gaps(10); await nap(900); t = now(); { ${close} } const j2 = Math.round(now() - t), b = await gaps(10); await nap(700); o.push('opens ' + j1 + ' | ' + a.join(' ') + '   goes ' + j2 + ' | ' + b.join(' ')); } return o`))];
 export default (d) => [
