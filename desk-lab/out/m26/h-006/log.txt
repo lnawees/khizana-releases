@@ -14,3 +14,17 @@ copied
 (١) حاشية.
 asked
 Finder, Finder, Finder, Khizana
+77:106: execution error: System Events got an error: Can’t get process "NotificationCenter". (-1728)
+	<RBSDomainAttribute| domain:"com.apple.launchservicesd" name:"LSNotification" sourceEnvironment:"(null)">
+	]><RBConnectionClient| 55951 name:osservice<com.apple.security.keychain-circle-notification(501)> entitlements:<RBEntitlements| [
+2026-12-26 20:55:42.269 Df Khizana[52281:22a72] [com.apple.UserNotifications:Connections] [org.khizanalibrary.app] Requesting authorization with options 6
+2026-12-26 20:55:42.275 Df usernoted[505:29fa6] [com.apple.unc:application] Sending request for permission for org.khizanalibrary.app with path /Users/runner/work/_temp/lab/app-1/Khizana.app
+2026-12-26 20:55:42.294 E  usernoted[505:29fa6] [com.apple.unc:application] Record <NotificationRecord app:"com.apple.notificationcenter.askpermissions" ident:"081E-1336" req:"org.khizanalibrary.app" uuid:"24AF2015" source:"06AC06E7" category:"permission"> ine
+2026-12-26 20:55:42.295 Df usernoted[505:29fa6] [com.apple.unc:application] <NotificationRecord app:"com.apple.notificationcenter.askpermissions" ident:"081E-1336" req:"org.khizanalibrary.app" uuid:"24AF2015" source:"06AC06E7" category:"permission"> successful
+2026-12-26 20:55:42.402 Df usernoted[505:2a509] [com.apple.unc:application] Delivering <NotificationRecord app:"com.apple.notificationcenter.askpermissions" ident:"081E-1336" req:"org.khizanalibrary.app" uuid:"24AF2015" source:"06AC06E7" category:"permission">
+2026-12-26 20:55:42.402 Df usernoted[505:2a509] [com.apple.unc:application] Presenting <NotificationRecord app:"com.apple.notificationcenter.askpermissions" ident:"081E-1336" req:"org.khizanalibrary.app" uuid:"24AF2015" source:"06AC06E7" category:"permission">
+20:49:36.491 ["ERROR","ReferenceError: Cannot access 'S' before initialization.","tauri://localhost/js/phonebars.js:85","@tauri://localhost/js/phonebars.js:85:14"]
+20:49:39.084 ["hidden","1920x1080"]
+20:50:17.333 ["page began","tauri://localhost","Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)","1920x959 dpr 1","KHIZANA_MAC left","visible"]
+20:52:33.629 ["hidden","1024x674"]
+20:55:27.290 ["visible","1024x674"]
