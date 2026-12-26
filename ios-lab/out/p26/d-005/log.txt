@@ -37,3 +37,82 @@ ok   no mousedown: TEXTAREA keyboard |
         342 click pg on  2
         342 dblclick pg on  2
         | TEXTAREA keyboard | TEXTAREA keyboard (12936 ms)
+ok   the box again at the lift: DIV no keyboard | 
+        0 pointerdown pg on P 
+        0 touchstart pg on  
+        68 pointerup pg on  
+        72 focusin input  
+        73 touchend pg on  
+        77 pointerdown pg on P 
+        77 touchstart pg on  
+        299 pointerup pg on  
+        299 touchend pg on  
+        299 mousedown pg on  2
+        300 focusout input  
+        300 focusin pdfbody  
+        301 mouseup pg on  2
+        301 click pg on  2
+        301 dblclick pg on  2
+        | DIV no keyboard | DIV no keyboard (11997 ms)
+ok   the box again at the double click: TEXTAREA keyboard | 
+        0 pointerdown pg on P 
+        0 touchstart pg on  
+        67 pointerup pg on  
+        70 focusout pdfbody  
+        70 focusin input  
+        71 touchend pg on  
+        71 pointerdown pg on P 
+        71 touchstart pg on  
+        282 pointerup pg on  
+        282 touchend pg on  
+        283 mousedown pg on  2
+        284 focusout input  
+        285 focusin pdfbody  
+        286 mouseup pg on  2
+        286 click pg on  2
+        286 dblclick pg on  2
+        288 focusout pdfbody  
+        289 focusin input  
+        | TEXTAREA keyboard | TEXTAREA keyboard (12211 ms)
+all well
+memory: Khizana [64647]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [64736]: 64-bit    Footprint: 176 MB (16384 bytes per page) 
+09:46:47.144 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:46:55.524 ["hidden","490x1123","{\"run\":1798278404628,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+09:47:00.752 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798278404628,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+09:47:09.366 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:26.100 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+10:46:13.711 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798278443603,\"list\":[{\"at\":[1,0,11,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":-1,\"groups\":[]}"]
+10:46:51.085 ["resize","820x811"]
+10:46:54.872 ["resize","820x1123"]
+10:46:57.877 ["resize","820x811"]
+10:46:58.460 ["resize","820x811"]
+10:47:02.394 ["resize","820x811"]
+10:47:05.516 ["resize","820x1123"]
+10:47:08.068 ["resize","820x811"]
+10:47:10.494 ["resize","820x1123"]
+10:47:20.340 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+10:49:31.759 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+10:49:56.091 ["resize","820x811"]
+10:49:56.104 ["resize","820x1123"]
+10:49:59.024 ["resize","820x811"]
+10:49:59.438 ["resize","820x1123"]
+10:50:02.879 ["resize","820x811"]
+10:50:03.246 ["resize","820x1123"]
+10:50:07.066 ["resize","820x811"]
+10:50:09.082 ["resize","820x1123"]
+10:50:11.607 ["resize","820x811"]
+10:50:13.727 ["resize","820x1123"]
+10:50:15.942 ["resize","820x811"]
+10:50:17.833 ["resize","820x1123"]
+10:50:19.874 ["resize","820x811"]
+10:50:20.101 ["resize","820x1123"]
+10:50:23.919 ["resize","820x811"]
+10:50:24.175 ["resize","820x1123"]
+10:50:27.878 ["resize","820x811"]
+10:50:28.135 ["resize","820x1123"]
+10:50:31.784 ["resize","820x811"]
+10:50:33.849 ["resize","820x1123"]
+10:50:35.909 ["resize","820x811"]
+10:50:37.929 ["resize","820x1123"]
+10:50:40.163 ["resize","820x811"]
+10:50:42.126 ["resize","820x1123"]
