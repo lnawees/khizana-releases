@@ -90,3 +90,14 @@ ok   up with flicks: nothing jumps: {"frames":779,"worst":682,"late":28,"from":1
 ok   at rest nothing moves: [["والأدباء والشعراء ما لا يحصون ",85],["والأدباء والشعراء ما لا يحصون ",85]] (1558 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4657 ms)
 ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (7134 ms)
+ok   turn it by a swipe: ["? | مثير الأحزان م٥ والأدباء والشعراء ما لا يحصون عدا لكثرتهم ، ","م٦ / ٩٥ | م٦ مثير الأحزان \" محمد بن جعفر \" هو نجم الملة والدين الملقب "] (2285 ms)
+ok   three more, quickly: ٢ / ٩٥ | ٢ مثير الأحزان بسم الله الرحمن الرحيم الحمد لله الكاشف لعباد (3970 ms)
+ok   a swipe taken back: stays (2110 ms)
+ok   hold a word: {"held":"شباب آل محم","sel":{"s":"شباب","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (4771 ms)
+ok   copy: {"s":"","toast":""} (1970 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1132 ms)
+ok   back to one long page: ? | المقصد الأول على سبيل التفصيل للأحوال السابقة لقتال آل الرسو (5939 ms)
+all well
+memory: Khizana [45471]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [45484]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (8883 ms)
