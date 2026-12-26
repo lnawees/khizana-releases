@@ -9,3 +9,11 @@ ok   after a finger on nothing:
      pagedown: [40,"library",null,"",false] → [574,"library",null,"",false] [keydown PageDown, keyup PageDown] (true touchsel android ios phone)
      tab: [574,"library",null,"",false] → [574,"library",null,"",false] [keydown Tab, focus, focusin, blur, focus, focusin, keyup Tab] (true touchsel android ios phone)
      command+f: [574,"library",null,"",false] → [574,"library",null,"",false] [keydown Meta cmd, keydown f cmd, keyup Meta] (true INPUT) (10944 ms)
+ok   a book, opened by the page itself: 
+     down: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [keydown ArrowDown, keyup ArrowDown] (true touchsel android ios phone fixed bover mbars)
+     pagedown: [7108,"reader",11,"",false] → [8341,"reader",12,"",false] [keydown PageDown, keyup PageDown] (true touchsel android ios phone fixed bover mbars)
+     space: [8341,"reader",12,"",false] → [8341,"reader",12,"",false] [keydown  , keyup  ] (true touchsel android ios phone fixed bover mbars)
+     left: [8341,"reader",12,"",false] → [9294,"reader",13,"",false] [keydown ArrowLeft, keyup ArrowLeft] (true touchsel android ios phone fixed bover mbars)
+     right: [9294,"reader",13,"",false] → [8341,"reader",12,"",false] [keydown ArrowRight, keyup ArrowRight] (true touchsel android ios phone fixed bover mbars)
+     end: [8341,"reader",12,"",false] → [8341,"reader",12,"",false] [keydown End, keyup End] (true touchsel android ios phone fixed bover mbars)
+     home: [8341,"reader",12,"",false] → [8341,"reader",12,"",false] [keydown Home, keyup Home] (true touchsel android ios phone fixed bover mbars) (29858 ms)
