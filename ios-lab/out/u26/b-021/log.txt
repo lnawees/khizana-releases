@@ -86,3 +86,9 @@ ok   no background pictures nor pictures: ["54 | 3 57 15 34 16 19 14 17 16","69 
 ok   its pictures kept: ["66 | 4 159 13 34 19 14 18 17 26","60 | 5 160 41 24 17 17 17 15 18","55 | 2 175 18 16 16 17 17 16 23"] (4902 ms)
 ok   its very elements kept: ["71 | 1 136 34 17 17 16 17 16 17","72 | 2 231 33 17 16 17 17 17 16","63 | 2 155 34 13 19 15 18 16 20"] (5107 ms)
 ok   those away again: 1 (25 ms)
+ok   read at leisure (async): ["86 | 3 171 31 16 16 18 16 17 17","64 | 5 197 32 17 16 17 17 17 16","77 | 5 175 17 16 17 17 16 17 16"] (4525 ms)
+all well
+memory: Khizana [1870]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [1874]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== closecost2
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (9117 ms)
+ok   three books in three windows: [3,22461,2420] (13768 ms)
