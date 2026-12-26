@@ -78,3 +78,9 @@ ok   and back at once: {"widths":[734,393],"before":41.96,"first":41.96,"end":41
 ok   half a second later: {"widths":[393,734],"before":43.19,"first":43.29,"end":43.22,"far":[43.31,52],"speed":0.51,"frames":229} (4941 ms)
 ok   and back, going up: {"widths":[734,393],"before":42.27,"first":42.27,"end":42.27,"far":[42.29,212],"speed":-0.49,"frames":231} (5302 ms)
 ok   a second and a half later: {"widths":[393,734],"before":43.73,"first":43.75,"end":43.72,"far":[43.75,0],"speed":0.1,"frames":308} (6412 ms)
+ok   and back: {"widths":[734,393],"before":42.63,"first":42.63,"end":42.64,"far":[42.64,109],"speed":-0.05,"frames":299} (6412 ms)
+ok   at rest: {"widths":[393,734],"before":44.1,"first":44.08,"end":44.08,"far":[44.08,0],"speed":0,"frames":535} (10983 ms)
+ok   and back at rest: {"widths":[734,393],"before":45.39,"first":45.45,"end":45.45,"far":[45.45,0],"speed":0,"frames":512} (10538 ms)
+all well
+memory: Khizana [83316]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [83340]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== sheets
