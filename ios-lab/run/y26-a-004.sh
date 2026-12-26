@@ -1,1 +1,1 @@
-bash "$TOOLS/go.sh" pad picker
+bash "$TOOLS/go.sh" pad menu picker
