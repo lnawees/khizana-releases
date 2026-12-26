@@ -58,3 +58,6 @@ ok   B4: {"killed":1,"ms":2979,"was":{"inner":"820x1123","doc":820,"app":820,"vi
 all well
 memory: Khizana [14291]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [14852]: 64-bit    Footprint: 86 MB (16384 bytes per page) 
 == killed
+ok   a book: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-111,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798253370367,"born":1798253372979} (15695 ms)
+FAIL out of sight, ended, seen again: not where it was: {"was":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-113,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798253370367,"born":1798253372979},"at":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-128,"n":-1,"back":"","wins":["*here"],"words":"٣٨ اللهوف في قتلى الطفوف ذي الحجة سنة ستين قبل أن يعلم بقتل ","run":1798253370367,"born":1798253392960}}
+ok   and it answers a finger: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":47,"dy":-116,"n":-1,"back":"","wins":["*here"],"words":"٣٨ اللهوف في قتلى الطفوف ذي الحجة سنة ستين قبل أن يعلم بقتل ","run":1798253370367,"born":1798253392960} (4026 ms)
