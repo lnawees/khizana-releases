@@ -49,3 +49,9 @@ memory: Khizana [84419]: 64-bit    Footprint: 93 MB (16384 bytes per page)     p
 ok   a book: 594 (13690 ms)
 ok   the arrow at rest: {"p":[91,1044],"idx":60,"y":27808,"page":0,"said":["click pg at 27644"]} (5307 ms)
 ok   the arrow 80 ms after a flick: {"idx":60,"y":29685,"page":0,"said":["click pg at 29022"],"way":"1263:29453 1278:29384 1297:29318 1314:29262 1339:29239 1347:29182 1379:29074 1410:29685"} (9951 ms)
+ok   the arrow 350 ms after a flick: {"idx":60,"y":29685,"page":0,"said":["click pg at 29010"],"way":"1304:29453 1321:29318 1354:29262 1377:29239 1403:29121 1420:29064 1436:29010 1451:28958 1468:29685"} (9360 ms)
+ok   the arrow 900 ms after a flick: {"idx":60,"y":29685,"page":0,"said":["click pg at 29014"],"way":"1232:29453 1244:29384 1268:29318 1278:29262 1298:29239 1326:29180 1342:29123 1362:29067 1377:29685"} (9094 ms)
+ok   a list, thrown, and another place asked for by the page: {"y":0,"tall":2358} (4283 ms)
+all well
+memory: Khizana [86077]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [86093]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+== ghost
