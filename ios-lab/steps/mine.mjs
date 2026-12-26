@@ -20,7 +20,10 @@ const D = `const { S } = await import('/js/state.js'); const x = S.dialog; retur
 const act = (d, a) => d.js(`const { actions } = await import('/js/actions.js'); await actions.${a}(document.createElement('b')); return 1`);
 export default (d) => [
   ['home', async () => { await d.open(); await d.place(); await past(d); return 1; }],
-  ['a backup', async () => { await act(d, 'backupdlg'); await nap(900); await d.shot('backup'); await d.tapOn('[data-act=dobackup]'); await nap(4000); await d.shot('backup-where'); const b = await sys(d, ['Save', 'حفظ', 'Move', 'نقل'], 45e3, 'XCUIElementTypeButton'); await d.until(`const { S } = await import('/js/state.js'); return S.dialog?.done`, 20e3); await d.shot('backup-done'); return [b, await d.js(D)]; }],
+  ['a backup', async () => { await act(d, 'backupdlg'); await nap(900); await d.shot('backup'); await d.tapOn('[data-act=dobackup]'); await nap(4000); await d.shot('backup-where'); const b = await sys(d, ['Save', 'حفظ', 'Move', 'نقل'], 45e3, 'XCUIElementTypeButton');
+    // (one of the same day is there already: the system asks)
+    try { await sys(d, ['Replace', 'استبدال'], 4000, 'XCUIElementTypeButton'); } catch { /* the first of the day */ }
+    await d.until(`const { S } = await import('/js/state.js'); return S.dialog?.done`, 20e3); await d.shot('backup-done'); return [b, await d.js(D)]; }],
   ['brought back', async () => { await act(d, 'closedialog'); await act(d, 'restoredlg'); await nap(700); await d.tapOn('[data-act=pickbackup]'); await nap(4000); await d.shot('restore-which'); let b = await sys(d, ['نسخة احتياطية - '], 45e3); const plan = (t) => d.until(`const { S } = await import('/js/state.js'); return S.dialog?.plan`, t);
     // (a slow Mac: the window of files was still coming up under the press)
     for (const kind of ['XCUIElementTypeCell', '', null]) { try { await plan(kind === null ? 20e3 : 8e3); break; } catch (e) { if (kind === null) throw e; await d.shot('restore-again'); b = [b, kind, await sys(d, ['نسخة احتياطية - '], 9000, kind)]; } }
