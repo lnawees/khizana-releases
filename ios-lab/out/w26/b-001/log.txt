@@ -266,3 +266,10 @@ ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":"× ›
 ok   down slowly: {"frames":123,"worst":78,"late":4,"from":1116,"to":1393,"back":0,"backBy":0,"big":[]} (2175 ms)
 ok   flicks down: {"frames":465,"worst":193,"late":61,"from":1393,"to":15120,"back":0,"backBy":0,"big":[[29,297],[36,162],[49,203],[76,319],[85,207],[137,188]]} (11479 ms)
 ok   sharp again: {"bar":"× › من ٢٩٢ ‹ مع النص ","top":15120,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390]],"zoom":1} (1501 ms)
+ok   bigger by two fingers: {"bar":"× › من ٢٩٢ ‹ مع النص ","top":49817,"left":-454,"h":529639,"w":[402,1307],"msg":"","pics":[["IMG",1170,1268],["IMG",1170,1268],["IMG",1170,1268],["IMG",1170,1268],["IMG",1725,1268]],"zoom":1} (5616 ms)
+ok   moved about: {"frames":144,"worst":141,"late":7,"from":49817,"to":50274,"back":0,"backBy":0,"big":[]} (2950 ms)
+ok   smaller by two fingers: {"bar":"× › من ٢٩٢ ‹ مع النص ","top":14150,"left":0,"h":151326,"w":[402,402],"msg":"","pics":[["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1725,362]],"zoom":1} (5032 ms)
+ok   a double tap: [{"bar":"× › من ٢٩٢ ‹ مع النص ","top":14150,"left":0,"h":151326,"w":[402,402],"msg":"","pics":[["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1725,362]],"zoom":1},{"bar":"× › من ٢٩٢ ‹ مع النص ","top":33936,"left":-242,"h":358525,"w":[402,885],"msg":"","pics":[["IMG",1170,858],["IMG",1170,858],["IMG",1170,858],["IMG",1170,858],["IMG",1725,858]],"zoom":1},{"bar":"× › من ٢٩٢ ‹ مع النص ","top":15261,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1725,390]],"zoom":1}] (6418 ms)
+all well
+memory: Khizana [14326]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 129 MB com.apple.WebKit.WebContent [14330]: 64-bit    Footprint: 190 MB (16384 bytes per page) 
+== wins
