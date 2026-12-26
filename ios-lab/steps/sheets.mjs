@@ -13,7 +13,7 @@ const watch = (d, css) => d.js(`const F = window.__w = { on: true, f: [] }; cons
 const seen = (d) => d.js(`__w.on = false; const f = __w.f, o = []; for (const y of f) if (y !== o.at(-1)) o.push(y); return { frames: f.length, way: o.length > 26 ? [...o.slice(0, 13), '…', ...o.slice(-12)] : o }`);
 export default (d) => [
   ['home', async () => { await d.open(); await d.place(); await past(d); return d.js(OPEN); }],
-  ['a book’s window', async () => { await d.tapOn(BOOK); await d.until(`return document.querySelector('.overlay')?.innerText.length > 40`, 15e3).catch((e) => e.message); await nap(1200); await d.shot('book'); return d.js(LOOK); }],
+  ['a book’s window', async () => { await d.until(`return !![...document.querySelectorAll(${JSON.stringify(BOOK)})].find((e) => e.getClientRects().length)`, 30e3); await d.tapOn(BOOK); await d.until(`return document.querySelector('.overlay')?.innerText.length > 40`, 15e3).catch((e) => e.message); await nap(1200); await d.shot('book'); return d.js(LOOK); }],
   ['pulled a little: comes back', async () => { await watch(d, '.overlay > *'); const p = await d.js(HEAD); await d.draw([[p.x, p.y], [p.x, p.y + 60, 220]], 100); await nap(700); return [await seen(d), await d.js(OPEN)]; }],
   ['pulled down: goes', async () => { await watch(d, '.overlay > *'); const p = await d.js(HEAD); await d.draw([[p.x, p.y], [p.x, p.y + 330, 200]]); await nap(900); return [await seen(d), await d.js(OPEN)]; }],
   ['again, closed from beside it', async () => { await d.tapOn(BOOK); await nap(1800); await d.tap(200, 30); await nap(800); return d.js(OPEN); }],
