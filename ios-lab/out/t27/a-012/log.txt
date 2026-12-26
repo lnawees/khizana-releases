@@ -14,3 +14,9 @@ ok   its فهرس open: {"app":0,"draws":0,"page":0,"raf":0,"timer":6,"by":[["t 
 all well
 memory: Khizana [60242]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 92 MB com.apple.WebKit.WebContent [60278]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
 == shift
+ok   home: 1 (17060 ms)
+ok   allbooks: 
+       47 ms: 10 there
+       422 ms: 18 there; 9 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 1 went; 0 moved
+       2122 ms: 19 there; 1 came [bookstab:l:تقريرات@130]; 0 went; 0 moved
+       3921 ms: 32 there; 13 came [kshelfall:عرض الكل@314 | netpickall:23688@353 | netpickall:23687@353 | netpickall:23684@353 | netpickall:23683@353]; 0 went; 5 moved (menu:تصفية 491→547; menu:اسم الكتاب 491→547; libview:covers 537→593) (11613 ms)
