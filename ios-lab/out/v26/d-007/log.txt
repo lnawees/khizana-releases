@@ -75,3 +75,8 @@ ok   drawn quickly from far beside its circle: {"value":31,"max":101,"label":"٢
 ok   a flick up that begins on the line: {"page":[31,31],"value":[31,31],"went":0} (4331 ms)
 ok   a slow finger up from the line: {"page":[31,31],"value":[31,31],"went":0} (4377 ms)
 ok   a flick up that begins on its circle: {"page":[31,31],"value":[31,31],"went":0} (4024 ms)
+ok   a tap on the line, the finger slipping a little: {"value":77,"max":101,"label":"٧١ / ٩٥","page":77,"focus":false,"jump":"عُد إلى ص ٢٥ ","box":[116,690,236,30],"thumb":[176,705]} (3638 ms)
+all well
+memory: Khizana [42253]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [42282]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":896,"at":"٧١ / ٩٥ | المقصد الثالث في الأمور اللاحقة لقتله وشرح سبى ذريته وأهله ٦"} (16918 ms)
