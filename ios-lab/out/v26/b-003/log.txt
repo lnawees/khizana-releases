@@ -51,3 +51,9 @@ ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"750x3
 ok   scrolled: {"frames":369,"worst":310,"late":14,"from":187975,"to":187975,"back":0,"backBy":0,"big":[]} (8041 ms)
 ok   turned upright: the same words: [["اللّهإلىجدكوأبيكولقدأخذاللّه",117,750],["اللّهإلىجدكوأبيكولقدأخذاللّه",117,402]] (6911 ms)
 ok   and back on its side: ["اللّهإلىجدكوأبيكولقدأخذاللّه",117,750] (6194 ms)
+ok   upright again: ["اللّهإلىجدكوأبيكولقدأخذاللّه",117,402] (5836 ms)
+ok   scrolled on, and turned again: [["وركبتالعقيلةزينبناقتهافتذكرت",32,402],["وركبتالعقيلةزينبناقتهافتذكرت",-1,750]] (9004 ms)
+ok   left upright: [402,778] (5718 ms)
+all well
+memory: Khizana [80673]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [80786]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
+== sheets
