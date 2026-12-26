@@ -38,3 +38,6 @@ ok   «كتبي» as covers: opens 161 | 5 187 2 7 14 17 17 16, 36 rows (1858 ms
 ok   «كتبي» as covers, thrown on and on: {"went":41992,"rows":540,"left":558,"twice":0,"empty":0,"frames":535,"over34":74,"longest":475} (25104 ms)
 ok   «كتبي» as covers: the menu of a book down there: {"opens":"97 | 2 241 18 51 5 10 16 17","same":true,"moved":0} (2256 ms)
 ok   «كتبي» as a list: opens 154 | 29 102 70 25 17 17 16 17, 48 rows (1222 ms)
+ok   «كتبي» as a list, thrown on and on: {"went":42124,"rows":600,"left":849,"twice":0,"empty":0,"frames":715,"over34":65,"longest":405} (36850 ms)
+ok   «كتبي» as a list: the menu of a book down there: {"opens":"99 | 9 247 31 16 17 16 17 17","same":true,"moved":0} (2047 ms)
+ok   «ملاحظاتي», a thousand notes: opens 248 | 18 70 16 17 17 16 17 16, 24 rows (1195 ms)
