@@ -1,0 +1,12 @@
+15:27  up 5 mins, 1 user, load averages: 13.81 39.67 23.37
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+  7.5  1.2   00:01 npm exec tauri ios init --ci     
+  3.9  0.4   04:50 /usr/libexec/dasd
+  3.9  0.7   00:01 node /Users/runner/work/khizana-releases/khizana-releases/kz/app/node_modules/.bin/tauri ios init --ci
+  3.0  0.5   04:08 /System/Applications/FindMy.app/Contents/PlugIns/FindMyWidgetPeople.appex/Contents/MacOS/FindMyWidgetPeople -BSServiceDomains {"XPCService":{"Services":{"MainService":{}}}} -LaunchArguments e
+  2.4  0.1   04:49 /usr/sbin/cfprefsd daemon
+  2.1  0.2   04:50 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  1.3  0.2   04:39 /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  1.0  0.1   04:43 /usr/sbin/cfprefsd agent
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/aarch64-apple-ios-sim/release
