@@ -22,3 +22,7 @@ ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (5650 ms
 ok   a book’s window: {"cls":"touchsel plainnotes android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (4870 ms)
 ok   pulled a little: comes back: [{"frames":82,"way":[491,494,507,517,530,538,501,494,493,492,491]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1665 ms)
 ok   pulled down: goes: [{"frames":84,"way":[491,540,653,735,768,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1688 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3500 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7681 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3880 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (9537 ms)
