@@ -12,7 +12,8 @@ const SAME = `${WORDS} const e = window.__eye, b = boxes.find((x) => x.dataset.i
 export default (d) => [
   ['home upright', async () => { await d.open(); await d.place(); await past(d); await d.shot('upright'); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
   ['on its side', async () => { await d.turn('LANDSCAPE'); await nap(1800); await d.place(); await d.shot('side'); return d.js(LOOK); }],
-  ['my books', async () => { await d.tapOn('[data-act=mybooks]'); await nap(1300); await d.shot('mybooks'); return d.js(LOOK); }],
+  ['my books', async () => { if (await d.js(`return document.body.classList.contains('phone')`)) await d.js(`(await import('/js/actions.js')).actions.mybooks(); return 1`); else await d.tapOn('[data-act=mybooks]'); // (a phone has it in its side menu)
+    await nap(1300); await d.shot('mybooks'); return d.js(LOOK); }],
   ['a book', async () => { await d.tapOn('main [data-act=open]', ''); await d.until(`return !!document.querySelector('.reader [data-keep=main]')?.innerText.trim()`, 20e3, 60); await nap(1200); await d.shot('book'); return d.js(LOOK); }],
   ['scrolled', () => follow(d, async () => { const w = await d.js('return [innerWidth, innerHeight]'); for (let i = 0; i < 3; i++) { await d.draw([[w[0] / 2, w[1] * 0.8], [w[0] / 2, w[1] * 0.25, 110]]); await nap(300); } }, { css: '[data-keep=main]', rest: 2500 })],
   ['turned upright: the same words', async () => { const a = await d.js(MARK); await d.turn('PORTRAIT'); await nap(1900); await d.place(); const b = await d.js(SAME); await d.shot('book-upright'); return [a, b]; }],
