@@ -166,3 +166,11 @@ ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","
 ok   turn it by a swipe: ["? | إبصار العين في أنصار الحسين ٧ بسم الله الرحمن الرحيم مقدمة م","٨ / ٣٠٢ | ٨ إبصار العين في أنصار الحسين والأحداث بالصبغة الإسلامية الن"] (3344 ms)
 ok   three more, quickly: ١١ / ٣٠٢ | إبصار العين في أنصار الحسين ١١ بسم الله الرحمن الرحيم مقدمة  (6325 ms)
 ok   a swipe taken back: stays (3611 ms)
+ok   hold a word: {"held":"وأشرف بريته ","sel":{"s":"وأشرف","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (3854 ms)
+ok   copy: {"s":"","toast":""} (2642 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1347 ms)
+ok   back to one long page: ? | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار (7037 ms)
+all well
+memory: Khizana [45445]: 64-bit    Footprint: 53 MB (4096 bytes per page)     phys_footprint: 53 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [45504]: 64-bit    Footprint: 86 MB (4096 bytes per page) 
+== turn
+ok   home upright: [393,759,"touchsel android ios phone ptr-top"] (7810 ms)
