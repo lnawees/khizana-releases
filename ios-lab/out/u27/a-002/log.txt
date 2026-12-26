@@ -38,3 +38,8 @@ ok   a tap at a quarter of the way: {"value":103,"max":423,"label":"١٠٤ / ٤�
 ok   drawn by its circle to the middle: {"value":212,"max":423,"label":"٢١٣ / ٤٢٤","page":212,"focus":false,"jump":"عُد إلى ص ١٠٤","box":[116,1035,654,30],"thumb":[442,1050]} (4793 ms)
 ok   drawn from beside its circle: {"value":341,"max":423,"label":"٣٤٢ / ٤٢٤","page":341,"focus":false,"jump":"عُد إلى ص ٢١٣","box":[116,1035,654,30],"thumb":[248,1050]} (7981 ms)
 ok   read on: it follows: [341,{"value":355,"max":423,"label":"","page":355,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[227,1165]}] (23063 ms)
+ok   the first page and the last: [{"value":0,"max":423,"label":"١ / ٤٢٤","page":0,"focus":false,"jump":"عُد إلى ص ٣٥٦","box":[116,1035,654,30],"thumb":[762,1050]},{"value":423,"max":423,"label":"٤٢٤ / ٤٢٤","page":423,"focus":false,"jump":"عُد إلى ص ١","box":[116,1035,654,30],"thumb":[124,1050]}] (22232 ms)
+all well
+memory: Khizana [86079]: 64-bit    Footprint: 48 MB (16384 bytes per page)     phys_footprint: 48 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [86094]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+== killsize
+ok   before: {"inner":"820x1123","outer":"820x1123","screen":"820x1180","vv":"820 1123 1 0","doc":"820 of 820","app":"0 0 820 1301","main":"0 58 820 1206","paper":null,"sx":0,"ua":"Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/60","born":1798253497491,"rot":true,"hidden":"visible"} (14735 ms)
