@@ -6,3 +6,18 @@ ok   allbooks:
        1321 ms: 51 there; 42 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 2 went; 4 moved (menu:تصفية 489→545; menu:اسم الكتاب 489→545; libview:covers 535→591) (12691 ms)
 ok   drhome: 
        130 ms: 57 there (7822 ms)
+ok   allbooks, again: 
+       66 ms: 32 there
+       684 ms: 51 there; 20 came [coverbig:20641@645 | netpickall:20641@931 | coverbig:21610@645 | netpickall:21610@931 | coverbig:1534@645]; 1 went; 0 moved (5174 ms)
+ok   mybooks: 
+       64 ms: 8 there (5272 ms)
+ok   notes: 
+       2 ms: 8 there
+       38 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 8 went; 0 moved (5198 ms)
+ok   news: 
+       15 ms: 2 there (5046 ms)
+ok   downloads: 
+       42 ms: 4 there (5226 ms)
+ok   settings: 
+       90 ms: 35 there
+       201 ms: 35 there; 1 came [pdfdelall:حذفها كلها@1663]; 1 went; 0 moved (5663 ms)
