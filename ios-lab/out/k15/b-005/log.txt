@@ -133,3 +133,8 @@ ok   the menu goes by a tap beside it: false (1230 ms)
 ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (6605 ms)
 ok   the sheet pulled a little and let go: true (1627 ms)
 ok   download it: 5837 ms (5838 ms)
+ok   until every book is here: [[23,""]] (20172 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (10342 ms)
+all well
+memory: Khizana [35096]: 64-bit    Footprint: 88 MB (4096 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [35107]: 64-bit    Footprint: 99 MB (4096 bytes per page) 
+== pages
