@@ -1,2 +1,43 @@
 19:54:40 installed: KhizanaLibrary.KhizanaLibrary_1.1.7.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.7.0_x64__zfdfbthvpa2fy
 19:54:41 the window came: Â«خزانةÂ»
+19:54:48 closed
+{'dev': False, 'noted': [], 'planned': [], 'read': [], 'url': 'http://127.0.0.1:8093/news', 'version': '1.1.0'}
+19:54:50 ran Khizana.exe --news
+D:\a\_temp\lab\out\a-005\1-after.png 1920x1080
+19:54:50 asked by Khizana-news
+19:55:00 Windows key and n
+D:\a\_temp\lab\out\a-005\2-list.png 1920x1080
+ControlType.Button | ToggleButton | Start
+ControlType.Button | ToggleButton | Search
+ControlType.Button | ToggleButton | Task View
+ControlType.Button | Taskbar.TaskListButtonAutomationPeer | File Explorer pinned
+ControlType.Button | Taskbar.TaskListButtonAutomationPeer | Microsoft Edge pinned
+ControlType.Button | Taskbar.TaskListButtonAutomationPeer | Terminal - 1 running window
+ControlType.Button | SystemTray.NormalButton | Show Hidden Icons
+ControlType.Button | SystemTray.NormalButton | Azure Arc
+ControlType.Button | SystemTray.AccentButton | Network Network
+Internet access
+
+Ethernet 4
+No internet access
+ControlType.Button | SystemTray.OmniButtonRight | Volume No audio device is installed
+ControlType.Button | SystemTray.OmniButtonLeft | Clock 7:55 PM
+‎12/‎26/‎2026
+ControlType.Button | SystemTray.OmniButtonRight | Notifications 1 new notification (Do not disturb on)
+ControlType.Button | SystemTray.ShowDesktopButton | Show Desktop
+ControlType.Button | Button | Close Tab
+ControlType.SplitButton | Microsoft.UI.Xaml.Controls.SplitButton | New Tab
+ControlType.Button | RepeatButton | Vertical Small Decrease
+ControlType.Button | RepeatButton | Vertical Large Decrease
+ControlType.Button | RepeatButton | Vertical Large Increase
+ControlType.Button | RepeatButton | Vertical Small Increase
+ControlType.Pane | Button | OK
+Cannot convert argument "condition", with value: "System.Windows.Automation.PropertyCondition", for "FindFirst" to 
+type "System.Windows.Automation.Condition": "Cannot convert the "System.Windows.Automation.PropertyCondition" value of 
+type "System.String" to type "System.Windows.Automation.Condition"."
+At D:\a\_temp\lab\bin\a-005\tools\win.ps1:86 char:37
++ ... 20; $i++) { $e = [System.Windows.Automation.AutomationElement]::RootE ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], ParentContainsErrorRecordException
+    + FullyQualifiedErrorId : MethodArgumentConversionInvalidCastArgument
+ 
