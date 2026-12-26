@@ -10,3 +10,6 @@ ok   «مشاركة»: ["",["shown",820,1123]] (10366 ms)
 memory: Khizana [84537]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [84598]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
 == picker
 ok   home: 1 (5500 ms)
+ok   the window of files: {"y":62,"x":10,"width":320,"height":54} (6397 ms)
+ok   drawn down: [{"r":{"y":62,"x":10,"width":320,"height":54},"size":{"width":820,"height":1180}},"waiting"] (4938 ms)
+ok   again, and its own button: ["waiting","إلغاء",[]] (7978 ms)
