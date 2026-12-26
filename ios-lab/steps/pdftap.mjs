@@ -15,9 +15,16 @@ const film = async (d, name, move) => {
   execFileSync('avconvert', ['--preset', 'Preset640x480', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); fs.rmSync(f);
   return r;
 };
+// (nosvg: the empty layers of the marks away; gone: the sharp canvases; plain: no hairline; num: no numbers under the pictures; noclip: the pages cut nothing)
+const CSS = (way) => [[/nosvg/, '.pdfpages .pg svg.pmk { display: none !important }'], [/gone/, '.pdfpages .pg canvas.fine { display: none !important }'], [/plain/, '.pdfpages .pg { box-shadow: none !important }'],
+  [/num/, '.pdfpages .pg .pgn { display: none !important }'], [/noclip/, '.pdfpages .pg { overflow: visible !important; contain: size layout style !important }']].filter(([r]) => r.test(way)).map(([, c]) => c).join(' ');
 const SET = (way) => `const A = window.__A ||= Element.prototype.animate; const s = (k) => +/scale\\(([\\d.]+)\\)/.exec(k.transform)[1];
+  document.getElementById('lab-css')?.remove(); { const c = document.createElement('style'); c.id = 'lab-css'; c.textContent = ${JSON.stringify(CSS(way))}; document.head.append(c); }
   let m = document.getElementById('lab-mark'); if (!m) { m = document.createElement('div'); m.id = 'lab-mark'; m.style.cssText = 'position:fixed;left:0;bottom:0;width:60px;height:60px;z-index:99999;background:#fff;will-change:transform'; document.body.append(m); }
-  Element.prototype.animate = ${way === 'now' ? 'A' : /bare|alone|still|nowill|nofine/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
+  Element.prototype.animate = ${/^css/.test(way) ? 'A' : /held/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages') || s(k[1]) > s(k[0])) return A.call(this, k, o);
+    const pe = this, h = A.call(pe, [k[0], k[0]], { duration: 5000, fill: 'both' }), r = { onfinish: null, cancel() { r.off = true; h.cancel(); r.an?.cancel(); } };
+    requestAnimationFrame(() => requestAnimationFrame(() => { if (r.off) return; r.an = A.call(pe, k, o); r.an.onfinish = () => r.onfinish?.({ target: r }); h.cancel(); }));
+    return r; }` : way === 'now' ? 'A' : /bare|alone|still|nowill|nofine/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
     const pe = this, end = pe.style.transform, off = [], v = pe.parentElement.getBoundingClientRect(); pe.style.transform = k[0].transform;
     const out = [...pe.querySelectorAll('.pg')].filter((g) => { const r = g.getBoundingClientRect(); return r.bottom < v.top || r.top > v.bottom; }); pe.style.transform = ${/still/.test(way)} ? k[0].transform : end;
     if (${/nowill/.test(way)}) pe.style.willChange = '';
