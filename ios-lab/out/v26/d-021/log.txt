@@ -27,3 +27,7 @@ ok   pictures list: again: 37|0 134 16 17   rows 180   plain: middle 16, over 34
 ok   pictures covers: as it is: 36|2 68 32 16   rows 156   plain: middle 16, over 34: 4 of 160, longest 60   as rows come: 25 42 22 49 42 35 17 32 19 30   all 3024 (5135 ms)
 ok   pictures covers: no shadow: 30|3 51 17 16   rows 156   plain: middle 16, over 34: 0 of 160, longest 23   as rows come: 18 28 25 26 28 28 24 28 17 20   all 2816 (4867 ms)
 ok   pictures covers: the ring alone: 27|3 41 15 16   rows 156   plain: middle 16, over 34: 0 of 160, longest 33   as rows come: 17 36 14 32 27 29 25 26 19 18   all 2870 (5078 ms)
+ok   pictures covers: corners alike in px: 35|0 61 20 15   rows 156   plain: middle 17, over 34: 0 of 160, longest 31   as rows come: 20 31 17 24 32 31 17 30 25 17   all 2865 (5001 ms)
+ok   pictures covers: square: 31|7 58 36 11   rows 156   plain: middle 16, over 34: 0 of 160, longest 23   as rows come: 18 27 19 24 33 31 22 32 23 20   all 2817 (4953 ms)
+ok   pictures covers: blur 5: 26|1 66 33 19   rows 156   plain: middle 17, over 34: 6 of 160, longest 70   as rows come: 18 68 18 45 41 44 33 63 44 36   all 3267 (5425 ms)
+ok   pictures covers: blur 5, corners alike: 39|1 66 18 17   rows 156   plain: middle 16, over 34: 1 of 160, longest 35   as rows come: 16 34 19 31 34 48 17 21 24 37   all 2916 (5126 ms)
