@@ -1,1 +1,5 @@
 == pdfsample
+ok   Khizana: [820,1123,2] (6188 ms)
+ok   a PDF of a hundred pages: 33 (4069 ms)
+ok   double taps back, one after another: [[[1778,808,1778,808,1778,808,1778,808,1778,808],{"frames":295,"over34":33,"over100":15,"longest":420,"from":2305,"to":2303,"wide":808}],[["WebContent","6930",255536],["GPU","6938",135709]]] (15195 ms)
+ok   a double tap, made by the page: [{"frames":95,"over34":4,"over100":2,"longest":155,"from":2303,"to":5471,"wide":1778},[["WebContent","6930",125449],["GPU","6938",60434]]] (5808 ms)
