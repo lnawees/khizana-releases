@@ -39,3 +39,26 @@ eval@[native code]
 FAIL its icon, read again and more written: not there: [data-p=tool][data-v=browse] «»
 FAIL a press beside the pages puts it away: not there: [data-p=tool][data-v=browse] «»
 FAIL the eraser, and undone: not there: [data-p=tool][data-v=eraser] «»
+FAIL a pen writes: not there: [data-p=tool][data-v=pen] «»
+FAIL a finger then moves the pages: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL a tap and a double tap of it write nothing and zoom nothing: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL two fingers zoom: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL the pen again, in the middle of the page: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL a pen's strokes one after another: not there: [data-p=tool][data-v=pen] «»
+FAIL a tool chosen by a finger: it writes: not there: [data-p=tool][data-v=mark] «»
