@@ -58,3 +58,20 @@ ok   add: {"off":[],"wide":0,"top":0} (6975 ms)
 all well
 memory: Khizana [94115]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [94131]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
 == killsize
+       03:46:40.743 ended 820.0x1123.0 of 820.0 state 2
+       03:46:44.182 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:46:44.186 reload 820.0x1123.0 of 820.0 state 2
+       03:46:44.458 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       03:46:46.946 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:46:52.060 '
+       03:46:46.214 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256791598,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   A0, ended 700 ms after: {"killed":1,"took":2335,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6794122,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6806061,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6806061,"vis":"visible"}} (31495 ms)
+       03:47:03.358 ended 820.0x1123.0 of 820.0 state 1
+       03:47:03.358 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       03:47:06.748 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:47:07.025 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:47:07.030 reload 820.0x1123.0 of 820.0 state 0
+       03:47:08.611 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:47:14.013 '
+       03:47:08.440 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256814779,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B1, ended 700 ms after: {"killed":1,"took":2180,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6817280,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6828317,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6828317,"vis":"visible"}} (22013 ms)
