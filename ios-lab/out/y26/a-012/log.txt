@@ -24,3 +24,11 @@ FAIL as it was: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874
 An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
 Unable to lookup in current state: Shutdown
 
+7 failed
+memory: 
+== behind
+no session: fetch failed
+FAIL home: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
