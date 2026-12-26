@@ -43,3 +43,9 @@ memory: Khizana [21896]: 64-bit    Footprint: 114 MB (4096 bytes per page)     p
 22:54:49.607 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 23:08:52.475 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 == first
+ok   opens: 13119 ms (13119 ms)
+ok   place: {"y":20,"x":0,"width":810,"height":1060} (1184 ms)
+ok   first screen: 1 (5434 ms)
+ok   name box: {"h":740,"zoom":1,"active":"INPUT","top":0,"box":{"x":183,"y":317.59375,"width":444,"height":44,"top":317.59375,"right":627,"bottom":361.59375,"left":183}} (8051 ms)
+ok   type: قارئ (4159 ms)
+ok   go on: {"still":false,"ev":["touchstart@427 welname","touchend@494 welname","mousemove@691 welname y353","mousedown@693 welname y353","focusin@704 welname","mouseup@711 welname y353","click@712 welname y353","resize@3477 740","dom@9088 2","touchstart@12674 welgo","touchend@12737 welgo","mousemove@12749 welgo y696","mousedown@12750 welgo y696","change@12753 welname","focusout@12754 welname","mouseup@12758 welgo y696","click@12758 welgo y696","dom@12797 35","resize@12932 1060"]} (1762 ms)
