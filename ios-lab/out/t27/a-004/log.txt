@@ -33,3 +33,66 @@ ok   the window of book 4: 192
        196: 756+371 ; netcardclose 770+36 ; netaddall 1007+48 ; onreadbook 1007+48 ; netpartsopen 1071+40
        225: 754+371 ; netcardclose 768+36 ; netaddall 1004+48 ; onreadbook 1004+48 ; netpartsopen 1068+40
        254: 752+371 ; netcardclose 766+36 ; netaddall 1003+48 ; onreadbook 1003+48 ; netpartsopen 1067+40 (6992 ms)
+ok   the window of book 5: 1514
+       9: 1107+248 ; netcardclose 1121+36
+       71: 950+343 ; netcardclose 964+36 ; netaddall 1173+48 ; onreadbook 1173+48 ; netpartsopen 1237+40
+       228: 786+343 ; netcardclose 800+36 ; netaddall 1009+48 ; onreadbook 1009+48 ; netpartsopen 1073+40
+       254: 783+343 ; netcardclose 797+36 ; netaddall 1006+48 ; onreadbook 1006+48 ; netpartsopen 1070+40
+       275: 781+343 ; netcardclose 795+36 ; netaddall 1004+48 ; onreadbook 1004+48 ; netpartsopen 1068+40
+       288: 780+343 ; netcardclose 794+36 ; netaddall 1003+48 ; onreadbook 1003+48 ; netpartsopen 1067+40 (6944 ms)
+ok   the first again (known now): 3442
+       9: 1096+248 ; netcardclose 1110+36
+       61: 929+248 ; netcardclose 943+36
+       78: 915+248 ; netcardclose 929+36
+       95: 905+248 ; netcardclose 919+36
+       111: 897+248 ; netcardclose 911+36
+       128: 891+248 ; netcardclose 905+36
+       145: 886+248 ; netcardclose 900+36
+       162: 883+248 ; netcardclose 897+36
+       179: 880+248 ; netcardclose 894+36
+       195: 878+248 ; netcardclose 892+36
+       212: 876+248 ; netcardclose 890+36
+       247: 875+248 ; netcardclose 889+36
+       378: 836+287 ; netcardclose 850+36 ; netaddall 1059+48 ; onreadbook 1059+48 (4259 ms)
+all well
+memory: Khizana [83181]: 64-bit    Footprint: 56 MB (16384 bytes per page)     phys_footprint: 56 MB     phys_footprint_peak: 83 MB com.apple.WebKit.WebContent [83606]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+12:21:25.316 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,12,510],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:21:38.593 ["hidden","820x1123","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,14,507],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:21:45.784 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,14,507],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:22:08.661 ["hidden","820x1123","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,14,506],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5340,\"n\":11,\"dy\":-171.25},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+12:22:17.094 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,14,506],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5340,\"n\":11,\"dy\":-171.25},\"title\":\"دعاء كميل\",\"by\"
+12:22:33.299 ["hidden","820x1123","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,14,506],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+12:22:40.473 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798287657185,\"list\":[{\"at\":[9,0,14,506],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+12:22:48.696 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:23:03.625 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:23:13.666 ["hidden","820x1123","{\"run\":1798287778667,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:23:23.248 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798287778667,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:23:36.129 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:23:48.034 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:23:55.813 ["hidden","820x1123","{\"run\":1798287823640,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:24:04.049 ["visible","820x1123","null"]
+12:24:04.069 ["resize","820x1123"]
+12:24:20.855 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:24:30.104 ["hidden","820x1123","{\"run\":1798287855845,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:24:38.388 ["visible","820x1123","{\"run\":1798287855845,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:24:38.395 ["resize","820x1123"]
+12:24:55.100 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:25:03.017 ["hidden","820x1123","{\"run\":1798287890009,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:25:11.281 ["visible","820x1123","{\"run\":1798287890009,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:25:11.287 ["resize","820x1123"]
+12:25:29.426 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:25:38.844 ["hidden","820x1123","{\"run\":1798287923293,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:25:46.875 ["visible","820x1123","{\"run\":1798287923293,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+12:25:46.877 ["resize","820x1123"]
+12:26:07.005 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:26:23.447 ["ERROR","TypeError: null is not an object (evaluating 'el.isConnected')","undefined:3","@"]
+12:26:46.463 ["ERROR","TypeError: null is not an object (evaluating 'el.isConnected')","undefined:3","@"]
+12:32:37.798 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:33:10.313 ["resize","1180x763"]
+12:35:23.110 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+12:35:26.275 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+12:35:39.948 ["resize","1180x366"]
+12:35:43.819 ["resize","1180x763"]
+12:35:51.969 ["resize","820x1123"]
+12:36:05.723 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:46:45.118 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
