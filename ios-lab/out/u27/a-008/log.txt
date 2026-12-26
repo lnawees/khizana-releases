@@ -174,3 +174,5 @@ memory: Khizana [46221]: 64-bit    Footprint: 46 MB (16384 bytes per page)     p
 == monkey
      !! a tap was lost: netpart «» in library/book
         after: draw down > in:search «ابحث عن كتاب أو عب» > homeklib «العروة الوثقى (نسخ» > netpartsopen «اختر الأجزاء (١٥)» > netpart «» > draw up > netpart «»
+     !! a tap was lost: press «المطبعة» in soon/
+        after: draw up > on its side > draw up > draw down > soon=tools «الأدوات العلمية» > draw down > press «المطبعة»
