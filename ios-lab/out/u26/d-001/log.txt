@@ -16,3 +16,14 @@ vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
   0.6  0.0   00:14 bash
 appium-webdriveragent-17.7.1.tgz
 wda 17.7.1
+
+real	0m15.324s
+user	0m2.367s
+sys	0m0.982s
+error: unable to attach DB: error: accessing build database "/private/tmp/wda/Build/Intermediates.noindex/XCBuildData/build.db": database is locked Possibly there are two concurrent builds running in the same filesystem location.
+** TEST BUILD FAILED **
+(1 failure)
+iverAgent.xcodeproj
+    /Applications/Xcode_26.6.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.5.sdk -o /tmp/wda/SDKStatCaches.noindex/iphonesimulator26.5-23F81a-f45c64a1807a658693f2a61704f17a36.sdkstatcache
+/tmp/wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app
+phone: iPhone 17 26.5 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
