@@ -1,0 +1,12 @@
+21:43  up 6 mins, 1 user, load averages: 10.01 18.82 12.42
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 69.8  0.3   00:01 npm exec tauri ios init --ci     
+ 50.6  0.3   00:02 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -version PlatformPa
+ 40.8  0.3   00:06 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode_26.3.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX.sdk -version PlatformPa
+ 19.5  0.3   01:38 node rel/ios-lab/lab.mjs o16
+  5.2  0.2   04:40 /var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/T/provjobd507390900
+  4.7  0.0   06:07 /System/Library/CoreServices/launchservicesd
+  4.7  0.1   06:07 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  3.9  0.3   06:07 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/x86_64-apple-ios/release
