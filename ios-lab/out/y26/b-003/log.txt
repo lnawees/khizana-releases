@@ -1,1 +1,11 @@
 == killsize
+       02:53:35.174 ended 820.0x1123.0 of 820.0 state 1
+       02:53:35.175 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       02:53:35.176 reload 820.0x1123.0 of 820.0 state 1
+       02:53:37.196 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 2
+       02:53:38.236 readAgain ended false inUse false 820.0x1123.0 of 820.0 state 2
+       02:53:38.269 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       02:53:44.419 '
+       02:53:36.119 ["page began","tauri://localhost","490x1123 screen 820x1180 dpr 2 vv 1","hidden","null"]
+       02:53:39.996 ["visible","820x1123","null"]
+FAIL A0, ended 700 ms after: {"killed":1,"took":555,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3610620,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"library","dy":null,"born":3616062,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"library","dy":null,"born":3616062,"vis":"visible"}}
