@@ -160,3 +160,11 @@ FAIL downloads: not there: [data-act=downloads] «»
 FAIL news: not there: [data-act=news], [data-act=inbox] «»
 ok   settings: {"off":[],"wide":0,"top":0} (2963 ms)
 ok   settings to its end: {"off":[],"wide":0,"top":2064} (10188 ms)
+ok   add: {"off":[],"wide":0,"top":0} (2846 ms)
+2 failed
+memory: Khizana [12459]: 64-bit    Footprint: 84 MB (4096 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [12592]: 64-bit    Footprint: 94 MB (4096 bytes per page) 
+== reader
+ok   open a book: {"ms":1486,"at":"? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"} (14451 ms)
+ok   what is on it: {"cls":"touchsel android ios wbar fixed","size":"1133x687","zoom":1,"top":0,"acts":["winto:مقتل الحسين ","winclose:أغلق «مقتل الحسين»","winnew:نافذة جديدة","back:رجوع إلى كتبي","closebook:أغلق الكتاب","menu:هذا الكتاب","aboutbook:عن الكتاب","share:مشاركة","pdf:PDF ","menu:العرض","calm:قراءة هادئة بملء الشاشة","sidetoggle:إخفاء الفهرس","tab:الفهرس","tab:علاماتي","tocgo:السفر إلى العراق ١٦٨ ","tocgo:خطبته عليه السلام في مكة ١٦٨ ","tocgo:محاولات لصرفه عن السفر ١٦٩ ","tocgo:منازل السفر 171 - ١٩٥ ","tocgo:قرى الطف ١٩٦ ","tocgo:كربلاء ١٩٨ ","tocgo:ابن زياد مع الحسين ٢٠٢ ","tocgo:خطبة ابن زياد ٢٠٥ ","tocgo:الحسين عند الكوفيين ٢٠٦ ","tocgo:الجيوش في عرصة كربلاء ٢٠٧ ","bookmark:ضع علامة مرجعية على الصفحة ٦"]} (38 ms)
+ok   down slowly: {"frames":158,"worst":489,"late":6,"from":5470,"to":5752,"back":0,"backBy":0,"big":[]} (3905 ms)
+ok   down with a flick: {"frames":227,"worst":258,"late":9,"from":5752,"to":7532,"back":0,"backBy":0,"big":[]} (4777 ms)
