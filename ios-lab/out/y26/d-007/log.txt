@@ -52,3 +52,53 @@
 02:49:47.694 WebKit:ProcessSuspension] 0x11c1806c0 - ProcessAssertion: RBS Background assertion for process with PID=15987 was invalidated
 02:49:47.694 WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
 === 02:49:59 02:50:05
+02:50:03.006 WebKit:ViewState] 0x11c0b8100 - ApplicationStateTracker: UISceneDidEnterBackground
+02:50:03.006 WebKit:ViewState] 0x11c0b8100 - ApplicationStateTracker::setIsInBackground: 1
+02:50:03.008 WebKit:ViewState] 0x111594e18 - [pageProxyID=8, webPageID=9, PID=17173] WebPageProxy::applicationDidEnterBackground: isSuspendedUnderLock? 0
+02:50:03.032 WebKit:ViewState] 0x11c0b8100 - ApplicationStateTracker:willBeginSnapshotSequence()
+02:50:03.032 WebKit:ViewState] 0x10562e800 - WKApplicationStateTrackingView: View with page [0x111594e18, pageProxyID=8] will begin snapshot sequence
+02:50:03.991 WebKit:ViewState] 0x1055cc000 (pageProxyID=8) -[WKWebView _beginLiveResize]
+02:50:03.993 WebKit:ViewState] 0x11c0b8100 - ApplicationStateTracker:didCompleteSnapshotSequence()
+02:50:03.994 WebKit:ViewState] 0x10562e800 - WKApplicationStateTrackingView: View with page [0x111594e18, pageProxyID=8] did complete snapshot sequence
+02:50:03.995 WebKit:ViewState] 0x1055cc000 (pageProxyID=8) -[WKWebView _updateVisibleContentRects:] - scroll view state is non-stable, bailing (shouldDeferGeometryUpdates 1, dynamicViewportUpdateMode 0, resetViewStateAfterTransactionID 0, sizeChangedSinceLastVisibleContentRectUpdate 
+02:50:04.036 WebKit:ViewState] 0x111594e18 - [pageProxyID=8, webPageID=9, PID=17173] WebPageProxy::updateActivityState: view visibility state changed 1 -> 0
+02:50:04.036 WebKit:ViewState] 0x111594e18 - [pageProxyID=8, webPageID=9, PID=17173] WebPageProxy::viewIsBecomingInvisible:
+02:50:04.036 WebKit:ProcessSuspension] 0x111594e18 - [pageProxyID=8, webPageID=9, PID=17173] WebPageProxy::updateThrottleState: UIProcess is releasing a foreground assertion because the view is no longer visible
+02:50:04.036 WebKit:ProcessSuspension] 0x11c0d81e0 - [PID=17173, throttler=0x11c0c4710] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'View is visible'
+02:50:04.036 WebKit:ProcessSuspension] 0x11c0c4710 - [PID=17173] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=2)
+02:50:04.036 WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+02:50:04.036 WebKit:ProcessSuspension] 0x11c0c4680 - [PID=17173] WebProcessProxy::didChangeThrottleState(Background) Taking background assertion for network process
+02:50:04.036 WebKit:ProcessSuspension] 0x11c0d84e0 - [PID=15988, throttler=0x11c14c220] ProcessThrottler::Activity::Activity: Starting background activity / 'Networking for background view(s)'
+02:50:04.036 WebKit:ProcessSuspension] 0x11c14c220 - [PID=15988] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=1)
+02:50:04.036 WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+02:50:04.036 WebKit:ProcessSuspension] 0x11c0d8510 - [PID=17201, throttler=0x11c110270] ProcessThrottler::Activity::Activity: Starting background activity / 'GPU for background view(s)'
+02:50:04.036 WebKit:ProcessSuspension] 0x11c1800c0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Background Assertion' for process with PID=17173
+02:50:04.036 WebKit:ProcessSuspension] 0x11c110270 - [PID=17201] ProcessThrottler::setThrottleState: Updating process assertion type to 1 (foregroundActivities=0, backgroundActivities=1)
+02:50:04.036 WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+02:50:04.038 WebKit:ProcessSuspension] 0x11c1803c0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'NetworkProcess Background Assertion' for process with PID=15988
+02:50:04.039 WebKit:ProcessSuspension] 0x11c180480 - ProcessAssertion::acquireSync Trying to take RBS assertion 'GPUProcess Background Assertion' for process with PID=17201
+02:50:04.188 WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+02:50:04.192 WebKit:ProcessSuspension] 0x11c0c4710 - [PID=17173] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(5, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+02:50:04.192 WebKit:ProcessSuspension] 0x11c0c4680 - [PID=17173] WebProcessProxy::sendPrepareToSuspend: isSuspensionImminent=0
+02:50:04.223 WebKit:ProcessSuspension] 0x11c1800c0 - ~ProcessAssertion: Releasing process assertion 'WebProcess Background Assertion' for process with PID=17173
+02:50:04.229 WebKit:ProcessSuspension] 0x11c180600 - ProcessAssertion() Failed to grant capability Background
+02:50:04.231 WebKit:ProcessSuspension] 0x11c0d84e0 - [PID=15988, throttler=0x11c14c220] ProcessThrottler::Activity::invalidate: Ending background activity / 'Networking for background view(s)'
+02:50:04.234 WebKit:ProcessSuspension] 0x11c14c220 - [PID=15988] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(6, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+02:50:04.234 WebKit:ProcessSuspension] 0x11c0d8510 - [PID=17201, throttler=0x11c110270] ProcessThrottler::Activity::invalidate: Ending background activity / 'GPU for background view(s)'
+02:50:04.235 WebKit:ProcessSuspension] 0x11c110270 - [PID=17201] ProcessThrottler::sendPrepareToSuspendIPC: Sending PrepareToSuspend(7, isSuspensionImminent=0) IPC, remainingRunTime=0.000000s
+02:50:04.235 WebKit:ProcessSuspension] 0x11c1101e0 - GPUProcessProxy::sendPrepareToSuspend:
+02:50:04.238 WebKit:Process] Removing visibility propagation interaction 0x1057b6ca0
+02:50:04.238 WebKit:ViewState] 0x1055cc000 -[WKWebView _processDidExit]
+02:50:04.238 WebKit:ViewState] 0x1055cc000 (pageProxyID=8) -[WKWebView _cancelAnimatedResize] dynamicViewportUpdateMode 0
+02:50:04.242 ) KZE ended 820.0x1123.0 of 820.0 state 2
+02:50:04.243 WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+02:50:04.244 WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Background
+02:50:04.269 WebKit:ProcessSuspension] 0x11c1800c0 - ProcessAssertion() Failed to grant capability Background
+02:50:04.272 WebKit:ProcessSuspension] 0x11c180480 - ~ProcessAssertion: Releasing process assertion 'GPUProcess Background Assertion' for process with PID=17201
+02:50:04.274 WebKit:ProcessSuspension] 0x11c110270 - [PID=0] ProcessThrottler::invalidateAllActivities: BEGIN (foregroundActivityCount: 0, backgroundActivityCount: 0)
+02:50:04.276 WebKit:ProcessSuspension] 0x11c14c220 - [PID=15988] ProcessThrottler::processReadyToSuspend: Updating process assertion to allow suspension
+02:50:04.276 WebKit:ProcessSuspension] 0x11c14c220 - [PID=15988] ProcessThrottler::setThrottleState: Updating process assertion type to 0 (foregroundActivities=0, backgroundActivities=0)
+02:50:04.276 WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Suspended
+02:50:04.276 WebKit:ProcessSuspension] 0x11c180780 - ProcessAssertion::acquireSync Trying to take RBS assertion 'NetworkProcess NearSuspended Assertion' for process with PID=15988
+02:50:04.276 WebKit:ProcessSuspension] 0x0 - ProcessAssertion: RBS Background assertion for process with PID=0 was invalidated
+02:50:04.637 WebKit:ViewState] 0x1055cc000 (pageProxyID=8) -[WKWebView _endLiveResize]
