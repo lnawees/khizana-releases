@@ -33,5 +33,6 @@ export default (d) => {
     ['turned on its side', async () => { await d.turn('LANDSCAPE'); await nap(1800); await d.place(); await d.js(PENS); await nap(1500); return say(await st()); }],
     ...(process.env.LONG ? [1, 2, 3].flatMap((k) => LONG.map(([n, f]) => [`${n}, ${k}`, f])) : [...all, ...all.map(([n, f]) => [n + ', again', f])]),
     ['all of it', async () => '\n     ' + seen.join('\n     ')],
+    ['left upright', async () => { await d.turn('PORTRAIT'); await nap(1500); return 1; }],
   ];
 };
