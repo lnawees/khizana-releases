@@ -1,0 +1,6 @@
+com.facebook.WebDriverAgentRunner.xctrunner: 43293
+== pointer
+ok   home: {"x":0,"y":32} (6762 ms)
+ok   the pointer over a book:  (8003 ms)
+ok   a click on it: ["mouseover HTML | pointerdown/mouse HTML | mousedown HTML | pointerdown/touch homeklib | touchstart homeklib | mouseover homeklib | mouseup homeklib | pointerup/touch homeklib | touchend homeklib | mousedown homeklib | mouseup homeklib | click/mouse homeklib",{"view":"library","menu":null,"ctx":null,"dialog":"book","card":false,"drawer":false,"sel":"","bar":0,"over":" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "}] (3056 ms)
+ok   its window closed by a click: ["mouseover netcardclose | pointermove/mouse netcardclose | pointerdown/mouse netcardclose | mousedown netcardclose | pointerup/mouse netcardclose | mouseup netcardclose | click/mouse netcardclose",{"view":"library","menu":null,"ctx":null,"dialog":null,"card":false,"drawer":false,"sel":"","bar":0,"over":""}] (1867 ms)
