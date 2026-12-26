@@ -1,3 +1,10 @@
 /tmp/given/Khizana.app
 installed /tmp/given/Khizana.app
 == first
+ok   opens: 11090 ms (11090 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (1506 ms)
+ok   first screen: 1 (3395 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (3281 ms)
+ok   type: قارئ (4235 ms)
+ok   go on: {"still":false,"ev":["touchstart@207 welname","touchend@253 welname","mousemove@798 welname y355","mousedown@799 welname y355","focusin@805 welname","mouseup@811 welname y355","click@811 welname y355","resize@1414 811","focusin@4129 welname","dom@4129 2","touchstart@7702 welgo","touchend@7766 welgo","mousemove@7770 welgo y767","mousedown@7772 welgo y767","focusout@7772 welname","mouseup@7773 welgo y767","click@7773 welgo y767","dom@7940 46","resize@8362 1123"]} (1116 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2563 ms)
