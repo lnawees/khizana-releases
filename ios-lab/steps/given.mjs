@@ -8,11 +8,11 @@ import { past } from './look.mjs';
 const FILES = 'com.apple.DocumentsApp', APP = 'org.khizanalibrary.app';
 const ID = 'element-6066-11e4-a52e-4f735466cecf';
 /** A thing of the system's own screens, by its words. */
-async function thing(d, words, t = 12e3, whole = false) {
+async function thing(d, words, t = 12e3, whole = false, under = 0) {
   for (const end = Date.now() + t; ; await nap(400)) {
     try {
       const list = (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: whole ? `label == "${words}"` : `label CONTAINS "${words}" OR name CONTAINS "${words}"` })).value;
-      const seen = []; for (const e of list.slice(0, 6)) { const r = (await d.ask('GET', `${d.s}/element/${e[ID] || e.ELEMENT}/rect`)).value; if (r.width > 1 && r.height > 1 && r.y >= 0) seen.push(r); }
+      const seen = []; for (const e of list.slice(0, 6)) { const r = (await d.ask('GET', `${d.s}/element/${e[ID] || e.ELEMENT}/rect`)).value; if (r.width > 1 && r.height > 1 && r.y >= under) seen.push(r); }
       if (seen.length) return seen.at(-1);
     } catch (e) { if (Date.now() > end) throw e; }
     if (Date.now() > end) throw new Error(`the system shows no «${words}»`);
@@ -40,7 +40,7 @@ async function share(d, file, name, by = 'Share') {
     let r; try { r = await thing(d, file.replace(/\.\w+$/, ''), 6000); } catch (e) { const b = await thing(d, 'Browse', 3000, true).catch(() => null); if (b) { await d.tap(...mid(b)); await nap(1200); } r = await thing(d, file.replace(/\.\w+$/, ''), 6000); }
     await d.press(...mid(r), 1100); await nap(1200); await d.shot(`${name}-held`);
     await d.tap(...mid(await thing(d, by, 6000, true))); await nap(2500); await d.shot(`${name}-sheet`);
-    await d.tap(...mid(await thing(d, 'خزانة', 9000))); await nap(3500);
+    await d.tap(...mid(await thing(d, 'خزانة', 9000, false, 200))); await nap(3500);
   });
   await d.shot(`${name}-given`);
 }
