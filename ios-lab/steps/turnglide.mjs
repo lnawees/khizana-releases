@@ -3,10 +3,11 @@ import { nap } from '../tools/drive.mjs';
 import { flowing, toBook } from './reader.mjs';
 
 // (what each drawing left on the screen: how wide the pages are, and which page is at their head, with how much of it gone by. Read after it, not in it:
-// an older system moves the pages first and tells of the turn in the same drawing, before anything is seen)
-const WATCH = `window.__rec = []; cancelAnimationFrame(window.__recs || 0); const c = new MessageChannel();
-  c.port1.onmessage = () => { const m = document.querySelector('.reader [data-keep=main]'); if (m) { const t = m.getBoundingClientRect().top, a = [...m.querySelectorAll('article[data-pidx]')].find((x) => x.getBoundingClientRect().bottom > t + 1), r = a?.getBoundingClientRect(); window.__rec.push([Math.round(performance.now()), m.clientWidth, r ? +(+a.dataset.pidx + (t - r.top) / r.height).toFixed(2) : null]); } };
-  const at = () => { c.port2.postMessage(0); window.__recs = requestAnimationFrame(at); }; window.__recs = requestAnimationFrame(at); return 1`;
+// an older system moves the pages first and tells of the turn in the same drawing, before anything is seen. A width that is another by then than it was in the
+// drawing: the pages took it in between, and nothing of it has been drawn yet)
+const WATCH = `window.__rec = []; cancelAnimationFrame(window.__recs || 0); const c = new MessageChannel(), main = () => document.querySelector('.reader [data-keep=main]');
+  c.port1.onmessage = (e) => { const m = main(); if (m && m.clientWidth === e.data) { const t = m.getBoundingClientRect().top, a = [...m.querySelectorAll('article[data-pidx]')].find((x) => x.getBoundingClientRect().bottom > t + 1), r = a?.getBoundingClientRect(); window.__rec.push([Math.round(performance.now()), m.clientWidth, r ? +(+a.dataset.pidx + (t - r.top) / r.height).toFixed(2) : null]); } };
+  const at = () => { c.port2.postMessage(main()?.clientWidth ?? 0); window.__recs = requestAnimationFrame(at); }; window.__recs = requestAnimationFrame(at); return 1`;
 const SAID = `cancelAnimationFrame(window.__recs); const r = window.__rec.filter((x) => x[2] != null), w0 = r[0][1], i = r.findIndex((x) => x[1] !== w0); if (i < 1) return { none: r.length, w0 };
   const z = r.at(-1), k = r.slice(i), far = k.reduce((b, x) => (Math.abs(x[2] - r[i - 1][2]) > Math.abs(b[2] - r[i - 1][2]) ? x : b));
   const before = r.slice(Math.max(0, i - 12), i); return { widths: [w0, z[1]], before: r[i - 1][2], first: r[i][2], end: z[2], far: [far[2], far[0] - r[i][0]], speed: +((before.at(-1)[2] - before[0][2]) / Math.max(1, before.at(-1)[0] - before[0][0]) * 1000).toFixed(2), frames: r.length }`;
