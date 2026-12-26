@@ -281,3 +281,8 @@ ok   a page gone to, and its button: NOT WELL 18
      NaN:NO TOUCH no click 21 focusin gotopage
      NaN:NO TOUCH no click 15 focusin gotopage
      (ms after the opening) NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; -85:SPAN no click; 81:dialogbg; 575:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 607:dogoto; 618:dogoto; 693:dogoto; NaN:NO TOUCH no click; 706:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 616:dogoto (85045 ms)
+ok   about the book, and close: all heard
+     (ms after the opening) -447:pl; -331:rtools click fitpage; -324:rtools click fitpage; 114:dialogbg; 134:dialogbg; 144:dialogbg click closedialog; 161:dialogbg; 161:dialogbg; 163:dialogbg click closedialog; 165:dialogbg click closedialog; 172:dialogbg click closedialog; 179:dialogbg click closedialog; 206:closedialog; 211:dialogbg click closedialog; 252:closedialog; 257:dialogbg click closedialog; 469:closedialog; 496:closedialog; 502:closedialog; 542:closedialog; 548:closedialog; 571:closedialog; 582:closedialog; 640:closedialog; 766:closedialog; 961:closedialog (76851 ms)
+all well
+memory: Khizana [75161]: 64-bit    Footprint: 48 MB (16384 bytes per page)     phys_footprint: 48 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [75240]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== killed
