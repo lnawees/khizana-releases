@@ -109,3 +109,8 @@ ok   its whole pages: [{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":n
 6 failed
 memory: Khizana [55770]: 64-bit    Footprint: 111 MB (4096 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [55864]: 64-bit    Footprint: 92 MB (4096 bytes per page) 
 == lines
+FAIL a book: /session/D7C546AE-7D07-4E4F-986B-E5F77228D0B4/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+FAIL further on: page: null is not an object (evaluating 'S.reader.part') @
+FAIL its footnotes: page: null is not an object (evaluating 'S.reader.part') @
+ok   a prayer: {"lines":219,"full":180,"past":0,"short":0,"most":[]} (3442 ms)
