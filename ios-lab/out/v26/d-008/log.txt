@@ -1,3 +1,4 @@
 /tmp/given/Khizana.app
 == after
 ok   home: [402,778,1898] (16623 ms)
+FAIL a window: [{"after":0,"open":true,"first":0,"second":970,"log":"4601 touchstart | 4771 touchend"},{"after":500,"open":false,"first":0,"second":970,"log":"14185 touchstart | 14354 touchend"},{"after":1500,"open":false,"first":0,"second":970,"log":"24839 touchstart | 25013 touchend"}]

@@ -73,3 +73,6 @@ ok   a notice: {"box":{"x":310,"y":110,"w":560,"h":154,"sh":154,"ch":154},"from"
 ok   a book’s window: {"box":{"x":320,"y":229,"w":540,"h":305,"sh":305,"ch":305},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (18590 ms)
 ok   the side menu: a wide page has none (5781 ms)
 ok   a menu: {"box":{"x":302.578125,"y":170,"w":260,"h":119,"sh":117,"ch":117},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (28228 ms)
+ok   a held book’s menu: {"box":{"x":682.5,"y":220,"w":286.609375,"h":328,"sh":326,"ch":326},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (33085 ms)
+ok   the search’s suggestions: {"box":{"x":289,"y":98,"w":620,"h":256,"sh":306,"ch":254},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":24}} (21219 ms)
+ok   a tap beside it closes it: [false,763,"BODY","library"] (3741 ms)
