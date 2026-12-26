@@ -64,3 +64,11 @@ ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ 
 ok   up with flicks: nothing jumps: {"frames":747,"worst":1328,"late":46,"from":14189,"to":1949,"back":0,"backBy":0,"big":[[57,272],[64,355],[66,188],[93,357],[179,164],[206,458]]} (24489 ms)
 ok   at rest nothing moves: [["( وكانت الحلة مركز نهضة ثقافية",262],["( وكانت الحلة مركز نهضة ثقافية",262]] (1539 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (6248 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (9257 ms)
+ok   turn it by a swipe: ["? | م٤ مثير الأحزان ما حلة ابن دبيس * إلا كحصن حصين للقلب فيها ق","م٥ / ٩٥ | مثير الأحزان م٥ والأدباء والشعراء ما لا يحصون عدا لكثرتهم ، "] (2791 ms)
+ok   three more, quickly: ١ / ٩٥ | مثير الأحزان ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشور (4214 ms)
+ok   a swipe taken back: stays (2174 ms)
+FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1077 ms)
+/tmp/lab/bin/b-007/run.sh: line 5: 44918 Terminated: 15          bash "$TOOLS/go.sh" phone -i lines turnglide reader inside sheets
