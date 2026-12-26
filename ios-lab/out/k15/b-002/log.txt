@@ -120,3 +120,6 @@ memory: Khizana [9018]: 64-bit    Footprint: 102 MB (4096 bytes per page)     ph
 == zoom
 ok   a book: 925 (11222 ms)
 ok   as it stands: {"can":true,"size":1,"pz":"","wide":false,"left":0,"top":239990,"tr":"","idx":524} (53 ms)
+ok   bigger by two fingers: {"frames":0,"late":0,"worst":0,"jump":0,"back":0,"seen":[],"now":{"can":true,"size":1,"pz":"","wide":false,"left":0,"top":239990,"tr":"","idx":524}} (11848 ms)
+ok   bigger: {"can":true,"size":1,"pz":"","wide":false,"left":0,"top":239990,"tr":"","idx":524} (844 ms)
+ok   moved sideways: [0,0,524,524] (4337 ms)
