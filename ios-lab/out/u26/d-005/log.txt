@@ -1,2 +1,46 @@
 org.khizanalibrary.app: 19939
 launched 3.25 s, asked at 15:21:13.085
+-- the log:     3538 lines; the first of each process, and every wait over 0.15 s in the app's
+  15:21:15.554 FIRST of Khizana19939: [com.apple.xpc:connection] [0x1052b9660] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+  15:21:16.756 after 1.01 s [[com.apple.FrontBoard:Common] [FBSScene] [(FBSceneManager):sceneID:org.khizanalibrary.app-] -> [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+  15:21:17.758 FIRST of com.apple.WebKit.WebContent19971: [com.apple.extensionkit:default] Extension `/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Conte
+  15:21:17.908 after 0.15 s [[com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)] -> [com.apple.xpc:connection] [0x111bd1a40] activating connection: mach=true listener=false peer=false name=com.a
+  15:21:18.195 FIRST of com.apple.WebKit.GPU19973: [com.apple.extensionkit:default] Extension `/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Conte
+  15:21:18.546 after 0.22 s [[com.apple.WebKit:ProcessSuspension] 0x11c0ec120 - [PID=19973, throttler=0x11c124270] Proc] -> [com.apple.runningboard:general] Received launch request response: <No Error>
+  15:21:18.779 FIRST of com.apple.WebKit.Networking19974: [com.apple.extensionkit:default] Extension `/Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Conte
+  15:21:18.812 after 0.25 s [[com.apple.xpc:connection] [0x111ad9400] activating connection: mach=false listener=false ] -> [com.apple.WebKit:Process] 0x11c150190 - NetworkProcessProxy::didFinishLaunching
+  15:21:19.308 after 0.26 s [[com.apple.WebKit:Process] 0x11c0d80c0 - [PID=19971] WebProcessProxy::canTerminateAuxiliar] -> [com.apple.WebKit:Network] WebContent[19971]: [webFrameID=4294967297, webPageID=9] WebFrameLoaderClient::dispa
+  15:21:19.731 after 0.34 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=23] ResourceLoader::wi
+  15:21:21.297 after 0.22 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971] [schemeHandler=2, webPageID=9, frameID=4294967297, taskID=180] We
+  15:21:22.116 after 0.49 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=496] ResourceLoader::w
+  15:21:22.345 after 0.21 s [[com.apple.WebKit:Network] WebContent[19971] [schemeHandler=3, webPageID=9, frameID=429496] -> [com.apple.Accessibility:AXAppAccessibility] Presentation controller doesn't modalize: <_UIRootPresentationCon
+  15:21:23.073 after 0.73 s [[com.apple.Accessibility:AXAppAccessibility] Presentation controller doesn't modalize: <_U] -> [com.apple.WebKit:Network] WebContent[19971] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=496] We
+  15:21:23.511 after 0.43 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=0 frameID=8589934593 isMainF] -> [com.apple.WebKit:ProcessSuspension] 0x11c1380e0 NavigationState is releasing background process assertion bec
+  15:21:23.914 after 0.40 s [[com.apple.WebKit:ProcessSuspension] 0x11c0ec270 - [PID=19971, throttler=0x11c0d8150] Proc] -> [com.apple.WebKit:Network] WebContent[19971] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=497] We
+  15:21:24.849 after 0.91 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=0 frameID=8589934605 isMainF] -> [com.apple.BoardServices:XPCErrors] WebContent[19971] [C:1] Alloc com.apple.frontboard.systemappservices
+  15:21:27.314 after 2.33 s [[com.apple.BackBoard:Display] WebContent[19971] [FBSDisplaySource 1-1] silently connecting] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=935] ResourceLoader::w
+  15:21:28.594 after 1.27 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=937] ResourceLoader::w
+  15:21:28.780 after 0.19 s [[com.apple.WebKit:Network] WebContent[19971] [schemeHandler=2, webPageID=9, frameID=429496] -> [com.apple.network:path] nw_path_libinfo_path_check [8355A1EF-1FFA-4D1F-8E13-F4EFF1DA7D76 Hostname#62deb9a5:0 
+  15:21:29.162 after 0.38 s [[com.apple.network:path] nw_path_libinfo_path_check [8355A1EF-1FFA-4D1F-8E13-F4EFF1DA7D76 ] -> (Security) SecTrustEvaluateIfNecessary
+  15:21:30.180 after 0.86 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.xpc:connection] WebContent[19971] [0x1092c8500] invalidated because the current process cancelled t
+  15:21:30.509 after 0.33 s [[com.apple.xpc:connection] WebContent[19971] [0x1092c8500] invalidated because the current] -> [com.apple.WebKit:PerformanceLogging] WebContent[19971]: PerformanceMonitor::measurePostLoadMemoryUsage: Proce
+  15:21:33.344 after 2.76 s [[com.apple.WebKit:Network] WebContent[19971]: [webPageID=9, frameID=4294967297, resourceID] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=942] ResourceLoader::w
+  15:21:33.850 after 0.50 s [[com.apple.WebKit:Network] WebContent[19971] [schemeHandler=2, webPageID=9, frameID=429496] -> [com.apple.WebKit:Network] WebContent[19971]: [webPageID=9, frameID=4294967297, resourceID=941] WebResourceLoa
+  15:21:34.975 after 1.11 s [[com.apple.WebKit:Network] WebContent[19971] [schemeHandler=2, webPageID=9, frameID=429496] -> [com.apple.Accessibility:AXAppAccessibility] Presentation controller doesn't modalize: <_UIRootPresentationCon
+  15:21:35.328 after 0.35 s [[com.apple.Accessibility:AXAppAccessibility] Presentation controller doesn't modalize: <_U] -> [com.apple.WebKit:Network] WebContent[19971] [schemeHandler=2, webPageID=9, frameID=4294967297, taskID=942] We
+  15:21:35.491 after 0.15 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971] [schemeHandler=2, webPageID=9, frameID=4294967297, taskID=944] We
+  15:21:41.576 after 5.96 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=950] ResourceLoader::w
+  15:21:42.427 after 0.60 s [[com.apple.WebKit:ResourceLoading] WebContent[19971]: [pageID=9, frameID=4294967297, resou] -> [com.apple.WebKit:Network] WebContent[19971]: [webPageID=9, frameID=4294967297, resourceID=24] WebResourceLoad
+  15:21:42.826 after 0.40 s [[com.apple.WebKit:Network] WebContent[19971]: [webPageID=9, frameID=4294967297, resourceID] -> [com.apple.WebKit:Network] WebContent[19971]: [pageID=9, frameID=4294967297, resourceID=960] ResourceLoader::w
+2026-12-26 15:21:17.205 Df Khizana[19939:8455b] [com.apple.WebKit:Process] 0x111accc88 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-26 15:21:17.247 Df Khizana[19939:8455b] [com.apple.WebKit:Loading] 0x11184ce18 - [pageProxyID=8, webPageID=9, PID=0] WebPageProxy::loadRequest:
+2026-12-26 15:21:17.251 Df Khizana[19939:8455b] [com.apple.WebKit:Loading] 0x11184ce18 - [pageProxyID=8, webPageID=9, PID=0] WebPageProxy::loadRequestWithNavigationShared:
+2026-12-26 15:21:18.021 Df Khizana[19939:8455b] [com.apple.WebKit:Process] 0x11c0d80c0 - [PID=19971] WebProcessProxy::didFinishLaunching:
+2026-12-26 15:21:18.243 Df Khizana[19939:8455b] [com.apple.WebKit:Process] 0x11c1241e0 - GPUProcessProxy::didFinishLaunching:
+2026-12-26 15:21:18.812 Df Khizana[19939:8455b] [com.apple.WebKit:Process] 0x11c150190 - NetworkProcessProxy::didFinishLaunching
+2026-12-26 15:21:19.311 Df Khizana[19939:8455b] [com.apple.WebKit:Loading] 0x11184ce18 - [pageProxyID=8, webPageID=9, PID=19971] WebPageProxy::didStartProvisionalLoadForFrame: frameID=4294967297, isMainFrame=1
+2026-12-26 15:21:19.311 Df Khizana[19939:8455b] [com.apple.WebKit:Loading] 0x11c0d80c0 - [PID=19971] WebProcessProxy::didStartProvisionalLoadForMainFrame:
+2026-12-26 15:21:19.326 Df Khizana[19939:8455b] [com.apple.WebKit:Loading] 0x11184ce18 - [pageProxyID=8, webPageID=9, PID=19971] WebPageProxy::didCommitLoadForFrame: frameID=4294967297, isMainFrame=1
+-- the app's main thread, sampled (Sampling process 10912 for 9 seconds with 1 millisecond of run time between samples)
+awk: can't open file /tmp/born.txt
+ source line number 1
