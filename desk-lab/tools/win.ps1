@@ -21,6 +21,8 @@ public static class Win {
   [StructLayout(LayoutKind.Sequential)] struct INPUT { public uint type; public KEYBDINPUT ki; }
   [DllImport("user32.dll")] static extern uint SendInput(uint n, INPUT[] i, int size);
   public static void Click(int x, int y) { SetCursorPos(x, y); Thread.Sleep(120); mouse_event(2, 0, 0, 0, IntPtr.Zero); Thread.Sleep(60); mouse_event(4, 0, 0, 0, IntPtr.Zero); }
+  [DllImport("user32.dll")] static extern void keybd_event(byte v, byte s, uint f, IntPtr e);
+  public static void WithWin(char c) { keybd_event(0x5B, 0, 0, IntPtr.Zero); Thread.Sleep(60); keybd_event((byte)char.ToUpper(c), 0, 0, IntPtr.Zero); Thread.Sleep(60); keybd_event((byte)char.ToUpper(c), 0, 2, IntPtr.Zero); keybd_event(0x5B, 0, 2, IntPtr.Zero); }
   public static void Type(string s) { foreach (char c in s) { var i = new INPUT[2]; i[0].type = i[1].type = 1; i[0].ki.scan = i[1].ki.scan = c; i[0].ki.flags = 4; i[1].ki.flags = 6; SendInput(2, i, Marshal.SizeOf(typeof(INPUT))); Thread.Sleep(25); } }
 }
 '@
@@ -76,6 +78,23 @@ switch ($Step) {
   'click' { [Win]::Click([int]$A, [int]$B); Start-Sleep -Milliseconds 400; Say "clicked $A,$B" }
   'type' { [Win]::Type($A); Start-Sleep -Milliseconds 300; Say "typed" }
   'key' { [System.Windows.Forms.SendKeys]::SendWait($A); Start-Sleep -Milliseconds 300; Say "key $A" }
+  'win' { [Win]::WithWin($A[0]); Start-Sleep -Milliseconds 1200; Say "Windows key and $A" }
+  'press' {
+    # whatever on the screen has this name (a button of Windows' own, a notification): pressed at its middle
+    Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
+    $c = New-Object System.Windows.Automation.PropertyCondition([System.Windows.Automation.AutomationElement]::NameProperty, $A)
+    for ($i = 0; $i -lt 20; $i++) { $e = [System.Windows.Automation.AutomationElement]::RootElement.FindFirst('Descendants', $c); if ($e) { break }; Start-Sleep -Milliseconds 300 }
+    if (-not $e) { throw "nothing is named $A" }
+    $r = $e.Current.BoundingRectangle
+    [Win]::Click([int]($r.X + $r.Width / 2), [int]($r.Y + $r.Height / 2)); Start-Sleep -Milliseconds 600
+    Say "pressed $A at $($r.X),$($r.Y) $($r.Width)x$($r.Height)"
+  }
+  'names' {
+    # what stands on the screen with a name, for a window of Windows' own
+    Add-Type -AssemblyName UIAutomationClient, UIAutomationTypes
+    $all = [System.Windows.Automation.AutomationElement]::RootElement.FindAll('Descendants', [System.Windows.Automation.Condition]::TrueCondition)
+    foreach ($e in $all) { try { $n = $e.Current; if ($n.Name -and (-not $A -or $n.ClassName -match $A -or $n.ControlType.ProgrammaticName -match $A)) { "$($n.ControlType.ProgrammaticName) | $($n.ClassName) | $($n.Name)" } } catch {} }
+  }
   'inside' {
     # a command of Windows PowerShell inside the package: what it writes goes to $B
     Remove-Item $B -ErrorAction SilentlyContinue
