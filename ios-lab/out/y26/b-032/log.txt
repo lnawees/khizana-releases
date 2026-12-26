@@ -19,3 +19,7 @@ all well
 memory: Khizana [56367]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [56385]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
 == verses
 ok   a book: مثير الأحزان (13401 ms)
+ok   its verses: {"n":472,"full":442,"out":[]} (24666 ms)
+ok   home: 1 (7635 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (8634 ms)
+ok   its lines: {"lines":32,"full":16,"past":0,"short":0,"most":[]} (24 ms)
