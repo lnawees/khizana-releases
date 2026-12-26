@@ -35,3 +35,11 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == filmheld
 ok   the Quran, page 5: [393,759] (9924 ms)
 ok   held, still: [[2,26]] (10075 ms)
+ok   held, trembling: [[2,26]] (14051 ms)
+all well
+memory: Khizana [42388]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [42444]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== seltap
+ok   the Quran, page 5: [393,759] (8485 ms)
+ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","0 touchstart mw","64 pointerup mw","64 touchend mw"],"sel":329,"bars":"main"} (4624 ms)
+ok   a chosen verse tapped for 160 ms: {"was":329,"ev":["0 pointerdown mw","0 touchstart mw","167 pointerup mw","167 touchend mw","203 mousedown mw","204 mouseup mw","205 click mw","205 selectionchange 0"],"sel":0,"bars":"main"} (4634 ms)
+ok   the margin tapped: {"was":329,"ev":["0 pointerdown mtext","0 touchstart mtext","68 pointerup mtext","69 touchend mtext","106 mousedown mtext","108 mouseup mtext","108 click mtext","108 selectionchange 0"],"sel":0,"bars":"main"} (3929 ms)
