@@ -1,3 +1,9 @@
 == growcost
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (6442 ms)
 ok   covers: {"parts":78,"first":"words 1 put in 1 laid 27 frame 16","then":"words 1 put in 1 laid 33 frame 19","later":"words 1 put in 1 laid 28 frame 25","last":"words 1 put in 1 laid 27 frame 32"} (12048 ms)
+ok   list: {"parts":77,"first":"words 0 put in 1 laid 8 frame 18","then":"words 0 put in 1 laid 12 frame 20","later":"words 0 put in 1 laid 17 frame 25","last":"words 0 put in 1 laid 16 frame 32"} (10700 ms)
+ok   notes: {"parts":79,"first":"words 0 put in 1 laid 14 frame 20","then":"words 0 put in 1 laid 17 frame 19","later":"words 0 put in 1 laid 20 frame 22","last":"words 0 put in 1 laid 30 frame 31"} (11737 ms)
+all well
+memory: Khizana [1176]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 84 MB com.apple.WebKit.WebContent [1206]: 64-bit    Footprint: 134 MB (16384 bytes per page) 
+== filmlong
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (5842 ms)
