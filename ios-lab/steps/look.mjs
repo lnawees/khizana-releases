@@ -62,7 +62,7 @@ export async function skipLines(d, wait = 3000) {
 export async function toHome(d) {
   for (let i = 0; i < 6 && !(await d.js(`return !!document.querySelector('main.home, .page.home') && !document.querySelector('.overlay')`)); i++) {
     if (await d.js(`return !!document.querySelector('.overlay')`)) await d.tap(200, 30);
-    else if (await d.where('[data-act=back]').then((p) => d.tap(p.x, p.y)).catch(() => null) === null) { await d.tapOn('[data-act=drawer]'); await nap(800); await d.tapOn('[data-act=drhome]'); }
+    else if (await d.where('[data-act=back]', '', 0).then((p) => d.tap(p.x, p.y)).catch(() => null) === null) { await d.tapOn('[data-act=drawer]'); await nap(800); await d.tapOn('[data-act=drhome]'); }
     await nap(900);
   }
 }

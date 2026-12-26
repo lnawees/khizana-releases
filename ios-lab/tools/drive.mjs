@@ -85,8 +85,9 @@ export class Device {
     return this.fingers(one(1), one(-1));
   }
   /** The middle of the first element `css` (of those whose words hold `words`) a finger would reach, scrolled into sight if it is not. */
-  async where(css, words = '') {
-    const p = await this.js(`const all = [...document.querySelectorAll(${JSON.stringify(css)})].filter((x) => x.getClientRects().length && (x.textContent + ' ' + (x.getAttribute('aria-label') || '')).includes(${JSON.stringify(words)}));
+  async where(css, words = '', wait = 6e3) {
+    let p; const end = Date.now() + wait;
+    do { p = await this.js(`const all = [...document.querySelectorAll(${JSON.stringify(css)})].filter((x) => x.getClientRects().length && (x.textContent + ' ' + (x.getAttribute('aria-label') || '')).includes(${JSON.stringify(words)}));
       const at = (el) => { const r = el.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2, r]; };
       const hit = (el) => { const [x, y] = at(el), t = document.elementFromPoint(x, y); return !!t && (el === t || el.contains(t) || t.contains(el)); };
       let el = all.find(hit);
@@ -94,6 +95,8 @@ export class Device {
       if (!el) return null;
       const [x, y, r] = at(el);
       return { x, y, w: r.width, h: r.height, t: el.textContent.replace(/\\s+/g, ' ').slice(0, 60) };`);
+      if (!p) await nap(300);
+    } while (!p && Date.now() < end);
     if (!p) throw new Error(`not there: ${css} «${words}»`);
     return p;
   }
