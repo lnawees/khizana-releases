@@ -143,3 +143,8 @@ ok   its lines: {"lines":236,"stretched":114,"joins":true,"w":[79.58984375,79.58
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٥ ","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (13 ms)
 ok   down slowly: {"frames":127,"worst":175,"late":6,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2457 ms)
 ok   down with a flick: {"frames":201,"worst":103,"late":6,"from":277,"to":2005,"back":0,"backBy":0,"big":[]} (3675 ms)
+ok   and five more, one after the other: {"frames":543,"worst":279,"late":24,"from":2005,"to":13835,"back":0,"backBy":0,"big":[[211,190],[284,322]]} (11917 ms)
+ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (415 ms)
+ok   up with flicks: nothing jumps: {"frames":597,"worst":260,"late":20,"from":13835,"to":1853,"back":0,"backBy":0,"big":[[79,245],[161,206],[245,282],[330,239]]} (13825 ms)
+ok   at rest nothing moves: [["( ١ ) نما مثلثة النون مخففة ال",338],["( ١ ) نما مثلثة النون مخففة ال",338]] (1536 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (3726 ms)
