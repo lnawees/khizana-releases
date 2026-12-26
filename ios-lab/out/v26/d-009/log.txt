@@ -31,3 +31,7 @@ eval@[native code]
 ok   the side menu, and a place in it: all heard
      (ms after the opening) -63:open; -29:open; 74:notes; 91:notes; 104:notes; 112:notes; 150:notes; 158:notes; 175:notes; 181:notes; 217:notes; 260:notes; 272:notes; 277:notes; 304:notes; 343:notes; 351:notes; 371:notes; 383:notes; 429:notes; 449:notes; 451:notes; 479:notes; 553:notes; 608:notes; 761:notes (79180 ms)
 ok   a book, at a page of text: 1 (102419 ms)
+ok   a page gone to, and its button: NOT WELL 2
+     NaN:NO TOUCH no click 62 focusin gotopage
+     NaN:NO TOUCH no click 19 focusin gotopage
+     (ms after the opening) -1018:SPAN; -862:SPAN; -734:SPAN; -707:SPAN; -669:SPAN; -601:SPAN; -349:SPAN; -224:SPAN; -165:SPAN; -139:SPAN; -70:SPAN no click; -28:SPAN no click; -27:SPAN no click; -2:SPAN no click; 119:dialogbg; 648:dogoto; 812:dogoto; 931:dogoto; 1043:dogoto; 1174:dogoto; 1533:dogoto; 1624:dogoto; 2119:dogoto; 2227:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click (236438 ms)
