@@ -105,3 +105,8 @@ ok   scrolled: {"frames":422,"worst":819,"late":18,"from":5911,"to":239990,"back
 ok   turned upright: the same words: [["أقول:رويعنعقيلةالهاشميينزينب",118,750],["أقول:رويعنعقيلةالهاشميينزينب",118,390]] (16280 ms)
 ok   and back on its side: ["أقول:رويعنعقيلةالهاشميينزينب",118,750] (9502 ms)
 ok   upright again: ["أقول:رويعنعقيلةالهاشميينزينب",118,390] (13218 ms)
+ok   scrolled on, and turned again: [["إنمامثلكمكمثلالتينقضتغزلهامن",6,390],["إنمامثلكمكمثلالتينقضتغزلهامن",-31,750]] (17414 ms)
+1 failed
+memory: Khizana [4153]: 64-bit    Footprint: 100 MB (4096 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [4237]: 64-bit    Footprint: 109 MB (4096 bytes per page) 
+== slide
+ok   a book: {"value":361,"max":647,"label":"٣٥٨ / ٦٤٤","page":361,"focus":false,"jump":"","box":[116,281,584,30],"thumb":[375,296]} (11956 ms)
