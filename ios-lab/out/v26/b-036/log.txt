@@ -168,3 +168,5 @@ ok   down slowly: {"frames":129,"worst":174,"late":5,"from":0,"to":398,"back":0,
 ok   down with a flick: {"frames":204,"worst":100,"late":5,"from":401,"to":2227,"back":0,"backBy":0,"big":[]} (3703 ms)
 ok   and five more, one after the other: {"frames":523,"worst":245,"late":26,"from":2227,"to":13814,"back":0,"backBy":0,"big":[[41,348],[63,180],[205,183],[271,195]]} (11230 ms)
 ok   where: ? | اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد (937 ms)
+ok   up with flicks: nothing jumps: {"frames":561,"worst":225,"late":20,"from":13814,"to":2153,"back":0,"backBy":0,"big":[[73,192],[150,170],[229,174],[305,200]]} (12477 ms)
+ok   at rest nothing moves: [["أما الأصول فهي جمع (أصل) .\n",94],["أما الأصول فهي جمع (أصل) .\n",94]] (1535 ms)
