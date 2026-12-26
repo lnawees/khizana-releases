@@ -3,3 +3,10 @@ ok   home: 1 (9510 ms)
 FAIL a backup: waited 20000 ms: const { S } = await import('/js/state.js'); return S.dialog?.done
 FAIL brought back: the system shows none of خزانة - نسخة احتياطية 
 FAIL into the library: not there: [data-act=dorestore] «»
+FAIL a book’s own cover: the system shows none of Photo Library,مكتبة الصور 
+FAIL the first picture: no pictures seen
+ok   «مشاركة»: ["",["shown",820,1123]] (10366 ms)
+5 failed
+memory: Khizana [84537]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [84598]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== picker
+ok   home: 1 (5500 ms)
