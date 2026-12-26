@@ -31,3 +31,12 @@ ok   mybooks:
 ok   notes: 
        5 ms: 17 there
        31 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 17 went; 0 moved (6174 ms)
+ok   news: 
+       10 ms: 1 there (5987 ms)
+ok   downloads: 
+       21 ms: 20 there (7589 ms)
+ok   settings: 
+       92 ms: 35 there
+       168 ms: 35 there; 1 came [pdfdelall:حذفها كلها@1672]; 1 went; 0 moved (6388 ms)
+ok   soon: 
+       22 ms: 5 there (6242 ms)
