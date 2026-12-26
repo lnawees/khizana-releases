@@ -101,3 +101,10 @@ ok   sharp again: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب
 ok   bigger by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ","top":54708,"left":-1395,"h":1089139,"w":[820,2665],"msg":"","pics":[["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626]],"zoom":1} (4470 ms)
 ok   moved about: {"frames":146,"worst":111,"late":5,"from":54708,"to":55156,"back":0,"backBy":0,"big":[]} (2820 ms)
 ok   smaller by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ","top":15545,"left":0,"h":311183,"w":[820,820],"msg":"","pics":[["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750]],"zoom":1} (4872 ms)
+ok   a double tap: [{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ","top":15545,"left":0,"h":311183,"w":[820,820],"msg":"","pics":[["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750],["IMG",1616,750]],"zoom":1},{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ","top":37241,"left":-780,"h":737263,"w":[820,1805],"msg":"","pics":[["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778],["IMG",1616,1778]],"zoom":1},{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ","top":16763,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1}] (5870 ms)
+all well
+memory: Khizana [85538]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [85567]: 64-bit    Footprint: 170 MB (16384 bytes per page) 
+== wins
+ok   a book: 719 (12062 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (4958 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي اصول البحث اصول البحث صفحة م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي ص م١ "]] (2875 ms)
