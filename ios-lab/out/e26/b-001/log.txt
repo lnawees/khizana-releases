@@ -78,3 +78,5 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: com.apple.WebKit.WebContent [75078]: 64-bit    Footprint: 95 MB (4096 bytes per page) 
 == clock
+/tmp/lab/bin/b-001/run.sh: line 4: 74096 Killed: 9               bash "$TOOLS/go.sh" pad -i first clock
+FAIL Khizana: waited 30000 ms: return document.body?.innerText.length > 20
