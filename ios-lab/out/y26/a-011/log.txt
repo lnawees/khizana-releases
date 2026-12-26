@@ -163,3 +163,4 @@ FAIL home upright: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3
 An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
 Unable to lookup in current state: Shutdown
 
+FAIL on its side: 0: Failed to parse URL from http://127.0.0.1:8100undefined/orientation; 0: not turned; 1: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 1: not turned; 2: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 2: not turned
