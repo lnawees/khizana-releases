@@ -1,1 +1,19 @@
 21:08  up  1:53, 1 user, load averages: 426.32 253.22 142.85
+5085 node /tmp/lab/bin/b-014/tools/serve.mjs
+53157 bash /tmp/lab/bin/d-022/run.sh
+53448 bash /tmp/lab/bin/d-022/tools/go.sh phone -i scrollcost
+53978 bash /tmp/lab/bin/b-020/run.sh
+57807 node /tmp/lab/bin/d-022/tools/go.mjs phone /tmp/lab/bin/d-022/steps/scrollcost.mjs
+  PID  %CPU COMM
+59159  81.1 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/WebContentExtension.appex/com.apple.WebKit.WebContent
+53282  33.3 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+13905  21.3 /usr/libexec/diagnosticd
+59152  19.4 /Users/runner/Library/Developer/CoreSimulator/Devices/2842ADE0-EA39-4B18-B79F-3874B9EB5ECE/data/Containers/Bundle/Application/C8CF3FBE-3944-4D6C-A970-FBC7856CF849/Khizana.app/Khizana
+53310  17.7 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 5401  13.8 /usr/libexec/diskimagesiod
+58303   8.1 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/MobileCal.app/PlugIns/CalendarWidgetExtension.appex/CalendarWidgetExtension
+ 1017   7.3 /usr/libexec/sysmond
+53269   5.0 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/MapsSupport.framework/navd
+59170   4.3 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/AdaptiveMusicApp.app/PlugIns/AdaptiveMusicWidget.appex/AdaptiveMusicWidget
+57731   3.9 /Users/runner/Library/Developer/CoreSimulator/Devices/2842ADE0-EA39-4B18-B79F-3874B9EB5ECE/data/Containers/Bundle/Application/D60F8A7C-1274-4834-8185-30F7ED120F0A/WebDriverAgentRunner-Runner.app/WebDriverAgentRunner-Runner
+21:08  up  1:53, 1 user, load averages: 459.41 269.22 150.50
