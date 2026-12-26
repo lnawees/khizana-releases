@@ -44,3 +44,10 @@ ok   ten flicks down: {"frames":907,"from":0,"to":11797,"moved":-11797,"fast":57
 ok   seen: 1 (987 ms)
 ok   ten flicks up: {"frames":876,"from":11797,"to":0,"moved":11797,"fast":505,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":591} (21980 ms)
 ok   to its end at once: 0 (1788 ms)
+ok   up from its end: {"frames":740,"from":11797,"to":0,"moved":11797,"fast":477,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":333} (17784 ms)
+ok   seen again: 1 (657 ms)
+all well
+memory: Khizana [27042]: 64-bit    Footprint: 118 MB (4096 bytes per page)     phys_footprint: 118 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [27048]: 64-bit    Footprint: 82 MB (4096 bytes per page) 
+== mushaf
+ok   its window by a link: ["Open in “مكتبة خزانة”?",{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (12627 ms)
+ok   read at once: [823,["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],[]] (5429 ms)
