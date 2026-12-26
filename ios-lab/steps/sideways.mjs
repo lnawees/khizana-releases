@@ -9,6 +9,7 @@ const drag = async (d) => { const a = await d.js(AT); await d.draw([[X, 500], [X
 
 export default (d) => [
   ['a book', () => toBook(d)],
+  ...(process.env.TRY ? [['with this too', () => d.js(`const s = document.createElement('style'); s.textContent = ${JSON.stringify(process.env.TRY)}; document.head.append(s); return s.textContent`)]] : []),
   ['moved sideways, by two fingers first', async () => {
     const out = [];
     for (let i = 0; i < 4; i++) {
