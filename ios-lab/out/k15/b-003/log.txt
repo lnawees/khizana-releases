@@ -32,3 +32,7 @@ ok   put away by a finger: [[66.421875,302.578125],{"view":"shuruh","main":"page
 ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":750} (15458 ms)
 ok   down in it: {"frames":404,"worst":61,"late":16,"from":244,"to":244,"back":0,"backBy":0,"big":[]} (6984 ms)
 /tmp/lab/bin/b-003/tools/go.sh: line 9: 27040 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [27106]: 64-bit    Footprint: 158 MB (4096 bytes per page)     phys_footprint: 158 MB     phys_footprint_peak: 176 MB com.apple.WebKit.WebContent [27124]: 64-bit    Footprint: 158 MB (4096 bytes per page) 
+== press
+ok   the tool: {"cls":"touchsel android ios phone","size":"750x369","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","prturn:السابق","prname:تعديل الاسم","pradd:إضافة ملفات","prpaper:وزيري ١٧ × ٢٤ سم حجم الكتب ","prpaper:A4 ٢١ × ٢٩٫٧ سم ورق الطابعات ","prset:١ الكلاسيكي ","prset:٢ المحقق ","prset:٣ البيروتي ","prset:٤ الحديث ","prset:٥ الدراسي ","prpdf:إنشاء PDF","prword:إنشاء Word"]} (23061 ms)
+ok   PDF: يُصنع الكتاب… ١١ من ١١ صفحة  (10874 ms)
