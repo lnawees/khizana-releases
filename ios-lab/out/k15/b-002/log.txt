@@ -81,3 +81,5 @@ ok   open a book: {"ms":653,"at":"م١ / ٦٤٤ | نفس المهموم في م�
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"390x763","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (18 ms)
 ok   down slowly: {"frames":151,"worst":548,"late":9,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (4240 ms)
 ok   down with a flick: {"frames":182,"worst":345,"late":13,"from":282,"to":2085,"back":0,"backBy":0,"big":[]} (5037 ms)
+ok   and five more, one after the other: {"frames":770,"worst":2374,"late":55,"from":2085,"to":14324,"back":0,"backBy":0,"big":[[75,233],[83,569],[90,418],[224,583],[238,613],[345,873]]} (33963 ms)
+ok   where: ? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (675 ms)
