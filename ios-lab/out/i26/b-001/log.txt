@@ -84,3 +84,12 @@ ok   allbooks:
        832 ms: 19 there; 9 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 1 went; 0 moved (28089 ms)
 ok   drhome: 
        344 ms: 58 there (8083 ms)
+ok   allbooks, again: 
+       89 ms: 32 there (12713 ms)
+ok   mybooks: 
+       33 ms: 2 there (7210 ms)
+ok   notes: 
+       2 ms: 2 there
+       23 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 2 went; 0 moved (9675 ms)
+ok   news: 
+       11 ms: 0 there (7445 ms)
