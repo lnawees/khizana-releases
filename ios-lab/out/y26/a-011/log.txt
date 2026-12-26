@@ -61,3 +61,8 @@ ok   a held book’s menu: no book seen (1761 ms)
 6 failed
 memory: Khizana [69137]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 114 MB (16384 bytes per page) com.apple.WebKit.WebContent [75514]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
 == first
+FAIL opens: Command failed: xcrun simctl uninstall 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutting Down
+
+FAIL place: fetch failed
