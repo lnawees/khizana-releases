@@ -1,3 +1,11 @@
 -rw-r--r--  1 runner  wheel  0 Dec 26 08:41 /tmp/ready-5
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == boxlog
+ok   home: 1 (8387 ms)
+ok   the last box, 1: 1 658,702,0,555,555,223,778 | touchstart sgnote | touchend sgnote | focusin sgnote | click sgnote | resize 504 in sgnote | 1374 658,702,0,555,555,223,504 | into sgnote {"block":"nearest"} at 658-702 | 1889 467,511,0,555,472,32,504 | into sgnote {"block":"nearest"} at 467-511 | scroll dialog | 1927 448,492,19,555,472,32,504 (8772 ms)
+ok   the last box, 2: 1 658,702,0,555,555,223,778 | touchstart sgnote | touchend sgnote | focusin sgnote | click sgnote | resize 504 in sgnote | 475 658,702,0,555,555,223,504 | into sgnote {"block":"nearest"} at 658-702 | 703 467,511,0,555,472,32,504 | into sgnote {"block":"nearest"} at 467-511 | scroll dialog | 739 448,492,19,555,472,32,504 (6446 ms)
+all well
+memory: Khizana [96539]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [96542]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 778 (12811 ms)
+ok   a word marked: ["وآله",{"marks":[["ann-hl","الأفضل","var(--hl-purple)"],["ann-hl","الكنز","var(--hl-green)"],["ann-note","الدفين",""],["ann-hl","وآله","var(--hl-green)"]],"sel":"","over":""}] (5156 ms)
