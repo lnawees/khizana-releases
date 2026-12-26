@@ -1,0 +1,15 @@
+ok
+a word at 524 231
+ctrl+click: pointerdown b0 ctrl @48031 | mousedown b0 ctrl @48031 | selectstart @48110 | selectstart @48114 | contextmenu b0 ctrl @48031 | pointerup b0 ctrl @48092 | mouseup b0 ctrl @48092 | click b0 ctrl @48092 → menu null
+right: pointerdown b2 @50364 | mousedown b2 @50364 | contextmenu b2 @50364 | pointerup b2 @50489 | mouseup b2 @50489 | auxclick b2 @50489 → menu {"kind":"sel","sel":{"start":10,"end":13,"quote":"ربّ","idx":3},"segs":null,"lex
+click: pointerdown b0 @52923 | mousedown b0 @52923 | pointerup b0 @53025 | mouseup b0 @53025 | click b0 @53025 → menu null
+arrow down after a click: {"view":"reader","menu":false,"ctx":false,"tabs":4,"part":0,"idx":3,"font":22,"letters":"20.070999px","scrolled":["main 2881"],"chosen":"","full":false,"calm":false}
+space: {"view":"reader","menu":false,"ctx":false,"tabs":4,"part":0,"idx":3,"font":22,"letters":"20.070999px","scrolled":["main 3413"],"chosen":"","full":false,"calm":false}
+arrow up: {"view":"reader","menu":false,"ctx":false,"tabs":4,"part":0,"idx":3,"font":22,"letters":"20.070999px","scrolled":["main 3322"],"chosen":"","full":false,"calm":false}
+end: {"view":"reader","menu":false,"ctx":false,"tabs":4,"part":0,"idx":8,"font":22,"letters":"20.070999px","scrolled":["main 7613"],"chosen":"","full":false,"calm":false}
+home: {"view":"reader","menu":false,"ctx":false,"tabs":4,"part":0,"idx":0,"font":22,"letters":"20.070999px","scrolled":[],"chosen":"","full":false,"calm":false}
+drag: pointerdown b0 @60636 | mousedown b0 @60636 | selectstart @60714 | pointerup b0 @62345 | mouseup b0 @62345 | click b0 @62345 → menu null
+words chosen by dragging: {"view":"reader","menu":false,"ctx":false,"tabs":4,"part":0,"idx":0,"font":22,"letters":"20.070999px","scrolled":[],"chosen":"لله ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. \nوبعد، فهذه صفحة للتجرب","full":false,"calm":false}
+clipboard: لله ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. وبعد، فهذه صفحة للتجربة كُتبت ليُرى
+«class utf8», 169, «class ut16», 186, string, 0, Unicode text, 184
+the right button over them: {"view":"reader","menu":false,"ctx":true,"tabs":4,"part":0,"idx":0,"font":22,"letters":"20.070999px","scrolled":[],"chosen":"لله ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. \nوبعد، فهذه صفحة للتجرب","full":false,"calm":false}
