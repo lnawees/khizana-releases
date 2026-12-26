@@ -20,3 +20,7 @@ FAIL in a window: page: no answer from the page
 FAIL beside a window: page: no answer from the page
 FAIL in the side menu: page: no answer from the page
 FAIL beside the side menu: page: no answer from the page
+FAIL as it was: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
