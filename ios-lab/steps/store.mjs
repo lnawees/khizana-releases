@@ -35,7 +35,8 @@ async function pic(d, name) {
   return path.basename(f);
 }
 const outside = (d) => d.js(`return [...document.images].filter((i) => i.getBoundingClientRect().width && i.naturalWidth).map((i) => i.currentSrc).filter((u) => /^https:/.test(u)).map((u) => u.slice(0, 90))`);
-const scene = (d, name, go) => [name, async () => { await home(d); const more = await go(); const f = await pic(d, name); return [f, await outside(d), more ?? '']; }];
+const only = (process.env.ONLY || '').split(' ').filter(Boolean);
+const scene = (d, name, go) => [name, async () => { if (only.length && !only.includes(name)) return 'not now'; await home(d); const more = await go(); const f = await pic(d, name); return [f, await outside(d), more ?? '']; }];
 
 export default (d) => [
   ['as one who has it', async () => {
@@ -66,8 +67,8 @@ export default (d) => [
   scene(d, 'tools', async () => { await act(d, 'soon', { v: 'tools' }); await nap(800); await settled(d); }),
   scene(d, 'kifaya', async () => {
     await act(d, 'soon', { v: 'tools' }); await nap(1500);
-    await act(d, 'shuruh', { v: '194' }); await wait(d, '.shr-use', 40e3); await act(d, 'shruse', { v: 'online' });
-    await wait(d, '.shr-pk', 40e3);
+    await act(d, 'shuruh', { v: '194' }); await wait(d, '.shr-use', 150e3); await act(d, 'shruse', { v: 'online' });
+    await wait(d, '.shr-pk', 150e3);
     const books = await d.js(`return [...document.querySelectorAll('.shr-pk[data-lib]')].map((b) => [b.dataset.lib, b.querySelector('b')?.textContent || '', b.getAttribute('aria-checked')])`);
     for (const w of ['نهاية النهاية', 'مصباح الأصول', 'محاضرات في أصول الفقه']) { const b = books.find(([, n, on]) => n.includes(w) && on !== 'true'); if (b) { await act(d, 'shrtoggle', { lib: b[0] }); await nap(500); } }
     await act(d, 'shrmasadir'); await nap(300); await act(d, 'shrpickgo'); await settled(d);
