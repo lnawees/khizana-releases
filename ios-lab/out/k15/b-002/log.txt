@@ -110,3 +110,6 @@ ok   scrolled on, and turned again: [["إنمامثلكمكمثلالتينقض�
 memory: Khizana [4153]: 64-bit    Footprint: 100 MB (4096 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [4237]: 64-bit    Footprint: 109 MB (4096 bytes per page) 
 == slide
 ok   a book: {"value":361,"max":647,"label":"٣٥٨ / ٦٤٤","page":361,"focus":false,"jump":"","box":[116,281,584,30],"thumb":[375,296]} (11956 ms)
+ok   a tap at a quarter of the way: {"value":157,"max":647,"label":"١٥٤ / ٦٤٤","page":157,"focus":false,"jump":"عُد إلى ص ٣٥٨ ","box":[116,281,584,30],"thumb":[554,296]} (5077 ms)
+ok   drawn by its circle to the middle: {"value":324,"max":647,"label":"٣٢١ / ٦٤٤","page":324,"focus":false,"jump":"عُد إلى ص ١٥٤ ","box":[116,281,584,30],"thumb":[408,296]} (7050 ms)
+ok   drawn from beside its circle: {"value":524,"max":647,"label":"٥٢١ / ٦٤٤","page":524,"focus":false,"jump":"عُد إلى ص ٣٢١ ","box":[116,281,584,30],"thumb":[232,296]} (9142 ms)
