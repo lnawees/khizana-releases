@@ -43,3 +43,9 @@ memory: Khizana [22020]: 64-bit    Footprint: 127 MB (4096 bytes per page)     p
 == mushaf
 ok   its window by a link: ["Open in “مكتبة خزانة”?",{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (23475 ms)
 ok   read at once: [2040,["reader",0,"","touchsel android ios phone fixed bover mfull"],[]] (9859 ms)
+ok   its pages turned: [["reader",0,"","touchsel android ios phone fixed bover mfull"],1,2,3,4] (13811 ms)
+ok   a tap: the bars: [["reader",4,"٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (3369 ms)
+ok   a verse held: {"menus":[],"sel":"25 )\nإِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ "} (3984 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢٥ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (8758 ms)
+ok   back: ["reader",4,"٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (4717 ms)
+all well
