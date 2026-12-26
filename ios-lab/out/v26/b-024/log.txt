@@ -20,3 +20,49 @@ Sample analysis of process 65641 written to file /tmp/fk-up-65641.txt
 ok   four up: {"long":[[47,200,0,24],[349,156,0,24],[597,173,0,24],[863,153,0,24],[2065,211,-16,24],[2381,193,-8,24],[2663,182,-10,24],[2948,187,-3,24],[4199,174,-16,24],[4482,212,-20,24],[4814,188,-10,24],[5097,185,-6,24],[5680,86,-123,24],[6347,242,-32,24],[6697,195,-16,24],[6998,188,-9,24],[7298,213,-3,24],[7934,94,-59,24]],"e":["touchstart 1118 7","touchmove 1149 22","touchend 1248 21"],"frames":434} (13984 ms)
      65641 421296 0.0
 Sampling process 65641 for 8 seconds with 1 millisecond of run time between samples
+Sampling completed, processing symbols...
+Sample analysis of process 65641 written to file /tmp/fk-still-65641.txt
+ok   touched only, four times: {"long":[[38,261,0,24],[390,196,0,24],[1722,194,0,24],[2005,189,0,24],[3323,238,0,24],[3638,177,0,24],[4938,184,0,24],[5238,177,0,24]],"e":["touchstart 733 23","touchend 791 14","touchstart 2291 5","touchend 2377 24","touchstart 3941 12","touchend 4013 18","touchstart 5524 8","touchend 5591 8"],"frames":382} (12191 ms)
+all well
+memory: Khizana [65634]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [65641]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+19:46:27.671 ["resize","1180x820"]
+19:46:28.608 ["resize","1180x763"]
+19:46:35.813 ["resize","820x1123"]
+19:46:35.925 ["resize","820x1123"]
+19:46:42.633 ["resize","820x1148"]
+19:46:48.138 ["resize","820x1123"]
+21:34:11.882 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:36:18.800 ["resize","820x811"]
+21:36:24.318 ["resize","820x1123"]
+21:36:33.158 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:36:37.743 ["resize","820x811"]
+21:36:44.066 ["resize","820x1123"]
+21:37:48.567 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:37:50.166 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:37:50.378 ["warn","[TAURI] Couldn't find callback id 3447177502. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:40:45.639 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:42:21.719 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:43:10.425 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:43:17.229 ["resize","820x1180"]
+21:43:34.245 ["resize","820x843"]
+21:43:38.510 ["resize","820x1180"]
+21:43:44.549 ["resize","1180x820"]
+21:43:45.825 ["resize","1180x763"]
+21:43:50.426 ["resize","820x1123"]
+21:43:51.076 ["resize","820x1123"]
+21:43:55.864 ["resize","820x1148"]
+21:44:00.789 ["resize","820x1123"]
+21:44:10.559 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:44:40.103 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:47:31.484 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:48:49.941 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:49:21.969 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:49:55.796 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:50:27.710 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:50:57.868 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:51:30.572 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:52:02.442 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:52:37.666 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:53:49.186 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:54:25.706 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:55  up  2:40, 1 user, load averages: 32.67 64.66 87.76
