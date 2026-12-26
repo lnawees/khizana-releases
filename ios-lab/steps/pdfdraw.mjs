@@ -10,7 +10,11 @@ export default (d) => [
     d.sim('openurl', '$', 'khizana://book/10004'); console.log(`     asked: ${await d.allow(6e3)}`);
     await d.until(`return !!document.querySelector('.overlay [data-act=open], .overlay [data-act=netaddall]')`, 20e3); await nap(600);
     const had = await d.js(`return !!document.querySelector('.overlay [data-act=open]')`);
-    if (!had) { await d.tapOn('.overlay [data-act=netaddall]'); await d.until(`return !!document.querySelector('.overlay [data-act=open]')`, 60e3); await nap(600); }
+    if (!had) { // (in a narrow window the book's own closes as it is touched, and the bar at the foot follows the download: asked for again then)
+      const n = await d.js(`const { S } = await import('/js/state.js'); return S.books.length`); await d.tapOn('.overlay [data-act=netaddall]');
+      await d.until(`const { S } = await import('/js/state.js'); return S.books.length > ${n} && !(S.dl?.jobs || []).some((j) => !['done', 'cancelled'].includes(j.state))`, 90e3); await nap(1500);
+      if (!(await d.js(`return !!document.querySelector('.overlay [data-act=open]')`))) { d.sim('openurl', '$', 'khizana://book/10004'); await d.allow(3e3); await d.until(`return !!document.querySelector('.overlay [data-act=open]')`, 20e3); await nap(600); }
+    }
     await d.tapOn('.overlay [data-act=open]');
     await d.until(`return !!document.querySelector('.reader [data-keep=main]')?.innerText.trim()`, 20e3); await nap(900);
     return had ? 'it was here' : 'brought';
