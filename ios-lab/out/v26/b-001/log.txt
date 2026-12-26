@@ -65,3 +65,10 @@ ok   place: {"y":62,"x":0,"width":402,"height":778} (1801 ms)
 ok   first screen: 1 (4654 ms)
 ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (13025 ms)
 ok   type: قارئ (1610 ms)
+ok   go on: {"still":false,"ev":["dom@4880 37","touchstart@4975 welname","touchend@5169 welname","mousemove@5642 welname y341","mousedown@5643 welname y341","focusin@5653 welname","mouseup@5659 welname y341","click@5660 welname y341","resize@7835 504","dom@8635 1","dom@8744 1","dom@8827 1","dom@8896 1","dom@8939 1","dom@8939 1","dom@8940 2","dom@8941 1","dom@8942 1","dom@8943 1","dom@8944 1","dom@8945 1","dom@8947 1","dom@8948 2","dom@9066 1","dom@9092 1","dom@9093 1","dom@9093 1","dom@9094 1","dom@9095 1","dom@9096 1","focusin@14064 welname","dom@14065 2","touchstart@14846 welgo","touchend@14918 welgo","mousemove@14920 welgo y460","mousedown@14921 welgo y460","focusout@14922 welname","mouseup@14924 welgo y460","click@14924 welgo y460","dom@15048 130","resize@15389 778"]} (1980 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2251 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (4266 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (5816 ms)
+all well
+memory: Khizana [24749]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [24814]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== lost3
