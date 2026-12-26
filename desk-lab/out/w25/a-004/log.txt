@@ -22,3 +22,25 @@ D:\a\_temp\lab\out\a-004\3-mine.png 1920x1080
 --- run news
 19:50:46 ran Khizana.exe --news
 --- look 4-notification
+D:\a\_temp\lab\out\a-004\4-notification.png 1920x1080
+19:50:47 asked by Khizana-news
+{"dev":false,"noted":[990001],"planned":[],"read":[],"url":"http://127.0.0.1:8092/news","version":"1.1.0"}
+--- click 1700 900
+19:50:53 clicked 1700,900
+--- look 5-pressed
+D:\a\_temp\lab\out\a-004\5-pressed.png 1920x1080
+--- close
+19:51:03 closed
+D:\a\_temp\lab\pkg\Khizana-1.1.0-7-store.msix: package 1.1.7.0, 20.7 MB
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-7-store.msix
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
+--- install D:\a\_temp\lab\pkg\Khizana-1.1.0-7-store.msix
+19:51:08 installed: KhizanaLibrary.KhizanaLibrary_1.1.7.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.7.0_x64__zfdfbthvpa2fy
+--- inside D:\a\_temp\lab\bin\a-004\tools\inside.ps1 D:\a\_temp\lab\out\a-004\inside.txt
+tasks: 1
+task: news 997e528b-a62b-41d9-9a14-0d7016348838
+background work: AllowedSubjectToSystemPolicy
+--- open
+19:51:11 the window came: Â«خزانةÂ»
