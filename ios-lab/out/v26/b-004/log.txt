@@ -70,3 +70,5 @@ memory: Khizana [45346]: 64-bit    Footprint: 87 MB (16384 bytes per page)     p
 ok   asleep at «_beginLiveResize»: {"was":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-399,"born":8067616,"vis":"visible"},"at":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-399,"born":8067616,"vis":"visible"}} (49769 ms)
      asleep 4430 ms after: nothing said
 ok   asleep at «didCompleteSnapshotSequence»: {"was":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-399,"born":8108507,"vis":"visible"},"at":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-399,"born":8108507,"vis":"visible"}} (36100 ms)
+     asleep 2031 ms after: view visibility state changed 1 -> 0
+ok   asleep at «view visibility state changed 1 -> 0»: {"was":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-400,"born":8144789,"vis":"visible"},"at":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-400,"born":8144789,"vis":"visible"}} (36132 ms)
