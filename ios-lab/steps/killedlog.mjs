@@ -15,7 +15,9 @@ const BUSY = `if (!window.__b) { window.__b = []; let last = performance.now(); 
 const PRAYER = `const a = [...document.querySelectorAll('.adprint .adp')], n = a.findIndex((p) => p.getBoundingClientRect().bottom > 90); return n < 0 ? null : [n, Math.round(a[n].getBoundingClientRect().top * 10) / 10, Math.round(scrollY * 10) / 10, document.documentElement.scrollHeight, a.map((p) => Math.round(p.offsetHeight)).join()]`;
 const still = async (d, code) => { let a = JSON.stringify(await d.js(code)); for (let i = 0; i < 20; i++) { await nap(300); const b = JSON.stringify(await d.js(code)); if (a === b) return JSON.parse(b); a = b; } return JSON.parse(a); };
 const away = async (d) => { await d.home(); await nap(2000); const n = end(); await nap(2000); d.front(); if (!n) throw new Error('its page was not ended'); };
+// (PART=prayer: only the prayer; TIMES=12: so many tries)
 export default (d) => [
+  ...(process.env.PART === 'prayer' ? [['the program', async () => { await d.open(); await d.place(); await nap(2500); return 1; }]] : [
   ['a book', async () => { await toBook(d); await d.draw([[200, 620], [205, 260, 110]]); await nap(1800); return d.js(TOP); }],
   ...Array.from({ length: TIMES }, (_, i) => [`ended, seen again, a finger (${i + 1})`, async () => {
     await away(d); await d.until(`const m = document.querySelector('.reader .paper'); return !!m && m.innerText.trim().length > 20`, 40e3, 100); const t0 = Date.now();
@@ -31,6 +33,7 @@ export default (d) => [
   ['ended, seen again, no finger: when is the page busy', async () => {
     await away(d); await d.until('return !!document.body', 40e3, 50); const since = await d.js(BUSY); await nap(9000); return { since, gaps: await d.js('return __b.map((x) => x.join("+")).join(" ")') };
   }],
+  ]),
   ['a long prayer', async () => { await d.js(`const m = await import('/js/adiya.js'); m.openAdiyaText('m126.4'); return 1`); await d.until(`return document.querySelectorAll('.adprint .adp').length > 3`, 40e3); await nap(900); await d.place(); return 1; }],
   ...Array.from({ length: TIMES }, (_, i) => [`the prayer, ended, seen again (${i + 1})`, async () => {
     for (let k = 0; k < (i % 3) + 1; k++) { await d.draw(i % 2 ? [[200, 330], [205, 600, 130]] : [[200, 620], [205, 260, 110]]); await nap(700); }
