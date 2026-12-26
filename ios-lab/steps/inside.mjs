@@ -11,7 +11,7 @@ export default (d) => [
     await open(d, 'shuruh', 'kifaya'); await nap(3000);
     if (await d.js(`return !!document.querySelector('[data-act=shruse]')`)) { await d.tapOn('main button', 'تصفّح على الإنترنت'); await nap(4000); }
     if (await d.js(`return !!document.querySelector('[data-act=shrpickgo]')`)) { await d.tapOn('[data-act=shrpickgo]'); await nap(5000); }
-    await d.shot('matn-start'); await d.tapOn('[data-act=shrtoc]'); await d.until(`return !!document.querySelector('.shr-pg.print')`, 20e3); await nap(1500); await d.shot('matn'); return d.js(NOW); }],
+    await d.shot('matn-start'); await d.tapOn('[data-act=shrtoc]'); await d.until(`return !!document.querySelector('.shr-pg.print')`, 20e3); await nap(1500); await d.shot('matn'); const r = await d.js(NOW), w = await d.js('return innerWidth'); if (r.wide > w + 1) throw new Error(`wider than the screen by ${r.wide - w}`); return r; }],
   ['read down', () => follow(d, () => flicks(d, 4, 200, 620, 280), { rest: 2600 })],
   ['read up', () => follow(d, () => flicks(d, 3, 200, 260, 640), { rest: 2600 })],
   ['its شروح', async () => { await d.js('scrollTo(0, 0)'); await nap(500); await d.tapOn('[data-act=shrmatter]'); await nap(4500); await d.shot('card'); return d.js(NOW); }],

@@ -19,6 +19,15 @@ export async function toBook(d, words = '') {
 }
 export default (d) => [
   ['open a book', async () => { const ms = await toBook(d); await d.shot('reader'); return { ms, at: await d.js(AT) }; }],
+  ['its lines', async () => {
+    // (RDR-34: none past its page, and the letters stretched joined to their word: an older system cannot, and stretches none)
+    const r = await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 11, true); await new Promise((f) => setTimeout(f, 2500));
+      const l = [...document.querySelectorAll('.pl')].filter((e) => e.getClientRects().length), far = (e) => { const b = e.parentElement.getBoundingClientRect(); return [...e.querySelectorAll('span, b, mark')].some((x) => [...x.getClientRects()].some((c) => c.width && (c.left < b.left - 2 || c.right > b.right + 2))); };
+      const e = document.createElement('div'); e.style.cssText = 'position:fixed;top:0;visibility:hidden;white-space:pre;font:400 100px "Khizana Print", Amiri, serif;font-kerning:none'; e.innerHTML = '<span>\u0628\u0640\u0647</span> <span>\u0628<i class="ks" data-k="\u0640"></i>\u0647</span>'; document.documentElement.append(e); const w = [...e.children].map((x) => x.getBoundingClientRect().width); e.remove();
+      const o = { lines: l.length, stretched: document.querySelectorAll('.ks').length, joins: Math.abs(w[1] - w[0]) < w[0] * 0.05, w, past: l.filter(far).slice(0, 4).map((x) => x.innerText.slice(0, 60)) };
+      await gotoPage(S.reader.part, 0, true); await new Promise((f) => setTimeout(f, 1200)); return o`);
+    if (!r.lines || r.past.length || r.joins !== r.stretched > 0) throw new Error(JSON.stringify(r));
+    return r; }],
   ['what is on it', () => d.js(LOOK)],
   ['down slowly', () => follow(d, () => d.draw([[200, 600], [205, 300, 600]], 200), { css: MAIN, rest: 700 })],
   ['down with a flick', () => follow(d, () => d.draw([[200, 620], [205, 260, 110]]), { css: MAIN, rest: 2600 })],
