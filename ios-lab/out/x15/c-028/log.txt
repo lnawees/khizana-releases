@@ -30,3 +30,13 @@ memory: Khizana [38191]: 64-bit    Footprint: 84 MB (16384 bytes per page)     p
 == reader
 FAIL open a book: not there: [data-act=mybooks] «»
 ok   what is on it: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"393x759","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ٨ ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","drcat:السيرة والتاريخ ٨ ","refreshall:تحديث قائمة الكتب "]} (69 ms)
+ok   down slowly: {"frames":111,"worst":190,"late":5,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2149 ms)
+ok   down with a flick: {"frames":181,"worst":199,"late":2,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3261 ms)
+ok   and five more, one after the other: {"frames":457,"worst":48,"late":2,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7680 ms)
+ok   where: ? |  (2570 ms)
+ok   up with flicks: nothing jumps: {"frames":441,"worst":109,"late":8,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7534 ms)
+FAIL at rest nothing moves: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
