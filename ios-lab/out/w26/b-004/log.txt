@@ -53,3 +53,10 @@ eval@[native code]
 memory: Khizana [9847]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [9865]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
 == reader
 ok   open a book: {"ms":420,"at":"? | الفصل الثاني في فضائل خديجة بنت خويلد ٤١ الفصل الثاني في فضا"} (12680 ms)
+ok   its lines: {"lines":14,"stretched":37,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3727 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mfull","size":"402x778","zoom":1,"top":0,"acts":[]} (16 ms)
+ok   down slowly: {"frames":118,"worst":32,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (1992 ms)
+ok   down with a flick: {"frames":188,"worst":47,"late":1,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3170 ms)
+ok   and five more, one after the other: {"frames":421,"worst":28,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7033 ms)
+ok   where: ? | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (739 ms)
+ok   up with flicks: nothing jumps: {"frames":428,"worst":28,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7150 ms)
