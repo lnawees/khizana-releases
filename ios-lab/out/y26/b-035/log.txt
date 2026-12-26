@@ -2,3 +2,8 @@
 installed /tmp/given/Khizana.app
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (25205 ms)
+ok   read at once: [1027,["reader",3,"","touchsel android ios phone fixed bover mfull"],[]] (5705 ms)
+ok   its pages turned: [["reader",3,"","touchsel android ios phone fixed bover mfull"],4,4,4,5] (8884 ms)
+ok   a tap: the bars: [["reader",5,"٦ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٦ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2075 ms)
+ok   a verse held: {"menus":[],"sel":"وَعَلَّمَ آَدَمَ الْأَسْمَاءَ كُلَّهَا ث"} (3195 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٣١ على هذه الآية ١٧ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (4786 ms)
