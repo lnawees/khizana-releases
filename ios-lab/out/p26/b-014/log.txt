@@ -22,3 +22,4 @@ ok   a book: {"cls":"touchsel android ios wbar fixed","size":"1180x763","zoom":1
 ok   scrolled: {"frames":348,"worst":139,"late":17,"from":26849,"to":32811,"back":0,"backBy":0,"big":[[112,195],[167,166]]} (6757 ms)
 ok   turned upright: the same words: [["وأحسناصحبتهومنأحبانيفارقنامن",41,1180],["وأحسناصحبتهومنأحبانيفارقنامن",41,820]] (4504 ms)
 ok   and back on its side: ["وأحسناصحبتهومنأحبانيفارقنامن",41,1180] (4855 ms)
+ok   upright again: ["وأحسناصحبتهومنأحبانيفارقنامن",41,820] (3980 ms)
