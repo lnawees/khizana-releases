@@ -4,3 +4,36 @@ ok   the reader: it was here (21348 ms)
 ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":17,"tool":"browse","drawing":false}] (5639 ms)
 ok   «اكتب»: {"top":2295,"marks":17,"tool":"mark","drawing":true,"undo":true} (1771 ms)
 ok   the note tool: [820,1123] (1364 ms)
+ok   as it is: DIV no keyboard | 
+        0 pointerdown pg on P 
+        8 touchstart pg on  
+        66 pointerup pg on  
+        75 focusin input  
+        76 touchend pg on  
+        77 pointerdown pg on P 
+        77 touchstart pg on  
+        702 pointerup pg on  
+        702 touchend pg on  
+        704 mousedown pg on  2
+        705 focusout input  
+        706 focusin pdfbody  
+        707 mouseup pg on  2
+        707 click pg on  2
+        708 dblclick pg on  2
+        | DIV no keyboard | DIV no keyboard (11923 ms)
+ok   no mousedown: TEXTAREA keyboard | 
+        0 pointerdown pg on P 
+        1 touchstart pg on  
+        71 pointerup pg on  
+        73 focusout pdfbody  
+        74 focusin input  
+        74 touchend pg on  
+        75 pointerdown pg on P 
+        75 touchstart pg on  
+        341 pointerup pg on  
+        342 touchend pg on  
+        342 mousedown pg on P 2
+        342 mouseup pg on  2
+        342 click pg on  2
+        342 dblclick pg on  2
+        | TEXTAREA keyboard | TEXTAREA keyboard (12936 ms)
