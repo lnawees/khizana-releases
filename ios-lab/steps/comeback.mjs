@@ -6,6 +6,8 @@ import { flowing, toBook } from './reader.mjs';
 
 const SPOT = `const { S } = await import('/js/state.js'), { readSpot } = await import('/js/reader.js'), m = document.querySelector('[data-keep=main]'), w = S.view === 'reader' && m ? readSpot(m) : null;
   return { view: S.view, id: S.reader?.detail?.summary?.id, read: S.reader?.idx, page: w && +w.idx, o: w?.o, y: w && Math.round(w.y), flow: !!S.reader?.flow, n: document.querySelectorAll('[data-keep=main] article').length, w: innerWidth, whole: document.body.classList.contains('mfull') }`;
+// (another book of the simulator's own, or one of «مكتبة خزانة» read online)
+const OVER = `const { S } = await import('/js/state.js'), { openBook } = await import('/js/reader.js'), o = S.books.find((b) => b.id !== S.reader.detail.summary.id); await openBook(o?.id ?? 1e9 + 8990, 0, 12); return 1`;
 const act = (d, a) => d.js(`const { actions } = await import('/js/actions.js'); await actions[${JSON.stringify(a)}](document.createElement('b')); return 1`);
 export default (d) => {
   const rest = async () => { let a = await d.js(SPOT); for (let i = 0; i < 30; i++) { await nap(250); const b = await d.js(SPOT); if (JSON.stringify(a) === JSON.stringify(b)) return b; a = b; } return a; };
@@ -19,8 +21,8 @@ export default (d) => {
       [`${flow ? 'one long page' : 'page by page'}: «التنزيلات», and back`, async () => {
         if ((await d.js(SPOT)).flow !== flow) { await act(d, 'scrollmode'); await nap(1200); }
         const a = await flick(flow ? 3 : 1); await act(d, 'downloads'); await nap(1200); const mid = await d.js(SPOT); const b = await back(); return told({ ...a, mid: mid.view }, b, mid.view !== 'reader' && same(a, b)); }],
-      ['another book over it, and back', async () => { const a = await flick(flow ? 2 : 0); await d.js(`const { S } = await import('/js/state.js'), { openBook } = await import('/js/reader.js'), o = S.books.find((b) => b.id !== S.reader.detail.summary.id); await openBook(o.id, 0, 12); return 1`); await nap(1500); const mid = await flick(flow ? 2 : 1); const b = await back(); return told({ ...a, mid: mid.id }, b, mid.id !== a.id && same(a, b)); }],
-      ['the other way chosen in the book over it, and back', async () => { const a = await rest(); await d.js(`const { S } = await import('/js/state.js'), { openBook } = await import('/js/reader.js'), o = S.books.find((b) => b.id !== S.reader.detail.summary.id); await openBook(o.id, 0, 12); return 1`); await nap(1500); await act(d, 'scrollmode'); await nap(1200); const b = await back(); return told(a, b, b.flow !== flow && a.id === b.id && a.read === b.read && Math.abs(a.page - b.page) <= 1); }],
+      ['another book over it, and back', async () => { const a = await flick(flow ? 2 : 0); await d.js(OVER); await nap(1500); const mid = await flick(flow ? 2 : 1); const b = await back(); return told({ ...a, mid: mid.id }, b, mid.id !== a.id && same(a, b)); }],
+      ['the other way chosen in the book over it, and back', async () => { const a = await rest(); await d.js(OVER); await nap(1500); await act(d, 'scrollmode'); await nap(1200); const b = await back(); return told(a, b, b.flow !== flow && a.id === b.id && a.read === b.read && Math.abs(a.page - b.page) <= 1); }],
       ['chosen again in it: the words stay', async () => { const a = await rest(); await act(d, 'scrollmode'); await nap(1500); const b = await rest(); return told(a, b, b.flow === flow && a.read === b.read && Math.abs(a.page - b.page) <= 1); }],
     ]),
     ['«صفحة كاملة», and the screen turned', async () => {
