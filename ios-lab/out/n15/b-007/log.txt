@@ -17,3 +17,5 @@ ok   a tap on another verse takes in those between: [[[2,26]],[[2,26],[2,27]],0]
 all well
 memory: Khizana [29994]: 64-bit    Footprint: 141 MB (4096 bytes per page)     phys_footprint: 141 MB     phys_footprint_peak: 176 MB com.apple.WebKit.WebContent [30364]: 64-bit    Footprint: 129 MB (4096 bytes per page) 
 == seltap
+ok   the Quran, page 5: [810,1060] (17788 ms)
+ok   a chosen verse tapped for 60 ms: {"was":328,"ev":["0 pointerdown mw","3 touchstart mw","56 pointerup mw","57 click mw","58 touchend mw","59 selectionchange 0"],"sel":0,"bars":"main"} (5352 ms)
