@@ -196,3 +196,20 @@ memory: Khizana [35933]: 64-bit    Footprint: 61 MB (16384 bytes per page)     p
 ok   a book: 713 (20464 ms)
 ok   moved sideways, by two fingers first: ["62: -331 -404 -2 62 62 true pan-x pan-y 1248/820 bars bars | -404 -428 -4 62 62 true pan-x pan-y 1248/820 bars bars","62: -331 -399 -2 62 62 true pan-x pan-y 1248/820 bars bars | -399 -428 -3 62 62 true pan-x pan-y 1248/820 bars bars","62: -331 -404 -2 62 62 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 62 62 true pan-x pan-y 1248/820 bars bars","62: -331 -399 -2 62 62 true pan-x pan-y 1248/820 bars bars | -399 -428 -3 62 62 true pan-x pan-y 1248/820 bars bars"] (61678 ms)
 ok   moved sideways, by the buttons: ["0 -73 -2 62 62 true pan-x pan-y 1200/820 bars bars | -73 -145 -3 62 62 true pan-x pan-y 1200/820 bars bars","0 -73 -2 62 62 true pan-x pan-y 1200/820 bars bars | -73 -145 -3 62 62 true pan-x pan-y 1200/820 bars bars","0 -73 -2 62 62 true pan-x pan-y 1200/820 bars bars | -73 -145 -3 62 62 true pan-x pan-y 1200/820 bars bars"] (29120 ms)
+ok   smaller from bigger: the same page: ["62 62 62 62 · 42895 68610 34493 35745","62 62 62 62 · 35745 68054 33763 35029","62 62 61 61 · 35029 67524 33567 34788"] (36446 ms)
+all well
+memory: Khizana [40093]: 64-bit    Footprint: 56 MB (16384 bytes per page)     phys_footprint: 56 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [40225]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+02:30:14.106 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:31:30.772 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:31:32.150 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:31:34.140 ["warn","[TAURI] Couldn't find callback id 1384566136. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:34.384 ["warn","[TAURI] Couldn't find callback id 4103971362. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:34.548 ["warn","[TAURI] Couldn't find callback id 229308748. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:33:00.550 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:34:11.610 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1"]
+02:35:23.237 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:36:50.328 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+
+real	9m35.756s
+user	0m12.981s
+sys	0m10.406s
