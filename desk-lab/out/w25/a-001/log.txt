@@ -68,3 +68,13 @@ help: replace the use of the deprecated method
    Compiling tauri-plugin-updater v2.14.1
    Compiling tauri-plugin-window-state v2.5.0
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 3m 23s
+       Built application at: D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe
+D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix: package 1.1.0.0, 20.7 MB
+Get-ChildItem : Cannot find drive. A drive with the name 'Cert' does not exist.
+At D:\a\_temp\lab\bin\a-001\tools\win-sign.ps1:5 char:6
++ $c = Get-ChildItem Cert:\CurrentUser\My | Where-Object Subject -eq $w ...
++      ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (Cert:String) [Get-ChildItem], DriveNotFoundException
+    + FullyQualifiedErrorId : DriveNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
