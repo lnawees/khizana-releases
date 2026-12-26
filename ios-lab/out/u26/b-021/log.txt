@@ -160,3 +160,8 @@ com.facebook.WebDriverAgentRunner.xctrunner: 21155
       "test
 == clock
 ok   Khizana: {"page":[820,1128],"screen":[820,1180],"cls":"touchsel android ios phone ptr-top","calm":false,"fit":false,"scroll":true} (18139 ms)
+ok   upright: the Quran, its page alone: {"page":[820,1153],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull","calm":false,"fit":false,"scroll":false} (8410 ms)
+ok   a tap: its bars: {"page":[820,1153],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull mbars","calm":false,"fit":false,"scroll":false} (4684 ms)
+ok   upright: a book, «صفحة كاملة»: {"page":[820,1153],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull","calm":false,"fit":true,"scroll":false} (4175 ms)
+ok   upright: a book read by scrolling: {"page":[820,1128],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mbars","calm":false,"fit":false,"scroll":true} (4985 ms)
+ok   on its side: a book: {"page":[1180,768],"screen":[820,1180],"cls":"touchsel android ios fixed wbar","calm":false,"fit":false,"scroll":true} (5879 ms)
