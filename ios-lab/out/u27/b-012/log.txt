@@ -74,3 +74,8 @@ ok   the first page and the last: [{"value":0,"max":290,"label":"١ / ٣٠٢","p
 ok   drawn quickly from far beside its circle: {"value":90,"max":290,"label":"٩١ / ٣٠٢","page":90,"focus":false,"jump":"عُد إلى ص ٢٩٢","box":[116,1035,654,30],"thumb":[564,1050]} (3199 ms)
 ok   a flick up that begins on the line: {"page":[90,90],"value":[90,90],"went":0} (7646 ms)
 ok   a slow finger up from the line: {"page":[90,90],"value":[90,90],"went":0} (7873 ms)
+ok   a flick up that begins on its circle: {"page":[90,90],"value":[90,90],"went":0} (8111 ms)
+ok   a tap on the line, the finger slipping a little: {"value":218,"max":290,"label":"٢١٩ / ٣٠٢","page":218,"focus":false,"jump":"عُد إلى ص ٩١","box":[116,1035,654,30],"thumb":[282,1050]} (5808 ms)
+all well
+memory: Khizana [68328]: 64-bit    Footprint: 49 MB (16384 bytes per page)     phys_footprint: 49 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [68361]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== twice
