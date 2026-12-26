@@ -45,3 +45,7 @@ ok   its lines: {"lines":179,"stretched":262,"joins":true,"w":[79.58984375,79.58
 ok   what is on it: {"cls":"touchsel plainnotes android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٥ ","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (20 ms)
 ok   down slowly: {"frames":133,"worst":158,"late":4,"from":0,"to":395,"back":0,"backBy":0,"big":[]} (2438 ms)
 ok   down with a flick: {"frames":203,"worst":97,"late":5,"from":396,"to":2166,"back":0,"backBy":0,"big":[]} (3655 ms)
+ok   and five more, one after the other: {"frames":589,"worst":334,"late":26,"from":2166,"to":14175,"back":0,"backBy":0,"big":[[79,182],[152,309],[238,311],[323,306]]} (14300 ms)
+ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (455 ms)
+ok   up with flicks: nothing jumps: {"frames":654,"worst":403,"late":20,"from":14175,"to":2377,"back":0,"backBy":0,"big":[[96,338],[195,307],[287,298],[379,285]]} (17025 ms)
+ok   at rest nothing moves: [["والأدباء والشعراء ما لا يحصون ",148],["والأدباء والشعراء ما لا يحصون ",148]] (1548 ms)
