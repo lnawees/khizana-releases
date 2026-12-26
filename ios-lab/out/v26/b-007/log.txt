@@ -44,3 +44,17 @@ ok   a book of the library’s: its window, and close: NOT WELL 9
 ok   the side menu, and a place in it: all heard
      (ms after the opening) -233:open; 43:drawer click notes; 65:notes; 87:notes; 106:notes; 126:notes; 129:notes; 172:notes; 211:notes; 219:notes; 239:notes; 301:notes; 323:notes; 344:notes; 375:notes; 415:notes; 437:notes; 442:notes; 449:notes; 470:notes; 471:notes; 476:notes; 484:notes; 486:notes; 522:notes; 538:notes (66158 ms)
 ok   a book, at a page of text: 1 (14359 ms)
+ok   a page gone to, and its button: NOT WELL 12
+     NaN:NO TOUCH no click 20 focusin gotopage
+     NaN:NO TOUCH no click 19 focusin gotopage
+     NaN:NO TOUCH no click 16 focusin gotopage
+     NaN:NO TOUCH no click 19 focusin gotopage
+     NaN:NO TOUCH no click 35 focusin gotopage
+     472:dialogbg no click 15 focusin gotopage | 472 touchstart dialogbg | 552 touchend dialogbg
+     NaN:NO TOUCH no click 29 focusin gotopage
+     NaN:NO TOUCH no click 29 focusin gotopage
+     NaN:NO TOUCH no click 21 focusin gotopage
+     NaN:NO TOUCH no click 32 focusin gotopage
+     NaN:NO TOUCH no click 19 focusin gotopage
+     NaN:NO TOUCH no click 18 focusin gotopage
+     (ms after the opening) -219:SPAN; -46:SPAN no click; -33:SPAN no click; 511:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 426:dogoto; 472:dialogbg no click; NaN:NO TOUCH no click; 459:dogoto; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; NaN:NO TOUCH no click; 434:dogoto; 475:dogoto; NaN:NO TOUCH no click; 476:dogoto; 481:dogoto; 485:dogoto; 488:dogoto; 561:dogoto; 603:dogoto (75393 ms)
