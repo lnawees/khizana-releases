@@ -354,3 +354,6 @@ all well
 memory: Khizana [47233]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [47241]: 64-bit    Footprint: 176 MB (16384 bytes per page) com.apple.WebKit.WebContent [52829]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
 == inside
 ok   home: 1 (24645 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402} (13908 ms)
+ok   read down: {"frames":462,"worst":428,"late":32,"from":0,"to":5851,"back":0,"backBy":0,"big":[[26,444],[27,263],[28,365],[270,163]]} (11273 ms)
+ok   read up: {"frames":622,"worst":761,"late":56,"from":5851,"to":0,"back":0,"backBy":0,"big":[[46,1064],[169,182],[347,1245]]} (16569 ms)
