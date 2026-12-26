@@ -42,3 +42,12 @@ all well
 memory: Khizana [95518]: 64-bit    Footprint: 62 MB (16384 bytes per page)     phys_footprint: 62 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [95520]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
 == handles
 ok   a book: 416 (9862 ms)
+ok   into it: {"r":382,"x":368.859375,"y":302.15625,"w":26.28125,"h":23,"t":"خطبة"} (4972 ms)
+ok   its first word of a line held: ["خطبة",{"s":""}] (2730 ms)
+FAIL its beginning moved up: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL its end moved down and in: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL the beginning drawn in from the edge: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (8806 ms)
+3 failed
+memory: Khizana [97037]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [97039]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
+== mushaf
