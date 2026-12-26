@@ -23,3 +23,10 @@ ok   «كتبي» as a list: the menu of a book down there: {"opens":"148 | 17 1
 ok   «ملاحظاتي», a thousand notes: opens 260 | 3 308 190 176 42 12 18 15, 36 rows (1770 ms)
 ok   «ملاحظاتي», thrown on and on: {"went":42116,"rows":372,"left":1698,"twice":0,"empty":0,"frames":796,"over34":77,"longest":1903} (44381 ms)
 ok   «أضف كتباً» of a shelf: opens 293 | 165 463 319 148 11 15 17 17, 24 rows (2194 ms)
+ok   its list thrown: {"rows":312,"at":14735,"of":16537,"open":true} (20652 ms)
+ok   a tick there: {"ticked":true,"same":true,"moved":0} (2564 ms)
+ok   a word typed there: {"rows":1,"first":"كتاب في الفقه وأصوله، الرقم 1777","at":0,"focus":"shelfq","q":"1777"} (6797 ms)
+ok   closed: true (1788 ms)
+1 failed
+memory: Khizana [67541]: 64-bit    Footprint: 115 MB (4096 bytes per page)     phys_footprint: 115 MB     phys_footprint_peak: 129 MB com.apple.WebKit.WebContent [67546]: 64-bit    Footprint: 125 MB (4096 bytes per page) 
+== pdf
