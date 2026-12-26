@@ -35,8 +35,9 @@ export default (d) => {
       await act(d, 'qtgo', { s: '1', a: '1' }); await wait(d, '.mushaf .mtext .mw'); await nap(3000);
       await act(d, 'qtverse', { v: '3' }); await wait(d, '.qt-head', 60e3); await nap(5000); return 'opened';
     }],
-    ...Object.keys(WAYS).map((k) => [k, way(k)]),
+    ...(process.env.PICTURE ? [] : Object.keys(WAYS)).map((k) => [k, way(k)]),
     ['a little further', async () => { await d.js(`document.getElementById('footway')?.remove(); document.querySelector('.dialog.shrdlg').scrollTop = 57; return 1`); await nap(800); return [rows('further'), await d.js(`return document.querySelector('.dialog.shrdlg').scrollTop`)]; }],
+    ['the picture', async () => { if (!process.env.PICTURE) return 'not now'; await way('whole')(); await d.js(`document.querySelector('.dialog.shrdlg').scrollTop = 0; return 1`); await nap(1500); d.sim('io', '$', 'screenshot', '--type=png', path.join(d.out, `store-${d.kind}-qiraat.png`)); return 1; }],
     ['and with whole sizes', async () => { await way('whole')(); await d.js(`document.querySelector('.dialog.shrdlg').scrollTop = 57; return 1`); await nap(800); return rows('further-whole'); }],
   ];
 };
