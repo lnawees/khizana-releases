@@ -12,3 +12,7 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == zoom
 ok   a book: 647 (18147 ms)
 ok   as it stands: {"can":true,"size":1,"pz":"","words":[165.9,389.1,77.5,34],"page":[0,402],"wide":false,"left":0,"top":151680,"tr":"","idx":262} (40 ms)
+ok   bigger by two fingers: {"was":[165.9,389.1,77.5,34],"frames":188,"late":16,"worst":281,"jump":14,"back":0,"seen":["0 0 389 166","572 0 389 166","971 0 389 166","1486 0 389 166","2063 0 389 166","2378 0 389 166","2827 1.22 382 158","3058 1.41 376 152","3294 1.54 372 148","3737 0 386 147","4053 0 386 147","4286 0 386 147","4519 0 386 147","4754 0 386 147","4836 0 386 147"],"now":{"can":true,"size":1.54,"pz":"1.54","words":[147.5,385.8,119.4,52],"page":[-108.1,619.1],"wide":true,"left":-109,"top":246276,"tr":"","idx":262}} (8140 ms)
+ok   bigger: {"can":true,"size":1.54,"pz":"1.54","words":[147.5,385.8,119.4,52],"page":[-108.1,619.1],"wide":true,"left":-109,"top":246276,"tr":"","idx":262} (1331 ms)
+ok   moved sideways: [-109,-109,262,262] (2826 ms)
+ok   down and up by flicks: [{"frames":425,"worst":184,"late":18,"from":246273,"to":251525,"back":0,"backBy":0,"big":[]},{"frames":355,"worst":214,"late":11,"from":251525,"to":247832,"back":0,"backBy":0,"big":[]}] (15519 ms)
