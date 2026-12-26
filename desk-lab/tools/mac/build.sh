@@ -5,6 +5,8 @@ cd "$KZ"
 git fetch -q --depth=1 origin "${REF:-claude/project-thread-miel2a}"
 git reset -q --hard FETCH_HEAD
 git log -1 --format='khizana %h %s'
+# (AFTER: a script that changes something of it first, for a trial of this lab alone)
+[ -z "$AFTER" ] || python3 "$AFTER" "$KZ"
 cd app
 cp "$TOOLS/mac/hook.js" ui/js/lab-hook.js
 sed -i '' 's#<script type="module" src="js/app.js">#<script src="js/lab-hook.js"></script><script type="module" src="js/app.js">#' ui/index.html
