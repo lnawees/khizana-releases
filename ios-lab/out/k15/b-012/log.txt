@@ -10,3 +10,13 @@ user	0m0.145s
 sys	0m0.135s
  6:38  up  4:45, 1 user, load averages: 11.55 44.10 65.21
 com.facebook.WebDriverAgentRunner.xctrunner: 75356
+
+An error was encountered processing the command (domain=IXUserPresentableErrorDomain, code=4):
+App installation failed: “مكتبة خزانة” Needs To Be Updated
+This app needs to be updated by the developer to work on this version of iPadOS.
+Failed to find matching arch for input file: /Users/runner/Library/Developer/CoreSimulator/Devices/ADA0173B-BDEF-47C4-86F7-5279B4F73EB3/data/Library/Caches/com.apple.mobile.installd.staging/temp.7hlLZ4/extracted/Payload/Khizana.app/Khizana
+Underlying error (domain=IXUserPresentableErrorDomain, code=4):
+	“مكتبة خزانة” Needs To Be Updated
+	This app needs to be updated by the developer to work on this version of iPadOS.
+the finger is started again
+com.facebook.WebDriverAgentRunner.xctrunner: 79129
