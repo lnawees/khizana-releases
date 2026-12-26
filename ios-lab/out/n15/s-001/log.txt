@@ -1,0 +1,28 @@
+ 7:12  up 7 mins, 1 user, load averages: 10.44 21.28 14.48
+4
+15032385536
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 4096 bytes)
+Pages free:                               42621.
+Pages active:                            996827.
+Pages inactive:                         1137248.
+Pages speculative:                      1166829.
+Pages throttled:                              0.
+Pages wired down:                        325026.
+Pages purgeable:                          20119.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+root              1025  67.8  0.2 35490704  32820   ??  R<    7:06AM   0:35.01 /var/folders/kl/lhh6k5f533nfshpqxfwsbm7r0000gn/T/provjobd3548691358
+runner            4254  26.5  0.2 34813300  31048   ??  R<    7:11AM   0:35.53 node rel/ios-lab/lab.mjs n15
+root               271  12.5  0.8 42197504 114268   ??  Us    7:05AM   1:46.84 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root               122  12.2  0.1 33707020  14440   ??  Ss    7:05AM   0:13.46 /usr/libexec/opendirectoryd
+runner            3733   7.8  0.2 33764316  23400   ??  U     7:10AM   0:06.49 /usr/libexec/duetexpertd
+runner            5242   2.3  0.0 34130872   1068   ??  S<s   7:12AM   0:00.01 bash /tmp/lab/bin/s-001/run.sh
+runner            1491   2.3  0.1 33702380  13652   ??  S     7:07AM   0:00.77 /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+root               111   1.8  0.3 33816088  43084   ??  Ss    7:05AM   0:54.16 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Support/mds
+runner            1201   1.4  0.6 36867108  85356   ??  R<    7:07AM   0:14.82 /Users/runner/actions-runner/cached/bin/Runner.Worker spawnclient 143 146
+root                88   1.0  0.1 33667916   7820   ??  Ss    7:05AM   0:11.90 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+runner             567   0.7  0.1 33801344  10780   ??  S     7:05AM   0:01.38 /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextSe
+runner            4876   0.5  0.1 33724588  10124   ??  S     7:11AM   0:00.58 /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/Catego
+root                83   0.4  0.2 33778848  25712   ??  Ss    7:05AM   0:05.16 /usr/libexec/logd
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
