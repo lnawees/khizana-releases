@@ -9,3 +9,105 @@ Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
 + cp D:/a/_temp/lab/rel/desk-lab/files/library.sqlite 'C:\Users\runneradmin\AppData\Roaming/Khizana/library.sqlite'
 + w books
 + bash D:/a/_temp/lab/bin/a-002/tools/win.sh books
+check: ok | version 0
+books 3
+pages 90
+annotations 3
+notes no such table: notes
+['كتاب التجربة الأول', 'كتاب التجربة الثاني', 'كتاب التجربة الثالث']
+++ cygpath -w D:/a/_temp/lab/pkg/Khizana-1.1.0-store.msix
++ P='D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix'
++ w install 'D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix'
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh install 'D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix'
+19:47:20 installed: KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy
++ w open
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh open
+19:47:21 the window came: Â«خزانةÂ»
++ sleep 12
++ w look 1-open
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh look 1-open
+D:\a\_temp\lab\out\a-002\1-open.png 1024x768
++ w who
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh who
+
+
+ProcessId      : 1732
+ExecutablePath : C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy\Khizana.exe
+CommandLine    : "C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy\Khizana.exe" 
+
+
+
+
++ w files
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh files
+19:47:35 the library: C:\Users\runneradmin\AppData\Roaming\Khizana
+
+Name               Length   LastWriteTime        
+----               ------   -------------        
+library.idx                 12/26/2026 7:47:25 PM
+library.sqlite     42909696 12/26/2026 7:47:31 PM
+library.sqlite-shm 32768    12/26/2026 7:47:25 PM
+library.sqlite-wal 6901032  12/26/2026 7:47:31 PM
+
+
+
+19:47:35 what the package keeps apart: C:\Users\runneradmin\AppData\Local\Packages\KhizanaLibrary.KhizanaLibrary_zfdfbthvpa2fy
+
+F                                     Length
+-                                     ------
+\Settings\roaming.lock                     0
+\Settings\settings.dat                  8192
+\SystemAppData\Helium\User.dat         16384
+\SystemAppData\Helium\UserClasses.dat   8192
+
+
+
+19:47:35 the window's own data:
+
+C:\Users\runneradmin\AppData\Local\org.khizanalibrary.app\EBWebView
+
+
+
++ w books
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh books
+check: ok | version 0
+books 3
+pages 90
+annotations 3
+notes no such table: notes
+['كتاب التجربة الأول', 'كتاب التجربة الثاني', 'كتاب التجربة الثالث']
++ w close
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh close
+19:47:36 closed
++ sleep 2
++ w files
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh files
+19:47:38 the library: C:\Users\runneradmin\AppData\Roaming\Khizana
+
+Name               Length   LastWriteTime        
+----               ------   -------------        
+library.idx                 12/26/2026 7:47:25 PM
+library.sqlite     42909696 12/26/2026 7:47:31 PM
+library.sqlite-shm 32768    12/26/2026 7:47:25 PM
+library.sqlite-wal 6901032  12/26/2026 7:47:31 PM
+
+
+
+19:47:39 what the package keeps apart: C:\Users\runneradmin\AppData\Local\Packages\KhizanaLibrary.KhizanaLibrary_zfdfbthvpa2fy
+
+F                                     Length
+-                                     ------
+\Settings\roaming.lock                     0
+\Settings\settings.dat                  8192
+\SystemAppData\Helium\User.dat         16384
+\SystemAppData\Helium\UserClasses.dat   8192
+
+
+
+19:47:39 the window's own data:
+
+C:\Users\runneradmin\AppData\Local\org.khizanalibrary.app\EBWebView           
+C:\Users\runneradmin\AppData\Roaming\org.khizanalibrary.app\.window-state.json
+
+
+
