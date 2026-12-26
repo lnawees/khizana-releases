@@ -97,3 +97,19 @@ ok   notes:
        15 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 2 went; 0 moved (5915 ms)
 ok   news: 
        7 ms: 0 there (5845 ms)
+ok   downloads: 
+       15 ms: 1 there (6191 ms)
+ok   settings: 
+       70 ms: 35 there (6201 ms)
+ok   soon: 
+       19 ms: 5 there (5968 ms)
+ok   drhome, again: 
+       104 ms: 57 there (6643 ms)
+all well
+memory: Khizana [39583]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 80 MB com.apple.WebKit.WebContent [39769]: 64-bit    Footprint: 144 MB (16384 bytes per page) 
+15:56:59.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:57:13.989 ["resize","820x811"]
+15:57:33.555 ["resize","820x1123"]
+15:58:02.996 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:58:04.035 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== beside
