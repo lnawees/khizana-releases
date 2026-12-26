@@ -16,3 +16,7 @@ ok   list: no covers, no words: 36|3 44 16 17   rows 192   plain: middle 16, ove
 ok   list: again: 29|3 88 17 15   rows 168   plain: middle 16, over 34: 20 of 159, longest 78   as rows come: 34 18 21 26 31 23 28 24 28 21 22   all 3592 (5839 ms)
 ok   pictures list: as it is: 74|8 105 67 2   rows 168   plain: middle 16, over 34: 20 of 159, longest 73   as rows come: 34 25 22 23 23 20 19 18 18 17 17   all 3330 (5915 ms)
 ok   pictures list: no covers: 21|0 31 32 17   rows 180   plain: middle 17, over 34: 0 of 158, longest 18   as rows come: 17 16 16 17 16 16 16 16 16 17 17 16   all 2816 (4829 ms)
+ok   pictures list: no words: 20|1 91 16 18   rows 168   plain: middle 16, over 34: 20 of 159, longest 93   as rows come: 17 17 19 24 23 24 24 23 18 26 35   all 3837 (5970 ms)
+ok   pictures list: no dots: 40|1 129 15 16   rows 180   plain: middle 16, over 34: 20 of 158, longest 72   as rows come: 22 27 22 21 24 23 25 26 25 28 22 25   all 3659 (5947 ms)
+ok   pictures list: no edges: 31|1 152 36 17   rows 168   plain: middle 16, over 34: 18 of 159, longest 96   as rows come: 20 16 18 18 29 68 20 21 20 72 23   all 3795 (6109 ms)
+ok   pictures list: words not cut: 24|1 140 16 20   rows 168   plain: middle 16, over 34: 22 of 159, longest 163   as rows come: 26 19 34 38 31 27 25 46 39 63 137   all 4393 (6668 ms)
