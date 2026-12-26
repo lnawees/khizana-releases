@@ -6,3 +6,50 @@ ok   a book’s window: {"box":{"x":320,"y":229,"w":540,"h":305,"sh":305,"ch":30
 ok   the side menu: a wide page has none (1055 ms)
 ok   a menu: {"box":{"x":302.578125,"y":170,"w":260,"h":211,"sh":209,"ch":209},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":288}} (13605 ms)
 ok   a held book’s menu: {"box":{"x":719,"y":160,"w":249.78125,"h":328,"sh":326,"ch":326},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":268}} (12845 ms)
+ok   the search’s suggestions: {"box":{"x":289,"y":98,"w":620,"h":256,"sh":306,"ch":254},"from":120,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":24}} (15331 ms)
+ok   a tap beside it closes it: [false,763,"BODY","reader"] (2430 ms)
+ok   a menu closed by a tap beside it: [null,["reader",null,null]] (4905 ms)
+ok   the page still moves: [0,1594] (3896 ms)
+ok   left upright: 1 (1768 ms)
+all well
+memory: Khizana [55671]: 64-bit    Footprint: 121 MB (16384 bytes per page)     phys_footprint: 121 MB     phys_footprint_peak: 137 MB com.apple.WebKit.WebContent [55735]: 64-bit    Footprint: 149 MB (16384 bytes per page) 
+03:49:55.602 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[2,0,12],\"title\":\"مقتل الحسين\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:50:00.925 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[2,0,12],\"title\":\"مقتل الحسين\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:50:23.266 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5397,\"n\":12,\"dy\":80.953125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:50:31.490 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","980x1342 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5397,\"n\":12,\"dy\":80.953125},\"title\":\"دعاء كميل\",\"
+03:50:51.646 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:50:57.000 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:51:03.638 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:51:13.159 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:51:22.496 ["hidden","490x1123","{\"run\":1798257069844,\"list\":[{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:51:28.906 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798257069844,\"list\":[{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:51:38.871 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:52:37.775 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:52:44.591 ["resize","820x811"]
+03:52:49.783 ["resize","820x811"]
+03:53:01.649 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:53:51.824 ["resize","820x811"]
+03:53:54.030 ["resize","820x1123"]
+03:54:37.133 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:55:54.433 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:56:19.038 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:56:32.039 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:56:40.982 ["resize","820x1148"]
+03:56:49.612 ["resize","820x1123"]
+03:57:09.975 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:57:35.664 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:58:03.735 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:59:28.284 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:59:55.853 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:00:45.532 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:02:15.337 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:02:18.846 ["resize","1180x763"]
+04:02:32.379 ["resize","820x1123"]
+04:02:36.212 ["resize","1180x763"]
+04:02:40.590 ["resize","820x1123"]
+04:02:46.594 ["resize","1180x763"]
+04:02:50.768 ["resize","820x1123"]
+04:03:04.332 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:04:11.794 ["resize","1180x366"]
+04:04:25.953 ["resize","1180x763"]
+04:04:36.894 ["resize","820x1123"]

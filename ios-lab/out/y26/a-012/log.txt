@@ -40,3 +40,11 @@ FAIL a menu: page: no answer from the page
 FAIL a held book’s menu: page: no answer from the page
 FAIL the search’s suggestions: page: no answer from the page
 FAIL the page still moves: page: no answer from the page
+9 failed
+memory: Khizana [55671]: 64-bit    Footprint: 116 MB (16384 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [55735]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== home
+no session: fetch failed
+FAIL home: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
