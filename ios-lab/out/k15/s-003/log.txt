@@ -1,9 +1,0 @@
- 1:57  up 4 mins, 1 user, load averages: 15.87 22.31 11.38
-total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
- %CPU %MEM ELAPSED COMMAND
-165.0  1.0   00:40 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -downloadPlatform iOS -buildVersion 17.5
- 46.1  0.2   00:02 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
- 40.9  2.9   00:29 /usr/local/opt/ruby@3.3/bin/ruby /usr/local/opt/ruby@3.3/bin/gem outdated
- 17.8  0.2   00:57 node rel/ios-lab/lab.mjs k15
-  5.5  0.1   03:14 /System/Library/PrivateFrameworks/CoreParsec.framework/parsecd
-  2.7  0.1   03:36 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
