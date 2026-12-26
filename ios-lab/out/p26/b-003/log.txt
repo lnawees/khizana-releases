@@ -118,3 +118,9 @@ ok   and back: {"widths":[860,820],"before":53.26,"first":53.26,"end":53.26,"far
 ok   at rest: {"widths":[820,860],"before":59.01,"first":59.04,"end":59.04,"far":[59.04,0],"speed":0,"frames":555} (13414 ms)
 ok   and back at rest: {"widths":[860,820],"before":61.16,"first":61.2,"end":61.2,"far":[61.2,0],"speed":0,"frames":552} (13106 ms)
 all well
+memory: Khizana [77806]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [77864]: 64-bit    Footprint: 143 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (11578 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (8913 ms)
+ok   pulled a little: comes back: [{"frames":91,"way":[836,843,849,856,863,866,872,875,881,883,848,845,842,840,839,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1591 ms)
+ok   pulled down: goes: [{"frames":94,"way":[836,860,886,913,941,970,998,1027,1054,1081,1104,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1650 ms)
