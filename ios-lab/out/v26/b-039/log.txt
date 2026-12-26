@@ -2,3 +2,4 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == pdflayers
 ok   Khizana: [820,1123,2] (6831 ms)
 ok   a PDF of a hundred pages: 13 (3889 ms)
+ok   as at 2.2: {"in":{"to":1778,"steps":7,"took":216,"gaps":[122,10,2,33,17,16,16,17,23,48,6,7,16,19,14,188,8,5,33]},"thrown":{"from":28248,"to":39827,"frames":338,"over34":33,"over100":10,"longest":170},"back":{"to":808,"steps":5,"took":299,"gaps":[47,55,65,97,35,47,4,1,32,16,17,17,17,16,17,16,17]}} (22221 ms)
