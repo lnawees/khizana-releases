@@ -20,3 +20,7 @@ ok   list: no shadow of the words: 74|4 87 15 32   rows 192   plain: middle 16, 
 ok   list: no cloth: 65|2 76 18 16   rows 192   plain: middle 16, over 34: 21 of 165, longest 73   as rows come: 177 185 161 173 154   all 4218 (6417 ms)
 ok   list: no ornaments: 67|6 93 36 13   rows 168   plain: middle 16, over 34: 21 of 166, longest 107   as rows come: 185 201 198 201   all 4485 (6769 ms)
 ok   list: no covers: 74|1 38 13 16   rows 192   plain: middle 16, over 34: 0 of 165, longest 20   as rows come: 41 56 39 44 60   all 2935 (5098 ms)
+ok   list: no words at all: 54|2 147 15 23   rows 192   plain: middle 16, over 34: 21 of 165, longest 115   as rows come: 275 298 284 306 351   all 5695 (8010 ms)
+ok   list: nothing painted: 95|6 39 17 16   rows 192   plain: middle 16, over 34: 0 of 165, longest 31   as rows come: 36 52 41 51 57   all 2968 (5229 ms)
+ok   list: rows beside each other: 86|6 91 17 17   rows 192   plain: middle 16, over 34: 20 of 165, longest 85   as rows come: 43 36 39 58 58   all 3886 (6156 ms)
+ok   list: rows kept apart: 56|2 94 33 16   rows 192   plain: middle 16, over 34: 21 of 165, longest 92   as rows come: 38 50 43 47 45   all 3965 (6277 ms)
