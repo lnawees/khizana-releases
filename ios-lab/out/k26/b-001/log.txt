@@ -212,3 +212,26 @@ FAIL its page alone: not there: .pager [data-act], .pager button «صفحة كا
 ok   by day: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios wbar fixed","letters":"24.052999px"} (4726 ms)
 ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios wbar fixed","letters":"24.052999px"} (3990 ms)
 FAIL and off: not there: .pager [data-act], .pager button «صفحة كاملة»
+FAIL letters 1.25: not there: [data-act=settings] «»
+FAIL letters 0.9: not there: [data-act=settings] «»
+FAIL letters 1: not there: [data-act=settings] «»
+5 failed
+memory: Khizana [31068]: 64-bit    Footprint: 88 MB (4096 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [31351]: 64-bit    Footprint: 81 MB (4096 bytes per page) 
+02:29:03.921 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","744x1076 screen 744x1133 dpr 2 vv 1"]
+02:30:12.433 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","744x1076 screen 744x1133 dpr 2 vv 1"]
+02:30:14.961 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","744x1076 screen 744x1133 dpr 2 vv 1"]
+02:30:17.877 ["warn","[TAURI] Couldn't find callback id 2315924625. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:30:18.032 ["warn","[TAURI] Couldn't find callback id 182868156. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:30:18.084 ["warn","[TAURI] Couldn't find callback id 70927780. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:28.462 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","744x1076 screen 744x1133 dpr 2 vv 1"]
+02:32:34.091 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+02:35:04.916 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+02:36:11.574 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+02:38:55.619 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+02:40:13.115 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+02:40:52.815 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+02:41:19.034 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1133x687 screen 744x1133 dpr 2 vv 1"]
+
+real	13m56.107s
+user	0m27.246s
+sys	0m24.770s
