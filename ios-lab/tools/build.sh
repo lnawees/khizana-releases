@@ -3,7 +3,7 @@
 . "$TOOLS/xcodegen.sh"
 set -e
 cd "$KZ"
-git fetch -q --depth=1 origin claude/project-thread-6phqo4
+git fetch -q --depth=1 origin "${REF:-claude/project-thread-6phqo4}"   # (REF: another branch of khizana)
 git reset -q --hard FETCH_HEAD
 git log -1 --format='khizana %h %s'
 [ -z "$NOTES" ] || python3 "$TOOLS/notes.py" app/ios/plugin/ios/Sources/KhizanaPlugin.swift "$NOTES"
