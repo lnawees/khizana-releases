@@ -122,3 +122,13 @@ ok   the first page and the last: [{"value":0,"max":357,"label":"١ / ٣٥٨","p
 ok   drawn quickly from far beside its circle: {"value":108,"max":357,"label":"١٠٩ / ٣٥٨","page":108,"focus":false,"jump":"عُد إلى ص ٣٥٨ ","box":[116,690,236,30],"thumb":[277,705]} (2908 ms)
 ok   a flick up that begins on the line: {"page":[108,108],"value":[108,108],"went":0} (3578 ms)
 ok   a slow finger up from the line: {"page":[108,108],"value":[108,108],"went":0} (4142 ms)
+ok   a flick up that begins on its circle: {"page":[108,108],"value":[108,108],"went":0} (3563 ms)
+ok   a tap on the line, the finger slipping a little: {"value":272,"max":357,"label":"٢٧٣ / ٣٥٨","page":272,"focus":false,"jump":"عُد إلى ص ١٠٩ ","box":[116,690,236,30],"thumb":[176,705]} (3065 ms)
+all well
+memory: Khizana [6442]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [6464]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (5559 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (4926 ms)
+ok   pulled a little: comes back: [{"frames":85,"way":[491,494,501,504,511,524,533,538,502,500,497,495,494,493,492,491]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1615 ms)
+ok   pulled down: goes: [{"frames":88,"way":[491,515,568,625,653,709,735,760,768,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1585 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3441 ms)
