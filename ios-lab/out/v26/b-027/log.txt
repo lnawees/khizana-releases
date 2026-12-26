@@ -10,3 +10,11 @@ memory: Khizana [93816]: 64-bit    Footprint: 79 MB (16384 bytes per page)     p
 ok   a book: 491 (10731 ms)
 ok   into it: {"r":790,"x":765.314453125,"y":508.890625,"w":49.37109375,"h":34,"t":"التوسع"} (4877 ms)
 ok   its first word of a line held: ["التوسع",{"s":"التوسع","first":[790,492,526],"last":[741,492,526],"bar":1,"page":"reader"}] (2833 ms)
+ok   its beginning moved up: ["التوسع",{"s":" و بعد ذلك تطورت دلالة الكلمة من الإستعمال في المعاني المادية المحسوسة التي ذكرت","first":[790,454,491],"last":[741,492,526],"bar":1,"page":"reader"}] (4542 ms)
+ok   its end moved down and in: [" و بعد ذلك تطورت دلالة الكلمة من الإستعمال في المعاني المادية المحسوسة التي ذكرت",{"s":" و بعد ذلك تطورت دلالة الكلمة من الإستعمال في المعاني المادية المحسوسة التي ذكرت","first":[790,454,491],"last":[764,529,563],"bar":1,"page":"reader"}] (4439 ms)
+ok   the beginning drawn in from the edge: [" و بعد ذلك تطورت دلالة الكلمة من الإستعمال في المعاني المادية المحسوسة التي ذكرت",{"s":"ت دلالة الكلمة من الإستعمال في المعاني المادية المحسوسة التي ذكرت في أعلاه إلى ا","first":[52,455,489],"last":[764,529,563],"bar":1,"page":"reader"}] (2905 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (6929 ms)
+all well
+memory: Khizana [94573]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [94586]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== drag
+ok   a book: 613 (12000 ms)
