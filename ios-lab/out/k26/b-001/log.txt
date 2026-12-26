@@ -200,3 +200,9 @@ memory: Khizana [25001]: 64-bit    Footprint: 84 MB (4096 bytes per page)     ph
 == wins
 ok   a book: 1486 (14184 ms)
 ok   left by «رجوع»: [["library",null,"finger",[]],[],["library",null,"finger",[]]] (6599 ms)
+FAIL the count: not there: .ab-wins «»
+FAIL back into the book: not there: .wsheet .wcard:not(.on) [data-act=winto] «»
+ok   closed by its ✕: ["library",null,"finger",["toast undo winnote: أُغلق «مقتل الحسين» أعده "]] (4157 ms)
+2 failed
+memory: Khizana [28461]: 64-bit    Footprint: 86 MB (4096 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [28592]: 64-bit    Footprint: 93 MB (4096 bytes per page) 
+== looks
