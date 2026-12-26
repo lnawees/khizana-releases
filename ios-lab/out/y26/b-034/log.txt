@@ -40,3 +40,8 @@ ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","ov
 ok   the متن by scrolling: {"whole":false,"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[12,0,0,0],"21.00":[16,0,0,0],"14.70 (last)":[3,0,0,0]}} (19 ms)
 ok   its whole pages: [{"top":6,"ps":"21px","tall":[1148,1148],"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[7,0,0,0],"21.00":[7,0,0,0]}},{"top":7,"ps":"21px","tall":[1148,1148],"by":{"21.00":[9,0,0,0],"21.00 (last)":[5,0,0,0],"14.70 (last)":[3,0,0,0]}},{"top":8,"ps":"21px","tall":[1148,1148],"by":{"22.26 (last)":[2,0,0,0],"21.00 (last)":[6,0,0,0],"21.00":[8,0,0,0],"14.70 (last)":[1,0,0,0]}},{"top":9,"ps":"21px","tall":[1148,1148],"by":{"22.26 (last)":[1,0,0,0],"21.00":[8,0,0,0],"21.00 (last)":[4,0,0,0],"14.70 (last)":[5,0,0,0]}},{"top":10,"ps":"21px","tall":[1148,1148],"by":{"22.26 (last)":[3,0,0,0],"21.00 (last)":[2,0,0,0],"21.00":[11,0,0,0],"14.70 (last)":[4,0,0,0]}}] (8908 ms)
 all well
+memory: Khizana [49070]: 64-bit    Footprint: 100 MB (16384 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [49199]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n٨","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:السيرة والتاريخ\n٨","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (9339 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (4693 ms)
+ok   books: {"off":[],"wide":0,"top":0} (8433 ms)
