@@ -10,3 +10,12 @@ drwxr-xr-x   5 runner  staff       160 Dec 26 02:46 LaunchScreen.storyboardc
 -rw-r--r--  1 runner  wheel  18176238 Dec 26 02:46 /tmp/lab/out/b-002/app.zip
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == killsize
+       02:47:31.237 ended 820.0x1123.0 of 820.0 state 2
+       02:47:32.887 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       02:47:32.889 reload 820.0x1123.0 of 820.0 state 2
+       02:47:33.201 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       02:47:35.731 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       02:47:40.816 '
+       02:47:28.312 ["hidden","490x1123","{\"run\":1798253238034,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       02:47:35.058 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798253238034,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   A0: {"killed":1,"ms":1918,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3240661,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3254902,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3254902,"vis":"visible"}} (39867 ms)
