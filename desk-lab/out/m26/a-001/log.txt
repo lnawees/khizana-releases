@@ -884,3 +884,34 @@ added 2 packages in 2s
    Compiling p256 v0.13.2
    Compiling zstd v0.13.6
    Compiling khizana v1.1.0 (/Users/runner/work/khizana-releases/khizana-releases/app/src-tauri)
+   Compiling chardetng v1.0.0
+   Compiling cfb v0.17.0
+   Compiling objc2-core-location v0.3.2
+   Compiling sha1_smol v1.0.1
+   Compiling khizana-core v0.1.0 (/Users/runner/work/khizana-releases/khizana-releases/core)
+   Compiling objc2-user-notifications v0.3.2
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core/src/net/http.rs:377:33
+    |
+377 |         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |                                 ^^^^^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+    |
+377 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+377 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core/src/net/http.rs:380:33
+    |
+380 | ...   let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000...
+    |                               ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+380 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+380 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+    |
+
