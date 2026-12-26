@@ -53,3 +53,4 @@ ok   a book: {"view":"reader","book":"مقتل الحسين","idx":423,"dy":-135
 ok   out of sight, ended, seen again: {"ms":4831,"was":{"view":"reader","book":"مقتل الحسين","idx":423,"dy":-1357,"n":-1,"back":"library","wins":["*here"],"words":"٤٢٢ مقتل الحسين مواضيع الكتاب تصدير الكتاب ٥ نهضة الحسين ( ع","run":1798253546922,"born":1798253551569},"at":{"view":"reader","book":"مقتل الحسين","idx":423,"dy":-1357,"n":-1,"back":"","wins":["*here"],"words":"٤٢٢ مقتل الحسين مواضيع الكتاب تصدير الكتاب ٥ نهضة الحسين ( ع","run":1798253546922,"born":1798253572068}} (15148 ms)
 FAIL and it answers a finger: it does not move
 ok   another book opened in a window behind it: ["*here","waits: اللهوف في قتلى الطفوف"] (15037 ms)
+ok   the one behind it: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":12,"dy":61,"n":-1,"back":"","wins":["reader","*here"],"words":"اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله","run":1798253546922,"born":1798253593243} (3606 ms)
