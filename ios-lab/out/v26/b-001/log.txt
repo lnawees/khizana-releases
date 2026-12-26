@@ -32,3 +32,31 @@ real	1m46.727s
 user	0m0.255s
 sys	0m0.305s
  9:01  up 12 mins, 1 user, load averages: 39.50 148.21 100.78
+com.facebook.WebDriverAgentRunner.xctrunner: 23602
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 08:53:49",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.8"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+/tmp/given/Khizana.app
+installed /tmp/given/Khizana.app
+== first
