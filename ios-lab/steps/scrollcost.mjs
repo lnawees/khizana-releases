@@ -17,8 +17,8 @@ const WAYS = {
   'rows out of sight left out': 'main .grid > * { content-visibility: auto; contain-intrinsic-size: auto 260px; } main .booklist > * { content-visibility: auto; contain-intrinsic-size: auto 80px; }',
 };
 const some = (process.env.WAYS || '').split('|').filter(Boolean);
-const roll = (view, css) => `${P} ${BOOKS} document.querySelector('#labcss')?.remove(); const st = document.createElement('style'); st.id = 'labcss'; st.textContent = ${JSON.stringify(css)}; document.head.append(st);
-  home({ ask: false }); await nap(500); S.libView = '${view}'; let t = performance.now(); act('mybooks'); const js = Math.round(performance.now() - t), first = await gaps(4); await nap(700);
+const roll = (view, css) => `${P} document.querySelector('#labcss')?.remove(); const st = document.createElement('style'); st.id = 'labcss'; st.textContent = ${JSON.stringify(css)}; document.head.append(st);
+  home({ ask: false }); await nap(700); for (let i = 0; i < 9 && S.books.length !== 1000; i++) { ${BOOKS} await nap(400); } S.libView = '${view}'; let t = performance.now(); act('mybooks'); const js = Math.round(performance.now() - t), first = await gaps(4); await nap(700);
   const plain = [], grown = []; let n = rows().length; t = performance.now(); const t0 = t;
   for (let i = 0; i < 170; i++) { scrollTo(0, scrollY + 90); await new Promise((r) => requestAnimationFrame(r)); const x = performance.now(), m = rows().length; (m === n ? plain : grown).push(Math.round(x - t)); n = m; t = performance.now(); }
   const mid = (l) => l.slice().sort((a, b) => a - b)[l.length >> 1], sum = (l) => l.reduce((a, b) => a + b, 0);
