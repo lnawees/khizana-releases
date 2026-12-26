@@ -8,3 +8,6 @@ FAIL 1 near: its beginning after 900 ms: {"still":null,"went":null,"n":0,"ev":"0
 ok   2 as: its end after 900 ms: {"n":341,"ev":"0 start 2 | 14 move 5 | 240 sel 329 | 333 move 4 | 374 sel 330 | 431 move 13 | 1023 sel 333 | 1030 move 6 | 1116 sel 335 | 1130 move 6 | 1224 sel 336 | 1244 move 6 | 1316 sel 338 | 1330 move 5"} (7882 ms)
 FAIL 2 as: its beginning after 900 ms: {"still":null,"went":null,"n":0,"ev":"0 start 0 | 43 move 47 | 1744 end 0 | 1746 sel 0"}
 ok   2 near: its end after 900 ms: {"n":341,"ev":"0 start 2 | 13 move 5 | 232 sel 329 | 327 move 3 | 365 sel 330 | 430 move 13 | 1014 sel 333 | 1029 move 6 | 1113 sel 335 | 1129 move 6 | 1214 sel 336 | 1229 move 6 | 1314 sel 338 | 1337 move 5"} (8179 ms)
+FAIL 2 near: its beginning after 900 ms: {"still":null,"went":null,"n":0,"ev":"0 start 0 | 61 move 40 | 1761 end 0 | 1763 sel 0"}
+ok   3 as: its end after 900 ms: {"n":341,"ev":"0 start 2 | 30 move 5 | 249 sel 329 | 339 move 3 | 392 sel 330 | 450 move 11 | 1030 sel 333 | 1045 move 5 | 1132 sel 335 | 1144 move 5 | 1231 sel 336 | 1249 move 6 | 1330 sel 338 | 1345 move 4"} (7221 ms)
+FAIL 3 as: its beginning after 900 ms: {"still":null,"went":null,"n":0,"ev":"0 start 0 | 62 move 47 | 1765 end 0 | 1767 sel 0"}
