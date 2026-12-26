@@ -29,3 +29,15 @@ ok   «المعاجم اللغوية»: ["opens 16 | 2 59 43 22 17 17 17 15 17 1
 ok   «القرآن الكريم بالقراءات»: ["opens 22 | 2 51 224 68 80 76 65 42 20 7   goes 92 | 2 256 32 17 16 17 17 17 16 17","opens 68 | 5 61 32 16 17 17 16 17 17 17   goes 79 | 2 217 33 16 17 17 16 17 16 19","opens 46 | 6 28 16 17 17 16 17 17 16 17   goes 151 | 1 214 33 17 16 17 17 16 17 16"] (7457 ms)
 ok   a book: 8314 (3210 ms)
 ok   the book scrolled: {"went":14400,"pages":22,"over34":[54,48,50,52,43,41,50,61,42,37,47,58],"longest":61,"middle":17} (4408 ms)
+ok   the book scrolled on: {"went":14400,"pages":24,"over34":[47,47,67,38,63,39,66,60,53,37,51,60,44,47],"longest":67,"middle":17} (4384 ms)
+ok   and on: {"went":14400,"pages":24,"over34":[58,47,70,35,40,75,41,41,40,52,45,53,64],"longest":75,"middle":17} (4372 ms)
+all well
+memory: Khizana [4603]: 64-bit    Footprint: 99 MB (16384 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [4605]: 64-bit    Footprint: 167 MB (16384 bytes per page) 
+20:01:08.537 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:02:00.945 ["resize","402x504"]
+20:04:13.248 ["resize","402x778"]
+20:04:56.000 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:05:00.990 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:10:07.105 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:11:15.067 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:12  up 57 mins, 1 user, load averages: 119.07 320.63 390.11
