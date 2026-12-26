@@ -244,3 +244,17 @@ ok   a double tap: [{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكت
 memory: Khizana [62015]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 91 MB com.apple.WebKit.WebContent [62367]: 64-bit    Footprint: 180 MB (16384 bytes per page) 
 == quick
 ok   home: 1 (11187 ms)
+ok   a book of the library’s: its window, and close: NOT WELL 12
+     141:dialogbg no click 141 touchstart dialogbg
+     222:dialogbg no click 222 touchstart dialogbg
+     143:dialogbg no click 143 touchstart dialogbg
+     151:dialogbg no click 151 touchstart dialogbg | 218 touchend dialogbg
+     172:dialogbg no click 172 touchstart dialogbg
+     140:dialogbg no click 140 touchstart dialogbg
+     222:dialogbg no click 222 touchstart dialogbg
+     149:dialogbg no click 149 touchstart dialogbg
+     204:dialogbg no click 204 touchstart dialogbg
+     150:dialogbg no click 150 touchstart dialogbg
+     122:dialogbg no click 122 touchstart dialogbg
+     154:dialogbg no click 154 touchstart dialogbg
+     (ms after the opening) -171:hrow hm-row no click; -29:hrow hm-row click homeklib; 122:dialogbg no click; 129:dialogbg; 140:dialogbg no click; 141:dialogbg no click; 143:dialogbg no click; 149:dialogbg no click; 150:dialogbg no click; 151:dialogbg no click; 154:dialogbg no click; 172:dialogbg no click; 174:dialogbg; 181:dialogbg click netcardclose; 204:dialogbg no click; 209:netcardclose; 222:dialogbg no click; 222:dialogbg no click; 222:netcardclose; 258:dialogbg click netcardclose; 270:netcardclose; 272:dialogbg click netcardclose; 286:netcardclose; 328:netcardclose; 348:netcardclose; 351:netcardclose (63381 ms)
