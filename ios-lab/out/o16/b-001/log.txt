@@ -127,3 +127,10 @@ ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3194 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (14854 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (6569 ms)
+ok   a flick through all the books: {"frames":106,"worst":1479,"late":48,"from":0,"to":11278,"back":1,"backBy":3,"big":[[45,1742],[46,1036],[47,186],[53,1162],[54,977],[55,926]]} (18941 ms)
+ok   what stands there: {"top":11278,"pics":[368,368,368,368,368,368,368,368,368,368,368,368]} (2678 ms)
+all well
+memory: Khizana [98092]: 64-bit    Footprint: 117 MB (4096 bytes per page)     phys_footprint: 117 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [98097]: 64-bit    Footprint: 153 MB (4096 bytes per page) 
+== glass
+ok   Khizana: {"page":[810,1060],"screen":[810,1080],"env":"0px 0px 0px 0px","cls":"touchsel android ios phone ptr-top","mushaf":null,"drawn":null,"foot":null,"pager":null,"top":"0,0,810,58","sheet":null,"sizes":[]} (9695 ms)
+ok   the Quran, its page alone: {"page":[810,1080],"screen":[810,1080],"env":"0px 0px 0px 0px","cls":"touchsel android ios phone fixed bover mfull mglass","mushaf":"0,0,810,1080","drawn":"21|||01white|mph||@810x1080@2","foot":"134,1051,662,1066","pager":"0,1080,810,1179","top":"0,-56,810,0","sheet":null,"sizes":["4598:810x1080"]} (6476 ms)
