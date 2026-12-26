@@ -20,3 +20,20 @@ ok   welcome: 200:1 400:1 600:1 700:1 800:1 1000:1 1300:1 200:1 400:1 600:1 700:
 all well
 memory: Khizana [29739]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [29870]: 64-bit    Footprint: 135 MB (16384 bytes per page) 
 == boxes
+FAIL a book, at a page of text: not there: main [data-act=open] «»
+FAIL a word marked: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL the mark touched: its colours: not there: .ann-hl «»
+FAIL another colour: page: null is not an object (evaluating 'document.querySelector('.ann-hl').style') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL a note written: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL the note touched: not there: .ann-note «»
