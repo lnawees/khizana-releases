@@ -17,3 +17,4 @@ ok   a book: {"value":9,"max":101,"label":"٣ / ٩٥","page":9,"focus":false,"ju
 ok   a tap at a quarter of the way: {"value":23,"max":101,"label":"١٧ / ٩٥","page":23,"focus":false,"jump":"عُد إلى ص ٣ ","box":[116,675,224,30],"thumb":[285,690]} (6428 ms)
 ok   drawn by its circle to the middle: {"value":51,"max":101,"label":"٤٥ / ٩٥","page":51,"focus":false,"jump":"عُد إلى ص ١٧ ","box":[116,675,224,30],"thumb":[227,690]} (15617 ms)
 ok   drawn from beside its circle: {"value":84,"max":101,"label":"٧٨ / ٩٥","page":84,"focus":false,"jump":"عُد إلى ص ٤٥ ","box":[116,675,224,30],"thumb":[159,690]} (6810 ms)
+ok   read on: it follows: [84,{"value":91,"max":101,"label":"","page":91,"focus":false,"jump":"","box":[116,796,224,30],"thumb":[145,811]}] (27898 ms)
