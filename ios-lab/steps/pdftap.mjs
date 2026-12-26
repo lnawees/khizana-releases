@@ -1,5 +1,5 @@
 // A double tap in a PDF, in and back, filmed with one way of moving the pages after another. A square at the foot changes its colour two frames
-// before each tap, so that the film itself says how long the pages stood.   WAYS=now,small,old
+// before each tap, so that the film itself says how long the pages stood.   WAYS=now,small,keep,old
 import { execFileSync, spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -17,7 +17,8 @@ const film = async (d, name, move) => {
 };
 const SET = (way) => `const A = window.__A ||= Element.prototype.animate; const s = (k) => +/scale\\(([\\d.]+)\\)/.exec(k.transform)[1];
   let m = document.getElementById('lab-mark'); if (!m) { m = document.createElement('div'); m.id = 'lab-mark'; m.style.cssText = 'position:fixed;left:0;bottom:0;width:60px;height:60px;z-index:99999;background:#fff;will-change:transform'; document.body.append(m); }
-  Element.prototype.animate = ${way === 'now' ? 'A' : way === 'small' ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
+  Element.prototype.animate = ${way === 'now' ? 'A' : way === 'keep' ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
+    this.style.transform = k[0].transform; return A.call(this, k, { ...o, fill: 'forwards' }); }` : way === 'small' ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
     if (s(k[1]) > s(k[0])) this.style.transform = k[0].transform; return A.call(this, k, { ...o, fill: 'forwards' }); }` : `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
     const n = (x) => x.transform.match(/-?[\\d.]+/g).map(Number), a = n(k[0]), b = n(k[1]), t0 = performance.now(), r = { cancel() { r.off = true; }, onfinish: null };
     const f = (now) => { if (r.off) return; const p = Math.min(1, (now - t0) / 220), e = 1 - (1 - p) ** 3, v = a.map((x, i) => x + (b[i] - x) * e); this.style.transform = 'translate(' + v[0] + 'px, ' + v[1] + 'px) scale(' + v[2] + ')'; if (p < 1) requestAnimationFrame(f); else r.onfinish?.(); };
