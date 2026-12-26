@@ -117,3 +117,5 @@ memory: Khizana [5612]: 64-bit    Footprint: 160 MB (4096 bytes per page)     ph
 11:11:02.509 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 == killedlog
 ok   the program: 1 (9361 ms)
+ok   a long prayer: 1 (5431 ms)
+ok   the prayer, ended, seen again (1): {"was":[3,-42.6,1708,9249],"seen":[[5553,3,-42.6,1708,9288],[6271,3,-42.6,1708,9249]]} (19227 ms)
