@@ -13,3 +13,6 @@ ok   list: corners alike: 32|3 93 17 16   rows 180   plain: middle 16, over 34: 
 ok   list: corners alike, words not cut: 42|4 97 17 16   rows 168   plain: middle 16, over 34: 20 of 159, longest 59   as rows come: 25 19 19 20 19 28 18 20 22 19 26   all 3200 (5506 ms)
 ok   list: no shadow: 34|3 51 18 14   rows 180   plain: middle 16, over 34: 0 of 158, longest 33   as rows come: 27 23 20 23 22 18 19 19 36 30 22 25   all 2858 (5044 ms)
 ok   list: no covers, no words: 36|3 44 16 17   rows 192   plain: middle 16, over 34: 0 of 157, longest 33   as rows come: 24 34 17 17 25 30 19 18 23 24 17 24 22   all 2851 (5033 ms)
+ok   list: again: 29|3 88 17 15   rows 168   plain: middle 16, over 34: 20 of 159, longest 78   as rows come: 34 18 21 26 31 23 28 24 28 21 22   all 3592 (5839 ms)
+ok   pictures list: as it is: 74|8 105 67 2   rows 168   plain: middle 16, over 34: 20 of 159, longest 73   as rows come: 34 25 22 23 23 20 19 18 18 17 17   all 3330 (5915 ms)
+ok   pictures list: no covers: 21|0 31 32 17   rows 180   plain: middle 17, over 34: 0 of 158, longest 18   as rows come: 17 16 16 17 16 16 16 16 16 17 17 16   all 2816 (4829 ms)
