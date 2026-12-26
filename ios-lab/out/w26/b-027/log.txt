@@ -94,3 +94,6 @@ ok   a book, at a page of text: 778 (18158 ms)
 ok   a word marked: ["الكنز",{"marks":[["ann-hl","الأفضل","var(--hl-purple)"],["ann-hl","الكنز","var(--hl-green)"],["ann-note","الدفين",""]],"sel":"","over":""}] (6761 ms)
 ok   the mark touched: its colours: {"marks":[["ann-hl","الأفضل","var(--hl-purple)"],["ann-hl","الكنز","var(--hl-green)"],["ann-note","الدفين",""]],"sel":"","over":"لون التظليل «الأفضل» إضافة ملاحظة إزالة التظليل "} (2711 ms)
 FAIL another colour: not there: [data-act=annrecolour]:not([aria-pressed=true]):not(.on):last-of-type «»
+FAIL a note written: waited 6000 ms: return !!document.querySelector('.selbar button')
+FAIL the note touched: not there: .ann-note «»
+FAIL a page gone to: not there: [data-act=gotodlg] «»
