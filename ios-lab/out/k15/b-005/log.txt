@@ -315,3 +315,10 @@ ok   a book: 684 (11583 ms)
 ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5693 ms)
 ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي اصول البحث اصول البحث صفحة م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي ص م١ "]] (3008 ms)
 ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:اصول البحث اصول البحث صفحة م١ اصول البحث","winclose:","winto:اصول البحث صفحة م١ اصول البحث تأليف الشي"],["reader","٢","finger",[]]] (2835 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «اصول البحث» أعده "]] (3012 ms)
+all well
+memory: Khizana [17853]: 64-bit    Footprint: 76 MB (4096 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [17878]: 64-bit    Footprint: 90 MB (4096 bytes per page) 
+== picker
+ok   home: 1 (5262 ms)
+ok   the window of files: {"y":69,"x":0,"width":393,"height":108} (9731 ms)
+ok   drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting"] (5913 ms)
