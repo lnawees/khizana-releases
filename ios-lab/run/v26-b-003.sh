@@ -1,1 +1,1 @@
-bash "$TOOLS/go.sh" phone press looks pdf wins picker killed asleep leaf whole lines monkey
+bash "$TOOLS/go.sh" phone held seltap grab mushaf turn sheets keys inside slip behind

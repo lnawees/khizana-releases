@@ -1,2 +1,3 @@
-# the rest of the walks
-bash "$TOOLS/go.sh" phone handles held seltap grab mushaf turn sheets keys boxes inside slip behind
+# the last build: every walk again
+bash "$TOOLS/app.sh" take w26/c-005
+WAYS=shelf,welcome bash "$TOOLS/go.sh" phone -i lost2 boxes notetap home pages reader slide zoom handles
