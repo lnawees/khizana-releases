@@ -49,3 +49,9 @@ ok   moved sideways: [-333,-406,150,150] (4592 ms)
 ok   down and up by flicks: [{"frames":427,"worst":828,"late":33,"from":101585,"to":107007,"back":0,"backBy":0,"big":[[52,438],[54,762],[55,330],[191,561],[193,367],[194,309]]},{"frames":457,"worst":600,"late":25,"from":107007,"to":103191,"back":0,"backBy":0,"big":[[63,373],[64,423],[65,481],[66,254],[209,382],[211,367]]}] (29333 ms)
 ok   a word held in it: {"held":{"x":463.8412804412842,"y":334.3593910217285,"t":") وثبوا على دار ابن زياد ونهبوا أمواله وخيله وقتلوا غلمانه وكسروا حبسه"},"sel":{"s":"أمواله","words":[451,308,63,52],"bar":[135,986,540,62]}} (4641 ms)
 ok   let go:  (2259 ms)
+ok   smaller by two fingers: {"was":[42.4,422.4,473.5,52],"frames":143,"late":18,"worst":517,"jump":1,"back":4,"seen":["0 0 422 42","549 0 422 42","1132 0 422 42","1633 0 422 42","2115 0 422 42","2628 0 422 42","2800 0 422 42","3284 0 422 42","3783 0 422 42","4283 0 422 42","4482 0 422 42","5189 0.5 421 114","6498 0 421 114","6666 0 421 114"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[114.2,421.1,236.8,27],"page":[93,624],"wide":false,"left":0,"top":50214,"tr":"","idx":151}} (6827 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[114.2,421.1,236.8,27],"page":[93,624],"wide":false,"left":0,"top":50214,"tr":"","idx":151} (1675 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[25,1660.4,306.4,34],"page":[5,800],"wide":false,"left":0,"top":50227,"tr":"","idx":149} (1039 ms)
+all well
+memory: Khizana [47352]: 64-bit    Footprint: 142 MB (4096 bytes per page)     phys_footprint: 142 MB     phys_footprint_peak: 221 MB com.apple.WebKit.WebContent [47381]: 64-bit    Footprint: 136 MB (4096 bytes per page) 
+== wins
