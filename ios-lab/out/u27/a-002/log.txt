@@ -54,3 +54,4 @@ ok   out of sight, ended, seen again: {"ms":4831,"was":{"view":"reader","book":"
 FAIL and it answers a finger: it does not move
 ok   another book opened in a window behind it: ["*here","waits: اللهوف في قتلى الطفوف"] (15037 ms)
 ok   the one behind it: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":12,"dy":61,"n":-1,"back":"","wins":["reader","*here"],"words":"اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله","run":1798253546922,"born":1798253593243} (3606 ms)
+FAIL a long prayer: not where it was: {"was":{"view":"adiya","book":null,"idx":null,"dy":-128,"n":11,"back":"reader","wins":["reader","*here"],"words":"اللهُمَّ إِنِّي أَتَقَرَّبُ إِلَيْكَ بِذِكْرِكَ وَأَسْتَشْفِ","run":1798253546922,"born":1798253593243},"at":{"view":"adiya","book":null,"idx":null,"dy":-163,"n":11,"back":"library","wins":["waits: مقتل الحسين","*here"],"words":"اللهُمَّ إِنِّي أَتَقَرَّبُ إِلَيْكَ بِذِكْرِكَ وَأَسْتَشْفِ","run":1798253546922,"born":1798253623512}}
