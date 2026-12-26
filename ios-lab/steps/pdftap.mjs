@@ -24,6 +24,7 @@ const SET = (way) => `const A = window.__A ||= Element.prototype.animate; const 
   Element.prototype.animate = ${/^css/.test(way) ? 'A' : /held|once/.test(way) ? `function (k, o) { if (!this.classList.contains('pdfpages') || s(k[1]) > s(k[0])) return A.call(this, k, o);
     if (${/up/.test(way)}) this.style.transform = this.style.transform.replace(/scale\\(([\\d.]+)\\)/, (x, v) => 'scale(' + v * 1.01 + ')');
     if (${/out/.test(way)}) { const v = this.parentElement.getBoundingClientRect(), all = [...this.querySelectorAll('.pg')], end = this.style.transform; const inIt = all.filter((g) => { const r = g.getBoundingClientRect(); return r.bottom > v.top && r.top < v.bottom; }); for (const g of all) if (!inIt.includes(g)) { g.style.display = 'none'; setTimeout(() => { g.style.display = ''; }, 900); } }
+    if (${/ease/.test(way)}) o = { ...o, easing: 'cubic-bezier(.4, 0, .2, 1)' };
     if (${/^once/.test(way)}) return A.call(this, k, o);
     const pe = this, h = A.call(pe, [k[0], k[0]], { duration: 5000, fill: 'both' }), r = { onfinish: null, cancel() { r.off = true; h.cancel(); r.an?.cancel(); } };
     requestAnimationFrame(() => requestAnimationFrame(() => { if (r.off) return; r.an = A.call(pe, k, o); r.an.onfinish = () => r.onfinish?.({ target: r }); h.cancel(); }));
