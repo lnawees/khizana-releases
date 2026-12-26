@@ -127,3 +127,8 @@ ok   flicks down: {"frames":418,"worst":6014,"late":53,"from":3662,"to":18070,"b
 ok   sharp again: {"bar":"× › من ٢٩٢ ‹ ","top":18070,"left":0,"h":158024,"w":[390,390],"msg":"","pics":[["IMG",1134,378],["CANVAS",0,378]],"zoom":1} (4747 ms)
 ok   bigger by two fingers: {"bar":"× › من ٢٩٢ ‹ ","top":59402,"left":-427,"h":513577,"w":[390,1268],"msg":"","pics":[["IMG",1725,1229],["IMG",1725,1229],["IMG",1134,1229],["IMG",1134,1229],["IMG",1134,1229]],"zoom":1} (11466 ms)
 ok   moved about: {"frames":27,"worst":555,"late":6,"from":59402,"to":59567,"back":0,"backBy":0,"big":[]} (4855 ms)
+ok   smaller by two fingers: {"bar":"× › من ٢٩٢ ‹ ","top":24190,"left":-127,"h":209100,"w":[390,517],"msg":"","pics":[["IMG",1500,500],["IMG",1500,500],["IMG",1500,500],["IMG",1725,500],["IMG",1725,500]],"zoom":1} (20107 ms)
+ok   a double tap: [{"bar":"× › من ٢٩٢ ‹ ","top":24190,"left":-127,"h":209100,"w":[390,517],"msg":"","pics":[["IMG",1500,500],["IMG",1500,500],["IMG",1500,500],["IMG",1725,500],["IMG",1725,500]],"zoom":1},{"bar":"× › من ٢٩٢ ‹ ","top":40417,"left":-336,"h":347652,"w":[390,859],"msg":"","pics":[["IMG",1500,832],["IMG",1500,832],["IMG",1725,832],["IMG",1725,832],["IMG",1725,832]],"zoom":1},{"bar":"× › من ٢٩٢ ‹ ","top":18207,"left":0,"h":158024,"w":[390,390],"msg":"","pics":[["IMG",1500,378],["IMG",1500,378],["IMG",1725,378],["IMG",1725,378],["IMG",1725,378]],"zoom":1}] (7712 ms)
+2 failed
+memory: Khizana [77856]: 64-bit    Footprint: 91 MB (4096 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 150 MB com.apple.WebKit.WebContent [77873]: 64-bit    Footprint: 178 MB (4096 bytes per page) 
+== wins
