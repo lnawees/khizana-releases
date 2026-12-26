@@ -48,3 +48,13 @@ ok   a tick there: {"ticked":true,"same":true,"moved":0} (2656 ms)
 ok   a word typed there: {"rows":1,"first":"كتاب في الفقه وأصوله، الرقم 1777","at":0,"focus":"shelfq","q":"1777"} (7033 ms)
 ok   closed: true (1304 ms)
 all well
+memory: Khizana [19801]: 64-bit    Footprint: 107 MB (16384 bytes per page)     phys_footprint: 107 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [19859]: 64-bit    Footprint: 165 MB (16384 bytes per page) 
+== first
+ok   opens: 8573 ms (8573 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (1017 ms)
+ok   first screen: 1 (1316 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (3433 ms)
+ok   type: قارئ (3105 ms)
+ok   go on: {"still":false,"ev":["touchstart@181 welname","touchend@238 welname","mousemove@470 welname y355","mousedown@470 welname y355","focusin@473 welname","mouseup@475 welname y355","click@475 welname y355","resize@916 811","dom@4316 1","touchstart@6756 welgo","touchend@6815 welgo","mousemove@6823 welgo y767","mousedown@6824 welgo y767","change@6825 welname","focusout@6825 welname","mouseup@6827 welgo y767","click@6827 welgo y767","dom@6849 35","resize@7001 1123"]} (1362 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (1940 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (6973 ms)
