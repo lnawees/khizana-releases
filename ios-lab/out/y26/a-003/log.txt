@@ -68,3 +68,14 @@ ok   the menu asked for: [[4429,{"drawer":true,"cls":"touchsel android ios phone
 ok   its lines: ["الرئيسية","كتبي ٨","الكتب","الأدوات العلمية جديد","المكتبات التخصّصية","الرسائل العملية","ملاحظاتي","التنزيلات","الإشعارات","إضافة كتاب","المزيد","السيرة والتاريخ ٨","تحديث قائمة الكتب","الوضع الليلي","الإعدادات","كيف أستعمل هذه الصفحة؟","ما الجديد","عن خزانة"] (15 ms)
 ok   away by a tap beside it: {"drawer":false,"cls":"touchsel android ios phone ptr-top","box":[851,0,310,1123]} (1739 ms)
 ok   again, and away by a finger: {"drawer":false,"cls":"touchsel android ios phone ptr-top","box":[851,0,310,1123]} (4508 ms)
+ok   twelve times, each by one tap: [[386,407],[380,389],[389,399],[383,397],[380,397],[378,388],[390,404],[432,461],[378,391],[397,415],[436,447],[387,403]] (20323 ms)
+all well
+memory: Khizana [1738]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [1743]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
+02:09:03.170 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:11:00.693 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:11:06.295 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:13:04.907 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:14:10.312 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:15:18.964 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:15:49.737 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
+02:16:54.857 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1"]
