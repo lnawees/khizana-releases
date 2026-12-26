@@ -30,7 +30,7 @@ async function box(d, name, css, words, leave, opts = {}) {
   return [a, b, c];
 }
 /** A word of the page near the middle, held, and what the bar under it offers. */
-async function word(d) {
+export async function word(d) {
   const p = await d.js(`const m = document.querySelector('[data-keep=main]'), w = document.createTreeWalker(m, NodeFilter.SHOW_TEXT); let n, best = null; const H = innerHeight; while ((n = w.nextNode())) { if (!n.parentElement.closest('.paper') || n.parentElement.closest('[data-ann]')) continue; for (const q of n.data.matchAll(/[\\u0621-\\u0652]{4,}/g)) { const r = document.createRange(); r.setStart(n, q.index); r.setEnd(n, q.index + q[0].length); const b = r.getBoundingClientRect(); if (b.top < H * 0.25 || b.bottom > H * 0.7 || !b.width) continue; const c = b.x + b.width / 2, e = Math.abs(c - innerWidth / 2) + Math.abs(b.y - H / 2) / 2; if (!best || e < best.e) best = { e, x: c, y: b.y + b.height / 2, t: q[0] }; } } return best;`);
   if (!p) throw new Error('no word in sight');
   if (d.local) await d.js(`const r = document.caretRangeFromPoint(${p.x}, ${p.y}); getSelection().setBaseAndExtent(r.startContainer, r.startOffset, r.startContainer, r.startOffset); getSelection().modify('move', 'backward', 'word'); getSelection().modify('extend', 'forward', 'word'); return 1`); // (a browser here chooses no word by itself)
