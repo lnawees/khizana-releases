@@ -185,3 +185,11 @@ ok   bigger by two fingers: {"was":[26.9,415.6,426.1,34],"frames":172,"late":13,
 ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[-70.6,413.9,664.7,53],"page":[-97,1248],"wide":true,"left":-331,"top":65313,"tr":"","idx":61} (2028 ms)
 ok   moved sideways: [-331,-404,61,61] (5938 ms)
 ok   down and up by flicks: [{"frames":419,"worst":570,"late":16,"from":65311,"to":70683,"back":0,"backBy":0,"big":[[68,260],[142,243],[174,244]]},{"frames":367,"worst":795,"late":9,"from":70683,"to":66968,"back":0,"backBy":0,"big":[[69,362]]}] (23854 ms)
+ok   a word held in it: {"held":{"x":625.2869262695312,"y":353.3984375,"t":"وإن أزهق نفسه المقدسة ونفوس الأزكياء من أهل بيته وصحبه وعرّض حرم رسول اللّه صلى اللّه عليه وآله"},"sel":{"s":"بيته","words":[612,327,39,53],"bar":[140,1049,540,62]}} (10115 ms)
+ok   let go:  (2697 ms)
+ok   smaller by two fingers: {"was":[31.2,384.9,283.8,53],"frames":159,"late":15,"worst":725,"jump":3,"back":6,"seen":["0 0 385 31","1411 0 385 31","2611 0 385 31","3773 0 385 31","4478 0 385 31","5147 0 385 31","5499 0.75 394 23","5746 0.5449 401 87","6278 0 403 114","6478 0 403 114","6677 0 403 114","6877 0 403 114","7077 0 403 114","7277 0 403 114","7311 0 403 114"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[113.6,403.5,141.9,27],"page":[98,624],"wide":false,"left":0,"top":33303,"tr":"","idx":62}} (7428 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[113.6,403.5,141.9,27],"page":[98,624],"wide":false,"left":0,"top":33303,"tr":"","idx":62} (2365 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[30,503.3,181.9,34],"page":[10,800],"wide":false,"left":0,"top":34905,"tr":"","idx":62} (774 ms)
+all well
+memory: Khizana [35933]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [35976]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== sideways
