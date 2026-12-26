@@ -163,3 +163,5 @@ memory: Khizana [33220]: 64-bit    Footprint: 93 MB (4096 bytes per page)     ph
 == turnglide
 ok   a book: [810,1060] (17363 ms)
 ok   at once: {"widths":[810,760],"before":44.6,"first":44.6,"end":44.6,"far":[44.6,0],"speed":2.92,"frames":307} (17452 ms)
+ok   and back at once: {"widths":[760,810],"before":46.09,"first":46.01,"end":46.01,"far":[46.01,0],"speed":2.1,"frames":351} (17199 ms)
+ok   half a second later: {"widths":[810,760],"before":50.4,"first":50.4,"end":50.4,"far":[50.4,0],"speed":2.2,"frames":301} (17117 ms)
