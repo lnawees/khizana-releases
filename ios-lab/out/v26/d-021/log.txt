@@ -14,3 +14,7 @@ ok   list: blur 3, corners alike: 18|0 43 14 19   rows 180   plain: middle 17, o
 ok   list: no blur: 25|3 71 16 17   rows 168   plain: middle 17, over 34: 0 of 159, longest 24   as rows come: 16 17 18 24 19 18 21 25 21 26 19   all 2814 (4969 ms)
 ok   list: again: 21|0 68 33 17   rows 168   plain: middle 16, over 34: 21 of 159, longest 88   as rows come: 18 20 22 23 22 31 19 26 22 19 25   all 3715 (5882 ms)
 ok   pictures list: as it is: 52|14 154 33 17   rows 168   plain: middle 16, over 34: 20 of 159, longest 83   as rows come: 29 23 27 29 27 23 17 20 18 24 17   all 3646 (6333 ms)
+ok   pictures list: no shadow: 39|1 55 34 22   rows 168   plain: middle 16, over 34: 6 of 159, longest 43   as rows come: 19 18 17 22 18 21 19 18 19 14 16   all 2975 (5030 ms)
+ok   pictures list: the ring alone: 24|1 53 36 20   rows 168   plain: middle 16, over 34: 0 of 159, longest 32   as rows come: 21 18 16 18 27 18 21 22 24 23 19   all 2854 (4965 ms)
+ok   pictures list: corners alike in px: 23|1 105 17 20   rows 168   plain: middle 17, over 34: 20 of 159, longest 85   as rows come: 28 22 20 19 23 28 21 19 24 25 21   all 3778 (5969 ms)
+ok   pictures list: square: 41|1 86 17 16   rows 180   plain: middle 16, over 34: 12 of 158, longest 45   as rows come: 21 23 25 19 29 26 25 21 25 24 30 33   all 3192 (5382 ms)
