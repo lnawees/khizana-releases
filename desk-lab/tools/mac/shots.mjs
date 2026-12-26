@@ -14,7 +14,7 @@ async function ev(f, a, t = 120e3) {
 const till = async (f, a, t = 60e3) => { for (const end = Date.now() + t; Date.now() < end; await nap(250)) if (await ev(f, a).catch(() => false)) return true; console.log('  (waited in vain)', String(f).slice(0, 80)); return false; };
 const see = (sel, t) => till('(s) => !!document.querySelector(s)', sel, t);
 const act = (name, ds = {}) => ev(async ([name, ds]) => { const { actions } = await import('/js/actions.js'); const el = document.createElement('button'); Object.assign(el.dataset, ds); await actions[name](el); return 1; }, [name, ds]);
-const settled = async (t = 60e3) => { await till(() => !document.querySelector('[aria-busy="true"], .sk'), undefined, t); await till(() => [...document.images].every((i) => i.complete), undefined, 20e3); await nap(900); };
+const settled = async (t = 60e3) => { await till(() => !document.querySelector('[aria-busy="true"], .sk'), undefined, t); await till(() => [...document.images].every((i) => i.complete || /^https:/.test(i.src)), undefined, 20e3); await nap(900); };
 const home = async () => {
   await ev(async () => { const { S } = await import('/js/state.js'); S.dialog = null; S.menu = null; localStorage.setItem('khizana.keepBack', JSON.stringify('close')); return 1; });
   await act('home').catch(() => {}); await nap(300);
