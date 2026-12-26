@@ -71,3 +71,15 @@ ok   «ملاحظاتي», thrown on and on: {"went":32938,"rows":228,"left":319
 ok   «أضف كتباً» of a shelf: opens 123 | 58 209 34 37 2 14 17 17, 24 rows (1239 ms)
 ok   its list thrown: {"rows":480,"at":23147,"of":24961,"open":true} (9977 ms)
 ok   a tick there: {"ticked":true,"same":true,"moved":0} (3088 ms)
+ok   a word typed there: {"rows":1,"first":"كتاب في الفقه وأصوله، الرقم 1777","at":0,"focus":"shelfq","q":"1777"} (7151 ms)
+ok   closed: true (873 ms)
+all well
+memory: Khizana [85100]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [85139]: 64-bit    Footprint: 149 MB (16384 bytes per page) 
+== first
+ok   opens: 10286 ms (10286 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (715 ms)
+ok   first screen: 1 (1183 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (2856 ms)
+ok   type: قارئ (1751 ms)
+ok   go on: {"still":false,"ev":["touchstart@157 welname","touchend@231 welname","mousemove@415 welname y341","mousedown@417 welname y341","focusin@422 welname","mouseup@423 welname y341","click@423 welname y341","resize@991 504","dom@3671 1","touchstart@4825 welgo","touchend@4894 welgo","mousemove@4904 welgo y460","mousedown@4909 welgo y460","change@4910 welname","focusout@4914 welname","mouseup@4916 welgo y460","click@4916 welgo y460","dom@4955 35","resize@5195 778"]} (1795 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2478 ms)
