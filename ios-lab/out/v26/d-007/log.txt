@@ -131,3 +131,14 @@ all well
 memory: Khizana [52425]: 64-bit    Footprint: 106 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [52438]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
 == notetap
 ok   a book, at a page of text: 1 (14409 ms)
+ok   the box touched: 1100: ok
+     700: ok
+     400: ok
+     1500: ok
+     1100: ok
+     700: ok
+     400: ok
+     1500: ok (66004 ms)
+all well
+memory: Khizana [58697]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [58702]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== held
