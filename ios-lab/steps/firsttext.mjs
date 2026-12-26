@@ -21,10 +21,17 @@ export default (d) => {
     after('a finger that draws alone', (a, at) => d.draw([at, [at[0] + 60, at[1] + 40, 200]], 60)),
     after('nothing', async () => {}),
   ];
+  // (a hand that lies on the text for a second first: the system takes that for a long press on words)
+  const LONG = [
+    after('a hand a second on the text', (a, at) => write(a.tx, a.h * 0.5, 1000, at)),
+    after('a hand a second on the text, then one on the page', async (a, at) => { await write(a.tx, a.h * 0.5, 1000, at); await nap(1200); await write(a.pane * 0.8, a.h * 0.8, 200, at); }),
+    after('a hand a second on the text, on the line, on the page', async (a, at) => { await write(a.tx, a.h * 0.5, 1000, at); await nap(1200); await write(...a.grip, 200, at); await nap(1200); await write(a.pane * 0.8, a.h * 0.8, 200, at); }),
+    after('a finger a second on the text', async (a) => { await d.press(a.tx, a.h * 0.5, 1000); }),
+  ];
   return [
     ...base(d).slice(0, 2),
     ['turned on its side', async () => { await d.turn('LANDSCAPE'); await nap(1800); await d.place(); await d.js(PENS); await nap(1500); return say(await st()); }],
-    ...all, ...all.map(([n, f]) => [n + ', again', f]),
+    ...(process.env.LONG ? [1, 2, 3].flatMap((k) => LONG.map(([n, f]) => [`${n}, ${k}`, f])) : [...all, ...all.map(([n, f]) => [n + ', again', f])]),
     ['all of it', async () => '\n     ' + seen.join('\n     ')],
   ];
 };
