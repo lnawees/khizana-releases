@@ -1,25 +1,16 @@
-// `scrollBy` on this iPhone's WebKit: how far it goes (told 300), in the page itself and in a box; what `scrollTo` and `scrollIntoView` do.
+// RDR-34: the same page drawn by a page of Khizana's read anew has the same lines (a prayer, a book).
+import { execSync } from 'node:child_process';
 import { nap } from '../tools/drive.mjs';
-import { past } from './look.mjs';
+import { toBook } from './reader.mjs';
 
-const ASK = `const f = document.createElement('iframe'); f.remove(); const two = () => new Promise((r) => setTimeout(r, 350)), out = [];
-  const own = Object.getOwnPropertyDescriptor(window, 'scrollBy'); // (Khizana's own in its place?)
-  const pad = document.createElement('div'); pad.style.cssText = 'height:9000px'; document.body.append(pad);
-  const box = document.createElement('div'); box.style.cssText = 'position:fixed;left:0;top:80px;width:200px;height:300px;overflow-y:auto;background:#fff;z-index:99999'; box.innerHTML = '<div style="height:9000px"></div>'; document.body.append(box);
-  await two();
-  const say = async (k, get, go) => { const a = get(); go(); const b = get(); await two(); out.push(k + ': ' + Math.round(b - a) + ' at once, ' + Math.round(get() - a) + ' after'); };
-  const W = () => scrollY, B = () => box.scrollTop;
-  await say('page scrollBy 300', W, () => window.scrollBy(0, 300));
-  await say('page scrollBy {300}', W, () => window.scrollBy({ top: 300 }));
-  await say('page scrollTo +300', W, () => window.scrollTo(0, scrollY + 300));
-  await say('box scrollBy 300', B, () => box.scrollBy(0, 300));
-  await say('box scrollBy 300 again', B, () => box.scrollBy(0, 300));
-  await say('box scrollTop += 300', B, () => { box.scrollTop += 300; });
-  await say('box scrollBy smooth 300', B, () => box.scrollBy({ top: 300, behavior: 'smooth' }));
-  await say('box scrollBy -300', B, () => box.scrollBy(0, -300));
-  box.remove(); pad.remove(); window.scrollTo(0, 0);
-  return [navigator.userAgent.slice(-60), String(window.scrollBy).slice(0, 40), out];`;
+const kill = () => { const p = execSync('pgrep -f "com.apple.WebKit.WebContent" || true', { encoding: 'utf8' }).trim().split('\n').filter(Boolean); if (p.length) execSync(`kill -9 ${p.join(' ')}`); return p.length; };
+const LINES = (sel) => `return [...document.querySelectorAll('${sel}')].map((e) => [...e.querySelectorAll('.pl')].map((x) => x.innerText.replace(/\\s+/g, ' ').trim().slice(0, 26)))`;
+function apart(a, b) { const out = []; a.forEach((p, i) => { const q = b[i] || []; const k = p.findIndex((x, j) => x !== q[j]); if (p.length !== q.length || k >= 0) out.push({ paragraph: i, lines: [p.length, q.length], from: k, a: p.slice(Math.max(0, k - 1), k + 2), b: q.slice(Math.max(0, k - 1), k + 2) }); }); return out; }
+const PRAYER = `const m = await import('/js/adiya.js'); m.openAdiyaText('m126.4'); return 1`;
+let first = null;
 export default (d) => [
-  ['home', async () => { await d.open(); await d.place(); await past(d); return 1; }],
-  ['scrollBy', () => d.js(ASK, 20e3)],
+  ['a prayer', async () => { await toBook(d).catch(() => {}); await d.js(PRAYER); await d.until(`return document.querySelectorAll('.adprint .adp').length > 3`, 40e3); await nap(2500); first = await d.js(LINES('.adprint .adp')); await d.shot('twice-1'); return [first.length, first.flat().length]; }],
+  ['its page read anew', async () => { await d.home(); await nap(1500); const n = kill(); await nap(2000); d.front(); await d.until(`return document.querySelectorAll('.adprint .adp').length > 3`, 40e3); const at = [];
+    for (const w of [0, 400, 2500]) { await nap(w); at.push(apart(first, await d.js(LINES('.adprint .adp')))); } await d.shot('twice-2'); if (!n) throw new Error('not ended'); if (at.at(-1).length) throw new Error(JSON.stringify(at.at(-1)).slice(0, 1500)); return at.map((x) => x.length); }],
+  ['opened by hand after it', async () => { await d.js(`const s = await import('/js/state.js'); s.home({ ask: false }); return 1`); await nap(900); await d.js(PRAYER); await d.until(`return document.querySelectorAll('.adprint .adp').length > 3`, 40e3); await nap(2500); const x = apart(first, await d.js(LINES('.adprint .adp'))); if (x.length) throw new Error(JSON.stringify(x).slice(0, 1500)); return 'the same'; }],
 ];
