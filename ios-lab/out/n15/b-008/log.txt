@@ -69,3 +69,6 @@ ok   back to one long page: ? | ٣٤ لواعج الأشجان رضا منها �
 all well
 memory: Khizana [73007]: 64-bit    Footprint: 140 MB (4096 bytes per page)     phys_footprint: 140 MB     phys_footprint_peak: 213 MB com.apple.WebKit.WebContent [73039]: 64-bit    Footprint: 135 MB (4096 bytes per page) 
 == boxes
+ok   a book, at a page of text: 1060 (14461 ms)
+ok   a word marked: ["أنفسنا",{"marks":[["ann-hl","أنفسنا","var(--hl-green)"]],"sel":"","over":""}] (7081 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","أنفسنا","var(--hl-green)"]],"sel":"","over":"لون التظليل «أنفسنا» إضافة ملاحظة إزالة التظليل "} (4530 ms)
