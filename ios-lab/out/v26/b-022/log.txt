@@ -105,3 +105,7 @@ ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x
 ok   pulled a little: comes back: [{"frames":80,"way":[836,863,872,883,841,839,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1669 ms)
 ok   pulled down: goes: [{"frames":70,"way":[836,860,1027,1081,1104,1125,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1785 ms)
 ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3500 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (5674 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2833 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (6008 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (4684 ms)
