@@ -35,10 +35,14 @@ const OUT = [
   ['«الأدعية والأعمال»', `act('adiya')`, `home({ ask: false })`],
 ];
 const time = ([n, open, close]) => [n, (d) => d.js(DO(`const o = []; for (let i = 0; i < 3; i++) { let t = now(); { ${open} } const j1 = Math.round(now() - t), a = await gaps(10); await nap(900); t = now(); { ${close} } const j2 = Math.round(now() - t), b = await gaps(10); await nap(700); o.push('opens ' + j1 + ' | ' + a.join(' ') + '   goes ' + j2 + ' | ' + b.join(' ')); } return o`))];
+const ONLY = (process.env.ONLY || '').split('|').filter(Boolean), some = (l) => ONLY.length ? l.filter(([n]) => ONLY.some((o) => n.includes(o))) : l;
+// a book read by scrolling: every frame of 240 steps of 60 px; pages come and go above and below as it goes
+const roll = async (d) => d.js(DO(`const m = document.querySelector('[data-keep="main"]') || document.querySelector('main'); const was = m.scrollTop; const o = []; let t = now(); for (let i = 0; i < 240; i++) { m.scrollTop += 60; await new Promise((r) => requestAnimationFrame(r)); const x = now(); o.push(Math.round(x - t)); t = x; } return { went: Math.round(m.scrollTop - was), pages: m.querySelectorAll('[data-page], .page, article').length, over34: o.filter((x) => x > 34), longest: Math.max(...o), middle: [...o].sort((a, b) => a - b)[120] }`));
 export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await d.turn('PORTRAIT'); await nap(1500); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
   ['home', async () => { await d.js(DO(`S.dialog = null; S.menu = null; home({ ask: false }); await nap(1200)`)); }],
-  ...OUT.map(time),
+  ...some(OUT).map(time),
   ['a book', async () => { await d.js(DO(`S.dialog = null; S.scroll = true; ${BOOK('1e9 + 8990', 6)}; await nap(3000)`)); return d.js(`return document.querySelector('main')?.innerText.length`); }],
-  ...IN_BOOK.map(time),
+  ['the book scrolled', roll], ['the book scrolled on', roll], ['and on', roll],
+  ...some(IN_BOOK).map(time),
 ].map(([n, f]) => [n, () => f(d)]);
