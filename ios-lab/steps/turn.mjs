@@ -19,4 +19,5 @@ export default (d) => [
   ['and back on its side', async () => { await d.turn('LANDSCAPE'); await nap(1900); await d.place(); const b = await d.js(SAME); await d.shot('book-side'); return b; }],
   ['upright again', async () => { await d.turn('PORTRAIT'); await nap(1500); await d.place(); return d.js(SAME); }],
   ['scrolled on, and turned again', async () => { const w = await d.js('return [innerWidth, innerHeight]'); await d.draw([[w[0] / 2, w[1] * 0.7], [w[0] / 2, w[1] * 0.3, 140]]); await nap(1800); const a = await d.js(MARK); await d.turn('LANDSCAPE'); await nap(1900); await d.place(); return [a, await d.js(SAME)]; }],
+  ['left upright', async () => { await d.turn('PORTRAIT'); await nap(1500); await d.place(); return d.js('return [innerWidth, innerHeight]'); }],
 ];

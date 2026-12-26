@@ -1,4 +1,3 @@
-xcrun simctl shutdown "$(cat /tmp/phone.udid)"
-xcrun simctl create "Old17" com.apple.CoreSimulator.SimDeviceType.iPhone-15 com.apple.CoreSimulator.SimRuntime.iOS-17-5
-bash "$TOOLS/boot.sh" phone "Old17" 17.5
-bash "$TOOLS/go.sh" phone -i first home pages reader turn slide zoom handles sheets keys inside press looks pdf wins picker killed
+# (the newest app first)
+for i in $(seq 500); do grep -q "^ready" /tmp/lab/out/c-004/log.txt 2>/dev/null && break; sleep 5; done
+bash "$TOOLS/go.sh" phone -i turn slide looks slip behind sheets keys inside press pdf wins picker killed
