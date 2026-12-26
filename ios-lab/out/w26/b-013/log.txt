@@ -75,3 +75,5 @@ FAIL its whole pages: [{"top":6,"ps":"16.5px","leaf":true,"tall":[766,759,766],"
 2 failed
 memory: Khizana [35030]: 64-bit    Footprint: 105 MB (16384 bytes per page)     phys_footprint: 105 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [35039]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
 == mushaf
+FAIL its window by a link: waited 20000 ms: return document.querySelector('.overlay')?.innerText.includes('القرآن')
+FAIL read at once: not there: [data-act=onreadbook] «»
