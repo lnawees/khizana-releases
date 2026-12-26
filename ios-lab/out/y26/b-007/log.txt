@@ -28,3 +28,12 @@ ok   a notice: {"box":{"x":90,"y":1008,"w":640,"h":115,"sh":115,"ch":115},"from"
 ok   a book’s window: {"box":{"x":140,"y":836,"w":540,"h":287,"sh":287,"ch":287},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (14656 ms)
 ok   the side menu: {"box":{"x":510,"y":0,"w":310,"h":1123,"sh":1123,"ch":1123},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (12061 ms)
 ok   a menu: {"box":{"x":90,"y":898,"w":640,"h":225,"sh":225,"ch":225},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (14282 ms)
+ok   a held book’s menu: {"box":{"x":90,"y":659,"w":640,"h":464,"sh":464,"ch":464},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (14030 ms)
+all well
+memory: Khizana [28910]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [28967]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7025 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (5138 ms)
+ok   pulled a little: comes back: [{"frames":81,"way":[836,843,856,869,875,883,870,845,844,842,840,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1595 ms)
+ok   pulled down: goes: [{"frames":89,"way":[836,913,941,970,998,1027,1054,1081,1104,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1709 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3491 ms)
