@@ -17,3 +17,10 @@ ok   smaller from bigger: the same page: ["404 404 404 404 · 235363 237154 2345
 all well
 memory: Khizana [13910]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [13933]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
 == pdfdraw
+     asked: null
+ok   the reader: it was here (24174 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":1116,"marks":0,"tool":"browse","drawing":false}] (7149 ms)
+ok   «اكتب»: {"top":1116,"marks":0,"tool":"browse","drawing":false,"undo":true} (1970 ms)
+ok   the pen: {"top":1116,"marks":0,"tool":"pen","drawing":true,"undo":true} (1068 ms)
+ok   a line drawn down: [{"top":1116,"marks":0,"tool":"pen","drawing":true,"undo":true},{"top":1116,"marks":1,"tool":"pen","drawing":true,"undo":false}] (2674 ms)
+ok   a line drawn across: {"top":1116,"marks":2,"tool":"pen","drawing":true,"undo":false} (1802 ms)
