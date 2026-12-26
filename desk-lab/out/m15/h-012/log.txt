@@ -5,3 +5,31 @@ moved under a guide: 104, 131, 1024, 674
 {"layer": true}
 quiet
 -- the two printed books
+{"version": "1.1.0", "edition": "store", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)", "books": ["كتاب التجربة الأول", "كتاب التجربة الثاني", "كتاب التجربة الثالث"], "exported": 2977, "laid": 29, "pressed": 3531, "word": "Word: Windows only"}
+كتاب مصدَّر.pdf: (null) pages, 106887 bytes
+كتاب مطبوع.pdf: (null) pages, 142066 bytes
+-- words kept under Ctrl with a click
+ok
+a word at 535 231
+ctrl on a word: {"menu": true, "chosen": "", "shown": ["« لله ربّ العالمين والصلاة» ملاحظة كُتبت في نسخة الموقع تعدي"]}
+chosen: {"menu": false, "chosen": "ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. وبعد، \n", "shown": []}
+ctrl over them: {"menu": true, "chosen": "ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. وبعد، \n", "shown": ["تظليل نسخ ⌘C نسخ مع المرجع نسخ مع الحواشي والمرجع نسخ متقدم…"]}
+esc: {"menu": false, "chosen": "ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. وبعد، \n", "shown": []}
+-- a copy of everything, where the reader says
+asked
+{"kind": "backup", "done": "حُفظت النسخة الاحتياطية: ٣ كتب و٣ ملاحظات.", "saved": "/Users/runner/Documents/خزانة - نسخة احتياطية - 2026-12-26.khizana", "busy": false, "error": "حُفظت النسخة الاحتياطية: ٣ كتب و٣ ملاحظات.\nافتح المجلد\n"}
+/Users/runner/Desktop:
+drwx------   2 runner  staff    64 Dec 14 08:57 .
+drwxr-xr-x  39 runner  staff  1248 Dec 26 20:51 ..
+
+/Users/runner/Documents:
+drwxr-xr-x   4 runner  staff   128 Dec 26 20:55 كتب للتجربة
+-rw-r--r--@  1 runner  staff  2940 Dec 26 21:14 خزانة - نسخة احتياطية - 2026-12-26.khizana
+drwx------   4 runner  staff   128 Dec 26 21:14 .
+drwxr-xr-x  39 runner  staff  1248 Dec 26 20:51 ..
+
+/Users/runner/Downloads:
+drwx------   2 runner  staff    64 Dec 14 08:57 .
+drwxr-xr-x  39 runner  staff  1248 Dec 26 20:51 ..
+/Users/runner/Documents/خزانة - نسخة احتياطية - 2026-12-26.khizana
+0, 31, 1024, 674
