@@ -86,3 +86,13 @@ memory: Khizana [79105]: 64-bit    Footprint: 60 MB (16384 bytes per page)     p
 14:05:14.874 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 14:05:32.203 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == shift
+ok   home: 1 (15340 ms)
+ok   allbooks: 
+       252 ms: 19 there
+       2250 ms: 32 there; 13 came [kshelfall:عرض الكل@314 | netpickall:23688@353 | netpickall:23687@353 | netpickall:23684@353 | netpickall:23683@353]; 0 went; 1 moved (SPAN: 353→678)
+       3125 ms: 51 there; 20 came [coverbig:20641@647 | netpickall:20641@933 | coverbig:21610@647 | netpickall:21610@933 | coverbig:1534@647]; 1 went; 0 moved (6672 ms)
+ok   drhome: 
+       60 ms: 59 there (5843 ms)
+ok   allbooks, again: 
+       29 ms: 32 there
+       1673 ms: 51 there; 20 came [coverbig:20641@647 | netpickall:20641@933 | coverbig:21610@647 | netpickall:21610@933 | coverbig:1534@647]; 1 went; 0 moved (5835 ms)
