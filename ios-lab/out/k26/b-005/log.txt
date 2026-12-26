@@ -37,3 +37,5 @@ ok   as one who has it: [440,860,3,"touchsel android ios phone ptr-top"] (98374 
 ok   home: ["store-phone-home.png",[],""] (34200 ms)
 ok   search: ["store-phone-search.png",[],""] (85397 ms)
 ok   tools: ["store-phone-tools.png",[],""] (35416 ms)
+FAIL kifaya: waited 40000 ms: return !!document.querySelector(".shr-use")
+ok   qiraat: ["store-phone-qiraat.png",[],""] (56583 ms)
