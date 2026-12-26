@@ -8,3 +8,5 @@ memory: Khizana [33257]: 64-bit    Footprint: 89 MB (16384 bytes per page)     p
 ok   a book: 691 (15036 ms)
 ok   as it stands: {"can":true,"size":0.31,"pz":"0.31","words":[289.9,418.4,0,11],"page":[286,248],"wide":false,"left":0,"top":0,"tr":"","idx":0} (83 ms)
 ok   bigger by two fingers: {"was":[289.9,418.4,0,11],"frames":189,"late":12,"worst":345,"jump":1,"back":0,"seen":["0 0 418 290","695 0 418 290","1252 0 418 290","1841 0 418 290","2252 0 418 290","2655 0 418 290","2990 1.1935 418 267","3221 1.3548 418 247","3453 1.5161 418 228","4052 0 419 227","4294 0 419 227","4519 0 419 227","4752 0 419 227","4985 0 419 227","5086 0 419 227"],"now":{"can":true,"size":0.48,"pz":"0.48","words":[226.6,418.5,0,17],"page":[218,384],"wide":false,"left":0,"top":204,"tr":"","idx":2}} (8390 ms)
+ok   bigger: {"can":true,"size":0.48,"pz":"0.48","words":[226.6,418.5,0,17],"page":[218,384],"wide":false,"left":0,"top":204,"tr":"","idx":2} (1535 ms)
+ok   moved sideways: [0,0,2,2] (4192 ms)
