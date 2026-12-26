@@ -50,3 +50,7 @@ FAIL and back, going up: other words: {"widths":[750,390],"before":43.76,"first"
 FAIL a second and a half later: other words: {"widths":[390,750],"before":47.85,"first":45.51,"end":45.51,"far":[45.51,0],"speed":2.5,"frames":442}
 FAIL and back: other words: {"widths":[750,390],"before":44.08,"first":39.75,"end":44.08,"far":[39.75,0],"speed":-0.05,"frames":376}
 FAIL at rest: other words: {"widths":[390,750],"before":48.25,"first":45.9,"end":45.9,"far":[45.9,0],"speed":3.44,"frames":581}
+FAIL and back at rest: other words: {"widths":[750,390],"before":47.65,"first":43.67,"end":47.73,"far":[43.67,0],"speed":0,"frames":630}
+7 failed
+memory: Khizana [47851]: 64-bit    Footprint: 91 MB (4096 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [47879]: 64-bit    Footprint: 89 MB (4096 bytes per page) 
+== reader
