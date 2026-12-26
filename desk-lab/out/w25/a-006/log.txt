@@ -68,3 +68,42 @@ Sat Dec 26 19:55:22 UTC 2026
     Beginning execution of task Archive files usage.
     Beginning execution of task Dependency information.
     Task Archive files usage execution result was success.
+    Task Dependency information execution result was success.
+    Beginning execution of task Platform appropriate files.
+    Task Platform appropriate files execution result was success.
+    Beginning execution of task Application count.
+    Beginning execution of task App manifest.
+    Task Application count execution result was success.
+    Task App manifest execution result was success.
+    Beginning execution of task Branding.
+    Beginning execution of task Debug configuration.
+    Task Debug configuration execution result was success.
+    Task Branding execution result was success.
+    Beginning execution of task Blocked executables.
+    Beginning execution of task DPIAwarenessValidation.
+    Task DPIAwarenessValidation execution result was success.
+    Task Blocked executables execution result was success.
+    Beginning execution of task Enterprise Features.
+    Beginning execution of task Private code signing.
+    Task Private code signing execution result was success.
+    Task Enterprise Features execution result was success.
+    Beginning execution of task Decompress app files.
+    Beginning execution of task Extract files from package.
+    Task Decompress app files execution result was success.
+    Task Extract files from package execution result was success.
+    Beginning execution of task Performs app package deployment/cleanup in the IDE scenario..
+    Beginning execution of task Modify status of the TAEF service.
+    Task Modify status of the TAEF service execution result was success.
+    Task Performs app package deployment/cleanup in the IDE scenario. execution result was success.
+Windows App Certification Kit has finished testing your app. Please verify the results generated at D:\a\_temp\lab\out\a-006\wack.xml before submitting your app to the Microsoft Store.
+
+real	0m39.611s
+user	0m0.015s
+sys	0m0.031s
+ended with 0
+Sat Dec 26 19:56:02 UTC 2026
+total 64
+drwxr-xr-x 1 runneradmin 197121     0 Dec 26 19:56 .
+drwxr-xr-x 1 runneradmin 197121     0 Dec 26 19:55 ..
+-rw-r--r-- 1 runneradmin 197121  5414 Dec 26 19:56 log.txt
+-rw-r--r-- 1 runneradmin 197121 53400 Dec 26 19:56 wack.xml
