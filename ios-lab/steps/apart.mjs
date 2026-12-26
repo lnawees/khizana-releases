@@ -1,5 +1,7 @@
 // RDR-34: which stretched words does Safari's engine draw wider or narrower than the same letters written in one piece, and what is the least
 // that does it?  (`^2` = a letter stretched by two, `{(٣)}` = a footnote's mark; every word is tried by itself and between its neighbours)
+import fs from 'node:fs';
+import path from 'node:path';
 import { nap } from '../tools/drive.mjs';
 import { toBook } from './reader.mjs';
 
@@ -30,4 +32,9 @@ export default (d) => [
     const out = {}; for (const s of ['وَجَلِي^2لِ{(٣)}', 'وَجَلِي^2لِ~{(٣)}', 'وَجَلِي^2لِ {(٣)}', 'جلي^1ل{(٣)}', 'جلي^1ل،{(٣)}', 'قال جلي^1ل{(٣)} ثم', '{(٣)}جلي^1ل', 'جلي^1ل(٣)', 'علي^1ه.', 'ال^1ذُّنُوبَ', 'ال^1ذُّ', 'ال^1ذّ', 'ال^1ذُ', 'ل^1ذُّ', 'لِيَ ال^1ذُّنُوبَ الّتي', 'ال^1دُّعاءَ. اللّهُمَّ اغْفِرْ لِيَ ال^1ذُّنُوبَ الّتي', 'مُدَّتُ^1هُ،']) out[s] = [off(s), bad(s) ? least(s) : '']; return done(out)`)],
   ['every word of a book', async () => { await toBook(d); await nap(900); const got = []; for (const i of [11, 60, 100, 150, 200]) got.push(...await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, ${i}, true); await new Promise((f) => setTimeout(f, 1500)); return [...new Set([...document.querySelectorAll('.pl')].map((x) => x.innerText).join(' ').split(/\\s+/))].filter((x) => x && !/[\\^{}~0-9]/.test(x)).slice(0, 700)`));
     return d.js(TRY(JSON.stringify([...new Set(got)].slice(0, 2600))), 90e3); }],
+  // (words.json: one word of every kind met in sixty books, by their marks, signs and digits)
+  ['every kind of word', async () => { await toBook(d); await nap(900); const all = JSON.parse(fs.readFileSync(new URL('./words.json', import.meta.url), 'utf8')), bad = []; let n = 0;
+    for (let i = 0; i < all.length; i += 650) { const r = await d.js(`${HEAD}
+      const out = []; let n = 0; for (const x of ${JSON.stringify(all.slice(i, i + 650))}) { const a = P.stretchAt(x); if (!a) continue; n++; const s = x.slice(0, a.at) + '^1' + x.slice(a.at); const o = off(s); if (Math.abs(o) > 0.015) out.push([s, o]); } return done({ n, out })`, 90e3); n += r.n; bad.push(...r.out); }
+    fs.writeFileSync(path.join(process.env.OUT || '/tmp', `apart-${d.name || ''}.json`), JSON.stringify(bad)); return { n, bad: bad.length, some: bad.slice(0, 6) }; }],
 ].filter(([n]) => !process.env.ONLY || n.includes(process.env.ONLY));
