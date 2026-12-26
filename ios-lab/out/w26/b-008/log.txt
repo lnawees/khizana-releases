@@ -39,3 +39,7 @@ ok   down slowly: {"frames":128,"worst":154,"late":4,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":200,"worst":104,"late":7,"from":277,"to":2080,"back":0,"backBy":0,"big":[]} (3553 ms)
 ok   and five more, one after the other: {"frames":607,"worst":332,"late":24,"from":2080,"to":14043,"back":0,"backBy":0,"big":[[78,197],[151,308],[237,272],[326,228]]} (14309 ms)
 ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (839 ms)
+ok   up with flicks: nothing jumps: {"frames":637,"worst":400,"late":21,"from":14043,"to":2078,"back":0,"backBy":0,"big":[[92,325],[186,293],[276,259],[366,259]]} (16309 ms)
+ok   at rest nothing moves: [["والأدباء والشعراء ما لا يحصون ",447],["والأدباء والشعراء ما لا يحصون ",447]] (1544 ms)
+ok   a tap in the middle: the bars: ["touchsel plainnotes android ios phone fixed bover mbars","touchsel plainnotes android ios phone fixed bover","touchsel plainnotes android ios phone fixed bover mbars"] (4228 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (7011 ms)
