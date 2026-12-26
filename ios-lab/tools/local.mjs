@@ -35,6 +35,8 @@ class Local {
     await this.touch('touchEnd', []);
   }
   tap(x, y) { return p.touchscreen.tap(x, y); }
+  at(x, y, ms = 0) { return { type: 'pointerMove', duration: ms, x, y }; }
+  async fingers(path) { let x = 0, y = 0, on = false; for (const a of path) { if (a.type === 'pointerMove') { ({ x, y } = a); if (on) await this.touch('touchMove', [[x, y]]); if (a.duration) await nap(a.duration); } else if (a.type === 'pause') await nap(a.duration); else { on = a.type === 'pointerDown'; await this.touch(on ? 'touchStart' : 'touchEnd', on ? [[x, y]] : []); } } }
   async press(x, y, ms) { await this.touch('touchStart', [[x, y]]); await nap(ms); await this.touch('touchEnd', []); }
   async type(t) { await p.keyboard.type(t); }
   async shot(name) { const f = path.join(this.out, `${this.kind}-${String(++this.n).padStart(2, '0')}-${name}.jpg`); await p.screenshot({ path: f, type: 'jpeg', quality: 70 }); return f; }
