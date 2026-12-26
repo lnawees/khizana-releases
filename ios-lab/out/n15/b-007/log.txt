@@ -74,3 +74,11 @@ ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","ov
    {"top":10,"css":"--leaf:21px;--open:0;--rest:0.84px","ps":"21px","room":[1080,1080,1080,1080],"h":746,"pl":20,"by":{"35.83/36.283802px":3,"34.83/34.23px":13,"0.00/24px":4},"kids":"head shead odd 27.0, shr-t 626.9, shr-fn 32.0","rev":4,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":746,"pl":20,"by":{"35.83/36.283802px":3,"34.83/34.23px":13,"0.00/24px":4},"kids":"head shead odd 27.0, shr-t 626.9, shr-fn 32.0"}],"shut":{"h":746,"pl":20,"by":{"35.83/36.283802px":3,"34.83/34.23px":13,"0.00/24px":4},"kids":"head shead odd 27.0, shr-t 626.9, shr-fn 32.0"}}
 ok   its whole pages, measured: [[6,"21px",753.8,1080],[7,"21px",747.91,1080],[8,"21px",836.44,1080],[9,"21px",755.13,1080],[10,"21px",746,1080]] (10203 ms)
 all well
+memory: Khizana [48957]: 64-bit    Footprint: 173 MB (4096 bytes per page)     phys_footprint: 173 MB     phys_footprint_peak: 196 MB com.apple.WebKit.WebContent [49093]: 64-bit    Footprint: 135 MB (4096 bytes per page) 
+== whole
+FAIL a book: not there: main [data-act=open] «»
+FAIL its pages by scrolling: page: null is not an object (evaluating 'S.reader.part') @
+FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
