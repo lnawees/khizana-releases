@@ -4,3 +4,4 @@ ok   a book: {"view":"reader","id":1,"read":30,"page":30,"o":46,"y":117,"flow":t
 ok   one long page: «التنزيلات», and back: {"view":"reader","id":1,"read":38,"page":38,"o":38,"y":146,"flow":true,"n":23,"w":820,"whole":false,"mid":"downloads"}
      {"view":"reader","id":1,"read":38,"page":38,"o":38,"y":146,"flow":true,"n":23,"w":820,"whole":false} (15794 ms)
 FAIL another book over it, and back: page: undefined is not an object (evaluating 'o.id') @
+FAIL the other way chosen in the book over it, and back: page: undefined is not an object (evaluating 'o.id') @
