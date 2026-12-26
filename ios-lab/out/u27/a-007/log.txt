@@ -10,3 +10,7 @@ FAIL and back at once: page: undefined is not an object (evaluating 'r[0][1]') @
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:21:55
+FAIL half a second later: page: undefined is not an object (evaluating 'r[0][1]') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
