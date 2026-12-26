@@ -3,3 +3,9 @@ Unable to find application named 'Simulator'
 FAIL the Simulator’s window in front: Command failed: open -a Simulator --args -CurrentDeviceUDID 6B8BB7FC-886A-41FC-BC7D-EA9DDDEAA624
 Unable to find application named 'Simulator'
 
+ok   home: [820,{"x":0,"y":32}] (14116 ms)
+FAIL one tap is one tap: Cannot read properties of undefined (reading '0')
+FAIL twice on a book of the library’s: Cannot read properties of undefined (reading '0')
+FAIL twice on the side menu’s button: Cannot read properties of undefined (reading '0')
+FAIL twice on a menu’s button: Cannot read properties of undefined (reading '0')
+FAIL twice on the plus: Cannot read properties of undefined (reading '0')
