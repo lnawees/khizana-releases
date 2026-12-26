@@ -1,1 +1,5 @@
 == boxes
+ok   a book, at a page of text: 1123 (14528 ms)
+ok   a word marked: ["مسنا",{"marks":[["ann-hl","مسنا","var(--hl-green)"],["ann-note","القيامة",""],["ann-hl","الله","var(--hl-green)"],["ann-hl","الجنة","var(--hl-green)"]],"sel":"","over":""}] (4682 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","مسنا","var(--hl-green)"],["ann-note","القيامة",""],["ann-hl","الله","var(--hl-green)"],["ann-hl","الجنة","var(--hl-green)"]],"sel":"","over":"لون التظليل «مسنا» إضافة ملاحظة إزالة التظليل "} (2267 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","مسنا","var(--hl-blue)"],["ann-note","القيامة",""],["ann-hl","الله","var(--hl-green)"],["ann-hl","الجنة","var(--hl-green)"]],"sel":"","over":""}] (2367 ms)
