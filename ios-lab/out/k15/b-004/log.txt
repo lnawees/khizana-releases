@@ -4,3 +4,5 @@ ok   home upright: [750,369,"touchsel android ios phone ptr-top"] (25020 ms)
 ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"750x369","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة مثير الأحزان","open:تابع القراءة","open: اصول البحث ص ٥ · اليوم "]} (4751 ms)
 FAIL my books: not there: [data-act=mybooks] «»
 ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"750x369","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (3491 ms)
+ok   scrolled: {"frames":457,"worst":507,"late":14,"from":3792,"to":3792,"back":0,"backBy":0,"big":[]} (11981 ms)
+ok   turned upright: the same words: [["مثيرالأحزانللشيخالجليلابننما",119,750],["مثيرالأحزانللشيخالجليلابننما",119,390]] (10958 ms)
