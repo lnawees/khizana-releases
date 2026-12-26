@@ -179,3 +179,4 @@ ok   my books: {"cls":"touchsel android ios phone ptr-top has-fab","size":"734x3
 ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"734x372","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:إبصار العين في أنصار الحسين ال","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١١ / ٣٠٢","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (2672 ms)
 ok   scrolled: {"frames":422,"worst":540,"late":12,"from":4167,"to":4167,"back":0,"backBy":0,"big":[]} (10157 ms)
 ok   turned upright: the same words: [["بسماللهالرحمنالرحيممقدمةالتح",118,734],["بسماللهالرحمنالرحيممقدمةالتح",118,393]] (8359 ms)
+ok   and back on its side: ["بسماللهالرحمنالرحيممقدمةالتح",118,734] (7536 ms)
