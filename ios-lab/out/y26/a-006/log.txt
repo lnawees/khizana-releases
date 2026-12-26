@@ -111,3 +111,12 @@ library.sqlite:
 online.sqlite: 
 pdfs/ia-BBib-Alex-17719-a2a04573.pdf: com.apple.metadata:com_apple_backup_excludeItem 
 == pdfdraw
+     asked: null
+ok   the reader: it was here (14074 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (4674 ms)
+ok   «اكتب»: {"top":2295,"marks":0,"tool":"browse","drawing":false,"undo":true} (1560 ms)
+ok   the pen: {"top":2295,"marks":0,"tool":"pen","drawing":true,"undo":true} (1049 ms)
+ok   a line drawn down: [{"top":2295,"marks":0,"tool":"pen","drawing":true,"undo":true},{"top":2295,"marks":1,"tool":"pen","drawing":true,"undo":false}] (2434 ms)
+ok   a line drawn across: {"top":2295,"marks":2,"tool":"pen","drawing":true,"undo":false} (1726 ms)
+ok   the eraser: {"top":2295,"marks":1,"tool":"eraser","drawing":true,"undo":false} (2823 ms)
+ok   no tool: it scrolls again: [{"top":2295,"marks":1,"tool":"browse","drawing":false,"undo":false},{"top":3035,"marks":1,"tool":"browse","drawing":false,"undo":false}] (3423 ms)
