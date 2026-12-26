@@ -114,3 +114,9 @@ ok   my books: {"cls":"touchsel android ios ptr-top has-rail wbar","size":"1180x
 ok   a book: {"cls":"touchsel android ios wbar fixed","size":"1180x763","zoom":1,"top":0,"acts":["winto:مقتل الحسين","winclose:أغلق «مقتل الحسين»","winnew:نافذة جديدة","back:رجوع إلى كتبي","closebook:أغلق الكتاب","menu:هذا الكتاب","aboutbook:عن الكتاب","share:مشاركة","pdf:PDF","menu:العرض","calm:قراءة هادئة بملء الشاشة","sidetoggle:إخفاء الفهرس","tab:الفهرس","tab:علاماتي","tocgo:السفر إلى العراق ١٦٨","tocgo:خطبته عليه السلام في مكة ١٦٨","tocgo:محاولات لصرفه عن السفر ١٦٩","tocgo:منازل السفر 171 - ١٩٥","tocgo:قرى الطف ١٩٦","tocgo:كربلاء ١٩٨","tocgo:ابن زياد مع الحسين ٢٠٢","tocgo:خطبة ابن زياد ٢٠٥","tocgo:الحسين عند الكوفيين ٢٠٦","tocgo:الجيوش في عرصة كربلاء ٢٠٧","tocgo:المشرعة ٢٠٨","bookmark:ضع علامة مرجعية على الصفحة ١"]} (4042 ms)
 ok   scrolled: {"frames":339,"worst":91,"late":17,"from":30,"to":5987,"back":0,"backBy":0,"big":[[165,249]]} (6156 ms)
 ok   turned upright: the same words: [["الأساطين،ناهيكبماتضمهبينجوان",7,1180],["الأساطين،ناهيكبماتضمهبينجوان",7,820]] (7444 ms)
+ok   and back on its side: ["الأساطين،ناهيكبماتضمهبينجوان",7,1180] (6298 ms)
+ok   upright again: ["الأساطين،ناهيكبماتضمهبينجوان",7,820] (4076 ms)
+ok   scrolled on, and turned again: [["جهةولنقتديونتبعأقوالهممنجهةأ",7,820],["جهةولنقتديونتبعأقوالهممنجهةأ",392,1180]] (9102 ms)
+all well
+memory: Khizana [28695]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 60 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [29106]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== turnlog
