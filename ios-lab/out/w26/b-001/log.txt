@@ -187,3 +187,4 @@ ok   home upright: [402,778,"touchsel android ios phone ptr-top"] (10974 ms)
 ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"750x364","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة مقتل الحسين","open:تابع القراءة","homeklaball:عرض الكل"]} (4034 ms)
 FAIL my books: not there: [data-act=mybooks] «»
 ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"750x364","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٣٢٤ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (2719 ms)
+ok   scrolled: {"frames":359,"worst":232,"late":12,"from":187975,"to":187975,"back":0,"backBy":0,"big":[]} (7244 ms)
