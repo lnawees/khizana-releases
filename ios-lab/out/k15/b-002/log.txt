@@ -118,3 +118,5 @@ FAIL the first page and the last: [{"value":524,"max":647,"label":"","page":524,
 2 failed
 memory: Khizana [9018]: 64-bit    Footprint: 102 MB (4096 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 139 MB com.apple.WebKit.WebContent [9084]: 64-bit    Footprint: 99 MB (4096 bytes per page) 
 == zoom
+ok   a book: 925 (11222 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","wide":false,"left":0,"top":239990,"tr":"","idx":524} (53 ms)
