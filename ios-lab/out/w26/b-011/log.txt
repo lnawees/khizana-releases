@@ -11,3 +11,10 @@ ok   back: ["reader",4,"٥ / ٦٠٤","touchsel android ios phone fixed bover mfu
 all well
 memory: Khizana [76285]: 64-bit    Footprint: 115 MB (16384 bytes per page)     phys_footprint: 115 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [76463]: 64-bit    Footprint: 207 MB (16384 bytes per page) 
 == whole
+FAIL a book: not there: main [data-act=open] «»
+FAIL its pages by scrolling: page: null is not an object (evaluating 'S.reader.part') @
+FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+ok   prayers: [{"id":"m126.4","whole":false,"by":{"15.40":[6,0,0,0],"15.40 (last)":[3,0,0,0],"22.00":[309,0,0,0],"22.00 (last)":[34,0,0,0],"17.60":[12,0,0,0],"17.60 (last)":[4,0,0,0],"14.52 (last)":[5,0,0,0]}},{"id":"m914.3","whole":false,"by":{"15.40":[5,0,0,0],"15.40 (last)":[4,0,0,0],"17.60":[34,0,0,0],"17.60 (last)":[21,0,0,0],"22.00":[16,0,0,0],"22.00 (last)":[11,0,0,0]}},{"id":"m1062.4","whole":false,"by":{"15.40":[7,0,0,0],"15.40 (last)":[2,0,0,0],"17.60":[11,0,0,0],"17.60 (last)":[13,0,0,0],"22.00 (last)":[13,0,0,0],"22.00":[22,0,0,0]}},{"id":"m497.6","whole":false,"by":{"15.40":[6,0,0,0],"15.40 (last)":[1,0,0,0]}}] (19096 ms)
