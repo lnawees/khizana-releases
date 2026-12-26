@@ -45,3 +45,8 @@ ok   its whole pages: [{"top":6,"ps":"16px","tall":[763,763],"by":{"16.96 (last)
 all well
 memory: Khizana [4537]: 64-bit    Footprint: 112 MB (4096 bytes per page)     phys_footprint: 112 MB     phys_footprint_peak: 137 MB com.apple.WebKit.WebContent [4639]: 64-bit    Footprint: 92 MB (4096 bytes per page) 
 == lines
+ok   a book: 1913 (13849 ms)
+ok   its lines: {"lines":182,"full":153,"past":0,"short":0,"most":[]} (3149 ms)
+ok   further on: {"lines":169,"full":136,"past":0,"short":0,"most":[]} (2908 ms)
+ok   its footnotes: {"lines":100,"full":89,"past":0,"short":0,"most":[]} (2984 ms)
+ok   a prayer: {"lines":369,"full":330,"past":0,"short":0,"most":[]} (2892 ms)
