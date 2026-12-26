@@ -90,3 +90,8 @@ ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoo
 ok   the sheet pulled a little and let go: true (1584 ms)
 ok   download it: 3223 ms (3224 ms)
 ok   until every book is here: [[37,""]] (20058 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (10494 ms)
+all well
+memory: Khizana [59541]: 64-bit    Footprint: 100 MB (16384 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [59608]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n٨","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:السيرة والتاريخ\n٨","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (17791 ms)
