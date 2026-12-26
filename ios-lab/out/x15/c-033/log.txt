@@ -58,3 +58,6 @@ com.facebook.WebDriverAgentRunner.xctrunner: 88001
     "os" : {
       "test
 == windowed
+ok   Khizana opened: {"see":{"w":820,"h":1128,"screen":[820,1180],"free":[0,0,0,0],"phone":true,"dpr":2,"over":0,"bar":["القائمة 768 7 44 44","كل الكتب 54 6 52 46","النوافذ: ١ 8 7 44 44"]},"dots":[]} (28141 ms)
+ok   made smaller by its corner: {"see":{"w":820,"h":1128,"screen":[820,1180],"free":[0,0,0,0],"phone":true,"dpr":2,"over":0,"bar":["القائمة 768 7 44 44","كل الكتب 54 6 52 46","النوافذ: ١ 8 7 44 44"]},"dots":[]} (10121 ms)
+ok   by its other corner: {"w":375,"h":630,"screen":[820,1180],"free":[0,0,0,0],"phone":true,"dpr":2,"over":0,"bar":["القائمة 323 7 44 44","كل الكتب 54 6 52 46","النوافذ: ١ 8 7 44 44"]} (7787 ms)
