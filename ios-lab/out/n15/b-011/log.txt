@@ -1,2 +1,7 @@
 == notekeys
 ok   a book, at a page of text: {"x":0,"y":20} (24724 ms)
+ok   a note on a chosen word: 
+    {"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740}
+    ["keys",{"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740},"keydown:A keydown:s keydown:d"]
+    ["driver",{"in":"noteval","v":"","at":[0,0],"sel":["Range",1,"المشي","#text"],"foc":true,"h":740},"keydown:d keydown:e keydown:f keydown: "]
+    ["touched, driver",{"in":"noteval","v":"ghi","at":[3,3],"sel":["Caret",1,"","DIV"],"foc":true,"h":740},"selectionchange: keydown:g beforeinput:g input:g selectionchange: keydown:h beforeinput:h input:h selectionchange: keydown:i beforeinput:i input:i selectionchange:"] (17518 ms)
