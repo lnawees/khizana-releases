@@ -55,3 +55,9 @@ FAIL home: /session/F1D3CEE5-6900-4D16-B40B-E8FD20F8AB1D/element: no such elemen
 FAIL a short window: page: no answer from the page
 FAIL a notice: /session/F1D3CEE5-6900-4D16-B40B-E8FD20F8AB1D/actions: invalid session id: Session does not exist
 FAIL a book’s window: not there: [data-act=homeklib], [data-act=card] «»
+FAIL the side menu: /session/F1D3CEE5-6900-4D16-B40B-E8FD20F8AB1D/actions: invalid session id: Session does not exist
+FAIL a menu: not there: .ddbtn «»
+ok   a held book’s menu: no book seen (1761 ms)
+6 failed
+memory: Khizana [69137]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 114 MB (16384 bytes per page) com.apple.WebKit.WebContent [75514]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
+== first
