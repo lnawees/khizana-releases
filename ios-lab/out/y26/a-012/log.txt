@@ -172,3 +172,11 @@ FAIL its beginning moved up: page: no answer from the page
 FAIL its end moved down and in: page: no answer from the page
 FAIL the beginning drawn in from the edge: page: no answer from the page
 FAIL let go, and back from the edge: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+7 failed
+memory: Khizana [57560]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [57564]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+03:34:33.267 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:35:04.503 ["resize","402x504"]
+03:36:46.554 ["resize","402x778"]
+03:38:40.964 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:40:23.022 ["resize","402x504"]
+03:40:52.978 ["resize","402x778"]
