@@ -6,3 +6,7 @@ ok   covers: again: 195|2 269 17 19   rows 168   plain: middle 16, over 34: 17 o
 ok   covers: no words on the covers: 184|2 79 31 17   rows 168   plain: middle 16, over 34: 7 of 166, longest 80   as rows come: 95 94 98 124   all 3387 (5649 ms)
 ok   covers: no shadow of the words: 193|1 162 17 20   rows 168   plain: middle 16, over 34: 17 of 166, longest 143   as rows come: 181 194 146 95   all 4361 (7142 ms)
 ok   covers: no cloth: 212|8 245 17 19   rows 168   plain: middle 16, over 34: 17 of 166, longest 311   as rows come: 279 224 202 94   all 5865 (8795 ms)
+ok   covers: no ornaments: 173|1 272 34 16   rows 168   plain: middle 16, over 34: 18 of 166, longest 201   as rows come: 266 261 329 105   all 6215 (9086 ms)
+ok   covers: no covers: 181|2 29 15 33   rows 168   plain: middle 16, over 34: 0 of 166, longest 22   as rows come: 76 100 91 94   all 3084 (5655 ms)
+ok   covers: no words at all: 216|3 431 17 17   rows 168   plain: middle 16, over 34: 19 of 166, longest 282   as rows come: 240 239 219 74   all 6133 (9163 ms)
+ok   covers: nothing painted: 213|9 25 19 15   rows 168   plain: middle 16, over 34: 0 of 166, longest 29   as rows come: 101 84 110 91   all 3117 (5811 ms)
