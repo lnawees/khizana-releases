@@ -100,3 +100,10 @@ ok   put away by a finger: [[137.34375,625.65625],{"view":"shuruh","main":"page 
 ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":390} (14930 ms)
 ok   down in it: {"frames":419,"worst":126,"late":18,"from":0,"to":1620,"back":0,"backBy":0,"big":[[38,300]]} (7552 ms)
 ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":390,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (7770 ms)
+ok   its mushaf: {"ms":7233,"view":"reader","main":"main","over":[],"wide":390,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (7277 ms)
+ok   a verse: {"view":"reader","main":"main","over":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢ على هذه الآية ١٧ تفسيراً، ليس منها شيء مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات ابن "],"wide":390} (5216 ms)
+ok   put away: [[106.828125,656.171875],{"view":"reader","main":"main","over":[],"wide":390}] (2996 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":390} (3620 ms)
+all well
+memory: Khizana [65031]: 64-bit    Footprint: 144 MB (4096 bytes per page)     phys_footprint: 144 MB     phys_footprint_peak: 155 MB com.apple.WebKit.WebContent [65094]: 64-bit    Footprint: 151 MB (4096 bytes per page) 
+== press
