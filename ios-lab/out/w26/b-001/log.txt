@@ -185,3 +185,4 @@ memory: Khizana [80013]: 64-bit    Footprint: 89 MB (16384 bytes per page)     p
 == turn
 ok   home upright: [402,778,"touchsel android ios phone ptr-top"] (10974 ms)
 ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"750x364","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة مقتل الحسين","open:تابع القراءة","homeklaball:عرض الكل"]} (4034 ms)
+FAIL my books: not there: [data-act=mybooks] «»
