@@ -87,3 +87,10 @@ ok   add: {"off":[],"wide":0,"top":0} (7021 ms)
 all well
 memory: Khizana [45071]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [45100]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":433,"at":"١ / ٤٢٤ | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"} (14350 ms)
+ok   its lines: {"lines":314,"stretched":560,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3746 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (22 ms)
+ok   down slowly: {"frames":127,"worst":112,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2314 ms)
+ok   down with a flick: {"frames":199,"worst":82,"late":7,"from":277,"to":1985,"back":0,"backBy":0,"big":[[36,211]]} (3576 ms)
+ok   and five more, one after the other: {"frames":605,"worst":362,"late":25,"from":1985,"to":13992,"back":0,"backBy":0,"big":[[80,170],[158,217],[245,310],[339,245]]} (14170 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (436 ms)
