@@ -120,3 +120,10 @@ ok   a line drawn down: [{"top":2295,"marks":0,"tool":"pen","drawing":true,"undo
 ok   a line drawn across: {"top":2295,"marks":2,"tool":"pen","drawing":true,"undo":false} (1726 ms)
 ok   the eraser: {"top":2295,"marks":1,"tool":"eraser","drawing":true,"undo":false} (2823 ms)
 ok   no tool: it scrolls again: [{"top":2295,"marks":1,"tool":"browse","drawing":false,"undo":false},{"top":3035,"marks":1,"tool":"browse","drawing":false,"undo":false}] (3423 ms)
+ok   the thumb at the edge: [[18,136,"pdfthumb on"],{"top":3036,"marks":1,"tool":"browse","drawing":false,"undo":false},{"top":44372,"marks":0,"tool":"browse","drawing":false,"undo":false}] (3855 ms)
+all well
+memory: Khizana [69260]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [69285]: 64-bit    Footprint: 180 MB (16384 bytes per page) 
+== slide
+ok   a book: {"value":0,"max":276,"label":"م١ / ٢٨١","page":0,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[762,1050]} (10663 ms)
+ok   a tap at a quarter of the way: {"value":67,"max":276,"label":"٧٢ / ٢٨١","page":67,"focus":false,"jump":"عُد إلى ص م١ ","box":[116,1035,654,30],"thumb":[607,1050]} (2966 ms)
+ok   drawn by its circle to the middle: {"value":138,"max":276,"label":"١٤٣ / ٢٨١","page":138,"focus":false,"jump":"عُد إلى ص ٧٢ ","box":[116,1035,654,30],"thumb":[443,1050]} (3919 ms)
