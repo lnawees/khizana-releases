@@ -20,3 +20,9 @@ ok   the Quran, page 5: [402,778] (9708 ms)
 ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","2 touchstart mw","80 pointerup mw","80 click mw","81 touchend mw","82 selectionchange 0"],"sel":0,"bars":"main"} (4638 ms)
 ok   a chosen verse tapped for 160 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","159 pointerup mw","160 click mw","160 touchend mw","161 selectionchange 0"],"sel":0,"bars":"main"} (4666 ms)
 ok   the margin tapped: {"was":329,"ev":["0 pointerdown mtext","0 touchstart mtext","65 pointerup mtext","65 touchend mtext","102 mousedown mtext","104 mouseup mtext","104 click mtext","104 selectionchange 0"],"sel":0,"bars":"main"} (4041 ms)
+ok   words chosen in a book, tapped: {"was":"الشهداء","ev":["0 pointerdown SPAN","1 touchstart SPAN","63 pointerup SPAN","63 touchend SPAN"],"sel":7,"bars":"main"} (17911 ms)
+all well
+memory: Khizana [72348]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [72437]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+== grab
+ok   the Quran, page 5: [402,778] (9979 ms)
+ok   its end drawn after 0 ms: {"p":[153,454],"e":{"a":[352.81707763671875,262.296875,299.59375],"z":[152.59375,411.5,448.796875],"rects":[[300,263,314,298],[177,413,183,448]]},"ev":"0 touchstart 2 | 12 touchmove 9 | 175 selectionchange 335 | 304 touchmove 1 | 318 selectionchange 336 | 319 touchmove 1 | 322 selectionchange 339 | 327 touchmove 2 | 346 selectionchange 341 | 361 touchmove 2 | 383 selectionchange 343 | 393 touchmove 2 | 414 selectionchange 345 | 428 touchmove 4 | 497 selectionchange 347 | 513 touchmove 4 | 893 touchend 2","sel":"إِنَّ اللَّهَ لَا يَسْتَحْيِي  … ِينَ ( 26 ) الَّذِينَ يَنْقُضُ","n":347,"verses":[[2,26],[2,27]]} (7260 ms)
