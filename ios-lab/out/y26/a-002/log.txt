@@ -110,3 +110,30 @@ ok   turned PORTRAIT: ["6","الشخصياتالمفتعلةوجدمنحقالأ
   1120: -11 820 top 7505 over 5146 0-15 high 238912 raw 5 idx 6
   1190: -11 820 top 7505 over 5146 0-15 high 238875 raw 4 idx 6
   1269: -11 820 top 7505 over 5146 0-15 high 238838 raw 3 idx 6 (5178 ms)
+ok   turned LANDSCAPE: ["6","حقالأئمةعليهمالسّلامعليهأنيص",26,820]
+  1: 26 820 top 7505 over 5146 0-15 high 238838 raw 3 idx 6
+  324:     resize 1180
+  5524: 26 1180 top 7505 over 5132 0-15 high 238838 raw 3 idx 6
+  343: 26 1180 top 7505 over 5132 0-15 high 238838 raw 3 idx 6
+  566:     orientationchange 1180
+  5787: 26 1180 top 7505 over 4856 0-15 high 240347 raw 3 idx 6
+  605: 26 1180 top 7505 over 4856 0-15 high 240347 raw 3 idx 6 (5143 ms)
+ok   farther: ["61","الوقتالمعدودوالأجلالمحدودفلا",27,1180] (7381 ms)
+ok   turned PORTRAIT: ["61","الوقتالمعدودوالأجلالمحدودفلا",27,1180]
+  1: 27 1180 top 58441 over 53615 58-65 high 297637 raw 1 idx 61
+  403:     resize 820
+  537: 27 820 top 58441 over 53552 58-65 high 297736 raw 1 idx 61
+  703:     orientationchange 820
+  779: 27 820 top 58441 over 54231 58-65 high 297027 raw 0 idx 61 (5420 ms)
+ok   turned LANDSCAPE: ["61","الوقتالمعدودوالأجلالمحدودفلا",27,820]
+  1: 27 820 top 58441 over 54231 58-65 high 297027 raw 0 idx 61
+  519:     resize 1180
+  792:     scroll main 58441
+  6231: -10 1180 top 58441 over 55188 58-65 high 295759 raw 5 idx 61
+  793: -10 1180 top 58441 over 55188 58-65 high 295759 raw 5 idx 61
+  918:     orientationchange 1180
+  955: -16 1180 top 58441 over 54424 58-65 high 296557 raw 4 idx 61
+  1022: -16 1180 top 58441 over 54424 58-65 high 296342 raw 3 idx 61
+  1100: -16 1180 top 58441 over 54639 58-65 high 296342 raw 2 idx 61
+  1178: -16 1180 top 58441 over 54639 58-65 high 296256 raw 1 idx 61
+  1253: -16 1180 top 58441 over 54725 58-65 high 296256 raw 0 idx 61 (5540 ms)
