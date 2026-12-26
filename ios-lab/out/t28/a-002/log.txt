@@ -28,3 +28,7 @@ ok   home: {"view":"library","id":1,"read":33,"page":null,"y":null,"flow":true,"
 7 failed
 memory: Khizana [12788]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [13352]: 64-bit    Footprint: 163 MB (16384 bytes per page) com.apple.WebKit.WebContent [17392]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":914,"at":"٣٧ / ٢٨١ | ٣٠ اصول البحث حَكِيمٌ (1) ... » . ذكرت الآية الكريمة ثلاثة ط"} (74444 ms)
+ok   its lines: {"lines":257,"stretched":84,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3759 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اصول البحث الشيخ عبد الهادي ال","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٥","jumpclose:إخفاء «عُد إلى ص ١٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٢٨١","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF ✓","fitpage:صفحة كاملة"]} (28 ms)
+ok   down slowly: {"frames":135,"worst":208,"late":4,"from":0,"to":388,"back":0,"backBy":0,"big":[]} (2676 ms)
