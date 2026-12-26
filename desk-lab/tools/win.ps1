@@ -80,8 +80,18 @@ switch ($Step) {
   'key' { [System.Windows.Forms.SendKeys]::SendWait($A); Start-Sleep -Milliseconds 300; Say "key $A" }
   'port' {
     # the web view's port for tools, by Windows' own setting for it (Khizana itself lets no one open it, PROT-14)
-    $k = 'HKCU:\Software\Policies\Microsoft\Edge\WebView2\AdditionalBrowserArguments'
-    [void](New-Item $k -Force); Set-ItemProperty $k 'Khizana.exe' "--remote-debugging-port=$A --remote-allow-origins=*"; Say "the page answers at $A from its next start"
+    foreach ($r in 'HKCU:', 'HKLM:') {
+      $k = "$r\Software\Policies\Microsoft\Edge\WebView2\AdditionalBrowserArguments"
+      [void](New-Item $k -Force)
+      foreach ($n in '*', 'Khizana.exe', "$FAMILY!Khizana") { New-ItemProperty -LiteralPath $k -Name $n -Value "--remote-debugging-port=$A --remote-allow-origins=*" -Force | Out-Null }
+    }
+    Say "the page answers at $A from its next start"
+  }
+  'views' { Get-CimInstance Win32_Process -Filter "Name='msedgewebview2.exe'" | Where-Object CommandLine -notmatch '--type=' | ForEach-Object { $_.CommandLine } ; netstat -ano | Select-String 'LISTENING' | Select-String ':9\d\d\d ' }
+  'offsite' {
+    # the website's own program taken away, as Windows' settings do it (quietly)
+    Start-Process "$env:LOCALAPPDATA\Khizana\uninstall.exe" -ArgumentList '/S' -Wait; Start-Sleep 6
+    Say "the website's program is $(if (Test-Path "$env:LOCALAPPDATA\Khizana\Khizana.exe") { 'still there' } else { 'gone' })"
   }
   'win' { [Win]::WithWin($A[0]); Start-Sleep -Milliseconds 1200; Say "Windows key and $A" }
   'press' {
