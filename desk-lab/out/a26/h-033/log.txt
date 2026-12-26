@@ -2,3 +2,16 @@ library
 1
 ordinary: ["dots 1", "told 1", "covers 18", "as pictures 10", ["1.00"]]
 carried to the sharp one: ["dots 2", "told 2", "covers 18", "as pictures 10", ["2.00"]]
+scale 1.25
+sharp, 1.25: ["dots 2.5", "told 2.5", "covers 15", "as pictures 3", ["2.51"]]
+scale 1
+carried back: ["dots 1", "told 1", "covers 18", "as pictures 10", ["1.00"]]
+11
+print, ordinary: ["dots 1", "told 1", ["IMG 692 for 693 = 1.00", "IMG 687 for 687 = 1.00"]]
+print, carried to the sharp one: ["dots 2", "told 2", ["IMG 1385 for 693 = 2.00", "IMG 1374 for 687 = 2.00"]]
+scale 1.25
+print, sharp, 1.25: ["dots 2.5", "told 2.5", ["IMG 1385 for 548 = 2.53", "IMG 1717 for 543 = 3.16"]]
+older
+print, as an older macOS counts: ["dots 2.5", "told 2", ["IMG 1385 for 548 = 2.53", "IMG 1717 for 543 = 3.16"]]
+newer, 2.5
+scale 1
