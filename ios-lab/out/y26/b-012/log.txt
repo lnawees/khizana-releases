@@ -23,3 +23,7 @@ ok   back to one long page: ? | مقتل الحسين ١ مقتل الحسين �
 memory: Khizana [50752]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [50881]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == inside
 ok   home: 1 (6273 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (18088 ms)
+ok   read down: {"frames":369,"worst":148,"late":21,"from":0,"to":4519,"back":0,"backBy":0,"big":[[22,461]]} (7283 ms)
+ok   read up: {"frames":339,"worst":138,"late":14,"from":4519,"to":0,"back":0,"backBy":0,"big":[[29,385],[30,276],[121,185]]} (6758 ms)
+ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":820} (7013 ms)
