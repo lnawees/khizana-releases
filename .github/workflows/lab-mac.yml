@@ -1,0 +1,28 @@
+# The lab's: mac.yml tried from this branch, with what desk-lab/go/mac.json says. Never on main.
+name: lab-mac
+on:
+  push:
+    branches: [claude/project-thread-miel2a]
+    paths: [desk-lab/go/mac.json]
+permissions:
+  contents: read
+  actions: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.r.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "go=$(jq -c . desk-lab/go/mac.json)" >> "$GITHUB_OUTPUT"
+  mac:
+    needs: read
+    uses: ./.github/workflows/mac.yml
+    with:
+      sha: ${{ fromJson(needs.read.outputs.go).sha }}
+      build: ${{ fromJson(needs.read.outputs.go).build }}
+      look: ${{ fromJson(needs.read.outputs.go).look }}
+      archive: ${{ fromJson(needs.read.outputs.go).archive }}
+      mac: ${{ fromJson(needs.read.outputs.go).mac }}
+    secrets: inherit

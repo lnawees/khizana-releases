@@ -1,0 +1,25 @@
+# The lab's: msstore.yml tried from this branch, with what desk-lab/go/ms.json says. Never on main.
+name: lab-ms
+on:
+  push:
+    branches: [claude/project-thread-miel2a]
+    paths: [desk-lab/go/ms.json]
+permissions:
+  contents: read
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    outputs:
+      go: ${{ steps.r.outputs.go }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: r
+        run: echo "go=$(jq -c . desk-lab/go/ms.json)" >> "$GITHUB_OUTPUT"
+  ms:
+    needs: read
+    uses: ./.github/workflows/msstore.yml
+    with:
+      sha: ${{ fromJson(needs.read.outputs.go).sha }}
+      version: ${{ fromJson(needs.read.outputs.go).version }}
+      build: ${{ fromJson(needs.read.outputs.go).build }}
+    secrets: inherit

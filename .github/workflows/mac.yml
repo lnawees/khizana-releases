@@ -35,6 +35,14 @@ on:
         options: [macos-26, macos-26-intel]
         default: macos-26
 
+  workflow_call:
+    inputs:
+      sha: { type: string, required: true }
+      build: { type: string, default: "" }
+      look: { type: boolean, default: false }
+      archive: { type: string, default: "" }
+      mac: { type: string, default: macos-26 }
+
 permissions:
   contents: read
 
