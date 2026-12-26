@@ -238,3 +238,9 @@ ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios ph
 ok   and off: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"} (2115 ms)
 ok   letters 1.25: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"16.875px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"17.5px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (26327 ms)
 ok   letters 0.9: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"12.15px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"12.599999px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (26633 ms)
+ok   letters 1: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"13.5px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"14px"}} (14696 ms)
+all well
+memory: Khizana [36155]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [36179]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
+== edge
+ok   home: {"y":32,"x":0,"width":820,"height":1123} (5933 ms)
+ok   a quick flick from the edge, 130 ms: ["STAYS","page netphone","page netphone"] (7259 ms)
