@@ -20,3 +20,10 @@ ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (6272 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (4897 ms)
 ok   a flick through all the books: {"frames":248,"worst":540,"late":41,"from":0,"to":11240,"back":0,"backBy":0,"big":[[24,195],[25,627],[26,445],[27,308],[28,440],[29,193]]} (8696 ms)
+ok   what stands there: {"top":11240,"pics":[186,186,186,186,186,186,186,186,186,186,186,186]} (1107 ms)
+all well
+memory: Khizana [38026]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [38050]: 64-bit    Footprint: 167 MB (16384 bytes per page) 
+== turnglide
+ok   a book: [820,1123] (17491 ms)
+ok   at once: {"widths":[820,1180],"before":43.17,"first":43.01,"end":43.01,"far":[43.01,0],"speed":2.41,"frames":225} (7576 ms)
+ok   and back at once: {"widths":[1180,820],"before":44.11,"first":43.99,"end":43.99,"far":[43.99,0],"speed":1.33,"frames":224} (7877 ms)
