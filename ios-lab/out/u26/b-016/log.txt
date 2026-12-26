@@ -57,3 +57,7 @@ memory: Khizana [24270]: 64-bit    Footprint: 83 MB (16384 bytes per page)     p
 == homecost
 FAIL Khizana: page: null is not an object (evaluating 'm.querySelectorAll') @
 ok   as it is: ["37 | 6 342 741 18 15 17 17 17 16","22 | 4 317 1153 382 7 34 18 15 17"] (6077 ms)
+ok   no pictures: ["30 | 8 280 499 180 23 18 16 17 16","28 | 7 288 481 140 17 13 18 18 17"] (4984 ms)
+ok   no svg: ["24 | 8 320 679 13 29 17 16 17 17","45 | 10 333 701 14 15 18 16 17 17"] (5408 ms)
+ok   no text: ["43 | 8 489 1369 37 17 16 17 17 17","37 | 6 475 1219 6 5 33 16 17 16"] (6999 ms)
+ok   no shadows: ["36 | 6 546 1269 14 17 17 17 16 17","46 | 14 394 1375 2 29 17 18 16 17"] (7005 ms)
