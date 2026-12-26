@@ -49,3 +49,7 @@ ok   back to one long page: ? | مثير الأحزان م١ مثير الأحز
 all well
 memory: Khizana [71785]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [71817]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
 == turnglide
+ok   a book: [820,1123] (14649 ms)
+ok   at once: {"widths":[820,860],"before":43.99,"first":43.81,"end":43.81,"far":[43.81,0],"speed":4.29,"frames":222} (5779 ms)
+ok   and back at once: {"widths":[860,820],"before":44.91,"first":44.81,"end":44.81,"far":[44.81,0],"speed":1.34,"frames":218} (5566 ms)
+ok   half a second later: {"widths":[820,860],"before":49.31,"first":49.19,"end":49.19,"far":[49.19,0],"speed":1.57,"frames":261} (6661 ms)
