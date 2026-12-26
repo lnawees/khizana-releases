@@ -299,3 +299,5 @@ all well
 memory: Khizana [93454]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [93532]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
 == asleep
      asleep 4347 ms after: nothing said
+ok   asleep at «_beginLiveResize»: {"was":{"inner":"820x1123","doc":820,"view":"reader","idx":41,"dy":143,"born":7827905,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"view":"reader","idx":41,"dy":143,"born":7827905,"vis":"visible"}} (43523 ms)
+     asleep 1562 ms after: didCompleteSnapshotSequence
