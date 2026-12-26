@@ -159,3 +159,6 @@ ok   down slowly: {"frames":131,"worst":348,"late":10,"from":0,"to":282,"back":0
 ok   down with a flick: {"frames":203,"worst":181,"late":9,"from":282,"to":2085,"back":0,"backBy":0,"big":[[41,233]]} (4033 ms)
 ok   and five more, one after the other: {"frames":610,"worst":865,"late":61,"from":2085,"to":14256,"back":0,"backBy":0,"big":[[53,329],[54,193],[73,264],[128,282],[146,435],[235,332]]} (20928 ms)
 ok   where: ? | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار (573 ms)
+ok   up with flicks: nothing jumps: {"frames":762,"worst":1010,"late":41,"from":14256,"to":2085,"back":0,"backBy":0,"big":[[75,196],[76,171],[107,530],[193,193],[226,512],[352,506]]} (24780 ms)
+ok   at rest nothing moves: [["ولقد شهد العالم الإسلامي خاصة ",262],["ولقد شهد العالم الإسلامي خاصة ",262]] (1535 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5566 ms)
