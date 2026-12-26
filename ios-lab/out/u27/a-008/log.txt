@@ -35,3 +35,6 @@ ok   down slowly: {"frames":123,"worst":235,"late":5,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":201,"worst":307,"late":4,"from":277,"to":2137,"back":0,"backBy":0,"big":[]} (4111 ms)
 ok   and five more, one after the other: {"frames":485,"worst":1077,"late":23,"from":2137,"to":14350,"back":0,"backBy":0,"big":[[59,368],[119,421],[178,483],[238,539]]} (20008 ms)
 ok   where: ? | اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله (2370 ms)
+ok   up with flicks: nothing jumps: {"frames":527,"worst":1506,"late":21,"from":14350,"to":2314,"back":0,"backBy":0,"big":[[69,565],[136,585],[204,620],[273,593]]} (32193 ms)
+ok   at rest nothing moves: [["مصائب بددت شمل النبي ففي * \nقل",261],["مصائب بددت شمل النبي ففي * \nقل",261]] (1555 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (10815 ms)
