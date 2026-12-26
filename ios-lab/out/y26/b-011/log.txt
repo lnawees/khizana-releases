@@ -13,3 +13,11 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [84025]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [84058]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
 == news
+     asked: null
+ok   home: 1 (22966 ms)
+ok   what came, what is shown: {"came":[[9,"",true],[8,"",true],[6,"",false]],"shown":[],"unread":0,"line":""} (1568 ms)
+ok   the page of messages: لا إشعارات.  (3317 ms)
+all well
+memory: Khizana [85240]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 96 MB com.apple.WebKit.WebContent [85251]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل","homeklib: الرياض البديعة في أصول الدين ","homeklib: تاريخ مكة المشرفة والمسجد الح","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: سيرتنا وسنتنا الشيخ عبد الحسي","homeklib: تمام نهج البلاغة السيد صادق ا","homeklib: رجال حول أهل البيت: من الإمام","homeklib: تفصيل الشريعة في شرح تحرير ال"]} (9505 ms)
