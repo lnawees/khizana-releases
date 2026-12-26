@@ -62,3 +62,58 @@ eval@[native code]
 @tauri://localhost/js/lab-hook.js:21:55
 FAIL a pen's strokes one after another: not there: [data-p=tool][data-v=pen] «»
 FAIL a tool chosen by a finger: it writes: not there: [data-p=tool][data-v=mark] «»
+FAIL the tools closed: a finger only moves: not there: .pdfbar [data-p=tools] «»
+FAIL closed and opened again: all of it is in the file: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL a press with the tools never opened: page: null is not an object (evaluating 'b.scrollTop') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+24 failed
+memory: Khizana [5612]: 64-bit    Footprint: 160 MB (4096 bytes per page)     phys_footprint: 160 MB     phys_footprint_peak: 189 MB com.apple.WebKit.WebContent [5998]: 64-bit    Footprint: 157 MB (4096 bytes per page) 
+09:21:56.068 ["resize","810x740"]
+09:21:58.918 ["resize","810x740"]
+09:21:59.834 ["resize","810x740"]
+09:22:02.408 ["resize","810x740"]
+09:22:03.612 ["resize","810x740"]
+09:22:06.384 ["resize","810x740"]
+09:22:07.373 ["resize","810x740"]
+09:22:11.038 ["resize","810x740"]
+09:22:11.767 ["resize","810x740"]
+09:22:12.673 ["resize","810x740"]
+09:22:13.487 ["resize","810x740"]
+09:22:16.178 ["resize","810x740"]
+09:22:17.615 ["resize","810x740"]
+09:22:20.175 ["resize","810x740"]
+09:22:21.180 ["resize","810x740"]
+09:22:24.649 ["resize","810x740"]
+09:22:25.466 ["resize","810x740"]
+09:22:26.355 ["resize","810x740"]
+09:22:27.159 ["resize","810x740"]
+09:22:30.132 ["resize","810x740"]
+09:22:30.962 ["resize","810x740"]
+09:22:33.460 ["resize","810x740"]
+09:22:34.628 ["resize","810x740"]
+09:22:36.773 ["resize","810x740"]
+09:22:37.593 ["resize","810x740"]
+09:22:40.770 ["resize","810x740"]
+09:22:41.847 ["resize","810x740"]
+09:22:43.881 ["resize","810x740"]
+09:22:44.697 ["resize","810x740"]
+09:22:47.865 ["resize","810x740"]
+09:22:48.660 ["resize","810x740"]
+09:22:51.644 ["resize","810x740"]
+09:22:52.441 ["resize","810x740"]
+09:22:53.333 ["resize","810x740"]
+09:22:54.125 ["resize","810x740"]
+09:22:56.208 ["resize","810x740"]
+09:22:57.094 ["resize","810x740"]
+09:22:58.022 ["resize","810x740"]
+09:22:58.830 ["resize","810x740"]
+11:11:02.509 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+== killedlog
+ok   the program: 1 (9361 ms)
