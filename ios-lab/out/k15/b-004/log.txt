@@ -59,3 +59,16 @@ ok   a held book’s menu: {"box":{"x":0,"y":299,"w":390,"h":464,"sh":464,"ch":4
 all well
 memory: Khizana [54967]: 64-bit    Footprint: 99 MB (4096 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [55023]: 64-bit    Footprint: 100 MB (4096 bytes per page) 
 == sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (6784 ms)
+FAIL a book’s window: not there: [data-act=homeklib], [data-act=card] «»
+FAIL pulled a little: comes back: page: null is not an object (evaluating 'document.querySelector('.overlay > *').getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL pulled down: goes: page: null is not an object (evaluating 'document.querySelector('.overlay > *').getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3740 ms)
