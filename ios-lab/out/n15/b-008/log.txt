@@ -55,3 +55,6 @@ ok   down slowly: {"frames":119,"worst":283,"late":9,"from":0,"to":282,"back":0,
 ok   down with a flick: {"frames":217,"worst":308,"late":12,"from":282,"to":2090,"back":0,"backBy":0,"big":[[47,467],[49,360]]} (5354 ms)
 ok   and five more, one after the other: {"frames":421,"worst":1650,"late":55,"from":2090,"to":14307,"back":0,"backBy":0,"big":[[41,419],[43,1133],[44,246],[46,350],[117,720],[118,426]]} (25619 ms)
 ok   where: ? | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا (967 ms)
+ok   up with flicks: nothing jumps: {"frames":802,"worst":1712,"late":59,"from":14307,"to":2090,"back":0,"backBy":0,"big":[[81,351],[82,840],[83,855],[256,196],[257,642],[258,362]]} (31456 ms)
+ok   at rest nothing moves: [["لا يرى ضاحكا وكانت الكآبة تغلب",82],["لا يرى ضاحكا وكانت الكآبة تغلب",82]] (1544 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5150 ms)
