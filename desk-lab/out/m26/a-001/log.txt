@@ -915,3 +915,16 @@ help: replace the use of the deprecated method
 380 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
     |
 
+   Compiling objc2-core-graphics v0.3.2
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> core/src/par.rs:65:22
+   |
+65 |         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |                      ^^^^^^^^^^^^
+   |
+help: replace the use of the deprecated method
+   |
+65 -         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |
+
