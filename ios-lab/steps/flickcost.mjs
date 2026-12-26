@@ -6,9 +6,9 @@ import path from 'node:path';
 import { nap } from '../tools/drive.mjs';
 import { flowing, toBook } from './reader.mjs';
 
-const pids = () => { try { return execFileSync('pgrep', ['-f', 'com.apple.WebKit.WebContent'], { encoding: 'utf8' }).trim().split('\n').filter(Boolean); } catch { return []; } };
+export const pids = () => { try { return execFileSync('pgrep', ['-f', 'com.apple.WebKit.WebContent'], { encoding: 'utf8' }).trim().split('\n').filter(Boolean); } catch { return []; } };
 /** The main thread's lines with a good part of the samples. */
-function short(f) {
+export function short(f) {
   const t = fs.readFileSync(f, 'utf8'), at = t.indexOf('Call graph:'), l = t.slice(at).split('\n'), from = l.findIndex((x) => /com\.apple\.main-thread/.test(x)); if (from < 0) return [];
   let to = l.findIndex((x, i) => i > from && /^ {4}\d+ Thread_/.test(x)); if (to < 0) to = l.length;
   const all = +(l[from].match(/\d+/) || [0])[0], idle = /mach_msg|__CFRunLoopServiceMachPort/;
