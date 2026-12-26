@@ -48,3 +48,48 @@ ok   after a finger that draws alone:
      96862 touchmove -1539912483@291,276 pdf
      96896 pointerup -1539912483touch@291,267 pdf
      96911 touchend -1539912483@291,276 pdf (12173 ms)
+ok   after nothing: 
+   nothing, first: 268 px
+   nothing, second: 268 px
+   nothing, the pages: 0 px
+     107565 pointerdown -1539912479touch@291,534 pdf
+     107568 touchstart -1539912479@291,534 pdf
+     107625 pointermove -1539912479touch@291,523 pdf
+     107626 touchmove -1539912479@291,523 pdf
+     107627 pointermove -1539912479touch@291,523 pdf
+        … 1 more, to -1539912479touch@291,510
+     107638 touchmove -1539912479@291,510 pdf
+     107638 pointermove -1539912479touch@291,495 pdf
+     107638 touchmove -1539912479@291,495 pdf
+     107639 pointermove -1539912479touch@291,480 pdf
+     107639 touchmove -1539912479@291,480 pdf
+     107644 pointermove -1539912479touch@291,463 pdf
+     107644 touchmove -1539912479@291,463 pdf
+     107678 pointermove -1539912479touch@291,430 pdf
+     107679 touchmove -1539912479@291,430 pdf
+     107706 pointermove -1539912479touch@291,413 pdf
+     107706 touchmove -1539912479@291,413 pdf
+     107715 pointermove -1539912479touch@291,396 pdf
+     107715 touchmove -1539912479@291,396 pdf
+     107730 pointermove -1539912479touch@291,379 pdf
+     107730 touchmove -1539912479@291,379 pdf
+     107752 pointermove -1539912479touch@291,363 pdf
+     107752 touchmove -1539912479@291,363 pdf
+     107759 pointermove -1539912479touch@291,346 pdf
+     107759 touchmove -1539912479@291,346 pdf
+     107777 pointermove -1539912479touch@291,330 pdf
+     107778 touchmove -1539912479@291,330 pdf
+     107794 pointermove -1539912479touch@291,315 pdf
+     107794 touchmove -1539912479@291,315 pdf
+     107814 pointermove -1539912479touch@291,301 pdf
+     107814 touchmove -1539912479@291,301 pdf
+     107830 pointermove -1539912479touch@291,287 pdf
+     107830 touchmove -1539912479@291,287 pdf
+     107844 pointermove -1539912479touch@291,276 pdf
+     107845 touchmove -1539912479@291,276 pdf
+     107862 pointerup -1539912479touch@291,267 pdf
+     107882 touchend -1539912479@291,276 pdf (10924 ms)
+ok   after a hand on the page, again: 
+   a hand on the page, first: 268 px
+   a hand on the page, second: 268 px
+   a hand on the page, the pages: 633 px (15819 ms)
