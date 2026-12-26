@@ -21,3 +21,14 @@ quiet
 5 after a quick ⌘Q: {"view":"reader","list":false,"book":"كتاب التجربة الأول","part":0,"idx":3,"into":3096,"pdf":false,"tabs":["*كتاب التجربة الأول","كتاب التجربة الثاني","كتاب التجربة الثالث"]}
 -- the window closed by its red button, then brought back; closed and ended
 windows: ,
+windows: 0, 31, 1024, 674
+6 back from the Dock: {"view":"reader","list":false,"book":"كتاب التجربة الأول","part":0,"idx":3,"into":3096,"pdf":false,"tabs":["*كتاب التجربة الأول","كتاب التجربة الثاني","كتاب التجربة الثالث"]}
+0, 31, 1024, 679
+7 closed, ended, opened: {"view":"reader","list":false,"book":"كتاب التجربة الأول","part":0,"idx":3,"into":3096,"pdf":false,"tabs":["*كتاب التجربة الأول","كتاب التجربة الثاني","كتاب التجربة الثالث"]}
+-- the web page's store thrown away (a power cut empties it)
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/WebKit/WebsiteData/Default/lnQDr_sjmZna9JsLBdkEKiTHo7RwUFHU9hQzh6IahMQ/lnQDr_sjmZna9JsLBdkEKiTHo7RwUFHU9hQzh6IahMQ/LocalStorage/localstorage.sqlite3-wal
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/WebKit/WebsiteData/Default/lnQDr_sjmZna9JsLBdkEKiTHo7RwUFHU9hQzh6IahMQ/lnQDr_sjmZna9JsLBdkEKiTHo7RwUFHU9hQzh6IahMQ/LocalStorage/localstorage.sqlite3-shm
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/WebKit/WebsiteData/Default/lnQDr_sjmZna9JsLBdkEKiTHo7RwUFHU9hQzh6IahMQ/lnQDr_sjmZna9JsLBdkEKiTHo7RwUFHU9hQzh6IahMQ/LocalStorage/localstorage.sqlite3
+8 without the page's store: {"view":"reader","list":false,"book":"كتاب التجربة الأول","part":0,"idx":3,"into":3096,"pdf":false,"tabs":["*كتاب التجربة الأول","كتاب التجربة الثاني","كتاب التجربة الثالث"]}
+20 {"off":true}
+-- a link while closed
