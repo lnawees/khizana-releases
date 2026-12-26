@@ -13,3 +13,13 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [9263]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 91 MB com.apple.WebKit.WebContent [9367]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
 == whole
+     asked: null
+FAIL a book: not there: main [data-act=open] «»
+FAIL its pages by scrolling: page: null is not an object (evaluating 'S.reader.part') @
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+@tauri://localhost/js/lab-hook.js:21:55
