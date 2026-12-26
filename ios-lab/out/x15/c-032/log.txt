@@ -41,3 +41,7 @@ FAIL from the edge a little: stays: not there: [data-act=allbooks] «»
 ok   a flick through all the books: {"frames":373,"worst":48,"late":3,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (6329 ms)
 ok   what stands there: {"top":0,"pics":[320,320,900,640,320,320,600,320,320,82,82,320,320,82,320,82,82,320,82,320,82]} (912 ms)
 5 failed
+memory: Khizana [24358]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [64990]: 64-bit    Footprint: 120 MB (16384 bytes per page) com.apple.WebKit.WebContent [68676]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
+== keys
+ok   home: {"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,1123]} (10648 ms)
+ok   the search box: {"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":""} (12391 ms)
