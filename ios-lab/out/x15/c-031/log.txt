@@ -9,3 +9,6 @@ ok   letters 1.25: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel andro
 ok   letters 0.9: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"12.15px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"12.599999px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (31626 ms)
 ok   letters 1: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"13.5px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"14px"}} (20795 ms)
 all well
+memory: Khizana [24358]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [24413]: 64-bit    Footprint: 174 MB (16384 bytes per page) com.apple.WebKit.WebContent [34704]: 64-bit    Footprint: 150 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (11487 ms)
