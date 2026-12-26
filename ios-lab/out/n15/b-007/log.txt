@@ -19,3 +19,5 @@ memory: Khizana [29994]: 64-bit    Footprint: 141 MB (4096 bytes per page)     p
 == seltap
 ok   the Quran, page 5: [810,1060] (17788 ms)
 ok   a chosen verse tapped for 60 ms: {"was":328,"ev":["0 pointerdown mw","3 touchstart mw","56 pointerup mw","57 click mw","58 touchend mw","59 selectionchange 0"],"sel":0,"bars":"main"} (5352 ms)
+ok   a chosen verse tapped for 160 ms: {"was":328,"ev":["0 pointerdown mw","2 touchstart mw","157 pointerup mw","158 click mw","158 touchend mw","159 selectionchange 0"],"sel":0,"bars":"main"} (5309 ms)
+ok   the margin tapped: {"was":328,"ev":["0 pointerdown mw","5 touchstart mw","65 pointerup mw","66 touchend mw","105 mousedown mw","108 mouseup mw","109 click mw","109 selectionchange 629","109 selectionchange 629"],"sel":629,"bars":"main"} (4616 ms)
