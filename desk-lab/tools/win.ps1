@@ -56,6 +56,15 @@ switch ($Step) {
     Say "the window's own data:"
     Get-ChildItem "$env:LOCALAPPDATA\org.khizanalibrary.app", "$env:APPDATA\org.khizanalibrary.app" -ErrorAction SilentlyContinue | Select-Object FullName | Format-Table -HideTableHeaders | Out-String -Width 200
   }
+  'site' {
+    # the website's own program, installed as a reader does (quietly)
+    curl.exe -sSL -o "$env:TEMP\site.exe" https://khizanalibrary.org/download/windows
+    Start-Process "$env:TEMP\site.exe" -ArgumentList '/S' -Wait
+    $x = Get-ChildItem "$env:LOCALAPPDATA\Khizana\Khizana.exe" -ErrorAction SilentlyContinue
+    Say "the website's: $($x.FullName) $($x.VersionInfo.FileVersion)"
+  }
+  'openx' { Start-Process $A; Start-Sleep 4; Say "started $A" }
+  'tasks' { schtasks /Query /FO LIST | Select-String 'khizana'; Say 'the tasks of Task Scheduler with this name are above' }
   'screen' { Set-DisplayResolution -Width $A -Height $B -Force; Start-Sleep 2; Say "the screen is $A x $B" }
   'place' {
     # the window at a place and a size of its own: x y «w,h»
@@ -77,8 +86,8 @@ switch ($Step) {
   }
   'run' {
     # Khizana.exe itself inside the package, with its arguments
-    Invoke-CommandInDesktopPackage -PackageFamilyName $FAMILY -AppId Khizana -Command "$((Get-AppxPackage $NAME).InstallLocation)\Khizana.exe" -Args $A -PreventBreakaway
-    Say "ran Khizana.exe $A"
+    Invoke-CommandInDesktopPackage -PackageFamilyName $FAMILY -AppId Khizana -Command "$((Get-AppxPackage $NAME).InstallLocation)\Khizana.exe" -Args "--$A" -PreventBreakaway
+    Say "ran Khizana.exe --$A"
   }
   'task' {
     # a background task's runs, as Windows writes them down
