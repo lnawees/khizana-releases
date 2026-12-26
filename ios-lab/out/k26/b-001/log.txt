@@ -170,3 +170,6 @@ ok   down slowly: {"frames":158,"worst":489,"late":6,"from":5470,"to":5752,"back
 ok   down with a flick: {"frames":227,"worst":258,"late":9,"from":5752,"to":7532,"back":0,"backBy":0,"big":[]} (4777 ms)
 ok   and five more, one after the other: {"frames":801,"worst":967,"late":60,"from":7532,"to":19484,"back":0,"backBy":0,"big":[[68,280],[93,368],[168,212],[172,482],[173,285],[190,494]]} (25728 ms)
 ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (695 ms)
+ok   up with flicks: nothing jumps: {"frames":1163,"worst":1013,"late":32,"from":19484,"to":7472,"back":0,"backBy":0,"big":[[170,567],[348,528],[548,213],[587,550],[782,212],[822,512]]} (36085 ms)
+ok   at rest nothing moves: [["( ١ ) مخطوط / ديباجة الشرح .\n",737],["( ١ ) مخطوط / ديباجة الشرح .\n",737]] (1566 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios wbar fixed","touchsel android ios wbar fixed","touchsel android ios wbar fixed"] (7613 ms)
