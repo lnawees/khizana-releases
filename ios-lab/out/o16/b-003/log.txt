@@ -51,3 +51,35 @@ memory: Khizana [27042]: 64-bit    Footprint: 118 MB (4096 bytes per page)     p
 == mushaf
 ok   its window by a link: ["Open in “مكتبة خزانة”?",{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (12627 ms)
 ok   read at once: [823,["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],[]] (5429 ms)
+ok   its pages turned: [["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],21,22,23,24] (9784 ms)
+ok   a tap: the bars: [["reader",24,"٢٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٢٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة "]] (2433 ms)
+ok   a verse held: {"menus":[],"sel":"وَمِنَ النَّاسِ مَنْ يَتَّخِذُ مِنْ دُون"} (3352 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ١٦٥ على هذه الآية ١٧ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد ال"],"sel":""}] (5148 ms)
+ok   back: ["reader",24,"٢٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"] (3696 ms)
+all well
+memory: Khizana [31112]: 64-bit    Footprint: 147 MB (4096 bytes per page)     phys_footprint: 147 MB     phys_footprint_peak: 153 MB com.apple.WebKit.WebContent [31139]: 64-bit    Footprint: 134 MB (4096 bytes per page) 
+22:17:07.380 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:17:32.738 ["resize","810x740"]
+22:18:21.521 ["resize","810x1060"]
+22:18:47.565 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:18:51.410 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:20:24.573 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:22:39.515 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:24:53.705 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:26:07.651 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:26:14.237 ["resize","810x1080"]
+22:26:34.239 ["resize","810x760"]
+22:26:38.054 ["resize","810x760"]
+22:26:44.255 ["resize","810x810"]
+22:26:45.456 ["resize","810x790"]
+22:26:52.468 ["resize","810x790"]
+22:26:53.671 ["resize","810x790"]
+22:27:04.085 ["resize","810x1060"]
+22:27:15.542 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:27:51.894 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:29:33.694 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:32:40.582 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:34:40.320 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:36:01.375 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+22:36:11.501 ["resize","810x1080"]
+22:36  up 59 mins, 1 user, load averages: 11.47 17.45 33.71
