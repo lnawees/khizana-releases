@@ -10,3 +10,46 @@ pv : 158.0.4370.61
 khizana 948c53f The Microsoft Store's copy: the same program in Windows' own package (DIST-9)
 
 added 2 packages in 2s
+        Info Looking up installed tauri packages to check mismatched versions...
+        Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+    Updating crates.io index
+   Compiling windows v0.62.2
+   Compiling khizana v1.1.0 (D:\a\khizana-releases\khizana-releases\app\src-tauri)
+   Compiling khizana-core v0.1.0 (D:\a\khizana-releases\khizana-releases\core)
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core\src\net\http.rs:377:33
+    |
+377 |         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |                                 ^^^^^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+    |
+377 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+377 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core\src\net\http.rs:380:33
+    |
+380 | ...   let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000...
+    |                               ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+380 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+380 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> core\src\par.rs:65:22
+   |
+65 |         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |                      ^^^^^^^^^^^^
+   |
+help: replace the use of the deprecated method
+   |
+65 -         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |
+
