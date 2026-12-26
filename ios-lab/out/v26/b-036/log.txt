@@ -89,3 +89,52 @@ ok   a finger then moves the pages: [{"top":1680,"w":631,"strokes":5,"live":0,"n
 ok   a tap and a double tap of it write nothing and zoom nothing: [{"top":3032,"w":631,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"},{"top":3032,"w":631,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"}] (3076 ms)
 ok   two fingers zoom: [{"top":3032,"w":631,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"},{"top":8285,"w":1578,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"}] (7056 ms)
 ok   the pen again, in the middle of the page: [{"top":2265,"w":493,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"},{"top":2265,"w":493,"strokes":6,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"}] (1861 ms)
+ok   a pen's strokes one after another: {"the pages alone":[5,2265,2265,2265,2265,2265,2265],"the document too":[5,2265,2265,2265,2265,2265,2265]} (18426 ms)
+ok   a tool chosen by a finger: it writes: [{"top":2265,"w":493,"strokes":16,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2265,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (3191 ms)
+ok   the tools closed: a finger only moves: [{"top":2265,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":1622,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (4471 ms)
+ok   closed and opened again: all of it is in the file: [{"top":1621,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"},"١٩",{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"}] (7059 ms)
+ok   a press with the tools never opened: [{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (1428 ms)
+all well
+memory: Khizana [67689]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [67715]: 64-bit    Footprint: 202 MB (16384 bytes per page) 
+22:37:00.175 ["resize","820x843"]
+22:37:04.050 ["resize","820x1180"]
+22:37:09.739 ["resize","1180x820"]
+22:37:10.587 ["resize","1180x763"]
+22:37:15.047 ["resize","820x1123"]
+22:37:15.650 ["resize","820x1123"]
+22:37:20.000 ["resize","820x1148"]
+22:37:24.408 ["resize","820x1123"]
+22:37:33.687 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:38:02.950 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:38:53.915 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:43:13.262 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:43:33.603 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:44:29.400 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:45:48.057 ["resize","820x811"]
+22:45:51.392 ["resize","820x1123"]
+22:45:57.489 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:46:42.214 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:47:06.587 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:47:12.927 ["resize","820x1180"]
+22:47:31.524 ["resize","820x843"]
+22:47:35.554 ["resize","820x1180"]
+22:47:41.265 ["resize","1180x820"]
+22:47:42.135 ["resize","1180x763"]
+22:47:46.551 ["resize","820x1123"]
+22:47:47.231 ["resize","820x1123"]
+22:47:51.626 ["resize","820x1148"]
+22:47:56.172 ["resize","820x1123"]
+23:02:59.910 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:03:58.170 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:04:20.113 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:05:30.711 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:06:06.750 ["resize","820x811"]
+23:06:11.106 ["resize","820x1123"]
+23:06:14.168 ["resize","820x811"]
+23:06:17.457 ["resize","820x1123"]
+23:06:20.038 ["resize","820x811"]
+23:06:23.945 ["resize","820x1123"]
+23:06:27.059 ["resize","820x811"]
+23:06:29.379 ["resize","820x1123"]
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة اصول البحث","open:تابع القراءة","open:كتاب صفحاته حروف ص ٢ · اليوم ","open: مثير الأحزان ص ١٤ · اليوم ","open: لواعج الأشجان ص ٤١ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل"]} (8886 ms)
