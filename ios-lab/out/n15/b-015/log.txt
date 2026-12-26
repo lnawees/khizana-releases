@@ -20,3 +20,5 @@ ok   a note, by the page itself, nothing chosen:
 all well
 memory: Khizana [61916]: 64-bit    Footprint: 154 MB (4096 bytes per page)     phys_footprint: 154 MB     phys_footprint_peak: 211 MB com.apple.WebKit.WebContent [62309]: 64-bit    Footprint: 149 MB (4096 bytes per page) 
 == boxes
+ok   a book, at a page of text: 1060 (20788 ms)
+ok   a word marked: ["المشي",{"marks":[["ann-hl","المشي","var(--hl-blue)"],["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","المشي","var(--hl-green)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":""}] (7298 ms)
