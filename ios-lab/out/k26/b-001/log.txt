@@ -173,3 +173,5 @@ ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السل
 ok   up with flicks: nothing jumps: {"frames":1163,"worst":1013,"late":32,"from":19484,"to":7472,"back":0,"backBy":0,"big":[[170,567],[348,528],[548,213],[587,550],[782,212],[822,512]]} (36085 ms)
 ok   at rest nothing moves: [["( ١ ) مخطوط / ديباجة الشرح .\n",737],["( ١ ) مخطوط / ديباجة الشرح .\n",737]] (1566 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios wbar fixed","touchsel android ios wbar fixed","touchsel android ios wbar fixed"] (7613 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
+ok   turn it by a swipe: ["? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب","? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"] (6827 ms)
