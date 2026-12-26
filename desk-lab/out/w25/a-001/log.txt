@@ -53,3 +53,4 @@ help: replace the use of the deprecated method
 65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
    |
 
+   Compiling webview2-com-sys v0.39.1
