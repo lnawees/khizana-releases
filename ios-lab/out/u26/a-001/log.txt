@@ -97,3 +97,11 @@ ok   after a finger a second on the text, 2:
      206976 touchmove -946085810@291,276 pdf
      206994 pointerup -946085810touch@291,267 pdf
      207017 touchend -946085810@291,276 pdf (12785 ms)
+ok   after a hand a second on the text, 3: 
+   a hand a second on the text, first: 268 px
+   a hand a second on the text, second: 268 px
+   a hand a second on the text, the pages: 637 px (17675 ms)
+ok   after a hand a second on the text, then one on the page, 3: 
+   a hand a second on the text, then one on the page, first: 268 px
+   a hand a second on the text, then one on the page, second: 268 px
+   a hand a second on the text, then one on the page, the pages: 634 px (23001 ms)
