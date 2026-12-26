@@ -101,3 +101,7 @@ memory: Khizana [19654]: 64-bit    Footprint: 65 MB (16384 bytes per page)     p
 16:38:57.893 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 == reader
 FAIL open a book: fetch failed
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+@tauri://localhost/js/lab-hook.js:23:55
+/tmp/lab/bin/b-001/tools/go.sh: line 9: 29706 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+/tmp/lab/bin/b-001/run.sh: line 5: 29590 Terminated: 15          bash "$TOOLS/go.sh" phone reader sheets

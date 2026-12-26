@@ -50,3 +50,6 @@ FAIL back to one long page: not there: [data-act=scrollmode] «متصل»
 memory: Khizana [19654]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 66 MB     phys_footprint_peak: 94 MB com.apple.WebKit.WebContent [20506]: 64-bit    Footprint: 125 MB (16384 bytes per page) com.apple.WebKit.WebContent [29245]: 64-bit    Footprint: 33 MB (16384 bytes per page) com.apple.WebKit.WebContent [29331]: 64-bit    Footprint: 8775 KB (16384 bytes per page) 
 == sheets
 FAIL home: fetch failed
+/tmp/lab/bin/a-002/tools/go.sh: line 9: 30301 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+/tmp/lab/bin/a-002/run.sh: line 3: 10629 Terminated: 15          bash "$TOOLS/go.sh" pad -i comeback reader sheets
+== monkey
