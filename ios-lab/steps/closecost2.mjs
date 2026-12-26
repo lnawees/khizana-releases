@@ -15,6 +15,7 @@ const WAYS = {
   'no shadows': '.wsheet, .wsheet * { box-shadow: none !important; }',
   'no round corners': '.wsheet, .wsheet * { border-radius: 0 !important; }',
   'each page on a layer of its own': '.wsheet { will-change: transform; } .wsn { will-change: transform; }',
+  'only each page on a layer of its own': '.wsn { will-change: transform; }',
   'quick letters': '.wsn-in { text-rendering: optimizeSpeed; }',
   'no justifying': '.wsn-in p { text-align: right !important; }',
   'the page under it hidden': 'main.main { visibility: hidden; }',
