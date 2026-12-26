@@ -191,3 +191,8 @@ ok   pulled down: goes: [{"frames":110,"way":[191]},{"ov":[" القرآن الك
 FAIL again, closed from beside it: not there: [data-act=homeklib], [data-act=card] «»
 ok   the page pulled to look for news: {"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0} (5748 ms)
 FAIL the side menu, closed by a finger: not there: [data-act=drawer] «»
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (11733 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page","top":0} (5178 ms)
+ok   a flick through all the books: {"frames":238,"worst":808,"late":37,"from":0,"to":8095,"back":0,"backBy":0,"big":[[36,169],[37,594],[38,859],[59,178],[60,599],[61,578]]} (13680 ms)
+ok   what stands there: {"top":8095,"pics":[228,228,228,228,228,228,228,228,228,228,228,228]} (1202 ms)
+2 failed
