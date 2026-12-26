@@ -40,7 +40,7 @@ const ONLY = (process.env.ONLY || '').split('|').filter(Boolean), some = (l) => 
 const roll = async (d) => d.js(DO(`const m = document.querySelector('[data-keep="main"]') || document.querySelector('main'); const was = m.scrollTop; const o = []; let t = now(); for (let i = 0; i < 240; i++) { m.scrollTop += 60; await new Promise((r) => requestAnimationFrame(r)); const x = now(); o.push(Math.round(x - t)); t = x; } return { went: Math.round(m.scrollTop - was), pages: m.querySelectorAll('[data-page], .page, article').length, over34: o.filter((x) => x > 34), longest: Math.max(...o), middle: [...o].sort((a, b) => a - b)[120] }`));
 export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await d.turn('PORTRAIT'); await nap(1500); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
-  ['home', async () => { await d.js(DO(`S.dialog = null; S.menu = null; home({ ask: false }); await nap(1200)`)); }],
+  ['home', async () => { await d.js(DO(`S.dialog = null; S.menu = null; home({ ask: false }); const st = document.createElement('style'); st.textContent = ${JSON.stringify(process.env.CSS || '')}; document.head.append(st); await nap(1200)`)); return process.env.CSS || 'as it is'; }],
   ...some(OUT).map(time),
   ['a book', async () => { await d.js(DO(`S.dialog = null; S.scroll = true; ${BOOK('1e9 + 8990', 6)}; await nap(3000)`)); return d.js(`return document.querySelector('main')?.innerText.length`); }],
   ['the book scrolled', roll], ['the book scrolled on', roll], ['and on', roll],
