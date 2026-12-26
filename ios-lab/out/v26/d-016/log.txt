@@ -3,3 +3,6 @@
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (11213 ms)
 ok   covers: as it is: 273|0 379 32 16   rows 168   plain: middle 17, over 34: 17 of 166, longest 369   as rows come: 261 533 520 238   all 8153 (10779 ms)
 ok   covers: no shadow under the covers: 490|2 371 2 32   rows 144   plain: middle 16, over 34: 21 of 167, longest 234   as rows come: 407 166 218   all 5868 (8894 ms)
+ok   covers: no round corners: 171|2 119 32 17   rows 168   plain: middle 16, over 34: 8 of 166, longest 75   as rows come: 134 109 92 85   all 3499 (6197 ms)
+ok   covers: no clip: 141|9 142 17 17   rows 168   plain: middle 16, over 34: 18 of 166, longest 151   as rows come: 202 161 116 75   all 4411 (7032 ms)
+ok   covers: no blend: 160|3 200 14 18   rows 168   plain: middle 16, over 34: 17 of 166, longest 174   as rows come: 204 191 170 105   all 5115 (7760 ms)
