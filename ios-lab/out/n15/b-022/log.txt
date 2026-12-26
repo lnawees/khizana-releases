@@ -141,3 +141,5 @@ ok   Khizana itself closed and opened: the first page: {"view":"library","book":
 memory: Khizana [14354]: 64-bit    Footprint: 153 MB (4096 bytes per page)     phys_footprint: 175 MB     phys_footprint_peak: 184 MB com.apple.WebKit.WebContent [14518]: 64-bit    Footprint: 131 MB (4096 bytes per page) 
 == asleep
      asleep 4237 ms after: nothing said
+ok   asleep at «_beginLiveResize»: {"was":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5862706,"vis":"visible"},"at":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5862706,"vis":"visible"}} (60791 ms)
+     asleep 2146 ms after: didCompleteSnapshotSequence
