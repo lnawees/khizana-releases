@@ -911,3 +911,5 @@ all well
 memory: Khizana [75300]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 87 MB com.apple.WebKit.WebContent [75450]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
 == start
 ok   ready: 1 (11102 ms)
+ok   start 1: {"launched":543,"born":8262,"page":8979,"pics":9836,"drawn":[[492,true,"page home","72 120 331 598 855 1143"],[1302,true,"page home","72 120 331 598 855 1143 1410"]],"first":492,"dom":213} (14182 ms)
+ok   start 2: {"launched":437,"born":8497,"page":9656,"pics":10535,"drawn":[[716,true,"page home","72 120 331 598 855 1143"],[1768,true,"page home","72 120 331 598 855 1143 1410"]],"first":717,"dom":294} (14687 ms)
