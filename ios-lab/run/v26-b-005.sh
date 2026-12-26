@@ -1,1 +1,1 @@
-bash "$TOOLS/go.sh" phone quick
+bash "$TOOLS/go.sh" phone quick boxes notetap
