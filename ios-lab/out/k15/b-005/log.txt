@@ -123,3 +123,11 @@ all well
 memory: Khizana [31976]: 64-bit    Footprint: 85 MB (4096 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [32125]: 64-bit    Footprint: 78 MB (4096 bytes per page) 
 == home
      asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً "]} (28531 ms)
+ok   a slow drag down the page: {"frames":45,"worst":1226,"late":12,"from":0,"to":467,"back":0,"backBy":0,"big":[]} (3153 ms)
+ok   a flick: {"frames":151,"worst":372,"late":12,"from":467,"to":1126,"back":0,"backBy":0,"big":[[26,453],[27,206]]} (3544 ms)
+ok   a flick back: {"frames":55,"worst":2083,"late":7,"from":1126,"to":0,"back":0,"backBy":0,"big":[[23,1126]]} (3428 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (38 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"393x759","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (6793 ms)
+ok   the menu goes by a tap beside it: false (1230 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (6605 ms)
