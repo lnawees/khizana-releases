@@ -92,3 +92,6 @@ memory: Khizana [1870]: 64-bit    Footprint: 91 MB (16384 bytes per page)     ph
 == closecost2
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (9117 ms)
 ok   three books in three windows: [3,22461,2420] (13768 ms)
+ok   as it is: [[68,"opens 3 177 26 27 19 19","goes 5 66 16 17 17 17"],[50,"opens 6 80 16 17 17 16","goes 1 62 18 16 16 18"],[52,"opens 4 61 16 17 18 17","goes 2 43 17 17 16 17"]] (7586 ms)
+ok   the sheet on a layer of its own: [[57,"opens 1 104 17 17 19 15","goes 4 59 16 16 17 17"],[71,"opens 1 43 17 17 18 17","goes 1 47 31 17 18 16"],[48,"opens 1 56 17 16 17 17","goes 2 45 34 17 16 17"]] (7440 ms)
+ok   the sheet and the dark on layers of their own: [[56,"opens 5 73 18 15 17 16","goes 2 49 14 16 18 17"],[57,"opens 1 78 16 17 18 15","goes 2 46 16 18 15 17"],[61,"opens 1 52 34 17 16 17","goes 2 42 34 16 18 16"]] (7600 ms)
