@@ -1,0 +1,28 @@
+13:44  up 3 mins, 1 user, load averages: 23.67 31.03 15.01
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    13049.
+Pages active:                                 180884.
+Pages inactive:                               164420.
+Pages speculative:                             18018.
+Pages throttled:                                   0.
+Pages wired down:                              56402.
+Pages purgeable:                                  85.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner            2378  17.8  0.6 436132096  41168   ??  R<    1:44PM   0:02.89 node rel/ios-lab/lab.mjs u26
+root                90   7.0  0.2 435267984  11280   ??  Ss    1:41PM   0:06.68 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+root               114   6.7  0.6 435334128  45952   ??  Us    1:41PM   0:11.08 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+_mds_stores        340   3.7  2.6 440237648 192368   ??  Us    1:41PM   0:16.12 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root                 1   3.1  0.3 435246176  18752   ??  Ss    1:41PM   0:07.12 /sbin/launchd
+runner            2117   1.8  0.4 435319024  32496   ??  U     1:43PM   0:00.77 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            2794   1.8  0.0 435299360   1952   ??  S<s   1:44PM   0:00.01 bash /tmp/lab/bin/s-001/run.sh
+runner            2216   1.8  0.4 435318240  30352   ??  U     1:43PM   0:00.74 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            2265   1.7  0.4 435318928  28608   ??  U     1:43PM   0:00.39 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            2353   1.7  0.2 435265936  12176   ??  U     1:43PM   0:00.11 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+runner            2351   1.6  0.3 435298784  19520   ??  U     1:43PM   0:00.14 /System/iOSSupport/System/Library/PrivateFrameworks/HomeEnergyDaemon.framework/Support/homeenergyd
+runner            2263   1.6  0.4 435318704  30208   ??  U     1:43PM   0:00.40 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            2133   1.6  0.4 435318688  32880   ??  U     1:43PM   0:00.97 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
