@@ -16,6 +16,14 @@ export async function ask(path, method = 'GET', data) {
 }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
-// how the copy just sent stands
+// the common part (shared with the iPhone's): which kinds a Mac's app may have, the line under the name, the privacy page's address
 const attempt = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 700)}`); } };
-await attempt('the copies sent', async () => { const r = await ask(`/v1/builds?filter[app]=${APP}&sort=-uploadedDate&limit=8&include=preReleaseVersion,buildBetaDetail`); const by = Object.fromEntries((r.included || []).map((x) => [`${x.type}/${x.id}`, x.attributes])); return r.data.map((b) => { const p = by[`preReleaseVersions/${b.relationships.preReleaseVersion?.data?.id}`], t = by[`buildBetaDetails/${b.relationships.buildBetaDetail?.data?.id}`]; return { id: b.id, n: b.attributes.version, of: p && `${p.platform} ${p.version}`, state: b.attributes.processingState, asked: b.attributes.usesNonExemptEncryption, at: b.attributes.uploadedDate, inside: t?.internalBuildState, min: b.attributes.minOsVersion || b.attributes.computedMinMacOsVersion }; }); });
+const INFO = 'fe6d0943-a7d3-452e-b4b6-0b7a505bf8ca';
+await attempt('kinds for a Mac', async () => (await ask('/v1/appCategories?filter[platforms]=MAC_OS&limit=200')).data.map((c) => c.id).join(' '));
+await attempt('kinds for an iPhone', async () => (await ask('/v1/appCategories?filter[platforms]=IOS&limit=200')).data.map((c) => c.id).join(' '));
+await attempt('the line under the name, and the privacy page', async () => {
+  const l = (await ask(`/v1/appInfos/${INFO}/appInfoLocalizations`)).data, ar = l.find((x) => /^ar/.test(x.attributes.locale));
+  console.log('there:', JSON.stringify(l.map((x) => x.attributes)));
+  return (await ask(`/v1/appInfoLocalizations/${ar.id}`, 'PATCH', { data: { type: 'appInfoLocalizations', id: ar.id, attributes: { subtitle: 'آلاف الكتب بين يديك', privacyPolicyUrl: 'https://khizanalibrary.org/privacy' } } })).data.attributes;
+});
+await attempt('its kinds now', async () => { const r = (await ask(`/v1/appInfos/${INFO}?include=primaryCategory,secondaryCategory`)).data.relationships; return { first: r.primaryCategory?.data?.id || null, second: r.secondaryCategory?.data?.id || null }; });
