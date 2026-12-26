@@ -61,3 +61,6 @@ memory: Khizana [32366]: 64-bit    Footprint: 78 MB (16384 bytes per page)     p
 11:23:34.022 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 11:24:14.947 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 11:25:15.346 ["resize","820x811"]
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUICoordinate.h:91:- (void)scrollByDeltaX:(CGFloat)deltaX deltaY:(CGFloat)
+/Applications/Xcode_26.6.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks/XCUIAutomation.framework/Headers/XCUICoordinate.h:95:#endif // TARGET_OS_OSX || TARGET_OS_MACCATALYST || TAR
+com.facebook.WebDriverAgentRunner.xctrunner: 95920
