@@ -45,3 +45,13 @@ ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم 
 ok   read at once: [502,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (4941 ms)
 ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,7,8] (7838 ms)
 ok   a tap: the bars: [["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٩ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (1731 ms)
+ok   a verse held: {"menus":[],"sel":"وَإِذِ اسْتَسْقَى مُوسَى لِقَوْمِهِ فَقُ"} (2770 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٦٠ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات عاصم وَإِذِ ٱسۡتَسۡقَىٰ مُوسَىٰ لِقَوۡمِهِۦ فَقُل"],"sel":""}] (4423 ms)
+ok   back: ["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (2273 ms)
+all well
+memory: Khizana [76983]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [77022]: 64-bit    Footprint: 160 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":453,"at":"١٥٢ / ٤٢٤ | ١٥٠ مقتل الحسين واستقبله الناس بهتاف واحد : مرحبا بابن رسول "} (9026 ms)
+ok   its lines: {"lines":243,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3748 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"393x759","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (16 ms)
+ok   down slowly: {"frames":123,"worst":66,"late":4,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (2097 ms)
