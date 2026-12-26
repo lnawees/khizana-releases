@@ -106,3 +106,8 @@ ok   down slowly: {"frames":174,"worst":598,"late":5,"from":0,"to":0,"back":0,"b
 ok   down with a flick: {"frames":234,"worst":365,"late":5,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (5225 ms)
 ok   and five more, one after the other: {"frames":675,"worst":428,"late":22,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (18230 ms)
 ok   where: م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (796 ms)
+ok   up with flicks: nothing jumps: {"frames":657,"worst":371,"late":26,"from":0,"to":0,"back":9,"backBy":71,"big":[]} (17256 ms)
+ok   at rest nothing moves: [["نفس المهموم\n",106],["نفس المهموم\n",106]] (1553 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5032 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (8146 ms)
+ok   turn it by a swipe: ["? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في ","? | م٢ نفس المهموم في مصيبة سيدنا الحسين المظلوم الشابك : ٩٦٤ - "] (3002 ms)
