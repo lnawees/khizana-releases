@@ -12,3 +12,15 @@ eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:21:55
 1000003442
+Quran, sharp: FAILED Can't find variable: devicePixelRatio @
+scale 1.25
+Quran, sharp, 1.25: FAILED Can't find variable: devicePixelRatio @
+1
+as an older macOS counts: ["dots 2.5", "told 2", ["300 for 300.0 = 1.000", "300 for 300.0 = 1.000", "818 for 327.0 = 2.502", "818 for 327.0 = 2.502", "818 for 327.0 = 2.502", "818 for 327.0 = 2.502", "818 for 327.0 = 2.502", "409 for 327.0 = 1.251", "300 for 300.0 = 1.000", "300 for 300.0 = 1.000"]]
+FAILED Can't find variable: devicePixelRatio @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+scale 1
+Quran, carried back to the ordinary one: FAILED Can't find variable: devicePixelRatio @
+23:26:34
