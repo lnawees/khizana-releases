@@ -60,3 +60,9 @@ ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2870 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (9171 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5101 ms)
+ok   a flick through all the books: {"frames":234,"worst":904,"late":27,"from":0,"to":11270,"back":0,"backBy":0,"big":[[31,1072],[32,789],[33,254],[34,295],[35,358],[36,258]]} (10639 ms)
+ok   what stands there: {"top":11270,"pics":[100,100,100,100,100,100,100,100,100,100,100,100]} (2699 ms)
+all well
+memory: Khizana [64702]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 92 MB com.apple.WebKit.WebContent [64736]: 64-bit    Footprint: 178 MB (16384 bytes per page) 
+== slide
+ok   a book: {"value":57,"max":290,"label":"٥٨ / ٣٠٢","page":57,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[637,1050]} (23881 ms)
