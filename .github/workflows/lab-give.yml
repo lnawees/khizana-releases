@@ -1,0 +1,35 @@
+# The lab's: a file a run of this repository made (its artifact), put on this branch so that a page can read it: the draft of the
+# Microsoft Store's submission takes the package from there. What: desk-lab/go/give.json. Never on main.
+name: lab-give
+on:
+  push:
+    branches: [claude/project-thread-miel2a]
+    paths: [desk-lab/go/give.json]
+permissions:
+  contents: write
+  actions: read
+jobs:
+  give:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            desk-lab/go
+            desk-lab/give
+      - id: r
+        run: |
+          echo "run=$(jq -r .run desk-lab/go/give.json)" >> "$GITHUB_OUTPUT"
+          echo "name=$(jq -r .name desk-lab/go/give.json)" >> "$GITHUB_OUTPUT"
+      - run: rm -rf desk-lab/give && mkdir -p desk-lab/give
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: ${{ steps.r.outputs.run }}
+          name: ${{ steps.r.outputs.name }}
+          github-token: ${{ github.token }}
+          path: desk-lab/give
+      - run: |
+          git config user.name lab && git config user.email lab@users.noreply.github.com
+          ls -la desk-lab/give; sha256sum desk-lab/give/*
+          git add --sparse -A desk-lab/give && git commit -qm "lab: ${{ steps.r.outputs.name }} of run ${{ steps.r.outputs.run }}"
+          for i in 1 2 3 4 5; do git push -q && exit 0; git pull -q --no-rebase --no-edit origin claude/project-thread-miel2a; sleep 3; done; exit 1
