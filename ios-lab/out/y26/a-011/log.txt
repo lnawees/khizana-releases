@@ -48,3 +48,6 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 FAIL home: not there: [data-act=welgo] «»
 FAIL on a page: page: no answer from the page
 FAIL in a window: not there: .overlay [data-act] «ملاحظاتي فقط»
+/tmp/lab/bin/a-011/tools/go.sh: line 9: 65428 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [65939]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [65969]: 64-bit    Footprint: 111 MB (16384 bytes per page) com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== behind
