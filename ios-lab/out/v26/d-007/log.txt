@@ -256,3 +256,5 @@ memory: Khizana [7266]: 64-bit    Footprint: 75 MB (16384 bytes per page)     ph
 == asleep
      asleep 4140 ms after: nothing said
 ok   asleep at «_beginLiveResize»: {"was":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-400,"born":6698936,"vis":"visible"},"at":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-400,"born":6698936,"vis":"visible"}} (40564 ms)
+     asleep 1561 ms after: didCompleteSnapshotSequence
+ok   asleep at «didCompleteSnapshotSequence»: {"was":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-399,"born":6727432,"vis":"visible"},"at":{"inner":"402x778","doc":402,"view":"reader","idx":40,"dy":-399,"born":6727432,"vis":"visible"}} (27576 ms)
