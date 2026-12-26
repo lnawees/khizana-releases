@@ -1,0 +1,107 @@
+/tmp/given/Khizana.app
+installed /tmp/given/Khizana.app
+== mushaf
+ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (22910 ms)
+ok   read at once: [2406,["reader",0,"","touchsel android ios phone fixed bover mfull"],[]] (8417 ms)
+ok   its pages turned: [["reader",0,"","touchsel android ios phone fixed bover mfull"],1,2,3,4] (9125 ms)
+ok   a tap: the bars: [["reader",4,"٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2703 ms)
+ok   a verse held: {"menus":[],"sel":"إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْر"} (4961 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢٦ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (6893 ms)
+ok   back: ["reader",4,"٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (4068 ms)
+all well
+memory: Khizana [76285]: 64-bit    Footprint: 115 MB (16384 bytes per page)     phys_footprint: 115 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [76463]: 64-bit    Footprint: 207 MB (16384 bytes per page) 
+== whole
+FAIL a book: not there: main [data-act=open] «»
+FAIL its pages by scrolling: page: null is not an object (evaluating 'S.reader.part') @
+FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+ok   prayers: [{"id":"m126.4","whole":false,"by":{"15.40":[6,0,0,0],"15.40 (last)":[3,0,0,0],"22.00":[309,0,0,0],"22.00 (last)":[34,0,0,0],"17.60":[12,0,0,0],"17.60 (last)":[4,0,0,0],"14.52 (last)":[5,0,0,0]}},{"id":"m914.3","whole":false,"by":{"15.40":[5,0,0,0],"15.40 (last)":[4,0,0,0],"17.60":[34,0,0,0],"17.60 (last)":[21,0,0,0],"22.00":[16,0,0,0],"22.00 (last)":[11,0,0,0]}},{"id":"m1062.4","whole":false,"by":{"15.40":[7,0,0,0],"15.40 (last)":[2,0,0,0],"17.60":[11,0,0,0],"17.60 (last)":[13,0,0,0],"22.00 (last)":[13,0,0,0],"22.00":[22,0,0,0]}},{"id":"m497.6","whole":false,"by":{"15.40":[6,0,0,0],"15.40 (last)":[1,0,0,0]}}] (19096 ms)
+ok   home: 1 (9935 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402} (18982 ms)
+ok   the متن by scrolling: {"whole":false,"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[12,0,0,0],"21.00":[40,0,0,0],"14.70 (last)":[3,0,0,0],"14.70":[1,0,0,0]}} (24 ms)
+FAIL its whole pages: [{"top":6,"ps":"17px","leaf":true,"tall":[790,778,790],"by":{"18.02 (last)":[1,0,0,0],"17.00 (last)":[7,0,0,0],"17.00":[13,0,0,0]}},{"top":7,"ps":"16px","leaf":true,"tall":[769,778,778],"by":{"16.00":[16,0,0,0],"16.00 (last)":[5,0,0,0],"14.70 (last)":[3,0,0,0],"14.70":[1,0,0,0]}},{"top":8,"ps":"15.75px","leaf":true,"tall":[782,778,782],"by":{"16.70 (last)":[2,0,0,0],"15.75 (last)":[6,0,0,0],"15.75":[13,0,0,0],"14.70 (last)":[1,0,0,0]}},{"top":9,"ps":"16px","leaf":true,"tall":[775,778,778],"by":{"16.96 (last)":[1,0,0,0],"16.00":[16,0,0,0],"16.00 (last)":[4,0,0,0],"14.70":[1,0,0,0],"14.70 (last)":[5,0,0,0]}},{"top":10,"ps":"15.75px","leaf":true,"tall":[772,778,778],"by":{"16.70 (last)":[3,0,0,0],"15.75 (last)":[2,0,0,0],"15.75":[18,0,0,0],"14.70 (last)":[4,0,0,0],"14.70":[1,0,0,0]}}]
+5 failed
+memory: Khizana [80680]: 64-bit    Footprint: 107 MB (16384 bytes per page)     phys_footprint: 107 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [80711]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+== reader
+FAIL open a book: not there: main [data-act=open] «»
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+ok   what is on it: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","add:أضف كتابك الأول"]} (46 ms)
+ok   down slowly: {"frames":115,"worst":33,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (1964 ms)
+ok   down with a flick: {"frames":191,"worst":22,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3181 ms)
+ok   and five more, one after the other: {"frames":410,"worst":32,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (6863 ms)
+ok   where: ? |  (48786 ms)
+ok   up with flicks: nothing jumps: {"frames":466,"worst":393,"late":14,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (8920 ms)
+FAIL at rest nothing moves: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top","touchsel android ios phone ptr-top","touchsel android ios phone ptr-top"] (4595 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
+ok   turn it by a swipe: ["? | ","? | "] (2096 ms)
+ok   three more, quickly: ? |  (3048 ms)
+ok   a swipe taken back: stays (1766 ms)
+FAIL hold a word: page: null is not an object (evaluating 'S.reader.part') @
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (995 ms)
+FAIL back to one long page: not there: [data-act=menu] «الخط»
+7 failed
+memory: Khizana [82103]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [82114]: 64-bit    Footprint: 79 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (5969 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402} (6923 ms)
+ok   read down: {"frames":372,"worst":77,"late":19,"from":0,"to":3209,"back":0,"backBy":0,"big":[[21,226]]} (6505 ms)
+ok   read up: {"frames":330,"worst":92,"late":14,"from":3209,"to":0,"back":0,"backBy":0,"big":[[23,196],[24,241]]} (6110 ms)
+ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":402} (6049 ms)
+ok   read in the card: ["",{"frames":326,"worst":158,"late":12,"from":0,"to":0,"back":0,"backBy":0,"big":[]}] (6860 ms)
+ok   put away by a finger: [[141,637],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402}] (2795 ms)
+ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":402} (12442 ms)
+ok   down in it: {"frames":344,"worst":33,"late":0,"from":0,"to":1598,"back":0,"backBy":0,"big":[]} (5748 ms)
+ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":402,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (11875 ms)
+ok   its mushaf: {"ms":5628,"view":"reader","main":"main","over":[],"wide":402,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (5678 ms)
+ok   a verse: {"view":"reader","main":"main","over":["overlay enter: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢ على هذه الآية ١٧ تفسيراً، ليس منها شيء مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات ابن "],"wide":402} (4421 ms)
+ok   put away: [[109,669],{"view":"reader","main":"main","over":[],"wide":402}] (2350 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":402} (2608 ms)
+all well
+memory: Khizana [85923]: 64-bit    Footprint: 103 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 140 MB com.apple.WebKit.WebContent [86146]: 64-bit    Footprint: 145 MB (16384 bytes per page) 
+05:47:53.835 ["warn","[TAURI] Couldn't find callback id 238696105. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+05:47:54.080 ["warn","[TAURI] Couldn't find callback id 3332751073. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+05:50:19.276 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:50:44.288 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:51:07.637 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:51:23.400 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:51:56.481 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:52:26.987 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:53:55.999 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:54:08.337 ["resize","750x364"]
+05:54:13.287 ["resize","402x778"]
+05:54:20.781 ["resize","750x364"]
+05:54:26.607 ["resize","402x778"]
+05:54:36.101 ["resize","750x364"]
+05:54:43.105 ["resize","402x778"]
+05:54:55.591 ["resize","750x364"]
+05:55:05.896 ["resize","402x778"]
+05:55:20.376 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:56:29.946 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:57:25.707 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:58:11.992 ["resize","402x504"]
+05:58:15.017 ["resize","402x724"]
+05:59:01.450 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:59:12.866 ["hidden","402x778","{\"run\":1798264737603,\"list\":[{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":0,\"n\":0,\"dy\":264.328125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:59:17.537 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798264737603,\"list\":[{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":0,\"n\":0,\"dy\":264.328125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:59:36.689 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:59:41.629 ["resize","402x504"]
+05:59:48.998 ["resize","402x778"]
+06:00:07.579 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:00:09.821 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:00:11.708 ["warn","[TAURI] Couldn't find callback id 1633543159. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:00:11.858 ["warn","[TAURI] Couldn't find callback id 3624733776. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:00:11.938 ["warn","[TAURI] Couldn't find callback id 1477507193. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:49:59.536 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:51:02.502 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:51:48.147 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:52:25.420 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:54:47.044 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:55:27.644 ["resize","402x504"]
+06:55:30.271 ["resize","402x724"]

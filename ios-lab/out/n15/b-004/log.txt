@@ -1,0 +1,21 @@
+== unsel
+     asked: null
+ok   the Quran, page 5: [810,740] (42536 ms)
+ok   as it is: ["still: 501 hold | 1487 touchend -> null","trembling: 502 hold | 1607 touchend -> null"] (12020 ms)
+ok   the word: ["still: 500 hold | 1493 touchend -> null","trembling: 502 hold | 1669 touchend -> null"] (10944 ms)
+ok   the word, 40 ms later: ["still: 541 hold | 1493 touchend -> null","trembling: 541 hold | 1630 touchend -> null"] (10798 ms)
+ok   the page: ["still: 500 hold | 1495 touchend -> null","trembling: 502 hold | 1626 touchend -> null"] (12379 ms)
+ok   the page, 40 ms later: ["still: 541 hold | 1494 touchend -> null","trembling: 555 hold | 1630 touchend -> null"] (12414 ms)
+ok   the page, 90 ms later: ["still: 591 hold | 1491 touchend -> null","trembling: 592 hold | 1637 touchend -> null"] (12810 ms)
+ok   chosen already, held again: the word: [{"log":"543 hold | 903 touchend","verses":null},{"log":"541 hold | 895 touchend","verses":null}] (4880 ms)
+all well
+memory: Khizana [79898]: 64-bit    Footprint: 173 MB (4096 bytes per page)     phys_footprint: 173 MB     phys_footprint_peak: 192 MB com.apple.WebKit.WebContent [80022]: 64-bit    Footprint: 139 MB (4096 bytes per page) 
+07:49:30.417 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:49:50.050 ["resize","810x740"]
+07:51:44.249 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:49.183 ["resize","810x740"]
+07:51:52.045 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:53.870 ["resize","810x740"]
+07:51:56.237 ["warn","[TAURI] Couldn't find callback id 2804635887. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:51:56.445 ["warn","[TAURI] Couldn't find callback id 290535336. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:51:56.733 ["warn","[TAURI] Couldn't find callback id 3711297321. This might happen when the app is reloaded while Rust is running an asynchronous operation."]

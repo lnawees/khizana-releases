@@ -1,0 +1,74 @@
+phone: Old16 16.4 4925FC2E-0C8A-4AEE-BD78-64D43BF75B87
+	Finished
+
+
+real	0m39.172s
+user	0m0.205s
+sys	0m0.195s
+ 5:14  up  3:20, 1 user, load averages: 11.61 52.39 50.39
+com.facebook.WebDriverAgentRunner.xctrunner: 44562
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 02:07:29",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.2",
+      "version" : "16.4"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "16.4",
+      "ip" : "192.168.64.11"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+== lines
+ok   a book: 4377 (32314 ms)
+ok   its lines: {"lines":182,"full":153,"past":0,"short":0,"most":[]} (8291 ms)
+ok   further on: {"lines":169,"full":136,"past":0,"short":0,"most":[]} (4048 ms)
+ok   its footnotes: {"lines":100,"full":89,"past":0,"short":0,"most":[]} (3499 ms)
+FAIL a prayer: {"lines":368,"full":329,"past":12,"short":18,"most":[[0,0,9,0,"","فتح باب الرزق، وفي غفران الذُّنوب. وقد ر"],[0,0,8.9,0,"","وَهُوَ من الدّعوات المعروفة. قالَ العلاّ"],[0,0,8.9,0,"","النصف من شعبان، وليلة الجُمعة، ويجدي في "],[0,0,8.5,0,"","الأدعية، وَهُوَ دعاء الخضر (عليه السلام)"],[0,0,8.5,0,"","(عليه السلام) كميلاً، وَهُوَ من خواص أصح"]]}
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+2 failed
+memory: Khizana [46920]: 64-bit    Footprint: 97 MB (4096 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [46953]: 64-bit    Footprint: 100 MB (4096 bytes per page) 
+== turnglide
+ok   a book: [390,763] (18235 ms)
+FAIL at once: other words: {"widths":[390,750],"before":44.34,"first":41.93,"end":41.85,"far":[41.85,262],"speed":2.82,"frames":306}
+FAIL and back at once: other words: {"widths":[750,390],"before":43.47,"first":38.21,"end":43.45,"far":[38.21,0],"speed":0.6,"frames":317}
+ok   half a second later: {"widths":[390,750],"before":45.21,"first":45.1,"end":45.1,"far":[45.1,0],"speed":0.08,"frames":294} (12187 ms)
+FAIL and back, going up: other words: {"widths":[750,390],"before":43.76,"first":39.33,"end":43.77,"far":[39.33,0],"speed":-0.14,"frames":321}
+FAIL a second and a half later: other words: {"widths":[390,750],"before":47.85,"first":45.51,"end":45.51,"far":[45.51,0],"speed":2.5,"frames":442}
+FAIL and back: other words: {"widths":[750,390],"before":44.08,"first":39.75,"end":44.08,"far":[39.75,0],"speed":-0.05,"frames":376}
+FAIL at rest: other words: {"widths":[390,750],"before":48.25,"first":45.9,"end":45.9,"far":[45.9,0],"speed":3.44,"frames":581}
+FAIL and back at rest: other words: {"widths":[750,390],"before":47.65,"first":43.67,"end":47.73,"far":[43.67,0],"speed":0,"frames":630}
+7 failed
+memory: Khizana [47851]: 64-bit    Footprint: 91 MB (4096 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [47879]: 64-bit    Footprint: 89 MB (4096 bytes per page) 
+== reader
+ok   open a book: {"ms":599,"at":"٤١ / ٩٥ | المقصد الثاني في وصف موقف النزال وما يقرب من تلك الحال ٣٩ ثم"} (11736 ms)
+ok   its lines: {"lines":182,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3731 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"390x763","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٥ ","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (14 ms)
+ok   down slowly: {"frames":117,"worst":163,"late":10,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (2543 ms)
+ok   down with a flick: {"frames":180,"worst":169,"late":9,"from":282,"to":2085,"back":0,"backBy":0,"big":[[70,208]]} (3926 ms)
+ok   and five more, one after the other: {"frames":693,"worst":1804,"late":56,"from":2085,"to":14189,"back":0,"backBy":0,"big":[[56,202],[95,184],[177,167],[185,194],[192,305],[193,412]]} (24320 ms)
+ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (837 ms)
+ok   up with flicks: nothing jumps: {"frames":747,"worst":1328,"late":46,"from":14189,"to":1949,"back":0,"backBy":0,"big":[[57,272],[64,355],[66,188],[93,357],[179,164],[206,458]]} (24489 ms)
+ok   at rest nothing moves: [["( وكانت الحلة مركز نهضة ثقافية",262],["( وكانت الحلة مركز نهضة ثقافية",262]] (1539 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (6248 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (9257 ms)
+ok   turn it by a swipe: ["? | م٤ مثير الأحزان ما حلة ابن دبيس * إلا كحصن حصين للقلب فيها ق","م٥ / ٩٥ | مثير الأحزان م٥ والأدباء والشعراء ما لا يحصون عدا لكثرتهم ، "] (2791 ms)
+ok   three more, quickly: ١ / ٩٥ | مثير الأحزان ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشور (4214 ms)
+ok   a swipe taken back: stays (2174 ms)
+FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1077 ms)
+/tmp/lab/bin/b-007/run.sh: line 5: 44918 Terminated: 15          bash "$TOOLS/go.sh" phone -i lines turnglide reader inside sheets

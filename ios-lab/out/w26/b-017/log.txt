@@ -1,0 +1,88 @@
+phone: Old17 17.5 8F2B99B0-02DF-47F0-9535-672322C84C71
+Device already booted, nothing to do.
+
+
+real	0m35.337s
+user	0m0.216s
+sys	0m0.195s
+ 7:48  up  4:08, 1 user, load averages: 11.44 45.20 49.55
+com.facebook.WebDriverAgentRunner.xctrunner: 41914
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 03:45:09",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "17.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "17.5",
+      "ip" : "192.168.64.11"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== filmheld
+ok   the Quran, page 5: [393,759] (9924 ms)
+ok   held, still: [[2,26]] (10075 ms)
+ok   held, trembling: [[2,26]] (14051 ms)
+all well
+memory: Khizana [42388]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [42444]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== seltap
+ok   the Quran, page 5: [393,759] (8485 ms)
+ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","0 touchstart mw","64 pointerup mw","64 touchend mw"],"sel":329,"bars":"main"} (4624 ms)
+ok   a chosen verse tapped for 160 ms: {"was":329,"ev":["0 pointerdown mw","0 touchstart mw","167 pointerup mw","167 touchend mw","203 mousedown mw","204 mouseup mw","205 click mw","205 selectionchange 0"],"sel":0,"bars":"main"} (4634 ms)
+ok   the margin tapped: {"was":329,"ev":["0 pointerdown mtext","0 touchstart mtext","68 pointerup mtext","69 touchend mtext","106 mousedown mtext","108 mouseup mtext","108 click mtext","108 selectionchange 0"],"sel":0,"bars":"main"} (3929 ms)
+ok   words chosen in a book, tapped: {"was":"والأوصياء","ev":["0 pointerdown SPAN","0 touchstart SPAN","69 pointerup SPAN","69 touchend SPAN"],"sel":9,"bars":"main"} (13790 ms)
+all well
+memory: Khizana [45376]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [45398]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
+07:41:50.399 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:50.402 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.339 ["resize","750x364"]
+07:41:59.714 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.718 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.720 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.753 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.870 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.917 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.919 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:41:59.922 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.001 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.001 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.202 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.204 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:00.233 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:06.901 ["resize","402x778"]
+07:42:07.179 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:07.728 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:07.750 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:18.340 ["resize","750x364"]
+07:42:18.955 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.032 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.080 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.081 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.081 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.122 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:19.170 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:26.554 ["resize","402x778"]
+07:42:26.873 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:27.188 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:27.457 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:42:41.231 ["resize","750x364"]
+07:42:53.147 ["resize","402x778"]
+07:43:11.948 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:43:49.465 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:44:12.606 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:48:27.248 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:49:01.742 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:49:22.313 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]

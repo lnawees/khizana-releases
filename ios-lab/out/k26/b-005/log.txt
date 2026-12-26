@@ -1,0 +1,65 @@
+phone: iPhone 17 Pro Max  0AA1F280-BBF7-4AF3-B47D-5C7929129639
+	Finished
+
+
+real	2m57.758s
+user	0m0.302s
+sys	0m0.356s
+ 4:08  up  2:20, 1 user, load averages: 263.42 316.62 334.98
+com.facebook.WebDriverAgentRunner.xctrunner: 40015
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 01:58:37",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.2"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+== store
+ok   as one who has it: [440,860,3,"touchsel android ios phone ptr-top"] (98374 ms)
+ok   home: ["store-phone-home.png",[],""] (34200 ms)
+ok   search: ["store-phone-search.png",[],""] (85397 ms)
+ok   tools: ["store-phone-tools.png",[],""] (35416 ms)
+FAIL kifaya: waited 40000 ms: return !!document.querySelector(".shr-use")
+ok   qiraat: ["store-phone-qiraat.png",[],""] (56583 ms)
+ok   verse: ["store-phone-verse.png",[],"true"] (64019 ms)
+ok   hold: ["store-phone-hold.png",[],[351.74769592285156,289.40625]] (54230 ms)
+ok   adiya: ["store-phone-adiya.png",[],""] (47549 ms)
+1 failed
+memory: Khizana [41197]: 64-bit    Footprint: 151 MB (4096 bytes per page)     phys_footprint: 152 MB     phys_footprint_peak: 175 MB com.apple.WebKit.WebContent [41343]: 64-bit    Footprint: 137 MB (4096 bytes per page) 
+03:00:10.064 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:00:15.938 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:00:47.531 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:22:46.578 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+03:22:47.863 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+03:23:01.916 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:22.799 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:26.558 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:26.943 ["warn","[TAURI] Couldn't find callback id 670604103. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:27.575 ["warn","[TAURI] Couldn't find callback id 2421426322. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:27.631 ["warn","[TAURI] Couldn't find callback id 3218265787. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:43.453 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:50.511 ["warn","[TAURI] Couldn't find callback id 2304440031. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:50.858 ["warn","[TAURI] Couldn't find callback id 4293730016. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:51.371 ["warn","[TAURI] Couldn't find callback id 1434295833. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+
+real	9m36.896s
+user	0m9.278s
+sys	0m8.017s

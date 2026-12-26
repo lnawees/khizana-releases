@@ -1,0 +1,91 @@
+/tmp/given/Khizana.app
+installed /tmp/given/Khizana.app
+== first
+ok   opens: 9664 ms (9664 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (596 ms)
+ok   first screen: 1 (1635 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (3310 ms)
+ok   type: قارئ (1986 ms)
+ok   go on: {"still":false,"ev":["touchstart@187 welname","touchend@244 welname","mousemove@730 welname y355","mousedown@731 welname y355","focusin@735 welname","mouseup@740 welname y355","click@740 welname y355","resize@1377 811","focusin@4122 welname","dom@4122 2","touchstart@5467 welgo","touchend@5540 welgo","mousemove@5544 welgo y767","mousedown@5547 welgo y767","focusout@5547 welname","mouseup@5549 welgo y767","click@5549 welgo y767","dom@5570 29","resize@5671 1123"]} (925 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (4812 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (4126 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (4894 ms)
+all well
+memory: Khizana [84025]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [84058]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== news
+     asked: null
+ok   home: 1 (22966 ms)
+ok   what came, what is shown: {"came":[[9,"",true],[8,"",true],[6,"",false]],"shown":[],"unread":0,"line":""} (1568 ms)
+ok   the page of messages: لا إشعارات.  (3317 ms)
+all well
+memory: Khizana [85240]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 96 MB com.apple.WebKit.WebContent [85251]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل","homeklib: الرياض البديعة في أصول الدين ","homeklib: تاريخ مكة المشرفة والمسجد الح","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: سيرتنا وسنتنا الشيخ عبد الحسي","homeklib: تمام نهج البلاغة السيد صادق ا","homeklib: رجال حول أهل البيت: من الإمام","homeklib: تفصيل الشريعة في شرح تحرير ال"]} (9505 ms)
+ok   a slow drag down the page: {"frames":170,"worst":49,"late":3,"from":0,"to":484,"back":0,"backBy":0,"big":[]} (2877 ms)
+ok   a flick: {"frames":187,"worst":81,"late":1,"from":484,"to":762,"back":0,"backBy":0,"big":[[14,229]]} (3173 ms)
+ok   a flick back: {"frames":189,"worst":61,"late":1,"from":762,"to":0,"back":0,"backBy":0,"big":[[20,248]]} (3200 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (14 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1123","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات ","firsthelp:كيف أستعمل هذه الصفحة؟ ","whatsnew:ما الجديد ","about:عن خزانة"]} (1703 ms)
+ok   the menu goes by a tap beside it: false (1110 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2037 ms)
+ok   the sheet pulled a little and let go: true (1524 ms)
+ok   download it: 3007 ms (3007 ms)
+ok   until every book is here: [[20,""]] (20160 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (8534 ms)
+all well
+memory: Khizana [86645]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [86711]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":564,"at":"١ / ٤٢٤ | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"} (12644 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (35 ms)
+ok   down slowly: {"frames":132,"worst":256,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2686 ms)
+ok   down with a flick: {"frames":205,"worst":168,"late":8,"from":277,"to":2037,"back":0,"backBy":0,"big":[]} (3871 ms)
+ok   and five more, one after the other: {"frames":562,"worst":356,"late":36,"from":2037,"to":13984,"back":0,"backBy":0,"big":[[41,213],[65,183],[141,195],[218,297],[307,306],[359,199]]} (14262 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (542 ms)
+ok   up with flicks: nothing jumps: {"frames":641,"worst":420,"late":21,"from":13984,"to":1918,"back":0,"backBy":0,"big":[[86,375],[177,294],[273,308],[366,374]]} (16904 ms)
+ok   at rest nothing moves: [["فظيعة من البهتان والإفك في تزو",318],["فظيعة من البهتان والإفك في تزو",318]] (1538 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4620 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (6743 ms)
+ok   turn it by a swipe: ["? | ٦ مقتل الحسين مكتبات العالم الغربي في كبريات مدنه تزخر بأعدا","? | مقتل الحسين ٧ فظيعة من البهتان والإفك في تزوير الحقائق ! ! و"] (2235 ms)
+ok   three more, quickly: ? | ١٠ مقتل الحسين جليلة ، وقد درس ردحا من الزمن في مدرسة الإمام (3471 ms)
+ok   a swipe taken back: stays (2044 ms)
+ok   hold a word: {"held":"العالم الورع","sel":{"s":"العالم","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (2705 ms)
+ok   copy: {"s":"","toast":""} (1886 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1033 ms)
+ok   back to one long page: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (4273 ms)
+all well
+memory: Khizana [90218]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [90273]: 64-bit    Footprint: 100 MB (16384 bytes per page) 
+== turnglide
+ok   a book: [820,1123] (15717 ms)
+ok   at once: {"widths":[820,1180],"before":42.88,"first":42.79,"end":42.79,"far":[42.79,0],"speed":3.15,"frames":208} (6298 ms)
+ok   and back at once: {"widths":[1180,820],"before":43.94,"first":43.83,"end":43.83,"far":[43.83,0],"speed":1.48,"frames":210} (6566 ms)
+ok   half a second later: {"widths":[820,1180],"before":47.34,"first":47.3,"end":47.3,"far":[47.3,0],"speed":1.38,"frames":258} (7395 ms)
+ok   and back, going up: {"widths":[1180,820],"before":45.89,"first":45.9,"end":45.9,"far":[45.9,0],"speed":-0.6,"frames":269} (8353 ms)
+ok   a second and a half later: {"widths":[820,1180],"before":49.73,"first":49.72,"end":49.72,"far":[49.72,0],"speed":0.22,"frames":332} (9084 ms)
+ok   and back: {"widths":[1180,820],"before":48.09,"first":48.1,"end":48.1,"far":[48.1,0],"speed":-0.05,"frames":343} (9627 ms)
+ok   at rest: {"widths":[820,1180],"before":52.17,"first":52.21,"end":52.21,"far":[52.21,0],"speed":0,"frames":557} (13479 ms)
+ok   and back at rest: {"widths":[1180,820],"before":54,"first":53.97,"end":53.97,"far":[53.97,0],"speed":0,"frames":543} (12917 ms)
+all well
+memory: Khizana [95349]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [95391]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== slide
+ok   a book: {"value":54,"max":423,"label":"٥٥ / ٤٢٤","page":54,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[681,1050]} (10730 ms)
+ok   a tap at a quarter of the way: {"value":103,"max":423,"label":"١٠٤ / ٤٢٤","page":103,"focus":false,"jump":"عُد إلى ص ٥٥ ","box":[116,1035,654,30],"thumb":[607,1050]} (3036 ms)
+ok   drawn by its circle to the middle: {"value":212,"max":423,"label":"٢١٣ / ٤٢٤","page":212,"focus":false,"jump":"عُد إلى ص ١٠٤ ","box":[116,1035,654,30],"thumb":[442,1050]} (4003 ms)
+ok   drawn from beside its circle: {"value":341,"max":423,"label":"٣٤٢ / ٤٢٤","page":341,"focus":false,"jump":"عُد إلى ص ٢١٣ ","box":[116,1035,654,30],"thumb":[248,1050]} (5250 ms)
+ok   read on: it follows: [341,{"value":355,"max":423,"label":"","page":355,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[227,1165]}] (14222 ms)
+ok   the first page and the last: [{"value":0,"max":423,"label":"١ / ٤٢٤","page":0,"focus":false,"jump":"عُد إلى ص ٣٥٧ ","box":[116,1035,654,30],"thumb":[762,1050]},{"value":423,"max":423,"label":"٤٢٤ / ٤٢٤","page":423,"focus":false,"jump":"عُد إلى ص ١ ","box":[116,1035,654,30],"thumb":[124,1050]}] (12050 ms)
+ok   drawn quickly from far beside its circle: {"value":132,"max":423,"label":"١٣٣ / ٤٢٤","page":132,"focus":false,"jump":"عُد إلى ص ٤٢٤ ","box":[116,1035,654,30],"thumb":[563,1050]} (3028 ms)
+ok   a flick up that begins on the line: {"page":[132,132],"value":[132,132],"went":0} (4522 ms)
+ok   a slow finger up from the line: {"page":[132,132],"value":[132,132],"went":0} (4417 ms)
+ok   a flick up that begins on its circle: {"page":[132,132],"value":[132,132],"went":0} (3638 ms)
+ok   a tap on the line, the finger slipping a little: {"value":319,"max":423,"label":"٣٢٠ / ٤٢٤","page":319,"focus":false,"jump":"عُد إلى ص ١٣٣ ","box":[116,1035,654,30],"thumb":[281,1050]} (3022 ms)
+all well
+memory: Khizana [932]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [943]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== mine
+ok   home: 1 (6660 ms)
+ok   a backup: ["Save",{"kind":"backup","busy":false,"done":"حُفظت النسخة الاحتياطية: ٨ كتب و٠ ملاحظات.","words":"نسخة احتياطية آخر نسخة احتياطية: ٢٦ كانون الأول، ٢٠٢٦. كل شيء كل الكتب كما تحفظها خزانة، مع الملاحظات والتظليل والعلامات المرجعية ومواضع القراءة. لا تحتاج إلى ملفات الكتب الأصلية. نحو ١٫٦ م.ب ملاحظاتي فقط الملاحظات والتظ"}] (24237 ms)
+ok   brought back: [["نسخة احتياطية - ","XCUIElementTypeCell","نسخة احتياطية - "],{"kind":"restore","path":"‎⁨خزانة - نسخة احتياطية - 2026-12-26⁩.khizana","plan":"{\"add_books\":[],\"add_notes\":0,\"known_books\":[\"مثير الأحزان\",\"اللهوف في قتلى الطفوف\",\"مقتل الحسين\",\"إبصار العين في أنصار الحسين\",\"لواعج الأشجان\",\"مقتل الحسين\",\"م","words":"استعادة نسخة احتياطية نسخة «كل شيء» بتاريخ ٢٦ كانون الأول، ٢٠٢٦ موجود مسبقاً ولن يتكرر: ٨ كتب لن يُحذف أو يُستبدل شيء في خزانتك. استعادة إلغاء "}] (20189 ms)
+ok   into the library: {"kind":"restore","busy":false,"done":"تمت الاستعادة: لم يُضف شيء، فكل ما في النسخة موجود في خزانتك.","path":"‎⁨خزانة - نسخة احتياطية - 2026-12-26⁩.khizana","plan":"{\"add_books\":[],\"add_notes\":0,\"known_books\":[\"مثير الأحزان\",\"اللهوف في قتلى الطفوف\",\"مقتل الحسين\",\"إبصار العين في أنصار الحسين\",\"لواعج الأشجان\",\"مقتل الحسين\",\"م","words":"استعادة نسخة احتياطية نسخة «كل شيء» بتاريخ ٢٦ كانون الأول، ٢٠٢٦ موجود مسبقاً ولن يتكرر: ٨ كتب لن يُحذف أو يُستبدل شيء في خزانتك. تمت الاستعادة: لم يُضف شيء، فكل ما في النسخة موجود في خزانتك. إغلاق "} (1016 ms)
+ok   a book’s own cover: مكتبة الصور (15223 ms)
+ok   the first picture: {"image":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA","size":61563,"view":"addfiles"} (12942 ms)
+ok   «مشاركة»: ["",["shown",820,1123]] (10042 ms)
+all well

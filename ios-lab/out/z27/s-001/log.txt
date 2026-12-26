@@ -1,0 +1,28 @@
+ 1:29  up 1 min, 1 user, load averages: 49.25 23.52 9.53
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     8728.
+Pages active:                                 180534.
+Pages inactive:                               177954.
+Pages speculative:                              2331.
+Pages throttled:                                   0.
+Pages wired down:                              61697.
+Pages purgeable:                                  47.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+root              1577  25.5  0.6 488785648  42288   ??  Us    1:29AM   0:00.56 /usr/sbin/spindump
+root               135   3.5  0.4 488785296  27504   ??  Ss    1:28AM   0:04.36 /usr/libexec/opendirectoryd
+root                99   1.4  0.2 488746544  12096   ??  Ss    1:28AM   0:03.04 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+root               123   1.4  0.8 488820688  61600   ??  Ss    1:28AM   0:02.62 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+runner            1574   0.7  0.7 489606896  53104   ??  S<    1:29AM   0:00.96 node rel/ios-lab/lab.mjs z27
+_mds_stores        478   0.6  1.6 492154336 119616   ??  Us    1:28AM   0:01.34 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root               133   0.5  0.3 488785168  22928   ??  Ss    1:28AM   0:00.59 /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+_fpsd              836   0.5  0.2 488856736  15568   ??  Ss    1:28AM   0:00.07 /usr/libexec/fpassetmanagerd
+root               107   0.5  0.2 488781184  16064   ??  Ss    1:28AM   0:00.54 /usr/libexec/configd
+root                 1   0.4  0.3 488723504  19520   ??  Ss    1:28AM   0:04.59 /sbin/launchd
+root               290   0.4  0.4 488811392  26544   ??  Ss    1:28AM   0:00.26 /usr/libexec/searchpartyd
+root               156   0.3  0.1 488742784   3792   ??  Ss    1:28AM   0:00.68 /usr/sbin/notifyd
+root               122   0.3  0.1 488746304   8960   ??  UNs   1:28AM   0:00.15 /usr/libexec/warmd
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1

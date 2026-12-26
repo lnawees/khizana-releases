@@ -1,0 +1,62 @@
+== first
+ok   opens: 20382 ms (20382 ms)
+ok   place: {"y":20,"x":0,"width":810,"height":1060} (940 ms)
+ok   first screen: 1 (5732 ms)
+ok   name box: {"h":740,"zoom":1,"active":"INPUT","top":0,"box":{"x":183,"y":317.59375,"width":444,"height":44,"top":317.59375,"right":627,"bottom":361.59375,"left":183}} (6073 ms)
+ok   type: قارئ (2443 ms)
+ok   go on: {"still":false,"ev":["touchstart@393 welname","touchend@530 welname","mousemove@785 welname y353","mousedown@786 welname y353","focusin@793 welname","mouseup@794 welname y353","click@795 welname y353","resize@2307 740","focusin@7146 welname","dom@7147 2","touchstart@8851 welgo","touchend@8916 welgo","mousemove@8921 welgo y696","mousedown@8922 welgo y696","focusout@8924 welname","mouseup@8927 welgo y696","click@8927 welgo y696","dom@8966 26","resize@9150 1060"]} (1477 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (8407 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (8793 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (20535 ms)
+all well
+memory: Khizana [86335]: 64-bit    Footprint: 162 MB (4096 bytes per page)     phys_footprint: 162 MB     phys_footprint_peak: 189 MB com.apple.WebKit.WebContent [86669]: 64-bit    Footprint: 141 MB (4096 bytes per page) 
+== unsel
+     asked: null
+ok   the Quran, page 5: [810,1060] (35278 ms)
+ok   as it is: ["still: 502 hold | 517 328 | 1227 71 | 1228 328 | 1494 touchend | 1506 71 | 1507 328 -> [[2,26]]","trembling: 501 hold | 508 71 | 509 328 | 510 328 | 725 71 | 730 71 | 731 328 | 731 328 | 747 71 | 747 328 | 758 71 | 759 328 | 765 71 | 765 328 | 783 71 | 786 328 | 813 71 | 817 328 | 824 71 | 826 328 | 832 71 | 833 328 | 846 71 | 846 328 | 861 71 | 861 328 | 879 71 | 880 328 | 895 71 | 896 328 | 914 71 | 914 328 | 947 71 | 948 328 | 962 71 | 962 328 | 979 71 | 980 328 | 996 71 | 996 328 | 1010 71 | 1011 328 | 1028 71 | 1028 328 | 1045 71 | 1046 328 | 1062 71 | 1062 328 | 1078 71 | 1078 328 | 1093 71 | 1093 328 | 1117 71 | 1118 328 | 1130 71 | 1131 328 | 1146 71 | 1146 328 | 1164 71 | 1164 328 | 1181 71 | 1182 328 | 1198 71 | 1198 328 | 1211 71 | 1211 328 | 1236 71 | 1236 328 | 1253 71 | 1254 328 | 1268 71 | 1270 328 | 1280 71 | 1280 328 | 1312 71 | 1312 328 | 1348 71 | 1348 328 | 1362 71 | 1362 328 | 1398 71 | 1406 328 | 1428 71 | 1443 328 | 1457 71 | 1459 328 | 1462 71 | 1462 328 | 1466 71 | 1467 328 | 1477 71 | 1478 328 | 1501 71 | 1503 328 | 1512 71 | 1513 328 | 1529 71 | 1529 328 | 1546 71 | 1546 328 | 1563 71 | 1563 328 | 1579 71 | 1579 328 | 1597 71 | 1598 328 | 1628 touchend | 1638 71 | 1641 328 -> [[2,26]]"] (18886 ms)
+ok   the word: ["still: 501 hold | 503 328 | 1492 touchend -> [[2,26]]","trembling: 500 hold | 502 328 | 1626 touchend -> [[2,26]]"] (16233 ms)
+ok   the word, 40 ms later: ["still: 542 hold | 544 328 | 1494 touchend -> [[2,26]]","trembling: 545 hold | 563 328 | 1628 touchend -> [[2,26]]"] (17239 ms)
+ok   the page: ["still: 502 hold | 850 328 | 1504 touchend -> [[2,26]]","trembling: 500 hold | 732 328 | 1628 touchend -> [[2,26]]"] (17919 ms)
+ok   the page, 40 ms later: ["still: 541 hold | 1042 328 | 1516 touchend -> [[2,26]]","trembling: 543 hold | 739 328 | 1625 touchend -> [[2,26]]"] (15837 ms)
+ok   the page, 90 ms later: ["still: 592 hold | 959 328 | 1505 touchend -> [[2,26]]","trembling: 589 hold | 868 328 | 1559 touchend -> [[2,26]]"] (16373 ms)
+ok   chosen already, held again: the word: [{"log":"542 hold | 544 328 | 904 touchend","verses":[[2,26]]},{"log":"541 hold | 906 touchend","verses":[[2,26]]}] (5753 ms)
+all well
+memory: Khizana [89012]: 64-bit    Footprint: 164 MB (4096 bytes per page)     phys_footprint: 164 MB     phys_footprint_peak: 183 MB com.apple.WebKit.WebContent [89077]: 64-bit    Footprint: 137 MB (4096 bytes per page) 
+== seltap
+ok   the Quran, page 5: [810,1060] (24239 ms)
+ok   a chosen verse tapped for 60 ms: {"was":328,"ev":["0 pointerdown mw","1 touchstart mw","59 pointerup mw","60 touchend mw"],"sel":328,"bars":"main"} (5110 ms)
+ok   a chosen verse tapped for 160 ms: {"was":328,"ev":["0 pointerdown mw","0 touchstart mw","160 pointerup mw","160 touchend mw","196 mousedown mw","198 mouseup mw","198 click mw","199 selectionchange 0"],"sel":0,"bars":"main"} (5109 ms)
+ok   the margin tapped: {"was":328,"ev":["0 pointerdown mw","1 touchstart mw","62 pointerup mw","63 touchend mw","103 mousedown mw","105 mouseup mw","105 click mw","105 selectionchange 629","105 selectionchange 629"],"sel":629,"bars":"main"} (4428 ms)
+FAIL words chosen in a book, tapped: not there: main [data-act=open] «»
+1 failed
+memory: Khizana [97115]: 64-bit    Footprint: 150 MB (4096 bytes per page)     phys_footprint: 150 MB     phys_footprint_peak: 184 MB com.apple.WebKit.WebContent [97155]: 64-bit    Footprint: 113 MB (4096 bytes per page) 
+== mushaf
+ok   its window by a link: ["Open in “مكتبة خزانة”?",{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (26672 ms)
+ok   read at once: [950,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (6603 ms)
+ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,6,7] (12485 ms)
+ok   a tap: the bars: [["reader",7,"٨ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٨ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (4375 ms)
+ok   a verse held: {"menus":[],"sel":"وَإِذْ وَاعَدْنَا مُوسَى أَرْبَعِينَ لَي"} (6798 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٥١ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (9632 ms)
+ok   back: ["reader",7,"٨ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (6241 ms)
+all well
+memory: Khizana [98066]: 64-bit    Footprint: 192 MB (4096 bytes per page)     phys_footprint: 192 MB     phys_footprint_peak: 198 MB com.apple.WebKit.WebContent [98162]: 64-bit    Footprint: 191 MB (4096 bytes per page) 
+07:49:30.417 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:49:50.050 ["resize","810x740"]
+07:51:44.249 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:49.183 ["resize","810x740"]
+07:51:52.045 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:53.870 ["resize","810x740"]
+07:51:56.237 ["warn","[TAURI] Couldn't find callback id 2804635887. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:51:56.445 ["warn","[TAURI] Couldn't find callback id 290535336. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:51:56.733 ["warn","[TAURI] Couldn't find callback id 3711297321. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:54:01.172 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:54:14.442 ["resize","810x740"]
+07:54:21.227 ["resize","810x1060"]
+07:55:09.746 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:55:14.807 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:55:20.869 ["warn","[TAURI] Couldn't find callback id 2210624582. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:55:21.347 ["warn","[TAURI] Couldn't find callback id 131377908. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:55:21.737 ["warn","[TAURI] Couldn't find callback id 668510418. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:57:40.354 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:58:12.755 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:58:46.369 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]

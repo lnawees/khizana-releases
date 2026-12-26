@@ -1,0 +1,104 @@
+== grab2
+ok   a book: 1 (15138 ms)
+FAIL 1: words of a book, their end after 900 ms: {"still":false,"went":true,"was":"القيامة","is":"الجنة ومن لم يتأت له البكاء فتباكى فله الجنة","n":44,"ev":"0 start  | 98 move 43 | 1748 end  | 1750 sel 5 | 1755 sel 44"}
+FAIL 1: words of a book, their beginning after 900 ms: {"still":false,"went":true,"was":"القيامة","is":"وحزنا على ما مسنا من الأذى من عدونا بوأه منزل صدق وأيما مؤمن","n":115,"ev":"0 start  | 45 move 47 | 1747 end  | 1748 sel 0 | 1811 sel 115"}
+FAIL 2: words of a book, their end after 900 ms: {"still":false,"went":true,"was":"القيامة","is":"الجنة ومن لم يتأت له البكاء فتباكى فله الجنة","n":44,"ev":"0 start  | 100 move 48 | 1766 end  | 1771 sel 5 | 1776 sel 44"}
+FAIL 2: words of a book, their beginning after 900 ms: {"still":false,"went":true,"was":"القيامة","is":"وحزنا على ما مسنا من الأذى من عدونا بوأه منزل صدق وأيما مؤمن","n":115,"ev":"0 start  | 47 move 44 | 1748 end  | 1749 sel 0 | 1757 sel 115"}
+4 failed
+memory: Khizana [73819]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [73829]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+07:42:07.118 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:43:25.620 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:44:09.182 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:44:28.560 ["resize","820x1148"]
+07:44:38.379 ["resize","820x1123"]
+07:44:44.277 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:45:03.797 ["resize","820x1148"]
+07:45:12.960 ["resize","820x1123"]
+07:45:30.924 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:45:40.513 ["resize","820x1123"]
+07:45:49.327 ["resize","820x1123"]
+07:45:53.745 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:46:17.371 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:46:33.461 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:47:58.079 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:48:15.540 ["resize","1180x763"]
+07:48:23.238 ["resize","820x1123"]
+07:48:30.487 ["resize","1180x763"]
+07:48:38.701 ["resize","820x1123"]
+07:48:47.764 ["resize","1180x763"]
+07:48:57.733 ["resize","820x1123"]
+07:49:10.755 ["resize","1180x763"]
+07:49:24.195 ["resize","820x1123"]
+07:49:41.382 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:50:38.813 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:51:57.194 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:52:21.336 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:54:17.359 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:56:52.363 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:58:07.915 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:04:39.346 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:05:54.897 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:06:18.496 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:06:37.158 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:07:18.662 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:07:52.188 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:08:27.687 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:09:05.624 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:10:36.106 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:14:21.215 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== boxes
+ok   a book, at a page of text: 1123 (12546 ms)
+ok   a word marked: ["الله",{"marks":[["ann-hl","الله","var(--hl-green)"]],"sel":"","over":""}] (4525 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","الله","var(--hl-green)"]],"sel":"","over":"لون التظليل «الله» إضافة ملاحظة إزالة التظليل "} (2211 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","الله","var(--hl-purple)"]],"sel":"","over":""}] (2262 ms)
+ok   a note written: ["القيامة","BODY",[{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[489,811],"btn":[753,795],"v":""},{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[489,811],"btn":[753,795],"v":"يراجع هذا الموضع في الكافي"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-note","القيامة",""],["ann-hl","الله","var(--hl-purple)"]],"sel":"","over":""}] (10422 ms)
+ok   the note touched: {"marks":[["ann-note","القيامة",""],["ann-hl","الله","var(--hl-purple)"]],"sel":"","over":"«القيامة» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة "} (3850 ms)
+ok   a page gone to: ["gotopage",[{"box":"gotopage","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[697,741],"win":[602,811],"btn":[753,795],"v":""},{"box":"gotopage","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[697,741],"win":[602,811],"btn":[753,795],"v":"25"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],"٢٥ / ٩٥"] (7286 ms)
+ok   a mistake reported: [{"box":"repfix","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[628,705],"win":[356,811],"btn":[753,795],"v":""},{"box":"repfix","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[628,705],"win":[356,811],"btn":[753,795],"v":"الصواب هكذا"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (6991 ms)
+ok   details suggested: the last of its boxes: [{"box":"sgnote","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[691,735],"win":[256,811],"btn":[747,789],"v":""},{"box":"sgnote","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[691,735],"win":[256,811],"btn":[747,789],"v":"طبعة أخرى"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (7049 ms)
+ok   a shelf named: ["shelfname",[{"box":"shelfname","size":19,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[693,741],"win":[633,811],"btn":[753,795],"v":""},{"box":"shelfname","size":19,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[693,741],"win":[633,811],"btn":[753,795],"v":"كتب الفقه"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":588,"page":0,"fixed":0}]] (8363 ms)
+ok   the dictionaries: [{"box":"lexq","size":20,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[405,451],"v":""},{"box":"lexq","size":20,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[405,451],"v":"صلاة"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":3681,"page":0,"fixed":0}] (7974 ms)
+ok   the prayers: [{"box":"adq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[283,315],"v":""},{"box":"adq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[96,128],"v":"كميل"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (9983 ms)
+ok   my notes: ["٢ في كتاب واحد تصدير الكل إلى Word الكل الملاحظات التظليل العلامات المرجعية الأحدث ترتيب الكتاب ملاحظة · مثير الأحزان · ص ٥ اليوم «القيامة» يراجع هذا الموضع في الكافي اذهب إليها ← تظليل · مثير الأحزان · ص ٥ اليوم «الله» اذهب إليها ← ",[{"box":"notesq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[126,158],"v":""},{"box":"notesq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[126,158],"v":"الكافي"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}]] (8791 ms)
+all well
+memory: Khizana [77486]: 64-bit    Footprint: 117 MB (16384 bytes per page)     phys_footprint: 117 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [77528]: 64-bit    Footprint: 136 MB (16384 bytes per page) 
+07:48:30.487 ["resize","1180x763"]
+07:48:38.701 ["resize","820x1123"]
+07:48:47.764 ["resize","1180x763"]
+07:48:57.733 ["resize","820x1123"]
+07:49:10.755 ["resize","1180x763"]
+07:49:24.195 ["resize","820x1123"]
+07:49:41.382 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:50:38.813 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:51:57.194 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:52:21.336 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:54:17.359 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:56:52.363 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:58:07.915 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:04:39.346 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:05:54.897 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:06:18.496 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:06:37.158 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:07:18.662 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:07:52.188 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:08:27.687 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:09:05.624 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:10:36.106 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:14:21.215 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:15:19.716 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:15:42.339 ["resize","820x811"]
+08:15:46.177 ["resize","820x1123"]
+08:15:52.747 ["resize","820x811"]
+08:15:57.048 ["resize","820x1123"]
+08:16:00.813 ["resize","820x811"]
+08:16:04.184 ["resize","820x1123"]
+08:16:07.759 ["resize","820x811"]
+08:16:11.150 ["resize","820x1123"]
+08:16:14.571 ["resize","820x811"]
+08:16:19.536 ["resize","820x1123"]
+08:16:24.254 ["resize","820x811"]
+08:16:27.331 ["resize","820x1123"]
+08:16:34.176 ["resize","820x811"]
+08:16:37.318 ["resize","820x1123"]
+08:16:43.017 ["resize","820x811"]
+08:16:46.101 ["resize","820x1123"]

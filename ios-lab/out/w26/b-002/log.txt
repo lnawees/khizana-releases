@@ -1,0 +1,81 @@
+== turnglide
+ok   a book: [402,778] (14452 ms)
+ok   at once: {"widths":[402,750],"before":41.44,"first":41.44,"end":41.5,"far":[42.22,199],"speed":1.47,"frames":233} (5913 ms)
+ok   and back at once: {"widths":[750,402],"before":42.84,"first":42.68,"end":42.72,"far":[42.68,0],"speed":1.84,"frames":255} (7022 ms)
+ok   half a second later: {"widths":[402,750],"before":44.5,"first":44.48,"end":44.52,"far":[44.77,247],"speed":0.6,"frames":271} (6477 ms)
+ok   and back, going up: {"widths":[750,402],"before":43.28,"first":43.32,"end":43.32,"far":[43.32,0],"speed":-0.6,"frames":275} (7070 ms)
+ok   a second and a half later: {"widths":[402,750],"before":45.16,"first":45.15,"end":45.15,"far":[45.2,261],"speed":0.11,"frames":333} (8100 ms)
+ok   and back: {"widths":[750,402],"before":43.8,"first":43.8,"end":43.8,"far":[43.78,313],"speed":-0.06,"frames":347} (8551 ms)
+ok   at rest: {"widths":[402,750],"before":45.62,"first":45.62,"end":45.6,"far":[45.6,254],"speed":0,"frames":545} (11380 ms)
+ok   and back at rest: {"widths":[750,402],"before":47.32,"first":47.32,"end":47.35,"far":[47.35,228],"speed":0,"frames":553} (11538 ms)
+all well
+memory: Khizana [28469]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [28599]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== mine
+ok   home: 1 (6857 ms)
+ok   a backup: ["Save",{"kind":"backup","busy":false,"done":"حُفظت النسخة الاحتياطية: ٩ كتب و٠ ملاحظات.","words":"نسخة احتياطية آخر نسخة احتياطية: ٢٦ كانون الأول، ٢٠٢٦. كل شيء كل الكتب كما تحفظها خزانة، مع الملاحظات والتظليل والعلامات المرجعية ومواضع القراءة. لا تحتاج إلى ملفات الكتب الأصلية. نحو ١٫٧ م.ب ملاحظاتي فقط الملاحظات والتظ"}] (18477 ms)
+ok   brought back: [["نسخة احتياطية - ","XCUIElementTypeCell","نسخة احتياطية - "],{"kind":"restore","path":"‎⁨خزانة - نسخة احتياطية - 2026-12-26⁩.khizana","plan":"{\"add_books\":[],\"add_notes\":0,\"known_books\":[\"مثير الأحزان\",\"اللهوف في قتلى الطفوف\",\"لواعج الأشجان\",\"مقتل الحسين\",\"إبصار العين في أنصار الحسين\",\"مقتل الحسين\",\"ن","words":"استعادة نسخة احتياطية نسخة «كل شيء» بتاريخ ٢٦ كانون الأول، ٢٠٢٦ موجود مسبقاً ولن يتكرر: ٩ كتب لن يُحذف أو يُستبدل شيء في خزانتك. استعادة إلغاء "}] (19385 ms)
+ok   into the library: {"kind":"restore","busy":false,"done":"تمت الاستعادة: لم يُضف شيء، فكل ما في النسخة موجود في خزانتك.","path":"‎⁨خزانة - نسخة احتياطية - 2026-12-26⁩.khizana","plan":"{\"add_books\":[],\"add_notes\":0,\"known_books\":[\"مثير الأحزان\",\"اللهوف في قتلى الطفوف\",\"لواعج الأشجان\",\"مقتل الحسين\",\"إبصار العين في أنصار الحسين\",\"مقتل الحسين\",\"ن","words":"استعادة نسخة احتياطية نسخة «كل شيء» بتاريخ ٢٦ كانون الأول، ٢٠٢٦ موجود مسبقاً ولن يتكرر: ٩ كتب لن يُحذف أو يُستبدل شيء في خزانتك. تمت الاستعادة: لم يُضف شيء، فكل ما في النسخة موجود في خزانتك. إغلاق "} (799 ms)
+ok   a book’s own cover: مكتبة الصور (18401 ms)
+ok   the first picture: {"image":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA","size":39127,"view":"addfiles"} (22123 ms)
+ok   «مشاركة»: ["Close",["shown",402,778]] (11053 ms)
+all well
+memory: Khizana [32853]: 64-bit    Footprint: 110 MB (16384 bytes per page)     phys_footprint: 110 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [32944]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== flow
+ok   a book: 469 (15851 ms)
+ok   at page 150: {"idx":101,"from":94,"to":101,"of":102,"over":92273,"under":0,"tall":1171,"top":100815,"high":101796} (1584 ms)
+ok   twelve flicks down: {"frames":868,"moved":-203,"pages":["100","101"],"drawn":8,"blank":442,"blankMost":84,"wall":0,"fast":192,"odd":[[1229,7,"101",94,101,92273],[1248,10,"101",94,101,92273],[1263,11,"101",94,101,92273],[1278,13,"101",94,101,92273],[1296,24,"101",94,101,92273],[1313,12,"101",94,101,92273],[1330,11,"101",94,101,92273],[1347,11,"101",94,101,92273]],"odds":216,"waits":48,"longest":246} (19058 ms)
+ok   at rest: {"idx":101,"from":94,"to":101,"of":102,"over":92273,"under":0,"tall":1171,"top":101018,"high":101796} (12 ms)
+ok   twelve flicks up: {"frames":1164,"moved":35594,"pages":["101","71"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":703,"odd":[[1398,226,"99",94,101,92643],[2854,254,"96",94,101,93198],[4801,352,"93",89,101,86206],[6798,434,"91",89,101,86576],[7180,191,"91",89,101,86576],[9024,563,"89",84,101,79844],[9646,153,"88",84,101,80066],[11870,505,"86",84,101,80695]],"odds":17,"waits":48,"longest":518} (34357 ms)
+ok   at rest again: {"idx":71,"from":64,"to":87,"of":102,"over":55866,"under":16427,"tall":1225,"top":65423,"high":102079} (11 ms)
+ok   to and fro: {"frames":1346,"moved":159,"pages":["71","70"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":835,"odd":[[3057,665,"68",64,87,56495],[3663,218,"68",64,87,56495],[6330,652,"66",64,87,57124],[7125,141,"65",59,82,50022],[8663,-94,"65",59,82,50022],[8683,-98,"65",59,82,50022],[8694,-93,"65",59,82,50022],[8720,-93,"66",59,82,50022]],"odds":331,"waits":50,"longest":701} (42551 ms)
+ok   a slow finger, up and down: {"frames":397,"moved":294,"pages":["70","70"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":20,"odd":[[5763,-5,"70",59,82,50022],[5778,-6,"70",59,82,50022],[5796,-5,"70",59,82,50022],[5812,-6,"70",59,82,50022],[5831,-6,"70",59,82,50022],[5845,-6,"70",59,82,50022],[5861,-7,"70",59,82,50022],[5876,-6,"70",59,82,50022]],"odds":50,"waits":8,"longest":394} (9377 ms)
+ok   at page 40: {"idx":40,"from":33,"to":45,"of":102,"over":25124,"under":57488,"tall":1265,"top":34517,"high":99215} (1551 ms)
+ok   up to the beginning: {"frames":1513,"moved":42394,"pages":["39","0"],"drawn":24,"blank":3063,"blankMost":1647,"wall":299,"fast":705,"odd":[[1899,408,"37",33,45,25827],[2516,107,"37",33,45,26197],[3617,380,"35",33,45,26567],[4038,221,"34",33,45,26567],[4774,125,"34",28,45,19390],[6184,533,"32",28,45,20019],[6658,174,"32",28,45,20389],[8902,512,"30",28,45,20759]],"odds":51,"waits":64,"longest":483} (45150 ms)
+ok   the beginning: {"idx":0,"from":0,"to":23,"of":102,"over":0,"under":82922,"tall":988,"top":0,"high":106796} (2545 ms)
+ok   at page 6: {"idx":6,"from":0,"to":11,"of":102,"over":0,"under":75185,"tall":832,"top":4345,"high":85321} (2275 ms)
+ok   three flicks up: {"frames":344,"moved":4345,"pages":["5","0"],"drawn":12,"blank":0,"blankMost":0,"wall":218,"fast":368,"odd":[[2358,368,"3",0,11,0],[3909,-10,"0",0,11,0],[4100,-7,"0",0,11,0],[4103,-65,"0",0,11,0],[4125,-5,"0",0,11,0],[4391,-12,"0",0,11,0],[5259,-6,"0",0,11,0],[5276,-24,"0",0,11,0]],"odds":22,"waits":12,"longest":485} (8050 ms)
+ok   the beginning again: {"idx":0,"from":0,"to":11,"of":102,"over":0,"under":75185,"tall":832,"top":0,"high":85321} (446 ms)
+ok   to the end: {"frames":914,"moved":-13320,"pages":["89","101"],"drawn":19,"blank":171,"blankMost":69,"wall":0,"fast":579,"odd":[[2087,-399,"91",83,95,79223],[2674,-124,"91",83,95,79223],[4272,-309,"94",83,100,79223],[6057,-429,"96",83,100,79223],[6546,-206,"96",83,100,79223],[8581,-579,"98",83,101,79223],[9072,-213,"99",83,101,79223],[9564,-83,"99",83,101,79223]],"odds":88,"waits":41,"longest":351} (26084 ms)
+ok   the end: {"idx":101,"from":83,"to":101,"of":102,"over":79223,"under":0,"tall":1162,"top":100678,"high":101456} (896 ms)
+all well
+memory: Khizana [38484]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [38535]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+04:15:16.924 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:16:00.821 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:16:04.543 ["resize","402x504"]
+04:16:10.971 ["resize","402x778"]
+04:16:21.571 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:17:19.457 ["resize","402x504"]
+04:17:22.498 ["resize","402x724"]
+04:18:05.085 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:19:24.761 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:19:37.440 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:20:15.235 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:20:41.598 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:21:10.229 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:22:24.703 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:23:31.957 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:24:00.613 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:24:50.619 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:25:06.801 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,2,624],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:14.705 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,2,624],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:25.123 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:30.683 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:53.833 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5443,\"n\":4,\"dy\":-412.59375},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:26:00.973 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5443,\"n\":4,\"dy\":-412.59375},\"title\":\"دعاء كميل\
+04:26:20.653 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:26:26.182 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:26:33.213 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:26:42.834 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:26:51.630 ["hidden","402x778","{\"run\":1798259200069,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:26:57.506 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259200069,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:27:09.822 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:27:21.763 ["resize","750x364"]
+04:27:26.728 ["resize","402x778"]
+04:27:34.839 ["resize","750x364"]
+04:27:40.979 ["resize","402x778"]
+04:27:49.988 ["resize","750x364"]
+04:27:56.940 ["resize","402x778"]
+04:28:10.165 ["resize","750x364"]
+04:28:20.432 ["resize","402x778"]
+04:28:31.425 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:30:12.688 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]

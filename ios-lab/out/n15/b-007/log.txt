@@ -1,0 +1,97 @@
+installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+== held
+ok   the Quran, page 5: 130 (22690 ms)
+ok   still 800 at 0.25,0.36: [[2,26],1,7] (3815 ms)
+ok   still 800 at 0.52,0.36: [[2,26],1,7] (3658 ms)
+ok   still 800 at 0.37,0.58: [[2,27],1,7] (3851 ms)
+ok   still 1600 at 0.25,0.36: [[2,26],1,7] (4450 ms)
+ok   still 1600 at 0.52,0.36: [[2,26],1,7] (4449 ms)
+ok   still 1600 at 0.37,0.58: [[2,27],1,7] (4597 ms)
+ok   trembling 900 at 0.25,0.36: [[2,26],1,7] (8873 ms)
+ok   trembling 900 at 0.52,0.36: [[2,26],1,7] (7291 ms)
+ok   trembling 900 at 0.37,0.58: [[2,27],1,7] (7804 ms)
+ok   trembling 1800 at 0.25,0.36: [[2,26],1,7] (15208 ms)
+ok   trembling 1800 at 0.52,0.36: [[2,26],1,7] (14715 ms)
+ok   trembling 1800 at 0.37,0.58: [[2,27],1,7] (15482 ms)
+ok   a tap on another verse takes in those between: [[[2,26]],[[2,26],[2,27]],0] (8295 ms)
+all well
+memory: Khizana [29994]: 64-bit    Footprint: 141 MB (4096 bytes per page)     phys_footprint: 141 MB     phys_footprint_peak: 176 MB com.apple.WebKit.WebContent [30364]: 64-bit    Footprint: 129 MB (4096 bytes per page) 
+== seltap
+ok   the Quran, page 5: [810,1060] (17788 ms)
+ok   a chosen verse tapped for 60 ms: {"was":328,"ev":["0 pointerdown mw","3 touchstart mw","56 pointerup mw","57 click mw","58 touchend mw","59 selectionchange 0"],"sel":0,"bars":"main"} (5352 ms)
+ok   a chosen verse tapped for 160 ms: {"was":328,"ev":["0 pointerdown mw","2 touchstart mw","157 pointerup mw","158 click mw","158 touchend mw","159 selectionchange 0"],"sel":0,"bars":"main"} (5309 ms)
+ok   the margin tapped: {"was":328,"ev":["0 pointerdown mw","5 touchstart mw","65 pointerup mw","66 touchend mw","105 mousedown mw","108 mouseup mw","109 click mw","109 selectionchange 629","109 selectionchange 629"],"sel":629,"bars":"main"} (4616 ms)
+FAIL words chosen in a book, tapped: not there: main [data-act=open] «»
+1 failed
+memory: Khizana [37917]: 64-bit    Footprint: 149 MB (4096 bytes per page)     phys_footprint: 149 MB     phys_footprint_peak: 186 MB com.apple.WebKit.WebContent [38118]: 64-bit    Footprint: 115 MB (4096 bytes per page) 
+== grab
+ok   the Quran, page 5: [810,1060] (15005 ms)
+ok   its end drawn after 0 ms: {"p":[331,632],"e":{"a":[658.1638793945312,323.6875,384.375],"z":[331.390625,566.296875,626.984375],"rects":[[569,327,593,381],[371,569,379,623]]},"ev":"0 touchstart 2 | 10 touchmove 9 | 170 selectionchange 333 | 186 touchmove 4 | 239 selectionchange 335 | 243 touchmove 5 | 311 selectionchange 336 | 325 touchmove 6 | 410 selectionchange 338 | 425 touchmove 4 | 482 selectionchange 339 | 492 touchmove 3 | 534 selectionchange 341 | 544 touchmove 2 | 863 touchend 2","sel":"إِنَّ اللَّهَ لَا يَسْتَحْيِي  … فَاسِقِينَ ( 26 ) الَّذِينَ يَ","n":341,"verses":[[2,26],[2,27]]} (13002 ms)
+ok   its beginning drawn after 0 ms: {"p":[658,319],"e":{"a":[658.1638793945312,323.6875,384.375],"z":[331.390625,566.296875,626.984375],"rects":[[569,327,593,381],[371,569,379,623]]},"ev":"0 touchstart 0 | 6 touchmove 9 | 158 selectionchange 326 | 173 touchmove 12 | 359 selectionchange 323 | 372 touchmove 8 | 490 selectionchange 322 | 507 touchmove 3 | 555 selectionchange 321 | 567 touchmove 1 | 862 touchend 0","sel":"للَّهَ لَا يَسْتَحْيِي أَنْ يَ … هِ إِلَّا الْفَاسِقِينَ ( 26 )","n":321,"verses":[[2,26]]} (11604 ms)
+ok   its end drawn after 900 ms: {"p":[331,632],"e":{"a":[658.1638793945312,323.6875,384.375],"z":[331.390625,566.296875,626.984375],"rects":[[569,327,593,381],[371,569,379,623]]},"ev":"0 touchstart 2 | 109 touchmove 9 | 768 selectionchange 330 | 813 touchmove 3 | 1016 selectionchange 333 | 1029 touchmove 6 | 1115 selectionchange 335 | 1130 touchmove 5 | 1197 selectionchange 336 | 1208 touchmove 6 | 1294 selectionchange 338 | 1309 touchmove 4 | 1361 selectionchange 339 | 1380 touchmove 3 | 1413 selectionchange 341 | 1432 touchmove 2 | 1749 touchend 2","sel":"إِنَّ اللَّهَ لَا يَسْتَحْيِي  … فَاسِقِينَ ( 26 ) الَّذِينَ يَ","n":341,"verses":[[2,26],[2,27]]} (11496 ms)
+ok   its beginning drawn after 900 ms: {"p":[658,319],"e":{"a":[658.1638793945312,323.6875,384.375],"z":[331.390625,566.296875,626.984375],"rects":[[569,327,593,381],[371,569,379,623]]},"ev":"0 touchstart 0 | 24 touchmove 10 | 763 selectionchange 328 | 879 touchmove 3 | 1015 selectionchange 326 | 1026 touchmove 14 | 1244 selectionchange 323 | 1261 touchmove 8 | 1377 selectionchange 322 | 1398 touchmove 3 | 1431 selectionchange 321 | 1450 touchmove 1 | 1743 touchend 0","sel":"للَّهَ لَا يَسْتَحْيِي أَنْ يَ … هِ إِلَّا الْفَاسِقِينَ ( 26 )","n":321,"verses":[[2,26]]} (11375 ms)
+FAIL a word of a book: its end drawn after 0 ms: not there: main [data-act=open] «»
+FAIL a word of a book: its end drawn after 900 ms: no line
+2 failed
+memory: Khizana [42497]: 64-bit    Footprint: 148 MB (4096 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 193 MB com.apple.WebKit.WebContent [42646]: 64-bit    Footprint: 116 MB (4096 bytes per page) 
+== handles
+FAIL a book: not there: main [data-act=open] «»
+FAIL into it: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL its first word of a line held: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+FAIL its beginning moved up: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL its end moved down and in: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL the beginning drawn in from the edge: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (4088 ms)
+6 failed
+memory: Khizana [43923]: 64-bit    Footprint: 148 MB (4096 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 192 MB com.apple.WebKit.WebContent [43954]: 64-bit    Footprint: 115 MB (4096 bytes per page) 
+== mushaf
+ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (21547 ms)
+ok   read at once: [728,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (5460 ms)
+ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,7,7] (9863 ms)
+ok   a tap: the bars: [["reader",7,"٨ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٨ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2290 ms)
+ok   a verse held: {"menus":[],"sel":"وَإِذْ وَاعَدْنَا مُوسَى أَرْبَعِينَ لَي"} (3333 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٥١ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (5114 ms)
+ok   back: ["reader",7,"٨ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (3119 ms)
+all well
+memory: Khizana [46325]: 64-bit    Footprint: 179 MB (4096 bytes per page)     phys_footprint: 179 MB     phys_footprint_peak: 197 MB com.apple.WebKit.WebContent [46389]: 64-bit    Footprint: 214 MB (4096 bytes per page) 
+== leaf
+ok   home: 1 (11927 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":810} (22510 ms)
+   {"top":6,"css":"--leaf:21px;--open:0;--rest:0.84px","ps":"21px","room":[1080,1080,1080,1080],"h":753.8,"pl":15,"by":{"35.83/36.283802px":1,"34.83/34.23px":14},"kids":"head shead odd 27.0, shr-t 677.2","rev":4,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":753.8,"pl":15,"by":{"35.83/36.283802px":1,"34.83/34.23px":14},"kids":"head shead odd 27.0, shr-t 677.2"}],"shut":{"h":753.8,"pl":15,"by":{"35.83/36.283802px":1,"34.83/34.23px":14},"kids":"head shead odd 27.0, shr-t 677.2"}}
+   {"top":7,"css":"--leaf:21px;--open:0;--rest:0.84px","ps":"21px","room":[1080,1080,1080,1080],"h":747.91,"pl":17,"by":{"34.83/34.23px":14,"0.00/24px":3},"kids":"head shead eve 27.0, shr-t 628.8, shr-fn 32.0","rev":4,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":747.91,"pl":17,"by":{"34.83/34.23px":14,"0.00/24px":3},"kids":"head shead eve 27.0, shr-t 628.8, shr-fn 32.0"}],"shut":{"h":747.91,"pl":17,"by":{"34.83/34.23px":14,"0.00/24px":3},"kids":"head shead eve 27.0, shr-t 628.8, shr-fn 32.0"}}
+   {"top":8,"css":"--leaf:21px;--open:0;--rest:0.84px","ps":"21px","room":[1080,1080,1080,1080],"h":836.44,"pl":17,"by":{"35.83/36.283802px":2,"34.83/34.23px":14,"0.00/24px":1},"kids":"head shead odd 27.0, shr-t 717.3, shr-fn 32.0","rev":4,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":836.44,"pl":17,"by":{"35.83/36.283802px":2,"34.83/34.23px":14,"0.00/24px":1},"kids":"head shead odd 27.0, shr-t 717.3, shr-fn 32.0"}],"shut":{"h":836.44,"pl":17,"by":{"35.83/36.283802px":2,"34.83/34.23px":14,"0.00/24px":1},"kids":"head shead odd 27.0, shr-t 717.3, shr-fn 32.0"}}
+   {"top":9,"css":"--leaf:21px;--open:0;--rest:0.84px","ps":"21px","room":[1080,1080,1080,1080],"h":755.13,"pl":19,"by":{"35.83/36.283802px":1,"34.83/34.23px":13,"0.00/24px":5},"kids":"head shead eve 27.0, shr-t 636.0, shr-fn 32.0","rev":4,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":755.13,"pl":19,"by":{"35.83/36.283802px":1,"34.83/34.23px":13,"0.00/24px":5},"kids":"head shead eve 27.0, shr-t 636.0, shr-fn 32.0"}],"shut":{"h":755.13,"pl":19,"by":{"35.83/36.283802px":1,"34.83/34.23px":13,"0.00/24px":5},"kids":"head shead eve 27.0, shr-t 636.0, shr-fn 32.0"}}
+   {"top":10,"css":"--leaf:21px;--open:0;--rest:0.84px","ps":"21px","room":[1080,1080,1080,1080],"h":746,"pl":20,"by":{"35.83/36.283802px":3,"34.83/34.23px":13,"0.00/24px":4},"kids":"head shead odd 27.0, shr-t 626.9, shr-fn 32.0","rev":4,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":746,"pl":20,"by":{"35.83/36.283802px":3,"34.83/34.23px":13,"0.00/24px":4},"kids":"head shead odd 27.0, shr-t 626.9, shr-fn 32.0"}],"shut":{"h":746,"pl":20,"by":{"35.83/36.283802px":3,"34.83/34.23px":13,"0.00/24px":4},"kids":"head shead odd 27.0, shr-t 626.9, shr-fn 32.0"}}
+ok   its whole pages, measured: [[6,"21px",753.8,1080],[7,"21px",747.91,1080],[8,"21px",836.44,1080],[9,"21px",755.13,1080],[10,"21px",746,1080]] (10203 ms)
+all well
+memory: Khizana [48957]: 64-bit    Footprint: 173 MB (4096 bytes per page)     phys_footprint: 173 MB     phys_footprint_peak: 196 MB com.apple.WebKit.WebContent [49093]: 64-bit    Footprint: 135 MB (4096 bytes per page) 
+== whole
+FAIL a book: not there: main [data-act=open] «»
+FAIL its pages by scrolling: page: null is not an object (evaluating 'S.reader.part') @
+FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+ok   prayers: [{"id":"m126.4","whole":true,"by":{"15.00":[3,0,0,0],"15.00 (last)":[8,0,0,0],"22.00":[175,0,0,0.3],"22.00 (last)":[34,0,0,0],"18.00":[7,0,0,0],"18.00 (last)":[4,0,0,0]}},{"id":"m914.3","whole":true,"by":{"15.00":[2,0,0,0],"15.00 (last)":[4,0,0,0],"18.00":[16,0,0,0],"18.00 (last)":[21,0,0,0],"22.00 (last)":[11,0,0,0],"22.00":[6,0,0,0]}},{"id":"m1062.4","whole":true,"by":{"15.00":[4,0,0,0],"15.00 (last)":[2,0,0,0],"18.00":[7,0,0,0],"18.00 (last)":[13,0,0,0],"22.00 (last)":[13,0,0,0],"22.00":[11,0,0,0]}},{"id":"m497.6","whole":true,"by":{"15.00":[3,0,0,0],"15.00 (last)":[1,0,0,0]}}] (12577 ms)
+ok   home: 1 (8917 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":810} (10838 ms)
+ok   the متن by scrolling: {"whole":true,"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[12,0,0,0],"21.00":[16,0,0,0]}} (26 ms)
+ok   its whole pages: [{"top":6,"ps":"21px","leaf":true,"tall":[754,1080,1080],"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[7,0,0,0],"21.00":[7,0,0,0]}},{"top":7,"ps":"21px","leaf":true,"tall":[748,1080,1080],"by":{"21.00":[9,0,0,0],"21.00 (last)":[5,0,0,0]}},{"top":8,"ps":"21px","leaf":true,"tall":[836,1080,1080],"by":{"22.26 (last)":[2,0,0,0],"21.00 (last)":[6,0,0,0],"21.00":[8,0,0,0]}},{"top":9,"ps":"21px","leaf":true,"tall":[755,1080,1080],"by":{"22.26 (last)":[1,0,0,0],"21.00":[9,0,0,0],"21.00 (last)":[4,0,0,0]}},{"top":10,"ps":"21px","leaf":true,"tall":[746,1080,1080],"by":{"22.26 (last)":[3,0,0,0],"21.00 (last)":[2,0,0,0],"21.00":[11,0,0,0]}}] (10991 ms)
+4 failed
+memory: Khizana [53329]: 64-bit    Footprint: 164 MB (4096 bytes per page)     phys_footprint: 164 MB     phys_footprint_peak: 198 MB com.apple.WebKit.WebContent [53353]: 64-bit    Footprint: 136 MB (4096 bytes per page) 
+== reader
+FAIL open a book: not there: main [data-act=open] «»
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+ok   what is on it: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["drawer:القائمة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","add:أضف كتابك الأول"]} (18 ms)
+ok   down slowly: {"frames":117,"worst":23,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2112 ms)
+ok   down with a flick: {"frames":204,"worst":57,"late":3,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3545 ms)

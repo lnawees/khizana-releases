@@ -1,0 +1,59 @@
+name: ios-lab
+
+# Khizana on iPhone and iPad simulators (lnawees/khizana docs/rules/android.md PLAT-17), while it is being made: Macs that
+# stay on for a few hours, build the app, and try it as asked in ios-lab/run/ (ios-lab/lab.mjs). Which Macs: ios-lab/start.json.
+# Only on this branch; it publishes nothing.
+on:
+  push:
+    branches: [claude/project-thread-6phqo4]
+    paths: [ios-lab/start.json]
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      labs: ${{ steps.l.outputs.labs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "labs=$(jq -c . ios-lab/start.json)" >> "$GITHUB_OUTPUT"
+  lab:
+    needs: plan
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.plan.outputs.labs) }}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-6phqo4
+          path: rel
+          fetch-depth: 1
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: claude/project-thread-6phqo4
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: kz
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
+      - if: matrix.xcode
+        run: sudo xcode-select -s /Applications/Xcode_${{ matrix.xcode }}.app
+      # (Homebrew makes these from their source on an Intel Mac; the second only speaks to a phone on a cable)
+      - run: |
+          curl -sSfL -o "$RUNNER_TEMP/xcodegen.zip" https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip
+          unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP"
+          printf '#!/bin/sh\nexit 0\n' > "$RUNNER_TEMP/xcodegen/bin/idevicesyslog"
+          chmod +x "$RUNNER_TEMP/xcodegen/bin/"*
+          echo "$RUNNER_TEMP/xcodegen/bin" >> "$GITHUB_PATH"
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: kz
+          key: ios
+      - run: node rel/ios-lab/lab.mjs ${{ matrix.lab }}

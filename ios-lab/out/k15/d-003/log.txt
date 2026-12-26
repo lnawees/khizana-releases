@@ -1,0 +1,23 @@
+Compiling[0m block-buffer v0.10.4
+[1m[92m   Compiling[0m phf_shared v0.14.0
+[1m[92m   Compiling[0m simd-adler32 v0.3.10
+[1m[92m   Compiling[0m getrandom v0.3.4
+[1m[92m   Compiling[0m httparse v1.10.1
+[1m[92m   Compiling[0m phf_generator v0.14.0
+[1m[92m   Compiling[0m digest v0.10.7
+[1m[92m   Compiling[0m tauri v2.12.7
+[1m[92m   Compiling[0m hybrid-array v0.4.15
+[1m[92m   Compiling[0m mio v1.2.5
+[1m[92m   Compiling[0m socket2 v0.6.5
+[1m[92m   Compiling[0m adler2 v2.0.1
+[1m[92m   Compiling[0m tokio v1.54.1
+[1m[92m   Compiling[0m miniz_oxide v0.9.1
+[1m[92m   Compiling[0m objc2-core-image v0.3.2
+[1m[92m   Compiling[0m objc2-user-notifications v0.3.2
+ 2:21  up 28 mins, 1 user, load averages: 148.96 312.67 233.71
+ %CPU ELAPSED COMM
+ 54.1   00:59 /Users/runner/.rustup/toolchains/stable-x86_64-apple-darwin/bin/rustc
+ 51.7   00:12 /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend
+ 31.7   00:02 (rustc)
+ 19.2   28:00 /usr/libexec/storagekitd
+ 11.9   00:01 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared

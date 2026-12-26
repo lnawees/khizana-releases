@@ -1,0 +1,9 @@
+ 7:20  up 4 mins, 1 user, load averages: 22.95 29.63 15.04
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 87.6  1.4   00:01 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/M
+ 24.4  0.5   03:25 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+ 23.7  1.4   03:28 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  7.8  0.6   00:28 node rel/ios-lab/lab.mjs p26
+  6.9  0.3   03:25 /usr/libexec/trustd --agent
+  5.7  0.3   03:32 /usr/sbin/mDNSResponder

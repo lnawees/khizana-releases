@@ -1,0 +1,52 @@
+pad: iPad Pro 13-inch (M5)  12ADF36D-B41E-411A-BDD3-93D78C3A2E08
+	Finished
+
+
+real	7m25.008s
+user	0m0.721s
+sys	0m0.552s
+	Finished
+
+
+real	2m2.960s
+user	0m0.335s
+sys	0m0.395s
+0
+ 3:46  up  1:58, 1 user, load averages: 450.72 389.83 338.32
+com.facebook.WebDriverAgentRunner.xctrunner: 14522
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 01:58:37",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.2"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+== store
+ok   as one who has it: [1032,1319,2,"touchsel android ios has-rail wbar ptr-top"] (247861 ms)
+ok   home: ["store-pad-home.png",[],""] (45962 ms)
+ok   search: ["store-pad-search.png",[],""] (70223 ms)
+ok   tools: ["store-pad-tools.png",[],""] (27960 ms)
+ok   kifaya: ["store-pad-kifaya.png",[],9] (58018 ms)
+ok   qiraat: ["store-pad-qiraat.png",[],""] (150122 ms)
+ok   verse: ["store-pad-verse.png",[],"true"] (28538 ms)
+ok   hold: ["store-pad-hold.png",[],[723.1796875,402.875]] (24340 ms)
+ok   adiya: ["store-pad-adiya.png",[],""] (14874 ms)
+all well

@@ -1,0 +1,9 @@
+ 1:30  up 2 mins, 1 user, load averages: 49.40 40.94 18.19
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 76.3  2.9   00:02 /opt/homebrew/opt/ruby@3.4/bin/ruby /opt/homebrew/opt/ruby@3.4/bin/gem outdated
+ 25.2  0.5   02:19 /usr/libexec/mobileassetd
+  9.8  0.6   00:18 node rel/ios-lab/lab.mjs y26
+  5.7  0.3   02:25 /sbin/launchd
+  3.7  0.3   01:59 /System/Library/PrivateFrameworks/CoreParsec.framework/parsec-fbf
+  3.3  0.5   00:08 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xp

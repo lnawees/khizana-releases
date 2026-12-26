@@ -1,0 +1,87 @@
+/tmp/given/Khizana.app
+installed /tmp/given/Khizana.app
+== kinds
+ok   a book: 1 (12628 ms)
+FAIL words alone: {"full":633,"ks":1543,"ms":240,"off":2,"most":[[0.074,"الملديڨ(١) الْهَاشِ^مِيِّ الزَبِي^لِ~. فأَحٍْسَنْتُم أعْقُبٌ~"],[0.074,"الملديڨ(١) (علي^ه لنحذِّر مِخْنَقَتِهَا فَجَعَلْن^اهُنَ~"]]}
+ok   with footnotes’ marks: {"full":649,"ks":1610,"ms":132,"off":0,"most":[]} (874 ms)
+FAIL with hits and highlights: {"full":638,"ks":1552,"ms":75,"off":4,"most":[[0.074,"[السِّ^لتِينُ]~؛ الْمال بلوغ^ه؟! بِالدَّائِرَةِ الملديڨ(١)~"],[0.074,"[فحسب(١)،]. (ضرب). وَالْجَرادَ مكارِمُ~. ب[الأرْ]سَ^الْ صاحبَتُُ لاغِيَ^ةً النَّبْهَانِيَّ~"],[-0.072,"مده^امَّتان~. وحجٍّ اس^تحبابيّا [برأينا(١).]~. [لَبانِ^هِ] ﴿[فَمَ]نْ [اتض^ح‌مما] ت[^أَ]خَّرتْ~،~"],[-0.072,"مده^امَّتان~. وحجٍّ اس^تحبابيّا [برأينا(١).]~. [لَبانِ^هِ] ﴿[فَمَ]نْ [اتض^ح‌مما] ت[^أَ]خَّرتْ~،~"]]}
+FAIL with all: {"full":663,"ks":1637,"ms":83,"off":6,"most":[[0.074,"نتيجةً[٢][ـ] والتَّتَابُعُ السُّلَامَى~. ع[مْ]رٍو «الوَلَ^د المَرَْْأَةُ~"],[0.074,"الْوَبِ^يُء وَالصَّ^لَا[ةُ] [أَوْجُهٍ»(۱)،]، [اتّح^اديّاً،] وحُوّل~"],[0.074,"الأَجِيلَوْلِفِنغ،٩ من‌متكلم‌بغير برأينا([١)]. يَفْتِنُهُ^نّ،~"],[0.074,"الپروڤنس(٢)~{(٨)} عُراه^لا والأبِيَّ^ة نتيجةً[٢][ـ]~"],[0.074,"وَالصَّ^لَا[ةُ] [أَوْجُهٍ»(۱)،]، [اتّح^اديّاً،] وحُ^وّل~"],[0.073,"مَ[ص]دَران~، الأَجِيلَوْلِفِنغ،٩ من‌متكلم‌بغير برأينا([١)]. يَفْتِنُهُنّ، أَشْكُو[ا] مالهم(٣)~"]]}
+3 failed
+memory: Khizana [79042]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [79047]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
+== lines
+ok   a book: 514 (12575 ms)
+ok   its lines: {"lines":282,"full":233,"past":0,"short":0,"most":[]} (2631 ms)
+ok   further on: {"lines":166,"full":133,"past":0,"short":0,"most":[]} (2634 ms)
+ok   its footnotes: {"lines":122,"full":109,"past":0,"short":0,"most":[]} (2678 ms)
+ok   a prayer: {"lines":373,"full":327,"past":0,"short":0,"most":[]} (2711 ms)
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+1 failed
+memory: Khizana [80777]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [80826]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== first
+ok   opens: 9676 ms (9676 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (778 ms)
+ok   first screen: 1 (2396 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (3554 ms)
+ok   type: قارئ (2372 ms)
+ok   go on: {"still":false,"ev":["touchstart@157 welname","touchend@212 welname","mousemove@392 welname y341","mousedown@394 welname y341","focusin@400 welname","mouseup@404 welname y341","click@404 welname y341","resize@944 504","focusin@4430 welname","dom@4431 2","touchstart@6155 welgo","touchend@6226 welgo","mousemove@6229 welgo y460","mousedown@6230 welgo y460","focusout@6231 welname","mouseup@6232 welgo y460","click@6232 welgo y460","dom@6254 29","resize@6344 778"]} (1197 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (4898 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (4497 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (4663 ms)
+all well
+memory: Khizana [82056]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [82090]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
+== home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل"]} (21044 ms)
+ok   a slow drag down the page: {"frames":144,"worst":162,"late":9,"from":0,"to":467,"back":0,"backBy":0,"big":[]} (2867 ms)
+ok   a flick: {"frames":165,"worst":203,"late":4,"from":467,"to":1107,"back":0,"backBy":0,"big":[[15,225],[16,278]]} (3152 ms)
+ok   a flick back: {"frames":179,"worst":114,"late":5,"from":1107,"to":0,"back":0,"backBy":0,"big":[[18,199],[19,357]]} (3268 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (40 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (3255 ms)
+ok   the menu goes by a tap beside it: false (1179 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2763 ms)
+ok   the sheet pulled a little and let go: true (1589 ms)
+ok   download it: 6038 ms (6039 ms)
+ok   until every book is here: [[224,""]] (20051 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (8882 ms)
+all well
+memory: Khizana [83127]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [83138]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+05:25:46.456 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:26:12.033 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:26:31.540 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:26:56.558 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:27:31.728 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:27:56.975 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:28:10.090 ["resize","750x364"]
+05:28:10.417 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:15.488 ["resize","402x778"]
+05:28:15.712 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:15.852 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:16.072 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:24.486 ["resize","750x364"]
+05:28:24.969 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:25.148 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:30.855 ["resize","402x778"]
+05:28:31.334 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:31.584 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:31.606 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:28:40.507 ["resize","750x364"]
+05:28:48.047 ["resize","402x778"]
+05:29:01.799 ["resize","750x364"]
+05:29:13.152 ["resize","402x778"]
+05:29:25.034 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:39:27.095 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:39:48.888 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:40:13.411 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:40:28.248 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:41:18.943 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:46:17.243 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:46:34.516 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:46:58.071 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:47:21.046 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:47:26.393 ["resize","402x504"]
+05:47:31.454 ["resize","402x778"]
+05:47:50.166 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:47:52.270 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:47:53.755 ["warn","[TAURI] Couldn't find callback id 3162859821. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+05:47:53.835 ["warn","[TAURI] Couldn't find callback id 238696105. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+05:47:54.080 ["warn","[TAURI] Couldn't find callback id 3332751073. This might happen when the app is reloaded while Rust is running an asynchronous operation."]

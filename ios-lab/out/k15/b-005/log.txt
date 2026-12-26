@@ -1,0 +1,382 @@
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7002 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"390x763","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (11071 ms)
+ok   pulled a little: comes back: [{"frames":77,"way":[476,483,489,496,503,509,515,521,523,489,479,478,477,476]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1592 ms)
+ok   pulled down: goes: [{"frames":81,"way":[476,499,525,581,720,745,753,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1695 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3882 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7608 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3341 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (16069 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5710 ms)
+ok   a flick through all the books: {"frames":59,"worst":1572,"late":22,"from":0,"to":9094,"back":0,"backBy":0,"big":[[40,256],[41,1763],[42,191],[45,948],[46,1264],[50,1338]]} (17749 ms)
+ok   what stands there: {"top":9104,"pics":[114,114,114,114,449,114,114,114,114]} (3834 ms)
+all well
+memory: Khizana [95282]: 64-bit    Footprint: 106 MB (4096 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 131 MB com.apple.WebKit.WebContent [95324]: 64-bit    Footprint: 131 MB (4096 bytes per page) 
+== turnglide
+ok   a book: [390,763] (17038 ms)
+ok   at once: {"widths":[390,750],"before":44.31,"first":44.51,"end":44.31,"far":[44.52,223],"speed":2.71,"frames":331} (14625 ms)
+FAIL and back at once: other words: {"widths":[750,390],"before":45.35,"first":39.48,"end":39.48,"far":[39.48,0],"speed":1.41,"frames":435}
+ok   half a second later: {"widths":[390,750],"before":43.38,"first":43.45,"end":43.38,"far":[43.45,0],"speed":2.1,"frames":452} (17128 ms)
+FAIL and back, going up: other words: {"widths":[750,390],"before":41.68,"first":37.24,"end":37.24,"far":[37.21,900],"speed":-0.16,"frames":510}
+ok   a second and a half later: {"widths":[390,750],"before":39.94,"first":39.94,"end":39.94,"far":[39.94,0],"speed":0.85,"frames":518} (19503 ms)
+FAIL and back: other words: {"widths":[750,390],"before":38.23,"first":36.05,"end":36.05,"far":[36.05,0],"speed":0,"frames":586}
+ok   at rest: {"widths":[390,750],"before":38.15,"first":38.15,"end":38.15,"far":[38.15,0],"speed":0,"frames":704} (22075 ms)
+FAIL and back at rest: other words: {"widths":[750,390],"before":40.01,"first":38.95,"end":40.04,"far":[38.95,0],"speed":0,"frames":686}
+4 failed
+memory: Khizana [98709]: 64-bit    Footprint: 92 MB (4096 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 157 MB com.apple.WebKit.WebContent [98749]: 64-bit    Footprint: 96 MB (4096 bytes per page) 
+== mine
+ok   home: 1 (7474 ms)
+ok   a backup: ["Save",{"kind":"backup","busy":false,"done":"حُفظت النسخة الاحتياطية: ٩ كتب و٠ ملاحظات.","words":"نسخة احتياطية آخر نسخة احتياطية: ٢٦ كانون الأول، ٢٠٢٦. كل شيء كل الكتب كما تحفظها خزانة، مع الملاحظات والتظليل والعلامات المرجعية ومواضع القراءة. لا تحتاج إلى ملفات الكتب الأصلية. نحو ١٫٧ م.ب ملاحظاتي فقط الملاحظات والتظ"}] (36094 ms)
+FAIL brought back: the system shows none of نسخة احتياطية -  
+FAIL into the library: not there: [data-act=dorestore] «»
+ok   a book’s own cover: مكتبة الصور (21305 ms)
+FAIL the first picture: no pictures seen
+ok   «مشاركة»: ["إغلاق",["shown",390,763]] (16863 ms)
+3 failed
+memory: Khizana [8172]: 64-bit    Footprint: 114 MB (4096 bytes per page)     phys_footprint: 114 MB     phys_footprint_peak: 129 MB com.apple.WebKit.WebContent [8242]: 64-bit    Footprint: 82 MB (4096 bytes per page) 
+04:02:35.990 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:03:28.082 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:04:06.387 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:04:48.933 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:08:22.098 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:08:37.694 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:10:20.016 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:11:34.113 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:11:40.207 ["resize","390x506"]
+04:11:48.957 ["resize","390x763"]
+04:12:04.573 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:13:14.291 ["resize","390x506"]
+04:13:16.996 ["resize","390x763"]
+04:14:05.139 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:15:31.695 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:15:58.761 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:18:14.888 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:18:44.517 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:19:48.829 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:20:09.590 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","{\"run\":1798258786247,\"list\":[{\"at\":[9,0,2,825],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:20:25.352 ["hidden","390x763","{\"run\":1798258786247,\"list\":[{\"at\":[9,0,5,418],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:20:29.806 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","{\"run\":1798258786247,\"list\":[{\"at\":[9,0,5,418],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:21:17.151 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","{\"run\":1798258786247,\"list\":[{\"at\":[9,0,5,418],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5399,\"n\":4,\"dy\":-173.59375},\"title\":\"دعاء كميل\
+04:21:38.008 ["hidden","390x763","{\"run\":1798258786247,\"list\":[{\"at\":[9,0,5,418],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:21:42.601 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","{\"run\":1798258786247,\"list\":[{\"at\":[9,0,5,418],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:21:48.820 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:21:57.152 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:22:10.563 ["hidden","390x763","{\"run\":1798258914592,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:22:17.551 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","{\"run\":1798258914592,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:22:40.191 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:24:04.059 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+04:24:22.479 ["resize","390x369"]
+04:24:35.140 ["resize","390x369"]
+04:24:58.113 ["resize","390x369"]
+04:25:12.573 ["resize","390x369"]
+04:25:38.537 ["resize","390x369"]
+04:25:54.495 ["resize","390x369"]
+04:26:24.279 ["resize","390x369"]
+04:26:42.982 ["resize","390x369"]
+04:27:05.545 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","390x763 screen 390x844 dpr 3 vv 1","visible","null"]
+B589A512-10DD-4C14-B017-727998DC9D03
+phone: Old17 17.5 B589A512-10DD-4C14-B017-727998DC9D03
+	Finished
+
+
+real	3m34.234s
+user	0m0.458s
+sys	0m0.922s
+ 4:39  up  2:46, 1 user, load averages: 33.77 160.65 128.63
+com.facebook.WebDriverAgentRunner.xctrunner: 30447
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 02:07:29",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.2",
+      "version" : "17.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "17.5",
+      "ip" : "192.168.64.11"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+== first
+ok   opens: 17009 ms (17009 ms)
+ok   place: {"y":59,"x":0,"width":393,"height":759} (1121 ms)
+ok   first screen: 1 (15372 ms)
+ok   name box: {"h":502,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.078125,"width":317,"height":44,"top":308.078125,"right":355,"bottom":352.078125,"left":38}} (18842 ms)
+ok   type: قارئ (16070 ms)
+ok   go on: {"still":false,"ev":["touchstart@403 welname","touchend@410 welname","mousemove@855 welname y340","mousedown@888 welname y340","focusin@911 welname","mouseup@931 welname y340","click@941 welname y340","resize@9212 502","focusin@20016 welname","dom@20019 2","touchstart@35281 welgo","touchend@35337 welgo","mousemove@35355 welgo y460","mousedown@35357 welgo y460","focusout@35359 welname","mouseup@35360 welgo y460","click@35360 welgo y460","dom@35426 29","resize@35804 759"]} (3479 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (4767 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (7016 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (6945 ms)
+all well
+memory: Khizana [31976]: 64-bit    Footprint: 85 MB (4096 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [32125]: 64-bit    Footprint: 78 MB (4096 bytes per page) 
+== home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً "]} (28531 ms)
+ok   a slow drag down the page: {"frames":45,"worst":1226,"late":12,"from":0,"to":467,"back":0,"backBy":0,"big":[]} (3153 ms)
+ok   a flick: {"frames":151,"worst":372,"late":12,"from":467,"to":1126,"back":0,"backBy":0,"big":[[26,453],[27,206]]} (3544 ms)
+ok   a flick back: {"frames":55,"worst":2083,"late":7,"from":1126,"to":0,"back":0,"backBy":0,"big":[[23,1126]]} (3428 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (38 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"393x759","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (6793 ms)
+ok   the menu goes by a tap beside it: false (1230 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (6605 ms)
+ok   the sheet pulled a little and let go: true (1627 ms)
+ok   download it: 5837 ms (5838 ms)
+ok   until every book is here: [[23,""]] (20172 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (10342 ms)
+all well
+memory: Khizana [35096]: 64-bit    Footprint: 88 MB (4096 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [35107]: 64-bit    Footprint: 99 MB (4096 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n٨","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:السيرة والتاريخ\n٨","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (11630 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (5419 ms)
+ok   books: {"off":[],"wide":0,"top":0} (12845 ms)
+ok   notes: {"off":[],"wide":0,"top":0} (6729 ms)
+ok   tools: {"off":[],"wide":0,"top":0} (12708 ms)
+ok   libraries: {"off":[],"wide":0,"top":0} (9566 ms)
+ok   more: {"off":[],"wide":0,"top":0} (7529 ms)
+ok   downloads: {"off":[],"wide":0,"top":0} (7491 ms)
+ok   news: {"off":[],"wide":0,"top":0} (7713 ms)
+ok   settings: {"off":[],"wide":0,"top":0} (7691 ms)
+ok   settings to its end: {"off":[],"wide":0,"top":1943} (9172 ms)
+ok   add: {"off":[],"wide":0,"top":0} (8131 ms)
+all well
+memory: Khizana [39373]: 64-bit    Footprint: 65 MB (4096 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [39485]: 64-bit    Footprint: 99 MB (4096 bytes per page) 
+== reader
+ok   open a book: {"ms":578,"at":"١ / ٣٠٢ | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار"} (11904 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"393x759","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:إبصار العين في أنصار الحسين ال","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٠٢","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (34 ms)
+ok   down slowly: {"frames":131,"worst":348,"late":10,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3187 ms)
+ok   down with a flick: {"frames":203,"worst":181,"late":9,"from":282,"to":2085,"back":0,"backBy":0,"big":[[41,233]]} (4033 ms)
+ok   and five more, one after the other: {"frames":610,"worst":865,"late":61,"from":2085,"to":14256,"back":0,"backBy":0,"big":[[53,329],[54,193],[73,264],[128,282],[146,435],[235,332]]} (20928 ms)
+ok   where: ? | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار (573 ms)
+ok   up with flicks: nothing jumps: {"frames":762,"worst":1010,"late":41,"from":14256,"to":2085,"back":0,"backBy":0,"big":[[75,196],[76,171],[107,530],[193,193],[226,512],[352,506]]} (24780 ms)
+ok   at rest nothing moves: [["ولقد شهد العالم الإسلامي خاصة ",262],["ولقد شهد العالم الإسلامي خاصة ",262]] (1535 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5566 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى ٣ طبع"] (9880 ms)
+ok   turn it by a swipe: ["? | إبصار العين في أنصار الحسين ٧ بسم الله الرحمن الرحيم مقدمة م","٨ / ٣٠٢ | ٨ إبصار العين في أنصار الحسين والأحداث بالصبغة الإسلامية الن"] (3344 ms)
+ok   three more, quickly: ١١ / ٣٠٢ | إبصار العين في أنصار الحسين ١١ بسم الله الرحمن الرحيم مقدمة  (6325 ms)
+ok   a swipe taken back: stays (3611 ms)
+ok   hold a word: {"held":"وأشرف بريته ","sel":{"s":"وأشرف","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (3854 ms)
+ok   copy: {"s":"","toast":""} (2642 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1347 ms)
+ok   back to one long page: ? | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار (7037 ms)
+all well
+memory: Khizana [45445]: 64-bit    Footprint: 53 MB (4096 bytes per page)     phys_footprint: 53 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [45504]: 64-bit    Footprint: 86 MB (4096 bytes per page) 
+== turn
+ok   home upright: [393,759,"touchsel android ios phone ptr-top"] (7810 ms)
+ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"734x372","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة إبصار العين في أنصا","open:تابع القراءة","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا"]} (3464 ms)
+ok   my books: {"cls":"touchsel android ios phone ptr-top has-fab","size":"734x372","zoom":1,"top":0,"acts":["drawer:القائمة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","libview:أغلفة ","libview:قائمة","libview:رفوف","menu:التصنيف: الكل ","menu:آخر ما قُرئ ","menu:تصفية","open:فتح إبصار العين في أنصار الحسي","open:فتح مقتل الحسين","open:فتح مقتل الحسين","open:فتح نفس المهموم في مصيبة سيدنا","add:إضافة كتاب"]} (1955 ms)
+ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"734x372","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:إبصار العين في أنصار الحسين ال","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١١ / ٣٠٢","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (2672 ms)
+ok   scrolled: {"frames":422,"worst":540,"late":12,"from":4167,"to":4167,"back":0,"backBy":0,"big":[]} (10157 ms)
+ok   turned upright: the same words: [["بسماللهالرحمنالرحيممقدمةالتح",118,734],["بسماللهالرحمنالرحيممقدمةالتح",118,393]] (8359 ms)
+ok   and back on its side: ["بسماللهالرحمنالرحيممقدمةالتح",118,734] (7536 ms)
+ok   upright again: ["بسماللهالرحمنالرحيممقدمةالتح",118,393] (7291 ms)
+ok   scrolled on, and turned again: [["بيتي،فجزاكماللهجميعاعنيخيرا.",7,393],["بيتي،فجزاكماللهجميعاعنيخيرا.",13,734]] (12243 ms)
+ok   left upright: [393,759] (7260 ms)
+all well
+memory: Khizana [52057]: 64-bit    Footprint: 67 MB (4096 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [52154]: 64-bit    Footprint: 95 MB (4096 bytes per page) 
+== slide
+ok   a book: {"value":11,"max":290,"label":"١٢ / ٣٠٢","page":11,"focus":false,"jump":"","box":[116,671,227,30],"thumb":[327,686]} (11853 ms)
+ok   a tap at a quarter of the way: {"value":67,"max":290,"label":"٦٨ / ٣٠٢","page":67,"focus":false,"jump":"عُد إلى ص ١٢ ","box":[116,671,227,30],"thumb":[286,686]} (5512 ms)
+ok   drawn by its circle to the middle: {"value":146,"max":290,"label":"١٤٧ / ٣٠٢","page":146,"focus":false,"jump":"عُد إلى ص ٦٨ ","box":[116,671,227,30],"thumb":[229,686]} (6978 ms)
+ok   drawn from beside its circle: {"value":239,"max":290,"label":"٢٤٢ / ٣٠٢","page":239,"focus":false,"jump":"عُد إلى ص ١٤٧ ","box":[116,671,227,30],"thumb":[161,686]} (9009 ms)
+ok   read on: it follows: [239,{"value":246,"max":290,"label":"","page":246,"focus":false,"jump":"","box":[116,792,227,30],"thumb":[156,807]}] (16333 ms)
+ok   the first page and the last: [{"value":0,"max":290,"label":"١ / ٣٠٢","page":0,"focus":false,"jump":"عُد إلى ص ٢٤٩ ","box":[116,671,227,30],"thumb":[335,686]},{"value":290,"max":290,"label":"٣٠٢ / ٣٠٢","page":290,"focus":false,"jump":"عُد إلى ص ١ ","box":[116,671,227,30],"thumb":[124,686]}] (14157 ms)
+ok   drawn quickly from far beside its circle: {"value":88,"max":290,"label":"٨٩ / ٣٠٢","page":88,"focus":false,"jump":"عُد إلى ص ٣٠٢ ","box":[116,671,227,30],"thumb":[271,686]} (4026 ms)
+ok   a flick up that begins on the line: {"page":[88,88],"value":[88,88],"went":0} (6442 ms)
+ok   a slow finger up from the line: {"page":[88,88],"value":[88,88],"went":0} (5688 ms)
+ok   a flick up that begins on its circle: {"page":[88,88],"value":[88,88],"went":0} (5062 ms)
+ok   a tap on the line, the finger slipping a little: {"value":221,"max":290,"label":"٢٢٢ / ٣٠٢","page":221,"focus":false,"jump":"عُد إلى ص ٨٩ ","box":[116,671,227,30],"thumb":[174,686]} (4561 ms)
+all well
+memory: Khizana [56582]: 64-bit    Footprint: 68 MB (4096 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [56609]: 64-bit    Footprint: 106 MB (4096 bytes per page) 
+== zoom
+ok   a book: 760 (13302 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","words":[20,413,353,34],"page":[0,393],"wide":false,"left":0,"top":243064,"tr":"","idx":221} (46 ms)
+ok   bigger by two fingers: {"was":[20,413,353,34],"frames":224,"late":23,"worst":818,"jump":1,"back":0,"seen":["0 0 413 20","1052 0 413 20","1335 0 413 20","2051 0 413 20","2935 0 413 20","3936 0 413 20","4567 0 413 20","5218 0 413 20","5900 0 413 20","6413 1.23 411 -21","6944 1.56 409 -81","7618 0 410 -81","7884 0 410 -81","8150 0 410 -81","8401 0 410 -81"],"now":{"can":true,"size":1.56,"pz":"1.56","words":[-80.9,409.7,550.7,53],"page":[-112.1,613.1],"wide":true,"left":-108,"top":244928,"tr":"","idx":221}} (13592 ms)
+ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[-80.9,409.7,550.7,53],"page":[-112.1,613.1],"wide":true,"left":-108,"top":244928,"tr":"","idx":221} (1161 ms)
+ok   moved sideways: [-108,-181,221,221] (4819 ms)
+ok   down and up by flicks: [{"frames":493,"worst":940,"late":30,"from":244925,"to":250288,"back":0,"backBy":0,"big":[[59,171],[88,343],[159,187],[182,163],[183,344],[263,167]]},{"frames":408,"worst":1029,"late":25,"from":250288,"to":246583,"back":0,"backBy":0,"big":[[72,208],[73,373],[74,188],[75,268],[101,267]]}] (27343 ms)
+ok   a word held in it: {"held":{"x":175.72884887695312,"y":320.2343909454346,"t":"، علي بن"},"sel":{"s":"علي","words":[162,294,46,53],"bar":[10,686,373,61]}} (4509 ms)
+ok   let go:  (2228 ms)
+ok   smaller by two fingers: {"was":[33.7,500.6,548.1,53],"frames":189,"late":19,"worst":670,"jump":6,"back":7,"seen":["0 0 501 34","834 0 501 34","1500 0 501 34","2183 0 501 34","2883 0 501 34","3649 0 501 34","4297 0 501 34","4898 0 501 34","5519 0 501 34","5732 0 501 34","6208 0.7179 478 24","7418 0 460 60","7649 0 460 60","7883 0 460 60","7983 0 460 60"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[60.1,459.7,274.1,27],"page":[43.2,306.5],"wide":false,"left":0,"top":243049,"tr":"","idx":221}} (8083 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[60.1,459.7,274.1,27],"page":[43.2,306.5],"wide":false,"left":0,"top":243049,"tr":"","idx":221} (708 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[21.6,1547.9,351.4,34],"page":[0,393],"wide":false,"left":0,"top":243061,"tr":"","idx":221} (889 ms)
+all well
+memory: Khizana [62239]: 64-bit    Footprint: 67 MB (4096 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [62254]: 64-bit    Footprint: 82 MB (4096 bytes per page) 
+== handles
+ok   a book: 736 (10904 ms)
+ok   into it: {"r":373,"x":354.8134765625,"y":291.9375,"w":36.373046875,"h":34,"t":"وعبد"} (7916 ms)
+ok   its first word of a line held: ["وعبد",{"s":"وعبد","first":[373,275,309],"last":[337,275,309],"bar":1,"page":"reader"}] (4462 ms)
+ok   its beginning moved up: ["وعبد",{"s":"ن من غيرهم وهما : عبد الله وعبيد الله ولدا يزيد العبدي . وآخران وهما : عبد الله ","first":[177,201,235],"last":[337,275,309],"bar":1,"page":"reader"}] (9551 ms)
+ok   its end moved down and in: ["ن من غيرهم وهما : عبد الله وعبيد الله ولدا يزيد العبدي . وآخران وهما : عبد الله ",{"s":"ن من غيرهم وهما : عبد الله وعبيد الله ولدا يزيد العبدي . وآخران وهما : عبد الله ","first":[177,201,235],"last":[242,312,346],"bar":1,"page":"reader"}] (8249 ms)
+ok   the beginning drawn in from the edge: ["ن من غيرهم وهما : عبد الله وعبيد الله ولدا يزيد العبدي . وآخران وهما : عبد الله ",{"s":"ن من غيرهم وهما : عبد الله وعبيد الله ولدا يزيد العبدي . وآخران وهما : عبد الله ","first":[177,201,235],"last":[242,312,346],"bar":1,"page":"reader"}] (6748 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (22310 ms)
+all well
+memory: Khizana [66552]: 64-bit    Footprint: 73 MB (4096 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [66576]: 64-bit    Footprint: 83 MB (4096 bytes per page) 
+== slip
+ok   home: 1 (5409 ms)
+ok   on a page: {"lost":{"down":13,"up":13},"all":{"down":[0,2,4,6,8,10,-13],"up":[0,2,4,6,8,10,-13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (42109 ms)
+ok   in a window: {"lost":{"down":13},"all":{"down":[0,2,4,6,8,10,-13],"up":[0,2,4,6,8,10,13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (36057 ms)
+ok   beside a window: {"lost":{},"all":{"down":[0,2,4,6,8,10,13],"up":[0,2,4,6,8,10,13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (34148 ms)
+ok   in the side menu: {"lost":{"down":13,"up":13},"all":{"down":[0,2,4,6,8,10,-13],"up":[0,2,4,6,8,10,-13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (45701 ms)
+ok   beside the side menu: {"lost":{},"all":{"down":[0,2,4,6,8,10,13],"up":[0,2,4,6,8,10,13],"left":[0,2,4,6,8,10,13],"right":[0,2,4,6,8,10,13]}} (41628 ms)
+ok   as it was: 1 (1392 ms)
+all well
+memory: Khizana [83402]: 64-bit    Footprint: 10 MB (4096 bytes per page)     phys_footprint: 11 MB     phys_footprint_peak: 11 MB 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (8547 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (7428 ms)
+ok   pulled a little: comes back: [{"frames":79,"way":[472,479,485,492,499,505,514,519,502,475,474,473,472]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1587 ms)
+ok   pulled down: goes: [{"frames":86,"way":[472,495,521,577,605,662,690,716,741,749,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1665 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3567 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (6389 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3166 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (7419 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (6209 ms)
+ok   a flick through all the books: {"frames":77,"worst":1087,"late":28,"from":0,"to":9057,"back":0,"backBy":0,"big":[[40,810],[41,954],[42,247],[45,401],[46,1109],[47,546]]} (15039 ms)
+ok   what stands there: {"top":9057,"pics":[115,115,115,115,449,115,115,115,115]} (884 ms)
+all well
+memory: Khizana [83707]: 64-bit    Footprint: 74 MB (4096 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [83839]: 64-bit    Footprint: 117 MB (4096 bytes per page) 
+== keys
+ok   home: {"h":759,"vh":759,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,759]} (5624 ms)
+ok   the search box: {"h":502,"vh":502,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":""} (5097 ms)
+ok   words: [{"h":502,"vh":502,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي"]] (3796 ms)
+ok   search: [1067,{"h":759,"vh":759,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,759]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال"]] (3163 ms)
+ok   scroll the results: {"frames":167,"worst":124,"late":11,"from":0,"to":1700,"back":0,"backBy":0,"big":[[30,276]]} (3156 ms)
+ok   back: {"h":759,"vh":759,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,759]} (2692 ms)
+all well
+memory: Khizana [87203]: 64-bit    Footprint: 116 MB (4096 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [87213]: 64-bit    Footprint: 98 MB (4096 bytes per page) 
+== inside
+ok   home: 1 (6169 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":393} (18980 ms)
+ok   read down: {"frames":410,"worst":750,"late":38,"from":0,"to":5968,"back":0,"backBy":0,"big":[[32,959],[33,269],[151,175],[152,200],[180,447],[260,341]]} (13931 ms)
+ok   read up: {"frames":446,"worst":761,"late":22,"from":5968,"to":0,"back":0,"backBy":0,"big":[[63,1139],[77,414],[157,171],[186,484],[262,284]]} (13847 ms)
+ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":393} (7088 ms)
+ok   read in the card: ["",{"frames":299,"worst":86,"late":4,"from":0,"to":0,"back":0,"backBy":0,"big":[]}] (5809 ms)
+ok   put away by a finger: [[136.625,622.375],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":393}] (2494 ms)
+ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":393} (12980 ms)
+ok   down in it: {"frames":390,"worst":73,"late":15,"from":0,"to":1617,"back":0,"backBy":0,"big":[[25,174]]} (6631 ms)
+ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":393,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (11727 ms)
+ok   its mushaf: {"ms":5662,"view":"reader","main":"main","over":[],"wide":393,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (5691 ms)
+ok   a verse: {"view":"reader","main":"main","over":["overlay enter: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢ على هذه الآية ١٧ تفسيراً، ليس منها شيء مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات ابن "],"wide":393} (4576 ms)
+ok   put away: [[106.265625,652.734375],{"view":"reader","main":"main","over":[],"wide":393}] (2461 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":393} (3007 ms)
+all well
+memory: Khizana [88672]: 64-bit    Footprint: 115 MB (4096 bytes per page)     phys_footprint: 115 MB     phys_footprint_peak: 146 MB com.apple.WebKit.WebContent [88720]: 64-bit    Footprint: 124 MB (4096 bytes per page) 
+== press
+ok   the tool: {"cls":"touchsel android ios phone","size":"393x759","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","prbig:","prturn:السابق","prturn:التالي","prbig:تكبير","prname:تعديل الاسم","pradd:إضافة ملفات","prpaper:وزيري ١٧ × ٢٤ سم حجم الكتب ","prpaper:A4 ٢١ × ٢٩٫٧ سم ورق الطابعات ","prset:١ الكلاسيكي ","prset:٢ المحقق ","prset:٣ البيروتي ","prset:٤ الحديث ","prpdf:إنشاء PDF","prword:إنشاء Word","prfull:الخيارات المتقدمة"]} (10705 ms)
+ok   PDF: يُصنع الكتاب… ١١ من ١١ صفحة  (4965 ms)
+ok   and its window: [[20,"يُصنع الكتاب… ١١ من ١١ صفحة "]] (60537 ms)
+ok   its file: ["4CDC-A14C-E9501BD76ABF/Library/Application Support/org.khizanalibrary.app/saving/lists.pdf"] (344 ms)
+ok   shared: [[],null] (11 ms)
+all well
+memory: Khizana [95862]: 64-bit    Footprint: 55 MB (4096 bytes per page)     phys_footprint: 55 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [95944]: 64-bit    Footprint: 71 MB (4096 bytes per page) 
+== looks
+ok   home at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top night","letters":"14px"} (12536 ms)
+ok   a book at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mbars","letters":"22px"} (11204 ms)
+ok   its page alone: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mfull","letters":"14.75px"} (6455 ms)
+ok   by day: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull","letters":"15.25px"} (1821 ms)
+ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull mbars","letters":"15.25px"} (2386 ms)
+ok   and off: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"} (2791 ms)
+ok   letters 1.25: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"16.875px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"17.5px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (28756 ms)
+ok   letters 0.9: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"12.15px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"12.599999px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (28680 ms)
+ok   letters 1: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"13.5px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"14px"}} (16715 ms)
+all well
+memory: Khizana [6583]: 64-bit    Footprint: 73 MB (4096 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [6609]: 64-bit    Footprint: 101 MB (4096 bytes per page) 
+== pdf
+     asked: Open in “مكتبة خزانة”?
+ok   a link opens the book’s window: [3424," اصول البحث الشيخ عبد الهادي الفضلي مؤسسة دار الكتاب الإسلامي - قم - ايران له نسخة PDF (٥٫٢ م.ب) عن الكتاب مشاركة ٢٧٨ صفحة · نحو ١ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "] (14128 ms)
+ok   the book brought: [[25," اصول البحث الشيخ عبد الهادي الفضلي مؤسسة دار الكتاب الإسلامي - قم - ايران له نسخة PDF (٥٫٢ م.ب) عن الكتابمشاركة ٢٧٨ صفحة · نحو ١ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب  | "],[295,""]] (61216 ms)
+ok   opened: 565 (10873 ms)
+ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"393x759","zoom":1,"top":0,"acts":["pdf:الصفحة في نسخة PDF ","rpdfdl:نزّل نسخة PDF (٥٫٢ م.ب) "]} (3298 ms)
+ok   brought: [5,[16,"نسخة PDF لـ«اصول البحث» جارٍ التنزيل: ٠ من ٥٫٢ م.ب إلغاء تُنزَّل كل نسخة مرة واحدة وتبقى على جهازك، ويمكنك حذفها متى شئت. قد تستهلك بيانات الجوال. إغلاق "],[286,"نسخة PDF لـ«اصول البحث» جارٍ التنزيل: ٧٠٤ ك.ب من ٥٫٢ م.ب إلغاء تُنزَّل كل نسخة مرة واحدة وتبقى على جهازك، ويمكنك حذفها متى شئت. قد تستهلك بيانات الجوال. إغلاق "],[1104,"نسخة PDF لـ«اصول البحث» جارٍ التنزيل: ١٫٨ م.ب من ٥٫٢ م.ب إلغاء تُنزَّل كل نسخة مرة واحدة وتبقى على جهازك، ويمكنك حذفها متى شئت. قد تستهلك بيانات الجوال. إغلاق "],[1104,"نسخة PDF لـ«اصول البحث» جارٍ التنزيل: ١٫٨ م.ب من ٥٫٢ م.ب إلغاء تُنزَّل كل نسخة مرة واحدة وتبقى على جهازك، ويمكنك حذفها متى شئت. قد تستهلك بيانات الجوال. إغلاق "],[1924,"نسخة PDF لـ«اصول البحث» جارٍ التنزيل: ٣٫٢ م.ب من ٥٫٢ م.ب إلغاء تُنزَّل كل نسخة مرة واحدة وتبقى على جهازك، ويمكنك حذفها متى شئت. قد تستهلك بيانات الجوال. إغلاق "],[2801,"نسخة PDF لـ«اصول البحث» على جهازك · ٥٫٢ م.ب حذف إغلاق "]] (5913 ms)
+ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":"× › من ٢٩٢ ‹ ","top":1090,"left":0,"h":159260,"w":[393,393],"msg":"","pics":[["IMG",1143,381],["IMG",1143,381]],"zoom":1}] (9357 ms)
+ok   down slowly: {"frames":38,"worst":585,"late":14,"from":1090,"to":1372,"back":0,"backBy":0,"big":[]} (3039 ms)
+ok   flicks down: {"frames":285,"worst":1047,"late":58,"from":1372,"to":15992,"back":0,"backBy":0,"big":[[6,269],[7,1074],[8,488],[11,484],[15,274],[17,266]]} (18073 ms)
+ok   sharp again: {"bar":"× › من ٢٩٢ ‹ ","top":15992,"left":0,"h":159260,"w":[393,393],"msg":"","pics":[["IMG",1143,381],["IMG",1143,381]],"zoom":1} (1854 ms)
+ok   bigger by two fingers: {"bar":"× › من ٢٩٢ ‹ ","top":16806,"left":-9,"h":167223,"w":[393,413],"msg":"","pics":[["IMG",1143,400],["IMG",1143,400],["IMG",1143,400],["IMG",1143,400],["IMG",1143,400]],"zoom":1} (9945 ms)
+ok   moved about: {"frames":67,"worst":202,"late":10,"from":16806,"to":17192,"back":0,"backBy":0,"big":[]} (3302 ms)
+ok   smaller by two fingers: {"bar":"× › من ٢٩٢ ‹ ","top":14693,"left":0,"h":142736,"w":[393,393],"msg":"","pics":[["IMG",1143,341],["IMG",1143,341],["IMG",1143,341],["IMG",1143,341],["IMG",1200,341]],"zoom":1} (11887 ms)
+ok   a double tap: [{"bar":"× › من ٢٩٢ ‹ ","top":14693,"left":0,"h":142736,"w":[393,393],"msg":"","pics":[["IMG",1143,341],["IMG",1143,341],["IMG",1143,341],["IMG",1143,341],["IMG",1200,341]],"zoom":1},{"bar":"× › من ٢٩٢ ‹ ","top":16906,"left":0,"h":159260,"w":[393,393],"msg":"","pics":[["IMG",1143,381],["IMG",1143,381],["IMG",1143,381],["IMG",1143,381],["IMG",1200,381]],"zoom":1},{"bar":"× › من ٢٩٢ ‹ ","top":37554,"left":-231,"h":350371,"w":[393,865],"msg":"","pics":[["IMG",1143,838],["IMG",1143,838],["IMG",1143,838],["IMG",1143,838],["IMG",1200,838]],"zoom":1}] (8121 ms)
+all well
+memory: Khizana [13150]: 64-bit    Footprint: 65 MB (4096 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [13157]: 64-bit    Footprint: 110 MB (4096 bytes per page) 
+== wins
+ok   a book: 684 (11583 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5693 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي اصول البحث اصول البحث صفحة م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي ص م١ "]] (3008 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:اصول البحث اصول البحث صفحة م١ اصول البحث","winclose:","winto:اصول البحث صفحة م١ اصول البحث تأليف الشي"],["reader","٢","finger",[]]] (2835 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «اصول البحث» أعده "]] (3012 ms)
+all well
+memory: Khizana [17853]: 64-bit    Footprint: 76 MB (4096 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [17878]: 64-bit    Footprint: 90 MB (4096 bytes per page) 
+== picker
+ok   home: 1 (5262 ms)
+ok   the window of files: {"y":69,"x":0,"width":393,"height":108} (9731 ms)
+ok   drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting"] (5913 ms)
+ok   again, and its own button: ["waiting","إلغاء",[]] (8190 ms)
+ok   «حفظ باسم», drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting","its file is still there"] (10828 ms)
+ok   «حفظ باسم», kept: ["Save",{"saved":false},"its file is still there"] (11029 ms)
+ok   the page answers: [393,759,"visible"] (35 ms)
+all well
+memory: Khizana [19749]: 64-bit    Footprint: 74 MB (4096 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 92 MB com.apple.WebKit.WebContent [19881]: 64-bit    Footprint: 85 MB (4096 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اصول البحث","idx":2,"dy":-613,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798261596581,"born":1798261599012} (13261 ms)
+ok   out of sight, ended, seen again: {"ms":4551,"was":{"view":"reader","book":"اصول البحث","idx":2,"dy":-615,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798261596581,"born":1798261599012},"at":{"view":"reader","book":"اصول البحث","idx":2,"dy":-621,"n":-1,"back":"","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798261596581,"born":1798261614874}} (12313 ms)
+ok   and it answers a finger: {"view":"reader","book":"اصول البحث","idx":5,"dy":-218,"n":-1,"back":"","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798261596581,"born":1798261614874} (4735 ms)
+ok   another book opened in a window behind it: ["*here","waits: مثير الأحزان"] (11514 ms)
+ok   the one behind it: {"view":"reader","book":"مثير الأحزان","idx":12,"dy":61,"n":-1,"back":"","wins":["reader","*here"],"words":"مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي","run":1798261596581,"born":1798261632396} (2043 ms)
+ok   a long prayer: {"ms":3450,"was":{"view":"adiya","book":null,"idx":null,"dy":-194,"n":4,"back":"reader","wins":["reader","*here"],"words":"إِلهِي وَسَيِّدِي، فَأَسْأَلُكَ بِالقُدْرَةِ الَّتِي قَدَّرْ","run":1798261596581,"born":1798261632396},"at":{"view":"adiya","book":null,"idx":null,"dy":-204,"n":4,"back":"library","wins":["waits: اصول البحث","*here"],"words":"إِلهِي وَسَيِّدِي، فَأَسْأَلُكَ بِالقُدْرَةِ الَّتِي قَدَّرْ","run":1798261596581,"born":1798261657397}} (23269 ms)
+ok   a link, then another book: the link is not opened again: {"link":["العروة الوثقى (نسخة 41 تعليقة)",44],"ms":3244,"was":{"view":"reader","book":"مثير الأحزان","idx":7,"dy":61,"n":-1,"back":"library,adiya,reader","wins":["waits: اصول البحث","*here"],"words":"مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي","run":1798261596581,"born":1798261657397},"at":{"view":"reader","book":"مثير الأحزان","idx":7,"dy":62,"n":-1,"back":"","wins":["waits: اصول البحث","*here"],"words":"مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي","run":1798261596581,"born":1798261676759}} (19260 ms)
+ok   ended while it is seen: the first page: {"ended":1,"ms":1279,"at":{"view":"library","book":null,"idx":null,"dy":null,"n":-1,"back":"","wins":["*here"],"words":"أهلاً بك، قارئ تابع القراءة مثير الأحزان ص ١ من ٩٥ تابع القر","run":1798261596581,"born":1798261682399}} (4441 ms)
+ok   Khizana itself closed and opened: the first page: {"view":"library","book":null,"idx":null,"dy":null,"n":-1,"back":"","wins":["*here"],"words":"أهلاً بك، قارئ تابع القراءة مثير الأحزان ص ١ من ٩٥ تابع القر","run":1798261700798,"born":1798261703602} (20569 ms)
+all well
+memory: Khizana [29193]: 64-bit    Footprint: 72 MB (4096 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [29306]: 64-bit    Footprint: 84 MB (4096 bytes per page) 
+04:51:12.678 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+04:52:24.147 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+04:55:49.915 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+04:55:57.019 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+04:56:59.701 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+04:57:04.200 ["resize","393x502"]
+04:57:10.841 ["resize","393x589"]
+04:57:24.949 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+04:58:33.412 ["resize","393x502"]
+04:58:36.220 ["resize","393x724"]
+04:59:21.550 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:00:39.584 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:00:51.732 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:01:33.616 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:02:02.395 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:02:32.844 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:03:48.097 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:04:15.904 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:16.483 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:16.901 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:17.302 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:17.377 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:17.382 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:17.387 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:04:17.391 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+05:05:17.166 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:05:44.454 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:06:39.186 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:06:51.100 ["hidden","393x759","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,2,622],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:06:55.524 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,2,622],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:07:08.617 ["hidden","393x759","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,5,244],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:07:12.832 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,5,244],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:07:33.674 ["hidden","393x759","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,5,244],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5390,\"n\":4,\"dy\":-203.59375},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+05:07:37.976 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,5,244],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5390,\"n\":4,\"dy\":-203.59375},\"title\":\"دعاء كميل\
+05:07:53.119 ["hidden","393x759","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,5,244],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+05:07:57.301 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","{\"run\":1798261596581,\"list\":[{\"at\":[9,0,5,244],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+05:08:02.518 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:08:10.066 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+05:08:17.990 ["hidden","393x759","{\"run\":1798261687586,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:08:23.792 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","{\"run\":1798261687586,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]

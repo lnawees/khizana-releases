@@ -1,0 +1,11 @@
+ 1:30  up 2 mins, 1 user, load averages: 53.26 41.54 18.27
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 23.2  0.4   00:01 /usr/libexec/diskimagesiod
+ 22.3  0.2   02:15 /usr/libexec/diskarbitrationd
+ 17.1  1.6   00:05 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination generic/platform=iOS Simulator
+ 17.0  0.3   02:11 /usr/libexec/storagekitd
+ 14.7  0.3   00:01 /usr/libexec/diskimagesiod
+ 14.4  0.3   02:06 /usr/libexec/secinitd
+ 12.2  0.7   00:01 node /Users/runner/work/khizana-releases/khizana-releases/kz/app/node_modules/.bin/tauri ios init --ci
+ 12.2  0.9   02:07 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder

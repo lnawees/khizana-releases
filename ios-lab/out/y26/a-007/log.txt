@@ -1,0 +1,21 @@
+== mine
+ok   home: 1 (9510 ms)
+FAIL a backup: waited 20000 ms: const { S } = await import('/js/state.js'); return S.dialog?.done
+FAIL brought back: the system shows none of خزانة - نسخة احتياطية 
+FAIL into the library: not there: [data-act=dorestore] «»
+FAIL a book’s own cover: the system shows none of Photo Library,مكتبة الصور 
+FAIL the first picture: no pictures seen
+ok   «مشاركة»: ["",["shown",820,1123]] (10366 ms)
+5 failed
+memory: Khizana [84537]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [84598]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== picker
+ok   home: 1 (5500 ms)
+ok   the window of files: {"y":62,"x":10,"width":320,"height":54} (6397 ms)
+ok   drawn down: [{"r":{"y":62,"x":10,"width":320,"height":54},"size":{"width":820,"height":1180}},"waiting"] (4938 ms)
+ok   again, and its own button: ["waiting","إلغاء",[]] (7978 ms)
+ok   «حفظ باسم», drawn down: [{"r":{"y":62,"x":10,"width":320,"height":54},"size":{"width":820,"height":1180}},"waiting","its file is still there"] (15763 ms)
+ok   «حفظ باسم», kept: ["Save",{"saved":true},"its file is gone"] (18879 ms)
+ok   the page answers: [820,1123,"visible"] (28 ms)
+all well
+memory: Khizana [90806]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [90818]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== zoom

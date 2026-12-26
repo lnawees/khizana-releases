@@ -1,0 +1,236 @@
+
+real	2m35.756s
+user	0m8.733s
+sys	0m5.986s
+khizana cf49445 PLAT-17: three small faults of look on an iPhone and an iPad
+Created project at /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj
+drwxr-xr-x   5 runner  staff       160 Dec 26 03:23 LaunchScreen.storyboardc
+-rw-r--r--   1 runner  staff         8 Dec 26 03:23 PkgInfo
+-rw-r--r--   1 runner  staff      4458 Dec 26 03:23 PrivacyInfo.xcprivacy
+-rw-r--r--  1 runner  wheel         2 Dec 26 03:23 /tmp/lab/out/a-011/app.pieces
+-rw-r--r--  1 runner  wheel  15000000 Dec 26 03:23 /tmp/lab/out/a-011/app.zip.aa
+-rw-r--r--  1 runner  wheel   3177952 Dec 26 03:23 /tmp/lab/out/a-011/app.zip.ab
+phone: iPhone 17  2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
+Device already booted, nothing to do.
+
+
+real	1m21.841s
+user	0m0.243s
+sys	0m0.477s
+ 3:31  up  2:04, 1 user, load averages: 149.89 218.34 150.49
+com.facebook.WebDriverAgentRunner.xctrunner: 64407
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.1",
+      "time" : "Dec 26 2026 01:33:09",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.16"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== slip
+FAIL home: not there: [data-act=welgo] «»
+FAIL on a page: page: no answer from the page
+FAIL in a window: not there: .overlay [data-act] «ملاحظاتي فقط»
+/tmp/lab/bin/a-011/tools/go.sh: line 9: 65428 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [65939]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [65969]: 64-bit    Footprint: 111 MB (16384 bytes per page) com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== behind
+FAIL home: /session/F1D3CEE5-6900-4D16-B40B-E8FD20F8AB1D/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL a short window: page: no answer from the page
+FAIL a notice: /session/F1D3CEE5-6900-4D16-B40B-E8FD20F8AB1D/actions: invalid session id: Session does not exist
+FAIL a book’s window: not there: [data-act=homeklib], [data-act=card] «»
+FAIL the side menu: /session/F1D3CEE5-6900-4D16-B40B-E8FD20F8AB1D/actions: invalid session id: Session does not exist
+FAIL a menu: not there: .ddbtn «»
+ok   a held book’s menu: no book seen (1761 ms)
+6 failed
+memory: Khizana [69137]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 114 MB (16384 bytes per page) com.apple.WebKit.WebContent [75514]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
+== first
+FAIL opens: Command failed: xcrun simctl uninstall 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutting Down
+
+FAIL place: fetch failed
+FAIL first screen: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-011/phone-03-first.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+FAIL name box: page: no answer from the page
+FAIL type: fetch failed
+FAIL go on: page: no answer from the page
+FAIL the home page and its first line: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-011/phone-08-home.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+FAIL the lines one by one: page: no answer from the page
+FAIL the system asks, after them: page: no answer from the page
+9 failed
+memory: Khizana [25626]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [25762]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+== home
+no session: fetch failed
+FAIL home: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL a slow drag down the page: page: no answer from the page
+FAIL a flick: page: no answer from the page
+FAIL a flick back: page: no answer from the page
+FAIL the covers’ row moved by a finger: page: no answer from the page
+FAIL side menu: page: no answer from the page
+FAIL the menu goes by a tap beside it: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+FAIL a bundle: page: no answer from the page
+FAIL the sheet pulled a little and let go: page: no answer from the page
+FAIL download it: page: no answer from the page
+FAIL until every book is here: page: no answer from the page
+FAIL after: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-011/phone-12-after.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+12 failed
+memory: Khizana [90218]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [90273]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+== pages
+no session: fetch failed
+FAIL home: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL mybooks: page: no answer from the page
+FAIL books: page: no answer from the page
+FAIL notes: page: no answer from the page
+FAIL tools: page: no answer from the page
+FAIL libraries: page: no answer from the page
+FAIL more: page: no answer from the page
+FAIL downloads: page: no answer from the page
+FAIL news: page: no answer from the page
+FAIL settings: page: no answer from the page
+FAIL settings to its end: page: no answer from the page
+FAIL add: page: no answer from the page
+12 failed
+memory: Khizana [56169]: 64-bit    Footprint: 106 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [56176]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== reader
+no session: fetch failed
+FAIL open a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL what is on it: page: no answer from the page
+FAIL down slowly: page: no answer from the page
+FAIL down with a flick: page: no answer from the page
+FAIL and five more, one after the other: page: no answer from the page
+FAIL where: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-011/phone-06-scrolled.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+FAIL up with flicks: nothing jumps: page: no answer from the page
+FAIL at rest nothing moves: page: no answer from the page
+FAIL a tap in the middle: the bars: page: no answer from the page
+FAIL page by page: page: no answer from the page
+FAIL turn it by a swipe: page: no answer from the page
+FAIL three more, quickly: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+FAIL a swipe taken back: page: no answer from the page
+FAIL hold a word: page: no answer from the page
+FAIL copy: page: no answer from the page
+FAIL the choice goes by a tap: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+FAIL back to one long page: page: no answer from the page
+17 failed
+memory: Khizana [47942]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [47981]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+== turn
+no session: fetch failed
+FAIL home upright: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL on its side: 0: Failed to parse URL from http://127.0.0.1:8100undefined/orientation; 0: not turned; 1: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 1: not turned; 2: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 2: not turned
+FAIL my books: page: no answer from the page
+FAIL a book: page: no answer from the page
+FAIL scrolled: page: no answer from the page
+FAIL turned upright: the same words: page: no answer from the page
+FAIL and back on its side: 0: Failed to parse URL from http://127.0.0.1:8100undefined/orientation; 0: not turned; 1: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 1: not turned; 2: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 2: not turned
+FAIL upright again: 0: Failed to parse URL from http://127.0.0.1:8100undefined/orientation; 0: not turned; 1: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 1: not turned; 2: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 2: not turned
+FAIL scrolled on, and turned again: page: no answer from the page
+9 failed
+memory: Khizana [96245]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [96248]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== slide
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL a tap at a quarter of the way: page: no answer from the page
+FAIL drawn by its circle to the middle: page: no answer from the page
+FAIL drawn from beside its circle: page: no answer from the page
+FAIL read on: it follows: page: no answer from the page
+FAIL the first page and the last: page: no answer from the page
+6 failed
+memory: Khizana [9983]: 64-bit    Footprint: 62 MB (16384 bytes per page)     phys_footprint: 62 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [10015]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== zoom
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL as it stands: page: no answer from the page
+FAIL bigger by two fingers: page: no answer from the page
+FAIL bigger: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-011/phone-04-bigger.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+FAIL moved sideways: page: no answer from the page
+FAIL down and up by flicks: page: no answer from the page
+FAIL a word held in it: page: no answer from the page
+FAIL let go: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+FAIL smaller by two fingers: page: no answer from the page
+FAIL smaller: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-011/phone-11-smaller.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+FAIL back to the whole: page: no answer from the page
+11 failed
+memory: Khizana [87116]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [87224]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== handles
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL into it: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+FAIL its first word of a line held: page: no answer from the page
+FAIL its beginning moved up: page: no answer from the page
+FAIL its end moved down and in: page: no answer from the page
+FAIL the beginning drawn in from the edge: page: no answer from the page
+FAIL let go, and back from the edge: Failed to parse URL from http://127.0.0.1:8100undefined/actions
+7 failed
+memory: Khizana [32341]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 70 MB com.apple.WebKit.WebContent [32434]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+03:34:33.267 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:35:04.503 ["resize","402x504"]
+03:36:46.554 ["resize","402x778"]
+03:38:40.964 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:40:23.022 ["resize","402x504"]
+03:40:52.978 ["resize","402x778"]

@@ -1,0 +1,16 @@
+ 3:58  up 18 mins, 1 user, load averages: 265.23 275.19 190.36
+
+System-wide memory free percentage: 46%
+ %CPU %MEM ELAPSED COMM
+ 56.9  0.3   00:02 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/Passbook.app/Plu
+ 29.6  0.3   13:06 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+ 27.2  0.3   00:00 xpcproxy_sim
+ 21.9  4.1   00:03 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/Fitness.app/Plug
+ 19.6  0.1   13:05 /usr/libexec/diagnosticd
+ 18.1  0.7   13:04 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFramewo
+ 17.1  2.0   00:02 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/Health.app/PlugI
+ 10.5  0.6   16:07 /usr/libexec/diskimagesiod
+  4.2  0.3   13:10 launchd_sim
+  16:13 bash /tmp/lab/bin/b-001/run.sh
+  13:14 bash /tmp/lab/bin/b-001/tools/boot.sh phone iPhone 17
+  00:01 bash /tmp/lab/bin/d-003/run.sh

@@ -1,0 +1,341 @@
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== mine
+ok   home: 1 (26248 ms)
+FAIL a backup: the system shows none of Save,حفظ,Move,نقل 
+FAIL brought back: waited 20000 ms: const { S } = await import('/js/state.js'); return S.dialog?.plan
+FAIL into the library: not there: [data-act=dorestore] «»
+FAIL a book’s own cover: the system shows none of Photo Library,مكتبة الصور 
+FAIL the first picture: no pictures seen
+ok   «مشاركة»: ["",["shown",820,1123]] (28409 ms)
+5 failed
+memory: Khizana [69137]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== slide
+ok   a book: {"value":41,"max":205,"label":"٤٢ / ٧","page":41,"focus":false,"jump":"","box":[116,1035,654,30],"thumb":[634,1050]} (17908 ms)
+ok   a tap at a quarter of the way: {"value":50,"max":205,"label":"٥١ / ٧","page":50,"focus":false,"jump":"عُد إلى ص ٤٢ ","box":[116,1035,654,30],"thumb":[606,1050]} (3516 ms)
+ok   drawn by its circle to the middle: {"value":103,"max":205,"label":"١٠٤ / ٧","page":103,"focus":false,"jump":"عُد إلى ص ٥١ ","box":[116,1035,654,30],"thumb":[441,1050]} (4104 ms)
+ok   drawn from beside its circle: {"value":165,"max":205,"label":"١٦٦ / ٧","page":165,"focus":false,"jump":"عُد إلى ص ١٠٤ ","box":[116,1035,654,30],"thumb":[248,1050]} (5149 ms)
+ok   read on: it follows: [165,{"value":189,"max":205,"label":"","page":189,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[174,1165]}] (10187 ms)
+ok   the first page and the last: [{"value":0,"max":205,"label":"١ / ٧","page":0,"focus":false,"jump":"عُد إلى ص ١٩٠ ","box":[116,1035,654,30],"thumb":[762,1050]},{"value":204,"max":205,"label":"٦ / ٧","page":204,"focus":false,"jump":"عُد إلى ص ١ ","box":[116,1035,654,30],"thumb":[127,1050]}] (9201 ms)
+ok   drawn quickly from far beside its circle: {"value":64,"max":205,"label":"٦٥ / ٧","page":64,"focus":false,"jump":"عُد إلى ص ٦ ","box":[116,1035,654,30],"thumb":[563,1050]} (2805 ms)
+ok   a flick up that begins on the line: {"page":[64,64],"value":[64,64],"went":0} (3553 ms)
+ok   a slow finger up from the line: {"page":[64,64],"value":[64,64],"went":0} (3995 ms)
+ok   a flick up that begins on its circle: {"page":[64,64],"value":[64,64],"went":0} (3382 ms)
+ok   a tap on the line, the finger slipping a little: {"value":154,"max":205,"label":"١٥٥ / ٧","page":154,"focus":false,"jump":"عُد إلى ص ٦٥ ","box":[116,1035,654,30],"thumb":[283,1050]} (3084 ms)
+all well
+memory: Khizana [82138]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [82402]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== flow
+ok   a book: 487 (9600 ms)
+ok   at page 150: {"idx":150,"from":143,"to":160,"of":206,"over":60490,"under":19353,"tall":535,"top":64223,"high":89587} (1535 ms)
+ok   twelve flicks down: {"frames":881,"moved":-27889,"pages":["149","204"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":558,"odd":[[1627,-500,"156",143,165,60490],[3321,-449,"164",152,175,65276],[7104,-171,"181",167,190,73301],[8402,-515,"188",177,200,78515],[8734,-264,"189",177,200,78515],[10404,-223,"197",182,205,81030],[11556,6,"204",182,205,81030],[11581,16,"204",182,205,81030]],"odds":117,"waits":48,"longest":244} (22007 ms)
+ok   at rest: {"idx":204,"from":182,"to":205,"of":206,"over":81030,"under":0,"tall":502,"top":92112,"high":93235} (18 ms)
+ok   twelve flicks up: {"frames":857,"moved":51530,"pages":["204","105"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":668,"odd":[[2403,167,"195",182,205,81030],[3959,160,"187",182,205,81030],[5205,569,"180",172,195,75927],[5795,155,"179",172,195,75927],[7006,485,"172",167,190,73301],[8502,668,"166",157,180,67902],[8921,332,"164",157,180,67902],[10705,405,"156",147,170,62687]],"odds":17,"waits":57,"longest":303} (24380 ms)
+ok   at rest again: {"idx":105,"from":97,"to":120,"of":206,"over":35731,"under":0,"tall":502,"top":40582,"high":49947} (15 ms)
+ok   to and fro: {"frames":887,"moved":357,"pages":["105","104"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":801,"odd":[[2041,727,"99",92,115,32883],[2433,355,"98",92,115,32920],[2849,174,"97",92,115,32920],[4163,496,"91",87,110,30029],[5108,-141,"90",82,105,27471],[5121,-134,"90",82,105,27471],[5137,-135,"90",82,105,27471],[5154,-131,"91",82,105,27471]],"odds":341,"waits":55,"longest":327} (23912 ms)
+ok   a slow finger, up and down: {"frames":332,"moved":606,"pages":["104","103"],"drawn":24,"blank":0,"blankMost":0,"wall":0,"fast":57,"odd":[[3123,-7,"103",92,115,32920],[3141,-7,"103",92,115,32920],[3156,-8,"103",92,115,32920],[3176,-8,"103",92,115,32920],[3189,-8,"103",92,115,32920],[3210,-9,"103",92,115,32920],[3222,-18,"103",92,115,32920],[3257,-10,"103",92,115,32920]],"odds":48,"waits":9,"longest":242} (6760 ms)
+ok   at page 40: {"idx":40,"from":33,"to":50,"of":206,"over":12384,"under":76612,"tall":559,"top":16395,"high":99219} (1542 ms)
+ok   up to the beginning: {"frames":1118,"moved":20996,"pages":["39","0"],"drawn":24,"blank":133,"blankMost":133,"wall":825,"fast":650,"odd":[[1617,650,"34",28,50,9628],[3689,216,"25",18,41,3963],[5161,285,"17",12,35,272],[7045,-8,"12",12,35,272],[7050,-37,"12",12,35,272],[7539,-9,"12",12,35,272],[7569,-15,"12",12,35,272],[7586,-19,"12",12,35,272]],"odds":200,"waits":66,"longest":260} (27602 ms)
+ok   the beginning: {"idx":0,"from":0,"to":23,"of":206,"over":0,"under":91578,"tall":504,"top":0,"high":103820} (595 ms)
+ok   at page 6: {"idx":6,"from":0,"to":16,"of":206,"over":0,"under":79663,"tall":469,"top":1941,"high":87786} (2232 ms)
+ok   three flicks up: {"frames":315,"moved":1941,"pages":["5","0"],"drawn":17,"blank":0,"blankMost":0,"wall":268,"fast":276,"odd":[[1395,-6,"0",0,16,0],[1412,-8,"0",0,16,0],[1426,-10,"0",0,16,0],[1570,-22,"0",0,16,0],[1573,-69,"0",0,16,0],[1593,-13,"0",0,16,0],[1612,-6,"0",0,16,0],[1627,-5,"0",0,16,0]],"odds":45,"waits":12,"longest":236} (6271 ms)
+ok   the beginning again: {"idx":0,"from":0,"to":16,"of":206,"over":0,"under":79663,"tall":469,"top":0,"high":87786} (461 ms)
+ok   to the end: {"frames":692,"moved":-4798,"pages":["193","204"],"drawn":19,"blank":0,"blankMost":0,"wall":0,"fast":335,"odd":[[2026,5,"205",187,205,70846],[2051,9,"205",187,205,70846],[2064,27,"205",187,205,70846],[2075,15,"204",187,205,70846],[2108,31,"204",187,205,70846],[2143,14,"204",187,205,70846],[2158,27,"204",187,205,70846],[2190,11,"204",187,205,70846]],"odds":153,"waits":40,"longest":140} (15208 ms)
+ok   the end: {"idx":204,"from":187,"to":205,"of":206,"over":70846,"under":0,"tall":494,"top":79265,"high":80388} (408 ms)
+all well
+memory: Khizana [85752]: 64-bit    Footprint: 62 MB (16384 bytes per page)     phys_footprint: 62 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [85755]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n١٠","klib:الكتب","soon:الأدوات العلمية","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:أصول الفقه\n١","drcat:السيرة والتاريخ\n٨","drcat:علوم أخرى\n١","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (8046 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (3921 ms)
+ok   books: {"off":[],"wide":0,"top":0} (7698 ms)
+ok   notes: {"off":[],"wide":0,"top":0} (5444 ms)
+ok   tools: {"off":[],"wide":0,"top":0} (7482 ms)
+ok   libraries: {"off":[],"wide":0,"top":0} (7484 ms)
+ok   more: {"off":[],"wide":0,"top":0} (6603 ms)
+ok   downloads: {"off":[],"wide":0,"top":0} (6859 ms)
+ok   news: {"off":[],"wide":0,"top":0} (6741 ms)
+ok   settings: {"off":[],"wide":0,"top":0} (6917 ms)
+ok   settings to its end: {"off":[],"wide":0,"top":1365} (7770 ms)
+ok   add: {"off":[],"wide":0,"top":0} (6975 ms)
+all well
+memory: Khizana [94115]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [94131]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== killsize
+       03:46:40.743 ended 820.0x1123.0 of 820.0 state 2
+       03:46:44.182 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:46:44.186 reload 820.0x1123.0 of 820.0 state 2
+       03:46:44.458 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       03:46:46.946 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:46:52.060 '
+       03:46:46.214 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256791598,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   A0, ended 700 ms after: {"killed":1,"took":2335,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6794122,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6806061,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6806061,"vis":"visible"}} (31495 ms)
+       03:47:03.358 ended 820.0x1123.0 of 820.0 state 1
+       03:47:03.358 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       03:47:06.748 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:47:07.025 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:47:07.030 reload 820.0x1123.0 of 820.0 state 0
+       03:47:08.611 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:47:14.013 '
+       03:47:08.440 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256814779,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B1, ended 700 ms after: {"killed":1,"took":2180,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6817280,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6828317,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6828317,"vis":"visible"}} (22013 ms)
+       03:47:32.136 ended 820.0x1123.0 of 820.0 state 2
+       03:47:32.138 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:47:32.140 reload 820.0x1123.0 of 820.0 state 2
+       03:47:32.411 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       03:47:35.093 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:47:40.021 '
+       03:47:34.460 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256837184,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   A2, ended 1300 ms after: {"killed":1,"took":2329,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6839981,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6854306,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6854306,"vis":"visible"}} (26169 ms)
+       03:47:57.743 ended 820.0x1123.0 of 820.0 state 2
+       03:47:57.745 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:47:57.991 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:47:57.996 reload 820.0x1123.0 of 820.0 state 0
+       03:48:00.711 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:48:05.189 '
+       03:47:53.443 ["hidden","490x1123","{\"run\":1798256863131,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:48:00.060 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256863131,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B3, ended 1300 ms after: {"killed":1,"took":2755,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6865833,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6879839,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6879840,"vis":"visible"}} (24884 ms)
+       03:48:18.340 ended 820.0x1123.0 of 820.0 state 2
+       03:48:21.661 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:48:21.664 reload 820.0x1123.0 of 820.0 state 2
+       03:48:21.913 readAgain ended false inUse true 820.0x1123.0 of 820.0 state 0
+       03:48:24.347 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:48:29.397 '
+       03:48:23.657 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256888032,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   A4, ended 1900 ms after: {"killed":1,"took":2443,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6890604,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6903494,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6903494,"vis":"visible"}} (24367 ms)
+       03:48:43.175 ended 820.0x1123.0 of 820.0 state 2
+       03:48:44.920 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:48:45.177 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:48:45.180 reload 820.0x1123.0 of 820.0 state 0
+       03:48:47.773 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:48:52.257 '
+       03:48:42.002 ["hidden","490x1123","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:48:47.135 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B5, ended 1900 ms after: {"killed":1,"took":3067,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6915461,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6926966,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6926966,"vis":"visible"}} (22578 ms)
+       03:49:09.536 readAgain ended false inUse false 820.0x1123.0 of 820.0 state 2
+       03:49:09.546 ended 820.0x1123.0 of 820.0 state 1
+       03:49:09.546 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       03:49:09.787 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:49:09.790 reload 820.0x1123.0 of 820.0 state 0
+       03:49:12.261 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:49:17.199 '
+       03:49:05.772 ["hidden","490x1123","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:49:11.727 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B6, ended 2400 ms after: {"killed":1,"took":3060,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6938102,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6951535,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6951535,"vis":"visible"}} (24833 ms)
+all well
+memory: Khizana [7599]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [8570]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-65,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798256960223,"born":1798256962802} (14661 ms)
+ok   out of sight, ended, seen again: {"ms":3839,"was":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-67,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798256960223,"born":1798256962802},"at":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-71,"n":-1,"back":"","wins":["*here"],"words":"٣٨ اللهوف في قتلى الطفوف ذي الحجة سنة ستين قبل أن يعلم بقتل ","run":1798256960223,"born":1798256982239}} (14708 ms)
+ok   and it answers a finger: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":47,"dy":3,"n":-1,"back":"","wins":["*here"],"words":"٣٨ اللهوف في قتلى الطفوف ذي الحجة سنة ستين قبل أن يعلم بقتل ","run":1798256960223,"born":1798256982239} (4196 ms)
+ok   another book opened in a window behind it: ["*here","waits: مقتل الحسين"] (14355 ms)
+ok   the one behind it: {"view":"reader","book":"مقتل الحسين","idx":12,"dy":62,"n":-1,"back":"","wins":["reader","*here"],"words":"الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا","run":1798256960223,"born":1798257000697} (2525 ms)
+ok   a long prayer: {"ms":6556,"was":{"view":"adiya","book":null,"idx":null,"dy":87,"n":12,"back":"reader","wins":["reader","*here"],"words":"اللهُمَّ وَمَوْلايَ كَمْ مِنْ قَبِيحٍ سَتَرْتَهُ وَكَمْ فادِ","run":1798256960223,"born":1798257000697},"at":{"view":"adiya","book":null,"idx":null,"dy":81,"n":12,"back":"library","wins":["waits: اللهوف في قتلى الطفوف","*here"],"words":"اللهُمَّ وَمَوْلايَ كَمْ مِنْ قَبِيحٍ سَتَرْتَهُ وَكَمْ فادِ","run":1798256960223,"born":1798257031313}} (30596 ms)
+ok   a link, then another book: the link is not opened again: {"link":["العروة الوثقى (نسخة 41 تعليقة)",44],"ms":2654,"was":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":7,"dy":60,"n":-1,"back":"library,adiya,reader","wins":["waits: اللهوف في قتلى الطفوف","*here"],"words":"اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله","run":1798256960223,"born":1798257031313},"at":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":7,"dy":60,"n":-1,"back":"","wins":["waits: اللهوف في قتلى الطفوف","*here"],"words":"اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله","run":1798256960223,"born":1798257056819}} (21445 ms)
+ok   ended while it is seen: the first page: {"ended":1,"ms":2984,"at":{"view":"library","book":null,"idx":null,"dy":null,"n":-1,"back":"","wins":["*here"],"words":"أهلاً بك، قارئ تابع القراءة اللهوف في قتلى الطفوف ص ٨ من ٧ ت","run":1798256960223,"born":1798257063019}} (6632 ms)
+ok   Khizana itself closed and opened: the first page: {"view":"library","book":null,"idx":null,"dy":null,"n":-1,"back":"","wins":["*here"],"words":"أهلاً بك، قارئ تابع القراءة اللهوف في قتلى الطفوف ص ٨ من ٧ ت","run":1798257085862,"born":1798257088723} (24407 ms)
+all well
+memory: clang++ [15281]: 64-bit    Footprint: 2433 KB (16384 bytes per page)     phys_footprint: 2449 KB     phys_footprint_peak: 2449 KB com.apple.WebKit.WebContent [15314]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
+== handles
+ok   a book: 603 (12810 ms)
+ok   into it: {"r":790,"x":772.8876953125,"y":277.015625,"w":34.224609375,"h":34,"t":"إليك"} (5549 ms)
+ok   its first word of a line held: ["إليك",{"s":"إليك","first":[790,260,294],"last":[756,260,294],"bar":1,"page":"reader"}] (6247 ms)
+ok   its beginning moved up: ["إليك",{"s":" إليك","first":[790,260,294],"last":[756,260,294],"bar":1,"page":"reader"}] (6995 ms)
+ok   its end moved down and in: [" إليك",{"s":" إليك لترضعيه . قالت : فجرى ا","first":[790,259,296],"last":[718,297,331],"bar":1,"page":"reader"}] (5066 ms)
+ok   the beginning drawn in from the edge: [" إليك لترضعيه . قالت : فجرى ا",{"s":" إليك لترضعيه . قالت : فجرى ا","first":[790,259,296],"last":[718,297,331],"bar":1,"page":"reader"}] (3401 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (10994 ms)
+all well
+memory: Khizana [15410]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [15446]: 64-bit    Footprint: 139 MB (16384 bytes per page) 
+== keys
+ok   home: {"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,1123]} (14072 ms)
+ok   the search box: {"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":""} (3573 ms)
+ok   words: [{"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي","BUTTON:ذكر مقتل الحسين (عليه السلام) ","BUTTON:كتاب اللطيف في التصنيف: مقتل ا","BUTTON:ابحث عن «مقتل الحسين» في نصوص "]] (2946 ms)
+ok   search: [993,{"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,1123]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit: مقتل الحسين الموفق الخوارزمي "]] (2926 ms)
+ok   scroll the results: {"frames":153,"worst":281,"late":6,"from":0,"to":1661,"back":0,"backBy":0,"big":[]} (2945 ms)
+ok   back: {"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,1123]} (2296 ms)
+all well
+memory: Khizana [18281]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [18366]: 64-bit    Footprint: 134 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (5846 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (13167 ms)
+ok   read down: {"frames":367,"worst":159,"late":20,"from":0,"to":3009,"back":0,"backBy":0,"big":[[24,273]]} (7052 ms)
+ok   read up: {"frames":337,"worst":114,"late":14,"from":3009,"to":0,"back":0,"backBy":0,"big":[[32,258],[33,387]]} (6414 ms)
+ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":820} (7347 ms)
+ok   read in the card: ["",{"frames":340,"worst":184,"late":12,"from":0,"to":0,"back":0,"backBy":0,"big":[]}] (7290 ms)
+ok   put away by a finger: [[202.140625,920.859375],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820}] (2849 ms)
+ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":820} (12060 ms)
+ok   down in it: {"frames":343,"worst":34,"late":0,"from":0,"to":605,"back":0,"backBy":0,"big":[]} (5738 ms)
+ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":820,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (11813 ms)
+ok   its mushaf: {"ms":5430,"view":"reader","main":"main","over":[],"wide":820,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (5460 ms)
+ok   a verse: {"view":"reader","main":"main","over":[],"wide":820} (4351 ms)
+ok   put away: [null,{"view":"reader","main":"main","over":[],"wide":820}] (1640 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":820} (2758 ms)
+all well
+memory: Khizana [19281]: 64-bit    Footprint: 116 MB (16384 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 156 MB com.apple.WebKit.WebContent [19319]: 64-bit    Footprint: 135 MB (16384 bytes per page) 
+03:42:39.520 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:45:03.675 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:46:26.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:46:34.336 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:46:46.214 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256791598,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:46:57.469 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:47:08.440 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256814779,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:47:20.177 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:47:34.460 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256837184,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:47:46.039 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:47:53.443 ["hidden","490x1123","{\"run\":1798256863131,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:48:00.060 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256863131,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:48:10.840 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:48:23.657 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256888032,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:48:35.672 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:48:42.002 ["hidden","490x1123","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:48:47.135 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:48:58.364 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:49:05.772 ["hidden","490x1123","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:11.727 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:22.929 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:49:36.026 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,44,71],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:42.608 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,44,71],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:55.602 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[2,0,12],\"title\":\"مقتل الحسين\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:50:00.925 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[2,0,12],\"title\":\"مقتل الحسين\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:50:23.266 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5397,\"n\":12,\"dy\":80.953125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:50:31.490 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","980x1342 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5397,\"n\":12,\"dy\":80.953125},\"title\":\"دعاء كميل\",\"
+03:50:51.646 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:50:57.000 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:51:03.638 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:51:13.159 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:51:22.496 ["hidden","490x1123","{\"run\":1798257069844,\"list\":[{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:51:28.906 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798257069844,\"list\":[{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:51:38.871 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:52:37.775 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:52:44.591 ["resize","820x811"]
+03:52:49.783 ["resize","820x811"]
+03:53:01.649 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:53:51.824 ["resize","820x811"]
+03:53:54.030 ["resize","820x1123"]
+
+real	19m9.923s
+user	0m30.141s
+sys	0m26.698s
+== press
+ok   the tool: {"cls":"touchsel android ios phone","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","prbig:","prturn:السابق","prturn:التالي","prbig:تكبير","prname:تعديل الاسم","pradd:إضافة ملفات","prpaper:وزيري ١٧ × ٢٤ سم حجم الكتب ","prpaper:A4 ٢١ × ٢٩٫٧ سم ورق الطابعات ","prset:١ الكلاسيكي ","prset:٢ المحقق ","prset:٣ البيروتي ","prset:٤ الحديث ","prset:٥ الدراسي ","prpdf:إنشاء PDF","prword:إنشاء Word","prfull:الخيارات المتقدمة"]} (11951 ms)
+ok   PDF: يُصنع الكتاب… ١١ من ١١ صفحة  (4573 ms)
+ok   and its window: [[74,"يُصنع الكتاب… ١١ من ١١ صفحة "]] (60787 ms)
+ok   its file: ["41BB-999B-70E6E310CB32/Library/Application Support/org.khizanalibrary.app/saving/lists.pdf"] (336 ms)
+ok   shared: [[],null] (15 ms)
+all well
+memory: Khizana [25626]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [25762]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== wins
+ok   a book: 547 (11101 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5095 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي اللهوف في قتلى الطفوف المسلك الأول في الأمور المتقدمة على القتال في ولادة الإمام الحسين ( ع ) صفحة ١٢ المسلك الأول في الأمور المتقدمة على القتال في"]] (2504 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:اللهوف في قتلى الطفوف المسلك الأول في ال","winclose:","winto:المسلك الأول في الأمور المتقدمة على القت"],["reader","٢","finger",[]]] (2540 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «اللهوف في قتلى الطفوف» أعده "]] (2906 ms)
+all well
+memory: Khizana [30153]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [30285]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== looks
+ok   home at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top night","letters":"14px"} (13070 ms)
+ok   a book at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mbars","letters":"22px"} (12381 ms)
+ok   its page alone: {"off":[],"cut":[],"wide":0,"cls":"touchsel night android ios phone fixed bover mfull","letters":"22px"} (5594 ms)
+ok   by day: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull","letters":"22px"} (1552 ms)
+ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mfull mbars","letters":"22px"} (1914 ms)
+ok   and off: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"} (2115 ms)
+ok   letters 1.25: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"16.875px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"17.5px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (26327 ms)
+ok   letters 0.9: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"12.15px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"12.599999px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (26633 ms)
+ok   letters 1: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"13.5px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"14px"}} (14696 ms)
+all well
+memory: Khizana [36155]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [36179]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
+== edge
+ok   home: {"y":32,"x":0,"width":820,"height":1123} (5933 ms)
+ok   a quick flick from the edge, 130 ms: ["STAYS","page netphone","page netphone"] (7259 ms)
+ok   an easy one, 260 ms: ["STAYS","page netphone","page netphone"] (8708 ms)
+ok   slow and far, 700 ms: ["STAYS","page netphone","page netphone"] (13299 ms)
+ok   bowed down: ["STAYS","page netphone","page netphone"] (10134 ms)
+ok   from 8 px inside: ["STAYS","page netphone","page netphone"] (8711 ms)
+ok   from 16 px inside: ["STAYS","page netphone","page netphone"] (9207 ms)
+ok   a little and let go: stays: ["STAYS","page netphone","page netphone"] (9339 ms)
+ok   seen half way: ["page netphone","page netphone"] (11292 ms)
+all well
+memory: Khizana [38000]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [38094]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== long
+ok   my books: {"menus":[],"sel":"","ticks":2} (10117 ms)
+ok   hold a cover: {"menus":["menu bkmenu:  فتح الكتاب افتح في نافذة جديدة ثبّت أضف إلى رف… اقترح تعديلاً PDF نسخة PDF… تصدير الكتاب… تحقق من نسخة أحدث ✓ هذه أحدث نسخة في خزانة (تحقّق الآن). حذف الكتاب "],"sel":"","ticks":2} (4502 ms)
+ok   put it back: ["open:فتح الكتاب ","winnewof:افتح في نافذة جديدة ","pin:ثبّت ","shelfpick:أضف إلى رف… ","suggestedit:اقترح تعديلاً ","pdfwin:PDF نسخة PDF… ","exportdlg:تصدير الكتاب… ","libcheck:تحقق من نسخة أحدث ✓ هذه أحدث ن","askdelete:حذف الكتاب "] (66 ms)
+ok   held, and taken away by a tap beside it: {"menus":[],"sel":"","ticks":2} (1228 ms)
+ok   all the books: a book held is ticked: [{"x":713,"y":337.5,"c":"kcv kbk","a":"coverbig"},{"menus":[],"sel":"","ticks":2}] (11108 ms)
+all well
+memory: Khizana [42260]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [42337]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+== zoom
+ok   a book: 602 (12357 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","words":[376.6,415,260.9,34],"page":[10,800],"wide":false,"left":0,"top":4861,"tr":"","idx":12} (42 ms)
+ok   bigger by two fingers: {"was":[376.6,415,260.9,34],"frames":180,"late":12,"worst":354,"jump":1,"back":0,"seen":["0 0 415 377","480 0 415 377","913 0 415 377","1330 0 415 377","1758 0 415 377","1948 0 415 377","2214 1.14 414 401","2433 1.32 413 433","2647 1.46 413 458","3201 0 413 448","3464 0 413 448","3681 0 413 448","3898 0 413 448","4115 0 413 448","4283 0 413 448"],"now":{"can":true,"size":1.54,"pz":"1.54","words":[447.7,413.3,401.7,52],"page":[-93,1232],"wide":true,"left":-319,"top":7881,"tr":"","idx":12}} (7423 ms)
+ok   bigger: {"can":true,"size":1.54,"pz":"1.54","words":[447.7,413.3,401.7,52],"page":[-93,1232],"wide":true,"left":-319,"top":7881,"tr":"","idx":12} (637 ms)
+ok   moved sideways: [-319,-392,12,12] (3250 ms)
+ok   down and up by flicks: [{"frames":425,"worst":181,"late":12,"from":7879,"to":13150,"back":0,"backBy":0,"big":[]},{"frames":355,"worst":170,"late":8,"from":13150,"to":9498,"back":0,"backBy":0,"big":[]}] (15323 ms)
+ok   a word held in it: {"held":{"x":780,"y":294.953125,"t":"وآله وسلم أتبكونه ولا"},"sel":{"s":"ولا","words":[968,269,34,52],"bar":[140,1050,540,61]}} (3172 ms)
+ok   let go:  (1472 ms)
+ok   smaller by two fingers: {"was":[543.7,-1203.7,401.7,52],"frames":176,"late":12,"worst":201,"jump":63,"back":2,"seen":["0 0 -1204 544","459 0 -1204 544","909 0 -1204 544","1326 0 -1204 544","1742 0 -1204 544","2006 0.961 -1141 520","2233 0.7532 -803 407","2447 0.5649 -498 367","2892 0 -369 389","3109 0 -369 389","3326 0 -369 389","3542 0 -369 389","3759 0 -369 389","3977 0 -369 389","4077 0 -369 389"],"now":{"can":true,"size":0.77,"pz":"0.77","words":[389.3,-369.3,200.9,27],"page":[102,616],"wide":false,"left":0,"top":4349,"tr":"","idx":13}} (4180 ms)
+ok   smaller: {"can":true,"size":0.77,"pz":"0.77","words":[389.3,-369.3,200.9,27],"page":[102,616],"wide":false,"left":0,"top":4349,"tr":"","idx":13} (586 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[376.6,-499,260.9,34],"page":[10,800],"wide":false,"left":0,"top":5775,"tr":"","idx":13} (769 ms)
+all well
+memory: Khizana [43653]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [43712]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== sideways
+ok   a book: 579 (12400 ms)
+ok   moved sideways, by two fingers first: ["13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars","13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars","13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars","13: -331 -404 -2 13 13 true pan-x pan-y 1251/820 bars bars | -404 -431 -3 13 13 true pan-x pan-y 1251/820 bars bars"] (36500 ms)
+ok   moved sideways, by the buttons: ["0 -73 -2 13 13 true pan-x pan-y 1201/820 bars bars | -73 -145 -3 13 13 true pan-x pan-y 1201/820 bars bars","0 -73 -2 13 13 true pan-x pan-y 1201/820 bars bars | -73 -145 -3 13 13 true pan-x pan-y 1201/820 bars bars","0 -73 -2 13 13 true pan-x pan-y 1201/820 bars bars | -73 -145 -3 13 13 true pan-x pan-y 1201/820 bars bars"] (20812 ms)
+ok   smaller from bigger: the same page: ["14 13 13 13 · 6179 10092 4630 5920","13 13 13 13 · 5920 9672 4432 5665","13 13 12 12 · 5665 9256 4228 5409"] (20246 ms)
+all well
+memory: Khizana [46326]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [46338]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== turn
+ok   home upright: [820,1123,"touchsel android ios phone ptr-top"] (7089 ms)
+ok   on its side: {"cls":"touchsel android ios ptr-top has-rail wbar","size":"1180x763","zoom":1,"top":0,"acts":["winto:الرئيسية ","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:١","night:الوضع الليلي","menu:المزيد","open:تابع قراءة اللهوف في قتلى الطف","open:تابع القراءة","open: مقتل الحسين ج١ · ص ١٣ · اليوم","open: المنهج في علم الأصول ج١ · ص ٢","open: اصول البحث ص ٢٤٧ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","open: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","soon:المزيد ","settings:الإعدادات "]} (2856 ms)
+ok   my books: {"cls":"touchsel android ios ptr-top has-rail wbar","size":"1180x763","zoom":1,"top":0,"acts":["winto:كتبي ","winclose:أغلق «كتبي»","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:١","night:الوضع الليلي","menu:المزيد","menu:التصنيف: الكل ","menu:تصفية","menu:ترتيب: آخر ما قُرئ ","libview:أغلفة ","libview:قائمة","libview:رفوف","open:فتح اللهوف في قتلى الطفوف","menu:خيارات اللهوف في قتلى الطفوف","open:فتح مقتل الحسين","menu:خيارات مقتل الحسين","open:فتح المنهج في علم الأصول","menu:خيارات المنهج في علم الأصول","open:فتح اصول البحث","menu:خيارات اصول البحث","open:فتح مقتل الحسين","open:فتح إبصار العين في أنصار الحسي","open:فتح نفس المهموم في مصيبة سيدنا","open:فتح مثير الأحزان","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","soon:المزيد ","settings:الإعدادات "]} (2055 ms)
+ok   a book: {"cls":"touchsel android ios wbar fixed","size":"1180x763","zoom":1,"top":0,"acts":["winto: اللهوف في قتلى الطفوف ","winclose:أغلق «اللهوف في قتلى الطفوف»","winnew:نافذة جديدة","back:رجوع إلى كتبي","closebook:أغلق الكتاب","menu:هذا الكتاب","rdeds:طبعة أنوار الهدى ","aboutbook:عن الكتاب","share:مشاركة","pdf:PDF ","menu:العرض","calm:قراءة هادئة بملء الشاشة","sidetoggle:إخفاء الفهرس","tab:الفهرس","tab:علاماتي","tocgo:المقدمة ٥ ","tocgo:المسلك الأول في الأمور المتقدم","tocgo:في أخذ البيعة ليزيد ١٦ ","tocgo:كتاب أهل الكوفة للحسين ( ع ) ٢","tocgo:مقتل مسلم وهاني بن عروة ٢٩ ","tocgo:خروج الحسين من مكة إلى العراق ","tocgo:وصول الحسين إلى كربلاء ٤٩ ","tocgo:المسلك الثاني في وصف حال القتا","tocgo:مبارزة أصحاب الحسين واستشهادهم","tocgo:شهادة أهل بيته ( ع ) ٦٧ ","bookmark:ضع علامة مرجعية على الصفحة ١٣"]} (2090 ms)
+ok   scrolled: {"frames":347,"worst":203,"late":12,"from":13915,"to":19704,"back":0,"backBy":0,"big":[]} (6559 ms)
+ok   turned upright: the same words: [["قال:وأصبحالحسينعليهالسلامفخر",88,1180],["قال:وأصبحالحسينعليهالسلامفخر",88,820]] (3882 ms)
+ok   and back on its side: ["قال:وأصبحالحسينعليهالسلامفخر",88,1180] (4301 ms)
+ok   upright again: ["قال:وأصبحالحسينعليهالسلامفخر",88,820] (3210 ms)
+ok   scrolled on, and turned again: [["إنمانزلتهذهالآيةفينالأناكناق",38,820],["إنمانزلتهذهالآيةفينالأناكناق",13471,1180]] (6979 ms)
+ok   left upright: [820,1123] (3605 ms)
+all well
+memory: Khizana [51897]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [52012]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+03:49:11.727 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:22.929 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:49:36.026 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,44,71],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:42.608 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,44,71],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:49:55.602 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[2,0,12],\"title\":\"مقتل الحسين\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:50:00.925 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[2,0,12],\"title\":\"مقتل الحسين\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:50:23.266 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5397,\"n\":12,\"dy\":80.953125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:50:31.490 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","980x1342 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5397,\"n\":12,\"dy\":80.953125},\"title\":\"دعاء كميل\",\"
+03:50:51.646 ["hidden","490x1123","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:50:57.000 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256960223,\"list\":[{\"at\":[1,0,47,34],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null},{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+03:51:03.638 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:51:13.159 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:51:22.496 ["hidden","490x1123","{\"run\":1798257069844,\"list\":[{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:51:28.906 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798257069844,\"list\":[{\"at\":[1,0,7,-60],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:51:38.871 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:52:37.775 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:52:44.591 ["resize","820x811"]
+03:52:49.783 ["resize","820x811"]
+03:53:01.649 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:53:51.824 ["resize","820x811"]
+03:53:54.030 ["resize","820x1123"]
+03:54:37.133 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:55:54.433 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:56:19.038 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:56:32.039 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:56:40.982 ["resize","820x1148"]
+03:56:49.612 ["resize","820x1123"]
+03:57:09.975 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:57:35.664 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:58:03.735 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:59:28.284 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:59:55.853 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:00:45.532 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:02:15.337 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:02:18.846 ["resize","1180x763"]
+04:02:32.379 ["resize","820x1123"]
+04:02:36.212 ["resize","1180x763"]
+04:02:40.590 ["resize","820x1123"]
+04:02:46.594 ["resize","1180x763"]
+04:02:50.768 ["resize","820x1123"]
+
+real	8m22.650s
+user	0m14.256s
+sys	0m10.425s

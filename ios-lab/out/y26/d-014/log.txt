@@ -1,0 +1,35 @@
+::error::No APPLE_API_KEY secret here, or it is not the text of the .p8 file
+-> 1
+::error::the app has no page in App Store Connect yet (Apps › New App)
+-> 1
+total 8
+drwxr-xr-x  3 runner  staff   96 Dec 26 06:42 .
+drwxr-xr-x  3 runner  staff   96 Dec 26 06:42 ..
+-rw-------  1 runner  staff  241 Dec 26 06:42 AuthKey_ABCDE12345.p8
+----
+Running altool at path '/Applications/Xcode_26.6.app/Contents/SharedFrameworks/ContentDelivery.framework/Resources/altool'...
+
+2026-12-26 06:42:36.227 ERROR: [altool.10080AE30] GET APP SETTINGS: failed to authenticate. The server response was: {
+    errors =     (
+                {
+            code = "NOT_AUTHORIZED";
+            detail = "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens";
+            status = 401;
+            title = "Authentication credentials are missing or invalid.";
+        }
+    );
+}
+2026-12-26 06:42:36.227 ERROR: [altool.10080AE30] GET APP SETTINGS: received status code 401, auth issue.
+2026-12-26 06:42:36.340 ERROR: [altool.BB0C2D900] logKpiName: received status code 401, auth issue.
+2026-12-26 06:42:36.368 ERROR: [CDASCAPI.BB0C2CF00] APP STORE CONNECT API list-apps: failed to authenticate. The server response was: {
+    errors =     (
+                {
+            code = "NOT_AUTHORIZED";
+            detail = "Provide a properly configured and signed bearer token, and make sure that it has not expired. Learn more about Generating Tokens for API Requests https://developer.apple.com/go/?id=api-generating-tokens";
+            status = 401;
+            title = "Authentication credentials are missing or invalid.";
+        }
+    );
+}
+2026-12-26 06:42:36.368 ERROR: [CDASCAPI.BB0C2CF00] APP STORE CONNECT API list-apps: received status code 401, auth issue.
+2026-12-26 06:42:36.368 [altool.BB0C2CF00] No applications found.
