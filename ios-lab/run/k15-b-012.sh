@@ -1,4 +1,6 @@
-# iOS 17.5, an iPhone: the whole walk with the same app
-xcrun simctl shutdown "$(cat /tmp/pad.udid)"; sleep 4
-bash "$TOOLS/boot.sh" phone "Old17" 17.5
-bash "$TOOLS/go.sh" phone -i first home whole lines reader turnglide sheets
+# the old iPad (iOS 16.4) from its first start, with the newest app: the first walk had no book in it
+bash "$TOOLS/app.sh" take y26/c-015
+bash "$TOOLS/boot.sh" pad "Old16Pad" 16.4
+bash "$TOOLS/go.sh" pad -i first home whole lines mushaf inside
+SIDE=1 bash "$TOOLS/go.sh" pad whole
+bash "$TOOLS/go.sh" pad reader turnglide sheets
