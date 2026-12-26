@@ -3,3 +3,11 @@ installed /tmp/given/Khizana.app
 == pdfwrite
      asked: null
 ok   the reader: it was here (18081 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":17,"tool":"browse","drawing":false}] (5726 ms)
+ok   «اكتب»: {"top":2295,"marks":17,"tool":"browse","drawing":false,"undo":true} (1909 ms)
+ok   the page: {"top":2295,"w":808,"strokes":17,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages"} (131 ms)
+ok   the pen by a finger: [{"top":2295,"w":808,"strokes":17,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2295,"w":808,"strokes":18,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (3535 ms)
+ok   two quick dots: [{"top":2295,"w":808,"strokes":18,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2295,"w":808,"strokes":20,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (2485 ms)
+ok   two fingers: [{"top":2295,"w":808,"strokes":20,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":6507,"w":2020,"strokes":20,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":1680,"w":631,"strokes":20,"live":0,"notes":1,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (6592 ms)
+ok   a note low on the page: {"top":1680,"w":631,"strokes":20,"live":0,"notes":1,"card":[352,564,612,803],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة","h":811,"cls":"pdfpages drawing"} (4467 ms)
+FAIL what is typed in it: {"top":1680,"w":631,"strokes":20,"live":0,"notes":1,"card":[352,564,612,803],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادةملاحظة أولى","h":811,"cls":"pdfpages drawing"}
