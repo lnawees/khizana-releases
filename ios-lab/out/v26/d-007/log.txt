@@ -108,3 +108,9 @@ ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7396 ms)
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2902 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (6354 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5221 ms)
+ok   a flick through all the books: {"frames":278,"worst":319,"late":53,"from":0,"to":8998,"back":0,"backBy":0,"big":[[28,544],[29,687],[30,233],[31,173],[32,231],[58,191]]} (9209 ms)
+ok   what stands there: {"top":8998,"pics":[118,118,118,118,449,118,118,118,118]} (547 ms)
+all well
+memory: Khizana [50348]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [50426]: 64-bit    Footprint: 145 MB (16384 bytes per page) 
+== boxes
