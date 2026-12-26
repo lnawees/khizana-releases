@@ -55,3 +55,8 @@ ok   open a book: {"ms":453,"at":"١٥٢ / ٤٢٤ | ١٥٠ مقتل الحسين
 ok   its lines: {"lines":243,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3748 ms)
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"393x759","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (16 ms)
 ok   down slowly: {"frames":123,"worst":66,"late":4,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (2097 ms)
+ok   down with a flick: {"frames":197,"worst":47,"late":6,"from":282,"to":2085,"back":0,"backBy":0,"big":[]} (3365 ms)
+ok   and five more, one after the other: {"frames":482,"worst":181,"late":22,"from":2085,"to":13496,"back":0,"backBy":0,"big":[]} (9303 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (339 ms)
+ok   up with flicks: nothing jumps: {"frames":513,"worst":232,"late":20,"from":13496,"to":1699,"back":0,"backBy":0,"big":[[268,251]]} (10838 ms)
+ok   at rest nothing moves: [["مكتبات العالم الغربي في كبريات",219],["مكتبات العالم الغربي في كبريات",219]] (1526 ms)
