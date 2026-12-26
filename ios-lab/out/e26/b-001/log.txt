@@ -1,3 +1,18 @@
 System Integrity Protection status: disabled.
 17:09  up 9 mins, 1 user, load averages: 9.55 36.09 31.02
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+17:10  up 9 mins, 1 user, load averages: 9.21 34.28 30.48
+ %CPU %MEM ELAPSED COMM
+ 88.7  0.1   00:04 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+ 33.8  0.2   06:50 /var/folders/sc/k_jj0cw97xl3c58x9snpn7480000gn/T/provjobd3492067432
+ 18.3  0.1   08:57 /usr/libexec/storagekitd
+ 12.5  0.0   00:00 diskutil
+  7.3  0.0   09:04 /usr/libexec/diskarbitrationd
+  6.1  0.1   00:00 /usr/local/opt/ruby@3.4/bin/ruby
+  5.4  0.2   09:18 /sbin/launchd
+  4.0  0.5   00:04 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/PlugIns/CacheDeleteExtension.appex/Contents/MacOS/CacheDeleteEx
+  3.2  0.1   08:43 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+  2.0  0.0   09:00 /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  1.3  0.0   00:00 sed
+appium-webdriveragent-17.7.1.tgz
+wda 17.7.1
