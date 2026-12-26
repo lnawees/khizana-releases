@@ -15,3 +15,9 @@ Compiling[0m block-buffer v0.10.4
 [1m[92m   Compiling[0m objc2-core-image v0.3.2
 [1m[92m   Compiling[0m objc2-user-notifications v0.3.2
  2:21  up 28 mins, 1 user, load averages: 148.96 312.67 233.71
+ %CPU ELAPSED COMM
+ 54.1   00:59 /Users/runner/.rustup/toolchains/stable-x86_64-apple-darwin/bin/rustc
+ 51.7   00:12 /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend
+ 31.7   00:02 (rustc)
+ 19.2   28:00 /usr/libexec/storagekitd
+ 11.9   00:01 /System/Library/Frameworks/CoreServices.framework/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
