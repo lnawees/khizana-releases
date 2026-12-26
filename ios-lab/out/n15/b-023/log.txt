@@ -22,3 +22,5 @@ ok   its whole pages, measured: [[6,"21px",753.8,1080],[7,"21px",747.91,1080],[8
 all well
 memory: Khizana [34840]: 64-bit    Footprint: 164 MB (4096 bytes per page)     phys_footprint: 164 MB     phys_footprint_peak: 198 MB com.apple.WebKit.WebContent [35029]: 64-bit    Footprint: 143 MB (4096 bytes per page) 
 == edge
+ok   home: {"y":20,"x":0,"width":810,"height":1060} (13736 ms)
+ok   a quick flick from the edge, 130 ms: ["STAYS","page netphone","page netphone"] (10023 ms)
