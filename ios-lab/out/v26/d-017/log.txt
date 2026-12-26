@@ -15,3 +15,7 @@ ok   list: as it is: 86|8 125 31 17   rows 168   plain: middle 16, over 34: 20 o
 ok   list: nothing cut: 56|6 76 32 16   rows 168   plain: middle 16, over 34: 20 of 166, longest 96   as rows come: 203 153 210 174   all 4216 (6350 ms)
 ok   list: nothing cut, the ornament square: 74|0 76 17 18   rows 168   plain: middle 16, over 34: 20 of 166, longest 92   as rows come: 194 163 238 198   all 4434 (6714 ms)
 ok   list: nothing cut, its shadow a square one, the ring round: 69|2 38 31 17   rows 192   plain: middle 16, over 34: 0 of 165, longest 32   as rows come: 80 60 71 80 75   all 3089 (5278 ms)
+ok   list: nothing cut, shadow and ring square: 82|1 45 17 17   rows 168   plain: middle 16, over 34: 0 of 166, longest 30   as rows come: 53 61 61 72   all 2970 (5223 ms)
+ok   list: nothing cut, all corners alike: 65|1 38 15 18   rows 192   plain: middle 16, over 34: 0 of 165, longest 33   as rows come: 62 86 78 94 79   all 3097 (5263 ms)
+ok   list: nothing cut, no shadow: 66|6 36 17 17   rows 192   plain: middle 16, over 34: 0 of 165, longest 24   as rows come: 48 29 38 39 48   all 2887 (5073 ms)
+ok   list: nothing cut, shadow and ring square, the words with none: 66|0 34 34 18   rows 192   plain: middle 16, over 34: 0 of 165, longest 24   as rows come: 47 59 61 61 62   all 2980 (5153 ms)
