@@ -41,3 +41,10 @@ installed /tmp/given/Khizana.app
 Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
 ok   the Quran, page 5: [820,1123] (46293 ms)
 FAIL held, still: Command failed: avconvert --preset Preset1280x720 --source /tmp/lab/out/d-002/pad-held-still.mp4 --output /tmp/lab/out/d-002/pad-held-still-small.mp4 --replace
+ok   held, trembling: [[2,25],[2,26]] (15138 ms)
+1 failed
+memory: Khizana [47482]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [47552]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
+07:38:32.018 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:38:39.195 ["resize","820x811"]
+07:38:42.322 ["resize","820x1123"]
+07:38:45.678 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
