@@ -128,3 +128,8 @@ ok   a book: {"value":0,"max":276,"label":"م١ / ٢٨١","page":0,"focus":false
 ok   a tap at a quarter of the way: {"value":67,"max":276,"label":"٧٢ / ٢٨١","page":67,"focus":false,"jump":"عُد إلى ص م١ ","box":[116,1035,654,30],"thumb":[607,1050]} (2966 ms)
 ok   drawn by its circle to the middle: {"value":138,"max":276,"label":"١٤٣ / ٢٨١","page":138,"focus":false,"jump":"عُد إلى ص ٧٢ ","box":[116,1035,654,30],"thumb":[443,1050]} (3919 ms)
 ok   drawn from beside its circle: {"value":223,"max":276,"label":"٢٢٨ / ٢٨١","page":223,"focus":false,"jump":"عُد إلى ص ١٤٣ ","box":[116,1035,654,30],"thumb":[247,1050]} (3874 ms)
+ok   read on: it follows: [223,{"value":242,"max":276,"label":"","page":242,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[203,1165]}] (8595 ms)
+FAIL the first page and the last: [{"value":242,"max":276,"label":"","page":242,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[203,1165]},{"value":242,"max":276,"label":"","page":242,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[203,1165]}]
+1 failed
+memory: Khizana [71969]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [72066]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== monkey
