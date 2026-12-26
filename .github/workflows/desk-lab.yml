@@ -1,0 +1,77 @@
+name: desk-lab
+
+# Khizana for the Microsoft Store and the Mac (lnawees/khizana docs/rules/program.md DIST-9, android.md PLAT-18), while it is
+# being made: machines that stay on for a few hours, build the program, and try it as asked in desk-lab/run/ (desk-lab/lab.mjs).
+# Which machines: desk-lab/start.json. Only on this branch; it publishes nothing.
+on:
+  push:
+    branches: [claude/project-thread-miel2a]
+    paths: [desk-lab/start.json]
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      windows: ${{ steps.l.outputs.windows }}
+      mac: ${{ steps.l.outputs.mac }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          echo "windows=$(jq -c '[.[] | select(.on | startswith("windows"))]' desk-lab/start.json)" >> "$GITHUB_OUTPUT"
+          echo "mac=$(jq -c '[.[] | select(.on | startswith("windows") | not)]' desk-lab/start.json)" >> "$GITHUB_OUTPUT"
+  # (named as build.yml's job, with khizana at the same place: its kept libraries of main are then found, and not built again)
+  windows:
+    needs: plan
+    if: needs.plan.outputs.windows != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.plan.outputs.windows) }}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: claude/project-thread-miel2a
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-miel2a
+          path: rel
+      - run: node rel/desk-lab/lab.mjs ${{ matrix.lab }}
+  mac:
+    needs: plan
+    if: needs.plan.outputs.mac != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.plan.outputs.mac) }}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: claude/project-thread-miel2a
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: mac
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-miel2a
+          path: rel
+      - run: node rel/desk-lab/lab.mjs ${{ matrix.lab }}
