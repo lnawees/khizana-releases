@@ -81,3 +81,10 @@ memory: Khizana [68328]: 64-bit    Footprint: 49 MB (16384 bytes per page)     p
 == twice
 ok   a prayer: [22,231] (26239 ms)
 ok   its page read anew: [14,2,0] (18095 ms)
+ok   opened by hand after it: the same (4044 ms)
+all well
+memory: Khizana [74271]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [75450]: 64-bit    Footprint: 100 MB (16384 bytes per page) 
+== first
+ok   opens: 18962 ms (18962 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (666 ms)
+ok   first screen: 1 (2154 ms)
