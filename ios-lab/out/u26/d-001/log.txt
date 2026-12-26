@@ -205,3 +205,4 @@ FAIL drhome: drhome: {"app":8,"page":8,"draws":5,"raf":0,"timer":6,"by":[["t Pro
 ok   settings: {"app":2,"page":3,"draws":2,"raf":0,"timer":6,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2]],"moving":[]} (18581 ms)
 ok   notes: {"app":3,"page":5,"draws":4,"raf":0,"timer":6,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2]],"moving":[]} (16358 ms)
 ok   adiya: {"app":3,"page":3,"draws":1,"raf":0,"timer":6,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2]],"moving":[]} (16825 ms)
+ok   downloads: {"app":3,"page":3,"draws":1,"raf":0,"timer":6,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2]],"moving":[]} (16097 ms)
