@@ -37,3 +37,5 @@ ok   as one who has it: [440,860,3,"touchsel android ios phone ptr-top"] (136192
 ok   home: ["store-phone-home.png",[],""] (27286 ms)
 ok   search: ["store-phone-search.png",[],""] (79618 ms)
 ok   tools: ["store-phone-tools.png",[],""] (28243 ms)
+FAIL kifaya: waited 60000 ms: return !!document.querySelector(".shr-panel .shr-card")
+/tmp/lab/bin/b-003/tools/go.sh: line 9: 86632 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
