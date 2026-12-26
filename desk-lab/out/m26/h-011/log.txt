@@ -1,0 +1,12 @@
+/Users/runner/work/_temp/lab/app-2/Khizana.app
+(    "en-US")
+{"mac": "left"}
+-- the window moved by its strip (0 31): held 0.1 s, then 0.6 s
+160 100 after 0.1 s: 104, 131, 1024, 674
+160 100 after 0.7 s: 104, 131, 1024, 674
+160 100 quickly: 144, 131, 1024, 674
+63:98: execution error: System Events got an error: Can’t get window 1 of process "TextEdit". Invalid index. (-1719)
+TextEdit 67:75: execution error: System Events got an error: Can’t get window 1 of process "TextEdit". Invalid index. (-1719)
+160 100 after 0.1 s: 67:75: execution error: System Events got an error: Can’t get window 1 of process "TextEdit". Invalid index. (-1719)
+63:98: execution error: System Events got an error: Can’t get window 1 of process "TextEdit". Invalid index. (-1719)
+160 100 quickly: 67:75: execution error: System Events got an error: Can’t get window 1 of process "TextEdit". Invalid index. (-1719)
