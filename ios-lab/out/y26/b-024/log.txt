@@ -21,3 +21,7 @@ memory: Khizana [50438]: 64-bit    Footprint: 74 MB (16384 bytes per page)     p
 ok   open a book: {"ms":808,"at":"١٥١ / ٤٢٤ | ١٤٤ مقتل الحسين سعد وغسلت درن قلوبها بماء سحاب مزن حين استهل"} (14625 ms)
 ok   its lines: {"lines":239,"stretched":196,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3735 ms)
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (23 ms)
+ok   down slowly: {"frames":136,"worst":239,"late":5,"from":0,"to":408,"back":0,"backBy":0,"big":[]} (2687 ms)
+ok   down with a flick: {"frames":201,"worst":136,"late":5,"from":410,"to":2234,"back":0,"backBy":0,"big":[]} (3786 ms)
+ok   and five more, one after the other: {"frames":562,"worst":344,"late":36,"from":2234,"to":14213,"back":0,"backBy":0,"big":[[79,217],[154,248],[202,216],[225,239],[290,184],[302,330]]} (14050 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (618 ms)
