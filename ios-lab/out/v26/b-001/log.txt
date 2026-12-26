@@ -72,3 +72,6 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [24749]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [24814]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
 == lost3
+     asked: null
+ok   home: {"x":0,"y":62} (24051 ms)
+/tmp/lab/bin/b-001/tools/go.sh: line 9: 26799 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
