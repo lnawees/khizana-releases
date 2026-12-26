@@ -43,3 +43,9 @@ ok   turn it by a swipe: ["? | م٤ مثير الأحزان ما حلة ابن �
 ok   three more, quickly: ١ / ٩٥ | مثير الأحزان ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشور (3536 ms)
 ok   a swipe taken back: stays (1833 ms)
 FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (988 ms)
+ok   back to one long page: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (5377 ms)
+2 failed
+memory: Khizana [97119]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [97132]: 64-bit    Footprint: 92 MB (16384 bytes per page) 
+== turnglide
