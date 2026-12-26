@@ -111,3 +111,5 @@ memory: Khizana [51055]: 64-bit    Footprint: 73 MB (16384 bytes per page)     p
 ok   a book: {"value":40,"max":423,"label":"٤١ / ٤٢٤","page":40,"focus":false,"jump":"","box":[116,690,236,30],"thumb":[323,705]} (12729 ms)
 ok   a tap at a quarter of the way: {"value":98,"max":423,"label":"٩٩ / ٤٢٤","page":98,"focus":false,"jump":"عُد إلى ص ٤١ ","box":[116,690,236,30],"thumb":[293,705]} (3333 ms)
 ok   drawn by its circle to the middle: {"value":212,"max":423,"label":"٢١٣ / ٤٢٤","page":212,"focus":false,"jump":"عُد إلى ص ٩٩ ","box":[116,690,236,30],"thumb":[234,705]} (3949 ms)
+ok   drawn from beside its circle: {"value":347,"max":423,"label":"٣٤٨ / ٤٢٤","page":347,"focus":false,"jump":"عُد إلى ص ٢١٣ ","box":[116,690,236,30],"thumb":[164,705]} (4748 ms)
+ok   read on: it follows: [347,{"value":352,"max":423,"label":"","page":352,"focus":false,"jump":"","box":[116,811,236,30],"thumb":[161,826]}] (11116 ms)
