@@ -9,3 +9,11 @@ ok   after a finger on nothing:
      pagedown: [0,"library",null,"",false] → [0,"library",null,"",false] [] (true touchsel android ios phone ptr-top)
      tab: [0,"library",null,"",false] → [0,"library",null,"",false] [] (true touchsel android ios phone ptr-top)
      command+f: [0,"library",null,"",false] → [0,"library",null,"",false] [] (true touchsel android ios phone ptr-top) (15307 ms)
+ok   a book, opened by the page itself: 
+     down: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
+     pagedown: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
+     space: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
+     left: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
+     right: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
+     end: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars)
+     home: [7108,"reader",11,"",false] → [7108,"reader",11,"",false] [] (true touchsel android ios phone fixed bover mbars) (39458 ms)
