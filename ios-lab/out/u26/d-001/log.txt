@@ -197,3 +197,4 @@ ok   twice on a book of mine: ["{\"view\":\"reader\",\"side\":false,\"book\":\"Ø
 4 failed
 memory: Khizana [95521]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [95760]: 64-bit    Footprint: 151 MB (16384 bytes per page) com.apple.WebKit.WebContent [98734]: 64-bit    Footprint: 153 MB (16384 bytes per page) 
 == idle
+FAIL the home page: home: {"app":5,"page":20,"draws":3,"raf":0,"timer":3,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",2],["t pollDownloads@downloads.js:119:28",1]],"moving":[]}
