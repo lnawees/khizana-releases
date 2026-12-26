@@ -1,1 +1,6 @@
 == shelftap
+ok   home: 1 (9284 ms)
+ok   nothing typed: 0 pointerdown closedialog | 3 touchstart closedialog | 56 pointerup closedialog | 56 touchend closedialog | 254 mousedown closedialog | 255 focusout shelfname | 257 mouseup closedialog | 257 click closedialog | 447 dom 3 page home (7066 ms)
+ok   one word: 0 pointerdown closedialog | 0 touchstart closedialog | 86 pointerup closedialog | 86 touchend closedialog | 91 mousedown closedialog | 92 focusout shelfname | 93 mouseup closedialog | 93 click closedialog | 108 dom 1 app | 305 resize 778 (5797 ms)
+FAIL two words: {"p":[97,467],"ev":""}
+ok   two words again: 0 pointerdown closedialog | 1 touchstart closedialog | 62 pointerup closedialog | 63 touchend closedialog | 67 mousedown closedialog | 68 focusout shelfname | 70 mouseup closedialog | 70 click closedialog | 82 dom 1 app | 323 resize 778 (6042 ms)
