@@ -12,3 +12,7 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [73173]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [73202]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
 == closing
+     asked: null
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (24405 ms)
+ok   three books in three windows: [3,22461] (14935 ms)
+ok   «النوافذ», a tap beside it: {"late":1,"first":20,"moves":20,"half":657,"light":657,"day":657,"over":657,"frames":17,"worst":637,"seen":"20/0.33/107 657/0/ 669/0/ 688/0/ 702/0/ 718/0/ 735/0/ 754/0/ 769/0/ 785/0/ 803/0/ 819/0/ 835/0/ 853/0/"} (5298 ms)
