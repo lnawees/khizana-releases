@@ -1,1 +1,1 @@
-pkill -f "go.mjs pad"; sleep 1; uptime
+tail -c 900 /tmp/build-c.txt; echo; uptime; ps -Ao pcpu,etime,comm -r | head -7 | cut -c1-150
