@@ -67,11 +67,14 @@ export default (d) => [
   scene(d, 'tools', async () => { await act(d, 'soon', { v: 'tools' }); await nap(800); await settled(d); }),
   scene(d, 'kifaya', async () => {
     await act(d, 'soon', { v: 'tools' }); await nap(1500);
-    await act(d, 'shuruh', { v: '194' }); await wait(d, '.shr-use', 150e3); await act(d, 'shruse', { v: 'online' });
+    await act(d, 'shuruh', { v: '194' }); await wait(d, '.shr-use, [data-act=shrtoc]', 150e3);
+    if (await d.js(`return !!document.querySelector('.shr-use')`)) { // (chosen in an earlier try already)
+    await act(d, 'shruse', { v: 'online' });
     await wait(d, '.shr-pk', 150e3);
     const books = await d.js(`return [...document.querySelectorAll('.shr-pk[data-lib]')].map((b) => [b.dataset.lib, b.querySelector('b')?.textContent || '', b.getAttribute('aria-checked')])`);
     for (const w of ['نهاية النهاية', 'مصباح الأصول', 'محاضرات في أصول الفقه']) { const b = books.find(([, n, on]) => n.includes(w) && on !== 'true'); if (b) { await act(d, 'shrtoggle', { lib: b[0] }); await nap(500); } }
     await act(d, 'shrmasadir'); await nap(300); await act(d, 'shrpickgo'); await settled(d);
+    }
     const i = await d.until(`const { S } = await import('/js/state.js'); const n = S.shr?.info?.matn?.labels?.indexOf('23'); return n > 0 ? String(n) : null`, 60e3);
     await act(d, 'shrtoc', { v: i }); await wait(d, '.shr-lk', 60e3); await settled(d); await nap(2500);
     await pic(d, 'kifaya-text');
