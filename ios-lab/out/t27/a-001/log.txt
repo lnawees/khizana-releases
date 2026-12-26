@@ -127,3 +127,28 @@ ok   two fingers zoom: [{"top":3421,"w":631,"strokes":5,"live":0,"notes":2,"on":
 ok   the pen again, in the middle of the page: [{"top":2569,"w":493,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"},{"top":2569,"w":493,"strokes":6,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"}] (1862 ms)
 ok   a pen's strokes one after another: {"the pages alone":[5,2569,2569,2569,2569,2569,2569],"the document too":[5,2569,2569,2569,2569,2569,2569]} (22829 ms)
 ok   a tool chosen by a finger: it writes: [{"top":2569,"w":493,"strokes":16,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2569,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (5448 ms)
+ok   the tools closed: a finger only moves: [{"top":2569,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":1900,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (5120 ms)
+ok   closed and opened again: all of it is in the file: [{"top":1895,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"},"١٩",{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"}] (9769 ms)
+ok   a press with the tools never opened: [{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (1629 ms)
+all well
+memory: Khizana [26208]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [26551]: 64-bit    Footprint: 181 MB (16384 bytes per page) 
+12:01:49.837 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:02:16.097 ["resize","820x811"]
+12:02:25.681 ["resize","820x1123"]
+12:02:56.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:02:58.218 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:03:01.367 ["warn","[TAURI] Couldn't find callback id 828177286. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+12:03:01.369 ["warn","[TAURI] Couldn't find callback id 4285632008. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+12:03:01.863 ["warn","[TAURI] Couldn't find callback id 414496701. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+12:04:32.079 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:05:35.815 ["resize","820x811"]
+12:05:40.258 ["resize","820x1123"]
+12:05:45.174 ["resize","820x811"]
+12:05:48.350 ["resize","820x1123"]
+12:05:51.392 ["resize","820x811"]
+12:05:56.131 ["resize","820x1123"]
+12:05:59.500 ["resize","820x811"]
+12:06:02.122 ["resize","820x1123"]
+12:06:17.335 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+== killedlog
+ok   the program: 1 (10717 ms)
