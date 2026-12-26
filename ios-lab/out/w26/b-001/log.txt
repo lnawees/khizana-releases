@@ -79,3 +79,13 @@ ok   the page still moves: [0,1107] (4381 ms)
 1 failed
 memory: Khizana [55174]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [55274]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
 == home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل"]} (15266 ms)
+ok   a slow drag down the page: {"frames":147,"worst":210,"late":8,"from":0,"to":468,"back":0,"backBy":0,"big":[]} (3035 ms)
+ok   a flick: {"frames":179,"worst":145,"late":4,"from":468,"to":1107,"back":0,"backBy":0,"big":[[15,225],[17,194]]} (3233 ms)
+ok   a flick back: {"frames":180,"worst":175,"late":3,"from":1107,"to":0,"back":0,"backBy":0,"big":[[19,625]]} (3291 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (40 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (2961 ms)
+ok   the menu goes by a tap beside it: false (1188 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2603 ms)
+ok   the sheet pulled a little and let go: true (1584 ms)
+ok   download it: 3223 ms (3224 ms)
