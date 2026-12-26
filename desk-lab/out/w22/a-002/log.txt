@@ -1,0 +1,11 @@
++ export PYTHONIOENCODING=utf-8
++ PYTHONIOENCODING=utf-8
+++ cygpath -w D:/a/_temp/lab/bin/a-002/tools/win-sign.ps1
+++ cygpath -w D:/a/_temp/lab/pkg
++ env -u PSModulePath powershell -NoProfile -ExecutionPolicy Bypass -File 'D:\a\_temp\lab\bin\a-002\tools\win-sign.ps1' -Folder 'D:\a\_temp\lab\pkg'
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
++ mkdir -p 'C:\Users\runneradmin\AppData\Roaming/Khizana'
++ cp D:/a/_temp/lab/rel/desk-lab/files/library.sqlite 'C:\Users\runneradmin\AppData\Roaming/Khizana/library.sqlite'
++ w books
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh books
