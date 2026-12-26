@@ -9,7 +9,9 @@ const CLEAN = `const { S } = await import('/js/state.js'); const { render } = aw
 const EARS = `if (!window.__t) { window.__t = []; for (const k of ['touchstart', 'touchend', 'touchcancel', 'click']) window.addEventListener(k, (e) => __t.push(Math.round(performance.now()) + ' ' + k + (k === 'click' ? e.detail : '') + ' ' + (e.target.closest?.('[data-act]')?.dataset.act || e.target.nodeName)), true); } __t.length = 0; return 1`;
 const OPENERS = [['a book of the library’s', 'drhome', 'main .hm-tile[data-act=homeklib]:not([data-id="3442"])'], ['the side menu’s button', 'drhome', '[data-act=drawer]'], ['a menu’s button', 'mybooks', 'main [data-act=menu]'], ['the plus', 'mybooks', '.fab[data-act=add], [data-act=add]'], ['the copy to keep', 'settings', '[data-act=backupdlg]'], ['a book of mine', 'mybooks', 'main [data-act=open]']];
 export default (d) => {
-  const twice = (x, y, gap) => { const one = [{ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 50 }, { type: 'pointerUp', button: 0 }]; return d.fingers([d.at(x, y), ...one, { type: 'pause', duration: gap }, ...one]); };
+  // (two taps of one finger come at once, whatever pause is asked for between them: the second is another finger's, whose turn comes later)
+  const none = (ms) => ({ type: 'pause', duration: ms }), down = { type: 'pointerDown', button: 0 }, up = { type: 'pointerUp', button: 0 };
+  const twice = (x, y, gap) => d.fingers([d.at(x, y), down, none(50), up, none(gap), none(0), none(0), none(50), none(0)], [none(0), none(0), none(50), none(0), none(gap), d.at(x, y), down, none(50), up]);
   const page = async (p) => { await d.js(CLEAN); await nap(500); await act(d, p); await nap(1100); };
   return [
     ['home', async () => { await d.open(); await d.place(); await past(d); await nap(900); return 1; }],
