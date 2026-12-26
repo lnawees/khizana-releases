@@ -23,3 +23,12 @@ ok   scrolled: {"frames":348,"worst":139,"late":17,"from":26849,"to":32811,"back
 ok   turned upright: the same words: [["وأحسناصحبتهومنأحبانيفارقنامن",41,1180],["وأحسناصحبتهومنأحبانيفارقنامن",41,820]] (4504 ms)
 ok   and back on its side: ["وأحسناصحبتهومنأحبانيفارقنامن",41,1180] (4855 ms)
 ok   upright again: ["وأحسناصحبتهومنأحبانيفارقنامن",41,820] (3980 ms)
+ok   scrolled on, and turned again: [["ابنرسولاللهماالذيأخرجكعنحرمج",25,820],["ابنرسولاللهماالذيأخرجكعنحرمج",-11,1180]] (8238 ms)
+ok   left upright: [820,1123] (4384 ms)
+all well
+memory: Khizana [60366]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [60376]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (5786 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (5315 ms)
+ok   pulled a little: comes back: [{"frames":84,"way":[836,840,843,853,863,872,878,883,850,848,844,841,840,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1563 ms)
+ok   pulled down: goes: [{"frames":95,"way":[836,886,913,941,970,998,1027,1054,1081,1104,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1649 ms)
