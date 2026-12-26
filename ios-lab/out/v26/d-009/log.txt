@@ -122,3 +122,8 @@ ok   the first page and the last: [{"value":0,"max":400,"label":"م١ / ٤٠٠",
 ok   drawn quickly from far beside its circle: {"value":121,"max":400,"label":"١٢١ / ٤٠٠","page":121,"focus":false,"jump":"عُد إلى ص ٤٠٠ ","box":[116,690,236,30],"thumb":[277,705]} (3044 ms)
 ok   a flick up that begins on the line: {"page":[121,121],"value":[121,121],"went":0} (5822 ms)
 ok   a slow finger up from the line: {"page":[121,121],"value":[121,121],"went":0} (6082 ms)
+ok   a flick up that begins on its circle: {"page":[121,121],"value":[121,121],"went":0} (4012 ms)
+ok   a tap on the line, the finger slipping a little: {"value":304,"max":400,"label":"٣٠٤ / ٤٠٠","page":304,"focus":false,"jump":"عُد إلى ص ١٢١ ","box":[116,690,236,30],"thumb":[177,705]} (3097 ms)
+all well
+memory: Khizana [8335]: 64-bit    Footprint: 70 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [8360]: 64-bit    Footprint: 144 MB (16384 bytes per page) com.apple.WebKit.WebContent [89901]: 64-bit    Footprint: 152 MB (16384 bytes per page) 
+== pdfwrite
