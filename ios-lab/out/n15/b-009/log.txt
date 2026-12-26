@@ -1,2 +1,6 @@
 == boxes
 ok   a book, at a page of text: 1060 (23366 ms)
+ok   a word marked: ["جانبا",{"marks":[["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":""}] (9155 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":"لون التظليل «أنفسنا» إضافة ملاحظة إزالة التظليل "} (3745 ms)
+FAIL another colour: not there: [data-act=annrecolour]:not([aria-pressed=true]):not(.on):last-of-type «»
+FAIL a note written: waited 6000 ms: return !!document.querySelector('.selbar button')
