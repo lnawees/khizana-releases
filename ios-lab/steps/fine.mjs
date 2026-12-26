@@ -6,10 +6,10 @@ import path from 'node:path';
 import { nap } from '../tools/drive.mjs';
 import { past } from './look.mjs';
 
-/** Six pages of lines of letters. */
-function letters() {
+/** Pages of lines of letters. */
+export function letters(pages = 6) {
   const objs = [null, null, '<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>'], kids = [];
-  for (let p = 1; p <= 6; p++) {
+  for (let p = 1; p <= pages; p++) {
     const s = `BT /F1 13 Tf 18 TL 40 550 Td ${Array.from({ length: 28 }, (_, i) => `(Page ${p}, line ${i + 1}: every letter of it as sharp as the screen.) Tj T*`).join(' ')} ET`;
     objs.push(`<< /Length ${s.length} >>\nstream\n${s}\nendstream`); objs.push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 420 595] /Resources << /Font << /F1 3 0 R >> >> /Contents ${objs.length} 0 R >>`); kids.push(objs.length);
   }
