@@ -1,0 +1,10 @@
+samples 2369
+     2369 _CFRunLoopRunSpecificWithOptions [CoreFoundation]
+        2274 mach_msg2_trap [libsystem_kernel.dylib]
+        59 _XCopyParameterizedAttributeValue [AXRuntime]
+            48 -[NSObject(AXPrivCategory) _iosAccessibilityAttributeValue:forParameter:] [UIAccessibility]
+            47 -[NSObject(UIAccessibilityAutomation) _accessibilityUserTestingSnapshotWithOptions:] [UIAccessibility]
+             30 -[NSObject(UIAccessibilityAutomation) _accessibilityUserTestingSnapshotDescendantsWithAttributes:maxDepth:maxChildren:maxArrayCount:honorsModalViews:] [UIAccessibility]
+       33 __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__ [CoreFoundation]
+        28 WebCore::timerFired(__CFRunLoopTimer*, void*) [WebCore]
+        27 WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call() [WebCore]

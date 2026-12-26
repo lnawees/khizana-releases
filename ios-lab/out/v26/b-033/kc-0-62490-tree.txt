@@ -1,0 +1,14 @@
+samples 3369
+     3369 _CFRunLoopRunSpecificWithOptions [CoreFoundation]
+       3189 mach_msg_overwrite [libsystem_kernel.dylib]
+        3188 mach_msg2_trap [libsystem_kernel.dylib]
+      114 __CFRunLoopRun [CoreFoundation]
+      111 __CFRunLoopDoTimers [CoreFoundation]
+       110 __CFRUNLOOP_IS_CALLING_OUT_TO_A_TIMER_CALLBACK_FUNCTION__ [CoreFoundation]
+        106 WebCore::timerFired(__CFRunLoopTimer*, void*) [WebCore]
+        101 WTF::Detail::CallableWrapper<WebCore::ThreadTimers::setSharedTimer(WebCore::SharedTimer*)::$_0, void>::call() [WebCore]
+         75 WTF::Detail::CallableWrapper<WebCore::Timer::Timer<WebKit::RemoteLayerTreeDrawingArea, WebKit::RemoteLayerTreeDrawingArea>(WebKit::RemoteLayerTreeDrawingArea&, void (WebK
+         66 WebKit::RemoteLayerTreeDrawingArea::updateRendering() [WebKit]
+          65 WebKit::WebPage::updateRendering() [WebKit]
+        54 _XCopyParameterizedAttributeValue [AXRuntime]
+            38 -[NSObject(UIAccessibilityAutomation) _accessibilityUserTestingSnapshotWithOptions:] [UIAccessibility]
