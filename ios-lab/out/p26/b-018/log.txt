@@ -7,3 +7,15 @@ ok   after a finger on nothing:
      DownArrow: [true,"BODY"] [] [[0,"","visible"],[0,"","visible"]]
      PageDown: [true,"BODY"] [] [[0,"","visible"],[0,"","visible"]]
      Tab: [true,"BODY"] [] [[0,"","visible"],[0,"","visible"]] (5133 ms)
+ok   a book, opened by the page itself: 
+     DownArrow: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     PageDown: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+      : [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     LeftArrow: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]]
+     RightArrow: [true,"BODY"] [] [[4689,"٥ / ٩٥","visible"],[4689,"٥ / ٩٥","visible"]] (20642 ms)
+ok   after a finger in the middle of it: 
+     DownArrow: [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]]
+     PageDown: [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]]
+      : [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]]
+     LeftArrow: [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]]
+     RightArrow: [true,"BODY"] [] [[4689,"","visible"],[4689,"","visible"]] (9365 ms)
