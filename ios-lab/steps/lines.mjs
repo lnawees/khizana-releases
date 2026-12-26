@@ -6,7 +6,7 @@ import { nap } from '../tools/drive.mjs';
 import { toBook } from './reader.mjs';
 
 const DOC = process.env.DOC || `${process.env.KZ || '/home/user/khizana'}/core/tests/fixtures/press/plain.txt`;
-const ALL = `const out = [], all = [...document.querySelectorAll('.pl')].filter((e) => e.getClientRects().length && !e.closest('.pg[data-n]')); let full = 0;
+export const ALL = `const out = [], all = [...document.querySelectorAll('.pl')].filter((e) => e.getClientRects().length && !e.closest('.pg[data-n]')); let full = 0;
   for (const e of all) { const q = e.parentElement.getBoundingClientRect(); let L = 0, R = 0, l = 1e9, t = ''; for (const x of e.querySelectorAll('span, b, mark, i')) for (const c of x.getClientRects()) { if (!c.width) continue; l = Math.min(l, c.left); if (q.left - c.left > L) { L = q.left - c.left; t = x.textContent.slice(-14); } if (c.right - q.right > R) R = c.right - q.right; }
     const filled = e.nextElementSibling?.classList.contains('pl') && getComputedStyle(e).textAlign !== 'center', short = filled && l < 1e9 ? l - q.left : 0; if (filled) full++;
     if (L > 0.6 || R > 0.6 || short > 0.9 && short < 14) out.push([+L.toFixed(1), +R.toFixed(1), +short.toFixed(1), e.querySelectorAll('.ks').length, t, e.innerText.slice(0, 40)]); }

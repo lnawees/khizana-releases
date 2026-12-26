@@ -1,6 +1,6 @@
 // The screen turned while a book's pages still glide: the words at their head stay there, on the page they were (RDR-11).
 import { nap } from '../tools/drive.mjs';
-import { toBook } from './reader.mjs';
+import { flowing, toBook } from './reader.mjs';
 
 // (each frame: how wide the pages are, and which page is at their head, with how much of it gone by)
 const WATCH = `window.__rec = []; cancelAnimationFrame(window.__recs || 0);
@@ -21,7 +21,7 @@ export default (d) => {
     return r;
   };
   return [
-    ['a book', async () => { await toBook(d); await nap(900); await d.js(`const { gotoPage } = await import('/js/reader.js'); await gotoPage((await import('/js/state.js')).S.reader.part, 40, true); return 1`); await nap(1800); return d.js('return [innerWidth, innerHeight]'); }],
+    ['a book', async () => { await toBook(d); await flowing(d); await nap(900); await d.js(`const { gotoPage } = await import('/js/reader.js'); await gotoPage((await import('/js/state.js')).S.reader.part, 40, true); return 1`); await nap(1800); return d.js('return [innerWidth, innerHeight]'); }],
     ['at once', one(60, 1, 'LANDSCAPE')],
     ['and back at once', one(60, 1, 'PORTRAIT')],
     ['half a second later', one(500, 1, 'LANDSCAPE')],

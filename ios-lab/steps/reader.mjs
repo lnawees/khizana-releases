@@ -17,8 +17,10 @@ export async function toBook(d, words = '') {
   const ms = Date.now() - t; await nap(900);
   return ms;
 }
+/** The book as one long page (a monkey may have left it page by page). */
+export const flowing = async (d) => { if (await d.js(`const { S } = await import('/js/state.js'); if (S.scroll) return false; (await import('/js/actions.js')).actions.scrollmode(); return true`)) await nap(1500); };
 export default (d) => [
-  ['open a book', async () => { const ms = await toBook(d); await d.shot('reader'); return { ms, at: await d.js(AT) }; }],
+  ['open a book', async () => { const ms = await toBook(d); await flowing(d); await d.shot('reader'); return { ms, at: await d.js(AT) }; }],
   ['its lines', async () => {
     // (RDR-34: none past its page, and the letters stretched joined to their word: an older system cannot, and stretches none)
     const r = await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 11, true); await new Promise((f) => setTimeout(f, 2500));
