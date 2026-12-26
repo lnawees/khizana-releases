@@ -1,0 +1,24 @@
+// (the lab's build only: never in the repository of the app)
+(() => {
+  const H = 'http://127.0.0.1:9200', nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
+  const send = (p, b) => fetch(`${H}${p}?d=mac`, { method: 'POST', body: JSON.stringify(b) }).catch(() => {});
+  // (USE-2: a copy under test is nobody's: it reports nothing)
+  try { const u = JSON.parse(localStorage.getItem('khizana.usage') || '{}'); u.off = true; localStorage.setItem('khizana.usage', JSON.stringify(u)); } catch { /* storage off */ }
+  for (const k of ['log', 'info', 'warn', 'error']) { const was = console[k]; console[k] = (...a) => { was.apply(console, a); send('/log', [k, ...a.map((x) => String(x?.stack || x).slice(0, 1500))]); }; }
+  addEventListener('error', (e) => send('/log', ['ERROR', e.message, `${e.filename}:${e.lineno}`, String(e.error?.stack || '').slice(0, 1500)]));
+  addEventListener('unhandledrejection', (e) => send('/log', ['REJECTED', String(e.reason?.stack || e.reason?.message || e.reason).slice(0, 1500)]));
+  send('/log', ['page began', location.href, navigator.userAgent, `${innerWidth}x${innerHeight} dpr ${devicePixelRatio}`, `KHIZANA_MAC ${window.KHIZANA_MAC}`, document.visibilityState]);
+  document.addEventListener('visibilitychange', () => send('/log', [document.visibilityState, `${innerWidth}x${innerHeight}`]));
+  (async () => {
+    for (;;) {
+      try {
+        const r = await fetch(`${H}/next?d=mac`);
+        if (r.status !== 200) { if (r.status !== 204) await nap(500); continue; }
+        const { id, code } = await r.json();
+        let out;
+        try { out = { id, ok: true, v: await (0, eval)(`(async () => { ${code}\n })()`) }; } catch (e) { out = { id, ok: false, e: `${e?.message || e} ${String(e?.stack || '').slice(0, 600)}` }; }
+        await fetch(`${H}/done?d=mac`, { method: 'POST', body: JSON.stringify(out) });
+      } catch { await nap(700); }
+    }
+  })();
+})();
