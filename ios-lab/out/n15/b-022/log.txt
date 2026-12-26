@@ -145,3 +145,4 @@ ok   asleep at «_beginLiveResize»: {"was":{"inner":"810x1060","doc":810,"view"
      asleep 2146 ms after: didCompleteSnapshotSequence
 ok   asleep at «didCompleteSnapshotSequence»: {"was":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5906337,"vis":"visible"},"at":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5906337,"vis":"visible"}} (38451 ms)
      asleep 2330 ms after: view visibility state changed 1 -> 0
+ok   asleep at «view visibility state changed 1 -> 0»: {"was":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5945057,"vis":"visible"},"at":{"inner":"810x1060","doc":810,"view":"reader","idx":41,"dy":141,"born":5945057,"vis":"visible"}} (41448 ms)
