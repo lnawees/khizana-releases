@@ -52,3 +52,8 @@ ok   a slow drag down the page: {"frames":99,"worst":467,"late":26,"from":0,"to"
 ok   a flick: {"frames":169,"worst":350,"late":8,"from":467,"to":1126,"back":0,"backBy":0,"big":[[24,319],[25,340]]} (3472 ms)
 ok   a flick back: {"frames":177,"worst":252,"late":8,"from":1126,"to":0,"back":0,"backBy":0,"big":[[24,211],[25,625],[26,290]]} (3507 ms)
 ok   the covers’ row moved by a finger: hrow hm-row 0 (25 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"390x763","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (2675 ms)
+ok   the menu goes by a tap beside it: false (1264 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"390x763","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (3502 ms)
+ok   the sheet pulled a little and let go: true (1590 ms)
+ok   download it: 5996 ms (5997 ms)
