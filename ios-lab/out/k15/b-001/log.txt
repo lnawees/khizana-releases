@@ -111,3 +111,12 @@ ok   at rest nothing moves: [["نفس المهموم\n",106],["نفس المهم
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (5032 ms)
 ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (8146 ms)
 ok   turn it by a swipe: ["? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في ","? | م٢ نفس المهموم في مصيبة سيدنا الحسين المظلوم الشابك : ٩٦٤ - "] (3002 ms)
+ok   three more, quickly: ? | مولده وحياته : ١ ترجمة المؤلف بِسْمِ اللَّهِ الرَّحْمنِ الرّ (4760 ms)
+ok   a swipe taken back: stays (3466 ms)
+ok   hold a word: {"held":"السيد احم","sel":{"s":"السيد","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (3749 ms)
+ok   copy: {"s":"","toast":""} (2755 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1524 ms)
+ok   back to one long page: ? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (6383 ms)
+all well
+memory: Khizana [29070]: 64-bit    Footprint: 68 MB (4096 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [29311]: 64-bit    Footprint: 84 MB (4096 bytes per page) 
+== slide
