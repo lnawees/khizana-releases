@@ -1,0 +1,28 @@
+11:45  up 3 mins, 1 user, load averages: 23.44 34.91 17.42
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     3939.
+Pages active:                                 171233.
+Pages inactive:                               177632.
+Pages speculative:                              5605.
+Pages throttled:                                   0.
+Pages wired down:                              61738.
+Pages purgeable:                                 209.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+_trustd           3541  20.8  0.7 488863872  48096   ??  Us   11:45AM   0:00.39 /usr/libexec/ValidUpdater
+runner            3284  20.3  0.8 489610128  56416   ??  S<   11:45AM   0:05.23 node rel/ios-lab/lab.mjs t27
+root              3586  18.6  0.4 488789808  31856   ??  Ss   11:45AM   0:00.12 /System/Library/PrivateFrameworks/SystemMigration.framework/Resources/systemmigrationd
+root               135  13.7  0.3 488786320  20528   ??  Ss   11:42AM   0:06.74 /usr/libexec/opendirectoryd
+root               123   6.0  0.5 488802624  40256   ??  Us   11:42AM   0:16.55 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+root               242   5.8  0.3 488787824  19456   ??  Ss   11:42AM   0:02.64 /usr/libexec/storagekitd
+root              3587   5.6  0.2 488777808  13088   ??  Ss   11:45AM   0:00.03 /System/Library/CoreServices/iconservicesagent runAsRoot
+_mds_stores        477   4.6  2.4 492168064 172960   ??  Ss   11:42AM   0:24.65 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root                99   2.8  0.2 488746400  12416   ??  Ss   11:42AM   0:05.93 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+root                 1   2.5  0.3 488719552  20176   ??  Ss   11:42AM   0:09.22 /sbin/launchd
+runner             417   2.4  0.7 490659024  50576   ??  U    11:42AM   0:02.89 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotli
+runner            3607   2.3  0.0 488782272   2176   ??  S<s  11:45AM   0:00.01 bash /tmp/lab/bin/s-001/run.sh
+root               193   2.3  0.4 489005056  32528   ??  Us   11:42AM   0:05.09 /usr/libexec/mobileassetd
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
