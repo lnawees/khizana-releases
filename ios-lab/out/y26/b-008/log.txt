@@ -6,3 +6,7 @@ FAIL brought back: waited 20000 ms: const { S } = await import('/js/state.js'); 
 FAIL into the library: not there: [data-act=dorestore] «»
 FAIL a book’s own cover: the system shows none of Photo Library,مكتبة الصور 
 FAIL the first picture: no pictures seen
+ok   «مشاركة»: ["",["shown",820,1123]] (28409 ms)
+5 failed
+memory: Khizana [69137]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [69142]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== slide
