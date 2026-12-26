@@ -267,3 +267,13 @@ ok   as it stands: {"can":true,"size":1,"pz":"","words":[376.6,415,260.9,34],"pa
 ok   bigger by two fingers: {"was":[376.6,415,260.9,34],"frames":180,"late":12,"worst":354,"jump":1,"back":0,"seen":["0 0 415 377","480 0 415 377","913 0 415 377","1330 0 415 377","1758 0 415 377","1948 0 415 377","2214 1.14 414 401","2433 1.32 413 433","2647 1.46 413 458","3201 0 413 448","3464 0 413 448","3681 0 413 448","3898 0 413 448","4115 0 413 448","4283 0 413 448"],"now":{"can":true,"size":1.54,"pz":"1.54","words":[447.7,413.3,401.7,52],"page":[-93,1232],"wide":true,"left":-319,"top":7881,"tr":"","idx":12}} (7423 ms)
 ok   bigger: {"can":true,"size":1.54,"pz":"1.54","words":[447.7,413.3,401.7,52],"page":[-93,1232],"wide":true,"left":-319,"top":7881,"tr":"","idx":12} (637 ms)
 ok   moved sideways: [-319,-392,12,12] (3250 ms)
+ok   down and up by flicks: [{"frames":425,"worst":181,"late":12,"from":7879,"to":13150,"back":0,"backBy":0,"big":[]},{"frames":355,"worst":170,"late":8,"from":13150,"to":9498,"back":0,"backBy":0,"big":[]}] (15323 ms)
+ok   a word held in it: {"held":{"x":780,"y":294.953125,"t":"وآله وسلم أتبكونه ولا"},"sel":{"s":"ولا","words":[968,269,34,52],"bar":[140,1050,540,61]}} (3172 ms)
+ok   let go:  (1472 ms)
+ok   smaller by two fingers: {"was":[543.7,-1203.7,401.7,52],"frames":176,"late":12,"worst":201,"jump":63,"back":2,"seen":["0 0 -1204 544","459 0 -1204 544","909 0 -1204 544","1326 0 -1204 544","1742 0 -1204 544","2006 0.961 -1141 520","2233 0.7532 -803 407","2447 0.5649 -498 367","2892 0 -369 389","3109 0 -369 389","3326 0 -369 389","3542 0 -369 389","3759 0 -369 389","3977 0 -369 389","4077 0 -369 389"],"now":{"can":true,"size":0.77,"pz":"0.77","words":[389.3,-369.3,200.9,27],"page":[102,616],"wide":false,"left":0,"top":4349,"tr":"","idx":13}} (4180 ms)
+ok   smaller: {"can":true,"size":0.77,"pz":"0.77","words":[389.3,-369.3,200.9,27],"page":[102,616],"wide":false,"left":0,"top":4349,"tr":"","idx":13} (586 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[376.6,-499,260.9,34],"page":[10,800],"wide":false,"left":0,"top":5775,"tr":"","idx":13} (769 ms)
+all well
+memory: Khizana [43653]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [43712]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== sideways
+ok   a book: 579 (12400 ms)
