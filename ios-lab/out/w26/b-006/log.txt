@@ -26,3 +26,8 @@ ok   and back, going up: {"widths":[750,402],"before":42.92,"first":42.98,"end":
 ok   a second and a half later: {"widths":[402,750],"before":44.86,"first":44.85,"end":44.85,"far":[44.89,228],"speed":0.11,"frames":326} (7482 ms)
 ok   and back: {"widths":[750,402],"before":43.45,"first":43.45,"end":43.45,"far":[43.44,329],"speed":-0.05,"frames":342} (8676 ms)
 ok   at rest: {"widths":[402,750],"before":45.28,"first":45.28,"end":45.27,"far":[45.27,352],"speed":0,"frames":559} (11985 ms)
+ok   and back at rest: {"widths":[750,402],"before":47,"first":47,"end":47,"far":[47,0],"speed":0,"frames":566} (13083 ms)
+all well
+memory: Khizana [4084]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [4097]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":457,"at":"٤١ / ٩٥ | المقصد الثاني في وصف موقف النزال وما يقرب من تلك الحال ٣٩ ثم"} (14053 ms)
