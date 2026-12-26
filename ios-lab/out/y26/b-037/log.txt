@@ -12,3 +12,9 @@ all well
 memory: Khizana [72825]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [72872]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
 == reader
 ok   open a book: {"ms":667,"at":"١٥٦ / ٢٨١ | منهج علم الفقه – ٢-مراجع النحو ١٤٩ 3- التصريف الملوكي ابن جن"} (13929 ms)
+ok   its lines: {"lines":257,"stretched":84,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3732 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اصول البحث الشيخ عبد الهادي ال","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٥ ","jumpclose:إخفاء «عُد إلى ص ١٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٢٨١","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ✓","fitpage:صفحة كاملة "]} (24 ms)
+ok   down slowly: {"frames":129,"worst":139,"late":6,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2437 ms)
+ok   down with a flick: {"frames":199,"worst":93,"late":4,"from":277,"to":2084,"back":0,"backBy":0,"big":[]} (3542 ms)
+ok   and five more, one after the other: {"frames":520,"worst":244,"late":29,"from":2084,"to":13808,"back":0,"backBy":0,"big":[[39,319],[64,183],[202,208],[272,174]]} (11265 ms)
+ok   where: ? | اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد (780 ms)
