@@ -21,3 +21,10 @@ FAIL [data-act=homebundle] for 700 ms: not there: [data-act=homebundle] «»
 ok   [data-act=homeklib] for 700 ms: {"view":"library","menu":null,"ctx":null,"dialog":"book","drawer":false} (4042 ms)
 FAIL [data-act=qtool] for 700 ms: not there: [data-act=qtool] «»
 ok   what the held cover opened: {"view":"library","menu":null,"ctx":null,"dialog":"book","drawer":false} (616 ms)
+FAIL .ab-wins, [data-act=winnew] for 700 ms: not there: .ab-wins, [data-act=winnew] «»
+ok   home again: {"view":"library","menu":null,"ctx":null,"dialog":"book","drawer":false} (851 ms)
+3 failed
+memory: Khizana [30546]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 129 MB com.apple.WebKit.WebContent [30573]: 64-bit    Footprint: 156 MB (16384 bytes per page) 
+== turn
+ok   home upright: [820,1123,"touchsel android ios phone ptr-top"] (12976 ms)
+ok   on its side: {"cls":"touchsel android ios ptr-top has-rail wbar","size":"1180x763","zoom":1,"top":0,"acts":["winto:الرئيسية ","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:الإشعارات","night:الوضع الليلي","menu:المزيد","open:تابع قراءة مقتل الحسين","open:تابع القراءة","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:جديد الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","soon:المزيد ","settings:الإعدادات "]} (4344 ms)
