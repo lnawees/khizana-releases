@@ -101,3 +101,5 @@ ok   home upright: [390,763,"touchsel android ios phone ptr-top"] (14004 ms)
 ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"750x369","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة نفس المهموم في مصيب","open:تابع القراءة","homeklaball:عرض الكل"]} (4731 ms)
 FAIL my books: not there: [data-act=mybooks] «»
 ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"750x369","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (3600 ms)
+ok   scrolled: {"frames":422,"worst":819,"late":18,"from":5911,"to":239990,"back":0,"backBy":0,"big":[[69,234079]]} (13077 ms)
+ok   turned upright: the same words: [["أقول:رويعنعقيلةالهاشميينزينب",118,750],["أقول:رويعنعقيلةالهاشميينزينب",118,390]] (16280 ms)
