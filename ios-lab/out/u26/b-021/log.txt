@@ -165,3 +165,5 @@ ok   a tap: its bars: {"page":[820,1153],"screen":[820,1180],"cls":"touchsel and
 ok   upright: a book, «صفحة كاملة»: {"page":[820,1153],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull","calm":false,"fit":true,"scroll":false} (4175 ms)
 ok   upright: a book read by scrolling: {"page":[820,1128],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mbars","calm":false,"fit":false,"scroll":true} (4985 ms)
 ok   on its side: a book: {"page":[1180,768],"screen":[820,1180],"cls":"touchsel android ios fixed wbar","calm":false,"fit":false,"scroll":true} (5879 ms)
+ok   on its side: «ملء الشاشة»: {"page":[1180,793],"screen":[820,1180],"cls":"touchsel android ios fixed calm","calm":true,"fit":false,"scroll":true} (4415 ms)
+ok   on its side: the Quran, «ملء الشاشة»: {"page":[1180,793],"screen":[820,1180],"cls":"touchsel android ios fixed calm","calm":true,"fit":false,"scroll":true} (6622 ms)
