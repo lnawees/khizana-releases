@@ -1,3 +1,18 @@
 System Integrity Protection status: disabled.
 19:22  up 8 mins, 1 user, load averages: 19.81 22.20 15.12
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+19:23  up 8 mins, 1 user, load averages: 17.22 21.48 15.03
+ %CPU %MEM ELAPSED COMM
+247.3 20.7   00:36 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+  2.1  0.5   03:00 node
+  0.9  0.3   07:48 /usr/libexec/secd
+  0.8  0.4   06:48 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd4166663879
+  0.5  0.6   06:44 /Users/runner/actions-runner/cached/bin/Runner.Worker
+  0.5  0.4   07:11 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  0.4  0.9   02:48 /System/Library/PrivateFrameworks/HelpData.framework/Versions/A/Resources/helpd
+  0.4  0.3   07:50 /usr/libexec/nsurlsessiond
+  0.4  0.6   03:21 node
+  0.2  0.0   00:21 bash
+  0.2  0.4   07:54 /usr/libexec/dasd
+appium-webdriveragent-17.7.1.tgz
+wda 17.7.1
