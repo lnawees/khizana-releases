@@ -12,3 +12,7 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [90626]: 64-bit    Footprint: 109 MB (16384 bytes per page)     phys_footprint: 109 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [90789]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
 == frames
+     asked: null
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (22367 ms)
+ok   home (1227 ms)
+ok   the side menu: ["opens 12 | 1 50 34 17 18 14 17 21 13 17   goes 7 | 0 7 33 17 16 17 17 17 16 17","opens 7 | 3 54 19 31 16 17 17 16 19 15   goes 4 | 0 10 15 19 16 17 14 17 23 10","opens 7 | 0 41 17 17 17 16 17 18 17 16   goes 6 | 1 8 16 17 17 16 20 17 12 18"] (5901 ms)
