@@ -19,3 +19,9 @@ memory: Khizana [85608]: 64-bit    Footprint: 67 MB (16384 bytes per page)     p
 == seltap
 ok   the Quran, page 5: [402,778] (8439 ms)
 ok   a chosen verse tapped for 60 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","65 pointerup mw","66 click mw","66 touchend mw","80 selectionchange 0"],"sel":0,"bars":"main"} (4558 ms)
+ok   a chosen verse tapped for 160 ms: {"was":329,"ev":["0 pointerdown mw","1 touchstart mw","162 pointerup mw","162 click mw","162 touchend mw","163 selectionchange 0"],"sel":0,"bars":"main"} (4632 ms)
+ok   the margin tapped: {"was":329,"ev":["0 pointerdown mtext","0 touchstart mtext","65 pointerup mtext","65 touchend mtext","100 mousedown mtext","101 mouseup mtext","101 click mtext","101 selectionchange 0"],"sel":0,"bars":"main"} (3980 ms)
+ok   words chosen in a book, tapped: {"was":"بن","ev":["0 pointerdown SPAN","0 touchstart SPAN","64 pointerup SPAN","64 touchend SPAN"],"sel":2,"bars":"main"} (17255 ms)
+all well
+memory: Khizana [90564]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [90581]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== grab
