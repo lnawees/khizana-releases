@@ -10,6 +10,6 @@ export default (d) => [
   ['its pages turned', async () => { const w = [await d.js(AT)]; for (let i = 0; i < 4; i++) { await d.draw([[100, 400], [320, 405, 140]]); await nap(900); w.push((await d.js(AT))[1]); } await nap(900); await d.shot('turned'); return w; }],
   ['a tap: the bars', async () => { await d.tap(200, 420); await nap(900); await d.shot('bars'); return [await d.js(AT), (await d.js(LOOK)).acts]; }],
   ['a verse held', async () => { await d.press(200, 380, 800); await nap(1200); await d.shot('verse'); return d.js(SHOWN); }],
-  ['what it opens', async () => { const l = (await d.js(LOOK)).acts; const a = l.find((x) => /القراءات|التفسير/.test(x)); if (!a) return l; await d.tapOn(`[data-act=${a.split(':')[0]}]`); await nap(3500); await d.shot('tafsir'); return [a, await d.js(SHOWN)]; }],
+  ['what it opens', async () => { const l = (await d.js(LOOK)).acts; const a = l.find((x) => /القراءات|التفسير/.test(x)); if (!a) return l; await (a.startsWith('BUTTON:') ? d.tapOn('button', 'التفسير') : d.tapOn(`[data-act=${a.split(':')[0]}]`)); await nap(3500); await d.shot('tafsir'); return [a, await d.js(SHOWN)]; }],
   ['back', async () => { await d.draw([[401, 420], [340, 424, 90], [200, 430, 90]], 0, 8); await nap(1200); await d.shot('back'); return d.js(AT); }],
 ];
