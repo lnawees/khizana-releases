@@ -18,10 +18,10 @@ export default (d) => [
       if (way === 'shelf') { await act(d, 'newshelf'); await nap(1400); } else {
         await d.js(`const b = document.createElement('div'); b.id = 'labbox'; b.style.cssText = 'position:fixed;inset:0;background:#fff;z-index:99999'; b.innerHTML = '<input style="position:absolute;left:20px;bottom:90px;width:300px;height:40px;font-size:18px;border:1px solid"><button style="position:absolute;left:40px;bottom:20px;width:90px;height:40px">x</button>'; document.body.append(b); return 1`); await nap(300); await d.tapOn('#labbox input'); await nap(1400); }
       const p = await d.where(way === 'shelf' ? '.overlay [data-act=closedialog]' : '#labbox button');
-      const at = stamp(), t0 = await d.js(EARS), type0 = Date.now(); await d.type(i % 2 ? 'كتب الفقه' : 'abc def'); const typed = Date.now() - type0; await nap(w); await d.tap(p.x, p.y); await nap(900);
+      const at = stamp(), t0 = await d.js(EARS), type0 = Date.now(); await d.type(i % 2 ? 'كتب الفقه' : 'abc def'); const typed = Date.now() - type0; await nap(w); const q = await d.where(way === 'shelf' ? '.overlay [data-act=closedialog]' : '#labbox button'); await d.tap(q.x, q.y); await nap(900);
       const l = await d.js('return __l'), ok = l.some((x) => x[1] === 'touchstart');
       heard.push(`${w}:${ok ? 1 : 0}`);
-      if (!ok || told < 2) { told++; console.log(`  -- ${way} ${i} ${w}: ${ok ? 'heard' : 'LOST'}; typing took ${typed}; ${l.map((x) => `${x[0] - t0} ${x[1]}`).join(', ')}\n${said(d, at)}`); }
+      if (!ok || told < 2) { told++; console.log(`  -- ${way} ${i} ${w}: ${ok ? 'heard' : 'LOST'}; typing took ${typed}; the place before ${Math.round(p.y + d.off.y)}, after ${Math.round(q.y + d.off.y)}; ${l.map((x) => `${x[0] - t0} ${x[1]}`).join(', ')}\n${said(d, at)}`); }
       if (!ok) await d.shot(`${way}-${i}-${w}-lost`);
     }
     return heard.join(' '); }]),

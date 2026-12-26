@@ -20,11 +20,12 @@ export default (d) => [
       await d.js(`document.activeElement?.blur(); document.querySelector('#labbox')?.remove(); return 1`); await nap(1000);
       await d.js(`const b = document.createElement('div'); b.id = 'labbox'; b.style.cssText = 'position:fixed;inset:0;background:#fff;z-index:99999'; b.innerHTML = '<${o.tag || 'input'} ${o.attr || ''} style="position:absolute;left:20px;bottom:${(o.up || 40) + 60}px;width:300px;height:40px;font-size:18px;border:1px solid"></${o.tag || 'input'}><button style="position:absolute;left:40px;bottom:${(o.up || 40) - 20}px;width:90px;height:40px">x</button>'; document.body.append(b); return 1`); await nap(300);
       await d.tapOn(`#labbox ${o.tag || 'input'}`); await nap(1500);
-      const p = await d.where('#labbox button'); await d.js(EARS);
+      await d.until('return innerHeight < 600', 8e3).catch(() => heard.push('NO KEYBOARD')); await nap(500); await d.js(EARS);
       if (o.keys) { for (const k of 'asd') await d.tap(KEYS[k][0] - d.off.x, KEYS[k][1] - d.off.y); } else await d.type('abc def');
-      await nap(w); await d.tap(p.x, p.y); await nap(700);
+      await nap(w); const p = await d.where('#labbox button'); await d.tap(p.x, p.y); await nap(700);
       const l = await d.js(`return [__l.length, document.querySelector('#labbox ${o.tag || 'input'}').value, innerHeight - ${p.y}]`);
-      heard.push(`${w}:${l[0] ? 1 : 0}`); v.push(l[1]); if (!i && w === WAITS[0]) await d.shot(way.replace(/[^a-z0-9]+/g, '-'));
+      let again = ''; if (!l[0]) { await d.tap(p.x, p.y); await nap(500); again = `(${Math.round(p.y + d.off.y)}, again ${await d.js('return __l.length')})`; }
+      heard.push(`${w}:${l[0] ? 1 : 0}${again}`); v.push(l[1]); if (!i && w === WAITS[0]) await d.shot(way.replace(/[^a-z0-9]+/g, '-'));
     }
     return `${heard.join(' ')}   ${[...new Set(v)].join('|')}`; }]),
 ];
