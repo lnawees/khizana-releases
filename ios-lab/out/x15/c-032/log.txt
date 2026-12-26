@@ -33,3 +33,11 @@ FAIL pulled down: goes: page: null is not an object (evaluating 'document.queryS
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:19:55
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3482 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7745 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0}] (2835 ms)
+FAIL all the books, and back from the edge: not there: [data-act=allbooks] «»
+FAIL from the edge a little: stays: not there: [data-act=allbooks] «»
+ok   a flick through all the books: {"frames":373,"worst":48,"late":3,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (6329 ms)
+ok   what stands there: {"top":0,"pics":[320,320,900,640,320,320,600,320,320,82,82,320,320,82,320,82,82,320,82,320,82]} (912 ms)
+5 failed
