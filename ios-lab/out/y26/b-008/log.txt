@@ -122,3 +122,6 @@ ok   B6, ended 2400 ms after: {"killed":1,"took":3060,"was":{"inner":"820x1123",
 all well
 memory: Khizana [7599]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [8570]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
 == killed
+ok   a book: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-65,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798256960223,"born":1798256962802} (14661 ms)
+ok   out of sight, ended, seen again: {"ms":3839,"was":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-67,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798256960223,"born":1798256962802},"at":{"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-71,"n":-1,"back":"","wins":["*here"],"words":"٣٨ اللهوف في قتلى الطفوف ذي الحجة سنة ستين قبل أن يعلم بقتل ","run":1798256960223,"born":1798256982239}} (14708 ms)
+ok   and it answers a finger: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":47,"dy":3,"n":-1,"back":"","wins":["*here"],"words":"٣٨ اللهوف في قتلى الطفوف ذي الحجة سنة ستين قبل أن يعلم بقتل ","run":1798256960223,"born":1798256982239} (4196 ms)
