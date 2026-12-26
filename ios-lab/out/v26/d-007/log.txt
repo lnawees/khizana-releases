@@ -307,3 +307,6 @@ ok   a quick flick from the edge, 130 ms: ["back","page netphone","page home"] (
 ok   an easy one, 260 ms: ["back","page netphone","page home"] (10550 ms)
 ok   slow and far, 700 ms: ["back","page netphone","page home"] (17357 ms)
 ok   bowed down: ["back","page netphone","page home"] (15238 ms)
+ok   from 8 px inside: ["back","page netphone","page home"] (10114 ms)
+ok   from 16 px inside: ["back","page netphone","page home"] (10199 ms)
+ok   a little and let go: stays: ["STAYS","page netphone","page netphone"] (12047 ms)
