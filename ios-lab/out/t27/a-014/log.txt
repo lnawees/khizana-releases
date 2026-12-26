@@ -115,3 +115,11 @@ ok   drhome, again:
 all well
 memory: Khizana [22973]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [23188]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
 == pdfwrite
+     asked: null
+ok   the reader: it was here (21082 ms)
+ok   no marks on it from before: none left (55 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF"],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (8786 ms)
+ok   «اكتب»: {"top":2295,"marks":0,"tool":"mark","drawing":true,"undo":true} (2287 ms)
+ok   the page: {"top":2295,"w":808,"strokes":0,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"} (28 ms)
+ok   the pen by a finger: [{"top":2295,"w":808,"strokes":0,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2295,"w":808,"strokes":1,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (5000 ms)
+ok   two quick dots: [{"top":2295,"w":808,"strokes":1,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2295,"w":808,"strokes":3,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (3233 ms)
