@@ -114,3 +114,14 @@ FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
 FAIL further on: page: null is not an object (evaluating 'S.reader.part') @
 FAIL its footnotes: page: null is not an object (evaluating 'S.reader.part') @
 ok   a prayer: {"lines":219,"full":180,"past":0,"short":0,"most":[]} (3442 ms)
+FAIL the press: /session/C0B57792-6B06-4EEC-9097-89B37FC21F54/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+5 failed
+memory: Khizana [61872]: 64-bit    Footprint: 108 MB (4096 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [61908]: 64-bit    Footprint: 98 MB (4096 bytes per page) 
+06:29:36.153 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:29:45.578 ["resize","810x740"]
+06:29:50.832 ["resize","810x1060"]
+06:29:55.191 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:31:49.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:33:09.372 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:34:03.354 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+== whole
