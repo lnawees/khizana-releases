@@ -1,0 +1,9 @@
+21:44  up 7 mins, 1 user, load averages: 19.94 20.49 13.17
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 54.3  0.6   00:27 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild -downloadPlatform iOS -buildVersion 16.4
+ 31.2  0.8   00:22 /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+ 30.9  2.6   00:16 /usr/local/opt/ruby@3.3/bin/ruby /usr/local/opt/ruby@3.3/bin/gem outdated
+ 29.7  0.0   00:02 /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -print-target-info
+ 29.2  0.0   00:01 diskutil info disk1
+ 25.7  0.1   00:01 /System/Library/PrivateFrameworks/AOSKit.framework/Helpers/AOSHeartbeat.app/Contents/MacOS/AOSHeartbeat
