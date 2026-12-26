@@ -145,3 +145,5 @@ ok   its lines: {"lines":232,"stretched":0,"joins":false,"w":[79.58984375,137.5]
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين أبو مخنف الأزدي (ت","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص م١٢ ","jumpclose:إخفاء «عُد إلى ص م١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٣٩٦","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (27 ms)
 ok   down slowly: {"frames":126,"worst":371,"late":12,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3441 ms)
 ok   down with a flick: {"frames":121,"worst":797,"late":12,"from":282,"to":2090,"back":0,"backBy":0,"big":[[49,190],[51,322],[54,293],[59,341]]} (4721 ms)
+ok   and five more, one after the other: {"frames":381,"worst":1985,"late":55,"from":2090,"to":14307,"back":0,"backBy":0,"big":[[54,364],[57,556],[59,256],[63,317],[66,292],[129,602]]} (29507 ms)
+ok   where: ? | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو (1247 ms)
