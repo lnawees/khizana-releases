@@ -17,3 +17,7 @@ ok   [data-act=allbooks] for 600 ms: {"view":"online","menu":null,"ctx":null,"di
 ok   [data-act=allbooks] for 900 ms: {"view":"online","menu":null,"ctx":null,"dialog":null,"drawer":false} (5426 ms)
 ok   [data-act=allbooks] for 1400 ms: {"view":"online","menu":null,"ctx":null,"dialog":null,"drawer":false} (5451 ms)
 ok   pictures: 1 (5245 ms)
+FAIL [data-act=homebundle] for 700 ms: not there: [data-act=homebundle] «»
+ok   [data-act=homeklib] for 700 ms: {"view":"library","menu":null,"ctx":null,"dialog":"book","drawer":false} (4042 ms)
+FAIL [data-act=qtool] for 700 ms: not there: [data-act=qtool] «»
+ok   what the held cover opened: {"view":"library","menu":null,"ctx":null,"dialog":"book","drawer":false} (616 ms)
