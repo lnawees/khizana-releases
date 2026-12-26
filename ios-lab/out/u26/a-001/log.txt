@@ -109,3 +109,122 @@ ok   after a hand a second on the text, on the line, on the page, 3:
    a hand a second on the text, on the line, on the page, first: 268 px
    a hand a second on the text, on the line, on the page, second: 268 px
    a hand a second on the text, on the line, on the page, the pages: 646 px (27243 ms)
+ok   after a finger a second on the text, 3: 
+   a finger a second on the text, first: 268 px
+   a finger a second on the text, second: 268 px
+   a finger a second on the text, the pages: 0 px
+     287764 pointerdown -946085751touch@291,534 pdf
+     287782 touchstart -946085751@291,534 pdf
+     287782 pointermove -946085751touch@291,523 pdf
+     287782 touchmove -946085751@291,523 pdf
+     287783 pointermove -946085751touch@291,523 pdf
+        … 1 more, to -946085751touch@291,510
+     287787 touchmove -946085751@291,510 pdf
+     287813 pointermove -946085751touch@291,495 pdf
+     287813 touchmove -946085751@291,495 pdf
+     287826 pointermove -946085751touch@291,480 pdf
+     287826 touchmove -946085751@291,480 pdf
+     287843 pointermove -946085751touch@291,463 pdf
+     287843 touchmove -946085751@291,463 pdf
+     287860 pointermove -946085751touch@291,447 pdf
+     287861 touchmove -946085751@291,447 pdf
+     287898 pointermove -946085751touch@291,413 pdf
+     287898 touchmove -946085751@291,413 pdf
+     287910 pointermove -946085751touch@291,396 pdf
+     287910 touchmove -946085751@291,396 pdf
+     287928 pointermove -946085751touch@291,379 pdf
+     287928 touchmove -946085751@291,379 pdf
+     287963 pointermove -946085751touch@291,346 pdf
+     287963 touchmove -946085751@291,346 pdf
+     287976 pointermove -946085751touch@291,330 pdf
+     287976 touchmove -946085751@291,330 pdf
+     287995 pointermove -946085751touch@291,315 pdf
+     287995 touchmove -946085751@291,315 pdf
+     288010 pointermove -946085751touch@291,301 pdf
+     288010 touchmove -946085751@291,301 pdf
+     288026 pointermove -946085751touch@291,287 pdf
+     288027 touchmove -946085751@291,287 pdf
+     288045 pointermove -946085751touch@291,276 pdf
+     288045 touchmove -946085751@291,276 pdf
+     288080 pointerup -946085751touch@291,267 pdf
+     288113 touchend -946085751@291,276 pdf (13185 ms)
+ok   all of it: 
+     a hand a second on the text, first: 230
+     a hand a second on the text, second: 268
+     a hand a second on the text, the pages: 655
+     a hand a second on the text, then one on the page, first: 268
+     a hand a second on the text, then one on the page, second: 268
+     a hand a second on the text, then one on the page, the pages: 649
+     a hand a second on the text, on the line, on the page, first: 268
+     a hand a second on the text, on the line, on the page, second: 268
+     a hand a second on the text, on the line, on the page, the pages: 636
+     a finger a second on the text, first: 268
+     a finger a second on the text, second: 268
+     a finger a second on the text, the pages: 0
+     a hand a second on the text, first: 268
+     a hand a second on the text, second: 268
+     a hand a second on the text, the pages: 638
+     a hand a second on the text, then one on the page, first: 268
+     a hand a second on the text, then one on the page, second: 268
+     a hand a second on the text, then one on the page, the pages: 648
+     a hand a second on the text, on the line, on the page, first: 268
+     a hand a second on the text, on the line, on the page, second: 268
+     a hand a second on the text, on the line, on the page, the pages: 633
+     a finger a second on the text, first: 268
+     a finger a second on the text, second: 268
+     a finger a second on the text, the pages: 0
+     a hand a second on the text, first: 268
+     a hand a second on the text, second: 268
+     a hand a second on the text, the pages: 637
+     a hand a second on the text, then one on the page, first: 268
+     a hand a second on the text, then one on the page, second: 268
+     a hand a second on the text, then one on the page, the pages: 634
+     a hand a second on the text, on the line, on the page, first: 268
+     a hand a second on the text, on the line, on the page, second: 268
+     a hand a second on the text, on the line, on the page, the pages: 646
+     a finger a second on the text, first: 268
+     a finger a second on the text, second: 268
+     a finger a second on the text, the pages: 0 (9 ms)
+ok   left upright: 1 (8653 ms)
+all well
+memory: Khizana [25435]: 64-bit    Footprint: 70 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [25445]: 64-bit    Footprint: 184 MB (16384 bytes per page) com.apple.WebKit.WebContent [68188]: 64-bit    Footprint: 198 MB (16384 bytes per page) 
+14:36:35.432 ["resize","820x811"]
+14:36:37.293 ["resize","820x1123"]
+14:36:48.357 ["resize","820x1148"]
+14:36:53.686 ["resize","820x1123"]
+14:37:16.654 ["resize","820x1148"]
+14:37:22.592 ["resize","820x1123"]
+14:38:06.772 ["resize","820x1148"]
+14:38:34.477 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:42:22.033 ["resize","820x1148"]
+14:42:25.919 ["resize","820x1123"]
+14:42:29.310 ["resize","820x1148"]
+14:42:33.824 ["resize","820x1123"]
+14:43:06.046 ["resize","820x1148"]
+14:43:08.423 ["resize","820x1123"]
+14:43:11.602 ["resize","820x1148"]
+14:43:13.680 ["resize","820x1123"]
+14:43:17.925 ["resize","820x1148"]
+14:44:11.424 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:44:48.302 ["resize","820x1148"]
+14:47:07.755 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:50:08.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:50:18.823 ["resize","820x1148"]
+14:51:06.520 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:51:19.935 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:51:36.825 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:51:52.730 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:52:07.628 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:52:27.961 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:52:49.232 ["resize","820x1148"]
+14:53:02.479 ["resize","1180x763"]
+14:53:21.094 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+14:57:12.927 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:59:45.657 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:00:12.617 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:00:30.323 ["resize","820x1148"]
+15:00:45.854 ["resize","1180x763"]
+15:00:46.653 ["resize","1180x763"]
+15:01:05.762 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+15:04:56.284 ["resize","820x1123"]
+15:04:57.493 ["resize","820x1148"]
