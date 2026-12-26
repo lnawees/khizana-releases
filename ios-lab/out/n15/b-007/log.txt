@@ -90,3 +90,8 @@ ok   its whole pages: [{"top":6,"ps":"21px","leaf":true,"tall":[754,1080,1080],"
 4 failed
 memory: Khizana [53329]: 64-bit    Footprint: 164 MB (4096 bytes per page)     phys_footprint: 164 MB     phys_footprint_peak: 198 MB com.apple.WebKit.WebContent [53353]: 64-bit    Footprint: 136 MB (4096 bytes per page) 
 == reader
+FAIL open a book: not there: main [data-act=open] «»
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+ok   what is on it: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["drawer:القائمة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","add:أضف كتابك الأول"]} (18 ms)
+ok   down slowly: {"frames":117,"worst":23,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (2112 ms)
+ok   down with a flick: {"frames":204,"worst":57,"late":3,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3545 ms)
