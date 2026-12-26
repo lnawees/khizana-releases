@@ -8,3 +8,9 @@ Unable to find application named 'Simulator'
 exit 1
 The file /Applications/Xcode_27.1.app/Contents/Developer/Applications/Simulator.app does not exist.
 exit 1
+138 /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+334 /System/Library/PrivateFrameworks/DeviceConfiguration.framework/Versions/A/deviceconfigurationd
+472 /Library/Apple/System/Library/PrivateFrameworks/DeviceInterface.framework/Support/deviceinterfaced
+584 /System/Library/PrivateFrameworks/DeviceConfiguration.framework/Versions/A/DeviceConfigurationAgent
+1045 /System/Library/PrivateFrameworks/NewDeviceOutreach.framework/ndoagent
+Finder
