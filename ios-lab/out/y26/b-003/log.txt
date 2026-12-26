@@ -9,3 +9,13 @@
        02:53:36.119 ["page began","tauri://localhost","490x1123 screen 820x1180 dpr 2 vv 1","hidden","null"]
        02:53:39.996 ["visible","820x1123","null"]
 FAIL A0, ended 700 ms after: {"killed":1,"took":555,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3610620,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"library","dy":null,"born":3616062,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"library","dy":null,"born":3616062,"vis":"visible"}}
+       02:53:56.103 '
+       02:53:56.593 ended 820.0x1123.0 of 820.0 state 1
+       02:53:56.593 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       02:54:00.574 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       02:54:00.891 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       02:54:00.891 reload 820.0x1123.0 of 820.0 state 0
+       02:54:03.683 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       02:54:08.297 '
+       02:54:03.041 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+FAIL B1, ended 700 ms after: {"killed":1,"took":2200,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":3630274,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"library","dy":null,"born":3642830,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"library","dy":null,"born":3642830,"vis":"visible"}}
