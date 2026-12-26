@@ -1,2 +1,3 @@
-# the rule of the marked words was said another way (PERF-4): words marked by a finger, on the iPad
-bash "$TOOLS/go.sh" pad seltap handles drag marks
+# «الكتب» flicked in a program just started, one way after another; the long frame of every flick in a book
+bash "$TOOLS/go.sh" pad klibcost flickcost
+uptime
