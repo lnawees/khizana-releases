@@ -137,3 +137,8 @@ ok   back to the whole: {"can":true,"size":1,"pz":"","words":[159.7,-505.1,46.8,
 memory: Khizana [60518]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [60526]: 64-bit    Footprint: 150 MB (16384 bytes per page) 
 == handles
 ok   a book: 483 (10852 ms)
+ok   into it: {"r":382,"x":370.09765625,"y":306.0625,"w":23.8046875,"h":34,"t":"الش"} (5796 ms)
+ok   its first word of a line held: ["الش",{"s":"الشامخ","first":[382,289,323],"last":[321,289,323],"bar":1,"page":"reader"}] (3540 ms)
+ok   its beginning moved up: ["الشامخ",{"s":" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ","first":[221,215,249],"last":[321,289,323],"bar":1,"page":"reader"}] (4586 ms)
+ok   its end moved down and in: [" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ",{"s":" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ والحرم المنيع ا","first":[221,215,249],"last":[318,326,360],"bar":1,"page":"reader"}] (4298 ms)
+ok   the beginning drawn in from the edge: [" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ والحرم المنيع ا",{"s":" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ والحرم المنيع ا","first":[221,215,249],"last":[318,326,360],"bar":1,"page":"reader"}] (3610 ms)
