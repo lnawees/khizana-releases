@@ -37,3 +37,13 @@ ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2746 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (5625 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5144 ms)
+ok   a flick through all the books: {"frames":243,"worst":254,"late":43,"from":0,"to":11240,"back":0,"backBy":0,"big":[[25,193],[26,532],[27,377],[28,318],[30,298],[31,207]]} (7409 ms)
+ok   what stands there: {"top":11240,"pics":[186,186,186,186,186,186,186,186,186,186,186,186]} (379 ms)
+all well
+memory: Khizana [63101]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [63125]: 64-bit    Footprint: 169 MB (16384 bytes per page) 
+== keys
+ok   home: {"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,1123]} (6044 ms)
+ok   the search box: {"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":""} (4076 ms)
+ok   words: [{"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي","BUTTON:ذكر مقتل الحسين (عليه السلام) ","BUTTON:كتاب اللطيف في التصنيف: مقتل ا","BUTTON:ابحث عن «مقتل الحسين» في نصوص "]] (2537 ms)
+ok   search: [825,{"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,1123]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit: مقتل الحسين الموفق الخوارزمي "]] (2613 ms)
+ok   scroll the results: {"frames":168,"worst":37,"late":1,"from":0,"to":1669,"back":0,"backBy":0,"big":[]} (2837 ms)
