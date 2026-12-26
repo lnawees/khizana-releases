@@ -11,3 +11,8 @@ ok   twice on a book of mine: ["{\"view\":\"reader\",\"side\":false,\"book\":\"�
 2 failed
 memory: Khizana [41772]: 64-bit    Footprint: 49 MB (16384 bytes per page)     phys_footprint: 49 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [41948]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
 == beside
+     asked: null
+ok   the reader: it was here (25544 ms)
+ok   no marks on it from before: none left (109 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF"],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (9264 ms)
+ok   turned on its side: the PDF stands beside the text: {"w":1180,"h":763,"pane":587,"full":false,"top":1581,"pg":554,"grip":[586,400.5],"strokes":0,"words":"","text":0,"letters":209,"tx":724,"at":"م١","tool":"browse","zoom":1,"on":"BODY","pens":0} (7512 ms)
