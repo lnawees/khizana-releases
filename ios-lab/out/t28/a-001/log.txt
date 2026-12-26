@@ -1,3 +1,16 @@
 System Integrity Protection status: disabled.
 15:27  up 5 mins, 1 user, load averages: 14.92 40.32 23.50
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+15:28  up 5 mins, 1 user, load averages: 12.86 39.04 23.24
+ %CPU %MEM ELAPSED COMM
+ 98.3  9.3   00:08 /opt/homebrew/opt/ruby@3.4/bin/ruby
+ 21.9  0.6   03:33 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd2192064585
+  7.3  1.1   00:09 npm exec tauri ios init --ci
+  2.1  0.6   00:05 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents
+  0.4  1.5   03:30 /Users/runner/actions-runner/cached/bin/Runner.Worker
+  0.1  0.1   00:02 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimLaunchHost.arm64.xpc/Contents/MacOS/SimLaunchHost.arm6
+  0.0  0.5   00:03 /usr/libexec/diskimagesiod
+  0.0  0.5   00:04 /usr/libexec/diskimagesiod
+  0.0  0.2   00:04 /System/Library/PrivateFrameworks/DiskImages2.framework/Versions/A/XPCServices/diskimagescontroller.xpc/Contents/MacOS/diskimagescontroller
+  0.0  0.4   00:04 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+  0.0  0.7   00:09 node
