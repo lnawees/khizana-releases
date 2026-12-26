@@ -67,3 +67,9 @@ ok   turn it by a swipe: ["١ / ٣٥٨ | الجزء الأول ١ مقتل ال�
 ok   three more, quickly: ١ / ٣٥٨ | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (3178 ms)
 ok   a swipe taken back: stays (1858 ms)
 ok   hold a word: {"held":"المتوفى سنة ","sel":{"s":"","bar":[]}} (2444 ms)
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1047 ms)
+ok   back to one long page: ? | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (3927 ms)
+2 failed
+memory: Khizana [13489]: 64-bit    Footprint: 63 MB (16384 bytes per page)     phys_footprint: 63 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [13534]: 64-bit    Footprint: 90 MB (16384 bytes per page) 
+== killed
