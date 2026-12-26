@@ -10,4 +10,5 @@ bash "$TOOLS/kept.sh" pad
 A=$(cat /tmp/app.path); B=$A/$(plutil -extract CFBundleExecutable raw "$A/Info.plist"); echo "$B"
 nm -u "$B" 2>/dev/null | grep -iE "AVCapture|AVAudio|CLLocation|CNContact|EKEvent|CMMotion|SFSpeech|PHPhoto|PHAsset|CBCentral|LAContext|HKHealth|ATTracking|ASIdentifier|NFC|NSUserDefaults" | sort -u | head -40
 otool -L "$B" | head -60
+plutil -p "$A/Info.plist" | head -120; ls -la "$A" | head -40
 strings - "$B" | grep -E "^(CLLocationManager|AVCaptureDevice|CNContactStore|CBCentralManager|CMMotionManager|PHPhotoLibrary|EKEventStore|SFSpeechRecognizer|NSUserDefaults|systemUptime|NSFileCreationDate)$" | sort | uniq -c
