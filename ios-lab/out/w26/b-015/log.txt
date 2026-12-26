@@ -77,3 +77,10 @@ ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم 
 ok   read at once: [1336,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (6164 ms)
 ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,7,8] (9031 ms)
 ok   a tap: the bars: [["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٩ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2239 ms)
+ok   a verse held: {"menus":[],"sel":"وَإِذِ اسْتَسْقَى مُوسَى لِقَوْمِهِ فَقُ"} (3227 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٦٠ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (5223 ms)
+ok   back: ["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (3372 ms)
+all well
+memory: Khizana [17307]: 64-bit    Footprint: 118 MB (16384 bytes per page)     phys_footprint: 118 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [17346]: 64-bit    Footprint: 159 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":584,"at":"١٥٢ / ٣٥٨ | ١٥٠ مقتل الحسين (ج١) الزبير ، عن جابر - ح - قال أبو عبد اللّ"} (14382 ms)
