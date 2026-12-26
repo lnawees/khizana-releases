@@ -7,3 +7,13 @@ ok   allbooks:
        1023 ms: 51 there; 9 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 1 went; 0 moved (6817 ms)
 ok   drhome: 
        72 ms: 59 there (6270 ms)
+ok   allbooks, again: 
+       52 ms: 32 there
+       511 ms: 51 there; 20 came [coverbig:20641@647 | netpickall:20641@933 | coverbig:21610@647 | netpickall:21610@933 | coverbig:1534@647]; 1 went; 0 moved (6088 ms)
+ok   mybooks: 
+       51 ms: 16 there (5822 ms)
+ok   notes: 
+       2 ms: 16 there
+       17 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 16 went; 0 moved (5816 ms)
+ok   news: 
+       9 ms: 1 there (5895 ms)
