@@ -35,3 +35,47 @@ ok   the beginning: {"idx":0,"from":0,"to":23,"of":102,"over":0,"under":82922,"t
 ok   at page 6: {"idx":6,"from":0,"to":11,"of":102,"over":0,"under":75185,"tall":832,"top":4345,"high":85321} (2275 ms)
 ok   three flicks up: {"frames":344,"moved":4345,"pages":["5","0"],"drawn":12,"blank":0,"blankMost":0,"wall":218,"fast":368,"odd":[[2358,368,"3",0,11,0],[3909,-10,"0",0,11,0],[4100,-7,"0",0,11,0],[4103,-65,"0",0,11,0],[4125,-5,"0",0,11,0],[4391,-12,"0",0,11,0],[5259,-6,"0",0,11,0],[5276,-24,"0",0,11,0]],"odds":22,"waits":12,"longest":485} (8050 ms)
 ok   the beginning again: {"idx":0,"from":0,"to":11,"of":102,"over":0,"under":75185,"tall":832,"top":0,"high":85321} (446 ms)
+ok   to the end: {"frames":914,"moved":-13320,"pages":["89","101"],"drawn":19,"blank":171,"blankMost":69,"wall":0,"fast":579,"odd":[[2087,-399,"91",83,95,79223],[2674,-124,"91",83,95,79223],[4272,-309,"94",83,100,79223],[6057,-429,"96",83,100,79223],[6546,-206,"96",83,100,79223],[8581,-579,"98",83,101,79223],[9072,-213,"99",83,101,79223],[9564,-83,"99",83,101,79223]],"odds":88,"waits":41,"longest":351} (26084 ms)
+ok   the end: {"idx":101,"from":83,"to":101,"of":102,"over":79223,"under":0,"tall":1162,"top":100678,"high":101456} (896 ms)
+all well
+memory: Khizana [38484]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [38535]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+04:15:16.924 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:16:00.821 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:16:04.543 ["resize","402x504"]
+04:16:10.971 ["resize","402x778"]
+04:16:21.571 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:17:19.457 ["resize","402x504"]
+04:17:22.498 ["resize","402x724"]
+04:18:05.085 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:19:24.761 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:19:37.440 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:20:15.235 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:20:41.598 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:21:10.229 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:22:24.703 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:23:31.957 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:24:00.613 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:24:50.619 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:25:06.801 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,2,624],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:14.705 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,2,624],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:25.123 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:30.683 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:25:53.833 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5443,\"n\":4,\"dy\":-412.59375},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:26:00.973 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5443,\"n\":4,\"dy\":-412.59375},\"title\":\"دعاء كميل\
+04:26:20.653 ["hidden","402x778","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:26:26.182 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259086667,\"list\":[{\"at\":[9,0,5,283],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+04:26:33.213 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:26:42.834 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:26:51.630 ["hidden","402x778","{\"run\":1798259200069,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:26:57.506 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798259200069,\"list\":[{\"at\":[1,0,7,-61],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+04:27:09.822 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:27:21.763 ["resize","750x364"]
+04:27:26.728 ["resize","402x778"]
+04:27:34.839 ["resize","750x364"]
+04:27:40.979 ["resize","402x778"]
+04:27:49.988 ["resize","750x364"]
+04:27:56.940 ["resize","402x778"]
+04:28:10.165 ["resize","750x364"]
+04:28:20.432 ["resize","402x778"]
+04:28:31.425 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:30:12.688 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
