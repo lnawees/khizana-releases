@@ -6,3 +6,6 @@ ok   ready: ["kz-one.txt 5501","kz-three.pdf 36413","kz-two.docx 4201"] (10472 m
      <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="مكتبة خزانة" name="cellTitleLabel" label="مكتبة خزانة" enabled="true" visible="true" accessible="false" x="106" y="196" width="83" height="15" index="0" traits="StaticText"/>
 FAIL a text, Khizana open behind: the system shows no «خزانة» (106,104,83,123 106,196,83,15)
 FAIL to the library: not there: [data-act=sharein][data-v=books] «»
+     <XCUIElementTypeCell type="XCUIElementTypeCell" name="shareCell" label="مكتبة خزانة" enabled="true" visible="true" accessible="true" x="18" y="103" width="83" height="123" index="0" traits="Button">
+     <XCUIElementTypeStaticText type="XCUIElementTypeStaticText" value="مكتبة خزانة" name="cellTitleLabel" label="مكتبة خزانة" enabled="true" visible="true" accessible="false" x="18" y="195" width="83" height="15" index="0" traits="StaticText"/>
+FAIL a Word file, Khizana closed: the system shows no «خزانة» (18,103,83,123 18,195,83,15)
