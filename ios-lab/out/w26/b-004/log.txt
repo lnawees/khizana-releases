@@ -60,3 +60,10 @@ ok   down with a flick: {"frames":188,"worst":47,"late":1,"from":0,"to":0,"back"
 ok   and five more, one after the other: {"frames":421,"worst":28,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7033 ms)
 ok   where: ? | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (739 ms)
 ok   up with flicks: nothing jumps: {"frames":428,"worst":28,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (7150 ms)
+ok   at rest nothing moves: [["مقتل الحسين عليه السلام\n",63],["مقتل الحسين عليه السلام\n",63]] (1566 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mfull","touchsel android ios phone fixed bover mfull mbars","touchsel android ios phone fixed bover mfull"] (3409 ms)
+FAIL page by page: not there: [data-act=scrollmode] «صفحة»
+ok   turn it by a swipe: ["١ / ٣٥٨ | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا","١ / ٣٥٨ | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا"] (1974 ms)
+ok   three more, quickly: ١ / ٣٥٨ | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (3178 ms)
+ok   a swipe taken back: stays (1858 ms)
+ok   hold a word: {"held":"المتوفى سنة ","sel":{"s":"","bar":[]}} (2444 ms)
