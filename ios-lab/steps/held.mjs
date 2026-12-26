@@ -20,6 +20,8 @@ export default (d) => [
     await d.js('getSelection().removeAllRanges(); return 1'); await nap(500);
     if (!want) return ['no word there', r.sel.slice(0, 40)];
     if (r.verses?.length !== 1 || String(r.verses[0]) !== String(want)) throw new Error(JSON.stringify({ want, got: r.verses, sel: r.sel.slice(0, 80) }));
+    // (nothing else may have been chosen on the way: it is seen, if only for a moment)
+    const ns = r.log.filter((l) => l[1] === 'selectionchange').map((l) => l[2]), other = ns.filter((n) => n && n !== ns.at(-1)); if (other.length) throw new Error(`the system chose for itself: ${r.log.filter((l) => l[1] === 'selectionchange' || l[1] === 'touchend').map((l) => l.slice(0, 3).join(' ')).join(' | ').slice(0, 300)}`);
     return [want, r.log.filter((l) => l[1] === 'selectionchange').length, r.bar]; }])),
   ['a tap on another verse takes in those between', async () => {
     const [w, h] = await d.js('return [innerWidth, innerHeight]'), at = (x, y) => d.js(`const w = document.elementFromPoint(${x}, ${y})?.closest('.mw'), C = await import('/js/mushaf-core.js'); return w && w.dataset.v != null ? C.pageVerses(+w.closest('.mushaf').dataset.mn)[+w.dataset.v] : null`);
