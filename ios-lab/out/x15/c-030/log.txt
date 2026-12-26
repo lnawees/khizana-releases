@@ -41,3 +41,8 @@ memory: Khizana [82177]: 64-bit    Footprint: 75 MB (16384 bytes per page)     p
 ok   a book: 677 (17458 ms)
 ok   moved sideways, by two fingers first: ["423: -108 -181 -3 423 423 true pan-x pan-y 613/393 bars bars | -181 -220 -3 423 423 true pan-x pan-y 613/393 bars bars","423: -108 -181 -3 423 423 true pan-x pan-y 613/393 bars bars | -181 -220 -3 423 423 true pan-x pan-y 613/393 bars bars","423: -108 -181 -3 423 423 true pan-x pan-y 613/393 bars bars | -181 -220 -3 423 423 true pan-x pan-y 613/393 bars bars","423: -108 -181 -3 423 423 true pan-x pan-y 613/393 bars bars | -181 -220 -7 423 423 true pan-x pan-y 613/393 bars bars"] (35320 ms)
 ok   moved sideways, by the buttons: ["0 -69 -2 423 423 true pan-x pan-y 590/393 bars bars | -69 -142 -3 423 423 true pan-x pan-y 590/393 bars bars","0 -73 -3 423 423 true pan-x pan-y 590/393 bars bars | -73 -146 -2 423 423 true pan-x pan-y 590/393 bars bars","0 -73 -3 423 423 true pan-x pan-y 590/393 bars bars | -73 -142 -2 423 423 true pan-x pan-y 590/393 bars bars"] (19013 ms)
+ok   smaller from bigger: the same page: ["423 423 423 423 · 241761 245085 240364 240375","423 423 423 422 · 240375 242869 239272 239283","422 422 422 421 · 239283 241134 238417 238429"] (18188 ms)
+all well
+memory: Khizana [7979]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [8199]: 64-bit    Footprint: 136 MB (16384 bytes per page) com.apple.WebKit.WebContent [82361]: 64-bit    Footprint: 138 MB (16384 bytes per page) 
+== ends
+ok   a book: 424 (18370 ms)
