@@ -3,3 +3,5 @@ installed /tmp/given/Khizana.app
 ok   the Quran, page 5: [820,1123] (13187 ms)
 ok   1 as: its end after 900 ms: {"n":341,"ev":"0 start 2 | 28 move 5 | 256 sel 329 | 350 move 3 | 386 sel 330 | 450 move 13 | 1028 sel 333 | 1044 move 6 | 1129 sel 335 | 1144 move 6 | 1233 sel 336 | 1248 move 6 | 1328 sel 338 | 1344 move 5"} (7963 ms)
 FAIL 1 as: its beginning after 900 ms: {"still":null,"went":null,"n":0,"ev":"0 start 0 | 58 move 47 | 1758 end 0 | 1761 sel 0"}
+ok   1 near: its end after 900 ms: {"n":341,"ev":"0 start 2 | 13 move 5 | 231 sel 329 | 303 move 4 | 366 sel 330 | 431 move 13 | 1014 sel 333 | 1029 move 6 | 1114 sel 335 | 1129 move 6 | 1214 sel 336 | 1229 move 6 | 1314 sel 338 | 1329 move 5"} (7318 ms)
+FAIL 1 near: its beginning after 900 ms: {"still":null,"went":null,"n":0,"ev":"0 start 0 | 63 move 46 | 1772 end 0 | 1780 sel 0"}
