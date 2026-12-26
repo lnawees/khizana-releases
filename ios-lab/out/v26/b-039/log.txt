@@ -3,3 +3,5 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 ok   Khizana: [820,1123,2] (6831 ms)
 ok   a PDF of a hundred pages: 13 (3889 ms)
 ok   as at 2.2: {"in":{"to":1778,"steps":7,"took":216,"gaps":[122,10,2,33,17,16,16,17,23,48,6,7,16,19,14,188,8,5,33]},"thrown":{"from":28248,"to":39827,"frames":338,"over34":33,"over100":10,"longest":170},"back":{"to":808,"steps":5,"took":299,"gaps":[47,55,65,97,35,47,4,1,32,16,17,17,17,16,17,16,17]}} (22221 ms)
+ok   noshadow at 2.2: {"in":{"to":1778,"steps":12,"took":216,"gaps":[52,7,7,16,17,17,16,17,17,17,16,17,17,20,48,6,10,16,17,36,150,8,6,16]},"thrown":{"from":51073,"to":64007,"frames":341,"over34":24,"over100":3,"longest":110},"back":{"to":808,"steps":4,"took":314,"gaps":[54,118,99,43,35,17,6,13,16,16,17,16,27,37,4,16]}} (21134 ms)
+ok   canvas at 2.2: {"in":{"to":1778,"steps":11,"took":232,"gaps":[63,8,2,25,33,17,17,16,17,17,17,16,21,85,7,4,17,57,9,18,17,17,15]},"thrown":{"from":73896,"to":87320,"frames":419,"over34":30,"over100":4,"longest":123},"back":{"to":808,"steps":4,"took":253,"gaps":[63,69,113,8,1,31,340,108,8,58,2,17,20,12,16,17]}} (24199 ms)
