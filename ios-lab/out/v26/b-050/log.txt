@@ -108,3 +108,11 @@ ok   moved about: [{"frames":180,"rests at":3042,"sharp after":"never","white":0
 ok   thrown: [{"frames":233,"rests at":3633,"sharp after":190,"white":0,"longest while it moves":52,"and after":73},[{"n":"٣","w":1778,"top":-2433,"pic":"IMG 1616","fine":null},{"n":"٤","w":1778,"top":103,"pic":"IMG 1616","fine":[1640,2300,1,0,103,820,1253]}]] (4715 ms)
 ok   bigger still by two fingers: [{"frames":176,"rests at":1506,"sharp after":0,"white":0,"longest while it moves":73,"and after":79},[{"n":"٤","w":3851,"top":-431,"pic":"IMG 1616","fine":[1640,2560,1,0,-29,820,1251]}]] (3712 ms)
 ok   a double tap back: [{"frames":30,"rests at":1358,"sharp after":"never","white":0,"longest while it moves":841,"and after":1547},[{"n":"٣","w":808,"top":-977,"pic":"IMG 1616","fine":null},{"n":"٤","w":808,"top":176,"pic":"IMG 1616","fine":null}]] (3113 ms)
+ok   filmed: a double tap, a throw, a double tap back: {"frames":448,"rests at":7116,"sharp after":"never","white":0,"longest while it moves":256,"and after":83} (16123 ms)
+all well
+memory: Khizana [81083]: 64-bit    Footprint: 103 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [81087]: 64-bit    Footprint: 150 MB (16384 bytes per page) 
+== pdfwrite
+     asked: null
+ok   the reader: it was here (22053 ms)
+ok   no marks on it from before: none left (150 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (6702 ms)
