@@ -181,3 +181,7 @@ ok   home: [402,778,1711] (14575 ms)
 ok   a window: [{"after":0,"open":true,"first":783,"second":783,"log":"4748 touchstart | 4894 touchend | 4904 scroll"},{"after":500,"open":false,"first":783,"second":783,"log":"14004 touchstart | 14166 touchend | 14541 scroll"},{"after":1500,"open":false,"first":783,"second":783,"log":"25612 touchstart | 25845 touchend | 26415 scroll"}] (32340 ms)
 ok   a notice: [{"after":0,"open":false,"first":783,"second":783,"log":"39740 touchstart | 39932 touchend | 40320 scroll"},{"after":500,"open":false,"first":783,"second":783,"log":"49981 touchstart | 50202 touchend | 50859 scroll"},{"after":1500,"open":false,"first":783,"second":783,"log":"60955 touchstart | 61105 touchend | 61549 scroll"}] (32750 ms)
 FAIL a held book’s menu: Cannot read properties of null (reading 'x')
+ok   the side menu: [{"after":0,"open":false,"first":783,"second":783,"log":"77890 touchstart | 78072 touchend | 78414 scroll"},{"after":500,"open":false,"first":783,"second":783,"log":"87312 touchstart | 87465 touchend | 87811 scroll"},{"after":1500,"open":false,"first":783,"second":783,"log":"98090 touchstart | 98265 touchend | 98696 scroll"}] (32160 ms)
+1 failed
+memory: Khizana [88629]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [88642]: 64-bit    Footprint: 121 MB (16384 bytes per page) com.apple.WebKit.WebContent [90418]: 64-bit    Footprint: 139 MB (16384 bytes per page) 
+== dblmac

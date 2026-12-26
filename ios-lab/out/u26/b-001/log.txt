@@ -314,3 +314,9 @@ ok   the side menu: [{"after":0,"open":false,"first":424,"second":424,"log":"718
 memory: Khizana [83086]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [83138]: 64-bit    Footprint: 127 MB (16384 bytes per page) com.apple.WebKit.WebContent [88642]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
 == quick
 ok   home: 1 (19371 ms)
+ok   a book of the library’s: its window, and close: NOT WELL 4
+     428:dialogbg no click 428 touchstart dialogbg | 490 touchend dialogbg
+     234:dialogbg no click 234 touchstart dialogbg
+     245:dialogbg no click 245 touchstart dialogbg | 320 touchend dialogbg
+     297:dialogbg no click 297 touchstart dialogbg
+     (ms after the opening) -196:hrow hm-row click homeklib; -190:hrow hm-row click homeklib; -130:hrow hm-row click homeklib; -93:hrow hm-row click homeklib; -91:hrow hm-row click homeklib; -87:hrow hm-row click homeklib; -18:hrow hm-row click homeklib; 16:dialogbg; 68:dialogbg; 91:dialogbg; 137:dialogbg; 231:netcardclose; 231:netcardclose; 234:dialogbg no click; 245:dialogbg no click; 248:netcardclose; 296:dialogbg; 297:dialogbg no click; 382:netcardclose; 412:netcardclose; 416:netcardclose; 419:netcardclose; 428:dialogbg no click; 481:netcardclose; 533:netcardclose; 1600:netcardclose (78233 ms)
