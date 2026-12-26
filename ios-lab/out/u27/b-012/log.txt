@@ -18,3 +18,8 @@ FAIL with all: {"full":663,"ks":1637,"ms":117,"off":6,"most":[[0.074,"نتيجة
 3 failed
 memory: Khizana [44600]: 64-bit    Footprint: 49 MB (16384 bytes per page)     phys_footprint: 49 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [45021]: 64-bit    Footprint: 143 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":755,"at":"١٥١ / ٣٠٢ | ١٤٤ إبصار العين في أنصار الحسين جنادة بن الحرث المذحجي المرا"} (21641 ms)
+ok   its lines: {"lines":199,"stretched":104,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3739 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:إبصار العين في أنصار الحسين ال","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٢","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٠٢","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (26 ms)
+ok   down slowly: {"frames":130,"worst":200,"late":6,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2684 ms)
+ok   down with a flick: {"frames":204,"worst":168,"late":5,"from":277,"to":2084,"back":0,"backBy":0,"big":[[32,187]]} (3888 ms)
