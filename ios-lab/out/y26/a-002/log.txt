@@ -73,3 +73,23 @@ ok   home upright: [820,1123,"touchsel android ios phone ptr-top"] (31523 ms)
 ok   on its side: {"cls":"touchsel android ios ptr-top has-rail wbar","size":"1180x763","zoom":1,"top":0,"acts":["winto:الرئيسية ","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:الإشعارات","night:الوضع الليلي","menu:المزيد","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:جديد الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","soon:المزيد ","settings:الإعدادات "]} (4648 ms)
 ok   my books: {"cls":"touchsel android ios ptr-top has-rail wbar","size":"1180x763","zoom":1,"top":0,"acts":["winto:الرئيسية ","winnew:نافذة جديدة","drhome:خزانة: الرئيسية","allbooks:تصفّح كل الكتب ","add:إضافة كتاب ","newspanel:الإشعارات","night:الوضع الليلي","menu:المزيد","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:جديد الأدوات العلمية ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","soon:المزيد ","settings:الإعدادات "]} (2351 ms)
 FAIL a book: not there: main [data-act=open] «»
+ok   scrolled: {"frames":352,"worst":267,"late":2,"from":0,"to":296,"back":0,"backBy":0,"big":[]} (25401 ms)
+FAIL turned upright: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL and back on its side: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL upright again: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL scrolled on, and turned again: page: null is not an object (evaluating 'm.getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+5 failed
+memory: Khizana [87371]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [87473]: 64-bit    Footprint: 118 MB (16384 bytes per page) com.apple.WebKit.WebContent [89659]: 64-bit    Footprint: 13 MB (16384 bytes per page) 
+== turnlog
