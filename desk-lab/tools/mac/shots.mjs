@@ -45,9 +45,10 @@ const P = {
     const [, x, y] = win(); sh(HAND, 'drag', Math.round(x + at[0]), Math.round(y + at[1]), Math.round(x + at[2]), Math.round(y + at[3]), 700); await nap(1500);
   },
   kifaya: async () => {
-    await tools(); await act('shuruh', { v: '194' }); await see('.shr-use, .shr-pk', 60e3);
+    await tools(); await ev(() => { for (const k of Object.keys(localStorage)) if (/^khizana\.(shr|shuruh)/i.test(k)) localStorage.removeItem(k); return 1; });
+    await act('shuruh', { v: '194' }); await see('.shr-use, .shr-pk', 15e3);
     if (await ev(() => !!document.querySelector('.shr-use'))) await act('shruse', { v: 'online' });
-    await see('.shr-pk', 60e3);
+    await see('.shr-pk', 15e3);
     const books = await ev(() => [...document.querySelectorAll('.shr-pk[data-lib]')].map((b) => [b.dataset.lib, b.querySelector('b')?.textContent || '', b.getAttribute('aria-checked')]));
     for (const w of ['نهاية النهاية', 'مصباح الأصول', 'محاضرات في أصول الفقه']) { const b = books.find(([, n, on]) => n.includes(w) && on !== 'true'); if (b) { await act('shrtoggle', { lib: b[0] }); await nap(150); } }
     await act('shrpickgo'); await settled();
@@ -67,6 +68,8 @@ const P = {
   adiya: async () => { await tools(); await act('adiya'); await settled(); await nap(3000); },
   press: async () => { await tools(); await act('press'); await settled(); await nap(2500); },
 };
+// (every notice read: no number on the bell)
+await ev(async () => { const { openNews } = await import('/js/news.js'); openNews(); return 1; }); await nap(1500);
 // (the words «الإصدار التجريبي» and the places «قريباً» are Ali's to keep or take away in the store's version: not in its pictures)
 await ev((css) => { const s = document.createElement('style'); s.textContent = css; document.head.append(s); return 1; }, process.env.HIDE || '.none{}');
 for (const k of (pages || Object.keys(P).join(',')).split(',')) {
