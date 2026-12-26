@@ -51,3 +51,8 @@ memory: Khizana [20618]: 64-bit    Footprint: 95 MB (16384 bytes per page)     p
 20:51:05.256 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 == scrollcost
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (8710 ms)
+ok   covers: as it is: 87|6 102 9 17   rows 156   plain: middle 16, over 34: 0 of 160, longest 30   as rows come: 42 56 46 61 60 73 66 70 57 57   all 3199 (5280 ms)
+ok   covers: again: 69|5 78 30 20   rows 156   plain: middle 16, over 34: 0 of 160, longest 28   as rows come: 40 67 53 53 53 51 36 54 51 49   all 3131 (5269 ms)
+ok   list: as it is: 24|2 99 17 17   rows 180   plain: middle 16, over 34: 21 of 158, longest 96   as rows come: 30 20 19 22 18 27 23 23 21 22 32 27   all 3572 (5655 ms)
+ok   list: again: 27|2 94 17 16   rows 168   plain: middle 16, over 34: 20 of 159, longest 84   as rows come: 30 19 20 21 19 27 29 23 26 23 23   all 3716 (5791 ms)
+ok   pictures covers: as it is: 43|3 46 51 10   rows 156   plain: middle 16, over 34: 7 of 160, longest 67   as rows come: 24 36 17 59 58 61 26 45 21 25   all 3181 (5630 ms)
