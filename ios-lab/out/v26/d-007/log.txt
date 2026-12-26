@@ -203,3 +203,9 @@ ok   a tap: the bars: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios ph
 ok   and off: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"} (2056 ms)
 ok   letters 1.25: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"16.875px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"17.5px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (27418 ms)
 ok   letters 0.9: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"12.15px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"12.599999px"},"book":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone fixed bover mbars","letters":"22px"}} (27116 ms)
+ok   letters 1: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone","letters":"13.5px"},"home":{"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top","letters":"14px"}} (14615 ms)
+all well
+memory: Khizana [84667]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [84730]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+== pdf
+     asked: null
+ok   a link opens the book’s window: [41," اصول البحث الشيخ عبد الهادي الفضلي مؤسسة دار الكتاب الإسلامي - قم - ايران له نسخة PDF (٥٫٢ م.ب) عن الكتاب مشاركة ٢٧٨ صفحة · نحو ١ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "] (16305 ms)
