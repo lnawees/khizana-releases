@@ -324,3 +324,9 @@ ok   the window of files: {"y":69,"x":0,"width":393,"height":108} (9731 ms)
 ok   drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting"] (5913 ms)
 ok   again, and its own button: ["waiting","إلغاء",[]] (8190 ms)
 ok   «حفظ باسم», drawn down: [{"r":{"y":69,"x":0,"width":393,"height":108},"size":{"width":393,"height":852},"from":[196.5,53],"to":692},"waiting","its file is still there"] (10828 ms)
+ok   «حفظ باسم», kept: ["Save",{"saved":false},"its file is still there"] (11029 ms)
+ok   the page answers: [393,759,"visible"] (35 ms)
+all well
+memory: Khizana [19749]: 64-bit    Footprint: 74 MB (4096 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 92 MB com.apple.WebKit.WebContent [19881]: 64-bit    Footprint: 85 MB (4096 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اصول البحث","idx":2,"dy":-613,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798261596581,"born":1798261599012} (13261 ms)
