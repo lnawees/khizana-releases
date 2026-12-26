@@ -29,5 +29,5 @@ export default (d) => [
     await d.js(`const R = await import('/js/reader.js'), { S } = await import('/js/state.js'); await R.openBook(S.books[0].id, 0, 7); return 1`); await nap(1200); const r = await away(d, 'link'); return { link: [link.book, link.idx], ...r };
   }],
   ['ended while it is seen: the first page', async () => { const n = kill(); await nap(500); const t = Date.now(); await d.until(READ, 30e3); const ms = Date.now() - t; await nap(1500); await d.shot('seen'); return { ended: n, ms, at: await d.js(AT()) }; }],
-  ['Khizana itself closed and opened: the first page', async () => { await toBook(d); await d.home(); await nap(1200); d.sim('terminate', '$', 'org.khizanalibrary.app'); await nap(1200); await d.open(); await nap(2500); const at = await d.js(AT()); if (at.view !== 'library' || at.wins.length !== 1) throw new Error(JSON.stringify(at)); return at; }],
+  ['Khizana itself closed and opened: the first page', async () => { await toBook(d); await d.home(); await nap(1200); d.sim('terminate', '$', 'org.khizanalibrary.app'); await nap(1200); await d.open(); await d.until(`return (document.querySelector('main')?.innerText || '').trim().length > 20`, 60e3); await nap(1500); const at = await d.js(AT()); if (at.view !== 'library' || at.wins.length !== 1) throw new Error(JSON.stringify(at)); return at; }],
 ];

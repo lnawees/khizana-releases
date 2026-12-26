@@ -9,7 +9,7 @@ async function sys(d, words, t = 9000, kind = '') {
   for (const end = Date.now() + t; ; await nap(500)) {
     for (const w of words) {
       try {
-        const l = (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: `${kind ? `type == "${kind}" AND ` : ''}(label == "${w}" OR name == "${w}" OR label BEGINSWITH "${w}")` })).value;
+        const l = (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: `${kind ? `type == "${kind}" AND ` : ''}(label == "${w}" OR name == "${w}" OR label BEGINSWITH "${w}"${w.length > 12 ? ` OR label CONTAINS "${w}"` : ''})` })).value;
         if (l.length) { await d.ask('POST', `${d.s}/element/${l.at(-1)[ID] || l.at(-1).ELEMENT}/click`, {}); return w; }
       } catch (e) { last = e.message; }
     }
@@ -21,9 +21,10 @@ const act = (d, a) => d.js(`const { actions } = await import('/js/actions.js'); 
 export default (d) => [
   ['home', async () => { await d.open(); await d.place(); await past(d); return 1; }],
   ['a backup', async () => { await act(d, 'backupdlg'); await nap(900); await d.shot('backup'); await d.tapOn('[data-act=dobackup]'); await nap(4000); await d.shot('backup-where'); const b = await sys(d, ['Save', 'حفظ', 'Move', 'نقل'], 9000, 'XCUIElementTypeButton'); await d.until(`const { S } = await import('/js/state.js'); return S.dialog?.done`, 20e3); await d.shot('backup-done'); return [b, await d.js(D)]; }],
-  ['brought back', async () => { await act(d, 'closedialog'); await act(d, 'restoredlg'); await nap(700); await d.tapOn('[data-act=pickbackup]'); await nap(4000); await d.shot('restore-which'); const b = await sys(d, ['خزانة - نسخة احتياطية']); await d.until(`const { S } = await import('/js/state.js'); return S.dialog?.plan`, 20e3); await d.shot('restore-plan'); return [b, await d.js(D)]; }],
+  ['brought back', async () => { await act(d, 'closedialog'); await act(d, 'restoredlg'); await nap(700); await d.tapOn('[data-act=pickbackup]'); await nap(4000); await d.shot('restore-which'); const b = await sys(d, ['نسخة احتياطية - ']); await d.until(`const { S } = await import('/js/state.js'); return S.dialog?.plan`, 20e3); await d.shot('restore-plan'); return [b, await d.js(D)]; }],
   ['into the library', async () => { await d.tapOn('[data-act=dorestore]'); await d.until(`const { S } = await import('/js/state.js'); return S.dialog?.done`, 30e3); await d.shot('restored'); return d.js(D); }],
   ['a book’s own cover', async () => {
+    try { await sys(d, ['Close', 'Cancel', 'إلغاء', 'إغلاق'], 1500, 'XCUIElementTypeButton'); } catch { /* none open */ }
     await act(d, 'closedialog');
     await d.js(`const { S } = await import('/js/state.js'); const { editBook } = await import('/js/app.js'); await editBook(S.books[0].id, 'edit'); return 1`); await nap(1500); await d.shot('edit');
     await d.tapOn('label.btn', 'ارفع'); await nap(2500); await d.shot('cover-menu'); const b = await sys(d, ['Photo Library', 'مكتبة الصور']); await nap(4000); await d.shot('cover-photos'); return b; }],
