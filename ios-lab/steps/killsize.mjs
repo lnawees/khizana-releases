@@ -1,15 +1,24 @@
-// The page's process ended out of sight on an iPad: what size the page read again believes the screen has.
+// The page's process ended out of sight on an iPad held upright: what size the page read again believes the screen has, and the
+// words it stands at. `A`: read again as soon as Khizana is seen (as it was); `B`: as it is now (notes.py «size»).
 import { execSync } from 'node:child_process';
+import fs from 'node:fs';
 import { nap } from '../tools/drive.mjs';
-import { past } from './look.mjs';
 
-const SIZE = `const r = (q) => { const e = document.querySelector(q); if (!e) return null; const b = e.getBoundingClientRect(); return [b.left, b.top, b.width, b.height].map(Math.round).join(' '); };
-  return { inner: innerWidth + 'x' + innerHeight, outer: outerWidth + 'x' + outerHeight, screen: screen.width + 'x' + screen.height, vv: [visualViewport.width, visualViewport.height, visualViewport.scale, visualViewport.offsetLeft].join(' '), doc: document.documentElement.clientWidth + ' of ' + document.documentElement.scrollWidth, app: r('#app'), main: r('main'), paper: r('.paper'), sx: scrollX, ua: navigator.userAgent.slice(0, 60), born: Math.round(performance.timeOrigin), rot: matchMedia('(orientation: portrait)').matches, hidden: document.visibilityState };`;
+const AT = `const { S } = await import('/js/state.js'); const m = document.querySelector('.reader [data-keep=main]'), a = m?.querySelector('article[data-pidx="' + S.reader?.idx + '"]'), r = document.querySelector('#app').getBoundingClientRect();
+  return { inner: innerWidth + 'x' + innerHeight, doc: document.documentElement.clientWidth, app: Math.round(r.width), view: S.view, idx: S.reader?.idx, dy: a ? Math.round(a.getBoundingClientRect().top - m.getBoundingClientRect().top) : null, born: Math.round(performance.timeOrigin) % 1e7, vis: document.visibilityState };`;
 const kill = () => { const p = execSync('pgrep -f "com.apple.WebKit.WebContent" || true', { encoding: 'utf8' }).trim().split('\n').filter(Boolean); if (p.length) execSync(`kill -9 ${p.join(' ')}`); return p.length; };
 const READ = `const m = document.querySelector('.adprint .adp, .reader .paper, main'); return !!m && m.innerText.trim().length > 20`;
-export default (d) => [
-  ['before', async () => { await d.open(); await d.place(); await past(d); return d.js(SIZE); }],
-  ['ended out of sight: its sizes there', async () => { await d.home(); await nap(2000); kill(); const seen = []; for (let i = 0; i < 8; i++) { await nap(700); try { seen.push(await d.js(SIZE, 1500)); } catch (e) { seen.push(String(e.message).slice(0, 60)); } } return seen; }],
-  ['seen again', async () => { d.front(); await d.until(READ, 30e3); await nap(1500); await d.shot('seen'); return d.js(SIZE); }],
-  ['turned and turned back', async () => { await d.turn('LANDSCAPE').catch((e) => console.log(`     ${e.message}`)); await nap(1200); await d.shot('side'); const a = await d.js(SIZE); await d.turn('PORTRAIT').catch((e) => console.log(`     ${e.message}`)); await nap(1200); await d.shot('up'); return [a, await d.js(SIZE)]; }],
-];
+const said = (d, from) => { try { return d.sim('spawn', '$', 'log', 'show', '--start', from, '--style', 'compact', '--predicate', 'eventMessage CONTAINS "KZE"').split('\n').filter((l) => l.includes('KZE')).map((l) => `       ${l.slice(11, 23)} ${l.slice(l.indexOf('KZE') + 4)}`).join('\n'); } catch (e) { return String(e.message).slice(0, 200); } };
+const now = () => { const t = new Date(); const p = (n) => String(n).padStart(2, '0'); return `${t.getFullYear()}-${p(t.getMonth() + 1)}-${p(t.getDate())} ${p(t.getHours())}:${p(t.getMinutes())}:${p(t.getSeconds())}`; };
+export default (d) => ['A', 'B', 'A', 'B', 'B'].map((v, i) => [`${v}${i}`, async () => {
+  if (!i) { await d.open(); await d.turn('PORTRAIT').catch((e) => console.log(`     ${e.message}`)); }
+  await d.open({ args: ['-kzv', v] }); await d.until(READ, 40e3); await nap(1200);
+  await d.js(`const { S } = await import('/js/state.js'), R = await import('/js/reader.js'); await R.openBook(S.books[0].id, 0, 40, null, { into: 400 }); return 1`); await nap(1500);
+  const was = await d.js(AT), from = now(), log = `/tmp/page-${d.kind}.log`, n = fs.readFileSync(log, 'utf8').length;
+  await d.home(); await nap(3000); const k = kill(); await nap(2500); d.front(); const t = Date.now(); await nap(500);
+  await d.until(READ, 30e3, 100); const ms = Date.now() - t; const first = await d.js(AT); await nap(2500); await d.shot(`${v}${i}`); const at = await d.js(AT);
+  console.log(`${said(d, from)}\n${fs.readFileSync(log, 'utf8').slice(n).trim().split('\n').map((l) => `       ${l.replace(/"Mozilla[^"]*",/, '').slice(0, 420)}`).join('\n')}`);
+  const r = JSON.stringify({ killed: k, ms, was, first, at });
+  if (at.doc !== was.doc || at.idx !== was.idx || Math.abs(at.dy - was.dy) > 14) throw new Error(r);
+  return r;
+}]);

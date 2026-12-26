@@ -6,7 +6,7 @@ cd "$KZ"
 git fetch -q --depth=1 origin claude/project-thread-6phqo4
 git reset -q --hard FETCH_HEAD
 git log -1 --format='khizana %h %s'
-[ -z "$NOTES" ] || python3 "$TOOLS/notes.py" app/ios/plugin/ios/Sources/KhizanaPlugin.swift
+[ -z "$NOTES" ] || python3 "$TOOLS/notes.py" app/ios/plugin/ios/Sources/KhizanaPlugin.swift "$NOTES"
 cd app
 cp "$TOOLS/hook.js" ui/js/lab-hook.js
 sed -i '' 's#<script type="module" src="js/app.js">#<script src="js/lab-hook.js"></script><script type="module" src="js/app.js">#' ui/index.html

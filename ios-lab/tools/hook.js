@@ -8,7 +8,9 @@
   for (const k of ['log', 'info', 'warn', 'error']) { const was = console[k]; console[k] = (...a) => { was.apply(console, a); send('/log', [k, ...a.map((x) => String(x?.stack || x).slice(0, 1500))]); }; }
   addEventListener('error', (e) => send('/log', ['ERROR', e.message, `${e.filename}:${e.lineno}`, String(e.error?.stack || '').slice(0, 1500)]));
   addEventListener('unhandledrejection', (e) => send('/log', ['REJECTED', String(e.reason?.stack || e.reason?.message || e.reason).slice(0, 1500)]));
-  send('/log', ['page began', location.href, navigator.userAgent, `${innerWidth}x${innerHeight} screen ${screen.width}x${screen.height} dpr ${devicePixelRatio} vv ${visualViewport.scale}`]);
+  send('/log', ['page began', location.href, navigator.userAgent, `${innerWidth}x${innerHeight} screen ${screen.width}x${screen.height} dpr ${devicePixelRatio} vv ${visualViewport.scale}`, document.visibilityState, String(localStorage.getItem('khizana.places')).slice(0, 400)]);
+  document.addEventListener('visibilitychange', () => setTimeout(() => send('/log', [document.visibilityState, `${innerWidth}x${innerHeight}`, String(localStorage.getItem('khizana.places')).slice(0, 400)])));
+  addEventListener('resize', () => send('/log', ['resize', `${innerWidth}x${innerHeight}`]));
   (async () => {
     for (;;) {
       try {
