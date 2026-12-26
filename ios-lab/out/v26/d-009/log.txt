@@ -106,3 +106,6 @@ ok   pulled down: goes: [{"frames":88,"way":[491,568,596,653,681,735,760,768,nul
 ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3849 ms)
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (8725 ms)
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2887 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (20295 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (8642 ms)
+ok   a flick through all the books: {"frames":499,"worst":1821,"late":63,"from":0,"to":9191,"back":0,"backBy":0,"big":[[26,194],[27,660],[28,896],[29,252],[84,404],[85,398]]} (18617 ms)
