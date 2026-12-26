@@ -7,3 +7,5 @@ pressed
 -- the print of a book
 [4, "رسالة في المهر"]
 [true, "×\nنسخة PDF\n\n\nبملء النافذة\nنسخة PDF لهذا الكتاب: ١٫١ م.ب. تُنزَّل مرة واحدة وتبقى"]
+NEVER: return !!document.querySelector(".pdfpane canvas")
+[0, [], 1, [0, 38, 512, 636]]
