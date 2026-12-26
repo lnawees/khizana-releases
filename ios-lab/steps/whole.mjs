@@ -5,7 +5,7 @@ import { toBook } from './reader.mjs';
 import inside from './inside.mjs';
 
 const BY = `const by = {}; for (const e of document.querySelectorAll('.pl')) { if (!e.getClientRects().length || e.closest('.pg[data-n]')) continue;
-    const q = e.parentElement.getBoundingClientRect(); let l = 1e9, r = -1e9; for (const x of e.querySelectorAll('span, b, mark, i')) for (const c of x.getClientRects()) if (c.width) { l = Math.min(l, c.left); r = Math.max(r, c.right); }
+    const q = e.parentElement.getBoundingClientRect(); let l = 1e9, r = -1e9; for (const x of e.querySelectorAll('span, b, mark, i')) if (!x.closest('.shr-side')) for (const c of x.getClientRects()) if (c.width) { l = Math.min(l, c.left); r = Math.max(r, c.right); }
     if (l > 1e8) { const g = document.createRange(); g.selectNodeContents(e); for (const c of g.getClientRects()) if (c.width) { l = Math.min(l, c.left); r = Math.max(r, c.right); } }
     const filled = e.nextElementSibling?.classList.contains('pl') && getComputedStyle(e).textAlign !== 'center', past = Math.max(q.left - l, r - q.right), short = filled ? l - q.left : 0;
     const k = parseFloat(getComputedStyle(e).fontSize).toFixed(2) + (filled ? '' : ' (last)'), o = (by[k] ||= [0, 0, 0, 0]); o[0]++; if (past > 0.7) o[1]++; if (short > 0.9 && short < 14) o[2]++; o[3] = +Math.max(o[3], past, short < 14 ? short : 0).toFixed(1); }`;
