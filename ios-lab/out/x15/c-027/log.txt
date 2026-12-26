@@ -19,3 +19,5 @@ ok   back to the whole: {"can":true,"size":1,"pz":"","words":[28.4,-3487.2,0,34]
 1 failed
 memory: Khizana [34035]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 136 MB com.apple.WebKit.WebContent [34069]: 64-bit    Footprint: 152 MB (16384 bytes per page) 
 == sideways
+ok   a book: 1066 (28954 ms)
+ok   moved sideways, by two fingers first: ["9: -331 -331 -2 9 9 true pan-x pan-y 1248/820 bars bars | -331 -331 -3 9 9 true pan-x pan-y 1248/820 bars bars","9: -331 -404 -2 9 9 true pan-x pan-y 1248/820 bars bars | -404 -428 -4 9 9 true pan-x pan-y 1248/820 bars bars","9: -331 -404 -2 9 9 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 9 9 true pan-x pan-y 1248/820 bars bars","9: -331 -404 -2 9 9 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 9 9 true pan-x pan-y 1248/820 bars bars"] (43096 ms)
