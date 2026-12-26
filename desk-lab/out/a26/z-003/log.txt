@@ -2,3 +2,5 @@ khizana b2116a5 Merge remote-tracking branch 'origin/main' into claude/project-t
         Warn --no-sign flag detected: Signing will be skipped.
         Info Looking up installed tauri packages to check mismatched versions...
         Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+   Compiling khizana-core v0.1.0 (/Users/runner/work/khizana-releases/khizana-releases/core)
+   Compiling khizana v1.1.0 (/Users/runner/work/khizana-releases/khizana-releases/app/src-tauri)
