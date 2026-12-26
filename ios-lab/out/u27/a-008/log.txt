@@ -20,3 +20,7 @@ ok   a flick: {"frames":187,"worst":114,"late":1,"from":483,"to":762,"back":0,"b
 ok   a flick back: {"frames":187,"worst":144,"late":1,"from":762,"to":0,"back":0,"backBy":0,"big":[[22,352]]} (3272 ms)
 ok   the covers’ row moved by a finger: hrow hm-row 0 (43 ms)
 ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1123","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية جديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"]} (3314 ms)
+ok   the menu goes by a tap beside it: false (1171 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨)"]} (3376 ms)
+ok   the sheet pulled a little and let go: true (1499 ms)
+ok   download it: 4348 ms (4352 ms)
