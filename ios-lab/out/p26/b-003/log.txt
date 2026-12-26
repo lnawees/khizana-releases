@@ -87,3 +87,10 @@ ok   the press: {"lines":47,"pages":9,"off":0,"most":[]} (16326 ms)
 all well
 memory: Khizana [71982]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [72007]: 64-bit    Footprint: 131 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":512,"at":"٩٤ / ٩٥ | المقصد الثالث في الأمور اللاحقة لقتله وشرح سبى ذريته وأهله ٨"} (11410 ms)
+ok   its lines: {"lines":235,"stretched":114,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3725 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٥ ","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (18 ms)
+ok   down slowly: {"frames":126,"worst":155,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2375 ms)
+ok   down with a flick: {"frames":202,"worst":85,"late":5,"from":277,"to":2037,"back":0,"backBy":0,"big":[]} (3559 ms)
+ok   and five more, one after the other: {"frames":529,"worst":241,"late":21,"from":2037,"to":13650,"back":0,"backBy":0,"big":[[202,170],[277,238]]} (11120 ms)
+ok   where: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (1502 ms)
