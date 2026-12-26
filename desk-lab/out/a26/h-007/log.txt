@@ -1,0 +1,15 @@
+ok
+a word at 524 231
+ctrl+click: pointerdown b0 ctrl @49234 | mousedown b0 ctrl @49234 | selectstart @49240 | selectstart @49256 | contextmenu b0 ctrl @49234 | pointerup b0 ctrl @49359 | mouseup b0 ctrl @49359 | click b0 ctrl @49359 → menu null
+right: pointerdown b2 @51802 | mousedown b2 @51802 | contextmenu b2 @51802 | pointerup b2 @51936 | mouseup b2 @51936 | auxclick b2 @51936 → menu {"kind":"sel","sel":{"start":10,"end":13,"quote":"ربّ","idx":3},"segs":null,"lex
+click: pointerdown b0 @54250 | mousedown b0 @54250 | pointerup b0 @54381 | mouseup b0 @54381 | click b0 @54381 → menu null
+arrow down after a click: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":3,"font":22,"letters":"20.007px","scrolled":["main 2852"],"chosen":"","full":false,"calm":false}
+space: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":3,"font":22,"letters":"20.007px","scrolled":["main 3384"],"chosen":"","full":false,"calm":false}
+arrow up: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":3,"font":22,"letters":"20.007px","scrolled":["main 3322"],"chosen":"","full":false,"calm":false}
+end: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":8,"font":22,"letters":"20.007px","scrolled":["main 7626"],"chosen":"","full":false,"calm":false}
+home: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":0,"font":22,"letters":"20.007px","scrolled":[],"chosen":"","full":false,"calm":false}
+drag: pointerdown b0 @62127 | mousedown b0 @62127 | selectstart @62130 | pointerup b0 @64236 | mouseup b0 @64236 | click b0 @64236 → menu null
+words chosen by dragging: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":0,"font":22,"letters":"20.007px","scrolled":[],"chosen":"لله ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. \nوبعد، فهذه صفحة للتجرب","full":false,"calm":false}
+clipboard: لله ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. وبعد، فهذه صفحة للتجربة كُتبت ليُرى
+«class utf8», 169, «class ut16», 186, string, 0, Unicode text, 184
+the right button over them: {"view":"reader","menu":false,"ctx":true,"tabs":2,"part":0,"idx":0,"font":22,"letters":"20.007px","scrolled":[],"chosen":"لله ربّ العالمين والصلاة والسلام على محمد وآله الطاهرين. \nوبعد، فهذه صفحة للتجرب","full":false,"calm":false}
