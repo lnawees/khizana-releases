@@ -1,0 +1,42 @@
+=== an English Mac
+-- ar only
+direction 0 localizations ["ar", "ar"] languages ["en-US"] text - -
+close at 7.0 of 400.0 window direction 0
+-- ar only, asked
+direction 1 localizations ["ar", "ar"] languages ["en-US"] text YES YES
+close at 379.0 of 400.0 window direction 1
+-- ar only, force alone
+direction 0 localizations ["ar", "ar"] languages ["en-US"] text - YES
+close at 7.0 of 400.0 window direction 0
+-- ar only, text alone
+direction 1 localizations ["ar", "ar"] languages ["en-US"] text YES -
+close at 7.0 of 400.0 window direction 0
+-- en and ar
+direction 0 localizations ["en"] languages ["en-US"] text - -
+close at 7.0 of 400.0 window direction 0
+    AKLastLocale = "en_US";
+    AppleLanguages =     (
+    AppleLanguagesSchemaVersion = 5400;
+    AppleLocale = "en_US";
+=== an Arabic Mac
+-- ar only
+direction 0 localizations ["ar", "ar"] languages ["ar-IQ", "en"] text - -
+close at 7.0 of 400.0 window direction 0
+-- ar only, asked
+direction 1 localizations ["ar", "ar"] languages ["ar-IQ", "en"] text YES YES
+close at 379.0 of 400.0 window direction 1
+-- ar only, force alone
+direction 0 localizations ["ar", "ar"] languages ["ar-IQ", "en"] text - YES
+close at 7.0 of 400.0 window direction 0
+-- ar only, text alone
+direction 1 localizations ["ar", "ar"] languages ["ar-IQ", "en"] text YES -
+close at 7.0 of 400.0 window direction 0
+-- en and ar
+direction 0 localizations ["ar", "ar"] languages ["ar-IQ", "en"] text - -
+close at 7.0 of 400.0 window direction 0
+TextEdit 248, 110 
+Khizana 11, 42 
+Khizana, asked 997, 42 
+/Users/runner/work/_temp/lab/bin/h-009/tools/mac/mac.sh: line 12: /Users/runner/work/_temp/lab/rtl * 1000 - 500 : syntax error: operand expected (error token is "/Users/runner/work/_temp/lab/rtl * 1000 - 500 ")
+no answer Expecting value: line 1 column 1 (char 0)
+Khizana, English 11, 42 
