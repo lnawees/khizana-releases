@@ -143,3 +143,48 @@ ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-bo
 ok   down in it: {"frames":360,"worst":60,"late":3,"from":0,"to":1617,"back":0,"backBy":0,"big":[[16,174]]} (6064 ms)
 ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":393,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (11893 ms)
 ok   its mushaf: {"ms":5799,"view":"reader","main":"main","over":[],"wide":393,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (5834 ms)
+ok   a verse: {"view":"reader","main":"main","over":["overlay enter: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢ على هذه الآية ١٧ تفسيراً، ليس منها شيء مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات ابن "],"wide":393} (4621 ms)
+ok   put away: [[107,652],{"view":"reader","main":"main","over":[],"wide":393}] (2488 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":393} (3226 ms)
+all well
+memory: Khizana [52733]: 64-bit    Footprint: 125 MB (16384 bytes per page)     phys_footprint: 125 MB     phys_footprint_peak: 161 MB com.apple.WebKit.WebContent [52763]: 64-bit    Footprint: 188 MB (16384 bytes per page) 
+07:15:48.323 ["resize","393x759"]
+07:15:48.652 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:48.788 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:48.861 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:48.938 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:49.000 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:49.087 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:49.149 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:55.471 ["resize","734x372"]
+07:15:55.947 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:55.999 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:56.053 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:56.104 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:56.151 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:56.214 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:56.283 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:15:56.323 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.401 ["resize","393x759"]
+07:16:02.684 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.758 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.794 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.842 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.880 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.923 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:02.954 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.003 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.031 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.073 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.099 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.153 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.180 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.220 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.266 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:03.298 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+07:16:14.023 ["resize","734x372"]
+07:16:24.392 ["resize","393x759"]
+07:16:34.716 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:17:29.687 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","393x759 screen 393x852 dpr 3 vv 1","visible","null"]
+07:18:13.836 ["resize","393x502"]
+07:18:16.023 ["resize","393x724"]
