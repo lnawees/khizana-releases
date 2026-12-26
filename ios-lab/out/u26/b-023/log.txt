@@ -64,3 +64,7 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [74527]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [74557]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
 == frames
+     asked: null
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (25072 ms)
+ok   home (1280 ms)
+ok   «كتبي»: ["opens 25 | 4 136 30 18 17 15 17 17 17 16   goes 107 | 7 436 37 27 17 16 17 16 17 16","opens 30 | 3 54 10 18 16 17 16 17 17 16   goes 162 | 15 364 20 21 16 17 17 16 17 17","opens 9 | 0 23 17 16 17 16 17 17 16 17   goes 105 | 8 312 24 17 16 17 17 16 17 17"] (7505 ms)
