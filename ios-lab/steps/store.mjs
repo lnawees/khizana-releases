@@ -15,6 +15,7 @@ const settled = async (d, ms = 60e3) => {
 };
 const wait = (d, css, ms = 90e3) => d.until(`return !!document.querySelector(${JSON.stringify(css)})`, ms);
 const home = async (d) => {
+  if (await d.allow?.(500)) await nap(800);
   for (let i = 0; i < 3; i++) { await d.js(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true, cancelable: true })); return 1`); await nap(350); } // (a sheet or a window of the scene before)
   await d.js(`localStorage.setItem('khizana.keepBack', JSON.stringify('close')); return 1`);
   await act(d, 'home'); await nap(500);
@@ -27,6 +28,7 @@ const openOnline = (d, book, idx, over = '') => d.js(`const { S } = await import
 async function pic(d, name) {
   await d.js(`document.activeElement?.blur?.(); return 1`);
   await nap(500);
+  if (await d.allow?.(1500)) await nap(1200); // (the system's question of notifications, which comes when it will)
   if (d.local) return d.shot(name);
   const f = path.join(d.out, `store-${d.kind}-${name}.png`);
   d.sim('io', '$', 'screenshot', '--type=png', f);
