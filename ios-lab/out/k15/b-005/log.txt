@@ -9,3 +9,7 @@ ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (16069 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5710 ms)
 ok   a flick through all the books: {"frames":59,"worst":1572,"late":22,"from":0,"to":9094,"back":0,"backBy":0,"big":[[40,256],[41,1763],[42,191],[45,948],[46,1264],[50,1338]]} (17749 ms)
+ok   what stands there: {"top":9104,"pics":[114,114,114,114,449,114,114,114,114]} (3834 ms)
+all well
+memory: Khizana [95282]: 64-bit    Footprint: 106 MB (4096 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 131 MB com.apple.WebKit.WebContent [95324]: 64-bit    Footprint: 131 MB (4096 bytes per page) 
+== turnglide
