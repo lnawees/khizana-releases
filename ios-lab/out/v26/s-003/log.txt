@@ -1,0 +1,9 @@
+ 8:52  up 4 mins, 1 user, load averages: 22.35 40.57 20.96
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 31.3  0.6   00:00 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+  7.0  0.2   03:36 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  7.0  1.1   02:32 /Users/runner/actions-runner/cached/bin/Runner.Listener run
+  1.9  0.4   03:28 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+  1.5  0.8   03:30 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  0.9  0.1   03:36 /usr/libexec/amfid

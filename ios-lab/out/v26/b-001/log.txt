@@ -1,3 +1,18 @@
 System Integrity Protection status: disabled.
  8:52  up 3 mins, 1 user, load averages: 26.61 42.29 21.21
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 8:52  up 4 mins, 1 user, load averages: 22.35 40.57 20.96
+ %CPU %MEM ELAPSED COMM
+  1.6  0.6   02:31 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd4175855390
+  0.2  1.5   02:28 /Users/runner/actions-runner/cached/bin/Runner.Worker
+  0.1  0.4   03:34 /usr/libexec/logd
+  0.1  0.4   03:33 /usr/libexec/airportd
+  0.1  0.4   03:34 /usr/libexec/opendirectoryd
+  0.1  0.1   03:34 /usr/sbin/notifyd
+  0.1  0.2   03:34 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  0.1  0.3   03:37 /sbin/launchd
+  0.1  0.2   03:34 /usr/libexec/configd
+  0.0  0.5   00:03 /usr/libexec/diskimagesiod
+  0.0  0.5   00:03 /usr/libexec/diskimagesiod
+appium-webdriveragent-17.7.1.tgz
+wda 17.7.1
