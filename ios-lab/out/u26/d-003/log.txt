@@ -1,3 +1,11 @@
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == shift
 ok   home: 1 (22549 ms)
+ok   allbooks: 
+       75 ms: 11 there
+       1065 ms: 43 there; 34 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 2 went; 4 moved (menu:تصفية 489→545; menu:اسم الكتاب 489→545; libview:covers 535→591) (14976 ms)
+ok   drhome: 
+       182 ms: 33 there (5897 ms)
+ok   allbooks, again: 
+       102 ms: 32 there
+       696 ms: 43 there; 12 came [coverbig:20641@645 | netpickall:20641@829 | coverbig:21610@645 | netpickall:21610@829 | coverbig:1534@645]; 1 went; 0 moved (6404 ms)
