@@ -930,3 +930,89 @@ help: replace the use of the deprecated method
 
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
     Finished `release` profile [optimized] target(s) in 19m 09s
+       Built application at: /Users/runner/work/khizana-releases/khizana-releases/target/x86_64-apple-darwin/release/Khizana
+    Bundling Khizana.app (/Users/runner/work/khizana-releases/khizana-releases/target/x86_64-apple-darwin/release/bundle/macos/Khizana.app)
+        Warn Skipping signing due to --no-sign flag.
+    Finished 1 bundle at:
+        /Users/runner/work/khizana-releases/khizana-releases/target/x86_64-apple-darwin/release/bundle/macos/Khizana.app (38.84 MiB)
+
+
+real	19m21.755s
+user	41m52.550s
+sys	4m38.350s
+Executable=/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana
+[Dict]
+	[Key] com.apple.security.app-sandbox
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.files.user-selected.read-write
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.network.client
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.print
+	[Value]
+		[Bool] true
+{
+  "CFBundleDevelopmentRegion" => "ar"
+  "CFBundleDisplayName" => "Khizana"
+  "CFBundleDocumentTypes" => [
+    0 => {
+      "CFBundleTypeName" => "كتاب أو مستند"
+      "CFBundleTypeRole" => "Viewer"
+      "LSHandlerRank" => "Alternate"
+      "LSItemContentTypes" => [
+        0 => "com.adobe.pdf"
+        1 => "org.openxmlformats.wordprocessingml.document"
+        2 => "com.microsoft.word.doc"
+        3 => "org.idpf.epub-container"
+        4 => "public.rtf"
+        5 => "org.oasis-open.opendocument.text"
+        6 => "public.html"
+        7 => "public.plain-text"
+      ]
+    }
+  ]
+  "CFBundleExecutable" => "Khizana"
+  "CFBundleIconFile" => "icon.icns"
+  "CFBundleIdentifier" => "org.khizanalibrary.app"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleLocalizations" => [
+    0 => "ar"
+  ]
+  "CFBundleName" => "Khizana"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.1.0"
+  "CFBundleURLTypes" => [
+    0 => {
+      "CFBundleTypeRole" => "Editor"
+      "CFBundleURLName" => "org.khizanalibrary.app khizana"
+      "CFBundleURLSchemes" => [
+        0 => "khizana"
+      ]
+    }
+  ]
+  "CFBundleVersion" => "1"
+  "CSResourcesFileMapped" => true
+  "LSApplicationCategoryType" => "public.app-category.education"
+  "LSHasLocalizedDisplayName" => true
+  "LSMinimumSystemVersion" => "13.3"
+  "LSMultipleInstancesProhibited" => true
+  "LSRequiresCarbon" => true
+  "NSAppTransportSecurity" => {
+    "NSAllowsArbitraryLoads" => true
+    "NSAllowsLocalNetworking" => true
+  }
+  "NSHighResolutionCapable" => true
+  "NSHumanReadableCopyright" => "© 2026 KhizanaLibrary"
+  "NSSupportsAutomaticTermination" => false
+  "NSSupportsSuddenTermination" => false
+}
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/_CodeSignature/CodeResources
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Resources/ar.lproj/InfoPlist.strings
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Resources/icon.icns
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Resources/PrivacyInfo.xcprivacy
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Info.plist
+ 39M	/Users/runner/work/_temp/lab/app-1/Khizana.app
