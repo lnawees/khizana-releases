@@ -109,3 +109,4 @@ all well
 memory: Khizana [52929]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [52942]: 64-bit    Footprint: 158 MB (16384 bytes per page) com.apple.WebKit.WebContent [52943]: 64-bit    Footprint: 168 MB (16384 bytes per page) 
 == dbl
 ok   home: 1 (20887 ms)
+ok   twice on a book of the library’s: ["{\"view\":\"library\",\"window\":\"book\",\"side\":false,\"dl\":0}",[{"time":1,"same":true,"told":"0 touchstart homeklib | 88 touchend homeklib | 91 touchstart homeklib | 131 touchend homeklib | 141 click2 homeklib"},{"time":2,"same":true,"told":"0 touchstart homeklib | 66 touchend homeklib | 70 touchstart homeklib | 114 touchend homeklib | 116 click2 homeklib"},{"time":3,"same":true,"told":"0 touchstart homeklib | 65 touchend homeklib | 67 touchstart homeklib | 126 touchend homeklib | 133 click2 homeklib"}]] (49105 ms)

@@ -104,3 +104,5 @@ memory: Khizana [52929]: 64-bit    Footprint: 91 MB (16384 bytes per page)     p
 == dbl
 ok   home: 1 (20390 ms)
 ok   twice on a book of the library’s: none here (6103 ms)
+ok   twice on the side menu’s button: ["{\"view\":\"library\",\"side\":true,\"dl\":0}",[{"time":1,"same":true,"told":"0 touchstart drawer | 155 touchend drawer | 232 touchstart drawer | 262 touchend drawer | 269 click2 drawer"},{"time":2,"same":true,"told":"0 touchstart drawer | 58 touchend drawer | 59 touchstart drawer | 101 touchend drawer | 106 click2 drawer"},{"time":3,"same":true,"told":"0 touchstart drawer | 185 touchend drawer | 203 touchstart drawer | 204 touchend drawer | 231 click2 drawer"}]] (43089 ms)
+ok   twice on a menu’s button: none here (1898 ms)
