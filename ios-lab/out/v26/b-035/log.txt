@@ -1,2 +1,7 @@
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == wordsame
+ok   «الكتب»: {"covers":20,"drawn":16,"made":16} (14030 ms)
+FAIL the same words, as it is: {"tried":90,"none":30,"nothing":0,"most":90,"mean":0.1356175740559896,"over":1293,"took":30,"worst":{"n":"n17210-220d-white-1","W":372,"big":90,"far":44}}
+1 failed
+memory: Khizana [2427]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [2678]: 64-bit    Footprint: 152 MB (16384 bytes per page) 
+== ghost
