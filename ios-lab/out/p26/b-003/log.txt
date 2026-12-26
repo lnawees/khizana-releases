@@ -111,3 +111,6 @@ memory: Khizana [72779]: 64-bit    Footprint: 73 MB (16384 bytes per page)     p
 ok   a book: [820,1123] (23853 ms)
 ok   at once: {"widths":[820,860],"before":45.28,"first":45.24,"end":45.24,"far":[45.24,0],"speed":0.59,"frames":283} (8655 ms)
 ok   and back at once: {"widths":[860,820],"before":46.75,"first":46.68,"end":46.68,"far":[46.68,0],"speed":1.47,"frames":241} (6893 ms)
+ok   half a second later: {"widths":[820,860],"before":51.18,"first":51.18,"end":51.18,"far":[51.18,0],"speed":1.68,"frames":245} (8407 ms)
+ok   and back, going up: {"widths":[860,820],"before":49.61,"first":49.62,"end":49.62,"far":[49.62,0],"speed":-0.58,"frames":260} (7187 ms)
+ok   a second and a half later: {"widths":[820,860],"before":55.06,"first":55.07,"end":55.07,"far":[55.07,0],"speed":0.21,"frames":344} (9962 ms)
