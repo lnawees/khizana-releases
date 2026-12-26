@@ -21,3 +21,13 @@ memory: Khizana [67665]: 64-bit    Footprint: 78 MB (16384 bytes per page)     p
 ok   a book: مثير الأحزان (11286 ms)
 ok   its verses: {"n":472,"full":442,"out":[]} (22953 ms)
 ok   home: 1 (12985 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (7894 ms)
+ok   its lines: {"lines":32,"full":16,"past":0,"short":0,"most":[]} (27 ms)
+ok   its شروح: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":820} (6022 ms)
+ok   the card’s lines: {"lines":5,"full":4,"past":0,"short":0,"most":[]} (13 ms)
+all well
+memory: Khizana [70640]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [70671]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":516,"at":"٨٥ / ٩٥ | ٧٨ مثير الأحزان ورد علينا الحسين بن علي في ثمانية عشر من أهل"} (12879 ms)
+ok   its lines: {"lines":235,"stretched":114,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3739 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٥ ","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (20 ms)
