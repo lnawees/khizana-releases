@@ -68,3 +68,9 @@ ok   a swipe taken back: stays (2059 ms)
 ok   hold a word: {"held":"مألكة «","sel":{"s":"مألكة","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (4305 ms)
 ok   copy: {"s":"","toast":""} (1809 ms)
 ok   the choice goes by a tap: {"s":"","bar":0} (1046 ms)
+ok   back to one long page: ? | مقتل الحسين ٣٩ صفحة فارغة في الأصل. - حجر ج ٢ ص ٤٥ أن الهذلي (4157 ms)
+all well
+memory: Khizana [79391]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [79406]: 64-bit    Footprint: 92 MB (16384 bytes per page) 
+== turnglide
+ok   a book: [393,759] (11979 ms)
+ok   at once: {"widths":[393,734],"before":41.12,"first":41.42,"end":41.14,"far":[41.5,83],"speed":1.41,"frames":210} (5040 ms)
