@@ -2,3 +2,4 @@
 installed /tmp/given/Khizana.app
 == after
 ok   home: [820,1123,1300] (48560 ms)
+ok   a window: [{"after":0,"open":true,"first":438,"second":438,"log":"41213 touchstart | 41330 scroll | 41479 touchend | 41630 scroll"},{"after":500,"open":false,"first":438,"second":438,"log":"64027 touchstart | 64196 touchend | 64369 scroll"},{"after":1500,"open":false,"first":438,"second":438,"log":"73802 touchstart | 74004 touchend | 74073 scroll"}] (72976 ms)
