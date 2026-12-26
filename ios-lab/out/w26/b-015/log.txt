@@ -68,3 +68,8 @@ ok   trembling 900 at 0.52,0.36: [[2,26],5,7] (5072 ms)
 ok   trembling 900 at 0.37,0.58: [[2,27],5,7] (4819 ms)
 ok   trembling 1800 at 0.25,0.36: [[2,26],5,7] (7771 ms)
 ok   trembling 1800 at 0.52,0.36: [[2,26],5,7] (7962 ms)
+ok   trembling 1800 at 0.37,0.58: [[2,27],5,7] (8062 ms)
+FAIL a tap on another verse takes in those between: still chosen: 504
+1 failed
+memory: Khizana [13181]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [13231]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+== mushaf
