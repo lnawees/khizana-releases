@@ -46,3 +46,6 @@ memory: Khizana [84419]: 64-bit    Footprint: 93 MB (16384 bytes per page)     p
 22:37:24.408 ["resize","820x1123"]
 22:37:33.687 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == glidetap
+ok   a book: 594 (13690 ms)
+ok   the arrow at rest: {"p":[91,1044],"idx":60,"y":27808,"page":0,"said":["click pg at 27644"]} (5307 ms)
+ok   the arrow 80 ms after a flick: {"idx":60,"y":29685,"page":0,"said":["click pg at 29022"],"way":"1263:29453 1278:29384 1297:29318 1314:29262 1339:29239 1347:29182 1379:29074 1410:29685"} (9951 ms)
