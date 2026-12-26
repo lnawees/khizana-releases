@@ -233,3 +233,9 @@ ok   the pen again, in the middle of the page: [{"top":2346,"w":493,"strokes":5,
 ok   a pen's strokes one after another: {"the pages alone":[5,2346,2346,2346,2346,2346,2346],"the document too":[5,2346,2346,2346,2346,2346,2346]} (22830 ms)
 ok   a tool chosen by a finger: it writes: [{"top":2346,"w":493,"strokes":16,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2346,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (5023 ms)
 ok   the tools closed: a finger only moves: [{"top":2346,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":1697,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (5078 ms)
+ok   closed and opened again: all of it is in the file: [{"top":1661,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"},"١٩",{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"}] (8745 ms)
+ok   a press with the tools never opened: [{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (1419 ms)
+all well
+memory: Khizana [18296]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 85 MB com.apple.WebKit.WebContent [18825]: 64-bit    Footprint: 192 MB (16384 bytes per page) 
+== after
+ok   home: [820,1123,1550] (15101 ms)
