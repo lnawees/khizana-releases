@@ -18,3 +18,10 @@ memory: Khizana [60572]: 64-bit    Footprint: 181 MB (4096 bytes per page)     p
 ok   a book: 1545 (24641 ms)
 ok   into it: {"r":784.9999389648438,"x":765.0033569335938,"y":298.96875,"w":39.9931640625,"h":34,"t":"اتبعها"} (6322 ms)
 ok   its first word of a line held: ["اتبعها",{"s":"اتبعها","first":[785,282,316],"last":[745,282,316],"bar":1,"page":"reader"}] (9247 ms)
+ok   its beginning moved up: ["اتبعها",{"s":" غفلة عن الحال والا فلا يظن بمسلم انه يفرح في يوم قتل ابن بنت نبيه الذي لو كان ح","first":[312,282,316],"last":[253,282,316],"bar":1,"page":"reader"}] (7633 ms)
+ok   its end moved down and in: [" غفلة عن الحال والا فلا يظن بمسلم انه يفرح في يوم قتل ابن بنت نبيه الذي لو كان ح",{"s":" غفلة عن الحال والا فلا يظن بمسلم انه يفرح في يوم قتل ابن بنت نبيه الذي لو كان ح","first":[312,340,374],"last":[253,340,374],"bar":1,"page":"reader"}] (5651 ms)
+ok   the beginning drawn in from the edge: [" غفلة عن الحال والا فلا يظن بمسلم انه يفرح في يوم قتل ابن بنت نبيه الذي لو كان ح",{"s":" غفلة عن الحال والا فلا يظن بمسلم انه يفرح في يوم قتل ابن بنت نبيه الذي لو كان ح","first":[312,340,374],"last":[253,340,374],"bar":1,"page":"reader"}] (4158 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (13672 ms)
+all well
+memory: Khizana [63857]: 64-bit    Footprint: 147 MB (4096 bytes per page)     phys_footprint: 147 MB     phys_footprint_peak: 213 MB com.apple.WebKit.WebContent [64139]: 64-bit    Footprint: 138 MB (4096 bytes per page) 
+== leaf
