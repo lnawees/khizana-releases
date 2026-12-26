@@ -17,3 +17,14 @@ FAIL the other way chosen in the book over it, and back: page: undefined is not 
 @tauri://localhost/js/lab-hook.js:23:55
 FAIL chosen again in it: the words stay: {"view":"reader","id":1,"read":44,"page":44,"o":6,"y":107,"flow":false,"n":1,"w":820,"whole":false}
      {"view":"reader","id":1,"read":44,"page":44,"o":6,"y":107,"flow":true,"n":13,"w":820,"whole":false}
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","id":1,"read":33,"page":33,"o":45,"y":64,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":26,"view":"reader","id":1,"read":33,"page":33,"y":166,"flow":true,"n":8,"w":1180,"whole":false}
+     {"o":45,"view":"reader","id":1,"read":33,"page":33,"y":64,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":26,"view":"reader","id":1,"read":33,"page":33,"y":166,"flow":true,"n":8,"w":1180,"whole":false}
+     {"o":45,"view":"reader","id":1,"read":33,"page":33,"y":64,"flow":false,"n":1,"w":820,"whole":true}
+     {"view":"reader","id":1,"read":33,"page":33,"o":45,"y":117,"flow":true,"n":13,"w":820,"whole":false} (83249 ms)
+ok   home: {"view":"library","id":1,"read":33,"page":null,"y":null,"flow":true,"n":0,"w":820,"whole":false} (2758 ms)
+7 failed
+memory: Khizana [12788]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [13352]: 64-bit    Footprint: 163 MB (16384 bytes per page) com.apple.WebKit.WebContent [17392]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== reader
