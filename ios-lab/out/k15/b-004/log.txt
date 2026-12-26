@@ -148,3 +148,6 @@ ok   «حفظ باسم», drawn down: [{"r":{"y":57,"x":0,"width":390,"height":1
 ok   «حفظ باسم», kept: ["Save",{"saved":false},"its file is still there"] (12372 ms)
 ok   the page answers: [390,763,"visible"] (21 ms)
 all well
+memory: Khizana [84083]: 64-bit    Footprint: 110 MB (4096 bytes per page)     phys_footprint: 110 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [84107]: 64-bit    Footprint: 80 MB (4096 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اصول البحث","idx":2,"dy":-823,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798258786247,"born":1798258788636} (18121 ms)
