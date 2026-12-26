@@ -29,3 +29,7 @@ all well
 memory: Khizana [57256]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [57515]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
 == reader
 ok   open a book: {"ms":510,"at":"٨٥ / ٩٥ | ٧٨ مثير الأحزان ورد علينا الحسين بن علي في ثمانية عشر من أهل"} (18558 ms)
+ok   its lines: {"lines":235,"stretched":114,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3734 ms)
+ok   what is on it: {"cls":"touchsel night android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ٥","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (40 ms)
+ok   down slowly: {"frames":128,"worst":236,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2748 ms)
+ok   down with a flick: {"frames":202,"worst":221,"late":6,"from":277,"to":2082,"back":0,"backBy":0,"big":[]} (4128 ms)
