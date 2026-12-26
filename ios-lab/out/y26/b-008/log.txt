@@ -109,3 +109,16 @@ ok   A4, ended 1900 ms after: {"killed":1,"took":2443,"was":{"inner":"820x1123",
        03:48:42.002 ["hidden","490x1123","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
        03:48:47.135 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 ok   B5, ended 1900 ms after: {"killed":1,"took":3067,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6915461,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6926966,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6926966,"vis":"visible"}} (22578 ms)
+       03:49:09.536 readAgain ended false inUse false 820.0x1123.0 of 820.0 state 2
+       03:49:09.546 ended 820.0x1123.0 of 820.0 state 1
+       03:49:09.546 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 1
+       03:49:09.787 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:49:09.790 reload 820.0x1123.0 of 820.0 state 0
+       03:49:12.261 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:49:17.199 '
+       03:49:05.772 ["hidden","490x1123","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:49:11.727 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256934986,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B6, ended 2400 ms after: {"killed":1,"took":3060,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6938102,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6951535,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6951535,"vis":"visible"}} (24833 ms)
+all well
+memory: Khizana [7599]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [8570]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
+== killed
