@@ -233,3 +233,8 @@ ok   opened: 466 (13844 ms)
 ok   its PDF: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["pdf:الصفحة في نسخة PDF"]} (4380 ms)
 FAIL brought: not there: [data-act=rpdfdl] «»
 ok   the reader with it: [["pdf:الصفحة في نسخة PDF"],{"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ملاحظات الملف ١٩","top":180179,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1}] (10453 ms)
+ok   down slowly: {"frames":115,"worst":112,"late":9,"from":180179,"to":180456,"back":0,"backBy":0,"big":[]} (2353 ms)
+ok   flicks down: {"frames":523,"worst":207,"late":37,"from":180456,"to":194436,"back":0,"backBy":0,"big":[[28,182],[30,239],[51,173],[100,210],[104,208],[291,173]]} (11878 ms)
+ok   sharp again: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ملاحظات الملف ١٩","top":194436,"left":0,"h":335120,"w":[820,820],"msg":"","pics":[["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808],["IMG",1616,808]],"zoom":1} (3225 ms)
+ok   bigger by two fingers: {"bar":"× › صفحة من ٢٩٢ ‹ مع النص اكتب ملاحظات الملف ١٩","top":632594,"left":-1395,"h":1089139,"w":[820,2665],"msg":"","pics":[["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626],["IMG",1616,2626]],"zoom":1} (5203 ms)
+ok   moved about: {"frames":150,"worst":94,"late":4,"from":632594,"to":633048,"back":0,"backBy":0,"big":[]} (2701 ms)
