@@ -82,3 +82,10 @@ ok   ten flicks down: {"frames":800,"from":0,"to":11755,"moved":-11755,"fast":36
 ok   seen: 1 (462 ms)
 ok   ten flicks up: {"frames":800,"from":11755,"to":0,"moved":11755,"fast":342,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":187} (16504 ms)
 ok   to its end at once: 0 (1622 ms)
+ok   up from its end: {"frames":671,"from":11755,"to":0,"moved":11755,"fast":304,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":183} (14160 ms)
+ok   seen again: 1 (614 ms)
+all well
+memory: Khizana [66579]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [66594]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+== flow
+ok   a book: 643 (12060 ms)
+ok   at page 150: {"idx":150,"from":143,"to":155,"of":424,"over":94803,"under":188237,"tall":824,"top":100704,"high":293906} (1550 ms)
