@@ -69,3 +69,5 @@ ok   a book: {"value":57,"max":290,"label":"٥٨ / ٣٠٢","page":57,"focus":fal
 ok   a tap at a quarter of the way: {"value":71,"max":290,"label":"٧٢ / ٣٠٢","page":71,"focus":false,"jump":"عُد إلى ص ٥٨","box":[116,1035,654,30],"thumb":[606,1050]} (6907 ms)
 ok   drawn by its circle to the middle: {"value":145,"max":290,"label":"١٤٦ / ٣٠٢","page":145,"focus":false,"jump":"عُد إلى ص ٧٢","box":[116,1035,654,30],"thumb":[443,1050]} (7971 ms)
 ok   drawn from beside its circle: {"value":234,"max":290,"label":"٢٣٧ / ٣٠٢","page":234,"focus":false,"jump":"عُد إلى ص ١٤٦","box":[116,1035,654,30],"thumb":[247,1050]} (10861 ms)
+ok   read on: it follows: [234,{"value":248,"max":290,"label":"","page":248,"focus":false,"jump":"","box":[116,1150,654,30],"thumb":[216,1165]}] (14206 ms)
+ok   the first page and the last: [{"value":0,"max":290,"label":"١ / ٣٠٢","page":0,"focus":false,"jump":"عُد إلى ص ٢٥١","box":[116,1035,654,30],"thumb":[762,1050]},{"value":289,"max":290,"label":"٢٩٢ / ٣٠٢","page":289,"focus":false,"jump":"عُد إلى ص ١","box":[116,1035,654,30],"thumb":[126,1050]}] (13049 ms)
