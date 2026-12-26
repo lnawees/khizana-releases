@@ -100,3 +100,12 @@ ok   B3, ended 1300 ms after: {"killed":1,"took":2755,"was":{"inner":"820x1123",
        03:48:29.397 '
        03:48:23.657 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256888032,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 ok   A4, ended 1900 ms after: {"killed":1,"took":2443,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6890604,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6903494,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6903494,"vis":"visible"}} (24367 ms)
+       03:48:43.175 ended 820.0x1123.0 of 820.0 state 2
+       03:48:44.920 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:48:45.177 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:48:45.180 reload 820.0x1123.0 of 820.0 state 0
+       03:48:47.773 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:48:52.257 '
+       03:48:42.002 ["hidden","490x1123","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:48:47.135 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798256912626,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B5, ended 1900 ms after: {"killed":1,"took":3067,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6915461,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6926966,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":6926966,"vis":"visible"}} (22578 ms)
