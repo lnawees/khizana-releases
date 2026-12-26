@@ -41,3 +41,25 @@ FAIL kifaya: waited 40000 ms: return !!document.querySelector(".shr-use")
 ok   qiraat: ["store-phone-qiraat.png",[],""] (56583 ms)
 ok   verse: ["store-phone-verse.png",[],"true"] (64019 ms)
 ok   hold: ["store-phone-hold.png",[],[351.74769592285156,289.40625]] (54230 ms)
+ok   adiya: ["store-phone-adiya.png",[],""] (47549 ms)
+1 failed
+memory: Khizana [41197]: 64-bit    Footprint: 151 MB (4096 bytes per page)     phys_footprint: 152 MB     phys_footprint_peak: 175 MB com.apple.WebKit.WebContent [41343]: 64-bit    Footprint: 137 MB (4096 bytes per page) 
+03:00:10.064 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:00:15.938 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:00:47.531 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:22:46.578 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+03:22:47.863 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+03:23:01.916 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:22.799 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:26.558 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:26.943 ["warn","[TAURI] Couldn't find callback id 670604103. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:27.575 ["warn","[TAURI] Couldn't find callback id 2421426322. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:27.631 ["warn","[TAURI] Couldn't find callback id 3218265787. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:43.453 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","440x860 screen 440x956 dpr 3 vv 1"]
+04:10:50.511 ["warn","[TAURI] Couldn't find callback id 2304440031. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:50.858 ["warn","[TAURI] Couldn't find callback id 4293730016. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:10:51.371 ["warn","[TAURI] Couldn't find callback id 1434295833. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+
+real	9m36.896s
+user	0m9.278s
+sys	0m8.017s
