@@ -1,2 +1,4 @@
 == thumbs
 ok   the app: [1180,763] (14646 ms)
+ok   a plain page, no listeners: {"alone":[507,0],"thumb right, finger left":[511,1000],"thumb left, finger right":[1000,1000],"thumb in the middle of the right, finger left":[1000,1000]} (15357 ms)
+ok   a plain page, passive listeners: {"alone":[481,0],"thumb right, finger left":[483,1000],"thumb left, finger right":[1000,1000],"thumb in the middle of the right, finger left":[1000,1000]} (15660 ms)
