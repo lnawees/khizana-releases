@@ -105,3 +105,7 @@ ok   prayers: [{"id":"m126.4","whole":true,"by":{"15.00":[3,0,0,0],"15.00 (last)
 FAIL home: /session/77E70BAF-B49C-4177-A5A3-9A84BB8DBC93/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 FAIL the متن: not there: [data-act=shrtoc] «»
 ok   the متن by scrolling: {"whole":true,"by":{}} (11 ms)
+ok   its whole pages: [{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}}] (9196 ms)
+6 failed
+memory: Khizana [55770]: 64-bit    Footprint: 111 MB (4096 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [55864]: 64-bit    Footprint: 92 MB (4096 bytes per page) 
+== lines
