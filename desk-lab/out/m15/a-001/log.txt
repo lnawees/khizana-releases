@@ -928,3 +928,4 @@ help: replace the use of the deprecated method
 65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
    |
 
+warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
