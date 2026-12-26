@@ -16,3 +16,20 @@ memory: Khizana [24358]: 64-bit    Footprint: 96 MB (16384 bytes per page)     p
 ok   a book: 709 (15923 ms)
 ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5555 ms)
 ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي مثير الأحزان مثير الأحزان صفحة ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشورات المطبعة الحيدرية في النجف 1369 هج‍ - 1950 م ص ١ "]] (4600 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:مثير الأحزان مثير الأحزان صفحة ١ مثير ال","winclose:","winto:مثير الأحزان صفحة ١ مثير الأحزان للشيخ ا"],["reader","٢","finger",[]]] (2906 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «مثير الأحزان» أعده "]] (3215 ms)
+all well
+memory: Khizana [24358]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [64990]: 64-bit    Footprint: 114 MB (16384 bytes per page) com.apple.WebKit.WebContent [66512]: 64-bit    Footprint: 131 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (12329 ms)
+FAIL a book’s window: not there: [data-act=homeklib], [data-act=card] «»
+FAIL pulled a little: comes back: page: null is not an object (evaluating 'document.querySelector('.overlay > *').getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
+FAIL pulled down: goes: page: null is not an object (evaluating 'document.querySelector('.overlay > *').getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:19:55
