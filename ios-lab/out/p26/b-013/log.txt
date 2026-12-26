@@ -187,3 +187,9 @@ ok   back to the whole: {"can":true,"size":1,"pz":"","words":[30,517.3,459.3,34]
 all well
 memory: Khizana [37434]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [37437]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
 == handles
+ok   a book: 484 (11295 ms)
+ok   into it: {"r":761.4000244140625,"x":742.9019775390625,"y":287.6875,"w":36.99609375,"h":34,"t":"وكانا"} (5228 ms)
+ok   its first word of a line held: ["وكانا",{"s":"وكانا","first":[761,271,305],"last":[724,271,305],"bar":1,"page":"reader"}] (2990 ms)
+ok   its beginning moved up: ["وكانا",{"s":"بهراء وكانا","first":[358,234,268],"last":[724,271,305],"bar":1,"page":"reader"}] (3683 ms)
+ok   its end moved down and in: ["بهراء وكانا",{"s":"بهراء وكانا من أفاضل أهل الشام فلما قدما خرجت امرأة من بنات عبد المطلب قيل هي زي","first":[358,234,268],"last":[735,308,342],"bar":1,"page":"reader"}] (3904 ms)
+ok   the beginning drawn in from the edge: ["بهراء وكانا من أفاضل أهل الشام فلما قدما خرجت امرأة من بنات عبد المطلب قيل هي زي",{"s":" وكانا من أفاضل أهل الشام فلما قدما خرجت امرأة من بنات عبد المطلب قيل هي زينب بن","first":[790,270,307],"last":[735,308,342],"bar":1,"page":"reader"}] (3150 ms)
