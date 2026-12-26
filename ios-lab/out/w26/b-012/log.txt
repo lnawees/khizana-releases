@@ -65,3 +65,13 @@ memory: Khizana [92629]: 64-bit    Footprint: 86 MB (16384 bytes per page)     p
 == home
      asked: null
 ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (23953 ms)
+ok   a slow drag down the page: {"frames":136,"worst":248,"late":6,"from":0,"to":467,"back":0,"backBy":0,"big":[]} (2851 ms)
+ok   a flick: {"frames":187,"worst":115,"late":1,"from":467,"to":881,"back":0,"backBy":0,"big":[[19,227]]} (3224 ms)
+ok   a flick back: {"frames":179,"worst":147,"late":2,"from":881,"to":0,"back":0,"backBy":0,"big":[[15,208],[17,443],[18,230]]} (3203 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (19 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (1704 ms)
+ok   the menu goes by a tap beside it: false (1124 ms)
+ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","menu:المزيد","wins:١ ","bookstab:كل الكتب","bookstab:كتب خزانة ٣٦","bookstab:تقريرات ١٧","bundle:تراث السيد السيستاني ٠/١٦ ١٦ ك","bundle:أصول فقه الشيعة ٠/٣١ ٣١ كتاباً","kshelfall:عرض الكل","netpickall: الرياض البديعة في أصول الدين ","netpickall: تاريخ مكة المشرفة والمسجد الح","netpickall: فقه الثقلين في شرح تحرير الوس","netpickall: فقه الثقلين في شرح تحرير الوس","netpickall: سيرتنا وسنتنا ","menu:تصفية","menu:اسم الكتاب ","libview:أغلفة ","libview:قائمة ","coverbig:غلاف «101 سوال و جواب پيرامون ","coverbig:غلاف «110 سرمشق از سخنان حضرت ","coverbig:غلاف «444 مسألة فقهية»"]} (4577 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2805 ms)
+ok   the sheet pulled a little and let go: true (1773 ms)
+ok   download it: 3167 ms (3167 ms)
