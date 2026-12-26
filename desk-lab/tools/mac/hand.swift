@@ -67,10 +67,18 @@ case "drag":
   let p = at(0), q = at(2), t = n.count > 4 ? n[4] : 500
   go(p)
   mouse(.leftMouseDown, p)
-  ms(120)
+  ms(n.count > 5 ? n[5] : 120)
+  var was = p
   for i in 1...20 {
-    let k = Double(i) / 20
-    mouse(.leftMouseDragged, CGPoint(x: p.x + (q.x - p.x) * k, y: p.y + (q.y - p.y) * k))
+    let k = Double(i) / 20, to = CGPoint(x: (p.x + (q.x - p.x) * k).rounded(), y: (p.y + (q.y - p.y) * k).rounded())
+    if let e = CGEvent(mouseEventSource: src, mouseType: .leftMouseDragged, mouseCursorPosition: to, mouseButton: .left) {
+      e.setIntegerValueField(.mouseEventClickState, value: 1)
+      e.setIntegerValueField(.mouseEventDeltaX, value: Int64(to.x - was.x))
+      e.setIntegerValueField(.mouseEventDeltaY, value: Int64(to.y - was.y))
+      e.flags = []
+      e.post(tap: .cghidEventTap)
+    }
+    was = to
     ms(t / 20)
   }
   ms(80)
@@ -78,7 +86,10 @@ case "drag":
 case "swipe":
   let p = at(0), dx = n[2], dy = n[3], steps = n.count > 4 && n[4] > 0 ? Int(n[4]) : 12, glide = n.count > 5 && n[5] > 0
   go(p)
-  scroll(0, 0, phase: 1, glide: 0, at: p)
+  // (a trackpad says first that fingers rest on it, then begins with a first small step)
+  scroll(0, 0, phase: 128, glide: 0, at: p)
+  ms(30)
+  scroll(dx == 0 ? 0 : (dx > 0 ? 2 : -2), dy == 0 ? 0 : (dy > 0 ? 2 : -2), phase: 1, glide: 0, at: p)
   ms(8)
   for _ in 0..<steps {
     scroll(dx / Double(steps), dy / Double(steps), phase: 2, glide: 0, at: p)
@@ -151,6 +162,7 @@ case "text":
     for down in [true, false] {
       let e = CGEvent(keyboardEventSource: src, virtualKey: 0, keyDown: down)
       e?.keyboardSetUnicodeString(stringLength: u.count, unicodeString: u)
+      e?.flags = []
       e?.post(tap: .cghidEventTap)
       ms(12)
     }
