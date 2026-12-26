@@ -13,3 +13,7 @@ ok   covers: nothing painted: 174|11 31 17 17   rows 168   plain: middle 16, ove
 ok   covers: nothing painted, tiles apart: 277|11 21 16 17   rows 168   plain: middle 16, over 34: 0 of 166, longest 25   as rows come: 105 99 131 101   all 3168 (6093 ms)
 ok   covers: nothing painted, words not balanced: 230|10 30 16 17   rows 168   plain: middle 16, over 34: 0 of 166, longest 20   as rows come: 136 100 93 98   all 3133 (5953 ms)
 ok   covers: again: 213|1 449 31 16   rows 168   plain: middle 16, over 34: 18 of 166, longest 273   as rows come: 288 310 281 106   all 6951 (10024 ms)
+ok   list: as it is: 63|5 108 17 17   rows 168   plain: middle 17, over 34: 20 of 166, longest 152   as rows come: 165 207 160 227   all 4139 (6353 ms)
+ok   list: a plain block: 53|4 66 17 17   rows 168   plain: middle 16, over 34: 21 of 166, longest 59   as rows come: 34 52 40 50   all 3451 (5719 ms)
+ok   list: no shadow under the covers: 78|7 47 17 16   rows 192   plain: middle 16, over 34: 0 of 165, longest 21   as rows come: 60 35 44 52 57   all 2947 (5259 ms)
+ok   list: no round corners: 100|7 33 17 16   rows 192   plain: middle 16, over 34: 0 of 165, longest 19   as rows come: 46 50 53 68 66   all 2965 (5249 ms)
