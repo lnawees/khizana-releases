@@ -1,0 +1,138 @@
+# PLAT-17 (Ali, 2026-12-25): Khizana for iPhone and iPad, built from a commit of lnawees/khizana and sent to App Store
+# Connect, where it waits in TestFlight for the testers chosen there. It is never submitted to the App Store from here: that is
+# pressed by hand in App Store Connect, after the copy was tried.
+# Started by hand: Actions › ios › Run workflow, with the commit and a number higher than the last one's (the system knows a
+# copy by «version.number»). «check» builds it unsigned and sends nothing.
+#
+# Secrets of this repository: SOURCE_TOKEN (read lnawees/khizana), and the key of App Store Connect (Users and Access ›
+# Integrations › App Store Connect API, access «Admin», which Apple's cloud signing asks for): APPLE_API_KEY is the text of the
+# AuthKey_….p8 file. ASC_KEY_ID and ASC_ISSUER_ID below only name that key: they open nothing without it.
+# (Tauri has names of its own for these, APPLE_API_…, and signs by itself where it sees one: they are not used here.)
+# The logs here are public; no secret is shown in them.
+name: ios
+run-name: "ios ${{ inputs.build || 'check' }} ${{ inputs.sha }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: "Commit of lnawees/khizana to build"
+        required: true
+      build:
+        description: "This copy's number, higher than the last one's (empty: a check, unsigned, sent nowhere)"
+        required: false
+      mac:
+        description: "GitHub's Mac (the Intel one when the others are all taken)"
+        type: choice
+        options: [macos-26, macos-26-intel, xcode-27]
+        default: macos-26
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios
+  cancel-in-progress: false
+
+env:
+  ASC_KEY_ID: ""
+  ASC_ISSUER_ID: ""
+  APPLE_TEAM: 9SLM8659ZA
+  CARGO_TERM_COLOR: never
+
+jobs:
+  ios:
+    runs-on: ${{ inputs.mac }}
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ inputs.sha }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+      # (before the long building: the key opens App Store Connect, and the app has its page there)
+      - name: The key, and the app's page
+        if: inputs.build != ''
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          case "$KEY" in *"BEGIN PRIVATE KEY"*) ;; *) echo "::error::No APPLE_API_KEY secret here, or it is not the text of the .p8 file"; exit 1 ;; esac
+          mkdir -p ~/.appstoreconnect/private_keys
+          P8=~/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8
+          trap 'rm -f "$P8"' EXIT
+          (umask 077; printf '%s\n' "$KEY" | tr -d '\r' > "$P8")
+          # (altool ends well even where Apple refuses it: what it says decides)
+          xcrun altool --list-apps --filter-bundle-id org.khizanalibrary.app --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > "$RUNNER_TEMP/said.txt" 2>&1 || true
+          if grep "ERROR" "$RUNNER_TEMP/said.txt" | grep -v logKpi > "$RUNNER_TEMP/errors.txt"; then cut -c1-200 "$RUNNER_TEMP/errors.txt" | head -5; echo "::error::the key does not open App Store Connect"; exit 1; fi
+          grep -q org.khizanalibrary.app "$RUNNER_TEMP/said.txt" || { echo "::error::the app has no page in App Store Connect yet (Apps › New App)"; exit 1; }
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
+      # (what Tauri asks Homebrew for, which on an Intel Mac is made from its source for many minutes: the first is its makers'
+      # own program, the second only speaks to a phone on a cable)
+      - name: xcodegen
+        run: |
+          curl -sSfL -o "$RUNNER_TEMP/xcodegen.zip" https://github.com/yonaskolb/XcodeGen/releases/latest/download/xcodegen.zip
+          unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP"
+          printf '#!/bin/sh\nexit 0\n' > "$RUNNER_TEMP/xcodegen/bin/idevicesyslog"
+          chmod +x "$RUNNER_TEMP/xcodegen/bin/"*
+          echo "$RUNNER_TEMP/xcodegen/bin" >> "$GITHUB_PATH"
+      - name: The Xcode project
+        working-directory: app
+        run: |
+          npm ci --no-audit --no-fund
+          npx tauri ios init --ci
+          node ios/setup.mjs
+      # (Tauri signs only when Xcode exports the app, by which time what the app asks of the system, its book links, is known
+      # to nobody: it is written on the unsigned app here, and Xcode carries it into the signature.)
+      - name: Build it
+        working-directory: app
+        env:
+          BUILD: ${{ inputs.build || '1' }}
+        run: |
+          if ! [[ "$BUILD" =~ ^[0-9]+$ ]]; then echo "::error::the copy's number is not a number: $BUILD"; exit 1; fi
+          npx tauri ios build --ci --target aarch64 --no-sign --archive-only -c "{\"bundle\":{\"iOS\":{\"bundleVersion\":\"$BUILD\"}}}"
+          cd src-tauri/gen/apple
+          APP=build/khizana_iOS.xcarchive/Products/Applications/Khizana.app
+          codesign --force --sign - --entitlements khizana_iOS/khizana_iOS.entitlements "$APP"
+          codesign -d --entitlements - "$APP" 2>&1 | grep -q applinks:khizanalibrary.org || { echo "::error::the app does not ask for its links"; exit 1; }
+          for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion MinimumOSVersion; do echo "$k $(plutil -extract $k raw "$APP/Info.plist")"; done
+          du -sh "$APP"
+      - name: Sign it and send it to TestFlight
+        if: inputs.build != ''
+        working-directory: app/src-tauri/gen/apple
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          P8=~/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8
+          trap 'rm -f "$P8"' EXIT
+          (umask 077; printf '%s\n' "$KEY" | tr -d '\r' > "$P8")
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>teamID</key><string>$APPLE_TEAM</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+            <key>uploadSymbols</key><true/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath build/khizana_iOS.xcarchive -exportPath "$RUNNER_TEMP/out" -exportOptionsPlist "$RUNNER_TEMP/export.plist" \
+            -allowProvisioningUpdates -authenticationKeyPath "$P8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          IPA=$(ls "$RUNNER_TEMP"/out/*.ipa | head -1)
+          [ -n "$IPA" ] || { echo "::error::no .ipa came out"; exit 1; }
+          unzip -q "$IPA" -d "$RUNNER_TEMP/ipa"
+          codesign -d --entitlements - "$RUNNER_TEMP"/ipa/Payload/Khizana.app 2>&1 | tee "$RUNNER_TEMP/asks.txt"
+          grep -q applinks:khizanalibrary.org "$RUNNER_TEMP/asks.txt" || { echo "::error::the signed app lost its links"; exit 1; }
+          ls -l "$IPA"
+          # (Apple looks at it first, then takes it, and says at the end whether it accepted it)
+          apple() {
+            xcrun altool "$@" --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > "$RUNNER_TEMP/said.txt" 2>&1 || echo "ERROR: altool ended with $?" >> "$RUNNER_TEMP/said.txt"
+            cat "$RUNNER_TEMP/said.txt"
+            if grep "ERROR" "$RUNNER_TEMP/said.txt" | grep -qv logKpi; then echo "::error::Apple did not take it"; exit 1; fi
+          }
+          apple --validate-app "$IPA"
+          apple --upload-package "$IPA" --wait
+          echo "Khizana $(node -p 'require("../../tauri.conf.json").version') (${{ inputs.build }}) is in App Store Connect: $(du -h "$IPA" | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
