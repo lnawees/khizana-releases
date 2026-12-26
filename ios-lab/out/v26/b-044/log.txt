@@ -48,3 +48,5 @@ memory: Khizana [33837]: 64-bit    Footprint: 87 MB (16384 bytes per page)     p
 23:30:03.729 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == pdftap
 ok   Khizana: [820,1123,2] (5755 ms)
+ok   a PDF of forty pages: 20 (3471 ms)
+ok   double taps, small: [{"steps":[[151,1739],[168,1757],[183,1768],[200,1775],[215,1777],[233,1778]],"longest":145},{"steps":[[105,944],[581,808]],"longest":476},{"steps":[[88,1579],[98,1618],[114,1668],[117,1675],[133,1710],[150,1737],[167,1756],[189,1771],[234,1778]],"longest":110},{"steps":[[162,834],[817,808]],"longest":655},{"steps":[[39,1254],[52,1367],[69,1477],[83,1557],[101,1628],[117,1675],[133,1710],[151,1739],[167,1756],[184,1768],[200,1775],[218,1778]],"longest":89},{"steps":[[80,1043],[273,808]],"longest":373}] (15155 ms)
