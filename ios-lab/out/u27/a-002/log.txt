@@ -49,3 +49,6 @@ ok   turned and turned back: [{"inner":"1180x763","outer":"1180x763","screen":"8
 all well
 memory: Khizana [91269]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [93050]: 64-bit    Footprint: 97 MB (16384 bytes per page) 
 == killed
+ok   a book: {"view":"reader","book":"مقتل الحسين","idx":423,"dy":-1357,"n":-1,"back":"library","wins":["*here"],"words":"٤٢٢ مقتل الحسين مواضيع الكتاب تصدير الكتاب ٥ نهضة الحسين ( ع","run":1798253546922,"born":1798253551569} (19483 ms)
+ok   out of sight, ended, seen again: {"ms":4831,"was":{"view":"reader","book":"مقتل الحسين","idx":423,"dy":-1357,"n":-1,"back":"library","wins":["*here"],"words":"٤٢٢ مقتل الحسين مواضيع الكتاب تصدير الكتاب ٥ نهضة الحسين ( ع","run":1798253546922,"born":1798253551569},"at":{"view":"reader","book":"مقتل الحسين","idx":423,"dy":-1357,"n":-1,"back":"","wins":["*here"],"words":"٤٢٢ مقتل الحسين مواضيع الكتاب تصدير الكتاب ٥ نهضة الحسين ( ع","run":1798253546922,"born":1798253572068}} (15148 ms)
+FAIL and it answers a finger: it does not move
