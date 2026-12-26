@@ -98,3 +98,6 @@ all well
 memory: Khizana [95242]: 64-bit    Footprint: 91 MB (4096 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 145 MB com.apple.WebKit.WebContent [95249]: 64-bit    Footprint: 93 MB (4096 bytes per page) 
 == turn
 ok   home upright: [390,763,"touchsel android ios phone ptr-top"] (14004 ms)
+ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"750x369","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة نفس المهموم في مصيب","open:تابع القراءة","homeklaball:عرض الكل"]} (4731 ms)
+FAIL my books: not there: [data-act=mybooks] «»
+ok   a book: {"cls":"touchsel android ios phone fixed bover mbars","size":"750x369","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (3600 ms)
