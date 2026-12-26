@@ -125,3 +125,8 @@ ok   a tap at a quarter of the way: {"value":148,"max":647,"label":"١٤٥ / ٦�
 ok   drawn by its circle to the middle: {"value":324,"max":647,"label":"٣٢١ / ٦٤٤","page":324,"focus":false,"jump":"عُد إلى ص ١٤٥ ","box":[116,559,209,30],"thumb":[220,574]} (10031 ms)
 ok   drawn from beside its circle: {"value":533,"max":647,"label":"٥٣٠ / ٦٤٤","page":533,"focus":false,"jump":"عُد إلى ص ٣٢١ ","box":[116,559,209,30],"thumb":[158,574]} (8604 ms)
 ok   read on: it follows: [533,{"value":537,"max":647,"label":"","page":537,"focus":false,"jump":"","box":[116,680,209,30],"thumb":[157,695]}] (24712 ms)
+ok   the first page and the last: [{"value":0,"max":647,"label":"م١ / ٦٤٤","page":0,"focus":false,"jump":"عُد إلى ص ٥٣٤ ","box":[116,559,209,30],"thumb":[317,574]},{"value":647,"max":647,"label":"٦٤٤ / ٦٤٤","page":647,"focus":false,"jump":"عُد إلى ص م١ ","box":[116,559,209,30],"thumb":[124,574]}] (19961 ms)
+all well
+memory: Khizana [34910]: 64-bit    Footprint: 67 MB (4096 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [35095]: 64-bit    Footprint: 97 MB (4096 bytes per page) 
+== looks
+ok   home at night: {"off":[],"cut":[],"wide":0,"cls":"touchsel android ios phone ptr-top night","letters":"14px"} (15545 ms)
