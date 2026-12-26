@@ -175,3 +175,6 @@ ok   at rest nothing moves: [["( ١ ) مخطوط / ديباجة الشرح .\n",
 ok   a tap in the middle: the bars: ["touchsel android ios wbar fixed","touchsel android ios wbar fixed","touchsel android ios wbar fixed"] (7613 ms)
 FAIL page by page: not there: [data-act=menu] «الخط»
 ok   turn it by a swipe: ["? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب","? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب"] (6827 ms)
+ok   three more, quickly: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (17555 ms)
+ok   a swipe taken back: stays (9534 ms)
+ok   hold a word: {"held":"وكفاحهم وبيا","sel":{"s":"وكفاحهم","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (5467 ms)
