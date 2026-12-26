@@ -40,3 +40,29 @@ ok   a grid of taps: off {"x":0,"y":32}
   1003,687 → touchstart 1003 687 tcover tpic
   1145,687 → touchstart 1145 687 tcover tpic (15181 ms)
 ok   the system’s own tap on «كتبي»: [[],[[],"library","touchsel android ios phone ptr-top"]] (2217 ms)
+ok   a session begun on its side: off {"x":0,"y":32}
+  35,92 → touchstart 35 92 page home
+  354,92 → touchstart 354 92 page home
+  708,92 → touchstart 708 92 page home
+  850,92 → touchstart 850 92 page home
+  1003,92 → touchstart 1003 92 page home
+  1145,92 → touchstart 1145 92 page home
+  35,382 → touchstart 35 382 homeklaball
+  354,382 → touchstart 354 382 hsec hm-sec hm-klib
+  708,382 → touchstart 708 382 hsec hm-sec hm-klib
+  850,382 → touchstart 850 382 hsec hm-sec hm-klib
+  1003,382 → touchstart 1003 382 hsec hm-sec hm-klib
+  1145,382 → touchstart 1145 382 hsec hm-sec hm-klib
+  35,687 → touchstart 35 687 hrow hm-row
+  354,687 → touchstart 354 687 hrow hm-row
+  708,687 → touchstart 708 687 tcover tpic
+  850,687 → touchstart 850 687 tcover tpic
+  1003,687 → touchstart 1003 687 tcover tpic
+  1145,687 → touchstart 1145 687 tcover tpic (15372 ms)
+ok   upright again: {"y":32,"x":0,"width":820,"height":1123} (2491 ms)
+all well
+memory: Khizana [97492]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [97543]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== menu
+ok   home: 1 (7285 ms)
+ok   the menu asked for: [[4429,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}],[4994,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}],[5415,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}],[5795,{"drawer":true,"cls":"touchsel android ios phone ptr-top drawer-open","box":[510,0,310,1123]}]] (5809 ms)
+ok   its lines: ["الرئيسية","كتبي ٨","الكتب","الأدوات العلمية جديد","المكتبات التخصّصية","الرسائل العملية","ملاحظاتي","التنزيلات","الإشعارات","إضافة كتاب","المزيد","السيرة والتاريخ ٨","تحديث قائمة الكتب","الوضع الليلي","الإعدادات","كيف أستعمل هذه الصفحة؟","ما الجديد","عن خزانة"] (15 ms)
