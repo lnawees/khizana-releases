@@ -140,3 +140,8 @@ memory: Khizana [31265]: 64-bit    Footprint: 115 MB (4096 bytes per page)     p
 06:58:30.946 ["resize","1080x790"]
 06:58:33.086 ["resize","810x1060"]
 == reader
+ok   open a book: {"ms":839,"at":"١٣٨ / ٣٩٦ | عمرو بن قرظة . . . ١٣١ هو يقول : قد علمت كتيبة الأنصار * أني"} (13729 ms)
+ok   its lines: {"lines":232,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3742 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين أبو مخنف الأزدي (ت","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص م١٢ ","jumpclose:إخفاء «عُد إلى ص م١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٣٩٦","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (27 ms)
+ok   down slowly: {"frames":126,"worst":371,"late":12,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3441 ms)
+ok   down with a flick: {"frames":121,"worst":797,"late":12,"from":282,"to":2090,"back":0,"backBy":0,"big":[[49,190],[51,322],[54,293],[59,341]]} (4721 ms)
