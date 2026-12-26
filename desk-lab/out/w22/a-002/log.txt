@@ -9,3 +9,18 @@ Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
 + cp D:/a/_temp/lab/rel/desk-lab/files/library.sqlite 'C:\Users\runneradmin\AppData\Roaming/Khizana/library.sqlite'
 + w books
 + bash D:/a/_temp/lab/bin/a-002/tools/win.sh books
+check: ok | version 0
+books 3
+pages 90
+annotations 3
+notes no such table: notes
+['كتاب التجربة الأول', 'كتاب التجربة الثاني', 'كتاب التجربة الثالث']
+++ cygpath -w D:/a/_temp/lab/pkg/Khizana-1.1.0-store.msix
++ P='D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix'
++ w install 'D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix'
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh install 'D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix'
+19:47:21 installed: KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy
++ w open
++ bash D:/a/_temp/lab/bin/a-002/tools/win.sh open
+19:47:22 the window came: Â«خزانةÂ»
++ sleep 12
