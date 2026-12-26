@@ -1,2 +1,6 @@
 == boxes
 ok   a book, at a page of text: 1060 (22615 ms)
+ok   a word marked: ["المشي",{"marks":[["ann-hl","المشي","var(--hl-green)"],["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":""}] (6526 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","المشي","var(--hl-green)"],["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":"لون التظليل «المشي» إضافة ملاحظة إزالة التظليل "} (3307 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","المشي","var(--hl-blue)"],["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":""}] (3876 ms)
+FAIL a note written: typed «» [{"box":"noteval","size":15,"h":740,"vh":740,"vtop":0,"zoom":1,"page":0,"at":[519,670],"win":[420,740],"btn":[682,724],"v":""},{"box":"noteval","size":15,"h":740,"vh":740,"vtop":0,"zoom":1,"page":0,"at":[519,670],"win":[420,740],"btn":[682,724],"v":""},{"h":1060,"vh":1060,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}]
