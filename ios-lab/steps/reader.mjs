@@ -47,6 +47,8 @@ export default (d) => [
   ['three more, quickly', async () => { for (let i = 0; i < 3; i++) { await d.draw([[100, 400], [320, 405, 110]]); await nap(200); } await nap(900); return d.js(AT); }],
   ['a swipe taken back', async () => { const a = await d.js(AT); await d.draw([[100, 400], [220, 404, 250], [110, 404, 250]], 60); await nap(800); const b = await d.js(AT); return a === b ? 'stays' : ['MOVED', a, b]; }],
   ['hold a word', async () => {
+    // (the first pages are titles, with no word in the middle of the screen: a page of text)
+    await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 40, true); return 1`); await nap(1500);
     const p = await d.js(`const m = document.querySelector('[data-keep=main]'); const w = document.createTreeWalker(m, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const s = n.data.search(/[\\u0621-\\u064A]{4,}/); if (s < 0) continue; const r = document.createRange(); r.setStart(n, s); r.setEnd(n, s + 4); const b = r.getBoundingClientRect(); if (b.width > 10 && b.top > 200 && b.bottom < innerHeight - 200 && n.parentElement.closest('.paper')) return { x: b.x + b.width / 2, y: b.y + b.height / 2, t: n.data.slice(s, s + 12) }; } return null;`);
     if (!p) throw new Error('no word in sight');
     await d.press(p.x, p.y, 900); await nap(900); await d.shot('chosen');
