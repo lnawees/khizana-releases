@@ -1,2 +1,5 @@
 == quick
 ok   home: 1 (15942 ms)
+  -- 60:down 7 on hrow hm-row, click homeklib: -69 touchstart homeklib | 0 touchend homeklib | 7 touchstart hrow hm-row | 30 click homeklib | 67 touchend hrow hm-row | 133 focusin netcardclose | 365 focusin netcardclose
+  -- 120:down 5 on hrow hm-row, click homeklib: -69 touchstart homeklib | 0 touchend homeklib | 5 touchstart hrow hm-row | 29 click homeklib | 70 touchend hrow hm-row | 136 focusin netcardclose | 710 focusin netcardclose
+  -- 170:down 7 on hrow hm-row, click homeklib: -67 touchstart homeklib | 0 touchend homeklib | 7 touchstart hrow hm-row | 31 click homeklib | 65 touchend hrow hm-row | 136 focusin netcardclose | 745 focusin netcardclose
