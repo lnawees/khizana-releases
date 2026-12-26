@@ -61,3 +61,53 @@ all well
 memory: Khizana [99345]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [99435]: 64-bit    Footprint: 150 MB (16384 bytes per page) 
 == notetap
 ok   a book, at a page of text: 1 (12694 ms)
+ok   the box touched: 1100: ok
+     700: ok
+     400: ok
+     1500: ok
+     1100: ok
+     700: ok
+     400: ok
+     1500: ok (63206 ms)
+all well
+memory: Khizana [6099]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [6116]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+09:57:42.905 ["resize","402x504"]
+09:57:44.473 ["resize","402x778"]
+09:57:45.918 ["resize","402x504"]
+09:57:46.509 ["resize","402x778"]
+09:57:49.175 ["resize","402x504"]
+09:57:50.738 ["resize","402x778"]
+09:58:23.145 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:58:48.410 ["resize","402x504"]
+09:58:52.086 ["resize","402x778"]
+09:58:59.851 ["resize","402x504"]
+09:59:04.373 ["resize","402x778"]
+09:59:09.695 ["resize","402x504"]
+09:59:13.379 ["resize","402x778"]
+09:59:18.041 ["resize","402x504"]
+09:59:22.021 ["resize","402x778"]
+09:59:25.550 ["resize","402x504"]
+09:59:29.755 ["resize","402x778"]
+09:59:34.574 ["resize","402x504"]
+09:59:37.825 ["resize","402x778"]
+09:59:44.688 ["resize","402x504"]
+09:59:47.786 ["resize","402x778"]
+09:59:53.470 ["resize","402x504"]
+09:59:56.547 ["resize","402x778"]
+10:00:02.674 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:00:17.639 ["resize","402x504"]
+10:00:19.168 ["resize","402x778"]
+10:00:25.339 ["resize","402x504"]
+10:00:26.982 ["resize","402x778"]
+10:00:32.574 ["resize","402x504"]
+10:00:34.082 ["resize","402x778"]
+10:00:41.061 ["resize","402x504"]
+10:00:42.734 ["resize","402x778"]
+10:00:48.991 ["resize","402x504"]
+10:00:50.557 ["resize","402x778"]
+10:00:56.742 ["resize","402x504"]
+10:00:58.191 ["resize","402x778"]
+10:01:03.933 ["resize","402x504"]
+10:01:05.456 ["resize","402x778"]
+10:01:12.417 ["resize","402x504"]
+10:01:13.888 ["resize","402x778"]
