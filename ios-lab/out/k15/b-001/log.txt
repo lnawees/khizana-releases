@@ -95,3 +95,8 @@ ok   more: {"off":[],"wide":0,"top":0} (8025 ms)
 ok   downloads: {"off":[],"wide":0,"top":0} (7960 ms)
 ok   news: {"off":[],"wide":0,"top":0} (9565 ms)
 ok   settings: {"off":[],"wide":0,"top":0} (8578 ms)
+ok   settings to its end: {"off":[],"wide":0,"top":2213} (11290 ms)
+FAIL add: not there: [data-act=add] «»
+1 failed
+memory: Khizana [22809]: 64-bit    Footprint: 76 MB (4096 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [22914]: 64-bit    Footprint: 107 MB (4096 bytes per page) 
+== reader
