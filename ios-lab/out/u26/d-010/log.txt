@@ -3,3 +3,9 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 ok   a book: {"view":"reader","id":1,"read":30,"page":30,"o":23,"y":116,"flow":true,"n":13,"w":402,"whole":false} (24312 ms)
 FAIL one long page: «التنزيلات», and back: {"view":"reader","id":1,"read":34,"page":34,"o":847,"y":0,"flow":true,"n":18,"w":402,"whole":false,"mid":"downloads"}
      {"view":"reader","id":1,"read":34,"page":34,"o":874,"y":30,"flow":true,"n":18,"w":402,"whole":false}
+ok   another book over it, and back: {"view":"reader","id":1,"read":38,"page":38,"o":19,"y":61,"flow":true,"n":23,"w":402,"whole":false,"mid":1000008990}
+     {"view":"reader","id":1,"read":38,"page":38,"o":19,"y":61,"flow":true,"n":23,"w":402,"whole":false} (35426 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","id":1,"read":38,"page":38,"o":19,"y":61,"flow":true,"n":23,"w":402,"whole":false}
+     {"view":"reader","id":1,"read":38,"page":38,"o":19,"y":61,"flow":false,"n":1,"w":402,"whole":false} (7478 ms)
+ok   chosen again in it: the words stay: {"view":"reader","id":1,"read":38,"page":38,"o":19,"y":61,"flow":false,"n":1,"w":402,"whole":false}
+     {"view":"reader","id":1,"read":38,"page":38,"o":19,"y":61,"flow":true,"n":13,"w":402,"whole":false} (2244 ms)
