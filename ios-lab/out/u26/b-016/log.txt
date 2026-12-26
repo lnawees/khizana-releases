@@ -10,3 +10,50 @@ ok   no filters: ["77 | 3 326 405 10 17 20 13 17 16","54 | 2 303 402 15 16 16 17
 ok   no background pictures: ["77 | 2 220 282 19 17 17 16 17 17","57 | 3 246 395 6 16 15 17 17 17"] (4463 ms)
 ok   no round corners: ["55 | 3 214 243 25 18 13 17 16 17","51 | 3 237 222 7 17 17 17 16 17"] (4236 ms)
 ok   no masks nor cuts: ["65 | 4 368 390 15 16 17 17 18 14","73 | 3 332 440 11 14 17 16 17 16"] (4810 ms)
+ok   nothing painted: ["50 | 4 265 331 18 17 16 17 17 16","70 | 3 274 331 17 13 19 17 15 17"] (4488 ms)
+ok   only its first parts: ["63 | 3 213 261 23 17 17 16 17 16","65 | 1 235 272 3 8 17 17 20 15"] (4295 ms)
+1 failed
+memory: Khizana [24270]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [24299]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+17:02:21.583 ["resize","820x1123"]
+17:09:19.169 ["resize","820x1148"]
+17:10:32.250 ["resize","820x1123"]
+17:12:49.275 ["resize","1180x763"]
+17:18:15.399 ["resize","1180x788"]
+17:19:15.940 ["resize","1180x763"]
+17:19:19.493 ["resize","820x1123"]
+17:26:37.859 ["resize","820x1128"]
+17:37:34.745 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1128 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:38:36.856 ["resize","820x1153"]
+17:38:42.470 ["resize","820x1128"]
+17:38:49.996 ["resize","1180x768"]
+17:38:57.648 ["resize","1180x793"]
+17:39:10.844 ["resize","1180x768"]
+17:39:14.163 ["resize","820x1128"]
+17:39:22.571 ["resize","820x1123"]
+17:44:42.542 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:44:47.745 ["resize","820x1148"]
+17:44:51.696 ["resize","820x1123"]
+17:44:52.581 ["resize","820x1148"]
+17:44:56.651 ["resize","820x1123"]
+17:44:57.029 ["resize","820x1148"]
+17:45:34.334 ["resize","820x1123"]
+17:46:12.682 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:46:24.160 ["resize","820x811"]
+17:46:30.044 ["resize","820x1123"]
+17:46:54.514 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:46:56.940 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:48:13.469 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:48:21.714 ["resize","820x1148"]
+17:48:37.187 ["resize","820x1123"]
+17:48:42.152 ["resize","1180x763"]
+17:48:49.318 ["resize","1180x788"]
+17:49:03.351 ["resize","820x1123"]
+17:49:04.520 ["resize","820x1148"]
+17:52:46.423 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:54:32.180 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:57:04.274 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+17:59:43.763 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+18:01:58.402 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== homecost
+FAIL Khizana: page: null is not an object (evaluating 'm.querySelectorAll') @
+ok   as it is: ["37 | 6 342 741 18 15 17 17 17 16","22 | 4 317 1153 382 7 34 18 15 17"] (6077 ms)
