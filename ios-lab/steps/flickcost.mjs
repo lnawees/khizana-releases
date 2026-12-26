@@ -10,7 +10,7 @@ import { flowing, toBook } from './reader.mjs';
 export const pids = () => { try { const l = execFileSync('ps', ['-Ao', 'pid,rss,pcpu,command'], { encoding: 'utf8', maxBuffer: 9e6 }).split('\n').filter((x) => x.includes('com.apple.WebKit.WebContent')).map((x) => x.trim().split(/\s+/)).sort((a, z) => z[1] - a[1]); console.log(`     ${l.map((x) => x.slice(0, 3).join(' ')).join(' | ')}`); return l.slice(0, 1).map((x) => x[0]); } catch { return []; } };
 /** The main thread's lines with a good part of the samples. */
 export function short(f) {
-  const t = fs.readFileSync(f, 'utf8'), at = t.indexOf('Call graph:'), l = t.slice(at).split('\n'), from = l.findIndex((x) => /com\.apple\.main-thread/.test(x)); if (from < 0) return [];
+  const t = fs.readFileSync(f, 'utf8'), at = t.indexOf('Call graph:'), l = t.slice(at).split('\n'), from = l.findIndex((x) => /^ {4}\d+ Thread_.*(Main Thread|com\.apple\.main-thread)/.test(x)); if (from < 0) return [];
   let to = l.findIndex((x, i) => i > from && /^ {4}\d+ Thread_/.test(x)); if (to < 0) to = l.length;
   const all = +(l[from].match(/\d+/) || [0])[0], idle = /mach_msg|__CFRunLoopServiceMachPort/;
   return [`${all} samples`, ...l.slice(from + 1, to).filter((x) => { const n = +(x.match(/(\d+) \S/) || [0, 0])[1]; return n > all * 0.012 && !idle.test(x); }).map((x) => x.replace(/ {2}\(in ([^)]*)\).*$/, ' ($1)').replace(/^( {4}[+!:| ]*)/, (s) => `${s.length} `).slice(0, 230)).slice(0, 700)];
