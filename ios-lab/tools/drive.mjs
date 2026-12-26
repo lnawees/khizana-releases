@@ -74,6 +74,8 @@ export class Device {
   tap(x, y) { return this.press(x, y, 60); }
   /** Twice quickly, in one go (two taps asked for one after the other come half a second apart). */
   double(x, y) { const one = [{ type: 'pointerDown', button: 0 }, { type: 'pause', duration: 50 }, { type: 'pointerUp', button: 0 }]; return this.fingers([this.at(x, y), ...one, { type: 'pause', duration: 90 }, ...one]); }
+  /** Two quick taps as the system's own tests make them, at a person's pace (two taps of `fingers` come 2 to 16 ms apart, whatever pause is asked). */
+  dtap(x, y) { return this.ask('POST', `${this.s}/wda/doubleTap`, { x: x + this.off.x, y: y + this.off.y }); }
   press(x, y, ms) { return this.fingers([this.at(x, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: ms }, { type: 'pointerUp', button: 0 }]); }
   /** points: [[x, y, ms], …]: the finger goes down at the first, passes by each in its time, and leaves at the last after `rest` ms. */
   draw(points, rest = 0, first = 20) {
