@@ -12,3 +12,11 @@ ok   «ملاحظاتي», thrown on and on: {"went":30700,"rows":216,"left":145
 ok   «أضف كتباً» of a shelf: opens 195 | 121 259 238 196 188 5 15 19, 72 rows (1953 ms)
 ok   its list thrown: {"rows":360,"at":14843,"of":18720,"open":true} (10911 ms)
 FAIL a tick there: {"ticked":true,"same":true,"moved":-8}
+ok   a word typed there: {"rows":1,"first":"كتاب في الفقه وأصوله، الرقم 1777","at":0,"focus":"shelfq","q":"1777"} (5010 ms)
+ok   closed: true (1136 ms)
+1 failed
+memory: Khizana [29949]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [29978]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== first
+ok   opens: 13177 ms (13177 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (1391 ms)
+ok   first screen: 1 (2091 ms)
