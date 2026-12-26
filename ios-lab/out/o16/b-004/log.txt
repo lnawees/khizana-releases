@@ -21,3 +21,5 @@ ok   «كتبي» as a list: opens 203 | 4 198 97 62 12 16 16 16, 60 rows (1350 
 FAIL «كتبي» as a list, thrown on and on: {"went":41270,"rows":600,"left":0,"twice":0,"empty":0,"frames":858,"over34":81,"longest":2616}
 ok   «كتبي» as a list: the menu of a book down there: {"opens":"148 | 17 198 14 23 45 136 13 14","same":true,"moved":0} (2035 ms)
 ok   «ملاحظاتي», a thousand notes: opens 260 | 3 308 190 176 42 12 18 15, 36 rows (1770 ms)
+ok   «ملاحظاتي», thrown on and on: {"went":42116,"rows":372,"left":1698,"twice":0,"empty":0,"frames":796,"over34":77,"longest":1903} (44381 ms)
+ok   «أضف كتباً» of a shelf: opens 293 | 165 463 319 148 11 15 17 17, 24 rows (2194 ms)
