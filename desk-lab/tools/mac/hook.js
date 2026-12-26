@@ -11,6 +11,15 @@
   addEventListener('unhandledrejection', (e) => send('/log', ['REJECTED', String(e.reason?.stack || e.reason?.message || e.reason).slice(0, 1500)]));
   send('/log', ['page began', location.href, navigator.userAgent, `${innerWidth}x${innerHeight} dpr ${devicePixelRatio}`, `KHIZANA_MAC ${window.KHIZANA_MAC}`, document.visibilityState]);
   document.addEventListener('visibilitychange', () => send('/log', [document.visibilityState, `${innerWidth}x${innerHeight}`]));
+  // (a start's own times, ms since the page began: what was asked of the program and when it answered, the first thing drawn, the first words)
+  { const t = window.kzT = { hook: Math.round(performance.now()), calls: [] }, c = window.__TAURI__?.core, was = c?.invoke, now = () => Math.round(performance.now());
+    if (was) try { c.invoke = function (cmd, a, ...r) { const n = [cmd === 'api' ? a?.cmd : cmd, now()], p = was.call(this, cmd, a, ...r); if (t.calls.length < 90) t.calls.push(n); p?.then?.(() => { n[2] = now(); }, () => { n[2] = -1; }); return p; }; } catch (e) { t.err = String(e); }
+    addEventListener('DOMContentLoaded', () => { t.scripts = now(); });
+    new MutationObserver((_, o) => {
+      const a = document.querySelector('#app');
+      if (a?.firstElementChild && !t.first) { t.first = now(); requestAnimationFrame(() => requestAnimationFrame(() => { t.seen = now(); })); }
+      const m = document.querySelector('main'); if (m && m.textContent.trim().length > 40) { t.words = now(); requestAnimationFrame(() => requestAnimationFrame(() => { t.read = now(); })); o.disconnect(); }
+    }).observe(document, { childList: true, subtree: true }); }
   (async () => {
     for (;;) {
       try {
