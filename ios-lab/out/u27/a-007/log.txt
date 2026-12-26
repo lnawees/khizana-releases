@@ -43,3 +43,11 @@ ok   my books: {"cls":"touchsel night paper-green android ios ptr-top has-rail w
 ok   a book: {"cls":"touchsel night paper-green android ios wbar fixed","size":"1180x763","zoom":1,"top":0,"acts":["winto:اصول البحث","winclose:أغلق «اصول البحث»","winnew:نافذة جديدة","back:رجوع إلى كتبي","closebook:أغلق الكتاب","menu:هذا الكتاب","aboutbook:عن الكتاب","share:مشاركة","pdf:PDF ✓","menu:العرض","calm:قراءة هادئة بملء الشاشة","sidetoggle:إخفاء الفهرس","tab:الفهرس","tab:علاماتي","tocgo:نموذج تطبيق القواعد الأصولية ١","tocgo:نموذج تطبيق القواعد الفقهية ١٣","tocgo:نموذج تطبيق القواعد الرجالية ١","tocgo:نموذج تطبيق القرائن التاريخية ","tocgo:نموذج تطبيق القرائن التفسيرية ","tocgo:خطوات المنهج الفقهي ١٤٥","tocgo:مادة البحث الفقهي: ١٤٥","tocgo:خطوات منهج البحث الفقهي: ١٤٦","tocgo:مراجع البحث الفقهي ١٤٧","tocgo:1-مراجع الصرف ١٤٨","tocgo:2-مراجع النحو ١٤٩","tocgo:3-مراجع البلاغة ١٥١","bookmark:ضع علامة مرجعية على الصفحة ١٤٣"]} (4026 ms)
 ok   scrolled: {"frames":373,"worst":260,"late":14,"from":129425,"to":135614,"back":0,"backBy":0,"big":[[41,165]]} (8029 ms)
 ok   turned upright: the same words: [["ز-معاجمغريبالحديث.٥-كتبالمنط",15,1180],["ز-معاجمغريبالحديث.٥-كتبالمنط",15,820]] (6423 ms)
+ok   and back on its side: ["ز-معاجمغريبالحديث.٥-كتبالمنط",15,1180] (6148 ms)
+ok   upright again: ["ز-معاجمغريبالحديث.٥-كتبالمنط",15,820] (3568 ms)
+ok   scrolled on, and turned again: [["١٣-الكافيةابنالحاجب١٤-شرحالك",7,820],["١٣-الكافيةابنالحاجب١٤-شرحالك",22,1180]] (7271 ms)
+ok   left upright: [820,1123] (3261 ms)
+all well
+memory: Khizana [78364]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [78584]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
+== mine
+ok   home: 1 (7829 ms)
