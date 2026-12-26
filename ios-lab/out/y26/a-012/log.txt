@@ -95,3 +95,9 @@ FAIL what is on it: page: no answer from the page
 FAIL down slowly: page: no answer from the page
 FAIL down with a flick: page: no answer from the page
 FAIL and five more, one after the other: page: no answer from the page
+FAIL where: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-012/phone-06-scrolled.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
