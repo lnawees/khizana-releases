@@ -1,0 +1,11 @@
+ 1:29  up 2 mins, 1 user, load averages: 45.55 23.18 9.49
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 58.3  1.1   00:00 /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebDriverAgentRunner -destination generic/platform=iOS Simulator
+  6.9  0.3   00:03 /System/Library/PrivateFrameworks/IMDMessageServices.framework/XPCServices/IMDMessageServicesAgent.xpc/Contents/MacOS/IMDMessageServicesAgent
+  5.8  0.5   00:09 /usr/sbin/spindump
+  2.7  0.4   01:21 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+  2.0  0.2   01:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  1.6  0.3   01:24 /usr/libexec/trustd --agent
+  0.7  0.7   01:30 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  0.7  0.4   01:24 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
