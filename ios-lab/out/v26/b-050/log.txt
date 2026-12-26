@@ -104,3 +104,7 @@ memory: Khizana [78753]: 64-bit    Footprint: 88 MB (16384 bytes per page)     p
 ok   Khizana: [820,1123,2] (7027 ms)
 ok   its PDF opened: [29,{"frames":203,"rests at":574,"sharp after":"never","white":0,"longest while it moves":49,"and after":106},[{"n":"٢","w":808,"top":65,"pic":"IMG 1616","fine":null}]] (6014 ms)
 ok   a double tap: [{"frames":106,"rests at":1083,"sharp after":268,"white":0,"longest while it moves":391,"and after":88},[{"n":"٢","w":1778,"top":-262,"pic":"IMG 1616","fine":[1640,2558,1,0,-50,820,1229]}]] (3309 ms)
+ok   moved about: [{"frames":180,"rests at":3042,"sharp after":"never","white":0,"longest while it moves":71,"and after":17},[{"n":"٢","w":1778,"top":-1246,"pic":"IMG 1616","fine":[1640,2558,1,0,-50,820,1229]}]] (3731 ms)
+ok   thrown: [{"frames":233,"rests at":3633,"sharp after":190,"white":0,"longest while it moves":52,"and after":73},[{"n":"٣","w":1778,"top":-2433,"pic":"IMG 1616","fine":null},{"n":"٤","w":1778,"top":103,"pic":"IMG 1616","fine":[1640,2300,1,0,103,820,1253]}]] (4715 ms)
+ok   bigger still by two fingers: [{"frames":176,"rests at":1506,"sharp after":0,"white":0,"longest while it moves":73,"and after":79},[{"n":"٤","w":3851,"top":-431,"pic":"IMG 1616","fine":[1640,2560,1,0,-29,820,1251]}]] (3712 ms)
+ok   a double tap back: [{"frames":30,"rests at":1358,"sharp after":"never","white":0,"longest while it moves":841,"and after":1547},[{"n":"٣","w":808,"top":-977,"pic":"IMG 1616","fine":null},{"n":"٤","w":808,"top":176,"pic":"IMG 1616","fine":null}]] (3113 ms)
