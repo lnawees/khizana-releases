@@ -62,3 +62,7 @@ FAIL Khizana itself closed and opened: the first page: page: Cannot access '$app
 memory: Khizana [3269]: 64-bit    Footprint: 50 MB (16384 bytes per page)     phys_footprint: 50 MB     phys_footprint_peak: 51 MB com.apple.WebKit.WebContent [3304]: 64-bit    Footprint: 45 MB (16384 bytes per page) 
 == handles
 ok   a book: 699 (17751 ms)
+ok   into it: {"r":790,"x":772.68359375,"y":303.7109375,"w":34.6328125,"h":34,"t":"قطرة"} (5674 ms)
+ok   its first word of a line held: ["قطرة",{"s":"قطرة","first":[790,287,321],"last":[755,287,321],"bar":1,"page":"reader"}] (6540 ms)
+ok   its beginning moved up: ["قطرة",{"s":"ه . قالت : فجرى الأمر على ذلك فجئت به يوما إليه فوضعته في حجره فبينما هو يقبله ف","first":[698,212,246],"last":[755,287,321],"bar":1,"page":"reader"}] (8175 ms)
+ok   its end moved down and in: ["ه . قالت : فجرى الأمر على ذلك فجئت به يوما إليه فوضعته في حجره فبينما هو يقبله ف",{"s":"ه . قالت : فجرى الأمر على ذلك فجئت به يوما إليه فوضعته في حجره فبينما هو يقبله ف","first":[698,212,246],"last":[727,324,358],"bar":1,"page":"reader"}] (6753 ms)
