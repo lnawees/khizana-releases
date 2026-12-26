@@ -111,3 +111,9 @@ ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zo
 ok   the sheet pulled a little and let go: true (1798 ms)
 FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[25,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20107 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (8561 ms)
+1 failed
+memory: Khizana [55161]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [55165]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== glass
+ok   Khizana: {"page":[820,1123],"screen":[820,1180],"env":"0px 0px 0px 0px","cls":"touchsel android ios phone ptr-top","mushaf":null,"drawn":null,"foot":null,"pager":null,"top":"0,0,820,58","sheet":null,"sizes":[]} (10931 ms)
+ok   the Quran, its page alone: {"page":[820,1180],"screen":[820,1180],"env":"0px 0px 25px 0px","cls":"touchsel android ios phone fixed bover mfull mglass","mushaf":"0,0,820,1180","drawn":"21|||01white|mph||@820x1180@2","foot":"111,1151,695,1166","pager":"0,1180,820,1304","top":"0,-56,820,0","sheet":null,"sizes":["3480:820x1180"]} (5588 ms)
