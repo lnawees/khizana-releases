@@ -1,0 +1,9 @@
+ 1:56  up 8 mins, 1 user, load averages: 5.16 21.55 18.07
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 95.1  1.6   00:02 /usr/local/opt/ruby@3.4/bin/ruby /usr/local/opt/ruby@3.4/bin/gem outdated
+ 87.1  0.3   00:00 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -sdk /Applications/Xcode_26.6.app/Contents/Developer/Platforms/M
+ 41.3  0.7   00:04 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+ 18.0  0.1   00:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s md
+ 14.1  0.1   00:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s md
+ 10.0  0.3   00:21 node rel/ios-lab/lab.mjs k26
