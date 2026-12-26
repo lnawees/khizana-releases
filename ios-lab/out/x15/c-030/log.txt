@@ -33,3 +33,8 @@ ok   the beginning: {"idx":8,"from":0,"to":28,"of":424,"over":0,"under":258558,"
 ok   at page 6: {"idx":6,"from":0,"to":11,"of":424,"over":0,"under":232215,"tall":1097,"top":3636,"high":245532} (2354 ms)
 ok   three flicks up: {"frames":484,"moved":3636,"pages":["5","0"],"drawn":12,"blank":0,"blankMost":0,"wall":260,"fast":533,"odd":[[4243,533,"4",0,11,0],[7429,-7,"0",0,11,0],[7450,-9,"0",0,11,0],[7489,-20,"0",0,11,0],[7511,-11,"0",0,11,0],[7530,-20,"0",0,11,0],[7554,-9,"0",0,11,0],[7577,-9,"0",0,11,0]],"odds":29,"waits":15,"longest":721} (12855 ms)
 ok   the beginning again: {"idx":0,"from":0,"to":11,"of":424,"over":0,"under":232215,"tall":1097,"top":0,"high":245532} (3571 ms)
+ok   to the end: {"frames":929,"moved":-16649,"pages":["411","423"],"drawn":14,"blank":143,"blankMost":52,"wall":0,"fast":765,"odd":[[1853,-436,"413",410,417,237551],[2228,-191,"414",410,417,237551],[2588,-110,"414",410,417,237551],[3811,-507,"416",410,422,237551],[4233,-212,"416",410,422,237551],[6095,-444,"418",410,422,237551],[6537,-196,"418",410,422,237551],[8415,-494,"421",410,422,237551]],"odds":73,"waits":45,"longest":486} (29844 ms)
+ok   the end: {"idx":423,"from":410,"to":423,"of":424,"over":237551,"under":0,"tall":1407,"top":256639,"high":257398} (2776 ms)
+all well
+memory: Khizana [82177]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [82361]: 64-bit    Footprint: 128 MB (16384 bytes per page) com.apple.WebKit.WebContent [91445]: 64-bit    Footprint: 163 MB (16384 bytes per page) 
+== sideways
