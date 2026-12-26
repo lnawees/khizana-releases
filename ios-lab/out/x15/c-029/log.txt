@@ -35,3 +35,9 @@ ok   gone to them:
   {"asked":420,"idx":420,"page":[60,522],"top":239990,"left":5757,"over":235521,"under":0,"pages":"413-423","says":"٤٢١ / ٤٢٤"}
   {"asked":415,"idx":415,"page":[60,666],"top":239990,"left":8934,"over":235517,"under":0,"pages":"408-423","says":"٤١٦ / ٤٢٤"}
   {"asked":394,"idx":394,"page":[60,855],"top":239990,"left":22043,"over":234086,"under":18190,"pages":"387-399","says":"٣٩٥ / ٤٢٤"} (11732 ms)
+ok   to the very end by flicks: [{"frames":800,"worst":412,"late":45,"from":239990,"to":256299,"back":0,"backBy":0,"big":[[64,241],[85,308],[166,262],[251,277],[299,311],[329,317]]},{"asked":0,"idx":417,"top":256299,"left":7144,"over":244830,"under":0,"pages":"400-423","says":""}] (25249 ms)
+ok   pulled past the end and let go: [{"frames":193,"worst":211,"late":6,"from":256299,"to":256757,"back":0,"backBy":0,"big":[]},{"asked":0,"idx":418,"top":256757,"left":6686,"over":244830,"under":0,"pages":"400-423","says":""}] (3990 ms)
+ok   and up again: [{"frames":533,"worst":549,"late":26,"from":256757,"to":247158,"back":0,"backBy":0,"big":[[44,335],[74,237],[167,291],[266,340],[361,371]]},{"asked":0,"idx":403,"top":247158,"left":11846,"over":240873,"under":2874,"pages":"395-418","says":"٤٠٤ / ٤٢٤"}] (15909 ms)
+all well
+memory: Khizana [60546]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [60605]: 64-bit    Footprint: 120 MB (16384 bytes per page) com.apple.WebKit.WebContent [75458]: 64-bit    Footprint: 152 MB (16384 bytes per page) 
+== wide
