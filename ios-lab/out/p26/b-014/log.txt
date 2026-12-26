@@ -140,3 +140,9 @@ memory: Khizana [96601]: 64-bit    Footprint: 83 MB (16384 bytes per page)     p
 ok   a book: 608 (13949 ms)
 ok   moved sideways, by two fingers first: ["7: -331 -404 -2 7 7 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 7 7 true pan-x pan-y 1248/820 bars bars","7: -319 -392 -2 8 8 true pan-x pan-y 1232/820 bars bars | -392 -412 -6 8 8 true pan-x pan-y 1232/820 bars bars","8: -331 -404 -2 8 8 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 8 8 true pan-x pan-y 1248/820 bars bars","8: -331 -404 -2 8 8 true pan-x pan-y 1248/820 bars bars | -404 -428 -3 8 8 true pan-x pan-y 1248/820 bars bars"] (40854 ms)
 ok   moved sideways, by the buttons: ["0 -68 -2 8 8 true pan-x pan-y 1200/820 bars bars | -68 -141 -3 8 8 true pan-x pan-y 1200/820 bars bars","0 -73 -2 8 8 true pan-x pan-y 1200/820 bars bars | -73 -145 -3 8 8 true pan-x pan-y 1200/820 bars bars","0 -73 -2 8 8 true pan-x pan-y 1200/820 bars bars | -73 -145 -3 8 8 true pan-x pan-y 1200/820 bars bars"] (22013 ms)
+ok   smaller from bigger: the same page: ["8 8 8 8 · 3883 6324 2841 3644","8 8 7 7 · 3644 5969 2666 3416","7 7 6 6 · 3416 5581 2569 3191"] (20251 ms)
+all well
+memory: Khizana [1281]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [1285]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== flow
+ok   a book: 464 (12159 ms)
+ok   at page 150: {"idx":100,"from":94,"to":101,"of":102,"over":37804,"under":0,"tall":584,"top":41505,"high":42628} (1534 ms)
