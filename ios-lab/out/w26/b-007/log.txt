@@ -40,3 +40,8 @@ ok   and back at rest: {"widths":[750,402],"before":47.12,"first":47.1,"end":47.
 all well
 memory: Khizana [22940]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [22993]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":501,"at":"٤١ / ٩٥ | المقصد الثاني في وصف موقف النزال وما يقرب من تلك الحال ٣٩ ثم"} (15056 ms)
+ok   its lines: {"lines":179,"stretched":262,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3741 ms)
+ok   what is on it: {"cls":"touchsel plainnotes android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مثير الأحزان ابن نما الحلي ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٥ ","jumpclose:إخفاء «عُد إلى ص ٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٩٥","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (20 ms)
+ok   down slowly: {"frames":133,"worst":158,"late":4,"from":0,"to":395,"back":0,"backBy":0,"big":[]} (2438 ms)
+ok   down with a flick: {"frames":203,"worst":97,"late":5,"from":396,"to":2166,"back":0,"backBy":0,"big":[]} (3655 ms)
