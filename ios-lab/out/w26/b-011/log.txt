@@ -32,3 +32,11 @@ ok   down slowly: {"frames":115,"worst":33,"late":0,"from":0,"to":0,"back":0,"ba
 ok   down with a flick: {"frames":191,"worst":22,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3181 ms)
 ok   and five more, one after the other: {"frames":410,"worst":32,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (6863 ms)
 ok   where: ? |  (48786 ms)
+ok   up with flicks: nothing jumps: {"frames":466,"worst":393,"late":14,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (8920 ms)
+FAIL at rest nothing moves: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top","touchsel android ios phone ptr-top","touchsel android ios phone ptr-top"] (4595 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
+ok   turn it by a swipe: ["? | ","? | "] (2096 ms)
