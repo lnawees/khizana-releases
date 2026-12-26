@@ -134,3 +134,7 @@ memory: Khizana [12837]: 64-bit    Footprint: 103 MB (4096 bytes per page)     p
 == handles
 ok   a book: 797 (13590 ms)
 ok   into it: {"r":730,"x":703.8642578125,"y":282.9375,"w":52.271484375,"h":34,"t":"العجلي"} (14533 ms)
+ok   its first word of a line held: ["العجلي",{"s":""}] (11091 ms)
+FAIL its beginning moved up: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL its end moved down and in: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
+FAIL the beginning drawn in from the edge: undefined is not iterable (cannot read property Symbol(Symbol.iterator))
