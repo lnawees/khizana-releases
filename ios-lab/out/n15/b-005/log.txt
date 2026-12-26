@@ -1,2 +1,8 @@
 == first
 ok   opens: 20382 ms (20382 ms)
+ok   place: {"y":20,"x":0,"width":810,"height":1060} (940 ms)
+ok   first screen: 1 (5732 ms)
+ok   name box: {"h":740,"zoom":1,"active":"INPUT","top":0,"box":{"x":183,"y":317.59375,"width":444,"height":44,"top":317.59375,"right":627,"bottom":361.59375,"left":183}} (6073 ms)
+ok   type: قارئ (2443 ms)
+ok   go on: {"still":false,"ev":["touchstart@393 welname","touchend@530 welname","mousemove@785 welname y353","mousedown@786 welname y353","focusin@793 welname","mouseup@794 welname y353","click@795 welname y353","resize@2307 740","focusin@7146 welname","dom@7147 2","touchstart@8851 welgo","touchend@8916 welgo","mousemove@8921 welgo y696","mousedown@8922 welgo y696","focusout@8924 welname","mouseup@8927 welgo y696","click@8927 welgo y696","dom@8966 26","resize@9150 1060"]} (1477 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (8407 ms)
