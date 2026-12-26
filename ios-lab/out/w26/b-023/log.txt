@@ -32,3 +32,7 @@ com.facebook.WebDriverAgentRunner.xctrunner: 40404
   "sessionId" : null
 }
 == boxes
+ok   a book, at a page of text: 778 (22950 ms)
+ok   a word marked: ["الأفضل",{"marks":[["ann-hl","الأفضل","var(--hl-green)"]],"sel":"","over":""}] (7285 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","الأفضل","var(--hl-green)"]],"sel":"","over":"لون التظليل «الأفضل» إضافة ملاحظة إزالة التظليل "} (2609 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","الأفضل","var(--hl-purple)"]],"sel":"","over":""}] (2688 ms)
