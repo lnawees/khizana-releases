@@ -9,3 +9,9 @@ all well
 memory: Khizana [62086]: 64-bit    Footprint: 114 MB (4096 bytes per page)     phys_footprint: 114 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [62224]: 64-bit    Footprint: 90 MB (4096 bytes per page) 
 == wordsame
 ok   «الكتب»: {"covers":20,"drawn":6,"made":6} (11606 ms)
+FAIL the same words, as it is: {"tried":90,"none":30,"nothing":0,"most":180,"mean":0.052182515462239586,"over":6748,"took":46,"worst":{"n":"n17352-e5e4-silver-1-s","W":256,"big":180,"far":105}}
+1 failed
+memory: Khizana [66575]: 64-bit    Footprint: 116 MB (4096 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [66589]: 64-bit    Footprint: 129 MB (4096 bytes per page) 
+== longs
+ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (8694 ms)
+ok   «كتبي» as covers: opens 441 | 345 348 232 188 2 17 17 17, 60 rows (2396 ms)
