@@ -10,3 +10,16 @@ ok   the whole again, and bigger: {"z":1.56,"idx":1,"w":[627,402,-113],"cls":"ma
 all well
 memory: Khizana [42111]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 80 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [42439]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
 == ends
+ok   a book: 277 (15873 ms)
+ok   opened at its last pages: 
+  {"asked":276,"idx":276,"page":[60,535],"top":160010,"left":3,"over":155110,"under":0,"pages":"274-276","says":"٢٨١ / ٢٨١"}
+  {"asked":275,"idx":275,"page":[60,2541],"top":244376,"left":2572,"over":240000,"under":0,"pages":"273-276","says":"٢٨٠ / ٢٨١"}
+  {"asked":273,"idx":273,"page":[61,2017],"top":245311,"left":6959,"over":240000,"under":0,"pages":"271-276","says":"٢٧٨ / ٢٨١"}
+  {"asked":268,"idx":268,"page":[60,2256],"top":243821,"left":19924,"over":240000,"under":5890,"pages":"266-273","says":"٢٧٣ / ٢٨١"}
+  {"asked":247,"idx":247,"page":[61,250],"top":240877,"left":32601,"over":234539,"under":24165,"pages":"240-252","says":"٢٥٢ / ٢٨١"} (13038 ms)
+ok   gone to them: 
+  {"asked":276,"idx":276,"page":[60,535],"top":239990,"left":3,"over":235090,"under":0,"pages":"274-276","says":"٢٨١ / ٢٨١"}
+  {"asked":275,"idx":275,"page":[60,2541],"top":239990,"left":2572,"over":235614,"under":0,"pages":"273-276","says":"٢٨٠ / ٢٨١"}
+  {"asked":273,"idx":273,"page":[60,2017],"top":239990,"left":6958,"over":234678,"under":0,"pages":"271-276","says":"٢٧٨ / ٢٨١"}
+  {"asked":268,"idx":268,"page":[60,2256],"top":239990,"left":19924,"over":236169,"under":5890,"pages":"266-273","says":"٢٧٣ / ٢٨١"}
+  {"asked":247,"idx":247,"page":[60,250],"top":239990,"left":56574,"over":233651,"under":48139,"pages":"240-252","says":"٢٥٢ / ٢٨١"} (11838 ms)
