@@ -179,3 +179,8 @@ ok   turned PORTRAIT: ["61","اقترنبالنهيمنالشارعنهيتحر�
 all well
 memory: Khizana [32219]: 64-bit    Footprint: 49 MB (16384 bytes per page)     phys_footprint: 49 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [32612]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
 == zoom
+ok   a book: 809 (25027 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","words":[26.9,415.6,426.1,34],"page":[10,800],"wide":false,"left":0,"top":32085,"tr":"","idx":61} (91 ms)
+ok   bigger by two fingers: {"was":[26.9,415.6,426.1,34],"frames":172,"late":13,"worst":567,"jump":1,"back":0,"seen":["0 0 416 27","1538 0 416 27","3041 0 416 27","4093 0 416 27","4320 0 416 27","4613 1.23 415 -13","4830 1.42 414 -46","5043 1.54 413 -67","5545 0 413 -71","5786 0 414 -71","5993 0 414 -71","6210 0 414 -71","6426 0 414 -71","6643 0 414 -71","6676 0 414 -71"],"now":{"can":true,"size":1.56,"pz":"1.56","words":[-70.6,413.9,664.7,53],"page":[-97,1248],"wide":true,"left":-331,"top":65313,"tr":"","idx":61}} (9915 ms)
+ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[-70.6,413.9,664.7,53],"page":[-97,1248],"wide":true,"left":-331,"top":65313,"tr":"","idx":61} (2028 ms)
+ok   moved sideways: [-331,-404,61,61] (5938 ms)
