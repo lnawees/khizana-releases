@@ -17,3 +17,9 @@ ok   as it is: ["still: 502 hold | 517 328 | 1227 71 | 1228 328 | 1494 touchend 
 ok   the word: ["still: 501 hold | 503 328 | 1492 touchend -> [[2,26]]","trembling: 500 hold | 502 328 | 1626 touchend -> [[2,26]]"] (16233 ms)
 ok   the word, 40 ms later: ["still: 542 hold | 544 328 | 1494 touchend -> [[2,26]]","trembling: 545 hold | 563 328 | 1628 touchend -> [[2,26]]"] (17239 ms)
 ok   the page: ["still: 502 hold | 850 328 | 1504 touchend -> [[2,26]]","trembling: 500 hold | 732 328 | 1628 touchend -> [[2,26]]"] (17919 ms)
+ok   the page, 40 ms later: ["still: 541 hold | 1042 328 | 1516 touchend -> [[2,26]]","trembling: 543 hold | 739 328 | 1625 touchend -> [[2,26]]"] (15837 ms)
+ok   the page, 90 ms later: ["still: 592 hold | 959 328 | 1505 touchend -> [[2,26]]","trembling: 589 hold | 868 328 | 1559 touchend -> [[2,26]]"] (16373 ms)
+ok   chosen already, held again: the word: [{"log":"542 hold | 544 328 | 904 touchend","verses":[[2,26]]},{"log":"541 hold | 906 touchend","verses":[[2,26]]}] (5753 ms)
+all well
+memory: Khizana [89012]: 64-bit    Footprint: 164 MB (4096 bytes per page)     phys_footprint: 164 MB     phys_footprint_peak: 183 MB com.apple.WebKit.WebContent [89077]: 64-bit    Footprint: 137 MB (4096 bytes per page) 
+== seltap
