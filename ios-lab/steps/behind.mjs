@@ -21,7 +21,9 @@ async function tries(d, name, css) {
   const beside = b.y > 90 ? [w / 2, 30 + (b.y - 30) * 0.8, (b.y - 30) * 0.6] : b.x > 60 ? [b.x / 2, h * 0.6, h * 0.35] : null;
   if (beside && await box(d, css)) await step('beside it', [[beside[0], beside[1]], [beside[0] + 2, beside[1] - beside[2], 160]]);
   await d.shot(`${name}-after`);
-  const moved = Object.entries(go).filter(([, v]) => Math.abs(v) > 1);
+  // (on a wide page a menu stands in the page, beside what it is of: a finger beside it reads on, and the menu goes with its book)
+  const wide = await d.js('return innerWidth >= 840') && ['menu', 'ctx', 'finder'].includes(name);
+  const moved = Object.entries(go).filter(([k, v]) => Math.abs(v) > 1 && !(wide && k === 'beside it'));
   const r = { box: b, from: y0, go };
   if (moved.length) throw new Error(`the page behind moved: ${JSON.stringify(r)}`);
   return r;
@@ -36,7 +38,11 @@ export default (d) => [
   ['a menu', async () => { await home(d); await d.js(`const { setDrawer } = await import('/js/pieces.js'); setDrawer(false); return 1`); await nap(500); await act(d, 'mybooks'); await nap(1200); await d.js('scrollTo(0, 120)'); await nap(300); await d.tapOn('.ddbtn'); return tries(d, 'menu', '.menu'); }],
   ['a held book’s menu', async () => { await home(d); await d.js('scrollTo(0, 60)'); await nap(300); const b = await box(d, '.shelfbook, .card, [data-act=open], [data-ctx]'); if (!b) return 'no book seen'; await d.press(b.x + b.w / 2, b.y + 40, 800); return tries(d, 'ctx', '.ctx, .menu'); }],
   // (an iPad on its side: what opens beside the page and not over all of it)
-  ['the search’s suggestions', async () => { if (await d.js('return innerWidth < 840')) return 'only on a wide page'; await home(d); await d.js('scrollTo(0, 120)'); await d.tapOn('.search input'); await nap(900); await d.type('الاستصحاب'); await nap(2500); const r = await tries(d, 'finder', '.finder, .sugg'); await d.js('document.activeElement?.blur?.(); return 1'); return r; }],
+  ['the search’s suggestions', async () => { if (await d.js('return innerWidth < 840')) return 'only on a wide page'; await home(d); await d.js('scrollTo(0, 120)'); await d.tapOn('.search input'); await nap(900); await d.type('الاستصحاب'); await nap(2500); return tries(d, 'finder', '.finder, .sugg'); }],
+  ['a tap beside it closes it', async () => { if (await d.js('return innerWidth < 840')) return 'only on a wide page'; const open = `return !![...document.querySelectorAll('.finder')].find((x) => !x.hidden && x.getBoundingClientRect().height > 4)`; if (!await d.js(open)) return 'closed already';
+    const [w, h] = await d.js('return [innerWidth, innerHeight]'), b = await box(d, '.finder'); await d.tap(b.x > 100 ? b.x / 2 : (b.x + b.w + w) / 2, Math.min(b.y + b.h * 0.6, h - 20)); await nap(1500); await d.shot('finder-closed');
+    const r = await d.js(`return [(() => { ${open} })(), innerHeight, document.activeElement?.tagName, (await import('/js/state.js')).S.view]`); if (r[0]) throw new Error(JSON.stringify(r)); return r; }],
+  ['a menu closed by a tap beside it', async () => { if (await d.js('return innerWidth < 840')) return 'only on a wide page'; await home(d); await act(d, 'mybooks'); await nap(1200); await d.tapOn('.ddbtn'); await nap(600); const b = await box(d, '.menu'); if (!b) throw new Error('no menu'); await d.tap(b.x + b.w + 60, b.y + b.h + 12); await nap(900); await d.shot('menu-closed'); const r = [await box(d, '.menu'), await d.js(`const { S } = await import('/js/state.js'); return [S.view, S.menu, S.reader?.book?.title || S.reader?.detail?.title || null]`)]; if (r[0]) throw new Error(JSON.stringify(r)); return r; }],
   ['the page still moves', async () => { await home(d, 0); await act(d, 'home'); await nap(900); const [w, h] = await d.js('return [innerWidth, innerHeight]'), a = await d.js(Y); await d.draw([[w / 2, h * 0.8], [w / 2, h * 0.3, 130]]); await nap(1300); const b = await d.js(Y); if (b - a < 60) throw new Error(`it stays: ${a} ${b}`); return [a, b]; }],
   ...(process.env.WIDE ? [['left upright', async () => { await d.turn('PORTRAIT'); await nap(1500); return 1; }]] : []),
 ];
