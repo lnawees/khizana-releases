@@ -41,3 +41,7 @@ ok   twice on a book of mine: ["{\"view\":\"reader\",\"side\":false,\"book\":\"�
 1 failed
 memory: Khizana [99299]: 64-bit    Footprint: 52 MB (16384 bytes per page)     phys_footprint: 52 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [99665]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
 == beside
+     asked: null
+ok   the reader: it was here (44454 ms)
+ok   no marks on it from before: none left (81 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF"],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (10743 ms)
