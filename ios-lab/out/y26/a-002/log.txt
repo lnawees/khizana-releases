@@ -93,3 +93,20 @@ eval@[native code]
 5 failed
 memory: Khizana [87371]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [87473]: 64-bit    Footprint: 118 MB (16384 bytes per page) com.apple.WebKit.WebContent [89659]: 64-bit    Footprint: 13 MB (16384 bytes per page) 
 == turnlog
+ok   a book on its side: ["6","الشخصياتالمفتعلةوجدمنحقالأئم",26,1180] (26015 ms)
+ok   turned PORTRAIT: ["6","الشخصياتالمفتعلةوجدمنحقالأئم",26,1180]
+  1: 26 1180 top 7505 over 0 0-10 high 241211 raw 2 idx 6
+  332:     resize 820
+  333: 26 820 top 7505 over 34 0-10 high 241197 raw 2 idx 6
+  589:     orientationchange 820
+  665:     scroll main 7505
+  666: -11 820 top 7505 over 5109 0-10 high 239023 raw 7 idx 6
+  754: -11 820 top 7505 over 5146 0-15 high 239023 raw 11 idx 6
+  780: -11 820 top 7505 over 5146 0-15 high 238949 raw 10 idx 6
+  853: -11 820 top 7505 over 5146 0-15 high 238949 raw 9 idx 6
+  919: -11 820 top 7505 over 5146 0-15 high 238949 raw 8 idx 6
+  970: -11 820 top 7505 over 5146 0-15 high 238949 raw 7 idx 6
+  1049: -11 820 top 7505 over 5146 0-15 high 238912 raw 6 idx 6
+  1120: -11 820 top 7505 over 5146 0-15 high 238912 raw 5 idx 6
+  1190: -11 820 top 7505 over 5146 0-15 high 238875 raw 4 idx 6
+  1269: -11 820 top 7505 over 5146 0-15 high 238838 raw 3 idx 6 (5178 ms)
