@@ -1,0 +1,38 @@
+// A double tap in a PDF, in and back, filmed with one way of moving the pages after another. A square at the foot changes its colour two frames
+// before each tap, so that the film itself says how long the pages stood.   WAYS=now,small,old
+import { execFileSync, spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { nap } from '../tools/drive.mjs';
+import { past } from './look.mjs';
+import { letters } from './fine.mjs';
+
+const WAYS = (process.env.WAYS || 'now,small,old').split(',');
+const film = async (d, name, move) => {
+  const f = path.join(d.out, `${d.kind}-${name}.mp4`), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: 'ignore' });
+  await nap(1400); const r = await move(); await nap(700);
+  p.kill('SIGINT'); await new Promise((ok) => { p.on('exit', ok); setTimeout(ok, 90e3); });
+  execFileSync('avconvert', ['--preset', 'Preset640x480', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); fs.rmSync(f);
+  return r;
+};
+const SET = (way) => `const A = window.__A ||= Element.prototype.animate; const s = (k) => +/scale\\(([\\d.]+)\\)/.exec(k.transform)[1];
+  let m = document.getElementById('lab-mark'); if (!m) { m = document.createElement('div'); m.id = 'lab-mark'; m.style.cssText = 'position:fixed;left:0;bottom:0;width:60px;height:60px;z-index:99999;background:#fff;will-change:transform'; document.body.append(m); }
+  Element.prototype.animate = ${way === 'now' ? 'A' : way === 'small' ? `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
+    if (s(k[1]) > s(k[0])) this.style.transform = k[0].transform; return A.call(this, k, { ...o, fill: 'forwards' }); }` : `function (k, o) { if (!this.classList.contains('pdfpages')) return A.call(this, k, o);
+    const n = (x) => x.transform.match(/-?[\\d.]+/g).map(Number), a = n(k[0]), b = n(k[1]), t0 = performance.now(), r = { cancel() { r.off = true; }, onfinish: null };
+    const f = (now) => { if (r.off) return; const p = Math.min(1, (now - t0) / 220), e = 1 - (1 - p) ** 3, v = a.map((x, i) => x + (b[i] - x) * e); this.style.transform = 'translate(' + v[0] + 'px, ' + v[1] + 'px) scale(' + v[2] + ')'; if (p < 1) requestAnimationFrame(f); else r.onfinish?.(); };
+    requestAnimationFrame(f); return r; }`}; return 1`;
+const TAP = `const m = document.getElementById('lab-mark'); m.style.background = m.style.background.includes('0, 0, 0') || m.style.background === 'black' ? '#fff' : '#000';
+  const F = window.__f = { on: true, a: [], t: 0 }; const s = () => { const p = document.querySelector('.pdfpages .pg')?.getBoundingClientRect(); F.a.push([Math.round(performance.now()), p ? Math.round(p.width) : 0]); if (F.on) requestAnimationFrame(s); };
+  requestAnimationFrame(() => requestAnimationFrame(() => { F.t = Math.round(performance.now()); document.querySelector('.pdfpages').dispatchEvent(new MouseEvent('dblclick', { bubbles: true, clientX: innerWidth * 0.6, clientY: innerHeight * 0.35 })); s(); })); return 1`;
+const tapped = async (d) => { await d.js(TAP); await nap(1500); return d.js(`__f.on = false; const a = __f.a, out = []; for (let i = 1; i < a.length; i++) if (a[i][1] !== a[i - 1][1]) out.push([a[i][0] - __f.t, a[i][1]]); return { steps: out, longest: Math.max(...a.slice(1).map((x, i) => x[0] - a[i][0])) }`); };
+export default (d) => [
+  ['Khizana', async () => { await d.open(); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
+  ['a PDF of forty pages', async () => {
+    fs.writeFileSync('/tmp/letters40.pdf', letters(40));
+    const book = { title: 'كتاب من أربعين صفحة', authors: ['مؤلف'], editors: [], category: 'العقائد', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null };
+    const id = await d.js(`const { api } = await import('/js/api.js'); const s = await api('add_book', { book: ${JSON.stringify(book)}, paths: ['/tmp/letters40.pdf'], keep_pdf: true }); return s.book ?? s.id`);
+    await d.js(`const { S } = await import('/js/state.js'); S.dialog = null; const pdf = await import('/js/pdfview.js'); pdf.close(); const { openBook } = await import('/js/reader.js'); await openBook(${id}, 0, 12, null, { fresh: true }); pdf.open(S.reader); return 1`); await nap(3000); return id;
+  }],
+  ...WAYS.map((way) => [`double taps, ${way}`, async () => { await d.js(SET(way)); await nap(300); return film(d, `tap-${way}`, async () => { const r = []; for (let i = 0; i < 6; i++) r.push(await tapped(d)); return r; }); }]),
+];
