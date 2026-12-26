@@ -8,3 +8,8 @@ ok   list: no words: 28|2 84 15 41   rows 180   plain: middle 16, over 34: 20 of
 ok   list: no dots: 23|1 90 32 17   rows 168   plain: middle 16, over 34: 21 of 159, longest 92   as rows come: 25 20 34 28 24 31 20 19 27 34 20   all 3641 (5889 ms)
 ok   list: no edges: 28|0 109 17 19   rows 180   plain: middle 16, over 34: 18 of 158, longest 84   as rows come: 18 20 20 21 35 54 21 19 22 89 18 24   all 3632 (5936 ms)
 ok   list: words not cut: 26|3 85 34 17   rows 180   plain: middle 16, over 34: 21 of 158, longest 82   as rows come: 32 18 17 19 28 22 24 23 24 30 20 31   all 3598 (5831 ms)
+ok   list: names in the plain font: 29|3 98 33 17   rows 168   plain: middle 16, over 34: 21 of 159, longest 61   as rows come: 38 17 21 20 24 20 16 25 19 52 22   all 3353 (5901 ms)
+ok   list: corners alike: 32|3 93 17 16   rows 180   plain: middle 16, over 34: 23 of 158, longest 81   as rows come: 36 22 27 20 42 28 24 25 31 45 27 35   all 3853 (6120 ms)
+ok   list: corners alike, words not cut: 42|4 97 17 16   rows 168   plain: middle 16, over 34: 20 of 159, longest 59   as rows come: 25 19 19 20 19 28 18 20 22 19 26   all 3200 (5506 ms)
+ok   list: no shadow: 34|3 51 18 14   rows 180   plain: middle 16, over 34: 0 of 158, longest 33   as rows come: 27 23 20 23 22 18 19 19 36 30 22 25   all 2858 (5044 ms)
+ok   list: no covers, no words: 36|3 44 16 17   rows 192   plain: middle 16, over 34: 0 of 157, longest 33   as rows come: 24 34 17 17 25 30 19 18 23 24 17 24 22   all 2851 (5033 ms)
