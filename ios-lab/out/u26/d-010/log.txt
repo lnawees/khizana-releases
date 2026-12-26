@@ -66,3 +66,5 @@ memory: Khizana [10638]: 64-bit    Footprint: 104 MB (16384 bytes per page)     
 == monkey
      !! no answer from the page: page: no answer from the page
         after: libview=list «قائمة » > menu «المزيد» > draw up > menu «الحزم » > home > draw left > in:search «ابحث عن كتاب أو عب»
+/tmp/lab/bin/d-010/tools/go.sh: line 9: 17327 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+/tmp/lab/bin/d-010/run.sh: line 4: 17323 Terminated: 15          SEED=83 COUNT=160 bash "$TOOLS/go.sh" phone monkey
