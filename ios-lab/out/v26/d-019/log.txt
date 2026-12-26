@@ -102,3 +102,12 @@ ok   «كتبي» as a list: opens 66 | 6 317 16 16 17 17 16 17, 36 rows (1217 m
 ok   «كتبي» as a list, thrown on and on: {"went":29624,"rows":432,"left":1530,"twice":0,"empty":0,"frames":435,"over34":70,"longest":276} (14752 ms)
 ok   «كتبي» as a list: the menu of a book down there: {"opens":"37 | 5 97 16 17 17 16 17 17","same":true,"moved":0} (1568 ms)
 ok   «ملاحظاتي», a thousand notes: opens 163 | 6 101 17 16 17 17 16 17, 24 rows (1094 ms)
+ok   «ملاحظاتي», thrown on and on: {"went":41423,"rows":276,"left":1347,"twice":0,"empty":0,"frames":412,"over34":35,"longest":143} (10171 ms)
+ok   «أضف كتباً» of a shelf: opens 90 | 49 287 39 40 3 9 16 17, 24 rows (1286 ms)
+ok   its list thrown: {"rows":480,"at":22507,"of":24961,"open":true} (9375 ms)
+ok   a tick there: {"ticked":true,"same":true,"moved":0} (1725 ms)
+ok   a word typed there: {"rows":1,"first":"كتاب في الفقه وأصوله، الرقم 1777","at":0,"focus":"shelfq","q":"1777"} (5575 ms)
+ok   closed: true (950 ms)
+all well
+memory: Khizana [25372]: 64-bit    Footprint: 100 MB (16384 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [25419]: 64-bit    Footprint: 145 MB (16384 bytes per page) 
+== first
