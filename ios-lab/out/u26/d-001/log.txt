@@ -207,3 +207,8 @@ ok   notes: {"app":3,"page":5,"draws":4,"raf":0,"timer":6,"by":[["t Promise@[nat
 ok   adiya: {"app":3,"page":3,"draws":1,"raf":0,"timer":6,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2]],"moving":[]} (16825 ms)
 ok   downloads: {"app":3,"page":3,"draws":1,"raf":0,"timer":6,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2]],"moving":[]} (16097 ms)
 ok   a book being read: {"app":3,"page":3,"draws":1,"raf":0,"timer":7,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",4],["t pollDownloads@downloads.js:119:28",2],["t Promise@[native code] < klibBackground@klib.js:52:24",1]],"moving":[]} (48155 ms)
+ok   its فهرس open: {"app":4,"page":4,"draws":3,"raf":0,"timer":3,"by":[["t Promise@[native code] < inTime@downloads.js:78:63",2],["t pollDownloads@downloads.js:119:28",1]],"moving":[]} (16088 ms)
+4 failed
+memory: Khizana [12710]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 80 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [12741]: 64-bit    Footprint: 121 MB (16384 bytes per page) com.apple.WebKit.WebContent [18635]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
+== start
+ok   ready: 1 (16473 ms)
