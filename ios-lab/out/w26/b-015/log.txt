@@ -104,3 +104,7 @@ ok   back to one long page: ? | ٣٦ مقتل الحسين (ج١) وقتلوا �
 all well
 memory: Khizana [19437]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [19471]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
 == turnglide
+ok   a book: [402,778] (19974 ms)
+ok   at once: {"widths":[402,750],"before":43.51,"first":44.02,"end":43.54,"far":[44.04,31],"speed":1.19,"frames":243} (7522 ms)
+ok   and back at once: {"widths":[750,402],"before":44.45,"first":44.53,"end":44.38,"far":[44.36,129],"speed":0.96,"frames":267} (8566 ms)
+ok   half a second later: {"widths":[402,750],"before":45.88,"first":46.1,"end":45.86,"far":[46.12,64],"speed":0.55,"frames":300} (8205 ms)
