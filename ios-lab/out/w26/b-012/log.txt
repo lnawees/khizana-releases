@@ -103,3 +103,13 @@ ok   up with flicks: nothing jumps: {"frames":664,"worst":412,"late":21,"from":1
 ok   at rest nothing moves: [["ولسان حاله يردد مع دورة الزمن ",206],["ولسان حاله يردد مع دورة الزمن ",206]] (1540 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4411 ms)
 ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (6384 ms)
+ok   turn it by a swipe: ["? | ٤ مقتل الحسين (ج١) والديمومة للدين الاسلامي الحنيف ، حيث بدا","٥ / ٣٥٨ | مقدمة الناشر ٥ الألم الكربلائي التي تعبق بأريج الشهادة الفوا"] (2066 ms)
+ok   three more, quickly: ٨ / ٣٥٨ | ٨ مقتل الحسين (ج١) مشغوفا بها حتى هيأ اللّه تعالى لي العلامة (3465 ms)
+ok   a swipe taken back: stays (2144 ms)
+FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1053 ms)
+ok   back to one long page: ? | ٣٤ مقتل الحسين (ج١) جدّه ، عن عمر بن الخطّاب قال : قال رسول  (5318 ms)
+2 failed
+memory: Khizana [1677]: 64-bit    Footprint: 66 MB (16384 bytes per page)     phys_footprint: 66 MB     phys_footprint_peak: 101 MB com.apple.WebKit.WebContent [1698]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+== slide
