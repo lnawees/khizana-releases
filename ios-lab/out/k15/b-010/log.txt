@@ -91,3 +91,9 @@ ok   and back, going up: {"widths":[750,390],"before":43.88,"first":43.82,"end":
 ok   a second and a half later: {"widths":[390,750],"before":45.68,"first":45.69,"end":45.68,"far":[45.69,0],"speed":0.05,"frames":380} (12873 ms)
 ok   and back: {"widths":[750,390],"before":44.21,"first":44.21,"end":44.21,"far":[44.21,0],"speed":0,"frames":437} (13910 ms)
 ok   at rest: {"widths":[390,750],"before":46,"first":46,"end":46,"far":[46,0],"speed":0,"frames":614} (16282 ms)
+ok   and back at rest: {"widths":[750,390],"before":47.77,"first":47.87,"end":47.87,"far":[47.87,0],"speed":0,"frames":602} (17311 ms)
+all well
+memory: Khizana [15092]: 64-bit    Footprint: 97 MB (4096 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [15186]: 64-bit    Footprint: 99 MB (4096 bytes per page) 
+== slide
+ok   a book: {"value":47,"max":101,"label":"٤١ / ٩٥","page":47,"focus":false,"jump":"","box":[116,675,224,30],"thumb":[235,690]} (15705 ms)
+ok   a tap at a quarter of the way: {"value":23,"max":101,"label":"١٧ / ٩٥","page":23,"focus":false,"jump":"عُد إلى ص ٤١ ","box":[116,675,224,30],"thumb":[285,690]} (4138 ms)
