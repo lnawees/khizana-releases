@@ -145,3 +145,7 @@ memory: Khizana [1380]: 64-bit    Footprint: 75 MB (4096 bytes per page)     phy
 ok   a book: 804 (14970 ms)
 ok   moved sideways, by two fingers first: ["6: -325 -398 -2 6 6 true auto 1232/813 - - | -398 -419 -3 6 6 true auto 1232/813 - -","6: -325 -398 -2 6 6 true auto 1232/813 - - | -398 -419 -3 6 6 true auto 1232/813 - -","6: -325 -398 -2 6 6 true auto 1232/813 - - | -398 -419 -3 6 6 true auto 1232/813 - -","6: -325 -398 -2 6 6 true auto 1232/813 - - | -398 -419 -3 6 6 true auto 1232/813 - -"] (67381 ms)
 ok   moved sideways, by the buttons: ["0 -73 -2 6 6 true auto 1188/813 - - | -73 -145 -3 6 6 true auto 1188/813 - -","0 -73 -2 6 6 true auto 1188/813 - - | -73 -145 -3 6 6 true auto 1188/813 - -","0 -73 -2 6 6 true auto 1188/813 - - | -73 -145 -3 6 6 true auto 1188/813 - -"] (33349 ms)
+ok   smaller from bigger: the same page: ["6 6 6 6 · 7175 11493 5577 6972","6 6 6 6 · 6972 11167 5414 6792","6 6 5 5 · 6792 10938 5300 6625"] (33992 ms)
+all well
+memory: Khizana [4781]: 64-bit    Footprint: 76 MB (4096 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 117 MB com.apple.WebKit.WebContent [4836]: 64-bit    Footprint: 93 MB (4096 bytes per page) 
+== pages
