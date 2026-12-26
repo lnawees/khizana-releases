@@ -1,2 +1,7 @@
 18:01  up  4:20, 1 user, load averages: 12.46 24.32 178.33
 == homecost
+FAIL Khizana: page: null is not an object (evaluating 'm.querySelectorAll') @
+ok   as it is: ["72 | 2 365 322 12 17 18 13 17 17","71 | 1 315 422 28 17 16 17 19 14"] (4627 ms)
+ok   no pictures: ["53 | 3 118 12 110 116 24 17 16 17","56 | 2 134 97 109 8 17 17 16 17"] (3804 ms)
+ok   no svg: ["82 | 4 295 328 21 16 17 17 16 17","62 | 4 442 559 24 17 16 17 17 16"] (5005 ms)
+ok   no text: ["57 | 4 387 548 18 17 17 16 17 16","85 | 1 481 545 23 17 15 19 14 18"] (5333 ms)
