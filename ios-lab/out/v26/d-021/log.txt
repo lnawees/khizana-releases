@@ -1,3 +1,7 @@
 20:58  up  1:44, 1 user, load averages: 20.92 34.51 53.33
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == scrollcost
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (8707 ms)
+ok   list: as it is: 60|0 126 32 16   rows 168   plain: middle 16, over 34: 19 of 159, longest 79   as rows come: 26 27 23 21 24 29 19 28 25 28 28   all 3633 (5712 ms)
+ok   list: no shadow: 31|0 41 13 34   rows 168   plain: middle 16, over 34: 0 of 159, longest 27   as rows come: 30 21 23 22 23 33 19 24 30 26 25   all 2845 (4906 ms)
+ok   list: the ring alone: 25|2 52 16 20   rows 168   plain: middle 16, over 34: 1 of 159, longest 38   as rows come: 37 28 28 25 22 22 23 22 33 34 24   all 2877 (5071 ms)
