@@ -1,1 +1,6 @@
 == sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (26019 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone","size":"750x369","zoom":1,"top":285,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (10931 ms)
+ok   pulled a little: comes back: [{"frames":73,"way":[82,88,95,101,108,115,121,127,133,135,97,88,87,85,84,83,82]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":285}] (1571 ms)
+ok   pulled down: goes: [{"frames":76,"way":[82,131,187,272,300,326,346,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":285}] (2270 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":285} (4084 ms)
