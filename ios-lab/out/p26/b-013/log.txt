@@ -193,3 +193,11 @@ ok   its first word of a line held: ["وكانا",{"s":"وكانا","first":[761
 ok   its beginning moved up: ["وكانا",{"s":"بهراء وكانا","first":[358,234,268],"last":[724,271,305],"bar":1,"page":"reader"}] (3683 ms)
 ok   its end moved down and in: ["بهراء وكانا",{"s":"بهراء وكانا من أفاضل أهل الشام فلما قدما خرجت امرأة من بنات عبد المطلب قيل هي زي","first":[358,234,268],"last":[735,308,342],"bar":1,"page":"reader"}] (3904 ms)
 ok   the beginning drawn in from the edge: ["بهراء وكانا من أفاضل أهل الشام فلما قدما خرجت امرأة من بنات عبد المطلب قيل هي زي",{"s":" وكانا من أفاضل أهل الشام فلما قدما خرجت امرأة من بنات عبد المطلب قيل هي زينب بن","first":[790,270,307],"last":[735,308,342],"bar":1,"page":"reader"}] (3150 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (8063 ms)
+all well
+memory: Khizana [39999]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [40001]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== held
+ok   the Quran, page 5: 130 (7745 ms)
+ok   still 800 at 0.25,0.36: [[2,26],1,7] (3336 ms)
+ok   still 800 at 0.52,0.36: [[2,26],1,7] (3400 ms)
+ok   still 800 at 0.37,0.58: [[2,27],1,7] (3393 ms)
