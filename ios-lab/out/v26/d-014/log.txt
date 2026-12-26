@@ -17,3 +17,8 @@ ok   list: as it is: 27|6 144 2 33   rows 8   plain: middle 17, over 34: 0 of 17
 ok   list: again: 13|3 67 18 15   rows 8   plain: middle 17, over 34: 0 of 170, longest 30   as rows come:    all 2831 (4270 ms)
 ok   list: no words on the covers: 16|0 80 34 16   rows 8   plain: middle 17, over 34: 0 of 170, longest 33   as rows come:    all 2835 (4295 ms)
 ok   list: no shadow of the words: 23|2 99 8 17   rows 8   plain: middle 17, over 34: 0 of 170, longest 18   as rows come:    all 2817 (4317 ms)
+ok   list: no cloth: 14|0 90 16 17   rows 8   plain: middle 17, over 34: 0 of 170, longest 20   as rows come:    all 2817 (4272 ms)
+ok   list: no ornaments: 21|2 66 17 16   rows 8   plain: middle 17, over 34: 0 of 170, longest 19   as rows come:    all 2816 (4246 ms)
+ok   list: no covers: 13|1 53 17 16   rows 8   plain: middle 17, over 34: 0 of 170, longest 19   as rows come:    all 2818 (4241 ms)
+ok   list: no words at all: 37|201 135 3 14   rows 8   plain: middle 17, over 34: 0 of 170, longest 31   as rows come:    all 2833 (4565 ms)
+ok   list: nothing painted: 17|1 18 17 16   rows 8   plain: middle 17, over 34: 0 of 170, longest 28   as rows come:    all 2830 (4218 ms)
