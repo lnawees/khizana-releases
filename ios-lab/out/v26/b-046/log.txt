@@ -13,3 +13,55 @@ ok   once: tap 1, in: {"page":"","in":["١٣:-330"],"top":30834,"log":[[260,"bot
 ok   once: tap 2, back: {"page":"","in":["١٣:65"],"top":13831,"log":[[373,"both",0,13832,13831,46115],[402,"ev",13831,0]]} (2115 ms)
 ok   once: tap 3, in: {"page":"","in":["١٣:-328"],"top":30832,"log":[[268,"both",-394,30833,30832,101453],[269,"ev",30832,-394]]} (1234 ms)
 ok   once: tap 4, back: {"page":"","in":["١٣:66"],"top":13830,"log":[[554,"both",0,13831,13830,46115],[592,"ev",13830,0]]} (2049 ms)
+ok   once: tap 5, in: {"page":"","in":["١٣:-326"],"top":30830,"log":[[265,"both",-394,30830,30830,101453],[265,"ev",30830,-394]]} (1176 ms)
+ok   once: tap 6, back: {"page":"","in":["١٣:67"],"top":13829,"log":[[353,"both",0,13830,13829,46115],[395,"ev",13829,0]]} (2086 ms)
+ok   again: at page 12: {"page":"","in":["١٢:-685","١٣:468"],"top":13428,"log":[]} (2805 ms)
+ok   again: tap 1, in: {"page":"","in":["١٢:-1935","١٣:601"],"top":29946,"log":[[267,"top",13428,29946,29946,101453],[268,"left",0,-394,-394,29946],[272,"ev",29946,-394],[365,"ev",29946,-394]]} (1173 ms)
+ok   again: tap 2, back: {"page":"","in":["١٢:-708","١٣:445"],"top":13451,"log":[[559,"top",29946,13451,13451,46115],[559,"left",0,0,0,13451],[560,"ev",13451,0],[677,"ev",29946,-394],[677,"again",29946],[708,"ev",13451,0]]} (1695 ms)
+ok   again: tap 3, in: {"page":"","in":["١٢:-1985","١٣:551"],"top":29996,"log":[[270,"top",13451,29997,29996,101453],[270,"left",0,-394,-394,29996],[271,"ev",29996,-394],[344,"ev",29996,-394]]} (1174 ms)
+ok   again: tap 4, back: {"page":"","in":["١٢:-731","١٣:422"],"top":13474,"log":[[283,"top",29996,13474,13474,46115],[283,"left",0,0,0,13474],[550,"ev",13474,0],[628,"ev",29996,-394],[628,"again",29996],[644,"ev",13474,0]]} (1620 ms)
+ok   again: tap 5, in: {"page":"","in":["١٢:-2079","١٣:457"],"top":30047,"log":[[269,"top",13474,30047,30047,101453],[269,"left",0,-394,-394,30047],[269,"ev",30047,-394],[318,"ev",30047,-394]]} (1150 ms)
+ok   again: tap 6, back: {"page":"","in":["١٢:-730","١٣:423"],"top":13473,"log":[[480,"top",30047,13474,13473,46115],[480,"left",0,0,0,13473],[480,"ev",13473,0],[625,"ev",30047,-394],[626,"again",30047],[687,"ev",13473,0]]} (2615 ms)
+all well
+memory: Khizana [44201]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [44279]: 64-bit    Footprint: 221 MB (16384 bytes per page) 
+22:45:57.489 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:46:42.214 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:47:06.587 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:47:12.927 ["resize","820x1180"]
+22:47:31.524 ["resize","820x843"]
+22:47:35.554 ["resize","820x1180"]
+22:47:41.265 ["resize","1180x820"]
+22:47:42.135 ["resize","1180x763"]
+22:47:46.551 ["resize","820x1123"]
+22:47:47.231 ["resize","820x1123"]
+22:47:51.626 ["resize","820x1148"]
+22:47:56.172 ["resize","820x1123"]
+23:02:59.910 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:03:58.170 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:04:20.113 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:05:30.711 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:06:06.750 ["resize","820x811"]
+23:06:11.106 ["resize","820x1123"]
+23:06:14.168 ["resize","820x811"]
+23:06:17.457 ["resize","820x1123"]
+23:06:20.038 ["resize","820x811"]
+23:06:23.945 ["resize","820x1123"]
+23:06:27.059 ["resize","820x811"]
+23:06:29.379 ["resize","820x1123"]
+23:07:35.846 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:08:42.846 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:09:09.426 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:10:26.012 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:12:20.175 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:13:31.399 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:14:26.164 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:17:30.021 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:20:15.556 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:21:06.770 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:24:25.750 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:25:16.707 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:30:03.729 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:30:57.631 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:31:41.236 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:33:45.217 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:34  up  4:19, 1 user, load averages: 19.59 18.48 26.58
