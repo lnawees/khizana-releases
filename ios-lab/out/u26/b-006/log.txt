@@ -720,3 +720,190 @@ ok   what the page is told, 4:
 ok   its hand on the text, a tap’s time before, 4: [{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":96,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":96},{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":102,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":102}] (10436 ms)
 ok   its hand on the text, a second before, 4: [{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":102,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":102},{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":108,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":108}] (10163 ms)
 ok   its hand on the line, 4: [{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":108,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":108},{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":114,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":114}] (9747 ms)
+ok   its hand on the page, 4: [{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":114,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":114},{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":120,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":120}] (7162 ms)
+ok   a finger then scrolls the text, and the pages, 4: [{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":120,"words":"","text":0,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":120},{"w":1180,"h":763,"pane":572,"full":false,"top":3450,"pg":539,"grip":[571,400.5],"strokes":120,"words":"","text":281,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":120},{"w":1180,"h":763,"pane":572,"full":false,"top":4023,"pg":539,"grip":[571,400.5],"strokes":120,"words":"","text":281,"letters":528,"tx":868,"at":"م١","tool":"pen","zoom":1,"on":"BODY","pens":120}] (5246 ms)
+ok   what the page is told, 5: 
+     241483 pointerdown -1810065634touch@868,229 text
+     241484 touchstart -1810065634@868,229 text
+     241492 pointerdown -1810065633pen@200,458 pdf
+     241496 touchstart -1810065633pen@200,458 pdf
+     241496 pointermove -1810065634touch@868,229 text
+     241497 pointerup -1810065633pen@200,458 pdf
+     241516 touchend -1810065633pen@200,458 pdf
+     241526 pointermove -1810065634touch@869,229 text
+        … 4 more, to -1810065634touch@870,228
+     241638 pointerdown -1810065632pen@200,458 pdf
+     241639 touchstart -1810065632pen@200,458 pdf
+     241652 pointermove -1810065632pen@202,462 pdf
+     241652 touchmove -1810065632pen@202,462 pdf
+     241653 pointermove -1810065632pen@202,462 pdf
+        … 1 more, to -1810065632pen@204,468
+     241670 touchmove -1810065632pen@204,468 pdf
+     241692 pointermove -1810065632pen@206,473 pdf
+     241692 touchmove -1810065632pen@206,473 pdf
+     241693 pointermove -1810065634touch@870,227 text
+        … 1 more, to -1810065632pen@208,478
+     241704 touchmove -1810065632pen@208,478 pdf
+     241704 pointermove -1810065634touch@870,227 text
+        … 1 more, to -1810065632pen@209,483
+     241725 touchmove -1810065632pen@209,483 pdf
+     241737 pointermove -1810065632pen@209,484 pdf
+     241737 touchmove -1810065632pen@209,484 pdf
+     241756 pointermove -1810065632pen@212,477 pdf
+     241756 touchmove -1810065632pen@212,477 pdf
+     241757 pointermove -1810065634touch@871,227 text
+        … 1 more, to -1810065632pen@215,469
+     241769 touchmove -1810065632pen@215,469 pdf
+     241769 pointermove -1810065634touch@871,226 text
+        … 1 more, to -1810065632pen@217,461
+     241786 touchmove -1810065632pen@217,461 pdf
+     241786 pointermove -1810065634touch@872,225 text
+        … 1 more, to -1810065632pen@218,458
+     241803 touchmove -1810065632pen@218,458 pdf
+     241819 pointermove -1810065632pen@221,465 pdf
+     241820 touchmove -1810065632pen@221,465 pdf
+     241820 pointermove -1810065634touch@873,225 text
+        … 1 more, to -1810065632pen@224,473
+     241839 touchmove -1810065632pen@224,473 pdf
+     241839 pointermove -1810065634touch@873,224 text
+        … 1 more, to -1810065632pen@226,481
+     241852 touchmove -1810065632pen@226,481 pdf
+     241853 pointermove -1810065634touch@874,223 text
+        … 1 more, to -1810065632pen@227,484
+     241869 touchmove -1810065632pen@227,484 pdf
+     241887 pointermove -1810065632pen@230,477 pdf
+     241887 touchmove -1810065632pen@230,477 pdf
+     241887 pointermove -1810065634touch@875,223 text
+        … 1 more, to -1810065632pen@233,469
+     241904 touchmove -1810065632pen@233,469 pdf
+     241904 pointermove -1810065634touch@875,222 text
+        … 1 more, to -1810065632pen@235,461
+     241920 touchmove -1810065632pen@235,461 pdf
+     241920 pointermove -1810065634touch@876,221 text
+        … 1 more, to -1810065632pen@236,458
+     241936 touchmove -1810065632pen@236,458 pdf
+     241939 pointerup -1810065632pen@236,458 pdf
+     241951 touchend -1810065632pen@236,458 pdf
+     241951 pointerdown -1810065631pen@255,458 pdf
+     241952 touchstart -1810065631pen@255,458 pdf
+     241952 pointerup -1810065631pen@255,458 pdf
+     241962 touchend -1810065631pen@255,458 pdf
+     241965 pointermove -1810065634touch@877,221 text
+        … 5 more, to -1810065634touch@879,219
+     242069 pointerdown -1810065630pen@255,458 pdf
+     242070 touchstart -1810065630pen@255,458 pdf
+     242085 pointermove -1810065630pen@359,418 pdf
+     242085 touchmove -1810065630pen@359,418 pdf
+     242085 pointermove -1810065634touch@776,263 text
+        … 2 more, to -1810065630pen@486,369
+     242102 touchmove -1810065630pen@486,369 pdf
+     242102 pointermove -1810065634touch@652,317 text
+        … 1 more, to -1810065630pen@618,318
+     242123 touchmove -1810065630pen@618,318 pdf
+     242123 pointermove -1810065634touch@522,373 text
+        … 1 more, to -1810065630pen@745,269
+     242141 touchmove -1810065630pen@745,269 pdf
+     242141 pointermove -1810065634touch@397,427 text
+        … 1 more, to -1810065630pen@852,228
+     242154 touchmove -1810065630pen@852,228 pdf
+     242154 pointermove -1810065634touch@292,472 text
+        … 1 more, to -1810065630pen@880,217
+     242170 touchmove -1810065630pen@880,217 pdf
+     242170 pointermove -1810065634touch@264,484 text
+        … 1 more, to -1810065630pen@881,217
+     242201 touchmove -1810065630pen@881,217 pdf
+     242201 pointermove -1810065634touch@267,477 text
+        … 1 more, to -1810065630pen@881,216
+     242203 touchmove -1810065630pen@881,216 pdf
+     242203 pointermove -1810065634touch@270,469 text
+        … 1 more, to -1810065630pen@882,215
+     242226 touchmove -1810065630pen@882,215 pdf
+     242227 pointermove -1810065634touch@272,461 text
+        … 2 more, to -1810065630pen@883,215
+     242252 touchmove -1810065630pen@883,215 pdf
+     242252 pointermove -1810065634touch@276,465 text
+        … 1 more, to -1810065630pen@883,214
+     242270 touchmove -1810065630pen@883,214 pdf
+     242270 pointermove -1810065634touch@279,473 text
+        … 1 more, to -1810065630pen@884,213
+     242287 touchmove -1810065630pen@884,213 pdf
+     242288 pointermove -1810065634touch@281,481 text
+        … 2 more, to -1810065630pen@885,213
+     242319 touchmove -1810065630pen@885,213 pdf
+     242319 pointermove -1810065634touch@285,477 text
+        … 1 more, to -1810065630pen@885,212
+     242344 touchmove -1810065630pen@885,212 pdf
+     242344 pointermove -1810065634touch@288,469 text
+        … 1 more, to -1810065630pen@886,211
+     242359 touchmove -1810065630pen@886,211 pdf
+     242359 pointermove -1810065634touch@290,461 text
+        … 1 more, to -1810065634touch@291,458
+     242380 pointerup -1810065630pen@291,458 pdf
+     242394 touchend -1810065630pen@886,211 pdf
+     242396 pointerdown -1810065629pen@310,458 pdf
+     242398 touchstart -1810065629pen@310,458 pdf
+     242400 pointerup -1810065629pen@310,458 pdf
+     242411 touchend -1810065629pen@310,458 pdf
+     242412 pointermove -1810065634touch@363,428 text
+        … 7 more, to -1810065634touch@889,209
+     242504 pointerdown -1810065628pen@310,458 pdf
+     242505 touchstart -1810065628pen@310,458 pdf
+     242519 pointermove -1810065628pen@312,462 pdf
+     242519 touchmove -1810065628pen@312,462 pdf
+     242519 pointermove -1810065628pen@312,462 pdf
+        … 1 more, to -1810065628pen@314,468
+     242536 touchmove -1810065628pen@314,468 pdf
+     242536 pointermove -1810065634touch@889,208 text
+        … 1 more, to -1810065628pen@316,473
+     242554 touchmove -1810065628pen@316,473 pdf
+     242554 pointermove -1810065634touch@890,208 text
+        … 1 more, to -1810065628pen@318,478
+     242574 touchmove -1810065628pen@318,478 pdf
+     242590 pointermove -1810065628pen@319,483 pdf
+     242590 touchmove -1810065628pen@319,483 pdf
+     242590 pointermove -1810065634touch@890,207 text
+        … 1 more, to -1810065628pen@319,484
+     242611 touchmove -1810065628pen@319,484 pdf
+     242639 pointermove -1810065628pen@322,477 pdf
+     242640 touchmove -1810065628pen@322,477 pdf
+     242640 pointermove -1810065634touch@891,207 text
+        … 1 more, to -1810065628pen@325,469
+     242641 touchmove -1810065628pen@325,469 pdf
+     242641 pointermove -1810065634touch@891,206 text
+        … 1 more, to -1810065628pen@327,461
+     242662 touchmove -1810065628pen@327,461 pdf
+     242662 pointermove -1810065634touch@892,205 text
+        … 1 more, to -1810065628pen@328,458
+     242677 touchmove -1810065628pen@328,458 pdf
+     242689 pointermove -1810065628pen@331,465 pdf
+     242689 touchmove -1810065628pen@331,465 pdf
+     242689 pointermove -1810065634touch@893,205 text
+        … 1 more, to -1810065628pen@334,473
+     242707 touchmove -1810065628pen@334,473 pdf
+     242707 pointermove -1810065634touch@893,204 text
+        … 1 more, to -1810065628pen@336,481
+     242734 touchmove -1810065628pen@336,481 pdf
+     242734 pointermove -1810065634touch@894,203 text
+        … 1 more, to -1810065628pen@337,484
+     242739 touchmove -1810065628pen@337,484 pdf
+     242752 pointermove -1810065628pen@340,477 pdf
+     242752 touchmove -1810065628pen@340,477 pdf
+     242752 pointermove -1810065634touch@895,203 text
+        … 1 more, to -1810065628pen@343,469
+     242776 touchmove -1810065628pen@343,469 pdf
+     242777 pointermove -1810065634touch@895,202 text
+        … 1 more, to -1810065628pen@345,461
+     242794 touchmove -1810065628pen@345,461 pdf
+     242795 pointermove -1810065634touch@896,201 text
+        … 1 more, to -1810065628pen@346,458
+     242805 touchmove -1810065628pen@346,458 pdf
+     242809 pointerup -1810065628pen@346,458 pdf
+     242819 touchend -1810065628pen@346,458 pdf
+     242970 pointerup -1810065634touch@896,201 text
+     242970 touchend -1810065634@896,201 text
+     ["kz-410p4h3z64523o",null,"M175.66 390.57l0.01 0",21]
+     ["kz-0w3l5w5w2y3k5z",null,"M175.66 390.57L182.82 409.67L184.25 415.",82]
+     ["kz-503f722t0b4g6f",null,"M228.16 390.57l0.01 0",21]
+     ["kz-6i3m6q085k1v4t",null,"M228.16 390.57L824.82 160.43L830.55 154.",41]
+     ["kz-3b1u6u3s0j1z2a",null,"M280.67 390.57l0.01 0",21]
+     ["kz-5y046s390d5p2c",null,"M280.67 390.57L287.83 409.67L289.26 415.",82] (8723 ms)
