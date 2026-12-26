@@ -2,3 +2,50 @@ khizana 59d0b9d What real Macs showed: the window whole in sight, moved from whe
         Warn --no-sign flag detected: Signing will be skipped.
         Info Looking up installed tauri packages to check mismatched versions...
         Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+   Compiling objc2-foundation v0.3.2
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core/src/net/http.rs:377:33
+    |
+377 |         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |                                 ^^^^^^^^^^^^
+    |
+    = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+    |
+377 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+377 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core/src/net/http.rs:380:33
+    |
+380 | ...   let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000...
+    |                               ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+380 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+380 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> core/src/par.rs:65:22
+   |
+65 |         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |                      ^^^^^^^^^^^^
+   |
+help: replace the use of the deprecated method
+   |
+65 -         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |
+
+   Compiling khizana v1.1.0 (/Users/runner/work/khizana-releases/khizana-releases/app/src-tauri)
+warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+   Compiling objc2-quartz-core v0.3.2
+   Compiling objc2-core-location v0.3.2
+   Compiling objc2-user-notifications v0.3.2
+   Compiling objc2-app-kit v0.3.2
+   Compiling objc2-web-kit v0.3.2
+   Compiling tao v0.37.3
+   Compiling wry v0.57.3
