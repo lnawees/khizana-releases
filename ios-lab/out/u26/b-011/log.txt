@@ -26,3 +26,8 @@ ok   the side menu, a tap beside it: {"late":0,"first":4,"moves":47,"half":null,
 all well
 memory: Khizana [74911]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [74941]: 64-bit    Footprint: 146 MB (16384 bytes per page) 
 == clock
+ok   Khizana: {"page":[820,1123],"screen":[820,1180],"cls":"touchsel android ios phone ptr-top","calm":false,"fit":false,"scroll":true} (12734 ms)
+ok   upright: the Quran, its page alone: {"page":[820,1148],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull","calm":false,"fit":false,"scroll":false} (7637 ms)
+ok   a tap: its bars: {"page":[820,1148],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull mbars","calm":false,"fit":false,"scroll":false} (4432 ms)
+ok   upright: a book, «صفحة كاملة»: {"page":[820,1148],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mfull","calm":false,"fit":true,"scroll":false} (4159 ms)
+ok   upright: a book read by scrolling: {"page":[820,1123],"screen":[820,1180],"cls":"touchsel android ios phone fixed bover mbars","calm":false,"fit":false,"scroll":true} (4455 ms)
