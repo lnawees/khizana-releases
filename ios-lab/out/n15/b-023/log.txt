@@ -35,3 +35,4 @@ all well
 memory: Khizana [36736]: 64-bit    Footprint: 171 MB (4096 bytes per page)     phys_footprint: 171 MB     phys_footprint_peak: 199 MB com.apple.WebKit.WebContent [36975]: 64-bit    Footprint: 159 MB (4096 bytes per page) 
 == sideways
 ok   a book: 1434 (16100 ms)
+ok   moved sideways, by two fingers first: ["151: -333 -406 33613 151 151 true pan-x pan-y 1248/810 bars bars | -406 -438 -3 151 151 true pan-x pan-y 1248/810 bars bars","155: -333 -406 -2 155 155 true  1248/810 bars bars | -406 -438 -3 155 155 true  1248/810 bars bars","161: -333 -406 -2 161 161 true pan-x pan-y 1248/810 bars bars | -406 -438 -3 161 161 true pan-x pan-y 1248/810 bars bars","169: -333 -406 -2 169 169 true pan-x pan-y 1248/810 bars bars | -406 -438 -3 169 169 true pan-x pan-y 1248/810 bars bars"] (60757 ms)
