@@ -1,1 +1,51 @@
 == leaf
+ok   home: 1 (5290 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":402} (8394 ms)
+   {"top":6,"css":"--leaf:17px;--open:0.022","ps":"17px","room":[778,790,778,778],"h":789.88,"pl":21,"by":{"29.00/29.769041px":1,"28.00/28.084px":20},"kids":"head shead odd 26.0, shr-t 714.3","rev":3,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":789.88,"pl":21,"by":{"29.00/29.769041px":1,"28.00/28.084px":20},"kids":"head shead odd 26.0, shr-t 714.3"}],"shut":{"h":769.88,"pl":21,"by":{"29.00/29.372601px":1,"27.00/27.709999px":20},"kids":"head shead odd 26.0, shr-t 694.3"}}
+   {"top":7,"css":"--leaf:16px;--open:0.026","ps":"16px","room":[778,778,778,778],"h":769.23,"pl":25,"by":{"26.00/26.496px":21,"23.00/23.52px":4},"kids":"head shead eve 26.0, shr-t 653.6, shr-fn 32.0","rev":3,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":769.23,"pl":25,"by":{"26.00/26.496px":21,"23.00/23.52px":4},"kids":"head shead eve 26.0, shr-t 653.6, shr-fn 32.0"}],"shut":{"h":769.23,"pl":25,"by":{"26.00/26.08px":21,"23.00/23.52px":4},"kids":"head shead eve 26.0, shr-t 653.6, shr-fn 32.0"}}
+   {"top":8,"css":"--leaf:15.75px;--open:0.044","ps":"15.75px","room":[778,782,778,778],"h":782.25,"pl":22,"by":{"27.00/27.94743px":2,"26.00/26.365498px":19,"23.00/23.52px":1},"kids":"head shead odd 26.0, shr-t 666.8, shr-fn 32.0","rev":3,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":782.25,"pl":22,"by":{"27.00/27.94743px":2,"26.00/26.365498px":19,"23.00/23.52px":1},"kids":"head shead odd 26.0, shr-t 666.8, shr-fn 32.0"}],"shut":{"h":763.25,"pl":22,"by":{"27.00/27.212849px":2,"25.00/25.672501px":19,"23.00/23.52px":1},"kids":"head shead odd 26.0, shr-t 647.8, shr-fn 32.0"}}
+   {"top":9,"css":"--leaf:16px;--open:0.009","ps":"16px","room":[778,778,778,778],"h":774.97,"pl":27,"by":{"27.00/27.797436px":1,"26.00/26.223999px":20,"23.00/23.52px":6},"kids":"head shead eve 26.0, shr-t 659.4, shr-fn 32.0","rev":3,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":774.97,"pl":27,"by":{"27.00/27.797436px":1,"26.00/26.223999px":20,"23.00/23.52px":6},"kids":"head shead eve 26.0, shr-t 659.4, shr-fn 32.0"}],"shut":{"h":774.97,"pl":27,"by":{"27.00/27.644798px":1,"26.00/26.08px":20,"23.00/23.52px":6},"kids":"head shead eve 26.0, shr-t 659.4, shr-fn 32.0"}}
+   {"top":10,"css":"--leaf:15.75px;--open:0.017","ps":"15.75px","room":[778,778,778,778],"h":771.7,"pl":28,"by":{"27.00/27.496666px":3,"25.00/25.940248px":20,"23.00/23.52px":5},"kids":"head shead odd 26.0, shr-t 656.2, shr-fn 32.0","rev":3,"body":"touchsel android ios phone tfull","layer":["page shrpage printed tl tl-kifaya shr-turns",{"h":771.7,"pl":28,"by":{"27.00/27.496666px":3,"25.00/25.940248px":20,"23.00/23.52px":5},"kids":"head shead odd 26.0, shr-t 656.2, shr-fn 32.0"}],"shut":{"h":771.7,"pl":28,"by":{"27.00/27.212849px":3,"25.00/25.672501px":20,"23.00/23.52px":5},"kids":"head shead odd 26.0, shr-t 656.2, shr-fn 32.0"}}
+ok   its whole pages, measured: [[6,"17px",789.88,778],[7,"16px",769.23,778],[8,"15.75px",782.25,778],[9,"16px",774.97,778],[10,"15.75px",771.7,778]] (10396 ms)
+all well
+memory: Khizana [90357]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [90391]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+05:47:54.080 ["warn","[TAURI] Couldn't find callback id 3332751073. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+05:50:19.276 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:50:44.288 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:51:07.637 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:51:23.400 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:51:56.481 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:52:26.987 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:53:55.999 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:54:08.337 ["resize","750x364"]
+05:54:13.287 ["resize","402x778"]
+05:54:20.781 ["resize","750x364"]
+05:54:26.607 ["resize","402x778"]
+05:54:36.101 ["resize","750x364"]
+05:54:43.105 ["resize","402x778"]
+05:54:55.591 ["resize","750x364"]
+05:55:05.896 ["resize","402x778"]
+05:55:20.376 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:56:29.946 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:57:25.707 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:58:11.992 ["resize","402x504"]
+05:58:15.017 ["resize","402x724"]
+05:59:01.450 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:59:12.866 ["hidden","402x778","{\"run\":1798264737603,\"list\":[{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":0,\"n\":0,\"dy\":264.328125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:59:17.537 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798264737603,\"list\":[{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":0,\"n\":0,\"dy\":264.328125},\"title\":\"دعاء كميل\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:59:36.689 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:59:41.629 ["resize","402x504"]
+05:59:48.998 ["resize","402x778"]
+06:00:07.579 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:00:09.821 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:00:11.708 ["warn","[TAURI] Couldn't find callback id 1633543159. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:00:11.858 ["warn","[TAURI] Couldn't find callback id 3624733776. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:00:11.938 ["warn","[TAURI] Couldn't find callback id 1477507193. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+06:49:59.536 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:51:02.502 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:51:48.147 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:52:25.420 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:54:47.044 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:55:27.644 ["resize","402x504"]
+06:55:30.271 ["resize","402x724"]
+06:56:14.159 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
