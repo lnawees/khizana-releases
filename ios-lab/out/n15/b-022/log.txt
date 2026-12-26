@@ -156,3 +156,8 @@ ok   a short window: {"box":{"x":85,"y":660,"w":640,"h":400,"sh":400,"ch":400},"
 ok   a notice: {"box":{"x":85,"y":944,"w":640,"h":116,"sh":116,"ch":116},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (11914 ms)
 ok   a book’s window: {"box":{"x":135,"y":773,"w":540,"h":287,"sh":287,"ch":287},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (17863 ms)
 ok   the side menu: {"box":{"x":500,"y":0,"w":310,"h":1060,"sh":1060,"ch":1060},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15354 ms)
+ok   a menu: {"box":{"x":85,"y":881,"w":640,"h":179,"sh":179,"ch":179},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (17778 ms)
+ok   a held book’s menu: {"box":{"x":85,"y":596,"w":640,"h":464,"sh":464,"ch":464},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15422 ms)
+ok   the search’s suggestions: only on a wide page (24 ms)
+ok   a tap beside it closes it: only on a wide page (26 ms)
+ok   a menu closed by a tap beside it: only on a wide page (32 ms)
