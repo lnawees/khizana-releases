@@ -7,3 +7,6 @@ ok   the side menu: [{"after":0,"open":true,"first":0,"second":0,"log":"86974 to
 2 failed
 memory: Khizana [71147]: 64-bit    Footprint: 171 MB (4096 bytes per page)     phys_footprint: 171 MB     phys_footprint_peak: 203 MB com.apple.WebKit.WebContent [71177]: 64-bit    Footprint: 152 MB (4096 bytes per page) 
 == own
+ok   home: 9 (15173 ms)
+ok   one of them downloaded: ["غرر الأصول",{"card":6516,"down":5378}] (19455 ms)
+ok   read: {"n":11459,"at":"الجزء الأول ١ هذه الصفحة بلا نصّ يُقرأ؛ تجدها كما طُبعت في نسخة PDF. افتح نسخة PDF ٢ غرر الأصول (ج١) غرر الأصول مقدّمة الواجب تقرير أبحاث آي","where":"٧ / ٤٠٢"} (5947 ms)
