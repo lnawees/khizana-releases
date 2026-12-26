@@ -39,3 +39,7 @@ ok   first screen: 1 (31268 ms)
 ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (114145 ms)
 ok   type: قارئ (19786 ms)
 ok   go on: {"still":false,"ev":["touchstart@6126 welname","touchend@6139 welname","mousemove@7798 welname y341","mousedown@7803 welname y341","focusin@7849 welname","mouseup@7857 welname y341","click@7858 welname y341","resize@9837 504","dom@122290 1","touchstart@139164 welgo","touchend@139188 welgo","mousemove@139200 welgo y460","mousedown@139205 welgo y460","change@139209 welname","focusout@139231 welname","mouseup@139235 welgo y460","click@139235 welgo y460","dom@140039 130"]} (1752 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (4318 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (7136 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (13154 ms)
+all well
