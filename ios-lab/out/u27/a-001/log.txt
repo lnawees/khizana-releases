@@ -1,3 +1,18 @@
 System Integrity Protection status: disabled.
  2:13  up 2 mins, 1 user, load averages: 103.59 55.49 22.97
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 2:15  up 3 mins, 1 user, load averages: 37.67 45.81 21.89
+ %CPU %MEM ELAPSED COMM
+ 12.3  0.5   03:01 /usr/libexec/dasd
+  5.3  0.4   00:16 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+  5.0  0.4   02:44 /usr/libexec/networkserviceproxy
+  2.9  0.2   02:37 /usr/libexec/frauddefensed
+  1.6  0.3   03:04 /sbin/launchd
+  1.6  0.3   02:35 /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+  1.4  0.3   02:09 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Support/cloudtelemetryd
+  1.4  0.3   02:48 /System/Library/Frameworks/CryptoTokenKit.framework/ctkd
+  1.4  0.5   03:01 /usr/libexec/logd
+  1.4  0.5   02:53 /usr/libexec/UserEventAgent
+  1.0  0.4   02:37 /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+appium-webdriveragent-17.7.1.tgz
+wda 17.7.1
