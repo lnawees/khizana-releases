@@ -10,3 +10,10 @@ and back: 0, 31, 1024, 674
 two clicks: 0, 31, 1024, 674
 zoomed: {"view":"library","menu":false,"ctx":false,"tabs":1,"font":22,"letters":"16px","scrolled":[],"chosen":"","full":false,"calm":false}
 two clicks again: 0, 31, 1024, 674
+cmd+t: {"view":"library","menu":false,"ctx":false,"tabs":1,"font":22,"letters":"16px","scrolled":[],"chosen":"","full":false,"calm":false}
+cmd+w: {"view":"library","menu":false,"ctx":false,"tabs":1,"font":22,"letters":"16px","scrolled":[],"chosen":"","full":false,"calm":false}
+cmd+shift+t: FAILED Cannot access 'S' before initialization. @
+ctrl+tab: FAILED Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:87:5
+cmd+1: FAILED Cannot access 'S' before initialization. @
+cmd+,: FAILED Cannot access 'S' before initialization. @
+cmd+[: FAILED Cannot access 'S' before initialization. @
