@@ -14,3 +14,14 @@ ok   a click lets them go: ["pointerdown/touch SPAN | touchstart SPAN | mouseove
 ok   a right click on a word: ["pointerdown/touch SPAN | touchstart SPAN | mouseover b2 HTML | mousedown b2 HTML | mouseover b2 SPAN | mouseup b2 SPAN | pointerup/touch SPAN | touchend SPAN",{"view":"reader","menu":null,"ctx":null,"dialog":null,"card":false,"drawer":false,"sel":"","bar":0,"over":""}] (4540 ms)
 ok   a word clicked twice: ["pointerdown/touch SPAN | touchstart SPAN | mouseover HTML | mousedown HTML | mouseover SPAN | mouseup SPAN | pointerup/touch SPAN | touchend SPAN | pointerdown/mouse SPAN | mousedown SPAN | pointerup/mouse SPAN | mouseup SPAN | click/mouse SPAN | dblclick SPAN",{"view":"reader","menu":null,"ctx":null,"dialog":null,"card":false,"drawer":false,"sel":"العلا ","bar":1,"over":""}] (4348 ms)
 ok   a click in the middle: the bars: ["mouseover SPAN | pointermove/mouse SPAN | pointerdown/mouse SPAN | mousedown SPAN | pointerup/mouse SPAN | mouseup SPAN | click/mouse SPAN",true,false,false] (4581 ms)
+ok   the keyboard: a page down, up, the arrows: 
+     PageDown:  [[1767,""],[1767,""]]
+     DownArrow:  [[1767,""],[1767,""]]
+      :  [[1767,""],[1767,""]]
+     LeftArrow:  [[1767,""],[1767,""]]
+     RightArrow:  [[1767,""],[1767,""]]
+     Escape:  [[1767,""],[1767,""]]
+     cmd+=:  [[1767,""],[1767,""]]
+     cmd+0:  [[1767,""],[1767,""]]
+     cmd+t:  [[1767,""],[1767,""]]
+     cmd+w:  [[1767,""],[1767,""]] (17747 ms)
