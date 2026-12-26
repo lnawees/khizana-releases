@@ -178,3 +178,12 @@ all well
 memory: Khizana [71220]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [71242]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (17179 ms)
+ok   read at once: [1264,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (5730 ms)
+ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,7,8] (8024 ms)
+ok   a tap: the bars: [["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٩ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (1828 ms)
+ok   a verse held: {"menus":[],"sel":"وَإِذِ اسْتَسْقَى مُوسَى لِقَوْمِهِ فَقُ"} (2787 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٦٠ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (4745 ms)
+ok   back: ["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"] (2577 ms)
+all well
+memory: Khizana [73219]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [73274]: 64-bit    Footprint: 141 MB (16384 bytes per page) 
+== press
