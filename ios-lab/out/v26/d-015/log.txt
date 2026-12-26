@@ -13,3 +13,6 @@ ok   covers: nothing painted: 213|9 25 19 15   rows 168   plain: middle 16, over
 ok   covers: rows beside each other: 198|11 327 16 17   rows 168   plain: middle 16, over 34: 17 of 166, longest 270   as rows come: 310 278 281 88   all 6564 (9465 ms)
 ok   covers: rows kept apart: 171|5 332 33 16   rows 168   plain: middle 16, over 34: 17 of 166, longest 182   as rows come: 224 239 205 74   all 5599 (8511 ms)
 ok   covers: rows out of sight left out: 30|1 215 33 17   rows 144   plain: middle 17, over 34: 38 of 167, longest 102   as rows come: 113 42 44   all 5114 (7405 ms)
+ok   list: as it is: 69|5 94 16 17   rows 192   plain: middle 16, over 34: 20 of 165, longest 76   as rows come: 184 187 224 222 203   all 4648 (7127 ms)
+ok   list: again: 73|1 100 19 14   rows 168   plain: middle 16, over 34: 20 of 166, longest 102   as rows come: 198 197 259 190   all 4566 (6700 ms)
+ok   list: no words on the covers: 77|8 91 32 17   rows 192   plain: middle 16, over 34: 21 of 165, longest 83   as rows come: 192 203 200 205 198   all 4734 (6874 ms)
