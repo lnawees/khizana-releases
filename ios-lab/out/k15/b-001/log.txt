@@ -60,3 +60,8 @@ installed /tmp/given/Khizana.app
 ok   opens: 39959 ms (39959 ms)
 ok   place: {"y":20,"x":0,"width":375,"height":647} (1732 ms)
 ok   first screen: 1 (12367 ms)
+ok   name box: {"h":414,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":304.546875,"width":299,"height":44,"top":304.546875,"right":337,"bottom":348.546875,"left":38}} (18799 ms)
+ok   type: قارئ (5752 ms)
+ok   go on: {"still":false,"ev":["touchstart@452 welname","touchend@464 welname","mousemove@1507 welname y336","mousedown@1510 welname y336","focusin@1535 welname","mouseup@1559 welname y336","click@1560 welname y336","resize@6894 414","focusin@19965 welname","dom@19968 2","touchstart@24985 welgo","touchend@25043 welgo","mousemove@25056 welgo y370","mousedown@25058 welgo y370","focusout@25059 welname","mouseup@25061 welgo y370","click@25061 welgo y370","dom@25110 29","resize@25308 647"]} (1188 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"375x647","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (38752 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (8347 ms)
