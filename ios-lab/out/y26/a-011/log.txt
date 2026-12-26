@@ -171,3 +171,11 @@ FAIL turned upright: the same words: page: no answer from the page
 FAIL and back on its side: 0: Failed to parse URL from http://127.0.0.1:8100undefined/orientation; 0: not turned; 1: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 1: not turned; 2: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 2: not turned
 FAIL upright again: 0: Failed to parse URL from http://127.0.0.1:8100undefined/orientation; 0: not turned; 1: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 1: not turned; 2: Failed to parse URL from http://127.0.0.1:8100undefined/rotation; 2: not turned
 FAIL scrolled on, and turned again: page: no answer from the page
+9 failed
+memory: Khizana [96245]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [96248]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== slide
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
