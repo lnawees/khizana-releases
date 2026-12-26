@@ -13,3 +13,6 @@ FAIL Khizana itself closed and opened: the first page: not there: [data-act=mybo
 3 failed
 memory: Khizana [24358]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [64990]: 64-bit    Footprint: 110 MB (16384 bytes per page) com.apple.WebKit.WebContent [65917]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
 == wins
+ok   a book: 709 (15923 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5555 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي مثير الأحزان مثير الأحزان صفحة ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشورات المطبعة الحيدرية في النجف 1369 هج‍ - 1950 م ص ١ "]] (4600 ms)
