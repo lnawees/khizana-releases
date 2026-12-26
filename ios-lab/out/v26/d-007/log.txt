@@ -305,3 +305,5 @@ memory: Khizana [35329]: 64-bit    Footprint: 97 MB (16384 bytes per page)     p
 ok   home: {"y":62,"x":0,"width":402,"height":778} (11658 ms)
 ok   a quick flick from the edge, 130 ms: ["back","page netphone","page home"] (15708 ms)
 ok   an easy one, 260 ms: ["back","page netphone","page home"] (10550 ms)
+ok   slow and far, 700 ms: ["back","page netphone","page home"] (17357 ms)
+ok   bowed down: ["back","page netphone","page home"] (15238 ms)
