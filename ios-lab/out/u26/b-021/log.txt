@@ -98,3 +98,6 @@ ok   the sheet and the dark on layers of their own: [[56,"opens 5 73 18 15 17 16
 ok   the pages in the cards not painted: [[56,"opens 3 58 16 18 17 16","goes 2 45 17 17 18 16"],[60,"opens 1 43 16 16 17 16","goes 2 47 34 18 15 17"],[52,"opens 5 64 17 17 16 17","goes 2 36 16 17 18 17"]] (7525 ms)
 ok   no pages in the cards: [[13,"opens 1 54 33 16 18 18","goes 2 44 16 17 17 16"],[14,"opens 1 58 15 18 17 16","goes 2 44 36 16 15 17"],[13,"opens 3 70 16 19 16 17","goes 2 47 31 18 17 16"]] (7448 ms)
 ok   no shadows: [[76,"opens 2 86 23 12 16 17","goes 2 47 32 20 14 17"],[63,"opens 3 72 17 17 17 17","goes 2 33 11 34 17 17"],[49,"opens 1 63 16 17 17 18","goes 2 28 16 17 17 17"]] (7615 ms)
+ok   no round corners: [[67,"opens 2 94 19 15 17 16","goes 5 42 33 17 17 17"],[86,"opens 7 131 47 14 8 25","goes 2 81 33 17 17 16"],[50,"opens 4 86 34 18 16 17","goes 2 62 32 17 16 17"]] (7893 ms)
+ok   each page on a layer of its own: [[69,"opens 2 91 25 24 16 18","goes 4 58 34 17 16 18"],[68,"opens 4 99 17 17 17 16","goes 4 79 32 17 16 17"],[54,"opens 2 81 33 19 17 17","goes 4 54 34 17 17 16"]] (7879 ms)
+ok   only each page on a layer of its own: [[56,"opens 2 95 25 8 18 16","goes 4 60 33 18 15 17"],[51,"opens 1 66 15 17 17 17","goes 6 56 17 17 17 16"],[50,"opens 1 67 18 17 17 16","goes 4 58 34 17 17 17"]] (7640 ms)
