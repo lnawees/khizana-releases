@@ -2,6 +2,8 @@
 (() => {
   const H = 'http://127.0.0.1:9200', nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
   const send = (p, b) => fetch(`${H}${p}?d=mac`, { method: 'POST', body: JSON.stringify(b) }).catch(() => {});
+  // (for the store's pictures: nothing drawn from outside, so no printed cover of a book shows)
+  if (localStorage.getItem('lab.noimg')) { const m = document.createElement('meta'); m.httpEquiv = 'Content-Security-Policy'; m.content = "img-src 'self' data: blob: kzcover: tauri: asset:"; document.head.append(m); }
   // (USE-2: a copy under test is nobody's: it reports nothing)
   try { const u = JSON.parse(localStorage.getItem('khizana.usage') || '{}'); u.off = true; localStorage.setItem('khizana.usage', JSON.stringify(u)); } catch { /* storage off */ }
   for (const k of ['log', 'info', 'warn', 'error']) { const was = console[k]; console[k] = (...a) => { was.apply(console, a); send('/log', [k, ...a.map((x) => String(x?.stack || x).slice(0, 1500))]); }; }
