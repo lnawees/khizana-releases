@@ -82,3 +82,13 @@ memory: Khizana [46199]: 64-bit    Footprint: 87 MB (16384 bytes per page)     p
 == shift
      asked: null
 ok   home: 1 (54204 ms)
+ok   allbooks: 
+       82 ms: 11 there
+       2377 ms: 19 there; 9 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 1 went; 0 moved (27085 ms)
+ok   drhome: 
+       127 ms: 58 there (7269 ms)
+ok   allbooks, again: 
+       100 ms: 32 there
+       3409 ms: 51 there; 20 came [coverbig:20641@645 | netpickall:20641@931 | coverbig:21610@645 | netpickall:21610@931 | coverbig:1534@645]; 1 went; 0 moved (5382 ms)
+ok   mybooks: 
+       31 ms: 2 there (6540 ms)
