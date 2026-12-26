@@ -156,3 +156,6 @@ ok   trembling 1800 at 0.52,0.36: [[2,26],1,7] (9882 ms)
 ok   trembling 1800 at 0.37,0.58: [[2,27],1,7] (10496 ms)
 ok   a tap on another verse takes in those between: [[[2,26]],[[2,26],[2,27]],0] (14167 ms)
 all well
+memory: Khizana [71515]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [71665]: 64-bit    Footprint: 115 MB (16384 bytes per page) com.apple.WebKit.WebContent [74693]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== quick
+ok   home: 1 (19449 ms)
