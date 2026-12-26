@@ -71,3 +71,7 @@ ok   prayers: [{"id":"m126.4","whole":false,"by":{"15.40":[6,0,0,0],"15.40 (last
 ok   home: 1 (3768 ms)
 ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":393} (18151 ms)
 ok   the متن by scrolling: {"whole":false,"by":{"22.26 (last)":[1,0,0,0],"21.00 (last)":[12,0,0,0],"21.00":[41,0,0,0]}} (12 ms)
+FAIL its whole pages: [{"top":6,"ps":"16.5px","leaf":true,"tall":[766,759,766],"by":{"17.49 (last)":[1,0,0,0],"16.50 (last)":[7,0,0,0],"16.50":[13,0,0,0]}},{"top":7,"ps":"15.5px","leaf":true,"tall":[744,759,759],"by":{"15.50":[16,0,0,0],"15.50 (last)":[5,0,0,0]}},{"top":8,"ps":"15.5px","leaf":true,"tall":[759,759,759],"by":{"16.43 (last)":[2,0,0,0],"15.50 (last)":[6,0,0,0],"15.50":[13,0,0,0]}},{"top":9,"ps":"15.75px","leaf":true,"tall":[753,759,759],"by":{"16.70 (last)":[1,0,0,0],"15.75":[16,0,0,0],"15.75 (last)":[4,0,0,0]}},{"top":10,"ps":"15.25px","leaf":true,"tall":[766,759,766],"by":{"16.17 (last)":[3,0,0,0],"15.25 (last)":[2,0,0,0],"15.25":[18,0,0,0]}}]
+2 failed
+memory: Khizana [35030]: 64-bit    Footprint: 105 MB (16384 bytes per page)     phys_footprint: 105 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [35039]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== mushaf
