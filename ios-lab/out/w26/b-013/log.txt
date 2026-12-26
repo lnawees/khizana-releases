@@ -77,3 +77,11 @@ memory: Khizana [35030]: 64-bit    Footprint: 105 MB (16384 bytes per page)     
 == mushaf
 FAIL its window by a link: waited 20000 ms: return document.querySelector('.overlay')?.innerText.includes('القرآن')
 FAIL read at once: not there: [data-act=onreadbook] «»
+ok   its pages turned: [["library",null,null,"touchsel android ios phone ptr-top"],null,null,null,null] (7177 ms)
+ok   a tap: the bars: [["library",null,null,"touchsel android ios phone ptr-top"],["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة مقتل الحسين","open:تابع القراءة","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]] (1789 ms)
+ok   a verse held: {"menus":[],"sel":""} (3255 ms)
+ok   what it opens: ["back:رجوع إلى الرئيسية","wins:١ ","adtoday:السبت ١٦ رجب ١٤٤٨هـ أعمال هذا ","adpage:تعقيبات اليوم والليلة ","adpage:أيّام الأسبوع ","adpage:الأشهر ","adpage:الزيارات ","adpage:الأدعية والمناجيات ","adpage:الحاجات ","adpage:الآداب والسنن ","adwhen:مناسبات هذا الشهر ","adwhen:مناسبات السنة "] (16 ms)
+ok   back: ["library",null,null,"touchsel android ios phone ptr-top"] (2143 ms)
+2 failed
+memory: Khizana [37339]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [37401]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+== reader
