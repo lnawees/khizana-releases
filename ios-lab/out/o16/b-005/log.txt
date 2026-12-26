@@ -102,3 +102,8 @@ ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3476 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (12588 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (6816 ms)
+ok   a flick through all the books: {"frames":141,"worst":2064,"late":36,"from":0,"to":11279,"back":1,"backBy":2,"big":[[49,354],[50,2443],[57,1438],[58,1652],[65,3086],[72,176]]} (20336 ms)
+ok   what stands there: {"top":11279,"pics":[368,368,368,368,368,368,368,368,368,368,368,368]} (3603 ms)
+all well
+memory: Khizana [39065]: 64-bit    Footprint: 117 MB (4096 bytes per page)     phys_footprint: 117 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [39138]: 64-bit    Footprint: 141 MB (4096 bytes per page) 
+== wins
