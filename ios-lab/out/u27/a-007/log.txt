@@ -1,3 +1,8 @@
 /tmp/given/Khizana.app
 installed /tmp/given/Khizana.app
 == turnglide
+FAIL a book: /session/18DB50B7-21CA-4031-9228-8CD57774D8B9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL at once: page: undefined is not an object (evaluating 'r[0][1]') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
