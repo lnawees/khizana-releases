@@ -10,3 +10,8 @@ ok   covers: nothing cut, all corners alike: 165|11 136 15 13   rows 168   plain
 ok   covers: nothing cut, no shadow: 202|13 113 17 16   rows 168   plain: middle 16, over 34: 19 of 166, longest 375   as rows come: 241 329 326 175   all 6074 (8961 ms)
 ok   covers: nothing cut, shadow and ring square, the words with none: 214|15 56 34 16   rows 144   plain: middle 16, over 34: 5 of 167, longest 49   as rows come: 95 123 136   all 3303 (6725 ms)
 ok   covers: no round corners: 243|9 117 17 17   rows 144   plain: middle 16, over 34: 17 of 167, longest 271   as rows come: 280 227 178   all 4746 (8136 ms)
+ok   covers: again: 293|1 753 10 27   rows 168   plain: middle 16, over 34: 17 of 166, longest 390   as rows come: 246 254 263 102   all 6964 (10626 ms)
+ok   list: as it is: 86|8 125 31 17   rows 168   plain: middle 16, over 34: 20 of 166, longest 128   as rows come: 180 233 184 169   all 4385 (6624 ms)
+ok   list: nothing cut: 56|6 76 32 16   rows 168   plain: middle 16, over 34: 20 of 166, longest 96   as rows come: 203 153 210 174   all 4216 (6350 ms)
+ok   list: nothing cut, the ornament square: 74|0 76 17 18   rows 168   plain: middle 16, over 34: 20 of 166, longest 92   as rows come: 194 163 238 198   all 4434 (6714 ms)
+ok   list: nothing cut, its shadow a square one, the ring round: 69|2 38 31 17   rows 192   plain: middle 16, over 34: 0 of 165, longest 32   as rows come: 80 60 71 80 75   all 3089 (5278 ms)
