@@ -12,7 +12,7 @@ const EARS = `if (!window.__q) { window.__q = []; for (const k of ['touchstart',
 const SHUT = `const { S } = await import('/js/state.js'); window.__hush = false; document.activeElement?.blur(); S.dialog = null; S.menu = null; S.drawer = false; S.netCard = null; (await import('/js/app.js')).render(); getSelection().removeAllRanges(); return 1`;
 async function quick(d, open, target) {
   const go = `const b = [...document.querySelectorAll(${JSON.stringify(open)})].find((x) => x.getClientRects().length); if (!b) throw new Error('nothing to open it with'); `;
-  await d.where(open); await d.js(EARS); await d.js(`${go} b.click(); return 1`); await nap(1500); const B = await d.where(target); await d.shot('open'); await d.js(SHUT); await nap(900);
+  await d.where(open, '', 25e3); await d.js(EARS); await d.js(`${go} b.click(); return 1`); await nap(1500); const B = await d.where(target); await d.shot('open'); await d.js(SHUT); await nap(900);
   const out = [], bad = []; let lead = 300, late = [];
   for (let i = 0; i < TIMES; i++) {
     const want = Math.round((LAST * i) / (TIMES - 1)), wait = Math.max(0, lead - want); // (`lead`: how long the finger takes to land, learnt as we go)
