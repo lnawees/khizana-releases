@@ -156,3 +156,12 @@ ok   a notice: {"box":{"x":90,"y":1008,"w":640,"h":115,"sh":115,"ch":115},"from"
 ok   a book’s window: {"box":{"x":140,"y":836,"w":540,"h":287,"sh":287,"ch":287},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (17362 ms)
 ok   the side menu: {"box":{"x":510,"y":0,"w":310,"h":1123,"sh":1123,"ch":1123},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (16087 ms)
 ok   a menu: {"box":{"x":90,"y":990,"w":640,"h":133,"sh":133,"ch":133},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (22505 ms)
+ok   a held book’s menu: {"box":{"x":90,"y":659,"w":640,"h":464,"sh":464,"ch":464},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (19279 ms)
+ok   the search’s suggestions: only on a wide page (157 ms)
+ok   a tap beside it closes it: only on a wide page (84 ms)
+ok   a menu closed by a tap beside it: only on a wide page (53 ms)
+ok   the page still moves: [0,574] (5605 ms)
+all well
+memory: Khizana [73505]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [73532]: 64-bit    Footprint: 127 MB (16384 bytes per page) com.apple.WebKit.WebContent [77922]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+== quick
+ok   home: 1 (19369 ms)
