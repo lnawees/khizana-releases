@@ -74,3 +74,12 @@ ok   at rest nothing moves: [["( وكانت الحلة مركز نهضة ثقا�
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (6935 ms)
 ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (11836 ms)
 ok   turn it by a swipe: ["? | م٤ مثير الأحزان ما حلة ابن دبيس * إلا كحصن حصين للقلب فيها ق","م٥ / ٩٥ | مثير الأحزان م٥ والأدباء والشعراء ما لا يحصون عدا لكثرتهم ، "] (3323 ms)
+ok   three more, quickly: ١ / ٩٥ | مثير الأحزان ١ مثير الأحزان للشيخ الجليل ابن نما الحلي منشور (4281 ms)
+ok   a swipe taken back: stays (2030 ms)
+FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1104 ms)
+ok   back to one long page: ? | مثير الأحزان م١ مثير الأحزان للشيخ الجليل ابن نما الحلي تألي (5966 ms)
+2 failed
+memory: Khizana [8709]: 64-bit    Footprint: 90 MB (4096 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 144 MB com.apple.WebKit.WebContent [8723]: 64-bit    Footprint: 85 MB (4096 bytes per page) 
+== turnglide
