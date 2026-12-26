@@ -12,3 +12,9 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [38191]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [38284]: 64-bit    Footprint: 141 MB (16384 bytes per page) com.apple.WebKit.WebContent [45731]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
 == home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"393x759","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً "]} (35370 ms)
+ok   a slow drag down the page: {"frames":111,"worst":279,"late":10,"from":0,"to":408,"back":0,"backBy":0,"big":[]} (3040 ms)
+ok   a flick: {"frames":181,"worst":154,"late":2,"from":408,"to":1126,"back":0,"backBy":0,"big":[[23,360]]} (3262 ms)
+ok   a flick back: {"frames":166,"worst":199,"late":5,"from":1126,"to":0,"back":0,"backBy":0,"big":[[13,340],[14,740]]} (3308 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (24 ms)
