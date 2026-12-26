@@ -196,3 +196,9 @@ ok   drawn quickly from far beside its circle: {"value":88,"max":290,"label":"٨
 ok   a flick up that begins on the line: {"page":[88,88],"value":[88,88],"went":0} (6442 ms)
 ok   a slow finger up from the line: {"page":[88,88],"value":[88,88],"went":0} (5688 ms)
 ok   a flick up that begins on its circle: {"page":[88,88],"value":[88,88],"went":0} (5062 ms)
+ok   a tap on the line, the finger slipping a little: {"value":221,"max":290,"label":"٢٢٢ / ٣٠٢","page":221,"focus":false,"jump":"عُد إلى ص ٨٩ ","box":[116,671,227,30],"thumb":[174,686]} (4561 ms)
+all well
+memory: Khizana [56582]: 64-bit    Footprint: 68 MB (4096 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [56609]: 64-bit    Footprint: 106 MB (4096 bytes per page) 
+== zoom
+ok   a book: 760 (13302 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","words":[20,413,353,34],"page":[0,393],"wide":false,"left":0,"top":243064,"tr":"","idx":221} (46 ms)
