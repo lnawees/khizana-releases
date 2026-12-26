@@ -84,3 +84,9 @@ ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (9028 ms)
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3459 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (22647 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5390 ms)
+ok   a flick through all the books: {"frames":87,"worst":4086,"late":21,"from":0,"to":9760,"back":0,"backBy":0,"big":[[46,265],[78,359],[79,2805],[82,3009],[86,3073]]} (21015 ms)
+ok   what stands there: {"top":9851,"pics":[184,184,184,184,184,184,184,184,100,320,184,184]} (5718 ms)
+all well
+memory: Khizana [83898]: 64-bit    Footprint: 157 MB (4096 bytes per page)     phys_footprint: 157 MB     phys_footprint_peak: 179 MB com.apple.WebKit.WebContent [84071]: 64-bit    Footprint: 207 MB (4096 bytes per page) 
+== mushaf
