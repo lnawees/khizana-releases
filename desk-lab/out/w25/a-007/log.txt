@@ -85,3 +85,13 @@ C:\Users\runneradmin\AppData\Roaming\org.khizanalibrary.app\.window-state.json
 {'dev': False, 'noted': [], 'planned': [], 'read': [], 'url': 'http://127.0.0.1:8094/news', 'version': '1.1.0'}
 19:58:05 ran Khizana.exe --news
 19:58:14 Windows key and n
+nothing is named رسالة تجربة من مكتبة خزانة
+At D:\a\_temp\lab\bin\a-007\tools\win.ps1:92 char:20
++     if (-not $e) { throw "nothing is named $A" }
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (nothing is name... من مكتبة خزانة:String) [], RuntimeException
+    + FullyQualifiedErrorId : nothing is named رسالة تجربة من مكتبة خزانة
+ 
+D:\a\_temp\lab\out\a-007\2-pressed.png 1920x1080
+
+19:58:34 closed
