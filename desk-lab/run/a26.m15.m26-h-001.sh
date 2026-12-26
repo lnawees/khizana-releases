@@ -1,6 +1,9 @@
 . "$TOOLS/mac/mac.sh"
-ear; pgrep -x Khizana > /dev/null || up; place
-echo 'const { api } = await import("/js/api.js"); const { S, store } = await import("/js/state.js"); const { openBook } = await import("/js/reader.js"); if (S.welcome) { (await import("/js/usage.js")).setUsageName?.("علي"); S.welcome = null; } for (const x of document.querySelectorAll(".fst-layer")) x.remove(); const b = await api("books", {}), l = Array.isArray(b) ? b : b.books; await openBook(l[0].id, 0, 5); return l.map((x) => x.title)' | page
+# the three books, a name, no tips: then the trackpad, the mouse and the keys over a book
+ear; pgrep -x Khizana > /dev/null || up
+echo 'for (const [k, v] of Object.entries({ usage: { name: "علي", off: true }, welcomed: true, firsts: { off: true }, notifAsked: true })) localStorage.setItem("khizana." + k, JSON.stringify(v)); return "named"' | page
+sleep 2; down; books; up; place
+echo 'const { api } = await import("/js/api.js"); const { S } = await import("/js/state.js"); const { openBook } = await import("/js/reader.js"); const b = await api("books", {}), l = Array.isArray(b) ? b : b.books; await openBook(l[0].id, 0, 5); return [S.welcome, l.map((x) => x.title)]' | page
 sleep 1.5; state opened; shot 1-book
 hand swipe 480 400 0 -300 12 1; sleep 1.2; state "scrolled down by two fingers"
 hand swipe 480 400 0 -900 14 1; sleep 1.2; state "and further"; shot 2-scrolled

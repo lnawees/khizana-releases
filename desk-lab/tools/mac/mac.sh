@@ -35,3 +35,10 @@ down() {
 place() { osascript -e "tell application \"System Events\" to tell process \"Khizana\" to set position of window 1 to {0, 31}" -e "tell application \"System Events\" to tell process \"Khizana\" to set size of window 1 to {${1:-1024}, ${2:-674}}" > /dev/null 2>&1; sleep 0.5; win; }
 # state: where the reader is: the page shown, the book's place, what is scrolled, the letters' size, the words chosen
 state() { echo "${1:-}: $(echo 'const { S } = await import("/js/state.js"); const r = S.reader; return JSON.stringify({ view: S.view, dlg: S.dialog?.kind, menu: !!S.menu, ctx: !!S.ctx, tabs: document.querySelectorAll(".wtab").length, part: r?.part, idx: r?.idx, font: S.font ?? S.size, letters: getComputedStyle(document.querySelector("article.paper p, article p, .paper") || document.body).fontSize, scrolled: [...document.querySelectorAll("*")].filter((x) => x.scrollTop > 0).map((x) => (x.id || x.className || x.tagName).toString().slice(0, 30) + " " + Math.round(x.scrollTop)), chosen: String(getSelection()).slice(0, 80), full: document.body.classList.contains("macfull"), calm: !!S.calm })' | page)"; }
+# books: the library of three books put in Khizana's place (Khizana closed first); named: no first question, no tips
+books() {
+  local L="$BOX/Library/Application Support/Khizana"; mkdir -p "$L" "$DESK/aside"
+  find "$L" -maxdepth 1 -name "library.sqlite-*" -exec mv -f {} "$DESK/aside/" \;
+  cp "$DESK/rel/desk-lab/files/library.sqlite" "$L/library.sqlite"
+}
+named() { echo 'const { S, store } = await import("/js/state.js"); store.set("welcomed", true); store.set("notifAsked", true); store.set("firsts", Object.fromEntries([...Array(60)].map((_, i) => [i, 1]))); const U = await import("/js/usage.js"); return Object.keys(U).join(" ") + " | " + Object.keys(localStorage).join(" ") + " | " + localStorage["khizana.usage"] + " | " + localStorage["khizana.firsts"]' | page; }

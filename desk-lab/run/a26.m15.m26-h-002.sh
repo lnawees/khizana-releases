@@ -1,15 +1,14 @@
 . "$TOOLS/mac/mac.sh"
-ear; pgrep -x Khizana > /dev/null || up; place
-echo 'const { S } = await import("/js/state.js"); S.welcome = null; const { actions } = await import("/js/actions.js"); const { render } = await import("/js/app.js").catch(() => ({})); return Object.keys(actions).filter((k) => /home|library/i.test(k)).join(" ")' | page
+ear; pgrep -x Khizana > /dev/null || up; place; echo 'const { actions } = await import("/js/actions.js"); actions.home?.(); return "home"' | page; sleep 1
 strip='const t = [...document.querySelectorAll(".wtabs > *, .wtab, [data-act=winnew], .wplus")].map((x) => { const r = x.getBoundingClientRect(); return (x.className || x.tagName).toString().slice(0, 24) + " «" + x.textContent.trim().slice(0, 24) + "» " + [r.left, r.top, r.width, r.height].map(Math.round).join(","); }); return t'
 echo "$strip" | page; state start
 plus() { echo 'const b = [...document.querySelectorAll(".titlebar button")].find((x) => /newwin|winnew|wnew/.test(x.dataset.act || "")) || document.querySelector(".titlebar .wplus, .titlebar .wnew"); const r = b?.getBoundingClientRect(); return r ? Math.round(r.left + r.width / 2) + " " + Math.round(r.top + r.height / 2 + 31) : "none " + [...document.querySelectorAll(".titlebar button")].map((x) => x.dataset.act + ":" + x.className).join(" ")' | page; }
 P=$(plus); echo "plus at $P"
 hand click $P; sleep 1.2; state "after +"; echo "$strip" | page; shot 1-plus
-hand drag 200 50 260 120; sleep 0.8; echo "dragged: $(win)"
-hand drag 260 120 200 50; sleep 0.8; echo "and back: $(win)"
-hand click 200 50 2; sleep 1.5; echo "two clicks: $(win)"; shot 2-twice; state "zoomed"
-hand click 200 50 2; sleep 1.5; echo "two clicks again: $(win)"; place > /dev/null
+hand drag 300 50 360 120; sleep 0.8; echo "dragged: $(win)"
+hand drag 360 120 300 50; sleep 0.8; echo "and back: $(win)"
+hand click 300 50 2; sleep 1.5; echo "two clicks: $(win)"; shot 2-twice; state "zoomed"
+hand click 300 50 2; sleep 1.5; echo "two clicks again: $(win)"; place > /dev/null
 hand key cmd+t; sleep 1; state "cmd+t"
 hand key cmd+w; sleep 1; state "cmd+w"
 hand key cmd+shift+t; sleep 1; state "cmd+shift+t"
