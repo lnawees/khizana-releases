@@ -133,3 +133,6 @@ ok   two fingers: [{"top":2295,"w":808,"strokes":44,"live":0,"notes":3,"on":"BOD
 ok   a note low on the page: {"top":1877,"w":688,"strokes":44,"live":0,"notes":3,"card":[351,564,611,803],"on":"TEXTAREA","typed":"","h":811,"cls":"pdfpages drawing"} (6985 ms)
 ok   what is typed in it: {"top":1877,"w":688,"strokes":44,"live":0,"notes":3,"card":[351,564,611,803],"on":"TEXTAREA","typed":"ملاحظة أولى","h":811,"cls":"pdfpages drawing"} (1028 ms)
 ok   a tap outside: {"top":1877,"w":688,"strokes":44,"live":0,"notes":4,"on":"BODY","h":1123,"cls":"pdfpages drawing"} (4328 ms)
+FAIL a double tap for another: [{"top":1877,"w":688,"strokes":44,"live":0,"notes":4,"card":[261,380,521,619],"on":"TEXTAREA","typed":"ثانية","h":811,"cls":"pdfpages drawing"},{"top":1877,"w":688,"strokes":44,"live":0,"notes":4,"on":"BODY","h":1123,"cls":"pdfpages drawing"}]
+ok   its icon, read again and more written: {"top":1877,"w":688,"strokes":44,"live":0,"notes":4,"card":[347,564,607,803],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة وزيادة","h":811,"cls":"pdfpages"} (6964 ms)
+ok   a press beside the pages puts it away: [[410,185],{"top":1877,"w":688,"strokes":44,"live":0,"notes":4,"card":[347,564,607,803],"on":"TEXTAREA","typed":"ملاحظة أولى وزيادة وزيادة","h":811,"cls":"pdfpages"},{"top":1877,"w":688,"strokes":44,"live":0,"notes":4,"on":"DIV","h":1123,"cls":"pdfpages"}] (8288 ms)
