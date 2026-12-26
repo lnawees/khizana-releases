@@ -61,3 +61,7 @@ ok   «كتبي» as a list: opens 148 | 14 188 65 44 17 7 17 17, 60 rows (1241 
 ok   «كتبي» as a list, thrown on and on: {"went":42732,"rows":624,"left":2246,"twice":0,"empty":0,"frames":632,"over34":78,"longest":479} (21676 ms)
 ok   «كتبي» as a list: the menu of a book down there: {"opens":"81 | 2 124 17 16 17 17 16 18","same":true,"moved":0} (2408 ms)
 ok   «ملاحظاتي», a thousand notes: opens 261 | 10 107 11 17 17 17 16 16, 36 rows (1191 ms)
+ok   «ملاحظاتي», thrown on and on: {"went":39314,"rows":348,"left":2904,"twice":0,"empty":0,"frames":442,"over34":44,"longest":161} (10616 ms)
+ok   «أضف كتباً» of a shelf: opens 133 | 45 97 8 83 26 14 50 5, 24 rows (1191 ms)
+ok   its list thrown: {"rows":504,"at":23290,"of":26209,"open":true} (10853 ms)
+ok   a tick there: {"ticked":true,"same":true,"moved":0} (1966 ms)
