@@ -155,3 +155,12 @@ memory: Khizana [73799]: 64-bit    Footprint: 93 MB (16384 bytes per page)     p
 == wins
 ok   a book: 635 (12730 ms)
 ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5175 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي اصول البحث اصول البحث صفحة م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي ص م١ "]] (3307 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:اصول البحث اصول البحث صفحة م١ اصول البحث","winclose:","winto:اصول البحث صفحة م١ اصول البحث تأليف الشي"],["reader","٢","finger",[]]] (2865 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «اصول البحث» أعده "]] (2567 ms)
+all well
+memory: Khizana [76899]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [76943]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":594,"at":"م١ / ٢٨١ | اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد"} (11672 ms)
+ok   its lines: {"lines":296,"stretched":102,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3748 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اصول البحث الشيخ عبد الهادي ال","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٥ ","jumpclose:إخفاء «عُد إلى ص ١٥»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٢٨١","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ✓","fitpage:صفحة كاملة "]} (42 ms)
