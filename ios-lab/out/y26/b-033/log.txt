@@ -80,3 +80,12 @@ ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"820x
 ok   pulled a little: comes back: [{"frames":82,"way":[836,840,846,853,856,863,869,875,881,854,845,844,842,840,838,837,836]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1552 ms)
 ok   pulled down: goes: [{"frames":86,"way":[836,860,913,998,1027,1054,1104,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1706 ms)
 ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3500 ms)
+ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (6776 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2746 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (6165 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (4897 ms)
+ok   a flick through all the books: {"frames":222,"worst":470,"late":35,"from":0,"to":11240,"back":0,"backBy":0,"big":[[24,195],[25,544],[26,389],[27,330],[30,342],[31,236]]} (8733 ms)
+ok   what stands there: {"top":11240,"pics":[186,186,186,186,186,186,186,186,186,186,186,186]} (981 ms)
+all well
+memory: Khizana [85372]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [85456]: 64-bit    Footprint: 176 MB (16384 bytes per page) 
+== twice
