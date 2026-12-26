@@ -5,3 +5,49 @@ ok   the side menu, and a place in it: NOT WELL 1
      101:notes no click 101 touchstart notes | 161 touchend notes
      (ms after the opening) -142:adpage; -130:adiya; -17:adpage no click; 33:drawer click notes; 67:notes; 101:notes no click; 191:notes; 219:notes; 238:notes; 277:notes; 278:notes; 386:notes; 397:notes; 404:notes; 415:notes; 418:notes; 422:notes; 422:notes; 425:notes; 451:notes; 475:notes; 488:notes; 508:notes; 515:notes; 542:notes; 565:notes (67674 ms)
 ok   a book, at a page of text: 1 (20228 ms)
+ok   a page gone to, and its button: NOT WELL 1
+     800:dialogbg no click 800 touchstart dialogbg | 827 touchend dialogbg
+     (ms after the opening) -295:SPAN; -277:SPAN; -197:SPAN; -144:SPAN; -139:SPAN; -134:SPAN; -128:SPAN; -101:SPAN no click; -39:SPAN no click; -19:SPAN no click; -18:SPAN no click; 52:dialogbg click dogoto; 639:dialogbg click dogoto; 641:dialogbg; 701:dialogbg; 703:dialogbg; 710:dialogbg; 718:dialogbg; 723:dialogbg; 734:dialogbg; 768:dialogbg click dogoto; 780:dialogbg click dogoto; 785:dialogbg click dogoto; 800:dialogbg no click; 934:dialogbg click dogoto; 1026:dogoto (113650 ms)
+FAIL about the book, and close: not there: [data-act=aboutbook] «»
+2 failed
+memory: Khizana [45724]: 64-bit    Footprint: 143 MB (4096 bytes per page)     phys_footprint: 143 MB     phys_footprint_peak: 221 MB com.apple.WebKit.WebContent [45899]: 64-bit    Footprint: 133 MB (4096 bytes per page) 
+09:21:55.249 ["resize","810x740"]
+09:21:56.068 ["resize","810x740"]
+09:21:58.918 ["resize","810x740"]
+09:21:59.834 ["resize","810x740"]
+09:22:02.408 ["resize","810x740"]
+09:22:03.612 ["resize","810x740"]
+09:22:06.384 ["resize","810x740"]
+09:22:07.373 ["resize","810x740"]
+09:22:11.038 ["resize","810x740"]
+09:22:11.767 ["resize","810x740"]
+09:22:12.673 ["resize","810x740"]
+09:22:13.487 ["resize","810x740"]
+09:22:16.178 ["resize","810x740"]
+09:22:17.615 ["resize","810x740"]
+09:22:20.175 ["resize","810x740"]
+09:22:21.180 ["resize","810x740"]
+09:22:24.649 ["resize","810x740"]
+09:22:25.466 ["resize","810x740"]
+09:22:26.355 ["resize","810x740"]
+09:22:27.159 ["resize","810x740"]
+09:22:30.132 ["resize","810x740"]
+09:22:30.962 ["resize","810x740"]
+09:22:33.460 ["resize","810x740"]
+09:22:34.628 ["resize","810x740"]
+09:22:36.773 ["resize","810x740"]
+09:22:37.593 ["resize","810x740"]
+09:22:40.770 ["resize","810x740"]
+09:22:41.847 ["resize","810x740"]
+09:22:43.881 ["resize","810x740"]
+09:22:44.697 ["resize","810x740"]
+09:22:47.865 ["resize","810x740"]
+09:22:48.660 ["resize","810x740"]
+09:22:51.644 ["resize","810x740"]
+09:22:52.441 ["resize","810x740"]
+09:22:53.333 ["resize","810x740"]
+09:22:54.125 ["resize","810x740"]
+09:22:56.208 ["resize","810x740"]
+09:22:57.094 ["resize","810x740"]
+09:22:58.022 ["resize","810x740"]
+09:22:58.830 ["resize","810x740"]
