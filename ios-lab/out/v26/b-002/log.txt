@@ -2,3 +2,17 @@
 installed /tmp/given/Khizana.app
 == lost2
 ok   home: {"x":0,"y":62} (11323 ms)
+  -- shelf 0 200: heard; typing took 498; the place before 803, after 803; 1191 pointerdown, 1196 touchstart, 1341 touchend, 1683 mousedown, 1687 click
+       09:04:42.977 touch 0 at (97.0, 803.0) window TaoUIWindow view UIView
+       09:04:42.978   window TaoUIWindow level 0.0 hidden false hit UIView
+       09:04:42.991   window UITextEffectsWindow level 10.0 hidden false hit none
+       09:04:43.137   heard by UITapAndAHalfRecognizer:0 UITextTapRecognizer:0 UITextTapRecognizer:0 UIVariableDelayLoupeGesture:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKDeferringGestureRecognizer:0 WKTouchEventsGestureRecognizer:0 WKSyntheticTapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 WKHighlightLongPressGestureRecognizer:0 UITapGestureRecognizer:0 _UITouchDurationObservingGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 _UIRelationshipGestureRecognizer:0 WKImageAnalysisGestureRecognizer:0 UIPanGestureRecognizer:0 _UISystemGestureGateGestureRecognizer:0
+       09:04:43.141 touch 3 at (97.0, 803.0) window TaoUIWindow view none
+       09:04:43.490   heard by UITapAndAHalfRecognizer:0 UITextTapRecognizer:0 UITapGestureRecognizer:0 UITapGestureRecognizer:0 _UISystemGestureGateGestureRecognizer:0
+       09:04:44.142 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 566}, {402, 308}})
+       09:04:44.266 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       09:04:44.272 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       09:04:44.275 keyboard UIKeyboardWillChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       09:04:44.283 keyboard UIKeyboardDidChangeFrameNotification Optional(NSRect: {{0, 874}, {402, 0}})
+       09:04:55.334 '
+ok   shelf: 200:1 400:1 600:1 700:1 800:1 1000:1 1300:1 200:1 400:1 600:1 700:1 800:1 1000:1 1300:1 (114443 ms)
