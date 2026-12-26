@@ -57,3 +57,20 @@ FAIL the menu goes by a tap beside it: Failed to parse URL from http://127.0.0.1
 FAIL a bundle: page: no answer from the page
 FAIL the sheet pulled a little and let go: page: no answer from the page
 FAIL download it: page: no answer from the page
+FAIL until every book is here: page: no answer from the page
+FAIL after: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-012/phone-12-after.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
+12 failed
+memory: Khizana [5252]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [5374]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== pages
+no session: fetch failed
+FAIL home: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
+FAIL mybooks: page: no answer from the page
+FAIL books: page: no answer from the page
