@@ -1,2 +1,3 @@
 == after
 ok   home: [810,1060,1494] (9397 ms)
+FAIL a window: [{"after":0,"open":true,"first":0,"second":696,"log":"6315 touchend | 8703 touchstart | 8938 touchend"},{"after":500,"open":false,"first":0,"second":696,"log":"21156 touchstart | 21301 touchend"},{"after":1500,"open":false,"first":0,"second":696,"log":"31313 touchstart | 31453 touchend"}]
