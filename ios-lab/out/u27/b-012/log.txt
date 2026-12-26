@@ -88,3 +88,12 @@ memory: Khizana [74271]: 64-bit    Footprint: 69 MB (16384 bytes per page)     p
 ok   opens: 18962 ms (18962 ms)
 ok   place: {"y":32,"x":0,"width":820,"height":1123} (666 ms)
 ok   first screen: 1 (2154 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":321.53125,"width":444,"height":44,"top":321.53125,"right":632,"bottom":365.53125,"left":188}} (17004 ms)
+ok   type: قارئ (5968 ms)
+ok   go on: {"still":false,"ev":["touchstart@209 welname","touchend@247 welname","mousemove@647 welname y356","mousedown@650 welname y356","focusin@652 welname","mouseup@653 welname y356","click@653 welname y356","resize@1593 811","focusin@18108 welname","dom@18109 39","touchstart@23189 welgo","touchend@23246 welgo","mousemove@23250 welgo y767","mousedown@23252 welgo y767","focusout@23253 welname","mouseup@23254 welgo y767","click@23254 welgo y767","dom@23313 130","resize@23626 1123"]} (1206 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2781 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (6067 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (8728 ms)
+all well
+memory: Khizana [76660]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [76914]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
+== home
