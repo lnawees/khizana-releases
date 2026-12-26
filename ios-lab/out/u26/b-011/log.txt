@@ -1,2 +1,10 @@
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == first
+ok   opens: 11742 ms (11742 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (2132 ms)
+ok   first screen: 1 (5638 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (5499 ms)
+ok   type: قارئ (2127 ms)
+ok   go on: {"still":false,"ev":["touchstart@364 welname","touchend@426 welname","mousemove@760 welname y355","mousedown@762 welname y355","focusin@779 welname","mouseup@785 welname y355","click@786 welname y355","resize@1585 811","dom@6470 2","touchstart@7880 welgo","touchend@7953 welgo","mousemove@7960 welgo y767","mousedown@7961 welgo y767","change@7962 welname","focusout@7962 welname","mouseup@7963 welgo y767","click@7963 welgo y767","dom@7998 35","resize@8144 1123"]} (1603 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (3066 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (4427 ms)
