@@ -126,3 +126,9 @@ memory: Khizana [61872]: 64-bit    Footprint: 108 MB (4096 bytes per page)     p
 06:34:03.354 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 == whole
 FAIL a book: /session/624BC033-3301-4E80-8FB8-A24CDB93B47B/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   on its side: [1080,790] (4328 ms)
+FAIL its pages by scrolling: page: null is not an object (evaluating 'S.reader.part') @
+FAIL whole pages: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
+FAIL and off again: page: null is not an object (evaluating 'S.reader.flow = null') scrollmode@tauri://localhost/js/actions.js:974:204
+@
