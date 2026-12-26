@@ -65,3 +65,16 @@ ok   A4, ended 1900 ms after: {"killed":1,"took":1775,"was":{"inner":"820x1123",
        03:03:10.765 '
        03:03:06.297 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798254172200,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 ok   B5, ended 1900 ms after: {"killed":1,"took":2474,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4174758,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4186180,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4186180,"vis":"visible"}} (20467 ms)
+       03:03:22.960 ended 820.0x1123.0 of 820.0 state 2
+       03:03:25.720 readAgain ended true inUse false 820.0x1123.0 of 820.0 state 2
+       03:03:25.967 readAgain ended true inUse true 820.0x1123.0 of 820.0 state 0
+       03:03:25.969 reload 820.0x1123.0 of 820.0 state 0
+       03:03:27.733 fit 0: the page Optional(820) its place 820.0x1123.0 of 820.0 state 0
+       03:03:31.576 '
+       03:03:22.259 ["hidden","490x1123","{\"run\":1798254193072,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+       03:03:27.272 ["page began","tauri://localhost","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798254193072,\"list\":[{\"at\":[1,0,41,-140],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ok   B6, ended 2400 ms after: {"killed":1,"took":2256,"was":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4195455,"vis":"visible"},"first":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4207168,"vis":"visible"},"at":{"inner":"820x1123","doc":820,"app":820,"view":"reader","idx":41,"dy":140,"born":4207168,"vis":"visible"}} (20823 ms)
+all well
+memory: Khizana [65996]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [67135]: 64-bit    Footprint: 87 MB (16384 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":44,"dy":-63,"n":-1,"back":"library","wins":["*here"],"words":"مقتل مسلم وهاني بن عروة ٣٥ كل امرئ يوما يلاقى شرا * أضربكم و","run":1798254213960,"born":1798254216205} (12270 ms)
