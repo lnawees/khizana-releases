@@ -41,3 +41,13 @@ ok   kifaya: ["store-phone-kifaya.png",[],9] (58401 ms)
 ok   qiraat: ["store-phone-qiraat.png",[],""] (89267 ms)
 ok   verse: ["store-phone-verse.png",[],"true"] (54590 ms)
 ok   hold: ["store-phone-hold.png",[],[313.5,289.40625]] (44672 ms)
+ok   adiya: ["store-phone-adiya.png",[],""] (27848 ms)
+1 failed
+memory: Khizana [53609]: 64-bit    Footprint: 179 MB (4096 bytes per page)     phys_footprint: 179 MB     phys_footprint_peak: 202 MB com.apple.WebKit.WebContent [53630]: 64-bit    Footprint: 212 MB (4096 bytes per page) 
+03:00:10.064 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:00:15.938 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+03:00:47.531 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1"]
+
+real	11m38.843s
+user	0m11.523s
+sys	0m8.175s
