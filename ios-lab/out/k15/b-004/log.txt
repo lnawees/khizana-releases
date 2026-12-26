@@ -52,3 +52,5 @@ memory: Khizana [54380]: 64-bit    Footprint: 68 MB (4096 bytes per page)     ph
 ok   home: [390,763,1494] (7520 ms)
 ok   a short window: {"box":{"x":0,"y":340,"w":390,"h":423,"sh":423,"ch":423},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (21044 ms)
 ok   a notice: {"box":{"x":0,"y":647,"w":390,"h":116,"sh":116,"ch":116},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0}} (10546 ms)
+ok   a book’s window: {"box":{"x":0,"y":476,"w":390,"h":287,"sh":287,"ch":287},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (15108 ms)
+ok   the side menu: {"box":{"x":80,"y":0,"w":310,"h":763,"sh":763,"ch":763},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (13540 ms)
