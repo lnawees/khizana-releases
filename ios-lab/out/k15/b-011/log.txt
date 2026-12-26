@@ -136,3 +136,19 @@ ok   prayers: [{"id":"m126.4","whole":true,"by":{"17.00":[3,0,0,0],"17.00 (last)
 FAIL home: /session/C1864160-E075-47A9-ADA3-5B3E41B07E92/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 FAIL the متن: not there: [data-act=shrtoc] «»
 ok   the متن by scrolling: {"whole":true,"by":{}} (18 ms)
+ok   its whole pages: [{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}},{"leaf":false,"tall":null,"by":{}}] (9222 ms)
+ok   upright again: [810,1060] (3320 ms)
+6 failed
+memory: Khizana [67530]: 64-bit    Footprint: 124 MB (4096 bytes per page)     phys_footprint: 124 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [67547]: 64-bit    Footprint: 81 MB (4096 bytes per page) 
+06:29:36.153 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:29:45.578 ["resize","810x740"]
+06:29:50.832 ["resize","810x1060"]
+06:29:55.191 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:31:49.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:33:09.372 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:34:03.354 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:34:50.034 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:35:32.366 ["resize","810x790"]
+06:36:04.148 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+06:37:16.665 ["resize","810x790"]
+== reader
