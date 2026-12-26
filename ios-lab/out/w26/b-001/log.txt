@@ -163,3 +163,25 @@ ok   its first word of a line held: ["الش",{"s":"الشامخ","first":[382,2
 ok   its beginning moved up: ["الشامخ",{"s":" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ","first":[221,225,259],"last":[321,299,333],"bar":1,"page":"reader"}] (4356 ms)
 ok   its end moved down and in: [" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ",{"s":" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ والحرم المنيع ا","first":[221,225,259],"last":[318,336,370],"bar":1,"page":"reader"}] (4938 ms)
 ok   the beginning drawn in from the edge: [" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ والحرم المنيع ا",{"s":" الجمال « ٣ » . وركبت العقيلة زينب ناقتها فتذكرت ذلك العز الشامخ والحرم المنيع ا","first":[221,225,259],"last":[318,336,370],"bar":1,"page":"reader"}] (3821 ms)
+ok   let go, and back from the edge: [{"s":""},{"s":""}] (11542 ms)
+all well
+memory: Khizana [80013]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 131 MB com.apple.WebKit.WebContent [80058]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+04:01:04.719 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:01:27.398 ["resize","402x504"]
+04:01:33.397 ["resize","402x778"]
+04:01:57.131 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:02:01.489 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:02:03.582 ["warn","[TAURI] Couldn't find callback id 711399172. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:02:04.055 ["warn","[TAURI] Couldn't find callback id 3570099638. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:02:04.152 ["warn","[TAURI] Couldn't find callback id 3921638714. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:05:03.920 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:05:16.938 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:06:43.527 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:07:52.521 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:09:41.477 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:11:16.912 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:12:32.007 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:13:26.253 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== turn
+ok   home upright: [402,778,"touchsel android ios phone ptr-top"] (10974 ms)
+ok   on its side: {"cls":"touchsel android ios phone ptr-top","size":"750x364","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة مقتل الحسين","open:تابع القراءة","homeklaball:عرض الكل"]} (4034 ms)
