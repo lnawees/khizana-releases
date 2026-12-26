@@ -913,3 +913,8 @@ memory: Khizana [75300]: 64-bit    Footprint: 58 MB (16384 bytes per page)     p
 ok   ready: 1 (11102 ms)
 ok   start 1: {"launched":543,"born":8262,"page":8979,"pics":9836,"drawn":[[492,true,"page home","72 120 331 598 855 1143"],[1302,true,"page home","72 120 331 598 855 1143 1410"]],"first":492,"dom":213} (14182 ms)
 ok   start 2: {"launched":437,"born":8497,"page":9656,"pics":10535,"drawn":[[716,true,"page home","72 120 331 598 855 1143"],[1768,true,"page home","72 120 331 598 855 1143 1410"]],"first":717,"dom":294} (14687 ms)
+ok   start 3: {"launched":855,"born":7571,"page":8280,"pics":9327,"drawn":[[543,true,"page home","72 120 331 598 855 1143"],[1459,true,"page home","72 120 331 598 855 1143 1410"]],"first":544,"dom":397} (13920 ms)
+ok   start 4: {"launched":487,"born":5079,"page":5522,"pics":5801,"drawn":[[355,true,"page home","72 120 331 598 855 1143"],[555,true,"page home","72 120 331 598 855 1143 1410"]],"first":355,"dom":179} (10214 ms)
+all well
+memory: Khizana [81487]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 80 MB com.apple.WebKit.WebContent [81547]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
+== pdfwrite
