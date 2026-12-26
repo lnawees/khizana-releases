@@ -125,3 +125,5 @@ ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":"× ›
 ok   down slowly: {"frames":62,"worst":724,"late":5,"from":3246,"to":3251,"back":0,"backBy":0,"big":[]} (4828 ms)
 ok   flicks down: {"frames":418,"worst":6014,"late":53,"from":3662,"to":18070,"back":0,"backBy":0,"big":[[21,607],[22,481],[23,927],[39,1951],[99,2438],[116,1303]]} (32987 ms)
 ok   sharp again: {"bar":"× › من ٢٩٢ ‹ ","top":18070,"left":0,"h":158024,"w":[390,390],"msg":"","pics":[["IMG",1134,378],["CANVAS",0,378]],"zoom":1} (4747 ms)
+ok   bigger by two fingers: {"bar":"× › من ٢٩٢ ‹ ","top":59402,"left":-427,"h":513577,"w":[390,1268],"msg":"","pics":[["IMG",1725,1229],["IMG",1725,1229],["IMG",1134,1229],["IMG",1134,1229],["IMG",1134,1229]],"zoom":1} (11466 ms)
+ok   moved about: {"frames":27,"worst":555,"late":6,"from":59402,"to":59567,"back":0,"backBy":0,"big":[]} (4855 ms)
