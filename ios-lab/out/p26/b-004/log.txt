@@ -2,3 +2,6 @@
 ok   the Quran, page 5: [820,1123] (11731 ms)
 ok   as it is: ["still: 502 hold | 511 329 | 1033 71 | 1034 329 | 1489 touchend | 1557 71 | 1558 329 -> [[2,26]]","trembling: 502 hold | 503 329 | 1641 touchend | 1643 71 | 1643 329 | 1647 71 | 1647 329 -> [[2,26]]"] (9271 ms)
 ok   the word: ["still: 501 hold | 503 329 | 1517 touchend -> [[2,26]]","trembling: 503 hold | 506 329 | 1653 touchend | 1655 71 | 1655 329 | 1659 71 | 1659 329 -> [[2,26]]"] (9138 ms)
+ok   the word, 40 ms later: ["still: 543 hold | 544 329 | 1499 touchend -> [[2,26]]","trembling: 544 hold | 546 329 | 1652 touchend | 1654 71 -> [[2,25],[2,26]]"] (9852 ms)
+ok   the page: ["still: 503 hold | 628 71 | 631 329 | 1516 touchend | 1521 71 | 1522 329 -> [[2,26]]","trembling: 503 hold | 674 329 | 1627 touchend -> [[2,26]]"] (10723 ms)
+ok   the page, 40 ms later: ["still: 544 hold | 698 329 | 1502 touchend -> [[2,26]]","trembling: 543 hold | 692 329 | 1629 touchend -> [[2,26]]"] (10402 ms)
