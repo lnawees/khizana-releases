@@ -941,3 +941,48 @@ ok   two fingers zoom: [{"top":3161,"w":631,"strokes":5,"live":0,"notes":2,"on":
 ok   the pen again, in the middle of the page: [{"top":2366,"w":493,"strokes":5,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"},{"top":2366,"w":493,"strokes":6,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing bypen"}] (1566 ms)
 ok   a pen's strokes one after another: {"the pages alone":[5,2366,2366,2366,2366,2366,2366],"the document too":[5,2366,2366,2366,2366,2366,2366]} (19738 ms)
 ok   a tool chosen by a finger: it writes: [{"top":2366,"w":493,"strokes":16,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2366,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (4427 ms)
+ok   the tools closed: a finger only moves: [{"top":2366,"w":493,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":1728,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (4588 ms)
+ok   closed and opened again: all of it is in the file: [{"top":1726,"w":493,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"},"١٩",{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"}] (8307 ms)
+ok   a press with the tools never opened: [{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"BODY","h":1123,"cls":"pdfpages"},{"top":2295,"w":808,"strokes":17,"live":0,"notes":2,"on":"DIV","h":1123,"cls":"pdfpages"}] (1438 ms)
+all well
+memory: Khizana [81671]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 96 MB com.apple.WebKit.WebContent [82056]: 64-bit    Footprint: 177 MB (16384 bytes per page) 
+15:58:02.996 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:58:04.035 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:59:32.085 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:00:10.628 ["resize","1180x763"]
+16:02:31.611 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:17.148 ["resize","1180x366"]
+16:05:20.547 ["resize","1180x763"]
+16:05:26.670 ["resize","820x1123"]
+16:05:26.800 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.124 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.126 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.141 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.180 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.182 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.183 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.212 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.242 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.249 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.412 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.413 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.534 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.540 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:27.543 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+16:05:42.032 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:08:18.076 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:09:06.493 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:09:17.509 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:09:31.842 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:09:45.974 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:09:57.211 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:10:09.815 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+16:10:59.075 ["resize","820x811"]
+16:11:02.919 ["resize","820x1123"]
+16:11:07.937 ["resize","820x811"]
+16:11:10.938 ["resize","820x1123"]
+16:11:13.419 ["resize","820x811"]
+16:11:18.279 ["resize","820x1123"]
+16:11:21.089 ["resize","820x811"]
+16:11:23.419 ["resize","820x1123"]
+16:11:34.778 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
