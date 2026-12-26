@@ -40,3 +40,12 @@ eval@[native code]
 ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top","touchsel android ios phone ptr-top","touchsel android ios phone ptr-top"] (4595 ms)
 FAIL page by page: not there: [data-act=menu] «الخط»
 ok   turn it by a swipe: ["? | ","? | "] (2096 ms)
+ok   three more, quickly: ? |  (3048 ms)
+ok   a swipe taken back: stays (1766 ms)
+FAIL hold a word: page: null is not an object (evaluating 'S.reader.part') @
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (995 ms)
+FAIL back to one long page: not there: [data-act=menu] «الخط»
+7 failed
+memory: Khizana [82103]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [82114]: 64-bit    Footprint: 79 MB (16384 bytes per page) 
+== inside
