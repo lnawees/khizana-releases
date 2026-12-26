@@ -72,3 +72,11 @@ ok   read in the card: ["",{"frames":312,"worst":31,"late":0,"from":0,"to":0,"ba
 ok   put away by a finger: [[191,869],{"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":810}] (3665 ms)
 ok   a word in the dictionaries: {"view":"lexicon","main":"page lexpage tl tl-board tl-lexicon tl-first","over":[],"wide":810} (14559 ms)
 ok   down in it: {"frames":403,"worst":48,"late":10,"from":0,"to":675,"back":0,"backBy":0,"big":[]} (6794 ms)
+ok   the readings: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":[],"wide":810,"acts":["qtresume:القرآن الكريم افتح ا","qtabout:","qtoff:نزّل الأداة","qtpick:تغيير الاختيار","qttint:لوّن مواضع اختلاف ال","qtgoto:اذهب","qtidx:السور","qtidx:الأجزاء","qtgo:١ سُورَةُ الفَاتِحَة","qtgo:٢ سُورَةُ البَقَرَةِ","qtgo:٣ سُورَةُ آلِ عِمْر","qtgo:٤ سُورَةُ النِّسَاءِ","qtgo:٥ سُورَةُ المَائِدَ","qtgo:٦ سُورَةُ الأَنْعَا","qtgo:٧ سُورَةُ الأَعْرَا","qtgo:٨ سُورَةُ الأَنفَال"]} (14430 ms)
+ok   its mushaf: {"ms":6052,"view":"reader","main":"main","over":[],"wide":810,"acts":["pg","gotodlg","sidedrawer","rsearch","menu","bookmark","rpdf"]} (6099 ms)
+ok   a verse: {"view":"reader","main":"main","over":[],"wide":810} (6057 ms)
+ok   put away: [null,{"view":"reader","main":"main","over":[],"wide":810}] (2751 ms)
+ok   turned by a finger: {"view":"reader","main":"main","over":[],"wide":810} (4215 ms)
+all well
+memory: Khizana [52388]: 64-bit    Footprint: 205 MB (4096 bytes per page)     phys_footprint: 205 MB     phys_footprint_peak: 236 MB com.apple.WebKit.WebContent [52655]: 64-bit    Footprint: 186 MB (4096 bytes per page) 
+== keys
