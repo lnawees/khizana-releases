@@ -5,3 +5,11 @@
 160 100 after 0.1 s: 0, 31, 1024, 674
 160 100 after 0.7 s: 0, 31, 1024, 674
 160 100 quickly: 0, 31, 1024, 674
+TextEdit 0, 31
+160 100 after 0.1 s: 104, 31
+160 100 quickly: 144, 121
+-- a click with ctrl, the right button
+ok
+a word at 535 231
+ctrl+click: {"menu": false, "chosen": "", "shown": ["هذا الكتاب", ""]}
+right: {"menu": true, "chosen": "", "shown": ["هذا الكتاب", "", "« لله ربّ العالمين والصلاة» ملاحظة كُتبت في نسخة الموقع تعديل الملاحظة حذف الملاحظة "]}
