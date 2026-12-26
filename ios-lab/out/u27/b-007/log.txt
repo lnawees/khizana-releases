@@ -1,3 +1,12 @@
 /tmp/given/Khizana.app
 installed /tmp/given/Khizana.app
 == lines
+ok   a book: 488 (14318 ms)
+ok   its lines: {"lines":221,"full":116,"past":0,"short":0,"most":[]} (3857 ms)
+ok   further on: {"lines":210,"full":128,"past":0,"short":0,"most":[]} (3718 ms)
+ok   its footnotes: {"lines":214,"full":165,"past":0,"short":0,"most":[]} (3720 ms)
+FAIL a prayer: {"lines":231,"full":185,"past":2,"short":2,"most":[[5.5,0,-5.5,3,"ولُ مُدَّتُهُ،","فَكَيْفَ احْتِمالِي لِبَلاءِ الآخِرَةِ و"],[4.9,0,-4.9,2,"اءَ. اللّهُمَّ","اغْفِرْ لِيَ الذُّنُوبَ الَّتِي تَحْبِسُ"]]}
+FAIL the press: page: Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:81:5
+2 failed
+memory: Khizana [28768]: 64-bit    Footprint: 51 MB (16384 bytes per page)     phys_footprint: 51 MB     phys_footprint_peak: 52 MB com.apple.WebKit.WebContent [28881]: 64-bit    Footprint: 46 MB (16384 bytes per page) 
+== kinds
