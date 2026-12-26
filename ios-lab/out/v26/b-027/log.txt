@@ -18,3 +18,6 @@ all well
 memory: Khizana [94573]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [94586]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
 == drag
 ok   a book: 613 (12000 ms)
+ok   into it: 1 (5586 ms)
+ok   a word: ["دقيق",{"s":"دقيق","n":4,"first":[531,352,386],"last":[496,352,386]}] (2765 ms)
+ok   the end down: {"finger":13669,"page":{"frames":500,"ms":14394,"worst":174,"at":8651,"late":64,"sel":0,"sels":[]},"from":"دقيق","n":[4,4],"to":"دقيق"} (15477 ms)
