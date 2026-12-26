@@ -44,3 +44,10 @@ ok   trembling 900 at 0.25,0.36: [[2,26],1,7] (4472 ms)
 ok   trembling 900 at 0.52,0.36: [[2,26],1,7] (4501 ms)
 ok   trembling 900 at 0.37,0.58: [[2,27],1,7] (4464 ms)
 ok   trembling 1800 at 0.25,0.36: [[2,26],1,7] (7146 ms)
+ok   trembling 1800 at 0.52,0.36: [[2,26],1,7] (6931 ms)
+ok   trembling 1800 at 0.37,0.58: [[2,27],1,7] (7098 ms)
+ok   a tap on another verse takes in those between: [[[2,26]],[[2,26],[2,27]],0] (6569 ms)
+all well
+memory: Khizana [10802]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [10847]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== seltap
+ok   the Quran, page 5: [393,759] (6909 ms)
