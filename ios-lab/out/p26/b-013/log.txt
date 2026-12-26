@@ -177,3 +177,13 @@ ok   a book: 531 (13188 ms)
 ok   as it stands: {"can":true,"size":1,"pz":"","words":[322.4,412.9,439,34],"page":[10,800],"wide":false,"left":0,"top":41010,"tr":"","idx":76} (76 ms)
 ok   bigger by two fingers: {"was":[322.4,412.9,439,34],"frames":173,"late":15,"worst":310,"jump":1,"back":0,"seen":["0 0 413 322","470 0 413 322","852 0 413 322","1236 0 413 322","1618 0 413 322","1998 1.09 412 333","2242 1.3 411 359","2457 1.46 410 379","2670 1.56 409 391","3243 0 411 365","3454 0 411 365","3671 0 411 365","3885 0 411 365","4102 0 411 365","4152 0 411 365"],"now":{"can":true,"size":1.56,"pz":"1.56","words":[365.3,410.8,684.9,53],"page":[-97,1248],"wide":true,"left":-331,"top":61840,"tr":"","idx":76}} (7333 ms)
 ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[365.3,410.8,684.9,53],"page":[-97,1248],"wide":true,"left":-331,"top":61840,"tr":"","idx":76} (591 ms)
+ok   moved sideways: [-331,-404,76,76] (2985 ms)
+ok   down and up by flicks: [{"frames":425,"worst":178,"late":13,"from":61838,"to":67067,"back":0,"backBy":0,"big":[]},{"frames":353,"worst":162,"late":8,"from":67067,"to":63338,"back":0,"backBy":0,"big":[]}] (15183 ms)
+ok   a word held in it: {"held":{"x":214.41644287109375,"y":349.90625,"t":"فتعلقت به زينب عمته وقالت"},"sel":{"s":"زينب","words":[201,323,60,53],"bar":[140,1050,540,61]}} (3089 ms)
+ok   let go:  (1472 ms)
+ok   smaller by two fingers: {"was":[41.2,380.4,716.5,53],"frames":173,"late":13,"worst":185,"jump":3,"back":3,"seen":["0 0 380 41","426 0 380 41","825 0 380 41","1195 0 380 41","1576 0 380 41","1846 0.8974 384 28","2082 0.6923 393 22","2297 0.5192 399 102","2727 0 400 114","2959 0 400 114","3176 0 400 114","3393 0 400 114","3609 0 400 114","3826 0 400 114","3876 0 400 114"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[113.6,399.8,358.2,27],"page":[98,624],"wide":false,"left":0,"top":29625,"tr":"","idx":77}} (3953 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[113.6,399.8,358.2,27],"page":[98,624],"wide":false,"left":0,"top":29625,"tr":"","idx":77} (505 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[30,517.3,459.3,34],"page":[10,800],"wide":false,"left":0,"top":30950,"tr":"","idx":77} (787 ms)
+all well
+memory: Khizana [37434]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [37437]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== handles
