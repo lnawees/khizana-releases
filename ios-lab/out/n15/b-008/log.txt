@@ -15,3 +15,6 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom"
 all well
 memory: Khizana [60572]: 64-bit    Footprint: 181 MB (4096 bytes per page)     phys_footprint: 181 MB     phys_footprint_peak: 225 MB com.apple.WebKit.WebContent [60898]: 64-bit    Footprint: 166 MB (4096 bytes per page) 
 == handles
+ok   a book: 1545 (24641 ms)
+ok   into it: {"r":784.9999389648438,"x":765.0033569335938,"y":298.96875,"w":39.9931640625,"h":34,"t":"اتبعها"} (6322 ms)
+ok   its first word of a line held: ["اتبعها",{"s":"اتبعها","first":[785,282,316],"last":[745,282,316],"bar":1,"page":"reader"}] (9247 ms)
