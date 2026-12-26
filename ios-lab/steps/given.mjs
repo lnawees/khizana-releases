@@ -42,7 +42,9 @@ async function share(d, file, name, by = 'Share') {
     let r; try { r = await thing(d, file.replace(/\.\w+$/, ''), 6000); } catch (e) { const b = await thing(d, 'Browse', 3000, true).catch(() => null); if (b) { await d.tap(...mid(b)); await nap(1200); } r = await thing(d, file.replace(/\.\w+$/, ''), 6000); }
     await d.press(...mid(r), 1100); await nap(1200); await d.shot(`${name}-held`);
     await d.tap(...mid(await thing(d, by, 6000, true))); await nap(2500); await d.shot(`${name}-sheet`);
-    await d.tap(...mid(await thing(d, 'خزانة', 9000, false, 200).catch(async (e) => { const x = String((await d.ask('GET', `${d.s}/source`)).value); for (const m of x.matchAll(/<[^>]*(?:خزانة|Reminders)[^>]*>/g)) console.log(`     ${m[0].slice(0, 260)}`); throw e; }))); await nap(3500);
+    // (the sheet is another program's: its places are counted from its own corner, so the icon is pressed by itself)
+    let cell; for (const end = Date.now() + 9000; !cell; await nap(300)) { cell = (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: 'type == "XCUIElementTypeCell" AND label CONTAINS "خزانة"' })).value[0]; if (!cell && Date.now() > end) throw new Error('the sheet has no «مكتبة خزانة»'); }
+    await d.ask('POST', `${d.s}/element/${cell[ID] || cell.ELEMENT}/click`, {}); await nap(3500);
   });
   await d.shot(`${name}-given`);
 }
