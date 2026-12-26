@@ -38,3 +38,9 @@ ok   the beginning: {"idx":0,"from":0,"to":23,"of":206,"over":0,"under":91578,"t
 ok   at page 6: {"idx":6,"from":0,"to":16,"of":206,"over":0,"under":79663,"tall":469,"top":1941,"high":87786} (2232 ms)
 ok   three flicks up: {"frames":315,"moved":1941,"pages":["5","0"],"drawn":17,"blank":0,"blankMost":0,"wall":268,"fast":276,"odd":[[1395,-6,"0",0,16,0],[1412,-8,"0",0,16,0],[1426,-10,"0",0,16,0],[1570,-22,"0",0,16,0],[1573,-69,"0",0,16,0],[1593,-13,"0",0,16,0],[1612,-6,"0",0,16,0],[1627,-5,"0",0,16,0]],"odds":45,"waits":12,"longest":236} (6271 ms)
 ok   the beginning again: {"idx":0,"from":0,"to":16,"of":206,"over":0,"under":79663,"tall":469,"top":0,"high":87786} (461 ms)
+ok   to the end: {"frames":692,"moved":-4798,"pages":["193","204"],"drawn":19,"blank":0,"blankMost":0,"wall":0,"fast":335,"odd":[[2026,5,"205",187,205,70846],[2051,9,"205",187,205,70846],[2064,27,"205",187,205,70846],[2075,15,"204",187,205,70846],[2108,31,"204",187,205,70846],[2143,14,"204",187,205,70846],[2158,27,"204",187,205,70846],[2190,11,"204",187,205,70846]],"odds":153,"waits":40,"longest":140} (15208 ms)
+ok   the end: {"idx":204,"from":187,"to":205,"of":206,"over":70846,"under":0,"tall":494,"top":79265,"high":80388} (408 ms)
+all well
+memory: Khizana [85752]: 64-bit    Footprint: 62 MB (16384 bytes per page)     phys_footprint: 62 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [85755]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n١٠","klib:الكتب","soon:الأدوات العلمية","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:أصول الفقه\n١","drcat:السيرة والتاريخ\n٨","drcat:علوم أخرى\n١","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (8046 ms)
