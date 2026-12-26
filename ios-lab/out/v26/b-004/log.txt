@@ -109,3 +109,5 @@ FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
 1 failed
 memory: Khizana [60020]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [60086]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == monkey
+     !! a tap was lost: homeklib « المنهج في علم الأ» in library/
+        after: draw down > draw down > back by the edge > draw up > home > draw up > homeklib « المنهج في علم الأ»
