@@ -28,3 +28,7 @@ ok   pictures covers: a picture of the shadow, again: 48|0 60 16 17   rows 156  
 ok   pictures covers: again: 58|3 88 16 17   rows 156   plain: middle 16, over 34: 15 of 160, longest 76   as rows come: 35 54 24 75 75 67 39 58 39 28   all 3510 (7746 ms)
 ok   covers: as it is: 101|7 137 14 33   rows 156   plain: middle 16, over 34: 2 of 160, longest 38   as rows come: 52 94 63 81 89 94 63 76 72 74   all 3516 (7608 ms)
 ok   covers: a picture of the shadow: 96|8 113 32 17   rows 156   plain: middle 16, over 34: 5 of 160, longest 40   as rows come: 68 102 69 74 60 61 46 65 71 55   all 3441 (7174 ms)
+ok   covers: corners alike in px: 91|4 135 17 17   rows 156   plain: middle 16, over 34: 2 of 160, longest 39   as rows come: 76 79 57 87 95 62 58 76 60 66   all 3433 (7813 ms)
+ok   covers: the ring alone: 101|1 81 14 33   rows 156   plain: middle 16, over 34: 1 of 160, longest 36   as rows come: 62 65 64 82 44 75 59 60 56 44   all 3201 (7367 ms)
+ok   covers: no shadow: 87|7 100 16 17   rows 156   plain: middle 16, over 34: 0 of 160, longest 31   as rows come: 62 52 32 50 53 42 34 52 35 45   all 3090 (7156 ms)
+ok   covers: a picture of the shadow, again: 66|5 88 34 16   rows 156   plain: middle 16, over 34: 0 of 160, longest 33   as rows come: 57 52 37 52 69 48 52 54 55 47   all 3148 (6839 ms)
