@@ -47,3 +47,11 @@ ok   the search box: {"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","
 ok   words: [{"h":811,"vh":811,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON: مقتل الحسين الموفق الخوارزمي ","BUTTON:مقتل الحسين عبد الرزاق المقرم ","BUTTON:مقتل الحسين رواية عن جده رسول ","BUTTON:لواعج الأشجان في مقتل الحسين ع","BUTTON:ترجمه الامام الحسين ومقتله علي","BUTTON:ذكر مقتل الحسين (عليه السلام) ","BUTTON:كتاب اللطيف في التصنيف: مقتل ا","BUTTON:ابحث عن «مقتل الحسين» في نصوص "]] (2537 ms)
 ok   search: [825,{"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,1123]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:إبصار العين في أنصار الحسين ال","openhit: اللهوف في قتلى الطفوف السيد ا","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit:مقتل الحسين عبد الرزاق المقرم ","openhit: مقتل الحسين الموفق الخوارزمي "]] (2613 ms)
 ok   scroll the results: {"frames":168,"worst":37,"late":1,"from":0,"to":1669,"back":0,"backBy":0,"big":[]} (2837 ms)
+ok   back: {"h":1123,"vh":1123,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,1123]} (2856 ms)
+all well
+memory: Khizana [65319]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [65396]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (6021 ms)
+ok   the متن: {"view":"shuruh","main":"page shrpage tl tl-kifaya printed","over":[],"wide":820} (7289 ms)
+ok   read down: {"frames":365,"worst":85,"late":17,"from":0,"to":2974,"back":0,"backBy":0,"big":[[20,169]]} (6583 ms)
+ok   read up: {"frames":322,"worst":97,"late":14,"from":2974,"to":0,"back":0,"backBy":0,"big":[[25,262],[26,243]]} (5962 ms)
