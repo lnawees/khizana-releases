@@ -158,3 +158,11 @@ The operation couldn’t be completed. Timeout waiting for screen surfaces
 Timeout waiting for screen surfaces
 
 FAIL back to the whole: page: no answer from the page
+11 failed
+memory: Khizana [87116]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [87224]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== handles
+no session: fetch failed
+FAIL a book: Command failed: xcrun simctl launch 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
