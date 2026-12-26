@@ -46,3 +46,5 @@ all well
 memory: Khizana [12788]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [13352]: 64-bit    Footprint: 134 MB (16384 bytes per page) com.apple.WebKit.WebContent [13891]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
 == home
      asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب","wins:١","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib:القرآن الكريم كتاب الله تبارك ","adiya:الأدعية والأعمال والزيارات","homeklib:العروة الوثقى (نسخة 41 تعليقة)","homeklib:المنهج في علم الأصول تقريراً ل","soon:عرض الكل","qtool:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر"]} (78428 ms)
+ok   a slow drag down the page: {"frames":152,"worst":1282,"late":3,"from":0,"to":438,"back":0,"backBy":0,"big":[[34,370]]} (4684 ms)
