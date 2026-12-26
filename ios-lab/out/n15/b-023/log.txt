@@ -111,3 +111,8 @@ all well
 memory: Khizana [60746]: 64-bit    Footprint: 142 MB (4096 bytes per page)     phys_footprint: 142 MB     phys_footprint_peak: 218 MB com.apple.WebKit.WebContent [60910]: 64-bit    Footprint: 130 MB (4096 bytes per page) 
 == handles
 ok   a book: 1141 (20504 ms)
+ok   into it: {"r":785,"x":772.6357421875,"y":506.625,"w":24.728515625,"h":34,"t":"قال"} (6584 ms)
+ok   its first word of a line held: ["قال",{"s":"قال","first":[785,490,524],"last":[760,490,524],"bar":1,"page":"reader"}] (4331 ms)
+ok   its beginning moved up: ["قال",{"s":" الراوي : وكتب الحسين عليه السلام كتابا إلى سليمان بن صرد الخزاعي والمسيب بن نجي","first":[755,490,524],"last":[702,490,524],"bar":1,"page":"reader"}] (6362 ms)
+ok   its end moved down and in: [" الراوي : وكتب الحسين عليه السلام كتابا إلى سليمان بن صرد الخزاعي والمسيب بن نجي",{"s":" الراوي : وكتب الحسين عليه السلام كتابا إلى سليمان بن صرد الخزاعي والمسيب بن نجي","first":[755,548,582],"last":[702,548,582],"bar":1,"page":"reader"}] (5816 ms)
+ok   the beginning drawn in from the edge: [" الراوي : وكتب الحسين عليه السلام كتابا إلى سليمان بن صرد الخزاعي والمسيب بن نجي",{"s":"لحسين عليه السلام كتابا إلى سليمان بن صرد الخزاعي والمسيب بن نجية ورفاعة بن","first":[43,548,582],"last":[588,548,582],"bar":1,"page":"reader"}] (5325 ms)
