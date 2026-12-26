@@ -49,3 +49,6 @@ memory: Khizana [83584]: 64-bit    Footprint: 102 MB (4096 bytes per page)     p
      asked: null
 ok   home: {"cls":"touchsel android ios phone ptr-top","size":"390x763","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً "]} (23994 ms)
 ok   a slow drag down the page: {"frames":99,"worst":467,"late":26,"from":0,"to":467,"back":0,"backBy":0,"big":[]} (3115 ms)
+ok   a flick: {"frames":169,"worst":350,"late":8,"from":467,"to":1126,"back":0,"backBy":0,"big":[[24,319],[25,340]]} (3472 ms)
+ok   a flick back: {"frames":177,"worst":252,"late":8,"from":1126,"to":0,"back":0,"backBy":0,"big":[[24,211],[25,625],[26,290]]} (3507 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (25 ms)
