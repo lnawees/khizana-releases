@@ -10,3 +10,8 @@ drwxr-xr-x   5 runner  staff       160 Dec 26 00:25 LaunchScreen.storyboardc
 -rw-r--r--  1 runner  wheel  18164522 Dec 26 00:25 /tmp/lab/out/a-028/app.zip
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == zoom
+ok   a book: 477 (11926 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","words":[189.6,412.9,40.8,34],"page":[0,402],"wide":false,"left":0,"top":237360,"tr":"","idx":406} (37 ms)
+ok   bigger by two fingers: {"was":[189.6,412.9,40.8,34],"frames":187,"late":12,"worst":208,"jump":1,"back":0,"seen":["0 0 413 190","482 0 413 190","882 0 413 190","1387 0 413 190","1700 0 413 190","2002 1.12 412 188","2236 1.32 411 186","2470 1.48 410 185","2882 0 410 184","3117 0 410 184","3349 0 410 184","3583 0 410 184","3817 0 410 184","4049 0 410 184","4116 0 410 184"],"now":{"can":true,"size":1.54,"pz":"1.54","words":[184,410.5,62.8,52],"page":[-108.1,619.1],"wide":true,"left":-109,"top":238939,"tr":"","idx":406}} (7824 ms)
+ok   bigger: {"can":true,"size":1.54,"pz":"1.54","words":[184,410.5,62.8,52],"page":[-108.1,619.1],"wide":true,"left":-109,"top":238939,"tr":"","idx":406} (935 ms)
+ok   moved sideways: [-109,-109,406,406] (3534 ms)
