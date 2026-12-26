@@ -66,3 +66,7 @@ ok   its whole pages, measured: [[6,"21px",718.97,1148],[7,"21px",746.91,1148],[
 all well
 memory: Khizana [64478]: 64-bit    Footprint: 111 MB (16384 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [64502]: 64-bit    Footprint: 144 MB (16384 bytes per page) 
 == whole
+ok   a book: 446 (14824 ms)
+ok   its pages by scrolling: [{"whole":false,"i":30,"by":{"22.00":[184,0,0,0],"22.00 (last)":[39,0,0,0]}},{"whole":false,"i":90,"by":{"22.00":[91,0,0,0],"22.00 (last)":[95,0,0,0]}},{"whole":false,"i":150,"by":{"22.00":[74,0,0,0],"22.00 (last)":[30,0,0,0]}}] (8793 ms)
+ok   whole pages: [{"i":12,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00":[9,0,0,0],"22.00 (last)":[1,0,0,0]}},{"i":30,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00":[9,0,0,0],"22.00 (last)":[6,0,0,0]}},{"i":31,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00":[13,0,0,0],"22.00 (last)":[1,0,0,0]}},{"i":60,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00 (last)":[12,0,0,0]}},{"i":90,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00 (last)":[16,0,0,0]}},{"i":120,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00":[7,0,0,0],"22.00 (last)":[2,0,0,0]}},{"i":150,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00":[7,0,0,0],"22.00 (last)":[2,0,0,0]}},{"i":151,"ps":"22px","fit":true,"tall":[1148,1148,1148],"by":{"22.00":[7,0,0,0],"22.00 (last)":[2,0,0,0]}}] (10408 ms)
+ok   and off again: [false,true] (1822 ms)
