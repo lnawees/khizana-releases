@@ -92,3 +92,17 @@ ok   allbooks, again:
        3409 ms: 51 there; 20 came [coverbig:20641@645 | netpickall:20641@931 | coverbig:21610@645 | netpickall:21610@931 | coverbig:1534@645]; 1 went; 0 moved (5382 ms)
 ok   mybooks: 
        31 ms: 2 there (6540 ms)
+ok   notes: 
+       5 ms: 2 there
+       48 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 2 went; 0 moved (6098 ms)
+ok   news: 
+       29 ms: 0 there (5545 ms)
+ok   downloads: 
+       22 ms: 1 there (4977 ms)
+ok   settings: 
+       108 ms: 35 there (5079 ms)
+ok   soon: 
+       88 ms: 5 there (5128 ms)
+ok   drhome, again: 
+       110 ms: 58 there (4783 ms)
+all well
