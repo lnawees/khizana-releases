@@ -14,6 +14,8 @@ await c.addInitScript(() => { const u = JSON.parse(localStorage.getItem('khizana
 const p = await c.newPage(), cdp = await c.newCDPSession(p);
 // (LATE=1: as an older iPhone: the pages move, and say so, before the page hears of a turn)
 if (process.env.LATE) await p.addInitScript(() => window.addEventListener('resize', () => document.querySelector('.reader [data-keep=main]')?.dispatchEvent(new Event('scroll')), true));
+// (WITH=a file whose default gets the browser's page before it opens the app: to change or follow a script of it)
+if (process.env.WITH) await (await import(path.resolve(process.env.WITH))).default(p);
 p.on('pageerror', (e) => console.log('PAGE ERROR', e.message, String(e.stack).split('\n').slice(0, 3).join(' | ')));
 class Local {
   constructor() { this.kind = kind === 'wide' ? 'pad' : kind; this.n = 0; this.off = { x: 0, y: 0 }; this.local = true; this.out = process.env.OUT || '/tmp/lab-local'; }
@@ -37,7 +39,20 @@ class Local {
   tap(x, y) { return p.touchscreen.tap(x, y); }
   async double(x, y) { await this.press(x, y, 50); await nap(90); await this.press(x, y, 50); }
   at(x, y, ms = 0) { return { type: 'pointerMove', duration: ms, x, y }; }
-  async fingers(path) { let x = 0, y = 0, on = false; for (const a of path) { if (a.type === 'pointerMove') { ({ x, y } = a); if (on) await this.touch('touchMove', [[x, y]]); if (a.duration) await nap(a.duration); } else if (a.type === 'pause') await nap(a.duration); else { on = a.type === 'pointerDown'; await this.touch(on ? 'touchStart' : 'touchEnd', on ? [[x, y]] : []); } } }
+  /** One finger's path, or several of as many moments, each as long for all of them. */
+  async fingers(...paths) {
+    const at = paths.map(() => ({ x: 0, y: 0, on: false })), down = () => at.map((f, i) => ({ ...f, id: i })).filter((f) => f.on).map(({ x, y, id }) => ({ x, y, id }));
+    const send = (type, points) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: points });
+    for (let k = 0; k < paths[0].length; k++) {
+      const now = paths.map((p) => p[k] || { type: 'pause', duration: 0 }), ms = Math.max(...now.map((a) => a.duration || 0)), from = at.map((f) => [f.x, f.y]), n = Math.max(1, Math.round(ms / 16));
+      for (let s = 1; s <= n; s++) {
+        let moved = false;
+        now.forEach((a, i) => { if (a.type !== 'pointerMove') return; at[i].x = from[i][0] + ((a.x - from[i][0]) * s) / n; at[i].y = from[i][1] + ((a.y - from[i][1]) * s) / n; moved ||= at[i].on; });
+        if (moved) await send('touchMove', down()); if (ms) await nap(ms / n);
+      }
+      for (const [i, a] of now.entries()) { if (a.type === 'pointerDown') { at[i].on = true; await send('touchStart', down()); } else if (a.type === 'pointerUp') { const p = { x: at[i].x, y: at[i].y, id: i }; at[i].on = false; await send('touchEnd', down().length ? [p] : []); } }
+    }
+  }
   async press(x, y, ms) { await this.touch('touchStart', [[x, y]]); await nap(ms); await this.touch('touchEnd', []); }
   async type(t) { await p.keyboard.type(t); }
   async shot(name) { const f = path.join(this.out, `${this.kind}-${String(++this.n).padStart(2, '0')}-${name}.jpg`); await p.screenshot({ path: f, type: 'jpeg', quality: 70 }); return f; }
