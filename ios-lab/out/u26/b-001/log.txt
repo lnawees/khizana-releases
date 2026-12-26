@@ -279,3 +279,9 @@ memory: Khizana [63857]: 64-bit    Footprint: 91 MB (16384 bytes per page)     p
      asked: null
 ok   the reader: it was here (39601 ms)
 ok   no marks on it from before: none left (423 ms)
+ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":0,"tool":"browse","drawing":false}] (16311 ms)
+ok   «اكتب»: {"top":2295,"marks":0,"tool":"browse","drawing":false,"undo":true} (3568 ms)
+ok   the page: {"top":2295,"w":808,"strokes":0,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages"} (66 ms)
+ok   the pen by a finger: [{"top":2295,"w":808,"strokes":0,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2295,"w":808,"strokes":1,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (7885 ms)
+ok   two quick dots: [{"top":2295,"w":808,"strokes":1,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":2295,"w":808,"strokes":3,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (7379 ms)
+ok   two fingers: [{"top":2295,"w":808,"strokes":3,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":6507,"w":2020,"strokes":3,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"},{"top":1680,"w":631,"strokes":3,"live":0,"notes":0,"on":"BODY","h":1123,"cls":"pdfpages drawing"}] (12013 ms)
