@@ -292,3 +292,6 @@ all well
 memory: Khizana [19152]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [19221]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
 == killed
 ok   a book: {"view":"reader","book":"اصول البحث","idx":2,"dy":-616,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798259086667,"born":1798259089400} (20772 ms)
+ok   out of sight, ended, seen again: {"ms":3334,"was":{"view":"reader","book":"اصول البحث","idx":2,"dy":-619,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798259086667,"born":1798259089400},"at":{"view":"reader","book":"اصول البحث","idx":2,"dy":-623,"n":-1,"back":"","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798259086667,"born":1798259114407}} (14135 ms)
+ok   and it answers a finger: {"view":"reader","book":"اصول البحث","idx":5,"dy":-259,"n":-1,"back":"","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798259086667,"born":1798259114407} (3953 ms)
+ok   another book opened in a window behind it: ["*here","waits: مثير الأحزان"] (12899 ms)
