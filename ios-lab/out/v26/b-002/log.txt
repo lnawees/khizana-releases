@@ -113,3 +113,12 @@ ok   a tap at a quarter of the way: {"value":98,"max":423,"label":"٩٩ / ٤٢٤
 ok   drawn by its circle to the middle: {"value":212,"max":423,"label":"٢١٣ / ٤٢٤","page":212,"focus":false,"jump":"عُد إلى ص ٩٩ ","box":[116,690,236,30],"thumb":[234,705]} (3949 ms)
 ok   drawn from beside its circle: {"value":347,"max":423,"label":"٣٤٨ / ٤٢٤","page":347,"focus":false,"jump":"عُد إلى ص ٢١٣ ","box":[116,690,236,30],"thumb":[164,705]} (4748 ms)
 ok   read on: it follows: [347,{"value":352,"max":423,"label":"","page":352,"focus":false,"jump":"","box":[116,811,236,30],"thumb":[161,826]}] (11116 ms)
+ok   the first page and the last: [{"value":0,"max":423,"label":"١ / ٤٢٤","page":0,"focus":false,"jump":"عُد إلى ص ٣٥٣ ","box":[116,690,236,30],"thumb":[344,705]},{"value":423,"max":423,"label":"٤٢٤ / ٤٢٤","page":423,"focus":false,"jump":"عُد إلى ص ١ ","box":[116,690,236,30],"thumb":[124,705]}] (10717 ms)
+ok   drawn quickly from far beside its circle: {"value":128,"max":423,"label":"١٢٩ / ٤٢٤","page":128,"focus":false,"jump":"عُد إلى ص ٤٢٤ ","box":[116,690,236,30],"thumb":[277,705]} (2807 ms)
+ok   a flick up that begins on the line: {"page":[128,128],"value":[128,128],"went":0} (3589 ms)
+ok   a slow finger up from the line: {"page":[128,128],"value":[128,128],"went":0} (4293 ms)
+ok   a flick up that begins on its circle: {"page":[128,128],"value":[128,128],"went":0} (4149 ms)
+ok   a tap on the line, the finger slipping a little: {"value":322,"max":423,"label":"٣٢٣ / ٤٢٤","page":322,"focus":false,"jump":"عُد إلى ص ١٢٩ ","box":[116,690,236,30],"thumb":[177,705]} (3332 ms)
+all well
+memory: Khizana [56442]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 137 MB com.apple.WebKit.WebContent [56453]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+== zoom
