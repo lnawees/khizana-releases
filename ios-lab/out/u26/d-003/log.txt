@@ -45,3 +45,5 @@ all well
 memory: Khizana [2633]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [2636]: 64-bit    Footprint: 111 MB (16384 bytes per page) com.apple.WebKit.WebContent [2642]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == dblmac
 ok   the Simulator’s window in front: ["button, button, button, button, group, toolbar, button, button, button, static text, missing value, missing value, missing value, missing value, iOSContentGroup, missing value, AXCloseButton, AXFullScreenButton, AXMinimizeButton, missing value, 20, 229, 20, 269, 20, 321, 306, 296, 38, 138, 20, 72, 28, 48, 74, 48, 51, 48, 102, 48, 12, 24, 12, 43, 12, 43, 12, 68, 263, 571, 299, 44, 16, 16, 16, 16, 16, 16, 136, 16","20, 40, 299, 681","38, 138, 263, 571",[38,138,263,571]] (19303 ms)
+ok   home: [402,{"x":0,"y":62}] (21213 ms)
+ok   one tap is one tap: ["{\"view\":\"library\",\"side\":true,\"dl\":1}",["9732 touchstart drawer","10082 touchend drawer","10489 click1 drawer"]] (8771 ms)
