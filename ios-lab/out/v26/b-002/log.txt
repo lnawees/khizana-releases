@@ -47,3 +47,12 @@ ok   my notes: ["الكل الملاحظات التظليل العلامات ا�
 9 failed
 memory: Khizana [35297]: 64-bit    Footprint: 135 MB (16384 bytes per page)     phys_footprint: 135 MB     phys_footprint_peak: 135 MB com.apple.WebKit.WebContent [35325]: 64-bit    Footprint: 131 MB (16384 bytes per page) 
 == notetap
+FAIL a book, at a page of text: not there: main [data-act=open] «»
+FAIL the box touched: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:21:55
+2 failed
+memory: Khizana [40070]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [40268]: 64-bit    Footprint: 83 MB (16384 bytes per page) 
+== home
