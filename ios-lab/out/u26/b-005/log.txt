@@ -209,3 +209,9 @@ ok   ready: 1 (12521 ms)
 ok   start 1: {"launched":3425,"born":5980,"page":7982,"pics":10375,"drawn":[[1687,true,"page home","72 120 316 583 840 1128"],[2740,true,"page home","72 120 316 583 840 1128 1395"]],"first":1565,"dom":482} (18968 ms)
 ok   start 2: {"launched":2662,"born":4560,"page":5584,"pics":6839,"drawn":[[495,true,"page home","72 120 316 583 840 1128"],[1338,true,"page home","72 120 316 583 840 1128 1395"]],"first":496,"dom":238} (12735 ms)
 ok   start 3: {"launched":1925,"born":4171,"page":5435,"pics":6869,"drawn":[[625,true,"page home","72 120 316 583 840 1128"],[1609,true,"page home","72 120 316 583 840 1128 1395"]],"first":626,"dom":240} (11241 ms)
+ok   start 4: {"launched":4620,"born":4517,"page":5743,"pics":6834,"drawn":[[791,true,"page home","72 120 316 583 840 1128"],[1735,true,"page home","72 120 316 583 840 1128 1395"]],"first":791,"dom":416} (11831 ms)
+all well
+memory: Khizana [4008]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [4170]: 64-bit    Footprint: 109 MB (16384 bytes per page) com.apple.WebKit.WebContent [9811]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+== dblmac
+ok   the Simulator’s window in front: ["button, button, button, group, toolbar, button, button, button, static text, static text, missing value, missing value, missing value, iOSContentGroup, missing value, AXCloseButton, AXFullScreenButton, AXMinimizeButton, missing value, missing value, 450, 151, 450, 179, 374, 92, 52, 124, 20, 40, 38, 58, 84, 58, 61, 58, 112, 40, 112, 40, 8, 25, 8, 25, 42, 9, 376, 542, 440, 52, 16, 16, 16, 16, 16, 16, 132, 52, 132, 52","20, 40, 440, 657","52, 124, 376, 542",[52,124,376,542]] (14169 ms)
+ok   home: [820,{"x":0,"y":32}] (10760 ms)
