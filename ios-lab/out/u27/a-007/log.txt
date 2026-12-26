@@ -51,3 +51,4 @@ all well
 memory: Khizana [78364]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [78584]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
 == mine
 ok   home: 1 (7829 ms)
+FAIL a backup: waited 20000 ms: const { S } = await import('/js/state.js'); return S.dialog?.done
