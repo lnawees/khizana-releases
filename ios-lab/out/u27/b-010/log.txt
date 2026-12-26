@@ -9,3 +9,8 @@ FAIL with all: {"full":664,"ks":1647,"ms":117,"off":14,"most":[[0.275,"وبا[ل
 3 failed
 memory: Khizana [1896]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [1985]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
 == lines
+ok   a book: 772 (22429 ms)
+ok   its lines: {"lines":245,"full":142,"past":0,"short":0,"most":[]} (5670 ms)
+ok   further on: {"lines":184,"full":118,"past":0,"short":0,"most":[]} (4211 ms)
+ok   its footnotes: {"lines":104,"full":74,"past":0,"short":0,"most":[]} (4204 ms)
+ok   a prayer: {"lines":231,"full":185,"past":0,"short":0,"most":[]} (4088 ms)
