@@ -1,2 +1,6 @@
 17:52  up  4:11, 1 user, load averages: 15.04 77.16 326.86
 == closecost
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (9470 ms)
+ok   three books in three windows: [3,22706,2420] (13046 ms)
+ok   the page drawn, nothing new: [[10,0,[0,4,33,17]],[12,0,[0,3,17,17]],[9,0,[1,5,16,18]],[7,0,[0,8,16,17]]] (1437 ms)
+ok   «Aa»: it goes alone, then the page is drawn: [{"ok":true,"go":2,"after":[12,51,15,19,16,17],"render":20,"layout":0,"frames":[1,23,17,17]},{"ok":true,"go":1,"after":[3,67,14,18,16,17],"render":10,"layout":0,"frames":[1,4,33,17]}] (5696 ms)
