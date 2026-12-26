@@ -13,3 +13,9 @@ ok   the beginning: {"idx":0,"from":0,"to":23,"of":424,"over":0,"under":254723,"
 ok   at page 6: {"idx":6,"from":0,"to":11,"of":424,"over":0,"under":235885,"tall":595,"top":2130,"high":243182} (2323 ms)
 ok   three flicks up: {"frames":310,"moved":2130,"pages":["5","0"],"drawn":12,"blank":0,"blankMost":0,"wall":263,"fast":175,"odd":[[1873,-6,"0",0,11,0],[1890,-8,"0",0,11,0],[2186,-20,"0",0,11,0],[2189,-112,"0",0,11,0],[2565,-10,"0",0,11,0],[3490,-13,"0",0,11,0],[3507,-18,"0",0,11,0],[3523,-22,"0",0,11,0]],"odds":45,"waits":12,"longest":368} (8226 ms)
 ok   the beginning again: {"idx":0,"from":0,"to":11,"of":424,"over":0,"under":235885,"tall":595,"top":0,"high":243182} (1926 ms)
+ok   to the end: {"frames":727,"moved":-10869,"pages":["411","423"],"drawn":19,"blank":0,"blankMost":0,"wall":0,"fast":1528,"odd":[[5844,-1528,"418",405,422,200239],[10444,-927,"422",405,423,200239],[14600,5,"423",405,423,200239],[14622,8,"423",405,423,200239],[14635,8,"423",405,423,200239],[14652,10,"423",405,423,200239],[14668,10,"423",405,423,200239],[14684,10,"423",405,423,200239]],"odds":141,"waits":45,"longest":1300} (47091 ms)
+ok   the end: {"idx":423,"from":405,"to":423,"of":424,"over":200239,"under":0,"tall":866,"top":215715,"high":216838} (2831 ms)
+all well
+memory: Khizana [47703]: 64-bit    Footprint: 56 MB (16384 bytes per page)     phys_footprint: 56 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [48014]: 64-bit    Footprint: 144 MB (16384 bytes per page) 
+== pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n٨","klib:الكتب","soon:الأدوات العلمية\nجديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:السيرة والتاريخ\n٨","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (14615 ms)
