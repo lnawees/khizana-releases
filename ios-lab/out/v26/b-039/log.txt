@@ -8,3 +8,4 @@ ok   canvas at 2.2: {"in":{"to":1778,"steps":11,"took":232,"gaps":[63,8,2,25,33,
 ok   both at 2.2: {"in":{"to":1778,"steps":8,"took":218,"gaps":[94,22,5,29,17,16,17,18,15,22,134,79,16,16,17,17,17,16,17,16]},"thrown":{"from":96721,"to":110049,"frames":373,"over34":25,"over100":4,"longest":109},"back":{"to":808,"steps":3,"took":408,"gaps":[101,195,112,40,67,97,21,262,109,15,118,90,2,29,9]}} (24544 ms)
 ok   as at 1: {"thrown":{"from":54179,"to":67390,"frames":339,"over34":39,"over100":7,"longest":132}} (17854 ms)
 ok   noshadow at 1: {"thrown":{"from":64554,"to":77331,"frames":320,"over34":36,"over100":0,"longest":100}} (17002 ms)
+ok   canvas at 1: {"thrown":{"from":74928,"to":87831,"frames":349,"over34":29,"over100":5,"longest":171}} (19525 ms)
