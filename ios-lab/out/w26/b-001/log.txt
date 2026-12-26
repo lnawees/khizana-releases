@@ -192,3 +192,12 @@ ok   turned upright: the same words: [["اللّهإلىجدكوأبيكولقد
 ok   and back on its side: ["اللّهإلىجدكوأبيكولقدأخذاللّه",117,750] (4634 ms)
 ok   upright again: ["اللّهإلىجدكوأبيكولقدأخذاللّه",117,402] (5240 ms)
 ok   scrolled on, and turned again: [["فلامثلعزكانفيالصبحعزها*ولامث",5,402],["فلامثلعزكانفيالصبحعزها*ولامث",-11,750]] (8794 ms)
+ok   left upright: [402,778] (5842 ms)
+1 failed
+memory: Khizana [83196]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [83207]: 64-bit    Footprint: 134 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (8828 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (3081 ms)
+ok   pulled a little: comes back: [{"frames":86,"way":[491,497,504,511,521,527,533,536,538,503,502,498,496,494,493,492,491]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1574 ms)
+ok   pulled down: goes: [{"frames":91,"way":[491,515,540,596,625,653,681,735,760,768,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1636 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3454 ms)
