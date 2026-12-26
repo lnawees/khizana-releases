@@ -1,0 +1,12 @@
+13:44  up 3 mins, 1 user, load averages: 21.94 30.55 14.94
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 70.1  1.2   00:00 npm exec tauri ios init --ci     
+ 12.6  0.6   00:27 node rel/ios-lab/lab.mjs u26
+ 10.1  0.4   03:04 /usr/libexec/dasd
+  5.5  0.2   03:04 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  4.3  0.3   02:47 /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+  3.8  0.3   03:08 /sbin/launchd
+  3.5  0.3   03:03 /usr/libexec/trustd
+  2.9  0.3   00:36 /System/Library/PrivateFrameworks/OnDeviceStorage.framework/Support/amsondevicestoraged
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/aarch64-apple-ios-sim/release
