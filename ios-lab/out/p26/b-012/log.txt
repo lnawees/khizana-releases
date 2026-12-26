@@ -61,3 +61,6 @@ memory: Khizana [87649]: 64-bit    Footprint: 85 MB (16384 bytes per page)     p
 08:57:25.314 ["resize","820x1123"]
 == boxes
 ok   a book, at a page of text: 1123 (71974 ms)
+ok   a word marked: ["الجنة",{"marks":[["ann-note","القيامة",""],["ann-hl","الله","var(--hl-purple)"],["ann-hl","الجنة","var(--hl-green)"]],"sel":"","over":""}] (8084 ms)
+ok   the mark touched: its colours: {"marks":[["ann-note","القيامة",""],["ann-hl","الله","var(--hl-purple)"],["ann-hl","الجنة","var(--hl-green)"]],"sel":"","over":"لون التظليل «الله» إضافة ملاحظة إزالة التظليل "} (2915 ms)
+ok   another colour: ["var(--hl-purple)",{"marks":[["ann-note","القيامة",""],["ann-hl","الله","var(--hl-green)"],["ann-hl","الجنة","var(--hl-green)"]],"sel":"","over":""}] (3295 ms)
