@@ -147,3 +147,6 @@ ok   down slowly: {"frames":126,"worst":371,"late":12,"from":0,"to":282,"back":0
 ok   down with a flick: {"frames":121,"worst":797,"late":12,"from":282,"to":2090,"back":0,"backBy":0,"big":[[49,190],[51,322],[54,293],[59,341]]} (4721 ms)
 ok   and five more, one after the other: {"frames":381,"worst":1985,"late":55,"from":2090,"to":14307,"back":0,"backBy":0,"big":[[54,364],[57,556],[59,256],[63,317],[66,292],[129,602]]} (29507 ms)
 ok   where: ? | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو (1247 ms)
+ok   up with flicks: nothing jumps: {"frames":649,"worst":2722,"late":72,"from":14307,"to":2090,"back":0,"backBy":0,"big":[[103,413],[104,625],[105,700],[106,268],[223,519],[224,583]]} (36539 ms)
+ok   at rest nothing moves: [["وأهدي ثوابه إلى روح والدي المر",130],["وأهدي ثوابه إلى روح والدي المر",130]] (1540 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (8341 ms)
