@@ -37,3 +37,18 @@ CommandLine    : "C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1
 20:00:34 closed
 20:00:34 the page answers at 9333 from its next start
 20:00:35 the window came: Â«خزانةÂ»
+"C:\Program Files (x86)\Microsoft\EdgeWebView\Application\158.0.4370.61\msedgewebview2.exe" --embedded-browser-webview=1 --webview-exe-name=Khizana.exe --webview-exe-version=1.1.0 --user-data-dir="C:\Users\runneradmin\AppData\Local\org.khizanalibrary.app\EBWebView" --noerrdialogs --embedded-browser-webview-dpi-awareness=2 --autoplay-policy=no-user-gesture-required --disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --remote-allow-origins=* --remote-debugging-port=9333 --lang=en-US --mojo-named-platform-channel-pipe=6324.7104.6621694980608652896 /pfhostedapp:f7499939e9ef65aa599f0b71f6d16a89e3353e86
+
+  TCP    127.0.0.1:9333         0.0.0.0:0              LISTENING       8664
+
+
+[ {
+   "description": "",
+   "devtoolsFrontendUrl": "https://aka.ms/docs-landing-page/serve_rev/@933a6f1fcbadb6aa7d2048f66b7228145e38e68d/inspector.html?ws=127.0.0.1:9333/devtools/page/4EF41217CF3FE04AEE9E7AE24DDBAFF4",
+   "id": "4EF41217CF3FE04AEE9E7AE24DDBAFF4",
+   "title": "خزانة",
+   "type": "page",
+   "url": "http://tauri.localhost/",
+   "webSocketDebuggerUrl": "ws://127.0.0.1:9333/devtools/page/4EF41217CF3FE04AEE9E7AE24DDBAFF4"
+} ]
+20:00:43 closed
