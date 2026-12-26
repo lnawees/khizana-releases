@@ -142,3 +142,9 @@ ok   a press with the tools never opened: [{"top":1116,"w":390,"strokes":17,"liv
 memory: Khizana [62872]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [62985]: 64-bit    Footprint: 205 MB (16384 bytes per page) com.apple.WebKit.WebContent [63940]: 64-bit    Footprint: 171 MB (16384 bytes per page) 
 == held
 ok   the Quran, page 5: 130 (33528 ms)
+ok   still 800 at 0.25,0.36: [[2,26],1,7] (3778 ms)
+ok   still 800 at 0.52,0.36: [[2,26],1,7] (3788 ms)
+ok   still 800 at 0.37,0.58: [[2,27],1,7] (3788 ms)
+ok   still 1600 at 0.25,0.36: [[2,26],1,7] (4946 ms)
+ok   still 1600 at 0.52,0.36: [[2,26],1,7] (6108 ms)
+ok   still 1600 at 0.37,0.58: [[2,27],1,7] (5871 ms)
