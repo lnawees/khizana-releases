@@ -15,3 +15,11 @@ memory: Khizana [21568]: 64-bit    Footprint: 108 MB (4096 bytes per page)     p
 == keys
 ok   home: {"h":369,"vh":369,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,369]} (13542 ms)
 ok   the search box: {"h":209,"vh":209,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":""} (11142 ms)
+ok   words: [{"h":209,"vh":209,"top":0,"page":0,"zoom":1,"in":"INPUT.","box":[11,47],"v":"مقتل الحسين"},["BUTTON:رجوع","BUTTON: مقتل الحسين أبو مخنف الأزدي ","BUTTON: مقتل الحسين الموفق الخوارزمي "]] (3457 ms)
+ok   search: [1011,{"h":369,"vh":369,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone","box":[0,369]},["back:رجوع إلى الرئيسية","wins:١ ","restab:في كتبي ١٤٤","restab:كل الكتب ٣٠٬٢٦١","restab:الكتب ٣ · ٣ للتنزيل ","menu:الأنسب ","menu:تصفية","resexport:تصدير","adresults:الأدعية والأعمال والزيارات ٢ ","resfilters:في ٨ كتب ","exactonly:العبارة بشكل حرفي","openhit: اللهوف في قتلى الطفوف السيد ا"]] (3382 ms)
+ok   scroll the results: {"frames":182,"worst":83,"late":4,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3147 ms)
+ok   back: {"h":369,"vh":369,"top":0,"page":0,"zoom":1,"in":"BODY.touchsel android ios phone ptr-top","box":[0,369]} (4782 ms)
+all well
+memory: Khizana [25455]: 64-bit    Footprint: 143 MB (4096 bytes per page)     phys_footprint: 143 MB     phys_footprint_peak: 162 MB com.apple.WebKit.WebContent [25530]: 64-bit    Footprint: 97 MB (4096 bytes per page) 
+== inside
+ok   home: 1 (6638 ms)
