@@ -4,3 +4,5 @@ ok   a short window: {"box":{"x":310,"y":110,"w":560,"h":456.109375,"sh":456,"ch
 ok   a notice: {"box":{"x":310,"y":110,"w":560,"h":154.59375,"sh":155,"ch":155},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (14972 ms)
 ok   a book’s window: {"box":{"x":320,"y":229,"w":540,"h":305,"sh":305,"ch":305},"from":200,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (17881 ms)
 ok   the side menu: a wide page has none (1198 ms)
+FAIL a menu: the page behind moved: {"box":{"x":302.578125,"y":170,"w":260,"h":165,"sh":163,"ch":163},"from":0,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":293}}
+FAIL a held book’s menu: the page behind moved: {"box":{"x":682.5,"y":160,"w":286.609375,"h":329.09375,"sh":327,"ch":327},"from":60,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":267}}
