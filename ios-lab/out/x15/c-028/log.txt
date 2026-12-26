@@ -60,3 +60,7 @@ memory: Khizana [38191]: 64-bit    Footprint: 84 MB (16384 bytes per page)     p
 ok   home (11214 ms)
 ok   css zoom: {"cap":true,"supports":true,"ua":"pleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","a":[0,66.7,200,300],"b":[10,106.7,50,30],"c":[20,156.7,50,30],"words":[24,66,24.7,20.7],"lines":[[24,66,24.7,20.7]],"off":[200,10,40,50,200],"box":[450,300,300],"css":"200px 20px","at":{"b as standard (52, 180)":"kzb","b as old (35, 122)":"kzs"},"caret":null,"scrolled":[0,26.7,200,300],"near":[10,66.7,50,30]} (489 ms)
 all well
+memory: Khizana [38191]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [38284]: 64-bit    Footprint: 149 MB (16384 bytes per page) com.apple.WebKit.WebContent [60168]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== zoom
+ok   a book: 830 (21437 ms)
+ok   as it stands: {"can":true,"size":1,"pz":"","words":[231.2,387.9,141.8,34],"page":[0,393],"wide":false,"left":0,"top":0,"tr":"","idx":0} (86 ms)
