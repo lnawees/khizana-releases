@@ -3,3 +3,4 @@ installed /tmp/given/Khizana.app
 == after
 ok   home: [402,778,1898] (21792 ms)
 ok   a window: [{"after":0,"open":true,"first":970,"second":970,"log":"6628 touchstart | 6676 scroll | 6831 touchend | 6851 scroll"},{"after":500,"open":false,"first":970,"second":970,"log":"15277 touchstart | 15452 touchend | 15839 scroll"},{"after":1500,"open":false,"first":970,"second":970,"log":"24809 touchstart | 25064 touchend | 25703 scroll"}] (29097 ms)
+ok   a notice: [{"after":0,"open":false,"first":970,"second":970,"log":"33049 touchstart | 33254 touchend | 33926 scroll"},{"after":500,"open":false,"first":970,"second":970,"log":"44161 touchstart | 44319 touchend | 44819 scroll"},{"after":1500,"open":false,"first":970,"second":970,"log":"54624 touchstart | 54887 touchend | 55359 scroll"}] (34448 ms)
