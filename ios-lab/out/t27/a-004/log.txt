@@ -3,3 +3,33 @@ ok   home: 1 (17981 ms)
 ok   the window of book 1: 3442
        110: 909+248 ; netcardclose 923+36
        669: 836+287 ; netcardclose 850+36 ; netaddall 1059+48 ; onreadbook 1059+48 (7586 ms)
+ok   the window of book 2: 31
+       8: 1120+248 ; netcardclose 1134+36
+       74: 919+248 ; netcardclose 933+36
+       106: 899+248 ; netcardclose 913+36
+       122: 893+248 ; netcardclose 907+36
+       139: 888+248 ; netcardclose 902+36
+       156: 884+248 ; netcardclose 898+36
+       172: 881+248 ; netcardclose 895+36
+       189: 879+248 ; netcardclose 893+36
+       206: 877+248 ; netcardclose 891+36
+       234: 468+658 ; netcardclose 482+36 ; nededsel 681+66 ; nededsel 747+111 ; nededsel 858+88 ; nededall 946+44 ; netaddall 1006+48 ; onreadbook 1006+48 ; netpartsopen 1070+40
+       349: 465+658 ; netcardclose 479+36 ; nededsel 678+66 ; nededsel 744+111 ; nededsel 855+88 ; nededall 943+44 ; netaddall 1003+48 ; onreadbook 1003+48 ; netpartsopen 1067+40 (6997 ms)
+ok   the window of book 3: 193
+       8: 1120+248 ; netcardclose 1134+36
+       122: 945+343 ; netcardclose 959+36 ; netaddall 1168+48 ; onreadbook 1168+48 ; netpartsopen 1232+40
+       211: 807+343 ; netcardclose 821+36 ; netaddall 1030+48 ; onreadbook 1030+48 ; netpartsopen 1094+40
+       231: 799+343 ; netcardclose 813+36 ; netaddall 1022+48 ; onreadbook 1022+48 ; netpartsopen 1086+40
+       248: 793+343 ; netcardclose 807+36 ; netaddall 1016+48 ; onreadbook 1016+48 ; netpartsopen 1080+40
+       257: 791+343 ; netcardclose 805+36 ; netaddall 1014+48 ; onreadbook 1014+48 ; netpartsopen 1078+40
+       273: 787+343 ; netcardclose 801+36 ; netaddall 1010+48 ; onreadbook 1010+48 ; netpartsopen 1074+40
+       290: 784+343 ; netcardclose 798+36 ; netaddall 1007+48 ; onreadbook 1007+48 ; netpartsopen 1071+40
+       307: 783+343 ; netcardclose 797+36 ; netaddall 1006+48 ; onreadbook 1006+48 ; netpartsopen 1070+40
+       323: 781+343 ; netcardclose 795+36 ; netaddall 1004+48 ; onreadbook 1004+48 ; netpartsopen 1068+40
+       340: 780+343 ; netcardclose 794+36 ; netaddall 1003+48 ; onreadbook 1003+48 ; netpartsopen 1067+40 (7126 ms)
+ok   the window of book 4: 192
+       8: 1107+248 ; netcardclose 1121+36
+       84: 804+371 ; netcardclose 818+36 ; netaddall 1055+48 ; onreadbook 1055+48 ; netpartsopen 1119+40
+       196: 756+371 ; netcardclose 770+36 ; netaddall 1007+48 ; onreadbook 1007+48 ; netpartsopen 1071+40
+       225: 754+371 ; netcardclose 768+36 ; netaddall 1004+48 ; onreadbook 1004+48 ; netpartsopen 1068+40
+       254: 752+371 ; netcardclose 766+36 ; netaddall 1003+48 ; onreadbook 1003+48 ; netpartsopen 1067+40 (6992 ms)
