@@ -153,3 +153,7 @@ ok   add: {"off":[],"wide":0,"top":0} (8131 ms)
 all well
 memory: Khizana [39373]: 64-bit    Footprint: 65 MB (4096 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [39485]: 64-bit    Footprint: 99 MB (4096 bytes per page) 
 == reader
+ok   open a book: {"ms":578,"at":"١ / ٣٠٢ | إبصار العين في أنصار الحسين ١ بسم الله الرحمن الرحيم ٢ إبصار"} (11904 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"393x759","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:إبصار العين في أنصار الحسين ال","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٠٢","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (34 ms)
+ok   down slowly: {"frames":131,"worst":348,"late":10,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3187 ms)
+ok   down with a flick: {"frames":203,"worst":181,"late":9,"from":282,"to":2085,"back":0,"backBy":0,"big":[[41,233]]} (4033 ms)
