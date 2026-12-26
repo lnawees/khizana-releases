@@ -172,3 +172,5 @@ memory: Khizana [46221]: 64-bit    Footprint: 46 MB (16384 bytes per page)     p
 04:33:24.229 ["visible","820x1123","{\"run\":1798259581981,\"list\":[{\"at\":[1,0,41,-143],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
 04:33:24.233 ["resize","820x1123"]
 == monkey
+     !! a tap was lost: netpart «» in library/book
+        after: draw down > in:search «ابحث عن كتاب أو عب» > homeklib «العروة الوثقى (نسخ» > netpartsopen «اختر الأجزاء (١٥)» > netpart «» > draw up > netpart «»
