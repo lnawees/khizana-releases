@@ -90,3 +90,7 @@ all well
 memory: Khizana [58698]: 64-bit    Footprint: 182 MB (4096 bytes per page)     phys_footprint: 182 MB     phys_footprint_peak: 222 MB com.apple.WebKit.WebContent [58738]: 64-bit    Footprint: 154 MB (4096 bytes per page) 
 == reader
 ok   open a book: {"ms":773,"at":"١٥٠ / ١٩٩ | حكاية المختار في الأخذ بالثأر ١٤٣ يزيد ( لع ) بالنوبة إلا هو"} (25541 ms)
+ok   its lines: {"lines":205,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3746 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اللهوف في قتلى الطفوف السيد اب","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ١٩٩","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (69 ms)
+ok   down slowly: {"frames":118,"worst":291,"late":14,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3189 ms)
+ok   down with a flick: {"frames":205,"worst":324,"late":15,"from":282,"to":2090,"back":0,"backBy":0,"big":[[55,311],[60,224]]} (5329 ms)
