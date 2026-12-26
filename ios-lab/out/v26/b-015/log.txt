@@ -83,3 +83,16 @@ ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (35055 ms)
 ok   home (1269 ms)
 ok   «كتبي»: ["opens 23 | 3 207 10 10 17 16 16 16 17 17   goes 80 | 1 290 35 24 17 17 17 16 17 16","opens 9 | 0 40 18 15 17 17 17 16 17 17   goes 69 | 6 217 8 33 17 16 17 16 17 17","opens 21 | 1 13 13 16 17 17 17 20 14 15   goes 67 | 2 236 12 33 17 16 18 16 16 17"] (6981 ms)
 ok   «الكتب»: ["opens 37 | 3 216 56 2044 447 219 29 4 44 3   goes 182 | 85 398 10 5 18 17 16 17 17 16","opens 57 | 10 222 212 236 32 18 11 15 17 17   goes 129 | 11 304 9 29 17 16 17 17 16 18","opens 33 | 6 153 175 119 28 24 10 17 16 17   goes 101 | 8 252 4 35 16 16 17 16 17 17"] (11261 ms)
+ok   a book: 15679 (5186 ms)
+ok   the book scrolled: {"went":14400,"pages":32,"over34":[52,48,46,55,38,42,49,39,39,52,37,39,45,41],"longest":55,"middle":17} (4193 ms)
+ok   the book scrolled on: {"went":14400,"pages":24,"over34":[49,37,39,37,36,40,51,39,42,45,38,68,36,36,37,43,41,47,39,37],"longest":68,"middle":17} (4425 ms)
+ok   and on: {"went":14400,"pages":24,"over34":[36,48,38,38,51,35,70,44,36,45,38,68,39,38,39,40,36,63,39,51,38],"longest":70,"middle":17} (4483 ms)
+ok   «النوافذ»: ["opens 52 | 2 151 35 17 14 17 17 17 44 6   goes 21 | 0 26 32 17 16 17 17 17 17 16","opens 35 | 3 31 29 17 16 18 17 17 15 17   goes 33 | 3 37 10 32 18 16 16 17 17 16","opens 62 | 9 80 30 20 2 13 17 16 16 17   goes 24 | 2 39 16 17 16 17 16 17 18 16"] (6329 ms)
+all well
+memory: Khizana [56408]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [56524]: 64-bit    Footprint: 174 MB (16384 bytes per page) 
+19:43:33.083 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+19:43:42.878 ["resize","820x811"]
+19:43:59.394 ["resize","820x1123"]
+19:44:19.454 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+19:44:31.344 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== glass
