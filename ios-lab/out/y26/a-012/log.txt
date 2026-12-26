@@ -151,3 +151,9 @@ FAIL down and up by flicks: page: no answer from the page
 FAIL a word held in it: page: no answer from the page
 FAIL let go: Failed to parse URL from http://127.0.0.1:8100undefined/actions
 FAIL smaller by two fingers: page: no answer from the page
+FAIL smaller: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/a-012/phone-11-smaller.jpg
+Note: No display specified. Defaulting to display: 87BE4C4D-4834-44CA-9502-4286A6B1AC1A (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
