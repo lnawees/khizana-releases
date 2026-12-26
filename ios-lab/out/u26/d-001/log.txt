@@ -177,3 +177,5 @@ FAIL about the book, and close: not there: [data-act=aboutbook] «»
 1 failed
 memory: Khizana [82003]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [82054]: 64-bit    Footprint: 141 MB (16384 bytes per page) com.apple.WebKit.WebContent [83138]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
 == after
+ok   home: [402,778,1711] (14575 ms)
+ok   a window: [{"after":0,"open":true,"first":783,"second":783,"log":"4748 touchstart | 4894 touchend | 4904 scroll"},{"after":500,"open":false,"first":783,"second":783,"log":"14004 touchstart | 14166 touchend | 14541 scroll"},{"after":1500,"open":false,"first":783,"second":783,"log":"25612 touchstart | 25845 touchend | 26415 scroll"}] (32340 ms)
