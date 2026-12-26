@@ -9,3 +9,8 @@ ok   turned upright: the same words: [["مثيرالأحزانللشيخالجل
 ok   and back on its side: ["مثيرالأحزانللشيخالجليلابننما",119,750] (7169 ms)
 ok   upright again: ["مثيرالأحزانللشيخالجليلابننما",119,390] (8809 ms)
 ok   scrolled on, and turned again: [["حربجيشالقتال،باقتحامالأهوال،",31,390],["حربجيشالقتال،باقتحامالأهوال،",-3,750]] (13396 ms)
+ok   left upright: [390,763] (9268 ms)
+1 failed
+memory: Khizana [24374]: 64-bit    Footprint: 90 MB (4096 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [24528]: 64-bit    Footprint: 89 MB (4096 bytes per page) 
+== slide
+ok   a book: {"value":9,"max":101,"label":"٣ / ٩٥","page":9,"focus":false,"jump":"","box":[116,675,224,30],"thumb":[313,690]} (13915 ms)
