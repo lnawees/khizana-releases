@@ -3,3 +3,4 @@
 ok   home: [402,778,1898] (16623 ms)
 FAIL a window: [{"after":0,"open":true,"first":0,"second":970,"log":"4601 touchstart | 4771 touchend"},{"after":500,"open":false,"first":0,"second":970,"log":"14185 touchstart | 14354 touchend"},{"after":1500,"open":false,"first":0,"second":970,"log":"24839 touchstart | 25013 touchend"}]
 FAIL a notice: [{"after":0,"open":false,"first":0,"second":970,"log":"34846 touchstart | 34998 touchend"},{"after":500,"open":false,"first":0,"second":970,"log":"47816 touchstart | 47959 touchend"},{"after":1500,"open":false,"first":0,"second":970,"log":"61149 touchstart | 61341 touchend"}]
+FAIL a held book’s menu: [{"after":0,"open":false,"first":0,"second":970,"log":"73020 touchstart | 73187 touchend"},{"after":500,"open":false,"first":0,"second":970,"log":"83275 touchstart | 83450 touchend"},{"after":1500,"open":false,"first":0,"second":970,"log":"94096 touchstart | 94244 touchend"}]
