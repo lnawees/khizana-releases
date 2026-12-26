@@ -148,3 +148,13 @@ ok   as it stands: {"can":true,"size":1,"pz":"","words":[159.7,412.9,46.8,34],"p
 ok   bigger by two fingers: {"was":[159.7,412.9,46.8,34],"frames":194,"late":14,"worst":472,"jump":1,"back":0,"seen":["0 0 413 160","875 0 413 160","1375 0 413 160","1891 0 413 160","2474 0 413 160","3044 0 413 160","3278 0 413 160","3726 1.29 411 148","3978 1.48 410 140","4570 0 410 21","4791 0 410 21","5027 0 410 21","5261 0 410 21","5507 0 410 21","5676 0 410 21"],"now":{"can":true,"size":1.56,"pz":"1.56","words":[20.6,409.8,73,53],"page":[-112.1,627.1],"wide":true,"left":-113,"top":189351,"tr":"","idx":322}} (8850 ms)
 ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[20.6,409.8,73,53],"page":[-112.1,627.1],"wide":true,"left":-113,"top":189351,"tr":"","idx":322} (740 ms)
 ok   moved sideways: [-113,-186,322,322] (3251 ms)
+ok   down and up by flicks: [{"frames":457,"worst":266,"late":12,"from":189348,"to":194597,"back":0,"backBy":0,"big":[]},{"frames":376,"worst":276,"late":10,"from":194597,"to":190900,"back":0,"backBy":0,"big":[[82,163]]}] (17480 ms)
+FAIL a word held in it: no words there
+ok   let go:  (1727 ms)
+ok   smaller by two fingers: {"was":[153.6,-1139.2,73,53],"frames":182,"late":13,"worst":249,"jump":159,"back":7,"seen":["0 0 -1139 154","502 0 -1139 154","1061 0 -1139 154","1435 0 -1139 154","1835 0 -1139 154","2401 0 -1139 154","2619 0 -1139 154","3005 0.6603 -609 88","3225 0.5064 -370 109","3718 0 -351 146","3935 0 -351 146","4152 0 -351 146","4368 0 -351 146","4585 0 -351 146","4787 0 -351 146"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[145.9,-350.9,36.5,27],"page":[44.2,313.5],"wide":false,"left":0,"top":187307,"tr":"","idx":322}} (4862 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[145.9,-350.9,36.5,27],"page":[44.2,313.5],"wide":false,"left":0,"top":187307,"tr":"","idx":322} (461 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[159.7,-458.1,46.8,34],"page":[0,402],"wide":false,"left":0,"top":188251,"tr":"","idx":322} (750 ms)
+1 failed
+memory: Khizana [77142]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [77154]: 64-bit    Footprint: 141 MB (16384 bytes per page) 
+== handles
+ok   a book: 637 (12300 ms)
