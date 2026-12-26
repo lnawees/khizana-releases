@@ -1,0 +1,31 @@
+20:55:11
+{"version": "1.1.0", "edition": "store", "agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko)", "books": ["كتاب التجربة الأول", "كتاب التجربة الثاني", "كتاب التجربة الثالث"], "exported": 2041, "laid": 29, "pressed": 1911, "word": "Word: Windows only"}
+20:55:15
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Documents:
+total 496
+-rw-r--r--@  1 runner  staff  107038 Dec 26 20:55 كتاب مصدَّر.pdf
+-rw-r--r--@  1 runner  staff  140550 Dec 26 20:55 كتاب مطبوع.pdf
+drwx------   4 runner  staff     128 Dec 26 20:55 .
+drwx------  12 runner  staff     384 Dec 26 20:41 ..
+
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/tmp:
+total 0
+drwx------   3 runner  staff   96 Dec 26 20:55 .
+drwx------  12 runner  staff  384 Dec 26 20:41 ..
+drwxr-xr-x@  5 runner  staff  160 Dec 26 20:41 WebKit
+0, 31, 1024, 674
+2026-12-26 20:55:14.192 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.192 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.192 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.195 E  Khizana[37836:1b71e] (WebKit) WebContent[52086] invalid product id '(null)'
+2026-12-26 20:55:14.201 E  Khizana[37836:1b71e] [com.apple.CarbonCore:sharedcache] WebContent[52086] checkinWithServer Failed bootstrap_lookup2 for name of coreservicesd, kern_return_t=#1100/0x44c Permission denied name=com.apple.CoreServices.coreservicesd
+2026-12-26 20:55:14.209 E  Khizana[37836:1b71e] [com.apple.runningboard:connection] WebContent[52086] Handshake aborted as the connection has been invalidated
+2026-12-26 20:55:14.209 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.211 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.211 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.211 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.211 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.211 E  Khizana[37836:1b71e] [com.apple.SkyLight:default] WebContent[52086] Conn 0x0 is not a valid connection ID.
+2026-12-26 20:55:14.229 E  Khizana[37836:1b71e] (WebKit) WebContent[52086] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-26 20:55:14.229 E  Khizana[37836:1b71e] (WebKit) WebContent[52086] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-26 20:55:14.232 E  Khizana[37836:1b71e] [com.apple.coreaudio:audiocomp] WebContent[52086] AudioComponentPluginMgr.mm:591   reg server remote proxy error Error Domain=NSCocoaErrorDomain Code=4099 "The connection to service named com.apple.audio.AudioCom
