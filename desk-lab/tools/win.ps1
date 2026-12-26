@@ -7,6 +7,24 @@ $NAME = 'KhizanaLibrary.KhizanaLibrary'
 $FAMILY = 'KhizanaLibrary.KhizanaLibrary_zfdfbthvpa2fy'
 $LIB = "$env:APPDATA\Khizana"
 $OWN = "$env:LOCALAPPDATA\Packages\$FAMILY"
+Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+Add-Type -ReferencedAssemblies System.Windows.Forms, System.Drawing -TypeDefinition @'
+using System; using System.Runtime.InteropServices; using System.Threading;
+public static class Win {
+  [DllImport("user32.dll")] public static extern bool SetProcessDPIAware();
+  [DllImport("user32.dll")] public static extern bool ShowWindow(IntPtr h, int n);
+  [DllImport("user32.dll")] public static extern bool SetForegroundWindow(IntPtr h);
+  [DllImport("user32.dll")] public static extern bool MoveWindow(IntPtr h, int x, int y, int w, int t, bool r);
+  [DllImport("user32.dll")] static extern bool SetCursorPos(int x, int y);
+  [DllImport("user32.dll")] static extern void mouse_event(uint f, int x, int y, int d, IntPtr e);
+  [StructLayout(LayoutKind.Sequential)] struct KEYBDINPUT { public ushort vk, scan; public uint flags, time; public IntPtr extra; public uint a, b; }
+  [StructLayout(LayoutKind.Sequential)] struct INPUT { public uint type; public KEYBDINPUT ki; }
+  [DllImport("user32.dll")] static extern uint SendInput(uint n, INPUT[] i, int size);
+  public static void Click(int x, int y) { SetCursorPos(x, y); Thread.Sleep(120); mouse_event(2, 0, 0, 0, IntPtr.Zero); Thread.Sleep(60); mouse_event(4, 0, 0, 0, IntPtr.Zero); }
+  public static void Type(string s) { foreach (char c in s) { var i = new INPUT[2]; i[0].type = i[1].type = 1; i[0].ki.scan = i[1].ki.scan = c; i[0].ki.flags = 4; i[1].ki.flags = 6; SendInput(2, i, Marshal.SizeOf(typeof(INPUT))); Thread.Sleep(25); } }
+}
+'@
+[void][Win]::SetProcessDPIAware()
 function Say($t) { Write-Output "$((Get-Date).ToString('HH:mm:ss')) $t" }
 function Running { Get-CimInstance Win32_Process -Filter "Name='Khizana.exe'" | Select-Object ProcessId, ExecutablePath, CommandLine }
 switch ($Step) {
@@ -37,6 +55,35 @@ switch ($Step) {
     Get-ChildItem $OWN -Recurse -File -ErrorAction SilentlyContinue | Select-Object @{n='F';e={$_.FullName.Substring($OWN.Length)}}, Length | Format-Table -AutoSize | Out-String -Width 250
     Say "the window's own data:"
     Get-ChildItem "$env:LOCALAPPDATA\org.khizanalibrary.app", "$env:APPDATA\org.khizanalibrary.app" -ErrorAction SilentlyContinue | Select-Object FullName | Format-Table -HideTableHeaders | Out-String -Width 200
+  }
+  'screen' { Set-DisplayResolution -Width $A -Height $B -Force; Start-Sleep 2; Say "the screen is $A x $B" }
+  'place' {
+    # the window at a place and a size of its own: x y «w,h»
+    $wh = $C -split ','
+    $h = (Get-Process Khizana | Where-Object MainWindowHandle -ne 0 | Select-Object -First 1).MainWindowHandle
+    [void][Win]::ShowWindow($h, 9); [void][Win]::MoveWindow($h, $A, $B, $wh[0], $wh[1], $true); [void][Win]::SetForegroundWindow($h)
+    Say "placed at $A,$B $C"
+  }
+  'click' { [Win]::Click([int]$A, [int]$B); Start-Sleep -Milliseconds 400; Say "clicked $A,$B" }
+  'type' { [Win]::Type($A); Start-Sleep -Milliseconds 300; Say "typed" }
+  'key' { [System.Windows.Forms.SendKeys]::SendWait($A); Start-Sleep -Milliseconds 300; Say "key $A" }
+  'inside' {
+    # a command of Windows PowerShell inside the package: what it writes goes to $B
+    Remove-Item $B -ErrorAction SilentlyContinue
+    Invoke-CommandInDesktopPackage -PackageFamilyName $FAMILY -AppId Khizana -Command powershell.exe -Args "-NoProfile -ExecutionPolicy Bypass -File `"$A`" `"$B`"" -PreventBreakaway
+    for ($i = 0; $i -lt 60 -and -not (Test-Path "$B.done"); $i++) { Start-Sleep -Milliseconds 500 }
+    Remove-Item "$B.done" -ErrorAction SilentlyContinue
+    Get-Content $B -Encoding UTF8 -ErrorAction SilentlyContinue
+  }
+  'run' {
+    # Khizana.exe itself inside the package, with its arguments
+    Invoke-CommandInDesktopPackage -PackageFamilyName $FAMILY -AppId Khizana -Command "$((Get-AppxPackage $NAME).InstallLocation)\Khizana.exe" -Args $A -PreventBreakaway
+    Say "ran Khizana.exe $A"
+  }
+  'task' {
+    # a background task's runs, as Windows writes them down
+    if ($A -eq 'on') { wevtutil set-log Microsoft-Windows-BackgroundTaskInfrastructure/Operational /enabled:true /quiet:true; Say 'writing them down'; return }
+    Get-WinEvent -LogName Microsoft-Windows-BackgroundTaskInfrastructure/Operational -ErrorAction SilentlyContinue | Where-Object Message -match 'Khizana' | Select-Object -First 20 TimeCreated, Id, Message | Format-List | Out-String -Width 300
   }
   'uninstall' { Get-AppxPackage $NAME | Remove-AppxPackage; if (Get-AppxPackage $NAME) { throw 'still there' }; Say 'taken away' }
 }
