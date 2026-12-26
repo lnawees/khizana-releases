@@ -31,3 +31,7 @@ down() {
   for i in $(seq 20); do pgrep -x Khizana > /dev/null || return 0; sleep 0.3; done
   pkill -9 -x Khizana
 }
+# place: the window at the screen's corner, of one size on every Mac: a page's place x, y is x, y + 31 on the screen
+place() { osascript -e "tell application \"System Events\" to tell process \"Khizana\" to set position of window 1 to {0, 31}" -e "tell application \"System Events\" to tell process \"Khizana\" to set size of window 1 to {${1:-1024}, ${2:-674}}" > /dev/null 2>&1; sleep 0.5; win; }
+# state: where the reader is: the page shown, the book's place, what is scrolled, the letters' size, the words chosen
+state() { echo "${1:-}: $(echo 'const { S } = await import("/js/state.js"); const r = S.reader; return JSON.stringify({ view: S.view, dlg: S.dialog?.kind, menu: !!S.menu, ctx: !!S.ctx, tabs: document.querySelectorAll(".wtab").length, part: r?.part, idx: r?.idx, font: S.font ?? S.size, letters: getComputedStyle(document.querySelector("article.paper p, article p, .paper") || document.body).fontSize, scrolled: [...document.querySelectorAll("*")].filter((x) => x.scrollTop > 0).map((x) => (x.id || x.className || x.tagName).toString().slice(0, 30) + " " + Math.round(x.scrollTop)), chosen: String(getSelection()).slice(0, 80), full: document.body.classList.contains("macfull"), calm: !!S.calm })' | page)"; }
