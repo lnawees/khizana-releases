@@ -37,3 +37,6 @@ eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:21:55
 FAIL the note touched: not there: .ann-note «»
+FAIL a page gone to: not there: [data-act=gotodlg] «»
+FAIL a mistake reported: page: null is not an object (evaluating 'S.reader.detail') @
+FAIL details suggested: the last of its boxes: page: null is not an object (evaluating 'S.reader.detail') @
