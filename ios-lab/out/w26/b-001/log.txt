@@ -115,3 +115,8 @@ ok   down slowly: {"frames":128,"worst":147,"late":6,"from":0,"to":277,"back":0,
 ok   down with a flick: {"frames":202,"worst":108,"late":8,"from":277,"to":2045,"back":0,"backBy":0,"big":[]} (3679 ms)
 ok   and five more, one after the other: {"frames":566,"worst":391,"late":29,"from":2045,"to":13839,"back":0,"backBy":0,"big":[[74,176],[143,263],[218,289],[299,389]]} (14074 ms)
 ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (1121 ms)
+ok   up with flicks: nothing jumps: {"frames":718,"worst":678,"late":23,"from":13839,"to":1976,"back":0,"backBy":0,"big":[[78,526],[79,171],[108,426],[221,364],[330,353],[439,410]]} (21242 ms)
+ok   at rest nothing moves: [["ج - وفي بحر هذه الأمواج من الف",1163],["ج - وفي بحر هذه الأمواج من الف",1163]] (1537 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4964 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (7713 ms)
+ok   turn it by a swipe: ["? | ٦ مقتل الحسين مكتبات العالم الغربي في كبريات مدنه تزخر بأعدا","٧ / ٤٢٤ | مقتل الحسين ٧ فظيعة من البهتان والإفك في تزوير الحقائق ! ! و"] (2323 ms)
