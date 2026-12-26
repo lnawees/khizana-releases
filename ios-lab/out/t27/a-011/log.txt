@@ -1,3 +1,19 @@
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == shift
 ok   home: 1 (23836 ms)
+ok   allbooks: 
+       83 ms: 10 there
+       484 ms: 18 there; 9 came [bundle:k-sistani@219 | bundle:k-usul@219 | bundle:k-maqatil@219 | bundle:k-hawza@219 | bundle:k-hadith@219]; 1 went; 0 moved
+       2181 ms: 32 there; 14 came [bookstab:l:تقريرات@130 | kshelfall:عرض الكل@314 | netpickall:23688@353 | netpickall:23687@353 | netpickall:23684@353]; 0 went; 5 moved (menu:تصفية 491→547; menu:اسم الكتاب 491→547; libview:covers 537→593)
+       2810 ms: 51 there; 20 came [coverbig:20641@647 | netpickall:20641@933 | coverbig:21610@647 | netpickall:21610@933 | coverbig:1534@647]; 1 went; 0 moved (7691 ms)
+ok   drhome: 
+       101 ms: 59 there (6213 ms)
+ok   allbooks, again: 
+       39 ms: 32 there
+       1907 ms: 51 there; 20 came [coverbig:20641@647 | netpickall:20641@933 | coverbig:21610@647 | netpickall:21610@933 | coverbig:1534@647]; 1 went; 0 moved (5873 ms)
+ok   mybooks: 
+       31 ms: 17 there
+       279 ms: 17 there; 0 came []; 0 went; 1 moved (add: 1121→1051) (6272 ms)
+ok   notes: 
+       2 ms: 17 there
+       35 ms: 6 there; 6 came [notefilter:all@87 | notefilter:note@87 | notefilter:highlight@87 | notefilter:bookmark@87 | noteorder:new@92]; 17 went; 0 moved (5865 ms)
