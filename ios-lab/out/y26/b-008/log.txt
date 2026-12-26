@@ -255,3 +255,11 @@ all well
 memory: Khizana [38000]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [38094]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
 == long
 ok   my books: {"menus":[],"sel":"","ticks":2} (10117 ms)
+ok   hold a cover: {"menus":["menu bkmenu:  فتح الكتاب افتح في نافذة جديدة ثبّت أضف إلى رف… اقترح تعديلاً PDF نسخة PDF… تصدير الكتاب… تحقق من نسخة أحدث ✓ هذه أحدث نسخة في خزانة (تحقّق الآن). حذف الكتاب "],"sel":"","ticks":2} (4502 ms)
+ok   put it back: ["open:فتح الكتاب ","winnewof:افتح في نافذة جديدة ","pin:ثبّت ","shelfpick:أضف إلى رف… ","suggestedit:اقترح تعديلاً ","pdfwin:PDF نسخة PDF… ","exportdlg:تصدير الكتاب… ","libcheck:تحقق من نسخة أحدث ✓ هذه أحدث ن","askdelete:حذف الكتاب "] (66 ms)
+ok   held, and taken away by a tap beside it: {"menus":[],"sel":"","ticks":2} (1228 ms)
+ok   all the books: a book held is ticked: [{"x":713,"y":337.5,"c":"kcv kbk","a":"coverbig"},{"menus":[],"sel":"","ticks":2}] (11108 ms)
+all well
+memory: Khizana [42260]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [42337]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+== zoom
+ok   a book: 602 (12357 ms)
