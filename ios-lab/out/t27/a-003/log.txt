@@ -157,3 +157,4 @@ memory: Khizana [29669]: 64-bit    Footprint: 59 MB (16384 bytes per page)     p
 == after
 ok   home: [820,1123,1420] (14219 ms)
 ok   a window: [{"after":0,"open":false,"first":558,"second":558,"log":"7794 touchstart | 7855 scroll | 7953 touchend | 8026 scroll"},{"after":500,"open":false,"first":558,"second":558,"log":"16342 touchstart | 16472 scroll | 16507 touchend | 16551 scroll"},{"after":1500,"open":false,"first":558,"second":558,"log":"25557 touchstart | 25655 scroll | 25707 touchend | 25736 scroll"}] (29259 ms)
+ok   a notice: [{"after":0,"open":false,"first":558,"second":558,"log":"33290 touchstart | 33381 scroll | 33440 touchend | 33464 scroll"},{"after":500,"open":false,"first":558,"second":558,"log":"41557 touchstart | 41653 scroll | 41707 touchend | 41737 scroll"},{"after":1500,"open":false,"first":558,"second":558,"log":"50908 touchstart | 51040 scroll | 51057 touchend | 51125 scroll"}] (25445 ms)
