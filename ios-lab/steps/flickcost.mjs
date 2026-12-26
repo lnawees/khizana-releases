@@ -7,7 +7,7 @@ import { nap } from '../tools/drive.mjs';
 import { flowing, toBook } from './reader.mjs';
 
 /** The page's process: the one that holds the most (another stands ready beside it, empty). */
-export const pids = () => { try { const l = execFileSync('ps', ['-Ao', 'pid,rss,pcpu,command'], { encoding: 'utf8', maxBuffer: 9e6 }).split('\n').filter((x) => x.includes('com.apple.WebKit.WebContent')).map((x) => x.trim().split(/\s+/)).sort((a, z) => z[1] - a[1]); console.log(`     ${l.map((x) => x.slice(0, 3).join(' ')).join(' | ')}`); return l.slice(0, 1).map((x) => x[0]); } catch { return []; } };
+export const pids = () => { try { const l = execFileSync('ps', ['-Ao', 'pid,rss,pcpu,command'], { encoding: 'utf8', maxBuffer: 9e6 }).split('\n').filter((x) => x.includes('com.apple.WebKit.WebContent')).map((x) => x.trim().split(/\s+/)).sort((a, z) => z[2] - a[2] || z[1] - a[1]); console.log(`     ${l.map((x) => x.slice(0, 3).join(' ')).join(' | ')}`); return l.slice(0, 2).map((x) => x[0]); } catch { return []; } };
 /** The main thread's lines with a good part of the samples. */
 export function short(f) {
   const t = fs.readFileSync(f, 'utf8'), at = t.indexOf('Call graph:'), l = t.slice(at).split('\n'), from = l.findIndex((x) => /^ {4}\d+ Thread_.*(Main Thread|com\.apple\.main-thread)/.test(x)); if (from < 0) return [];

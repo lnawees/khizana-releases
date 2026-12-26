@@ -25,11 +25,11 @@ export default (d) => Object.entries(WAYS).filter(([n]) => !ONLY.length || ONLY.
   if (css.js) await d.js(css.js + ' return 1');
   await d.js(`const st = document.createElement('style'); st.textContent = ${JSON.stringify(css.js ? '' : css)}; document.head.append(st); const { actions } = await import('/js/actions.js'); const b = document.createElement('b'); actions.allbooks(b, {}); return 1`);
   await nap(3500);
-  let s = []; if (!i) { const l = pids(); s = l.map((p, k) => [spawn('sample', [p, '6', '1', '-mayDie', '-file', `/tmp/kc-${p}.txt`], { stdio: ['ignore', 'ignore', 'inherit'] }), p, k]); await nap(700); }
+  let s = []; if (!i || process.env.EACH) { const l = pids(); s = l.map((p, k) => [spawn('sample', [p, '6', '1', '-mayDie', '-file', `/tmp/kc-${i}-${p}.txt`], { stdio: ['ignore', 'ignore', 'inherit'] }), p, k]); await nap(700); }
   await d.js(LOG); await flicks(d, 4); await nap(1800); const a = await d.js(SAID);
   if (!i) d.shot('klib-flicked');
   await Promise.all(s.map(([p]) => new Promise((f) => { if (p.exitCode != null) f(); p.on('exit', f); setTimeout(f, 60e3); })));
-  for (const [, p, k] of s) if (fs.existsSync(`/tmp/kc-${p}.txt`)) { const o = short(`/tmp/kc-${p}.txt`); if (o.length > 3) fs.writeFileSync(path.join(d.out, `klib-${k}.txt`), o.join('\n')); }
+  for (const [, p, k] of s) if (fs.existsSync(`/tmp/kc-${i}-${p}.txt`)) { const o = short(`/tmp/kc-${i}-${p}.txt`); if (o.length > 3) fs.writeFileSync(path.join(d.out, `klib-${i}-${k}.txt`), o.join('\n')); }
   await d.js(LOG); await flicks(d, 4, true); await nap(1500); const b = await d.js(SAID);
   await d.js(LOG); await flicks(d, 4); await nap(1500); const c = await d.js(SAID);
   return [line(a), 'up: ' + line(b), 'down again: ' + line(c), await d.js('return JSON.stringify(window.__bs || 0)')];
