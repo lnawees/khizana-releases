@@ -12,3 +12,5 @@ memory: Khizana [39855]: 64-bit    Footprint: 103 MB (16384 bytes per page)     
      asked: null
 ok   the reader: it was here (50099 ms)
 ok   its PDF: [["pdf:الصفحة في نسخة PDF "],{"top":2295,"marks":17,"tool":"browse","drawing":false}] (12189 ms)
+ok   turned on its side: the PDF stands beside the text: {"w":1180,"h":763,"pane":590,"full":false,"top":1065,"pg":557,"grip":[589,400.5],"strokes":17,"words":"","text":0,"letters":206,"at":"م١","tool":"browse","zoom":1,"on":"BODY"} (13659 ms)
+FAIL its hand on the text, a tap’s time before: [{"w":1180,"h":763,"pane":590,"full":false,"top":1065,"pg":557,"grip":[589,400.5],"strokes":17,"words":"","text":0,"letters":206,"at":"م١","tool":"pen","zoom":1,"on":"BODY"},{"w":1180,"h":763,"pane":590,"full":false,"top":1065,"pg":557,"grip":[589,400.5],"strokes":23,"words":"","text":0,"letters":206,"at":"م١","tool":"pen","zoom":1,"on":"BODY"}]

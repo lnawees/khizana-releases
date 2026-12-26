@@ -326,3 +326,12 @@ ok   as it stands: {"can":true,"size":1,"pz":"","words":[20,413.8,362,34],"page"
 ok   bigger by two fingers: {"was":[20,413.8,362,34],"frames":165,"late":17,"worst":252,"jump":2,"back":0,"seen":["0 0 414 20","537 0 414 20","873 0 414 20","1428 0 414 20","1820 0 414 20","2024 0 414 20","2344 1.21 413 -18","2572 1.39 411 -50","2859 1.55 410 -79","3421 0 412 -81","3621 0 412 -81","3820 0 412 -81","4020 0 412 -81","4220 0 412 -81","4354 0 412 -81"],"now":{"can":true,"size":1.56,"pz":"1.56","words":[-80.9,412,564.7,53],"page":[-112.1,627.1],"wide":true,"left":-113,"top":141379,"tr":"","idx":100}} (7553 ms)
 ok   bigger: {"can":true,"size":1.56,"pz":"1.56","words":[-80.9,412,564.7,53],"page":[-112.1,627.1],"wide":true,"left":-113,"top":141379,"tr":"","idx":100} (3697 ms)
 ok   moved sideways: [-113,-186,100,100] (6329 ms)
+ok   down and up by flicks: [{"frames":493,"worst":1150,"late":28,"from":141376,"to":143219,"back":3,"backBy":125,"big":[[69,245]]},{"frames":383,"worst":182,"late":9,"from":143219,"to":139479,"back":0,"backBy":0,"big":[]}] (20036 ms)
+ok   a word held in it: {"held":{"x":362,"y":350.671875,"t":"اقفرت عرصاتها"},"sel":{"s":"عرصاتها","words":[414,324,99,53],"bar":[10,705,382,61]}} (3885 ms)
+ok   let go:  (1700 ms)
+ok   smaller by two fingers: {"was":[94.9,381.2,367.2,53],"frames":168,"late":17,"worst":151,"jump":4,"back":7,"seen":["0 0 381 95","450 0 381 95","742 0 381 95","1142 0 381 95","1543 0 381 95","1793 0 381 95","2204 0.7756 389 74","2598 0.5 401 92","3076 0 401 109","3275 0 401 109","3475 0 401 109","3675 0 401 109","3875 0 401 109","4075 0 401 109","4258 0 401 109"],"now":{"can":true,"size":0.78,"pz":"0.78","words":[109.1,401,183.6,27],"page":[44.2,313.5],"wide":false,"left":0,"top":66059,"tr":"","idx":98}} (4414 ms)
+ok   smaller: {"can":true,"size":0.78,"pz":"0.78","words":[109.1,401,183.6,27],"page":[44.2,313.5],"wide":false,"left":0,"top":66059,"tr":"","idx":98} (834 ms)
+ok   back to the whole: {"can":true,"size":1,"pz":"","words":[76.9,517.9,235.4,34],"page":[0,402],"wide":false,"left":0,"top":67724,"tr":"","idx":98} (1177 ms)
+all well
+memory: Khizana [47187]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [47241]: 64-bit    Footprint: 178 MB (16384 bytes per page) com.apple.WebKit.WebContent [47242]: 64-bit    Footprint: 148 MB (16384 bytes per page) 
+== handles
