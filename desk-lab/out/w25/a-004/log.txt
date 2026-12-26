@@ -3,3 +3,22 @@
 --- place 160 60 1500,940
 19:50:27 placed at 160,60 1500,940
 --- click 910 413
+19:50:29 clicked 910,413
+--- type تجربة
+19:50:30 typed
+--- look 1-typed
+D:\a\_temp\lab\out\a-004\1-typed.png 1920x1080
+--- key {ENTER}
+19:50:31 key {ENTER}
+--- look 2-home
+D:\a\_temp\lab\out\a-004\2-home.png 1920x1080
+--- click 1610 285
+19:50:40 clicked 1610,285
+--- look 3-mine
+D:\a\_temp\lab\out\a-004\3-mine.png 1920x1080
+--- close
+19:50:44 closed
+{'dev': False, 'noted': [], 'planned': [], 'read': [], 'url': 'http://127.0.0.1:8092/news', 'version': '1.1.0'}
+--- run news
+19:50:46 ran Khizana.exe --news
+--- look 4-notification
