@@ -14,3 +14,11 @@ ok   its lines: {"lines":256,"full":213,"past":0,"short":0,"most":[]} (3399 ms)
 ok   further on: {"lines":166,"full":133,"past":0,"short":0,"most":[]} (2697 ms)
 ok   its footnotes: {"lines":122,"full":109,"past":0,"short":0,"most":[]} (2439 ms)
 ok   a prayer: {"lines":356,"full":317,"past":0,"short":0,"most":[]} (2334 ms)
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+1 failed
+memory: Khizana [60012]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 97 MB com.apple.WebKit.WebContent [60124]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (5650 ms)
+ok   a book’s window: {"cls":"touchsel plainnotes android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (4870 ms)
+ok   pulled a little: comes back: [{"frames":82,"way":[491,494,507,517,530,538,501,494,493,492,491]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1665 ms)
+ok   pulled down: goes: [{"frames":84,"way":[491,540,653,735,768,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1688 ms)
