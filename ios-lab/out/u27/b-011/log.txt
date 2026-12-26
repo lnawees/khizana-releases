@@ -31,3 +31,13 @@ all well
 memory: Khizana [33514]: 64-bit    Footprint: 64 MB (16384 bytes per page)     phys_footprint: 64 MB     phys_footprint_peak: 87 MB com.apple.WebKit.WebContent [33862]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
 == home
      asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب","wins:١","bundlesall:عرض كل الحزم","homebundle:تراث السيد السيستاني ١٦ كتاباً","homebundle:أصول فقه الشيعة ٣١ كتاباً · نح","homebundle:كتب المقاتل ٨ كتب · نحو ٨ م.ب ","homebundle:متون الدرس الحوزوي ٥٦ كتاباً ·","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib:القرآن الكريم كتاب الله تبارك ","adiya:الأدعية والأعمال والزيارات","homeklib:العروة الوثقى (نسخة 41 تعليقة)","homeklib:المنهج في علم الأصول تقريراً ل","homeklib:مباحث الألفاظ تقريراً لأبحاث ا","homeklib:موسوعة المعارف الفاطمية الشيخ ","homeklib:وجود الله بين العلم والمنهج ال","soon:عرض الكل","qtool:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر","press:المطبعة","homenewall:عرض الكل","homeklib:الرياض البديعة في أصول الدين و","homeklib:تاريخ مكة المشرفة والمسجد الحر","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:سيرتنا وسنتنا الشيخ عبد الحسين","homeklib:تمام نهج البلاغة السيد صادق ال","homeklib:رجال حول أهل البيت: من الإمام ","homeklib:تفصيل الشريعة في شرح تحرير الو"]} (28918 ms)
+ok   a slow drag down the page: {"frames":155,"worst":153,"late":4,"from":0,"to":458,"back":0,"backBy":0,"big":[]} (2866 ms)
+ok   a flick: {"frames":189,"worst":105,"late":1,"from":458,"to":762,"back":0,"backBy":0,"big":[[18,258]]} (3244 ms)
+ok   a flick back: {"frames":190,"worst":116,"late":2,"from":762,"to":0,"back":0,"backBy":0,"big":[[25,221]]} (3316 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (28 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1123","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية جديد","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"]} (3434 ms)
+ok   the menu goes by a tap beside it: false (1182 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨)"]} (3545 ms)
+ok   the sheet pulled a little and let go: true (1607 ms)
+ok   download it: 5271 ms (5271 ms)
