@@ -8,7 +8,7 @@ const size = (z) => `const Z = await import('/js/pagezoom.js'); Z.setPage(${z});
 const drag = async (d) => { const a = await d.js(AT); await d.draw([[X, 500], [X + 90, 503, 250]], 100); await nap(900); const b = await d.js(AT); return [a.left, b.left, b.top - a.top, a.idx, b.idx, a.wide, a.ta, a.w.join('/'), a.bars ? 'bars' : '-', b.bars ? 'bars' : '-'].join(' '); };
 
 export default (d) => [
-  ['a book', () => toBook(d)],
+  ['a book', async () => { const ms = await toBook(d); await d.js(size(1)); await nap(900); return ms; }],
   ...(process.env.TRY ? [['with this too', () => d.js(`const s = document.createElement('style'); s.textContent = ${JSON.stringify(process.env.TRY)}; document.head.append(s); return s.textContent`)]] : []),
   ['moved sideways, by two fingers first', async () => {
     const out = [];

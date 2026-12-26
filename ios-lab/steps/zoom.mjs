@@ -20,8 +20,10 @@ const SEEN = `__z.on = 0; const f = __z; let late = 0, worst = 0, jump = 0, befo
   const s = f.filter((x, i) => i % Math.ceil(f.length / 14) === 0 || i === f.length - 1); return { frames: f.length, late, worst, jump, back: before, seen: s.map((x) => [x[0] - f[0][0], x[1], x[2], x[3]].join(' ')) };`;
 const pinch = async (d, from, to, ms, rest = 1200) => { await d.js(MARK); const a = await d.js(WHERE); await d.js(WATCH); await d.pinch(X, Y, from, to, ms); await nap(rest); return { was: a.words, ...await d.js(SEEN), now: await d.js(WHERE) }; };
 
+const WHOLE = `const Z = await import('/js/pagezoom.js'); Z.setPage(1); return 1`; // (a try before this one may have left it otherwise)
+
 export default (d) => [
-  ['a book', () => toBook(d)],
+  ['a book', async () => { const ms = await toBook(d); await d.js(WHOLE); await nap(900); return ms; }],
   ['as it stands', async () => { await d.js(MARK); return d.js(WHERE); }],
   ['bigger by two fingers', () => film(d, 'zoom', () => pinch(d, 70, 120, 900))],
   ['bigger', async () => { await d.shot('bigger'); return d.js(WHERE); }],
@@ -36,5 +38,5 @@ export default (d) => [
   ['let go', async () => { await d.tap(X, 560); await nap(700); return d.js(`return String(getSelection())`); }],
   ['smaller by two fingers', () => pinch(d, 130, 60, 700)],
   ['smaller', async () => { await d.shot('smaller'); return d.js(WHERE); }],
-  ['back to the whole', async () => { await d.js(`const Z = await import('/js/pagezoom.js'); Z.setPage(1); return 1`); await nap(700); return d.js(WHERE); }],
+  ['back to the whole', async () => { await d.js(WHOLE); await nap(700); return d.js(WHERE); }],
 ];
