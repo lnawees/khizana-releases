@@ -1,3 +1,16 @@
 System Integrity Protection status: disabled.
 13:35  up 9 mins, 1 user, load averages: 16.25 27.24 21.06
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+13:35  up 9 mins, 1 user, load averages: 19.50 27.26 21.21
+ %CPU %MEM ELAPSED COMM
+100.0  0.1   00:02 /System/Volumes/Preboot/Cryptexes/App/System/Applications/Safari.app/Contents/PlugIns/CacheDeleteExtension.appex/Contents/MacOS/CacheDeleteEx
+ 77.2  0.5   00:15 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild
+ 33.4  0.2   00:02 /usr/libexec/diskimagesiod
+ 25.2  0.1   00:02 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+ 21.4  0.1   00:13 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/Resources/bin/simctl
+ 11.6  0.1   06:18 /System/Library/PrivateFrameworks/SystemMigration.framework/Resources/systemmigrationd
+  5.7  0.0   00:21 bash
+  4.5  0.1   07:59 /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+  4.5  0.3   08:25 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  4.2  0.0   07:48 /usr/libexec/logd_helper
+  2.4  0.0   06:24 /usr/libexec/audioanalyticsd
