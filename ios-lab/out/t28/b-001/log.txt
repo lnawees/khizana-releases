@@ -62,3 +62,4 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":
 all well
 memory: Khizana [17213]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [17392]: 64-bit    Footprint: 158 MB (16384 bytes per page) com.apple.WebKit.WebContent [20506]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
 == comeback
+FAIL a book: waited 30000 ms: return document.body?.innerText.length > 20
