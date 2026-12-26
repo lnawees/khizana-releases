@@ -91,3 +91,10 @@ ok   «ملاحظاتي», a thousand notes: opens 306 | 2 128 13 20 13 18 16 16
 ok   «ملاحظاتي», thrown on and on: {"went":41967,"rows":360,"left":1991,"twice":0,"empty":0,"frames":722,"over34":79,"longest":1332} (34588 ms)
 ok   «أضف كتباً» of a shelf: opens 217 | 86 328 155 465 9 361 200 7, 24 rows (2566 ms)
 ok   its list thrown: {"rows":24,"at":0,"of":1273,"open":true} (6583 ms)
+FAIL a tick there: {"ticked":false,"same":true,"moved":0}
+FAIL a word typed there: {"rows":24,"first":"كتاب في الفقه وأصوله، الرقم 1000","at":0,"focus":"shelfq","q":""}
+ok   closed: true (858 ms)
+3 failed
+memory: Khizana [85387]: 64-bit    Footprint: 111 MB (4096 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [85403]: 64-bit    Footprint: 122 MB (4096 bytes per page) 
+== reader
+ok   open a book: {"ms":661,"at":"م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في "} (11887 ms)
