@@ -16,3 +16,9 @@ ok   a finger that slips 2 on a button, refused from 4: {"clicked":true,"open":t
 ok   a finger that slips 6 on a button, refused from 4: {"clicked":false,"open":true,"log":[["start",45499],[0.7,1,0],[2.1,1,0],[2.8,1,0],[4.2,1,1],[4.9,1,1],["touchend",45614]]} (2474 ms)
 ok   a finger that slips 2 on the dim, refused from -1: {"clicked":false,"open":true,"log":[["start",47983],[0.7,1,0],[1.4,1,0],["touchend",48083]]} (2471 ms)
 ok   a finger that slips 6 on the dim, refused from -1: {"clicked":false,"open":true,"log":[["start",50464],[2.1,1,0],[4.2,1,0],[4.9,1,0],["touchend",50563]]} (2504 ms)
+ok   a finger that slips 2 on the dim, refused from 0: {"clicked":false,"open":true,"log":[["start",53032],[0.7,1,1],[1.4,1,1],["touchend",53145]]} (2553 ms)
+ok   a finger that slips 6 on the dim, refused from 0: {"clicked":false,"open":true,"log":[["start",55515],[0.7,1,1],[2.1,1,1],[2.8,1,1],[4.2,1,1],[4.9,1,1],["touchend",55612]]} (2493 ms)
+all well
+memory: Khizana [82127]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [82172]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== behind
+ok   home: [820,1123,1560] (6888 ms)
