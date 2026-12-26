@@ -73,3 +73,7 @@ FAIL a tap on another verse takes in those between: still chosen: 504
 1 failed
 memory: Khizana [13181]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [13231]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
 == mushaf
+ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (20125 ms)
+ok   read at once: [1336,["reader",4,"","touchsel android ios phone fixed bover mfull"],[]] (6164 ms)
+ok   its pages turned: [["reader",4,"","touchsel android ios phone fixed bover mfull"],5,6,7,8] (9031 ms)
+ok   a tap: the bars: [["reader",8,"٩ / ٦٠٤","touchsel android ios phone fixed bover mfull mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٩ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF "]] (2239 ms)
