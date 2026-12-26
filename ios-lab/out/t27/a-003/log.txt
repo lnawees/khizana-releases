@@ -155,3 +155,5 @@ ok   upright again: 1 (3978 ms)
 7 failed
 memory: Khizana [29669]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 87 MB com.apple.WebKit.WebContent [30100]: 64-bit    Footprint: 138 MB (16384 bytes per page) 
 == after
+ok   home: [820,1123,1420] (14219 ms)
+ok   a window: [{"after":0,"open":false,"first":558,"second":558,"log":"7794 touchstart | 7855 scroll | 7953 touchend | 8026 scroll"},{"after":500,"open":false,"first":558,"second":558,"log":"16342 touchstart | 16472 scroll | 16507 touchend | 16551 scroll"},{"after":1500,"open":false,"first":558,"second":558,"log":"25557 touchstart | 25655 scroll | 25707 touchend | 25736 scroll"}] (29259 ms)
