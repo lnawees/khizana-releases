@@ -63,3 +63,9 @@ memory: Khizana [6882]: 64-bit    Footprint: 84 MB (16384 bytes per page)     ph
 ok   a book: 519 (14308 ms)
 ok   its lines: {"lines":179,"full":150,"past":0,"short":0,"most":[]} (3172 ms)
 ok   further on: {"lines":166,"full":133,"past":0,"short":0,"most":[]} (2467 ms)
+ok   its footnotes: {"lines":122,"full":109,"past":0,"short":0,"most":[]} (2637 ms)
+ok   a prayer: {"lines":368,"full":327,"past":0,"short":0,"most":[]} (2569 ms)
+FAIL the press: {"lines":0,"pages":9,"off":0,"most":[]}
+1 failed
+memory: Khizana [22587]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 96 MB com.apple.WebKit.WebContent [22665]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== monkey
