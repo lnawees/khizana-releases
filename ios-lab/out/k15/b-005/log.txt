@@ -7,3 +7,5 @@ ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (7608 ms)
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3341 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (16069 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (5710 ms)
+ok   a flick through all the books: {"frames":59,"worst":1572,"late":22,"from":0,"to":9094,"back":0,"backBy":0,"big":[[40,256],[41,1763],[42,191],[45,948],[46,1264],[50,1338]]} (17749 ms)
