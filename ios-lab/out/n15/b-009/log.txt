@@ -4,3 +4,5 @@ ok   a word marked: ["جانبا",{"marks":[["ann-hl","أنفسنا","var(--hl-p
 ok   the mark touched: its colours: {"marks":[["ann-hl","أنفسنا","var(--hl-purple)"],["ann-hl","جانبا","var(--hl-green)"]],"sel":"","over":"لون التظليل «أنفسنا» إضافة ملاحظة إزالة التظليل "} (3745 ms)
 FAIL another colour: not there: [data-act=annrecolour]:not([aria-pressed=true]):not(.on):last-of-type «»
 FAIL a note written: waited 6000 ms: return !!document.querySelector('.selbar button')
+FAIL the note touched: not there: .ann-note «»
+FAIL a page gone to: not there: [data-act=gotodlg] «»
