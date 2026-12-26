@@ -24,3 +24,4 @@ memory: Khizana [34840]: 64-bit    Footprint: 164 MB (4096 bytes per page)     p
 == edge
 ok   home: {"y":20,"x":0,"width":810,"height":1060} (13736 ms)
 ok   a quick flick from the edge, 130 ms: ["STAYS","page netphone","page netphone"] (10023 ms)
+ok   an easy one, 260 ms: ["STAYS","page netphone","page netphone"] (25733 ms)
