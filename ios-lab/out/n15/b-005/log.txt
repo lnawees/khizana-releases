@@ -23,3 +23,6 @@ ok   chosen already, held again: the word: [{"log":"542 hold | 544 328 | 904 tou
 all well
 memory: Khizana [89012]: 64-bit    Footprint: 164 MB (4096 bytes per page)     phys_footprint: 164 MB     phys_footprint_peak: 183 MB com.apple.WebKit.WebContent [89077]: 64-bit    Footprint: 137 MB (4096 bytes per page) 
 == seltap
+ok   the Quran, page 5: [810,1060] (24239 ms)
+ok   a chosen verse tapped for 60 ms: {"was":328,"ev":["0 pointerdown mw","1 touchstart mw","59 pointerup mw","60 touchend mw"],"sel":328,"bars":"main"} (5110 ms)
+ok   a chosen verse tapped for 160 ms: {"was":328,"ev":["0 pointerdown mw","0 touchstart mw","160 pointerup mw","160 touchend mw","196 mousedown mw","198 mouseup mw","198 click mw","199 selectionchange 0"],"sel":0,"bars":"main"} (5109 ms)
