@@ -182,3 +182,30 @@ ok   put away by a finger: [[116.46875,530.53125],{"view":"shuruh","main":"page 
 FAIL a word in the dictionaries: not there: main input «»
 ok   down in it: {"frames":404,"worst":114,"late":23,"from":105,"to":105,"back":0,"backBy":0,"big":[]} (7383 ms)
 FAIL the readings: not there: main button «متابعة»
+FAIL its mushaf: not there: [data-act=qtgo] «البَقَرَةِ»
+ok   a verse: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":375} (5171 ms)
+ok   put away: [[116.46875,530.53125],{"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":375}] (3169 ms)
+ok   turned by a finger: {"view":"qtool","main":"page shrpage qtpage tl tl-quran tl-first","over":["overlay: الشروح ملاحظاتي هنا تغيير الشروح ٣ موضوع العلم وعوارضه الذاتية عناية الأصول في شرح كفاية الأصول السيد مرتضى الحسيني اليزدي الفيروز آبادي · الجزء الأول، ص ٣ ( قو"],"wide":375} (3469 ms)
+3 failed
+memory: Khizana [55503]: 64-bit    Footprint: 121 MB (4096 bytes per page)     phys_footprint: 121 MB     phys_footprint_peak: 146 MB com.apple.WebKit.WebContent [55537]: 64-bit    Footprint: 129 MB (4096 bytes per page) 
+02:46:48.002 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:48:49.942 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:48:51.314 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:48:55.479 ["warn","[TAURI] Couldn't find callback id 1080287731. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:48:55.695 ["warn","[TAURI] Couldn't find callback id 1107842014. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:48:55.875 ["warn","[TAURI] Couldn't find callback id 2593392394. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:50:10.129 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:52:01.428 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:53:45.830 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:55:11.936 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:55:25.980 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:56:09.045 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:56:38.672 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:57:19.605 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:57:55.984 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:59:06.455 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+02:59:29.377 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","375x647 screen 375x667 dpr 2 vv 1"]
+
+real	15m43.519s
+user	0m48.837s
+sys	0m39.781s
