@@ -1,3 +1,16 @@
 System Integrity Protection status: disabled.
  2:22  up 4 mins, 1 user, load averages: 15.31 39.49 21.69
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 2:22  up 4 mins, 1 user, load averages: 12.91 37.77 21.39
+ %CPU %MEM ELAPSED COMM
+ 68.8  9.1   00:06 /opt/homebrew/opt/ruby@3.4/bin/ruby
+ 36.1  0.5   00:04 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents
+ 21.9  0.9   00:08 npm exec tauri ios init --ci
+  9.1  0.4   00:04 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+  9.0  0.3   04:19 /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+  9.0  0.5   00:00 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimulatorTrampoline.xpc/Contents/MacOS/SimulatorTrampolin
+  5.2  0.4   04:12 /usr/libexec/linkd
+  4.2  0.1   00:00 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/SimLaunchHost.arm64.xpc/Contents/MacOS/SimLaunchHost.arm6
+  3.8  0.3   04:23 /sbin/launchd
+  3.5  0.1   04:20 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  3.1  0.2   04:19 /usr/libexec/trustd
