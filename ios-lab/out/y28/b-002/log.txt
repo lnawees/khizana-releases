@@ -12,3 +12,4 @@ FAIL words pasted over a word at the head of a line: the spaces beside it stay: 
 FAIL words pasted over a word in the middle of a line: the spaces beside it stay: 598,242,61,44 | chosen «مطلقا» | «قال الأستاذ إنه حجة مطلقا في كل حال» became «قال الأستاذ إنه حجةدليل قاطع في كل حال», not «قال الأستاذ إنه حجة دليل قاطع في كل حال»
 FAIL words pasted over a word at the end of a line: the spaces beside it stay: 624,274,61,44 | chosen «هنا» | «دليل قاطعالثالث هنا» became «قال الأستاذ إنه حجةدليل قاطع في كل حال», not «دليل قاطعالثالث دليل قاطع»
 ok   two lines pasted at the end: ["ثم",["p:<b></b>دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start","p:سطر ملصق ثان<b></b> start"]] (6327 ms)
+ok   lines by the English keyboard's own return key: ["",[false,false,false],4] (24377 ms)
