@@ -10,3 +10,32 @@ ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (15759 ms)
 ok   word: found far down its page: [["مقتل الحسين",6,"تسعمائة"],77110,"3: library, 5 covers, 5 made anew | 235: 3 pages, 0 px empty, word at 260 | 338: 8 pages, 0 px empty, word at 260 | 391: 10 pages, 0 px empty, word at 260 | 436: 14 pages, 0 px empty, word at 260 | 699: 14 pages, 0 px empty, word at 261"] (7937 ms)
 ok   word2: in another book: [["نفس المهموم في مصيبة سيدنا الحسين المظلوم",6,"لشيعية"],66945,"1: library, 5 covers, 5 made anew | 114: 3 pages, 0 px empty | 209: 8 pages, 0 px empty | 287: 10 pages, 0 px empty | 489: 14 pages, 0 px empty"] (7367 ms)
 ok   title: a book opened at its beginning: ["مقتل الحسين",57328,"3: library, 5 covers, 5 made anew | 47: 3 pages, 0 px empty | 115: 8 pages, 0 px empty"] (7371 ms)
+ok   Khizana started anew: 5 (6429 ms)
+ok   the tools' covers, the first time after a start: [70436,"13: soon, 5 covers, 0 made anew | 220: soon, 5 covers, 1 made anew | 303: soon, 5 covers, 2 made anew | 370: soon, 5 covers, 3 made anew | 437: soon, 5 covers, 4 made anew | 504: soon, 5 covers, 5 made anew"] (6937 ms)
+ok   and from the home page again: [52739,"10: soon, 5 covers, 5 made anew"] (7925 ms)
+ok   home (3439 ms)
+all well
+memory: Khizana [21893]: 64-bit    Footprint: 66 MB (16384 bytes per page)     phys_footprint: 66 MB     phys_footprint_peak: 79 MB com.apple.WebKit.WebContent [22200]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+11:55:57.796 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:24.726 ["resize","402x511"]
+11:56:35.014 ["resize","402x778"]
+11:56:56.708 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:58.127 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:58.130 ["warn","[TAURI] Couldn't find callback id 2420868474. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+11:58:20.645 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:59:33.290 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:00:31.481 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:00:47.040 ["resize","402x511"]
+12:00:51.437 ["resize","402x778"]
+12:03:12.687 ["resize","402x511"]
+12:03:13.541 ["resize","402x778"]
+12:03:35.673 ["resize","402x511"]
+12:03:36.252 ["resize","402x778"]
+12:04:18.691 ["resize","402x511"]
+12:04:25.625 ["resize","402x778"]
+12:04:38.810 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:06:37.916 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:22:31.768 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:22:49.192 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:23:15.339 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== monkey
