@@ -1,1 +1,28 @@
 == turnkeys
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (8308 ms)
+     2 f 402 778 1500 cnull d4726 ch778 touchsel and
+     2 RO HTML+app 402 778 1500 cnull d4726 ch778 touchsel and
+     610 f 402 778 1500 c660,687 d4726 ch778 ned titled
+     1034 RESIZE 402 504 1500 c660,687 d4726 ch504 ned titled
+     1034 f 402 504 1500 c660,687 d4726 ch504 ned titled
+     1037 RO HTML 402 504 1695 c465,492 d4726 ch504 ned titled
+     1106 f 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (5697 ms)
+     3026 f 402 504 1695 c-406,-379 d2774 ch224 ned titled
+     3027 RO HTML+app 402 504 1174 c115,142 d2774 ch224 ned titled
+     3122 RESIZE 750 224 1695 c-406,-379 d2774 ch224 ned titled
+     3124 f 750 224 1695 c-406,-379 d2774 ch224 ned titled
+     3152 f 750 224 1174 c115,142 d2774 ch224 ned titled
+ok   on its side: {"on":true,"caret":[115,142],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1174,"head2":true,"sight":"yes"} (4559 ms)
+     7651 f 750 224 1174 c986,1013 d4726 ch504 ned titled
+     7654 RO HTML+app 750 224 1695 c465,492 d4726 ch504 ned titled
+     7711 RESIZE 402 504 1174 c986,1013 d4726 ch504 ned titled
+     7713 f 402 504 1174 c986,1013 d4726 ch504 ned titled
+     7763 f 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   upright: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (3764 ms)
+ok   a letter typed: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (1284 ms)
+     16689 RESIZE 402 504 1174 c986,1013 d4726 ch504 ned titled
+     16689 f 402 504 1174 c986,1013 d4726 ch504 ned titled
+     16692 RO HTML+app 402 504 1695 c465,492 d4726 ch504 ned titled
+     16757 f 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   on its side and upright once more: [{"on":true,"caret":[115,142],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1174,"head2":true,"sight":"yes"},{"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"}] (7677 ms)
