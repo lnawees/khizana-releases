@@ -80,3 +80,12 @@ Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 19:23:13 ok   put away while books download, opened again at once: ["{\"done\":166,\"running\":3,\"queued\":151}",["was 22708","0: ! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test → 1: 23299","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]],"{\"done\":178,\"running\":3,\"queued\":139}"] (29041 ms)
+19:23:33 ok   … its bars, a book, the phone's window that chooses: ["com.google.android.documentsui","{\"view\":\"bulk\",\"idx\":11,\"h\":842,\"bar\":56}"] (20390 ms)
+19:23:33 ok   called off: 115 (116 ms)
+19:23:33 ends ["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=16 (PACKAGE UPDATED) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=17 (ISOLATED NOT NEEDED) status=0"]
+== faults in the phone's log
+12-27 19:18:41.942   573   680 I ActivityManager: Process org.khizanalibrary.app.test (pid 21376) has died: fg  TOP 
+12-27 19:18:55.574   573  1683 I ActivityManager: Process org.khizanalibrary.app.test (pid 21587) has died: fg  TOP 
+12-27 19:19:10.749   573  1322 I ActivityManager: Process org.khizanalibrary.app.test (pid 21884) has died: fg  TOP 
+12-27 19:22:34.331   573  1669 I ActivityManager: Process org.khizanalibrary.app.test (pid 22183) has died: fg  TOP 
+12-27 19:22:55.062   573  1683 I ActivityManager: Process org.khizanalibrary.app.test (pid 22708) has died: fg  TOP 
