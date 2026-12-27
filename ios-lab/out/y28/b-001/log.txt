@@ -164,3 +164,15 @@ ok   «الكتب» far down, then a book: nothing to tap (2816 ms)
      from 296: 0 f 296 vv0 head38 page-194 1059 | 234 click 296 vv0 head38 page-194 1059 | 262 scroll 0 vv0 head38 page102 763 | 262 scroll 0 vv0 head38 page102 763
      from 296: 0 f 296 vv0 head38 page-194 1059 | 1689 click 296 vv0 head38 page-194 1059 | 1715 scroll 0 vv0 head38 page102 763 | 1716 scroll 0 vv0 head38 page102 763 | 1827 scroll 0 vv0 head38 page102 763 | 1845 scroll 0 vv0 head38 page102 763
 ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15446 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 195 click 333 vv0 head38 page-231 2916 | 223 scroll 420 vv0 head38 page-318 2376
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 211 click 333 vv0 head38 page-231 2916 | 228 scroll 420 vv0 head38 page-318 2376
+     from 333: 1 f 333 vv0 head38 page-231 2916 | 1887 click 333 vv0 head38 page-231 2916 | 1914 scroll 420 vv0 head38 page-318 2376
+ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (19339 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 291 click 333 vv0 head38 page-231 2916 | 294 scroll 0 vv0 head38 page102 2916
+     from 333: 1 f 333 vv0 head38 page-231 2916 | 297 click 333 vv0 head38 page-231 2916 | 304 scroll 0 vv0 head38 page102 2916
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 1781 click 333 vv0 head38 page-231 2916 | 1788 scroll 0 vv0 head38 page102 2916
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (15196 ms)
+ok   as it was: home (170 ms)
+all well
+memory: Khizana [72678]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [72704]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
+== up
