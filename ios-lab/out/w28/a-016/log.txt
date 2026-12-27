@@ -71,3 +71,4 @@ all well
 memory: Khizana [85042]: 64-bit    Footprint: 125 MB (16384 bytes per page)     phys_footprint: 125 MB     phys_footprint_peak: 150 MB com.apple.WebKit.WebContent [85087]: 64-bit    Footprint: 141 MB (16384 bytes per page) 
 == marks
 ok   Khizana: [820,1123,3] (16197 ms)
+FAIL the home page come back to: asis: Command failed: avconvert --preset Preset1280x720 --source /tmp/lab/out/a-016/pad-marks-asis.mp4 --output /tmp/lab/out/a-016/pad-marks-asis-small.mp4 --replace
