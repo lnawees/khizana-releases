@@ -17,3 +17,21 @@ NEVER: const { S } = await import("/js/state.js"); return S.view === "reader" &&
 read online: online | window - | reader - | tabs 1 | says - | keys true | 1440x860
 three swipes: online | window - | reader - | tabs 1 | says - | keys true | 1440x860
 ←: online | window - | reader - | tabs 1 | says - | keys true | 1440x860
+a word looked for: online | window - | reader - | tabs 1 | says - | keys true | 1440x860
+no such key: comma
+⌘,: online | window - | reader - | tabs 1 | says - | keys true | 1440x860
+ended
+opened again: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+  19   E Khizana[57147:24fd6] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[57157] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  19   E Khizana[55536:241e5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[55581] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  18   Connection init failed at lookup with error 159 - Sandbox restriction
+  18   <string: 0x1f0af60b0> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+  18  
+  15   E Khizana[61397:27357] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61418] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  15   E Khizana[55248:23e65] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[55258] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  15   E Khizana[54383:23645] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[54393] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  15   E Khizana[48903:20972] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[48920] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+   9   E Khizana[61397:2729f] [com.apple.SkyLight:default] WebContent[61418] Conn 0x0 is not a valid connection ID.
+   9   E Khizana[57147:24f47] [com.apple.SkyLight:default] WebContent[57157] Conn 0x0 is not a valid connection ID.
+   9   E Khizana[55536:24104] [com.apple.SkyLight:default] WebContent[55581] Conn 0x0 is not a valid connection ID.
+01:57:13
