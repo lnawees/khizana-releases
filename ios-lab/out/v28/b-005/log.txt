@@ -74,3 +74,9 @@ ok   into it: {"s":"لوط","bar":1,"cls":"touchsel night paper-grey android ios
 ok   in the middle, the page alone: ["عنه",216,{"s":"عنه","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4058 ms)
 ok   near the edge: ["وهب",367,{"s":"وهب","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4060 ms)
 ok   at the edge: ["وهب",380,{"s":"وهب","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4174 ms)
+ok   in the middle again: ["عنه",216,{"s":"عنه","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4038 ms)
+all well
+memory: Khizana [39221]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [39238]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== behind
+ok   home: [1180,763,2383] (6722 ms)
+ok   a short window: {"box":{"x":310,"y":110,"w":560,"h":452,"sh":452,"ch":452},"from":300,"go":{"up in it":0,"up again":0,"a slow one":0,"beside it":0}} (12838 ms)
