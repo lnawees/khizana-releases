@@ -70,3 +70,6 @@ ok   down slowly: {"frames":140,"worst":298,"late":8,"from":0,"to":282,"back":0,
 ok   down with a flick: {"frames":242,"worst":208,"late":6,"from":282,"to":2090,"back":0,"backBy":0,"big":[]} (4831 ms)
 ok   and five more, one after the other: {"frames":877,"worst":1631,"late":46,"from":2090,"to":14307,"back":0,"backBy":0,"big":[[51,265],[526,199],[527,175],[533,164],[534,189]]} (25363 ms)
 ok   where: ? | كتاب معه نسخته 1 Page 1, line 1: every letter of it as sharp (996 ms)
+ok   up with flicks: nothing jumps: {"frames":900,"worst":1649,"late":52,"from":14307,"to":2225,"back":0,"backBy":0,"big":[[77,269],[78,195],[80,164],[81,325],[221,185],[375,223]]} (29590 ms)
+ok   at rest nothing moves: [["Page 2, line 20: every letter ",79],["Page 2, line 20: every letter ",79]] (1541 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (7533 ms)
