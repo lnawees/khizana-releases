@@ -7,3 +7,36 @@ session 8A8FB74C-7A6D-48EB-80A4-D508BC0A5649
   "value" : null,
   "sessionId" : "8A8FB74C-7A6D-48EB-80A4-D508BC0A5649"
 }
+session 8A8FB74C-7A6D-48EB-80A4-D508BC0A5649
+{
+  "value" : {
+    "error" : "no such alert",
+    "message" : "An attempt was made to operate on a modal dialog when one was not open",
+    "traceback" : ""
+  },
+  "sessionId" : "8A8FB74C-7A6D-48EB-80A4-D508BC0A5649"
+}
+{
+  "value" : {
+    "error" : "no such alert",
+    "message" : "No alert is open",
+    "traceback" : "(\n\t0   CoreFoundation                      0x00000001c02896e8 __exceptionPreprocess + 172\n\t1   libobjc.A.dylib                     0x00000001c008194c objc_exception_throw + 72\n\t2   WebDriverAg
+session 8A8FB74C-7A6D-48EB-80A4-D508BC0A5649
+{
+  "value" : {
+    "error" : "no such alert",
+    "message" : "An attempt was made to operate on a modal dialog when one was not open",
+    "traceback" : ""
+  },
+  "sessionId" : "8A8FB74C-7A6D-48EB-80A4-D508BC0A5649"
+}
+{
+  "value" : {
+    "error" : "no such alert",
+    "message" : "No alert is open",
+    "traceback" : "(\n\t0   CoreFoundation                      0x00000001c02896e8 __exceptionPreprocess + 172\n\t1   libobjc.A.dylib                     0x00000001c008194c objc_exception_throw + 72\n\t2   WebDriverAg
+IOServiceMatchingfailed for: AppleM2ScalerParavirtDriver
+04:56:46.973 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:57:21.113 ["hidden","820x1123","{\"run\":1798347398034,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"كتبي\",\"by\":\"\",\"group\":null,\"lib\":1}],\"cur\":0,\"groups\":[]}"]
+05:02:54.299 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798347398034,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"كتبي\",\"by\":\"\",\"group\":nu
+05:02:54.514 ["ERROR","ReferenceError: Cannot access '$app' before initialization.","tauri://localhost/js/phonebars.js:87","module code@tauri://localhost/js/phonebars.js:87:5"]
