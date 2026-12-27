@@ -27,3 +27,6 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:39:25 ok   a search, one of its results, ended, again: ["{\"view\":\"results\",\"q\":\"المسألة\",\"y\":900,\"history\":1,\"tabs\":2}","! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"results\",\"q\":\"المسألة\",\"y\":900,\"history\":1,\"tabs\":2}"] (25619 ms)
+18:39:28 ok   … its «رجوع» after that: {"view":"library","y":0,"history":0,"tabs":2} (3101 ms)
+18:39:45 ok   through the list of what is open: ["! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"reader\",\"part\":0,\"idx\":11,\"y\":0,\"history\":1,\"tabs\":2}"] (16897 ms)
