@@ -7,3 +7,5 @@ all well
 memory: Khizana [59553]: 64-bit    Footprint: 123 MB (16384 bytes per page)     phys_footprint: 123 MB     phys_footprint_peak: 139 MB com.apple.WebKit.WebContent [59708]: 64-bit    Footprint: 143 MB (16384 bytes per page) 
 == winheld
 ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (8357 ms)
+ok   a window: set: ["dgrip at 630: 0 letters, closed by the next tap | dialog at 707: 0 letters, closed by the next tap | dialog at 751: 0 letters, closed by the next tap | blist at 916: 0 letters, closed by the next tap","«موسوعة» held: «موسوعة»"] (19414 ms)
+FAIL a window: notice: row: 0 letters, the window is gone
