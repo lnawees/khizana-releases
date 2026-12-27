@@ -1,0 +1,47 @@
+    1   29:55 /sbin/launchd
+   98   29:38 /usr/sbin/systemstats --daemon
+  126   29:38 /usr/sbin/syslogd
+  136   29:38 /usr/sbin/securityd -i
+  145   29:38 /usr/sbin/distnoted daemon
+  150   29:38 /usr/sbin/KernelEventAgent
+  154   29:38 /usr/sbin/bluetoothd
+  155   29:38 /usr/sbin/notifyd
+  164   29:37 /usr/sbin/cfprefsd daemon
+  183   29:36 /usr/sbin/mDNSResponder
+  188   29:35 /usr/sbin/coreaudiod
+  191   29:35 /usr/sbin/distnoted agent
+  192   29:35 /usr/sbin/distnoted agent
+  195   29:35 /usr/sbin/mDNSResponderHelper
+  250   29:32 /usr/sbin/distnoted agent
+  272   29:31 /usr/sbin/distnoted agent
+  274   29:30 /usr/sbin/distnoted agent
+  282   29:30 /usr/sbin/cfprefsd agent
+  304   29:28 /usr/sbin/distnoted agent
+  314   29:27 /usr/sbin/WirelessRadioManagerd
+  317   29:27 /usr/sbin/distnoted agent
+  341   29:24 /usr/sbin/netbiosd
+  359   29:23 /usr/sbin/distnoted agent
+  377   29:22 /usr/sbin/distnoted agent
+  378   29:22 /usr/sbin/cfprefsd agent
+  393   29:22 /usr/sbin/universalaccessd launchd -s
+  408   29:21 /usr/sbin/distnoted agent
+  421   29:20 /usr/sbin/filecoordinationd
+  472   29:17 /usr/sbin/usernoted
+  521   29:14 /usr/sbin/systemsoundserverd
+  651   28:49 /usr/sbin/distnoted agent
+  663   28:47 /usr/sbin/distnoted agent
+  962   27:55 /usr/sbin/distnoted agent
+ 1003   27:45 /usr/sbin/distnoted agent
+ 1048   27:42 /bin/bash /opt/hca/start_hca.sh
+ 1101   27:38 /Users/runner/actions-runner/cached/bin/Runner.Listener run
+ 1152   27:34 /Users/runner/actions-runner/cached/bin/Runner.Worker spawnclient 143 146
+ 1186   27:31 /usr/sbin/systemstats --logger-helper /private/var/db/systemstats
+ 1197   27:29 /usr/sbin/distnoted agent
+ 1497   27:05 /usr/sbin/distnoted agent
+ 1792   26:31 /usr/sbin/spindump
+ 2236   26:08 /bin/bash -e /Users/runner/work/_temp/8ae4c659-5abe-430f-ad45-5a53ce3b496d.sh
+ 6708   23:30 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+66228   00:02 bash /Users/runner/work/_temp/lab/bin/k-003/run.sh
+66247   00:01 /bin/bash /Library/Application Support/Veertu/Anka/addons/ankaupd.sh
+66291   00:00 grep -E bin/|[K]hizana.app|openAndSave
+18:52  up 30 mins, 1 user, load averages: 1.81 3.02 9.66
