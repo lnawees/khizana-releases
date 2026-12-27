@@ -23,3 +23,16 @@ ok   «الكتب» far down, then a book: nothing to tap (2811 ms)
      from 0: 0 f 0 vv0 head0 page56 1060 | 1772 click 0 vv0 head0 page56 1060 | 1972 f 0 vv0 head0 page0 1060
 ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15368 ms)
 ok   «رجوع» from a page far down to one far down: nothing to tap (3252 ms)
+     from 333: 0 f 333 vv0 head0 page-277 2605 | 214 click 333 vv0 head0 page-277 2605 | 217 scroll 0 vv0 head0 page56 2605
+     from 333: 0 f 333 vv0 head0 page-277 2605 | 220 click 333 vv0 head0 page-277 2605 | 229 scroll 0 vv0 head0 page56 2605
+     from 333: 0 f 333 vv0 head0 page-277 2605 | 1677 click 333 vv0 head0 page-277 2605 | 1681 scroll 0 vv0 head0 page56 2605
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (14810 ms)
+ok   as it was: home (90 ms)
+all well
+memory: Khizana [51755]: 64-bit    Footprint: 120 MB (16384 bytes per page)     phys_footprint: 120 MB     phys_footprint_peak: 137 MB com.apple.WebKit.WebContent [51760]: 64-bit    Footprint: 143 MB (16384 bytes per page) 
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:٢ ","open:تابع قراءة نفس المهموم في مصيب","open:تابع القراءة","open: مثير الأحزان ص ٣٤ · اليوم ","open: اللهوف في قتلى الطفوف ص ١ · ا","open: مقتل الحسين ص م١٢ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة "]} (5924 ms)
+ok   a slow drag down the page: {"frames":165,"worst":62,"late":4,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (2845 ms)
+ok   a flick: {"frames":186,"worst":50,"late":2,"from":469,"to":901,"back":0,"backBy":0,"big":[]} (3176 ms)
+ok   a flick back: {"frames":185,"worst":74,"late":2,"from":901,"to":0,"back":0,"backBy":0,"big":[[11,207],[12,333]]} (3241 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (29 ms)
