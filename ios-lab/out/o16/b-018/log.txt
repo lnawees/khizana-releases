@@ -31,3 +31,89 @@ ok   the settings:
     9012 frame 1080 790 1080 1619 2734 | head 38 102 64 38px | row نسخ PDF على جه 28 1619 1080
     9098 scroll 1080 790 1080 1517 2734 | head 38 102 64 38px | row تصحيح الأسماء  15 1517 1080
     9099 frame 1080 790 1080 1517 2734 | head 38 102 64 38px | row تصحيح الأسماء  15 1517 1080 (17063 ms)
+ok   «كتبي» as covers: 
+  marked: [data-row="\35 0152"] 0 343 1080 14745 1|library|1|||||
+  turned: [data-row="\35 0152"] 0 301 810 12525 1|library|1|||||
+  back:   [data-row="\35 0152"] 0 301 1080 14787 1|library|1|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row: its px under the head, scrollY then, width then
+    47 frame 1080 790 1080 11596 14490 | head 38 102 64 38px | row [data-row="\35 0120"] 333 11596 1080
+    406 scroll 1080 790 1080 11706 14490 | head 38 102 64 38px | row [data-row="\35 0120"] 223 11706 1080
+    433 frame 1080 790 1080 11706 14490 | head 38 102 64 38px | row [data-row="\35 0120"] 223 11706 1080
+    1400 scroll 1080 790 1080 11788 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 141 11788 1080
+    1567 frame 1080 790 1080 11788 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 140 11788 1080
+    1643 frame 1080 790 1080 11794 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 135 11793 1080
+    2597 scroll 1080 790 1080 11796 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 132 11796 1080
+    2612 frame 1080 790 1080 11796 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 132 11796 1080
+    5407 frame 1080 790 1080 11885 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 44 11885 1080
+    5563 frame 1080 790 1080 12672 15675 | head 38 102 64 38px | row [data-row="\35 0128"] 46 12672 1080
+    6782 scroll 1080 790 1080 14568 16860 | head 38 102 64 38px | row [data-row="\35 0148"] 125 14568 1080
+    6831 frame 1080 790 1080 14568 16860 | head 38 102 64 38px | row [data-row="\35 0148"] 125 14568 1080
+    7744 scroll 1080 790 1080 14721 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 367 14721 1080
+    7790 frame 1080 790 1080 14721 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 367 14721 1080
+    7875 frame 1080 790 1080 14729 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 359 14729 1080
+    8038 frame 1080 790 1080 14733 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 355 14733 1080
+    8314 frame 1080 790 1080 14740 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 348 14740 1080
+    8465 frame 1080 790 1080 14744 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 345 14744 1080
+    8545 scroll 1080 790 1080 14745 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 344 14745 1080
+    8588 frame 1080 790 1080 14745 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 344 14745 1080
+    8631 frame 1080 790 1080 14745 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 343 14745 1080
+    9240 scroll 1080 790 1080 14745 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 343 14745 1080
+    --- turned
+    11584 orientationchange 810 1060 810 14745 15391 | head -376 -312 64 38px | row [data-row="\35 0176"] 247 14745 810
+    11591 resize 810 1060 810 14745 15391 | head -376 -312 64 38px | row [data-row="\35 0176"] 247 14745 810
+    11617 scroll 810 1060 810 14745 15391 | head -376 -312 64 38px | row [data-row="\35 0176"] 247 14745 810
+    11643 frame 810 1060 810 12627 15391 | head 38 102 64 38px | row [data-row="\35 0152"] 241 12627 810
+    13848 scroll 810 1060 810 12525 16422 | head 0 56 56 0px | row [data-row="\35 0152"] 301 12525 810
+    13849 frame 810 1060 810 12525 16422 | head 0 56 56 0px | row [data-row="\35 0152"] 301 12525 810
+    --- turned back
+    16238 orientationchange 810 790 1080 12525 20299 | head 0 72 72 0px | row [data-row="\35 0131"] 145 12525 1080
+    16254 resize 810 790 1080 12525 20299 | head 0 72 72 0px | row [data-row="\35 0131"] 145 12525 1080
+    17742 frame 810 790 1080 14787 20415 | head -232 -168 64 38px | row [data-row="\35 0149"] 8 14787 1080
+    18197 scroll 810 790 1080 14889 20415 | head -232 -168 64 38px | row [data-row="\35 0152"] 301 14889 1080
+    18201 frame 810 790 1080 14889 20415 | head -232 -168 64 38px | row [data-row="\35 0152"] 301 14889 1080
+    18227 frame 1080 790 1080 14889 20415 | head 38 102 64 38px | row [data-row="\35 0152"] 199 14889 1080
+    18543 scroll 1080 790 1080 14787 20415 | head 38 102 64 38px | row [data-row="\35 0152"] 301 14787 1080
+    18544 frame 1080 790 1080 14787 20415 | head 38 102 64 38px | row [data-row="\35 0152"] 301 14787 1080 (39934 ms)
+all well
+memory: Khizana [42941]: 64-bit    Footprint: 99 MB (4096 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [42981]: 64-bit    Footprint: 101 MB (4096 bytes per page) 
+01:51:18.495 ["resize","1080x382"]
+01:51:27.737 ["resize","1080x790"]
+01:52:13.413 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+01:52:17.335 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+01:52:56.290 ["resize","810x1060"]
+01:53:02.317 ["resize","810x790"]
+01:53:41.363 ["resize","810x1060"]
+01:53:47.066 ["resize","810x790"]
+01:54:16.808 ["resize","810x1060"]
+01:54:22.494 ["resize","810x790"]
+01:54:34.675 ["resize","810x1060"]
+01:54:39.441 ["resize","810x790"]
+01:54:51.565 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+01:55:14.537 ["resize","810x790"]
+01:55:18.279 ["resize","810x790"]
+01:56:03.526 ["resize","810x790"]
+01:56:07.396 ["resize","810x790"]
+01:57:00.826 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+01:57:29.897 ["resize","810x1060"]
+01:57:37.273 ["resize","810x790"]
+01:58:20.318 ["resize","810x1060"]
+01:58:27.964 ["resize","810x790"]
+01:59:01.704 ["resize","810x1060"]
+01:59:08.639 ["resize","810x790"]
+01:59:24.392 ["resize","810x1060"]
+01:59:30.378 ["resize","810x790"]
+01:59:47.587 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:00:20.882 ["resize","810x1060"]
+02:00:27.617 ["resize","810x790"]
+02:01:11.133 ["resize","810x1060"]
+02:01:17.873 ["resize","810x790"]
+02:01:49.939 ["resize","810x1060"]
+02:01:56.083 ["resize","810x790"]
+02:02:10.556 ["resize","810x1060"]
+02:02:15.678 ["resize","810x790"]
+02:02:32.735 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:02:45.999 ["resize","810x1060"]
+02:02:49.136 ["resize","810x790"]
+02:03:22.833 ["resize","810x1060"]
+02:03:27.525 ["resize","810x790"]
+== liststay
