@@ -114,3 +114,11 @@ ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for
      from 99046: 0 f 99046 vv0 head38 page-98944 99809 | 12266 click 99046 vv0 head38 page-98944 99809
      from 99046: 0 f 99046 vv0 head38 page-98944 99809
 ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (87243 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 15488 | 446 click 2400 vv0 head38 page-2298 15488 | 515 scroll 420 vv0 head38 page-318 2458
+     from 2400: 0 f 2400 vv0 head38 page-2298 15488 | 367 click 2400 vv0 head38 page-2298 15488 | 419 scroll 420 vv0 head38 page-318 2458
+     from 2400: 0 f 2400 vv0 head38 page-2298 15488 | 2177 click 2400 vv0 head38 page-2298 15488 | 2259 scroll 420 vv0 head38 page-318 2458
+ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (32007 ms)
+ok   as it was: home (209 ms)
+all well
+memory: Khizana [94724]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 92 MB com.apple.WebKit.WebContent [94753]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
+== up
