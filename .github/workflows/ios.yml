@@ -26,7 +26,7 @@ on:
         description: "Instead of building: the id of a run here that built this commit in the last days"
         required: false
       answer:
-        description: "Nothing is built: the encryption question of the copy with this number is answered as the copies' before it were («look»: only shown)"
+        description: "Nothing is built: the encryption question of the copy with this number is answered as the copies' before it were («look»: only shown; «tester-look», «tester-out», «tester-team»: somebody Ali named, whose address stands in tester.json of the private commit given)"
         required: false
       mac:
         description: "GitHub's Mac to build on (the Intel one when the others are all taken)"
@@ -242,6 +242,10 @@ jobs:
                   who = [t['attributes'].get('state') for t in (ask(f"/v1/betaGroups/{g['id']}/betaTesters", **{'fields[betaTesters]': 'state', 'limit': '200'}) or {}).get('data', [])]
                   has = (ask(f"/v1/betaGroups/{g['id']}/relationships/builds", limit='200') or {}).get('data', [])
                   print('a group:', 'ours' if g['attributes'].get('isInternalGroup') else 'others', '| all copies by itself:', g['attributes'].get('hasAccessToAllBuilds'), '| testers:', len(who), who, '| copies:', len(has))
+              # (what Apple says of the newest copies for those outside the team, whom it lets in only after a look of its own)
+              for b in l[:3]:
+                  at = ((ask(f'/v1/builds/{b["id"]}/buildBetaDetail') or {}).get('data') or {}).get('attributes', {})
+                  print('copy', b['version'], 'for the others:', at.get('externalBuildState'), '| told by itself:', at.get('autoNotifyEnabled'), '| Apple’s look:', [x['attributes'].get('betaReviewState') for x in (ask('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])])
           l = copies(); told(l)
           if ANSWER == 'look': groups(); sys.exit()
           # «rejoin»: the account's holder is put back among our own testers (whoever presses «Stop Testing» in TestFlight is taken out of
@@ -313,9 +317,6 @@ jobs:
                   if not (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data'):
                       must('sent to be looked over', why('/v1/betaAppReviewSubmissions', {'data': {'type': 'betaAppReviewSubmissions', 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
                   print('Apple’s look at it:', [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data', [])])
-              for b in l[:3]:
-                  at = ((quiet(f'/v1/builds/{b["id"]}/buildBetaDetail') or {}).get('data') or {}).get('attributes', {})
-                  print('copy', b['version'], 'for the others:', at.get('externalBuildState'), '| told by itself:', at.get('autoNotifyEnabled'), '| Apple’s look:', [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])])
               groups(); sys.exit()
           if ANSWER == 'rejoin':
               me = next((u['attributes'] for u in (quiet('/v1/users', limit='50') or {}).get('data', []) if 'ACCOUNT_HOLDER' in (u['attributes'].get('roles') or [])), None)
