@@ -73,3 +73,16 @@ pressed اختر مجلداً…
 ######## the PDFs alone
 place
 pressed اختر مجلداً…
+== PDFs to a FAT32 disk: ["/Volumes/FATDISK",{"base_read_ms":40.984699,"base_save_ms":36.362218,"dir":"/Volumes/FATDISK/Khizana PDF","external":false,"free":206470144,"fs":"msdos","home":false,"kind":"fixed","need":33554432,"read_ms":41.008466,"save_ms":52.23784,"seek":null,"size":0,"slow":false,"what":"pdfs"},"فيه ١٩٧ م.ب فارغة. ملفات PDF وحدها: البحث والقراءة يبقيان بسرعتهما. ","on"]
+pressed انقل ملفات PDF
+== PDFs moved: ["reader",{"kind":"place","step":"done"},"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث","مكان الحفظ نُقلت ملفات PDF إلى /Volumes/FATDISK/Khizana PDF. إغلاق "]
+== PDFs moved: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"done","to":"/Volumes/FATDISK/Khizana PDF","total":0,"what":"pdfs"},"library":{"dir":"/Volumes/قرص آخر/كتب/Khizana","home":false,"size":44464373},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 54533 
+   named: /Volumes/قرص آخر/كتب/Khizana | library.place places.marks 
+######## home again
+place
+pressed أعِدها إلى المكان الأصلي على حاسوبك
+== home: ["",{"base_read_ms":40.857972,"base_save_ms":37.537662,"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","external":false,"free":105350295552,"fs":"apfs","home":true,"kind":"fixed","need":82465242,"read_ms":0.33719899999999997,"save_ms":4.086755,"seek":null,"size":44464373,"slow":false,"what":"library"},"فيه ٩٨ غ.ب فارغة. تعود المكتبة إلى المكان الأصلي على حاسوبك. ","on"]
+pressed انقل المكتبة
+== home: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":44410813},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 60183 
+   named:  | library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal pdfs.place places.marks 
+== home: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
