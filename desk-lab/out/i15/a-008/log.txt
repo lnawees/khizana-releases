@@ -20,3 +20,5 @@ ok   the folder: left without one: ["bulk",null,0] (15085 ms)
 ok   the folder chosen: {"seen":["[false,false,0]","[true,false,0]","[false,true,0]","[false,false,0]"],"books":[],"left":[]} (39228 ms)
 ok   added: [[1,"كتاب طويل",650],[2,"كفاية الأصول",40],[3,"جواهر الكلام",36]] (2447 ms)
 ok   a book with notes, as PDF: {"ms":11142,"r":"{\"done\":\"حُفظ الملف.\"}","f":["كتب/‎⁨كفاية الأصول⁩.pdf 272384 b"]} (22258 ms)
+ok   saving left without a place: ["{\"kind\":\"export\",\"id\":2,\"expKind\":\"pdf\",\"opts\":{\"notes\":true,\"highlights\":true,\"bookmarks\":true},\"part\":null,\"busy\":false,\"done\":null}",[]] (19159 ms)
+     before Khizana 370016 · com.apple.WebKit.WebContent 337232
