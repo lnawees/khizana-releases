@@ -165,3 +165,8 @@ memory: Khizana [71444]: 64-bit    Footprint: 89 MB (16384 bytes per page)     p
 10:48:33.052 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
 10:48:46.540 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
 == opening
+FAIL Khizana: not there: [data-act=home] «»
+     from 727: 0 f 727 vv0 head38 page-625 2458 | 2183 click 727 vv0 head38 page-625 2458 | 2212 PUT 99>0 | 2224 scroll 0 vv0 head38 page102 862 -> sources
+ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (7887 ms)
+     from 571: 0 f 571 vv0 head38 page-469 2458 | 1684 click 571 vv0 head38 page-469 2458 | 1702 PUT 222>0 | 1707 scroll 0 vv0 head38 page102 985 -> soon
+ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (7950 ms)
