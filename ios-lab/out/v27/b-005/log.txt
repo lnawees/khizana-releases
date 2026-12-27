@@ -33,3 +33,10 @@ com.facebook.WebDriverAgentRunner.xctrunner: 73742
 }
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == first
+ok   opens: 18494 ms (18494 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (1633 ms)
+ok   first screen: 1 (3562 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (8943 ms)
+ok   type: قارئ (2234 ms)
+ok   go on: {"still":false,"ev":["touchstart@258 welname","touchend@306 welname","mousemove@793 welname y355","mousedown@794 welname y355","focusin@805 welname","mouseup@810 welname y355","click@810 welname y355","resize@1651 811","dom@10071 39","touchstart@11666 welgo","touchend@11717 welgo","mousemove@11723 welgo y767","mousedown@11725 welgo y767","change@11726 welname","focusout@11726 welname","mouseup@11728 welgo y767","click@11728 welgo y767","dom@11878 130","resize@12255 1123"]} (1769 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (1555 ms)
