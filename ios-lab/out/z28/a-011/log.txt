@@ -11,3 +11,7 @@ ok   mybooks: {"off":[],"wide":0,"top":0} (4226 ms)
 ok   books: {"off":[],"wide":0,"top":0} (5341 ms)
 ok   notes: {"off":[],"wide":0,"top":0} (4247 ms)
 ok   tools: {"off":[],"wide":0,"top":0} (4941 ms)
+FAIL libraries: not there: [data-act=soon] «المكتبات»
+ok   more: {"off":[],"wide":0,"top":0} (4860 ms)
+FAIL downloads: not there: [data-act=downloads] «»
+FAIL news: not there: [data-act=news], [data-act=inbox] «»
