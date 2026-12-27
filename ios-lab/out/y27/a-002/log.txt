@@ -132,3 +132,6 @@ ok   the letters back: {"size":[1180,763],"letters":"1","wide":0,"over":[],"cut"
 all well
 memory: Khizana [61615]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [61647]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == first
+ok   opens: 25422 ms (25422 ms)
+ok   place: {"y":32,"x":0,"width":1180,"height":763} (2468 ms)
+ok   first screen: 1 (5007 ms)
