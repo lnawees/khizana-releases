@@ -88,3 +88,5 @@ memory: Khizana [48593]: 64-bit    Footprint: 100 MB (16384 bytes per page)     
 ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (25988 ms)
 FAIL mine, come back to: asis: Command failed: avconvert --preset Preset640x480 --source /tmp/lab/out/a-007/pad-late-mine-asis.mp4 --output /tmp/lab/out/a-007/pad-late-mine-asis-small.mp4 --replace
 ok   mine, come back to: ground: 1500 296 81096 | long frames 8+105 113+35 (10358 ms)
+ok   all, come back to: asis: 2400 2400 168464 | long frames 11+234 245+235 480+108 588+90 (10890 ms)
+ok   all, come back to: ground: 2400 2400 129977 | long frames 21+248 269+129 398+45 443+35 536+56 886+25 (12411 ms)
