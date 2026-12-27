@@ -21,3 +21,4 @@ NEVER: return !!document.querySelector(".pdfpane canvas")
 true
 == a tip: reader | tabs 2 | page 0 | a tip | keys true | box -
 == ⌘F under a tip: reader | tabs 2 | page 0 | keys true | box reader
+⌘Q: ended
