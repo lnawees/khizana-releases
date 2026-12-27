@@ -130,3 +130,19 @@ ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for
      from 0: 0 f 0 vv0 head0 page56 1123 | 222 click 0 vv0 head0 page56 1123 | 280 f 0 vv0 head0 page0 1123
      from 0: 0 f 0 vv0 head0 page56 1123 | 1760 click 0 vv0 head0 page56 1123 | 1944 f 0 vv0 head0 page0 1123
 ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15421 ms)
+ok   «رجوع» from a page far down to one far down: nothing to tap (3249 ms)
+     from 333: 0 f 333 vv0 head0 page-277 2593 | 225 click 333 vv0 head0 page-277 2593 | 228 scroll 0 vv0 head0 page56 2593
+     from 333: 0 f 333 vv0 head0 page-277 2593 | 189 click 333 vv0 head0 page-277 2593 | 192 scroll 0 vv0 head0 page56 2593
+     from 333: 1 f 333 vv0 head0 page-277 2593 | 1696 click 333 vv0 head0 page-277 2593 | 1701 scroll 0 vv0 head0 page56 2593
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (14874 ms)
+ok   as it was: home (160 ms)
+all well
+memory: Khizana [65638]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [65683]: 64-bit    Footprint: 146 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:40:50.905 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:43:35.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== side
