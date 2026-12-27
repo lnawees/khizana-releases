@@ -39,5 +39,5 @@ export default (d) => [
     await d.js(`${P} const { searchInBook } = await import('/js/reader.js'); S.reader.scope = 'book'; await searchInBook('قال'); await nap(2500); if (S.sideOpen) { act('sidedrawer'); await nap(700); } return 1`);
     const f = await film(d, 'inner-hits', async () => { await d.js(`${P} ${WATCH} S.reader.tab = 'index'; if (document.body.classList.contains('phone')) act('sidedrawer'); else render(); setTimeout(() => act('tab', { v: 'results' }), 700); return 1`); await nap(2200); return d.js(`const l = document.querySelector('.hits'), c = l?.querySelector('[aria-current="true"]'); return l && { rows: l.children.length, at: Math.round(l.scrollTop), of: l.scrollHeight, cur: c && Math.round(c.getBoundingClientRect().top - l.getBoundingClientRect().top) }`); });
     return [...f, await d.js('return window.kzG.join(" ")')]; }],
-  ['home', () => toHome(d)],
+  ['home', async () => { await d.js(`${P} if (S.sideOpen) { act('sidedrawer'); await nap(800); } return 1`); return toHome(d); }],
 ];
