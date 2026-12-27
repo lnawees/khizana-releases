@@ -47,3 +47,5 @@ memory: Khizana [27849]: 64-bit    Footprint: 119 MB (16384 bytes per page)     
 11:13:20.111 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 == late
 ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (5157 ms)
+ok   mine, come back to: asis: 1500 269 270859 | long frames 4+122 126+88 233+30 (10228 ms)
+ok   results, come back to: asis: 1800 1800 198662 | long frames 6+153 159+73 (11549 ms)
