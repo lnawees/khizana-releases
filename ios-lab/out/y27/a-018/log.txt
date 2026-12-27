@@ -26,3 +26,4 @@ memory: Khizana [73346]: 64-bit    Footprint: 50 MB (16384 bytes per page)     p
 == throwwords
 ok   book 0: ["مثير الأحزان",102,"paper print raw"] (16595 ms)
 FAIL thrown down from page 20: {"frames":624,"settles":[[18914,-1,-9633]],"back":[["from rest",1539,66,66],["from rest",7125,131,131],["from rest",14689,62,62],[18914,-1,-9633],[19037,127,127]],"lost":0,"pauses":[[17228,994,86],[16107,785,41],[18861,775,0],[18020,734,1],[13122,732,96],[10049,712,1]],"far":13072,"worst":994,"many":24}
+FAIL and up: {"frames":451,"settles":[[20474,-1.1,4723]],"back":[["from rest",17042,-63,-63]],"lost":0,"pauses":[[10676,1053,-4],[5892,1018,-57],[15201,994,-75],[4766,991,-486],[9530,990,-42],[6895,922,-1]],"far":-8438,"worst":1053,"many":16}
