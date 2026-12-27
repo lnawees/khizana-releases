@@ -20,7 +20,7 @@ export default (d) => {
   const walk = async (flow, by) => {
     await d.js(`const { S } = await import('/js/state.js'), { actions } = await import('/js/actions.js'), { openBook } = await import('/js/reader.js'); S.dialog = null; if (S.scroll !== ${flow}) await actions.scrollmode(document.createElement('b')); await openBook(${P}, 0, 12, null, { fresh: true }); return 1`); await nap(1500);
     // (read on by a finger, and rested)
-    if (by) { await d.draw([[700, 560], [700, 560 - by, 260]], 220); await nap(1200); }
+    if (by) { await d.draw([[700, 560], [700, 560 - by, 260]], 220); await nap(2900); } // (the tail of a glide goes on for two seconds, a px at a time)
     if ((await d.js(NOW)).pdf) { await d.tapOn('[data-act=pdf]'); await nap(1800); } // (left open by the walk before)
     const first = await d.js(NOW); was.push([`${flow ? 'flow' : 'page'} ${by}`, first.page, first.o, first.y]);
     await d.tapOn('[data-act=pdf]'); await nap(2600);
@@ -39,5 +39,7 @@ export default (d) => {
     ['two books', async () => { fs.writeFileSync('/tmp/letters40.pdf', letters(40)); P = await d.js(book('كتاب معه نسخته', '/tmp/letters40.pdf', ', keep_pdf: true')); B = await d.js(book('كتاب آخر', '/tmp/letters40.pdf')); return [P, B]; }],
     ...[[true, 0], [true, 260], [false, 0], [false, 120]].map(([flow, by]) => [`read ${flow ? 'by scrolling' : 'page by page'}, ${by} px on`, () => walk(flow, by)]),
     ['left upright', async () => { await d.shot('beside'); await d.js(`const { S } = await import('/js/state.js'), { actions } = await import('/js/actions.js'); if (!S.scroll) await actions.scrollmode(document.createElement('b')); return 1`); await d.turn('PORTRAIT'); await nap(1500); return 1; }],
+    // (a walk that opens «a book» after this one finds the library's, not these)
+    ['their books taken out', () => d.js(`const { S, home, refreshLibrary } = await import('/js/state.js'), { api } = await import('/js/api.js'); home({ ask: false }); for (const id of [${P}, ${B}]) await api('delete_book', { id, marks: true }); await refreshLibrary(); return S.books.length`)],
   ];
 };
