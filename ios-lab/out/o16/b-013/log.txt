@@ -73,3 +73,8 @@ ok   where: ? | كتاب معه نسخته 1 Page 1, line 1: every letter of it 
 ok   up with flicks: nothing jumps: {"frames":900,"worst":1649,"late":52,"from":14307,"to":2225,"back":0,"backBy":0,"big":[[77,269],[78,195],[80,164],[81,325],[221,185],[375,223]]} (29590 ms)
 ok   at rest nothing moves: [["Page 2, line 20: every letter ",79],["Page 2, line 20: every letter ",79]] (1541 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (7533 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة "] (10390 ms)
+ok   turn it by a swipe: ["? | 2 كتاب معه نسخته Page 2, line 1: every letter of it as sharp","٣ / ٤٠ | كتاب معه نسخته 3 Page 3, line 1: every letter of it as sharp"] (3237 ms)
+ok   three more, quickly: ٦ / ٤٠ | 6 كتاب معه نسخته Page 6, line 1: every letter of it as sharp (4471 ms)
+ok   a swipe taken back: stays (2390 ms)
+FAIL hold a word: no word in sight
