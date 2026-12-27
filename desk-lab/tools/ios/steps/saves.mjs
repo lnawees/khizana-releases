@@ -35,6 +35,9 @@ let ids = []; const of = (t) => ids.find((b) => b[1].includes(t))?.[0];
 /** «حفظ» in the system's window, once it stands there; how long it took to come. */
 const keep = async (d, name, wait = 60000) => { const t = Date.now(); let n = 0; for (;;) { const l = await parts(d).catch(() => []); if (l.some((p) => p.seen && SAVE.test(p.words))) break; if (Date.now() - t > wait) throw new Error(`no window to save in: ${told(l)}`); await nap(300); n++; } const ms = Date.now() - t; await nap(900); await d.shot(name); await touch(d, SAVE); return ms; };
 
+/** The system's window drawn down by a finger, as one leaves it from inside a folder, where it has no «Cancel». */
+const away = (d) => d.draw([[201 - d.off.x, 88 - d.off.y], [201 - d.off.x, 300 - d.off.y, 120], [201 - d.off.x, 830 - d.off.y, 160]]);
+
 export default (d) => [
   ['home, with a folder of books in Files', async () => {
     const at = d.sim('get_app_container', '$', 'com.apple.DocumentsApp', 'groups').trim(); say(at.replace(/\n/g, ' ; ').slice(0, 600));
@@ -43,13 +46,13 @@ export default (d) => [
     await d.open(); say('asked at once:', await d.allow(6e3)); await d.place(); await past(d); say('asked:', await d.allow(6e3)); await nap(1500); await d.shot('home'); return 1;
   }],
   ['the window that adds books', async () => { await act(d, 'bulk'); await nap(1000); await d.shot('bulk'); return d.js('return [...document.querySelectorAll("[data-act]")].filter((e) => e.getClientRects().length).map((e) => e.dataset.act + ":" + e.textContent.trim().slice(0, 20)).join(" | ")'); }],
-  ['the folder: left without one', async () => { await d.tapOn('[data-act="bulkfolder"]'); await nap(3500); await d.shot('folder'); say(told(await parts(d))); await touch(d, /^(cancel|إلغاء|close|إغلاق)$/i); await nap(1500); return d.js('const { S } = await import("/js/state.js"); return JSON.stringify([S.view, S.bulk.copying, S.bulk.books.length])'); }],
+  ['the folder: left without one', async () => { await d.tapOn('[data-act="bulkfolder"]'); await nap(3500); await d.shot('folder'); say(told(await parts(d))); await away(d); await nap(1500); return d.js('const { S } = await import("/js/state.js"); return JSON.stringify([S.view, S.bulk.copying, S.bulk.books.length])'); }],
   ['the folder chosen', async () => {
     await d.tapOn('[data-act="bulkfolder"]'); await nap(3000);
     let l = await parts(d); if (!l.some((p) => p.seen && /^كتب/.test(p.words))) { if (l.some((p) => p.seen && /^(browse|تصفح|تصفّح)$/i.test(p.words))) { await touch(d, /^(browse|تصفح|تصفّح)$/i); await nap(1200); } l = await parts(d); if (!l.some((p) => p.seen && /^كتب/.test(p.words))) { say(told(l)); await touch(d, /on my iphone|على الـ? ?iphone/i); await nap(1200); } }
     await touch(d, /^كتب/); await nap(1500); await d.shot('folder-in'); say(told(await parts(d)));
     await d.js('window.seen = []; const { S } = await import("/js/state.js"); window.eye = setInterval(() => { const x = JSON.stringify([!!S.bulk.copying, !!S.bulk.busy, S.bulk.books.length]); if (window.seen.at(-1) !== x) window.seen.push(x); }, 40); return 1');
-    await touch(d, OPEN); await d.until('const { S } = await import("/js/state.js"); return S.bulk.books.length && !S.bulk.busy && !S.bulk.copying && !S.bulk.run', 90000); await nap(900); await d.shot('sorted');
+    await touch(d, OPEN); await d.until('const { S } = await import("/js/state.js"); return window.seen.length > 1 && !S.bulk.busy && !S.bulk.copying && !S.bulk.run', 90000); await nap(900); await d.shot('sorted');
     return d.js('clearInterval(window.eye); const { S } = await import("/js/state.js"); return JSON.stringify({ seen: window.seen, books: S.bulk.books.map((b) => [b.title, b.parts?.length, b.error]), left: S.bulk.left || S.bulk.failed })');
   }],
   ['added', async () => {
@@ -65,7 +68,7 @@ export default (d) => [
     mark(); await show(d, { kind: 'export', id: of('كفاية'), expKind: 'pdf', opts: { notes: true, highlights: true, bookmarks: true }, part: null }); await nap(600); await d.tapOn('[data-act="doexport"]');
     const t = Date.now(); while (!(await parts(d).catch(() => [])).some((p) => p.seen && SAVE.test(p.words))) { if (Date.now() - t > 40000) throw new Error('no window to save in'); await nap(300); } await nap(1200); await d.shot('to-leave');
     // (its window drawn down by a finger, as one leaves it from inside a folder, where it has no «Close»)
-    await d.draw([[201 - d.off.x, 88 - d.off.y], [201 - d.off.x, 300 - d.off.y, 120], [201 - d.off.x, 830 - d.off.y, 160]]); await nap(2500); await d.shot('left'); const l = await parts(d); if (l.some((p) => p.seen && SAVE.test(p.words))) throw new Error(`it stands there still: ${told(l)}`);
+    await away(d); await nap(2500); await d.shot('left'); const l = await parts(d); if (l.some((p) => p.seen && SAVE.test(p.words))) throw new Error(`it stands there still: ${told(l)}`);
     return [await d.js('const { S } = await import("/js/state.js"); return JSON.stringify(S.dialog)'), saved('left')]; }],
   ['a long book as PDF', async () => {
     mark(); await show(d, { kind: 'export', id: of('طويل'), expKind: 'pdf', opts: { notes: true, highlights: true, bookmarks: true }, part: null }); await nap(600); say('before', mem()); let top = '';
