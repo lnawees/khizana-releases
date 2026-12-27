@@ -1,96 +1,97 @@
-12-27 17:05:50.930   551   973 V SplashScreenExceptionList: SplashScreen checking exception for package org.khizana.host (target sdk:30) -> false
-12-27 17:05:50.931   912   978 V WindowManagerShell: Transition requested: android.os.BinderProxy@26c740c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=22 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=293888 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@d14155} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{7bee76a org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-12-27 17:05:50.936   551   973 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.khizana.host/.Host (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
-12-27 17:05:50.953   551  2539 D CoreBackPreview: Window{675868c u0 Splash Screen org.khizana.host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9987dea, mPriority=0, mIsAnimationCallback=false}
-12-27 17:05:50.984   551   581 I ActivityManager: Start proc 9044:org.khizana.host/u0a193 for next-top-activity {org.khizana.host/org.khizana.host.Host}
-12-27 17:05:50.995  9044  9044 I rg.khizana.host: Late-enabling -Xcheck:jni
-12-27 17:05:51.041  9044  9044 I rg.khizana.host: Using CollectorTypeCC GC.
-12-27 17:05:51.042  9044  9044 W rg.khizana.host: Unexpected CPU variant for x86: x86_64.
-12-27 17:05:51.042  9044  9044 W rg.khizana.host: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
-12-27 17:05:51.082   551   568 V WindowManager: Sent Transition #46 createdAt=12-27 17:05:50.927 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=22 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=293888 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{d541b24 Task{a5c8460 #22 type=standard A=10193:org.khizana.host}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{eecb68d org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
-12-27 17:05:51.082   551   568 V WindowManager:     info={id=46 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{d541b24 Task{a5c8460 #22 type=standard A=10193:org.khizana.host}}} m=OPEN f=NONE leash=Surface(name=Task=22)/@0x13a7f78 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{1b2a00a Task{db96aa3 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x7ce9f10 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
-12-27 17:05:51.138  9044  9044 W ziparchive: Unable to open '/data/app/~~N4Z5-NzC29qawFQr9VuWdA==/org.khizana.host-tstlKGisww82UK77VQv4Lg==/base.dm': No such file or directory
-12-27 17:05:51.138  9044  9044 W ziparchive: Unable to open '/data/app/~~N4Z5-NzC29qawFQr9VuWdA==/org.khizana.host-tstlKGisww82UK77VQv4Lg==/base.dm': No such file or directory
-12-27 17:05:51.139  9044  9044 D nativeloader: Configuring clns-6 for other apk /data/app/~~N4Z5-NzC29qawFQr9VuWdA==/org.khizana.host-tstlKGisww82UK77VQv4Lg==/base.apk. target_sdk_version=30, uses_libraries=, library_path=/data/app/~~N4Z5-NzC29qawFQr9VuWdA==/org.khizana.host-tstlKGisww82UK77VQv4Lg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.khizana.host
-12-27 17:05:51.155  9044  9044 V GraphicsEnvironment: ANGLE GameManagerService for org.khizana.host: false
-12-27 17:05:51.156  9044  9044 V GraphicsEnvironment: org.khizana.host is not listed in per-application setting
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-27 17:05:51.263   551   869 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
-12-27 17:05:51.266   551   869 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
-12-27 17:05:51.300   551  2002 I AppWidgetServiceImpl: Bound widget 43 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
-12-27 17:05:51.300  9044  9044 W rg.khizana.host: type=1400 audit(0.0:79): avc:  denied  { read } for  name="u:object_r:incremental_prop:s0" dev="tmpfs" ino=204 scontext=u:r:untrusted_app_30:s0:c193,c256,c512,c768 tcontext=u:object_r:incremental_prop:s0 tclass=file permissive=0 app=org.khizana.host
-12-27 17:05:51.300  9044  9044 W rg.khizana.host: type=1400 audit(0.0:80): avc:  denied  { read } for  name="filesystems" dev="proc" ino=4026532076 scontext=u:r:untrusted_app_30:s0:c193,c256,c512,c768 tcontext=u:object_r:proc_filesystems:s0 tclass=file permissive=0 app=org.khizana.host
-12-27 17:05:51.328  9044  9044 D nativeloader: Configuring clns-7 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~SRD2UOmC_ZxVzlx4qiAiqw==/org.khizanalibrary.app.test-6ANsqOS-AKwyJ7J-zk3AXw==/lib/x86_64:/data/app/~~SRD2UOmC_ZxVzlx4qiAiqw==/org.khizanalibrary.app.test-6ANsqOS-AKwyJ7J-zk3AXw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
-12-27 17:05:51.334   551  2539 I AppWidgetServiceImpl: Bound widget 44 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
-12-27 17:05:51.340   551  2539 I AppWidgetServiceImpl: Bound widget 45 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
-12-27 17:05:51.344   551  2539 I AppWidgetServiceImpl: Bound widget 46 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
-12-27 17:05:51.371   551  1903 D CoreBackPreview: Window{13a4823 u0 org.khizana.host/org.khizana.host.Host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a542377, mPriority=0, mIsAnimationCallback=false}
-12-27 17:05:51.388   551  2002 D ConnectivityService: requestNetwork for uid/pid:10192/8661 activeRequest: null callbackRequest: 197 [NetworkRequest [ REQUEST id=198, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
-12-27 17:05:51.390   551   836 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=198, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 17:05:51.390   551   836 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=198, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 17:05:51.390   551   836 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=198, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 17:05:51.390   551   836 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=198, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 17:05:51.708   551   568 W ziparchive: Unable to open '/data/app/~~N4Z5-NzC29qawFQr9VuWdA==/org.khizana.host-tstlKGisww82UK77VQv4Lg==/base.dm': No such file or directory
-12-27 17:05:51.709   551   568 I ActivityTaskManager: Displayed org.khizana.host/.Host for user 0: +781ms
-12-27 17:05:51.723   551   973 D CoreBackPreview: Window{675868c u0 Splash Screen org.khizana.host EXITING}: Setting back callback null
-12-27 17:05:51.723   551   973 W InputManager-JNI: Input channel object '675868c Splash Screen org.khizana.host (client)' was disposed without first being removed with the input manager!
-12-27 17:05:51.839  8661  8691 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=66626946-5c9e-45d0-9e35-4ca77b3f4b67, tags={ org.khizanalibrary.app.android.MoonWorker } ]
-12-27 17:05:51.882   551   973 I ImeTracker: org.khizana.host:3a30a577: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
-12-27 17:05:51.882   551   973 I ImeTracker: org.khizana.host:3a30a577: onCancelled at PHASE_SERVER_SHOULD_HIDE
-12-27 17:05:51.900  1686  1686 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=org.khizana.host fieldId=0 fieldName=null extras=null}, false)
-12-27 16:50:00.022   551  1903 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
-12-27 16:50:00.062   551  1903 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
-12-27 17:30:00.055   551  2539 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
-12-27 17:30:00.056   551  2539 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
-01-01 17:30:00.017   551   973 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
-01-01 17:30:00.022   551   973 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
-01-01 17:30:01.071   551   603 I AppsFilter: interaction: PackageSetting{cf5b0df org.khizana.host/10193} -> PackageSetting{bfa712c com.android.chrome/10150} BLOCKED
+12-27 17:21:43.786   552  1964 V SplashScreenExceptionList: SplashScreen checking exception for package org.khizana.host (target sdk:30) -> false
+12-27 17:21:43.787   922   964 V WindowManagerShell: Transition requested: android.os.BinderProxy@7d98d4b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=24 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=369958 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3b03328} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{a8c2841 org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 17:21:43.788   552  1964 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.khizana.host/.Host (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+12-27 17:21:43.826   552  2105 D CoreBackPreview: Window{d22ca5a u0 Splash Screen org.khizana.host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@5cf3968, mPriority=0, mIsAnimationCallback=false}
+12-27 17:21:43.843 10288 10288 I rg.khizana.host: Late-enabling -Xcheck:jni
+12-27 17:21:43.844   552   582 I ActivityManager: Start proc 10288:org.khizana.host/u0a193 for next-top-activity {org.khizana.host/org.khizana.host.Host}
+12-27 17:21:43.874 10288 10288 I rg.khizana.host: Using CollectorTypeCC GC.
+12-27 17:21:43.875 10288 10288 W rg.khizana.host: Unexpected CPU variant for x86: x86_64.
+12-27 17:21:43.875 10288 10288 W rg.khizana.host: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-27 17:21:43.970   552   569 V WindowManager: Sent Transition #52 createdAt=12-27 17:21:43.781 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=24 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=369958 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{a9884bd Task{9b1874e #24 type=standard A=10193:org.khizana.host}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{2904ab2 org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-27 17:21:43.970   552   569 V WindowManager:     info={id=52 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{a9884bd Task{9b1874e #24 type=standard A=10193:org.khizana.host}}} m=OPEN f=NONE leash=Surface(name=Task=24)/@0x8781e67 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{a750d4f Task{7cf80a2 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0x4a4c30f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-27 17:21:44.105 10288 10288 W ziparchive: Unable to open '/data/app/~~zwP7FVzU7HGZa4Ua354svA==/org.khizana.host-sHHRIlk2dvcquBqM0M6Pdg==/base.dm': No such file or directory
+12-27 17:21:44.105 10288 10288 W ziparchive: Unable to open '/data/app/~~zwP7FVzU7HGZa4Ua354svA==/org.khizana.host-sHHRIlk2dvcquBqM0M6Pdg==/base.dm': No such file or directory
+12-27 17:21:44.106 10288 10288 D nativeloader: Configuring clns-6 for other apk /data/app/~~zwP7FVzU7HGZa4Ua354svA==/org.khizana.host-sHHRIlk2dvcquBqM0M6Pdg==/base.apk. target_sdk_version=30, uses_libraries=, library_path=/data/app/~~zwP7FVzU7HGZa4Ua354svA==/org.khizana.host-sHHRIlk2dvcquBqM0M6Pdg==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.khizana.host
+12-27 17:21:44.126 10288 10288 V GraphicsEnvironment: ANGLE GameManagerService for org.khizana.host: false
+12-27 17:21:44.126 10288 10288 V GraphicsEnvironment: org.khizana.host is not listed in per-application setting
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10193, hostId:77, pkg:org.khizana.host}
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:231)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2152)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3878)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:294)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-27 17:21:44.168   552   877 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:46)
+12-27 17:21:44.186   552  1959 I AppWidgetServiceImpl: Bound widget 43 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+12-27 17:21:44.197 10288 10288 W rg.khizana.host: type=1400 audit(0.0:101): avc:  denied  { read } for  name="u:object_r:incremental_prop:s0" dev="tmpfs" ino=204 scontext=u:r:untrusted_app_30:s0:c193,c256,c512,c768 tcontext=u:object_r:incremental_prop:s0 tclass=file permissive=0 app=org.khizana.host
+12-27 17:21:44.197 10288 10288 W rg.khizana.host: type=1400 audit(0.0:102): avc:  denied  { read } for  name="filesystems" dev="proc" ino=4026532076 scontext=u:r:untrusted_app_30:s0:c193,c256,c512,c768 tcontext=u:object_r:proc_filesystems:s0 tclass=file permissive=0 app=org.khizana.host
+12-27 17:21:44.218 10288 10288 D nativeloader: Configuring clns-7 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~SjqTZNob8vJIo8cwMsMOYQ==/org.khizanalibrary.app.test-SdF4n30Zmj9S53AV1edGSg==/lib/x86_64:/data/app/~~SjqTZNob8vJIo8cwMsMOYQ==/org.khizanalibrary.app.test-SdF4n30Zmj9S53AV1edGSg==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 17:21:44.223   552  1959 I AppWidgetServiceImpl: Bound widget 44 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
+12-27 17:21:44.231   552  1959 I AppWidgetServiceImpl: Bound widget 45 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
+12-27 17:21:44.240   552  1959 I AppWidgetServiceImpl: Bound widget 46 to provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
+12-27 17:21:44.264   552  1964 D ConnectivityService: requestNetwork for uid/pid:10192/9852 activeRequest: null callbackRequest: 207 [NetworkRequest [ REQUEST id=208, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647
+12-27 17:21:44.268   552   844 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=208, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 17:21:44.269   552   844 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=208, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 17:21:44.269   552   844 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=208, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 17:21:44.269   552   844 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=208, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10192 RequestorUid: 10192 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 17:21:44.283   552  2105 D CoreBackPreview: Window{757611a u0 org.khizana.host/org.khizana.host.Host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@ccce741, mPriority=0, mIsAnimationCallback=false}
+12-27 17:21:44.662  9852  9882 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=b0e43009-255d-4598-b5bb-4e30e7f2e783, tags={ org.khizanalibrary.app.android.MoonWorker } ]
+12-27 17:21:44.668   552  2105 W JobScheduler: Job didn't exist in JobStore: 79d3e5b #u0a192/47 org.khizanalibrary.app.test/androidx.work.impl.background.systemjob.SystemJobService
+12-27 17:21:44.852   552   569 W ziparchive: Unable to open '/data/app/~~zwP7FVzU7HGZa4Ua354svA==/org.khizana.host-sHHRIlk2dvcquBqM0M6Pdg==/base.dm': No such file or directory
+12-27 17:21:44.853   552   569 I ActivityTaskManager: Displayed org.khizana.host/.Host for user 0: +1s73ms
+12-27 17:21:44.875   552  2349 W InputManager-JNI: Input channel object 'd22ca5a Splash Screen org.khizana.host (client)' was disposed without first being removed with the input manager!
+12-27 17:21:44.876   552  1964 D CoreBackPreview: Window{d22ca5a u0 Splash Screen org.khizana.host EXITING}: Setting back callback null
+12-27 17:21:44.966   552  1971 I ImeTracker: org.khizana.host:a6111828: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-27 17:21:44.966   552  1971 I ImeTracker: org.khizana.host:a6111828: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 17:21:45.011  1683  1683 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=org.khizana.host fieldId=0 fieldName=null extras=null}, false)
+12-27 16:50:00.026   552  2349 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+12-27 16:50:00.061   552  2349 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+12-27 17:30:00.055   552  1971 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+12-27 17:30:00.056   552  1971 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+01-01 17:30:00.027   552   998 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+01-01 17:30:00.033   552   998 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+01-01 17:30:01.160   552   606 I AppsFilter: interaction: PackageSetting{7a771e3 org.khizana.host/10193} -> PackageSetting{f90d7e0 com.android.chrome/10150} BLOCKED
