@@ -85,3 +85,6 @@ memory: Khizana [48593]: 64-bit    Footprint: 100 MB (16384 bytes per page)     
 11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 11:15:02.269 ["resize","1180x763"]
 == late
+ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (25988 ms)
+FAIL mine, come back to: asis: Command failed: avconvert --preset Preset640x480 --source /tmp/lab/out/a-007/pad-late-mine-asis.mp4 --output /tmp/lab/out/a-007/pad-late-mine-asis-small.mp4 --replace
+ok   mine, come back to: ground: 1500 296 81096 | long frames 8+105 113+35 (10358 ms)
