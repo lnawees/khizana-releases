@@ -1,0 +1,7 @@
+. "$TOOLS/mac/mac.sh"; . "$TOOLS/mac/walk.sh"
+# the save window three times: as it is built, without the shared folder, and without the shared folder and the widgets
+ask() { echo 'const { saveFile } = await import("/js/api.js"); window.asked = Date.now(); window.said = null; saveFile("'"$1"'.pdf", [{ name: "PDF", extensions: ["pdf"] }]).then((p) => { window.said = [p, Date.now() - window.asked]; }, (e) => { window.said = [String(e), Date.now() - window.asked]; }); return "asked"' | page; }
+cp "$KZ/app/macos/Khizana.entitlements" "$DESK/bare.entitlements"; plutil -remove com\\.apple\\.security\\.application-groups "$DESK/bare.entitlements"
+A0=$APP; copy() { rm -rf "$DESK/$1"; mkdir -p "$DESK/$1"; ditto "$A0" "$DESK/$1/Khizana.app"; [ -z "$3" ] || rm -rf "$DESK/$1/Khizana.app/Contents/PlugIns"; codesign --force --sign - --entitlements "$2" "$DESK/$1/Khizana.app" 2> /dev/null; APP="$DESK/$1/Khizana.app"; }
+one() { pkill -x Khizana; sleep 1.5; ear; up; place > /dev/null; front; sleep 1.5; echo "== $1: $(ask "$1")"; T0=$(date +%s); for i in $(seq 40); do n=$("$DESK/windows" | grep -cE "(openAndSave|Open and Save|مكتبة خزانة|Khizana)"); [ "$n" -gt 1 ] && break; sleep 0.5; done; echo "windows $n after $(( $(date +%s) - T0 )) s"; sleep 1; shot "$1"; "$DESK/windows" | grep -vE "^(Dock|Window Server|Wallpaper|Control Center|Finder)"; hand key escape; sleep 1; echo 'return JSON.stringify(window.said)' | T=6 page; }
+one asis; copy app-nogroup "$DESK/bare.entitlements"; one nogroup; copy app-bare "$DESK/bare.entitlements" 1; one bare; APP=$A0; one again
