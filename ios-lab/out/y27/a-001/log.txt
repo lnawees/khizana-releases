@@ -599,3 +599,7 @@ memory: Khizana [99988]: 64-bit    Footprint: 66 MB (16384 bytes per page)     p
 04:26:21.197 ["resize","1180x763"]
 04:26:24.618 ["resize","820x1123"]
 == wins
+ok   a book: 479 (13843 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5558 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid: ٢ كتبي كتبي مقتل الحسين مقتل الحسين صفحة ٥٤ أمر اللّه الأنبياء والمرسلين والمؤمنين فمشوا إليه قدما موطنين أنفسهم على القتل وكم فيهم سعداء وكم من نبي قتل في سبيل"]] (5215 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:مقتل الحسين مقتل الحسين صفحة ٥٤ أمر اللّ","winclose:","winto:مقتل الحسين صفحة ٥٤ أمر اللّه الأنبياء و"],["reader","٢","finger",[]]] (3879 ms)
