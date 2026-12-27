@@ -44,3 +44,13 @@ help: replace the use of the deprecated method
    |
 
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 3m 10s
+       Built application at: D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe
+D:\a\_temp\lab\pkg\Khizana-1.1.0-9-store.msix: package 1.1.9.0, 20.7 MB
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-9-store.msix
+total 21232
+drwxr-xr-x 1 runneradmin 197121        0 Dec 27 02:05 .
+drwxr-xr-x 1 runneradmin 197121        0 Dec 27 02:05 ..
+-rw-r--r-- 1 runneradmin 197121 21733968 Dec 27 02:05 Khizana-1.1.0-9-store.msix
+-rw-r--r-- 1 runneradmin 197121      832 Dec 27 02:05 lab.cer
