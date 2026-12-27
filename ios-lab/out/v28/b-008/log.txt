@@ -12,3 +12,7 @@ ok   left and come back to, 2: rest {"page":33,"o":612,"k":"o","y":25.7,"idx":33
      left {"page":33,"o":612,"k":"o","y":25.7,"idx":33,"into":289.2,"words":["33","o",612,25.7],"top":14959,"art":["set","34.545",596],"next":325,"bars":"fixed bover"}
      back {"page":33,"o":612,"k":"o","y":25.7,"idx":33,"into":289.2,"words":["33","o",612,25.7],"top":14959,"art":["set","34.545",596],"next":325,"bars":"fixed bover mbars"}
      on the way: 5: no book | 2642: 33 set -289 596 14959 (15511 ms)
+FAIL left and come back to, 3: rest {"page":44,"o":318,"k":"o","y":9.2,"idx":44,"into":194.7,"words":["44","o",318,9.2],"top":21520,"art":["set","34.545",781],"next":604,"bars":"fixed bover"}
+     left {"page":44,"o":318,"k":"o","y":9.2,"idx":44,"into":194.7,"words":["44","o",318,9.2],"top":21520,"art":["set","34.545",781],"next":604,"bars":"fixed bover"}
+     back {"page":44,"o":378,"k":"o","y":46.2,"idx":44,"into":194.7,"words":["44","o",318,9.2],"top":21520,"art":["set","34.545",781],"next":604,"bars":"fixed bover mbars"}
+     on the way: 4: no book | 2481: 44 set -195 781 21520
