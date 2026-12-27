@@ -1,2 +1,14 @@
 khizana d20bd48
 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+    Bundling Khizana.app (/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app)
+        Warn Skipping signing due to --no-sign flag.
+    Finished 1 bundle at:
+        /Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app (38.76 MiB)
+
+
+real	2m46.236s
+user	5m24.111s
+sys	0m15.299s
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex: replacing existing signature
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app: replacing existing signature
+sealed
