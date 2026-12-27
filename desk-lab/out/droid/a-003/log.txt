@@ -22,3 +22,13 @@ data="android.intent.category.LAUNCHER"
 18:31:33 ok   the window that adds books: back: | wins:١ | bulkpick:اختر ملفات | bulkfolder:اختر مجلداً | drawer: | drhome:الرئيسية | mybooks:كتبي | klib:الكتب | soon:الأدوات العلميةجديد | soon:المكتبات التخصّصية | soon:الرسائل العملية | notes:ملاحظاتي | downloads:التنزيلات | news:الإشعارات | add:إضافة كتاب | soon:المزيد | night:الوضع الليلي | settings:الإعدادات | update:البحث عن تحديث | whatsnew:ما الجديد | about:عن خزانة (1568 ms)
 18:31:40 sdk_gphone64_x86_64 | Download | كتب | Files in كتب | List view | كتب | New folder | Sort by... | More options | الأصول | الفقه | USE THIS FOLDER
 18:31:42 ok   the folder: left without one: ["bulk",null,0] (8455 ms)
+18:32:07 FAIL the folder chosen: Error: not on the screen: /show roots/i; there is: New folder | Folder name | CANCEL | OK
+    at touch (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:72:33)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:18:100
+    at async step (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:16:1
+18:32:07 the library []
+18:32:07 FAIL notes in the book: Error: js
+    at js (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:42:41)
+    at async step (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:27:1
