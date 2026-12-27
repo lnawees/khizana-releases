@@ -10,7 +10,8 @@ export default (d) => [
   ['a book read on, a note in it, larger letters, another paper', async () => {
     await d.js(`const { S } = await import('/js/state.js'), R = await import('/js/reader.js'); const b = S.books.find((x) => x.pages > 100 && !x.pdf_only) || S.books[0]; await R.openBook(b.id, 0, 40, null, { fresh: true }); return b.title`); await nap(2500);
     await d.js(`const { api } = await import('/js/api.js'), { S } = await import('/js/state.js'); const r = S.reader; await api('add_annotation', { book: r.detail.summary.id, part: r.part, page: r.idx, kind: 'highlight', start: 5, end: 30, colour: 'yellow', note: 'ملاحظة من النسخة السابقة' }); return r.idx`);
-    await d.js(`const { S } = await import('/js/state.js'); S.size = 25; S.paper = 'book'; (await import('/js/app.js')).render(); return 1`); await nap(3500); await d.shot('old');
+    // (as a finger on them does: chosen, and written down)
+    await d.js(`const { S, store } = await import('/js/state.js'); S.size = 25; store.set('textsize', 25); S.paper = 'book'; store.set('paper', 'book'); (await import('/js/app.js')).render(); return 1`); await nap(3500); await d.shot('old');
     const r = await d.js(`const { S } = await import('/js/state.js'); return [S.reader.detail.summary.title, S.reader.part, S.reader.idx]`), has = await d.js(HAS); fs.writeFileSync('/tmp/before.json', JSON.stringify({ r, has })); return { r, has };
   }],
   ['put away', async () => { d.sim('terminate', '$', 'org.khizanalibrary.app'); await nap(1200); return 1; }],
