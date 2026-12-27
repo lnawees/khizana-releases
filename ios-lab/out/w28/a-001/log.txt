@@ -33,3 +33,40 @@ sys	0m0.204s
 0
  7:33  up 19 mins, 1 user, load averages: 11.45 107.48 94.64
 com.facebook.WebDriverAgentRunner.xctrunner: 27640
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 07:21:35",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.4",
+      "version" : "17.5"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "17.5",
+      "ip" : "192.168.64.7"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+/tmp/given/Khizana.app
+  "DTSDKName" => "iphonesimulator27.1"
+  "DTXcode" => "2710"
+  "MinimumOSVersion" => "16.4"
+installed /tmp/given/Khizana.app
+== first
+ok   opens: 8874 ms (8874 ms)
+ok   place: {"y":24,"x":0,"width":820,"height":1136} (1973 ms)
+ok   first screen: 1 (2181 ms)
+ok   name box: {"h":822,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.875,"width":444,"height":44,"top":320.875,"right":632,"bottom":364.875,"left":188}} (4193 ms)
+ok   type: قارئ (1300 ms)
+ok   go on: {"still":false,"ev":["touchstart@240 welname","touchend@250 welname","mousemove@424 welname y356","mousedown@426 welname y356","focusin@434 welname","mouseup@437 welname y356","click@437 welname y356","resize@1312 822","dom@5164 5","touchstart@5644 welgo","touchend@5709 welgo","mousemove@5715 welgo y716","mousedown@5716 welgo y716","change@5716 welname","focusout@5717 welname","mouseup@5717 welgo y716","click@5717 welgo y716","dom@5746 36","resize@5918 1136"]} (1100 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1136","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (1193 ms)
