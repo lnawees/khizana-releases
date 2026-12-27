@@ -332,3 +332,49 @@ FAIL words pasted over a word in the middle of a line: the spaces beside it stay
 FAIL words pasted over a word at the end of a line: the spaces beside it stay: 609,305,61,44 | chosen «هنا» | «دليل قاطعالثالث هنا» became «قال الأستاذ إنه حجةدليل قاطع في كل حال», not «دليل قاطعالثالث دليل قاطع»
 ok   two lines pasted at the end: ["ثم",["p:<b></b>دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start","p:سطر ملصق ثان<b></b> start"]] (6144 ms)
 ok   lines by the English keyboard's own return key: ["",[false,false,false],4] (14671 ms)
+ok   … and the Arabic one's: [null,"delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b v c x z numbers فراغ numbers",true,true,true,["p:<br> start","p:<br> start","p:<br> start"]] (46425 ms)
+ok   undo by the system: [[770,844,22,49],"لأستاذ إنه <b>حجة</b>دليل قاطع في كل حال start|p:دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start|p:سطر ملصق ثانسطر 1سطر 2سطر 3 start|p:<br> start|p:<br> start"] (1591 ms)
+ok   as it was: 1 (1083 ms)
+3 failed
+memory: Khizana [64759]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 83 MB com.apple.WebKit.WebContent [64776]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+09:00:35.501 ["resize","820x811"]
+09:00:37.476 ["resize","820x1123"]
+09:00:39.488 ["resize","820x811"]
+09:00:41.442 ["resize","820x1123"]
+09:00:43.494 ["resize","820x811"]
+09:00:45.348 ["resize","820x1123"]
+09:01:00.373 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:01:07.348 ["resize","820x811"]
+09:01:10.138 ["resize","1180x366"]
+09:01:13.874 ["resize","820x811"]
+09:01:19.023 ["resize","1180x366"]
+09:01:22.697 ["resize","820x811"]
+09:01:25.983 ["resize","820x1123"]
+09:01:41.198 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:01:47.518 ["resize","820x811"]
+09:02:03.321 ["resize","820x1123"]
+09:02:14.777 ["resize","820x811"]
+09:02:20.675 ["resize","820x1123"]
+09:02:22.635 ["resize","820x811"]
+09:02:27.491 ["resize","820x1123"]
+09:02:29.656 ["resize","820x811"]
+09:02:47.276 ["resize","820x1123"]
+09:02:52.360 ["resize","820x811"]
+09:02:54.585 ["resize","1180x366"]
+09:03:00.232 ["resize","820x802"]
+09:03:05.492 ["hidden","820x811","null"]
+09:03:06.783 ["visible","820x1123","null"]
+09:03:06.786 ["resize","820x1123"]
+09:03:16.772 ["resize","820x811"]
+09:03:20.840 ["resize","820x1123"]
+09:03:29.877 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:04:11.158 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:04:15.140 ["resize","820x811"]
+09:04:25.719 ["resize","820x849"]
+09:04:32.184 ["resize","820x811"]
+09:04:39.695 ["resize","820x849"]
+09:04:46.220 ["resize","820x811"]
+09:04:51.942 ["resize","820x849"]
+09:04:58.307 ["resize","820x811"]
+09:06:40.287 ["resize","820x1123"]
+== home
