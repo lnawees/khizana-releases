@@ -1,2 +1,18 @@
 /Users/runner/work/_temp/lab/app-1/Khizana.app
 quiet
+FAILED undefined is not an object (evaluating 'T.lists') peoplePanel@tauri://localhost/js/settings.js:64:33
+viewSettings@tauri://localhost/js/settings.js:198:103
+@tauri://localhost/js/app.js:286:76
+inNames@tauri://localhost/js/morph.js:15:28
+render@tauri://localhost/js/app.js:286:26
+@
+== at first: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":3440114},"pdfs":{"count":0,"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana/pdfs","gone":false,"home":true,"size":0}} | 35957 
+   named:  | device.kz library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal 
+######## a folder of the reader's
+FAILED undefined is not an object (evaluating 'T.lists') peoplePanel@tauri://localhost/js/settings.js:64:33
+viewSettings@tauri://localhost/js/settings.js:198:103
+@tauri://localhost/js/app.js:286:76
+inNames@tauri://localhost/js/morph.js:15:28
+render@tauri://localhost/js/app.js:286:26
+@tauri://localhost/js/place.js:196:11
+NO BUTTON [data-act=placepick]
