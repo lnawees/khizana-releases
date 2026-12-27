@@ -603,3 +603,9 @@ ok   a book: 479 (13843 ms)
 ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5558 ms)
 ok   the count: ["library","٢","finger",["menu wsheet wgrid: ٢ كتبي كتبي مقتل الحسين مقتل الحسين صفحة ٥٤ أمر اللّه الأنبياء والمرسلين والمؤمنين فمشوا إليه قدما موطنين أنفسهم على القتل وكم فيهم سعداء وكم من نبي قتل في سبيل"]] (5215 ms)
 ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:مقتل الحسين مقتل الحسين صفحة ٥٤ أمر اللّ","winclose:","winto:مقتل الحسين صفحة ٥٤ أمر اللّه الأنبياء و"],["reader","٢","finger",[]]] (3879 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «مقتل الحسين» أعده"]] (4473 ms)
+all well
+memory: Khizana [3978]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [4006]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 1123 (14251 ms)
+ok   a word marked: ["بحرا",{"marks":[["ann-hl","بحرا","var(--hl-green)"]],"sel":"","over":""}] (7155 ms)
