@@ -65,3 +65,24 @@ memory: Khizana [30227]: 64-bit    Footprint: 102 MB (16384 bytes per page)     
 == turnkeys
      asked: null
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (30858 ms)
+     1 f 402 778 1500 cnull d4726 ch778 touchsel and
+     1 RO HTML+app 402 778 1500 cnull d4726 ch778 touchsel and
+     825 f 402 778 1500 c660,687 d4726 ch778 ned titled
+     1610 RESIZE 402 504 1500 c660,687 d4726 ch504 ned titled
+     1611 f 402 504 1500 c660,687 d4726 ch504 ned titled
+     1613 RO HTML 402 504 1695 c465,492 d4726 ch504 ned titled
+     1715 f 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (5717 ms)
+     3103 RESIZE 750 224 1105 c184,211 d2774 ch224 ned titled
+     3104 f 750 224 1105 c184,211 d2774 ch224 ned titled
+     3105 RO HTML+app 750 224 1105 c184,211 d2774 ch224 ned titled
+ok   on its side: {"on":true,"caret":[184,211],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1105,"head2":true,"sight":"yes"} (4801 ms)
+     7889 RESIZE 402 504 1695 c465,492 d4726 ch504 ned titled
+     7891 f 402 504 1695 c465,492 d4726 ch504 ned titled
+     7892 RO HTML+app 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   upright: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (4143 ms)
+ok   a letter typed: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (1307 ms)
+     17816 RESIZE 402 504 1695 c465,492 d4726 ch504 ned titled
+     17818 f 402 504 1695 c465,492 d4726 ch504 ned titled
+     17819 RO HTML+app 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   on its side and upright once more: [{"on":true,"caret":[184,211],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1105,"head2":true,"sight":"yes"},{"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"}] (9149 ms)
