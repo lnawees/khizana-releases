@@ -1,5 +1,5 @@
 # WID-7: the widgets on an iPhone's and an iPad's home screen, light and dark, and the memory they are drawn in
-cd "$KZ"; git fetch -q --depth=1 origin 03bcee491561489499095b7be8e98e0864e90c73; git reset -q --hard FETCH_HEAD; git log -1 --format='khizana %h'
+cd "$KZ"; git fetch -q --depth=1 origin 269dd0f67b342830055a139a1647fb920d857c01; git reset -q --hard FETCH_HEAD; git log -1 --format='khizana %h'
 bash "$TOOLS/shell.sh" &
 one() {   # one phone|pad <device> <pages of the home screen, each shown first>…
   k=$1; U=$(xcrun simctl list devices available | grep -m1 "$2 (" | grep -oE '[0-9A-F-]{36}'); echo "$2 $U"; echo $U > /tmp/$k.udid; shift 2

@@ -1,10 +1,10 @@
 #!/bin/bash
 # The widgets alone in a small app that only hands over a made-up state (widget-lab/mac), built in a minute where all of Khizana takes half an hour:
-# for what the widgets are on the home screen, light and dark, and the memory they take. Not for their presses.   shell.sh
+# for what the widgets are on the home screen, light and dark, and the memory they take. Not for their presses.   [SRC=<khizana's folder>] shell.sh
 . "$TOOLS/xcodegen.sh"
 set -e
-S=/tmp/shell; rm -rf $S; mkdir -p $S/app $S/given; L=/tmp/lab/rel/widget-lab/mac
-cp -r "$KZ/app/ios/widgets" $S/widgets; mkdir -p $S/widgets/files; cp "$KZ"/app/widgets/fonts/*.ttf "$KZ"/app/ui/img/adiya/{wall,foot,strip}.webp $S/widgets/files/
+SRC=${SRC:-$KZ}; S=/tmp/shell; rm -rf $S; mkdir -p $S/app $S/given; L=/tmp/lab/rel/widget-lab/mac
+cp -r "$SRC/app/ios/widgets" $S/widgets; mkdir -p $S/widgets/files; cp "$SRC"/app/widgets/fonts/*.ttf "$SRC"/app/ui/img/adiya/{wall,foot,strip}.webp $S/widgets/files/
 cp $L/state.json $L/covers/*.jpg $S/given/
 cat > $S/app/App.swift <<'X'
 import SwiftUI
