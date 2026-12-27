@@ -19,8 +19,9 @@ const LOG = `const m = document.querySelector('[data-keep=main]'), F = window.__
   for (const k of ['touchstart', 'touchmove', 'touchend', 'touchcancel']) addEventListener(k, (ev) => { if (F.on && F.e.at(-1)?.[0] !== k) F.e.push([k, now(), Math.round(performance.now() - ev.timeStamp)]); }, { capture: true, passive: true });
   let t = performance.now(), y = m.scrollTop; const s = () => { const x = performance.now(); F.f.push([Math.round(t - F.t0), Math.round(x - t), Math.round(m.scrollTop - y), m.querySelectorAll('article[data-pidx]').length]); t = x; y = m.scrollTop; if (F.on) requestAnimationFrame(s); }; requestAnimationFrame(s); return 1`;
 const run = async (d, name, flicks) => {
+  const [w, h] = await d.js('return [innerWidth, innerHeight]');
   const l = pids(), files = l.map((p) => `/tmp/fk-${name}-${p}.txt`), s = l.map((p, i) => spawn('sample', [p, '8', '1', '-mayDie', '-file', files[i]], { stdio: ['ignore', 'pipe', 'pipe'] }));
-  await nap(2500); await d.js(LOG); await flicks(); await nap(1200);
+  await nap(2500); await d.js(LOG); await flicks(w, h); await nap(1200);
   const r = await d.js(`const F = window.__fk; F.on = false; return { long: F.f.filter((x) => x[1] > 60), e: F.e.map((x) => x.join(' ')), frames: F.f.length };`);
   await Promise.all(s.map((p) => new Promise((f) => { if (p.exitCode != null) f(); p.on('exit', f); setTimeout(f, 60e3); })));
   files.forEach((f, i) => { if (!fs.existsSync(f)) return; const o = short(f); if (o.length > 3) fs.writeFileSync(path.join(d.out, `${name}-${i}.txt`), o.join('\n')); });
@@ -28,7 +29,7 @@ const run = async (d, name, flicks) => {
 };
 export default (d) => [
   ['a book', async () => { const ms = await toBook(d); await flowing(d); await d.js(`const { gotoPage } = await import('/js/reader.js'), { S } = await import('/js/state.js'); await gotoPage(S.reader.part, 30, true); return 1`); await nap(2500); return ms; }],
-  ['four flicks down', () => run(d, 'down', async () => { for (let i = 0; i < 4; i++) { await d.draw([[300, 820], [305, 300, 90]]); await nap(500); } })],
-  ['four up', () => run(d, 'up', async () => { for (let i = 0; i < 4; i++) { await d.draw([[300, 320], [305, 840, 90]]); await nap(500); } })],
-  ['touched only, four times', () => run(d, 'still', async () => { for (let i = 0; i < 4; i++) { await d.press(300, 600, 60); await nap(700); } })],
+  ['four flicks down', () => run(d, 'down', async (w, h) => { for (let i = 0; i < 4; i++) { await d.draw([[w * 0.5, h * 0.72], [w * 0.5 + 5, h * 0.27, 90]]); await nap(500); } })],
+  ['four up', () => run(d, 'up', async (w, h) => { for (let i = 0; i < 4; i++) { await d.draw([[w * 0.5, h * 0.29], [w * 0.5 + 5, h * 0.74, 90]]); await nap(500); } })],
+  ['touched only, four times', () => run(d, 'still', async (w, h) => { for (let i = 0; i < 4; i++) { await d.press(w * 0.5, h * 0.5, 60); await nap(700); } })],
 ];
