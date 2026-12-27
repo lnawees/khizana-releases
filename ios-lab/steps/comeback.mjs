@@ -4,8 +4,8 @@ import { nap } from '../tools/drive.mjs';
 import { finger } from './edge.mjs';
 import { flowing, toBook } from './reader.mjs';
 
-const SPOT = `const { S } = await import('/js/state.js'), { readSpot } = await import('/js/reader.js'), m = document.querySelector('[data-keep=main]'), w = S.view === 'reader' && m ? readSpot(m) : null;
-  return { view: S.view, id: S.reader?.detail?.summary?.id, read: S.reader?.idx, page: w && +w.idx, o: w?.o, y: w && Math.round(w.y), flow: !!S.reader?.flow, n: document.querySelectorAll('[data-keep=main] article').length, w: innerWidth, whole: document.body.classList.contains('mfull') }`;
+const SPOT = `const { S } = await import('/js/state.js'), { readSpot, mainPlace } = await import('/js/reader.js'), m = document.querySelector('[data-keep=main]'), w = S.view === 'reader' && m ? readSpot(m) : null, into = S.view === 'reader' && m ? mainPlace()?.into : null;
+  return { view: S.view, into: into == null ? null : Math.round(into), id: S.reader?.detail?.summary?.id, read: S.reader?.idx, page: w && +w.idx, o: w?.o, y: w && Math.round(w.y), flow: !!S.reader?.flow, n: document.querySelectorAll('[data-keep=main] article').length, w: innerWidth, whole: document.body.classList.contains('mfull') }`;
 // (another book of the simulator's own, or one of «مكتبة خزانة» read online)
 const OVER = `const { S } = await import('/js/state.js'), { openBook } = await import('/js/reader.js'), o = S.books.find((b) => b.id !== S.reader.detail.summary.id); await openBook(o?.id ?? 1e9 + 8990, 0, 12); return 1`;
 const act = (d, a) => d.js(`const { actions } = await import('/js/actions.js'); await actions[${JSON.stringify(a)}](document.createElement('b')); return 1`);
@@ -14,7 +14,8 @@ export default (d) => {
   const rest = async () => { let a = await d.js(SPOT), n = 0; for (let i = 0; i < 60; i++) { await nap(250); const b = await d.js(SPOT); n = JSON.stringify(a) === JSON.stringify(b) ? n + 1 : 0; if (n > 3) return b; a = b; } return a; };
   const flick = async (n = 3) => { const W = await d.js('return [innerWidth, innerHeight]'); for (let i = 0; i < n; i++) { await d.draw([[W[0] / 2, W[1] * 0.72], [W[0] / 2 + 4, W[1] * 0.3, 120]]); await nap(350); } return rest(); };
   const back = async () => { const W = await d.js('return [innerWidth, innerHeight]'); await d.draw(finger(W[0] - 2, W[0] - 260, W[1] * 0.5, W[1] * 0.52, 260), 0, 8); await nap(1300); return rest(); };
-  const same = (a, b, off = 3) => a.view === b.view && a.id === b.id && a.read === b.read && a.page === b.page && Math.abs(a.o - b.o) < 40 && Math.abs(a.y - b.y) <= off;
+  // (how much of its page is over the screen; the words at its head tell it wrong: once back the bars lie over the first line, and `readSpot` takes the next)
+  const same = (a, b, off = 3) => a.view === b.view && a.id === b.id && a.read === b.read && a.into !== null && Math.abs(a.into - b.into) <= off;
   const told = (a, b, ok) => { const t = `${JSON.stringify(a)}\n     ${JSON.stringify(b)}`; if (!ok) throw new Error(t); return t; };
   return [
     ['a book', async () => { await toBook(d); await flowing(d); await d.js(`const { gotoPage } = await import('/js/reader.js'); await gotoPage(0, 30, true); return 1`); await nap(1800); return d.js(SPOT); }],
