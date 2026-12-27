@@ -1,1 +1,59 @@
 Sun Dec 27 19:37:05 UTC 2026
+2026-12-27 19:35:32.501 Df runningboardd[153:f6a8] [com.apple.runningboard:process] Removing assertions for terminated process: [xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B4
+2026-12-27 19:35:32.502 Df runningboardd[153:eb21] [com.apple.runningboard:general] removeJobWithInstance called for identity without existing job [xpcservice<com.apple.WebKit.Networking([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-
+2026-12-27 19:35:32.502 Df runningboardd[153:eb21] [com.apple.runningboard:process] Removing assertions for terminated process: [xpcservice<com.apple.WebKit.Networking([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3
+2026-12-27 19:35:32.502 Df runningboardd[153:f6a8] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378])(501)>{vt
+2026-12-27 19:35:32.502 Df runningboardd[153:f6a8] [com.apple.runningboard:monitor] Calculated state for app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>: none (role: None) (endowments: (null))
+2026-12-27 19:35:32.502 Df runningboardd[153:f6a8] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.Networking([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378])(5
+2026-12-27 19:35:32.502 Df runningboardd[153:f6a8] [com.apple.runningboard:monitor] Calculated state for app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>: none (role: None) (endowments: (null))
+2026-12-27 19:35:32.502 Df runningboardd[153:f6a8] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378])(501)>{vt
+2026-12-27 19:35:32.502 Df runningboardd[153:eaaa] [com.apple.runningboard:monitor] Calculated state for xpcservice<com.apple.WebKit.Networking([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378])(5
+2026-12-27 19:35:32.502 Df UIKitSystem[517:eab1] [com.apple.runningboard:monitor] Received state update for 24434 (xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378]
+2026-12-27 19:35:32.503 Df WindowServer[160:e693] [com.apple.runningboard:monitor] Received state update for 24434 (xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378
+2026-12-27 19:35:32.503 Df UIKitSystem[517:f6a6] [com.apple.runningboard:monitor] Received state update for 24434 (xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378]
+2026-12-27 19:35:32.503 Df UIKitSystem[517:f6a6] [com.apple.runningboard:monitor] Received state update for 24438 (xpcservice<com.apple.WebKit.Networking([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>
+2026-12-27 19:35:32.503 Df WindowServer[160:e693] [com.apple.runningboard:monitor] Received state update for 24434 (xpcservice<com.apple.WebKit.GPU([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378
+2026-12-27 19:35:32.503 Df WindowServer[160:e693] [com.apple.runningboard:monitor] Received state update for 24438 (xpcservice<com.apple.WebKit.Networking([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)
+2026-12-27 19:35:32.508 Df runningboardd[153:f6a8] [com.apple.runningboard:ttl] [xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378])(501)>{vt
+2026-12-27 19:35:32.508 Df runningboardd[153:f6a8] [com.apple.runningboard:process] Removing process: [xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(
+2026-12-27 19:35:32.508 Df runningboardd[153:f6a8] [com.apple.runningboard:general] removeJobWithInstance called for identity without existing job [xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12888257300.1288
+2026-12-27 19:35:32.508 Df runningboardd[153:f6a8] [com.apple.runningboard:process] Removing assertions for terminated process: [xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59
+2026-12-27 19:35:32.524 Df runningboardd[153:f6a9] [com.apple.runningboard:ttl] Invalidating assertion 153-124-851 (target:[xpcservice<com.apple.quicklook.QuickLookUIService([xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanal
+2026-12-27 19:35:32.546 Df runningboardd[153:eaaa] [com.apple.runningboard:ttl] [xpcservice<com.apple.quicklook.QuickLookUIService([xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60
+2026-12-27 19:35:32.546 Df runningboardd[153:eaaa] [com.apple.runningboard:process] Removing process: [xpcservice<com.apple.quicklook.QuickLookUIService([xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.1288825730
+2026-12-27 19:35:32.546 Df runningboardd[153:eaaa] [com.apple.runningboard:general] removeJobWithInstance called for identity without existing job [xpcservice<com.apple.quicklook.QuickLookUIService([xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<
+2026-12-27 19:35:32.546 E  runningboardd[153:eb22] [com.apple.runningboard:general] RBSStateCapture remove item called for untracked item 153-160-831 (target:[app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(5
+2026-12-27 19:35:32.546 E  runningboardd[153:eb22] [com.apple.runningboard:general] RBSStateCapture remove item called for untracked item 153-124-849 (target:[xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12888
+2026-12-27 19:35:32.546 E  runningboardd[153:eb22] [com.apple.runningboard:general] RBSStateCapture remove item called for untracked item 153-124-826 (target:[app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(5
+2026-12-27 19:35:32.546 E  runningboardd[153:eb22] [com.apple.runningboard:general] RBSStateCapture remove item called for untracked item 153-160-832 (target:[app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(5
+2026-12-27 19:35:32.546 E  runningboardd[153:eb22] [com.apple.runningboard:general] RBSStateCapture remove item called for untracked item 153-160-827 (target:[app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(5
+2026-12-27 19:35:32.547 Df runningboardd[153:eaaa] [com.apple.runningboard:process] Removing assertions for terminated process: [xpcservice<com.apple.quicklook.QuickLookUIService([xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khi
+2026-12-27 19:35:32.563 Df launchservicesd[124:e5d7] [com.apple.runningboard:process] Hit the server for a process handle 1655faa100005f3a that resolved to: [app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(50
+2026-12-27 19:35:37.571 Df loginwindow[154:dc50] [com.apple.loginwindow.logging:TAL] -[PersistentAppsSupport saveLogoutPersistentState:finalSnapshot:] |      previouslyRunningApps: (
+        {
+        BackgroundState = 2;
+        BundleID = "org.khizanalibrary.app";
+        Hide = 0;
+        Path = "/Users/runner/work/_temp/lab/app-1/Khizana.app";
+    },
+        {
+        BackgroundState = 2;
+        BundleID = "com.apple.finder";
+        Hide = 0;
+        Path = "/System/Library/CoreServices/Finder.app";
+    }
+)
+2026-12-27 19:37:05.043 Df log[28399:110e8] [com.apple.log:] log run noninteractively, parent: 28385 (bash), args: 'log' 'show' '--last' '5m' '--predicate' 'process == "Khizana" OR eventMessage CONTAINS[c] "khizanalibrary" OR eventMessage CONTAINS "Khizana.app
+Retired
+localspeechrecognition-2026-12-15-045058.ips
+total 88552
+drwxr-xr-x@ 10 runner  staff       320 Dec 27 19:35 .
+drwxr-xr-x   3 runner  staff        96 Dec 27 19:35 ..
+-rw-r--r--@  1 runner  staff        61 Dec 27 19:35 device.kz
+drwxr-xr-x@ 17 runner  staff       544 Dec 27 19:35 library.idx
+-rw-r--r--@  1 runner  staff  42999808 Dec 27 19:35 library.sqlite
+-rw-r--r--@  1 runner  staff     32768 Dec 27 19:35 library.sqlite-shm
+-rw-r--r--@  1 runner  staff         0 Dec 27 19:35 library.sqlite-wal
+-rw-r--r--@  1 runner  staff   2269184 Dec 27 19:35 online.sqlite
+-rw-r--r--@  1 runner  staff     32768 Dec 27 19:35 online.sqlite-shm
+-rw-r--r--@  1 runner  staff         0 Dec 27 19:35 online.sqlite-wal
