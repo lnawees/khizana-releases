@@ -45,3 +45,24 @@ help: replace the use of the deprecated method
    |
 
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 2m 34s
+       Built application at: D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe
+        Info Patching D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe with bundle type information: nsis
+        Info Target: x64
+     Running makensis to produce D:\a\khizana-releases\khizana-releases\target\release\bundle\nsis\Khizana_1.1.0_x64-setup.exe
+    Finished 1 bundle at:
+        D:\a\khizana-releases\khizana-releases\target\release\bundle\nsis\Khizana_1.1.0_x64-setup.exe (18.28 MiB)
+
+
+real	2m56.120s
+user	0m0.106s
+sys	0m0.105s
+D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix: package 1.1.0.0, 21.1 MB
+Done Adding Additional Store
+Successfully signed: D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
+total 40292
+drwxr-xr-x 1 runneradmin 197121        0 Dec 27 18:29 .
+drwxr-xr-x 1 runneradmin 197121        0 Dec 27 18:20 ..
+-rw-r--r-- 1 runneradmin 197121 22073656 Dec 27 18:29 Khizana-1.1.0-store.msix
+-rw-r--r-- 1 runneradmin 197121      832 Dec 27 18:03 lab.cer
+-rwxr-xr-x 1 runneradmin 197121 19169393 Dec 27 18:29 site.exe
