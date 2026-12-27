@@ -45,3 +45,6 @@ memory: Khizana [22510]: 64-bit    Footprint: 123 MB (16384 bytes per page)     
 == edges
 ok   home: [1180,763] (6852 ms)
 ok   at home: nothing to go back to: page home (3427 ms)
+ok   a quick flick, 90 ms: ["STAYS","page"] (6185 ms)
+ok   a flick, 130 ms: ["STAYS","page"] (7597 ms)
+ok   an easy one, 260 ms: ["STAYS","page"] (8920 ms)
