@@ -28,7 +28,8 @@ await attempt('the age answers', async () => {
   const had = (await ask(`/v1/appInfos/${INFO}/ageRatingDeclaration`)).data;
   const a = {};
   for (const k of none) if (k in had.attributes) a[k] = 'NONE';
-  for (const k of ['advertising', 'gambling', 'healthOrWellnessTopics', 'lootBox', 'messagingAndChat', 'parentalControls', 'ageAssurance', 'unrestrictedWebAccess', 'userGeneratedContent']) if (k in had.attributes) a[k] = false;
+  for (const k of ['advertising', 'gambling', 'healthOrWellnessTopics', 'lootBox', 'messagingAndChat', 'parentalControls', 'ageAssurance', 'unrestrictedWebAccess', 'userGeneratedContent', 'socialMedia', 'socialMediaAgeRestricted', 'datingAndRelationships', 'sharedLocation']) if (k in had.attributes) a[k] = false;
+  // (what the newest questions take is not written yet in Apple's own pages: where one takes no «false», it is said)
   return (await ask(`/v1/ageRatingDeclarations/${had.id}`, 'PATCH', { data: { type: 'ageRatingDeclarations', id: had.id, attributes: a } })).data.attributes;
 });
 await attempt('whose content', async () => (await ask(`/v1/apps/${APP}`, 'PATCH', { data: { type: 'apps', id: APP, attributes: { contentRightsDeclaration: 'USES_THIRD_PARTY_CONTENT' } } })).data.attributes.contentRightsDeclaration);
