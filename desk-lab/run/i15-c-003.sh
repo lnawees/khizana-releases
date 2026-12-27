@@ -1,0 +1,4 @@
+# the mended copy: a book of 650 pages still stands at «جارٍ التصدير…»; what each process waits for now, every thread that is not idle
+for p in $(pgrep -f "Khizana.app/Khizana") $(pgrep -f com.apple.WebKit.WebContent); do echo "=== $p $(ps -o comm= -p $p | sed 's/.*\///') $(ps -o %cpu=,rss=,time= -p $p)"; sample $p 1 -file /tmp/s.txt >/dev/null 2>&1; grep -A45 "Thread_.*main-thread\|Thread_.*com.apple.main" /tmp/s.txt | cut -c1-190 | sed -n '1,45p'; echo "-- others"; grep -nE "KhizanaPlugin|printPages|print|Print|PDF" /tmp/s.txt | cut -c1-220 | head -40; done
+C=$(xcrun simctl get_app_container booted org.khizanalibrary.app data); find "$C" -name "*.pdf" -exec ls -la {} \; | awk '{print $5,$8,$NF}' | tail -30
+uptime; ls -la --time-style=full-iso /dev/null 2>/dev/null; cat $OUT/../b-003/exit.txt 2>/dev/null; pwd
