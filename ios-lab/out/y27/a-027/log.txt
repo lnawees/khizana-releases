@@ -67,3 +67,5 @@ memory: Khizana [1550]: 64-bit    Footprint: 103 MB (16384 bytes per page)     p
 08:23:15.506 ["resize","820x1123"]
 == taps
 ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (15442 ms)
+ok   the home page: {"taps":15,"slowest":436,"late":["BUTTON drawer ab-btn «القائمة» 436 ms"]} (14461 ms)
+ok   … lower: {"taps":12,"slowest":10} (11877 ms)
