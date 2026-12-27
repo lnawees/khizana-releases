@@ -85,3 +85,49 @@ com.facebook.WebDriverAgentRunner.xctrunner: 27038
 ok   Khizana: [820,1136,"touchsel android ios phone ptr-top"] (5478 ms)
 FAIL the tools, upright: page: actions[n] is not a function. (In 'actions[n](b)', 'actions[n]' is undefined) act@
 @
+FAIL the tools, on its side: page: actions[n] is not a function. (In 'actions[n](b)', 'actions[n]' is undefined) act@
+@
+ok   the home page's tools, on its side: {"all":5} (18474 ms)
+2 failed
+memory: Khizana [27167]: 64-bit    Footprint: 120 MB (16384 bytes per page)     phys_footprint: 120 MB     phys_footprint_peak: 136 MB com.apple.WebKit.WebContent [27256]: 64-bit    Footprint: 149 MB (16384 bytes per page) 
+07:46:33.761 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:46:36.595 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:46:36.600 ["warn","[TAURI] Couldn't find callback id 3622119323. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:47:47.126 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:49:08.509 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:49:50.386 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:08.651 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:10.830 ["resize","810x790"]
+07:51:15.981 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:51:18.052 ["resize","810x1060"]
+07:51:26.511 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:52:01.706 ["resize","810x790"]
+07:52:18.025 ["resize","810x1060"]
+07:52:26.651 ["resize","810x790"]
+07:52:53.534 ["resize","1080x382"]
+07:52:53.846 ["resize","1080x790"]
+07:53:02.366 ["resize","1080x382"]
+07:53:03.834 ["resize","1080x752"]
+07:53:34.309 ["resize","1080x382"]
+07:53:38.164 ["resize","1080x790"]
+07:54:08.649 ["resize","1080x382"]
+07:54:10.295 ["resize","1080x790"]
+07:54:23.093 ["resize","1080x382"]
+07:54:31.395 ["resize","1080x790"]
+07:54:52.190 ["resize","1080x382"]
+07:54:58.639 ["resize","1080x790"]
+07:55:31.215 ["resize","810x1060"]
+07:55:39.273 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:58:00.979 ["resize","810x740"]
+07:58:05.551 ["resize","810x959"]
+07:58:09.933 ["resize","810x740"]
+07:58:12.340 ["resize","810x740"]
+07:58:26.706 ["resize","810x790"]
+07:58:59.290 ["resize","1080x382"]
+07:58:59.929 ["resize","1080x382"]
+07:59:19.546 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+07:59:40.293 ["resize","810x921"]
+08:03:49.771 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1136 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:03:53.688 ["resize","1180x776"]
+08:04:13.590 ["resize","820x1136"]
+== monkey
