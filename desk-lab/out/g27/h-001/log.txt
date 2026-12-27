@@ -25,3 +25,18 @@ three swipes: reader | window - | reader undefined idx 0 of undefined | tabs 1 |
 ←: reader | window - | reader undefined idx 1 of undefined | tabs 1 | says - | keys true | 1440x860
 a word looked for: reader | window - | reader undefined idx 1 of undefined | tabs 1 | says - | keys true | 1440x860
 ⌘,: settings | window - | reader undefined idx 3 of undefined | tabs 1 | says - | keys true | 1440x860
+ended
+opened again: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+36560   E Khizana[7221:5469] (WebKit) WebContent[7240] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+9950   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (512 512) and format: (1)
+4546   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (416 512) and format: (1)
+3568   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (236 345) and format: (1)
+2388   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 512) and format: (0)
+1764   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (148 277) and format: (1)
+1412   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (236 344) and format: (1)
+1203   E Khizana[11134:7b75] (WebKit) WebContent[11179] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+1130   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (158 231) and format: (1)
+ 833   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (216 324) and format: (1)
+ 647   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (28 28) and format: (1)
+ 647   E Khizana[7221:5469] [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (242 32) and format: (1)
+03:32:01
