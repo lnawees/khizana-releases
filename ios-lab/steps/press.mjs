@@ -17,16 +17,18 @@ const Q = {
   small: [1, "label CONTAINS 'أعمال هذا اليوم' OR label BEGINSWITH 'الأحد،'", has('أعمال يوم الأحد')],
   large: [2, OCC, has('فتح خيبر')],
 };
+// (a part of a widget says where it stands in its widget: here is where each widget stands on an iPhone 17's screen)
+const AT = { button: [26.3, 90], occasion: [26.3, 90], read: [26.3, 290.7], pin: [26.3, 491.3], search: [26.3, 290.7], tool: [26.3, 290.7], small: [26.3, 90], large: [26.3, 90] };
 /** The first of them that stands on the screen, with its place. */
 async function seen(d, q, t = 40000) {
-  for (const id of await find(d, q, t) || []) { const r = await box(d, id); if (r.width > 8 && r.x >= 0 && r.x + r.width <= 1400 && r.y > 0) return r; }
+  for (const id of await find(d, q, t) || []) { const r = await box(d, id); if (r.width > 8 && r.x >= 0 && r.x + r.width <= 1400 && r.y >= 0) return r; }
   return null;
 }
 async function press(d, n) {
   const [page, q, there] = Q[n]; await onPage(d, page);
-  const r = await seen(d, q); if (!r) { await d.shot(`no-${n}`); throw new Error('not on the home screen'); }
+  const r = await seen(d, q), [ox, oy] = AT[n]; if (!r) { await d.shot(`no-${n}`); throw new Error('not on the home screen'); }
   console.log(`${n} at ${JSON.stringify(r)}`); const t0 = Date.now();
-  await d.tap(r.x + r.width / 2, r.y + Math.min(r.height / 2, 40)); await nap(1500);
+  await d.tap(ox + r.x + r.width / 2, oy + r.y + Math.min(r.height / 2, 40)); await nap(1500);
   const ok = await d.until(there, 60e3).then(() => true, () => false), ms = Date.now() - t0;
   await nap(1500); await d.shot(n); const s = await d.js(SEE);
   if (!ok) throw new Error(`opened something else: ${JSON.stringify(s)}`);
