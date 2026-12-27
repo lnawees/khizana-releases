@@ -50,3 +50,24 @@ memory: Khizana [98223]: 64-bit    Footprint: 110 MB (4096 bytes per page)     p
 02:25:41.101 ["resize","810x790"]
 == turnevents
 ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (8751 ms)
+ok   the settings: 
+  marked: b:استعادة نسخة احتياطية 0 37 1080 1944 1|settings|0|||||
+  turned: b:استعادة نسخة احتياطية 0 37 810 1362 1|settings|0|||||
+  back:   b:استعادة نسخة احتياطية 0 37 1080 1944 1|settings|0|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row marked
+    0 frame 1080 790 1080 1944 2734 | head 38 102 64 38px | row -
+    --- turned
+    5588 resize 810 1060 810 1674 2468 | head -228 -164 64 38px | row -
+    5593 scroll 810 1060 810 1408 2468 | head 38 102 64 38px | row -
+    5964 frame 810 1060 810 1362 2422 | head 0 56 56 0px | row -
+    6198 orientationchange 810 1060 810 1362 2422 | head 0 56 56 0px | row -
+    6318 scroll 810 1060 810 1674 2422 | head -312 -256 56 0px | row -
+    6319 frame 810 1060 810 1674 2422 | head -312 -256 56 0px | row -
+    6331 scroll 810 1060 810 1362 2422 | head 0 56 56 0px | row -
+    6335 frame 810 1060 810 1362 2422 | head 0 56 56 0px | row -
+    --- turned back
+    8984 resize 810 790 1080 1362 2704 | head 0 72 72 0px | row -
+    9082 frame 810 790 1080 1944 2734 | head -232 -168 64 38px | row -
+    9340 orientationchange 810 790 1080 1944 2734 | head -232 -168 64 38px | row -
+    9358 scroll 810 790 1080 1944 2734 | head -232 -168 64 38px | row -
+    9428 frame 1080 790 1080 1944 2734 | head 38 102 64 38px | row - (17737 ms)
