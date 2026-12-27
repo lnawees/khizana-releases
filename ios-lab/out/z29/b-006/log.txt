@@ -2,3 +2,5 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == leaves
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (14529 ms)
 ok   quran: [1000003442,"112682 347372","IN 1: 1123 library, count ٢٨ | 605: 1180 reader, drawn, count ٢٨","OUT 1: 1180 reader, drawn, count ٢٨ | 311: 1123 library, drawn, a page flies, count ٢٩ | 1249: 1123 library, count ٢٩"] (16432 ms)
+ok   quranagain: [1000003442,"116193 394319","IN 2: 1123 library, count ٢٩ | 328: 1180 reader, drawn, count ٢٩","OUT 0: 1180 reader, drawn, count ٢٩ | 304: 1123 library, drawn, a page flies, count ٣٠ | 1174: 1123 library, count ٣٠"] (15859 ms)
+ok   whole: ["مقتل الحسين","110472 510121","IN 0: 1123 library, count ٣٠ | 182: 1148 reader, count ٣٠","OUT 0: 1148 reader, count ٣٠ | 155: 1123 library, a page flies, count ٣١ | 788: 1123 library, count ٣١"] (15817 ms)
