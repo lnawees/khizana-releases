@@ -2195,3 +2195,51 @@ CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcs
 GenerateDSYMFile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app.dSYM /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana (in target 'khizana_iOS' from project 'khizana')
     cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
     /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana -o /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app.dSYM
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Khizana.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+ValidateEmbeddedBinary /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex -signing-cert - -info-plist-path /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Info.plist
+warning: The CFBundleVersion of an app extension ('1') must match that of its containing parent app ('1.1.0').
+
+RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-RegisterExecutionPolicyException /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+Validate /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /usr/bin/touch -c /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+note: Run script build phase 'Build Rust Code' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'khizana_iOS' from project 'khizana')
+** BUILD SUCCEEDED **
+
+Setting version of project khizana to: 
+    1.1.0.
+
+Also setting CFBundleVersion key (assuming it exists)
+
+Updating CFBundleVersion in Info.plist(s)...
+
+Updated CFBundleVersion in "khizana.xcodeproj/../khizana_iOS/Info.plist" to 1.1.0
+Updated CFBundleVersion in "khizana.xcodeproj/../widgets/Info.plist" to 1.1.0
+
+
+2026-12-27 14:17:04.625 xcodebuild[44549:329877] [MT] DVTAssertions: Warning in IDEFrameworks/IDEFoundation/Execution/RunDestinations/IDERunDestinationManager.m:1085
+Details:  There are multiple run destinations that support deployment for the current scheme; selecting anyObject: (
+    "<IDERunDestination:'Any iOS Device' sdk:iphoneos26.2 variant:iphoneos arch:undefined_arch>",
+    "<IDERunDestination:'Any iOS Simulator Device' sdk:iphonesimulator26.2 variant:iphonesimulator arch:undefined_arch>"
+)
+Object:   <IDERunDestinationManager: 0x600001822f70>
+Method:   -genericRunDestinationForRunDestination:scheme:schemeCommands:executionEnvironment:requiresSupportsArchiving:requiresDeploymentPlatformMatches:allowMultipleRunDestinationMatches:allowNoRunDestinationMatches:error:
+Thread:   <_NSMainThread: 0x600000f70280>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
