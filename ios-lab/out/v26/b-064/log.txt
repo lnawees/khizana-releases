@@ -84,3 +84,8 @@ ok   «كتبي» as covers: opens 164 | 38 304 62 171 19 2 9 17, 60 rows (1543 
 ok   «كتبي» as covers, thrown on and on: {"went":39996,"rows":528,"left":2662,"twice":0,"empty":0,"frames":459,"over34":73,"longest":373} (16573 ms)
 ok   «كتبي» as covers: the menu of a book down there: {"opens":"67 | 1 166 35 12 17 17 16 25","same":true,"moved":0} (1676 ms)
 ok   «كتبي» as a list: opens 89 | 4 97 82 47 4 18 17 16, 60 rows (1098 ms)
+ok   «كتبي» as a list, thrown on and on: {"went":40551,"rows":600,"left":2306,"twice":0,"empty":0,"frames":551,"over34":59,"longest":393} (16380 ms)
+ok   «كتبي» as a list: the menu of a book down there: {"opens":"55 | 2 214 16 28 34 20 13 15","same":true,"moved":0} (2031 ms)
+ok   «ملاحظاتي», a thousand notes: opens 185 | 3 119 19 14 22 16 14 15, 36 rows (1155 ms)
+ok   «ملاحظاتي», thrown on and on: {"went":45194,"rows":396,"left":671,"twice":0,"empty":0,"frames":444,"over34":41,"longest":250} (11722 ms)
+ok   «أضف كتباً» of a shelf: opens 138 | 8 189 99 102 53 36 11 17, 24 rows (1374 ms)
