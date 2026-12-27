@@ -169,3 +169,31 @@ ok   a long note: 60 (2232 ms)
 ok   its end tapped, again and again: {"bad":0,"of":10,"out":["right","right","right","right","right","right","right","right","right","right"]} (38647 ms)
 ok   as it was: 0 (5475 ms)
 all well
+memory: Khizana [62173]: 64-bit    Footprint: 125 MB (16384 bytes per page)     phys_footprint: 125 MB     phys_footprint_peak: 139 MB com.apple.WebKit.WebContent [62178]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== turnkeys
+ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (6388 ms)
+     13 f 810 1060 1500 cnull d2774 ch1060 touchsel and
+     13 RO HTML+app 810 1060 1500 cnull d2774 ch1060 touchsel and
+     333 f 810 1060 1500 c946,973 d2774 ch1060 ned titled
+     663 f 810 1060 1500 c946,973 d2774 ch740 ned titled
+     667 RO HTML 810 1060 1746 c700,727 d2774 ch740 ned titled
+     782 RESIZE 810 740 1746 c700,727 d2774 ch740 ned titled
+     783 f 810 740 1746 c700,727 d2774 ch740 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[700,727],"line":53,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":1746,"head2":true,"sight":"yes"} (5262 ms)
+     2888 f 810 740 0 c324,351 d487 ch382 ned titled
+     2890 RO HTML+app 810 740 0 c324,351 d487 ch382 ned titled
+     3070 RESIZE 810 382 1746 c-1356,-1329 d487 ch382 ned titled
+     3072 f 810 382 1746 c-1356,-1329 d487 ch382 ned titled
+     3293 f 1080 382 105 c285,312 d487 ch382 ned titled
+ok   on its side: {"on":true,"caret":[285,312],"line":53,"bar":[82,131],"head":102,"h":382,"vv":[0,382,1],"top":105,"head2":true,"sight":"yes"} (4380 ms)
+     7152 RESIZE 810 487 0 c2630,2657 d759 ch740 ned titled
+     7234 f 810 487 1746 c700,727 d2774 ch740 ned titled
+     7236 RO HTML+app 810 487 1746 c700,727 d2774 ch740 ned titled
+     7336 f 810 740 1746 c700,727 d2774 ch740 ned titled
+ok   upright: {"on":true,"caret":[700,727],"line":53,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":1746,"head2":true,"sight":"yes"} (3647 ms)
+ok   a letter typed: {"on":true,"caret":[700,727],"line":53,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":1746,"head2":true,"sight":"yes"} (1250 ms)
+     16189 RESIZE 810 487 0 c2630,2657 d759 ch740 ned titled
+     16291 f 810 487 1746 c700,727 d2774 ch740 ned titled
+     16292 RO HTML+app 810 487 1746 c700,727 d2774 ch740 ned titled
+     16491 f 810 740 1746 c700,727 d2774 ch740 ned titled
+ok   on its side and upright once more: [{"on":true,"caret":[285,312],"line":53,"bar":[82,131],"head":102,"h":382,"vv":[0,382,1],"top":105,"head2":true,"sight":"yes"},{"on":true,"caret":[700,727],"line":53,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":1746,"head2":true,"sight":"yes"}] (8261 ms)
