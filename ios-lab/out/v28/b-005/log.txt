@@ -68,3 +68,9 @@ FAIL as it was: one long page: not there: [data-act=menu] «الخط»
 2 failed
 memory: Khizana [37982]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [37985]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
 == hold
+ok   a book: 744 (10294 ms)
+ok   in the middle: ["لوط",203,{"s":"لوط","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4542 ms)
+ok   into it: {"s":"لوط","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"} (4761 ms)
+ok   in the middle, the page alone: ["عنه",216,{"s":"عنه","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4058 ms)
+ok   near the edge: ["وهب",367,{"s":"وهب","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4060 ms)
+ok   at the edge: ["وهب",380,{"s":"وهب","bar":1,"cls":"touchsel night paper-grey android ios wbar fixed sel-live sel-page"},""] (4174 ms)
