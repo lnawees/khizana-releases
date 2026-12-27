@@ -86,3 +86,10 @@ ok   the tool: ["press","work","book",1,750,364,"touchsel android ios phone"] (8
 ok   its names: [[["prmeta",220,89,131,[]],364,44],[["prmeta",220,165,207,[]],364,88]] (14439 ms)
 ok   and the book again: [[[-20,212,"block"]],364,88] (1885 ms)
 ok   a paper of one’s own size: [[["prmy",220,87,131,[]],364,884],[["prmy",220,68,112,[]],364,955]] (9735 ms)
+ok   a title’s words: [["ixword",220,68,158,[]],364,130] (8718 ms)
+ok   the first page again: touchsel android ios phone (1051 ms)
+all well
+memory: Khizana [37574]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [37599]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== sidephone
+ok   on its side: ["",{"size":[750,364],"look":"android ios phone ptr-top","wide":0,"off":[]}] (11840 ms)
+ok   the side menu: {"size":[750,364],"look":"android ios phone ptr-top drawer-open","wide":0,"off":[]} (2667 ms)
