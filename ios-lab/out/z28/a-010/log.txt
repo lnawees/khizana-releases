@@ -118,3 +118,6 @@ memory: Khizana [70342]: 64-bit    Footprint: 66 MB (16384 bytes per page)     p
 == late
 ok   Khizana: [1180,763,"touchsel plainnotes android ios has-rail wbar ptr-top"] (8903 ms)
 ok   home, come back to: asis: 420 420 98156 | long frames 8+238 259+29 504+33 890+27 (9841 ms)
+ok   mine, come back to: asis: 1500 296 116507 | long frames 5+127 132+123 255+35 290+35 (9627 ms)
+ok   today, come back to: asis: 0 0 93068 | long frames 1+64 65+192 257+25 283+26 309+31 (9231 ms)
+ok   all, come back to: asis: 2400 2400 109385 | long frames 13+128 141+56 197+47 244+47 403+36 (10004 ms)
