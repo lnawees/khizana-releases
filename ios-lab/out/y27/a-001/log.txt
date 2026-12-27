@@ -106,3 +106,11 @@ ok   «كتبي» as a list: the menu of a book down there: {"opens":"62 | 2 121
 ok   «ملاحظاتي», a thousand notes: opens 161 | 2 49 12 34 23 13 17 20, 36 rows (1068 ms)
 ok   «ملاحظاتي», thrown on and on: {"went":40548,"rows":360,"left":3087,"twice":0,"empty":0,"frames":460,"over34":31,"longest":188} (11239 ms)
 ok   «أضف كتباً» of a shelf: opens 103 | 2 110 61 81 40 35 7 16, 24 rows (1183 ms)
+ok   its list thrown: {"rows":480,"at":23145,"of":24961,"open":true} (10699 ms)
+ok   a tick there: {"ticked":true,"same":true,"moved":0} (1811 ms)
+ok   a word typed there: {"rows":1,"first":"كتاب في الفقه وأصوله، الرقم 1777","at":0,"focus":"shelfq","q":"1777"} (5520 ms)
+ok   closed: true (975 ms)
+all well
+memory: Khizana [44886]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [45229]: 64-bit    Footprint: 133 MB (16384 bytes per page) 
+== liststay
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (12830 ms)
