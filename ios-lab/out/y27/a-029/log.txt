@@ -7,3 +7,4 @@ ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأست
 ok   the buttons over an iPad's keyboard: [["قص@770","نسخ@724","لصق@678","غامق@212","مائل@166","تسطير@120","الانتقال لأعلى@74","الانتقال لأسفل@28"],["Bold",[212,844,22,49],"p:والسطر <b>الثالث</b> هنا start"],["Underline",[120,844,22,49],"p:والسطر <b><u>الثالث</u></b> هنا start"]] (10631 ms)
 ok   words pasted over chosen ones: ["والسطر","p:<b><u></u></b>دليل قاطع<b><u>الثالث</u></b> هنا start"] (5828 ms)
 ok   two lines pasted at the end: ["ثم",["p:<b><u></u></b>دليل قاطع<b><u>الثالث</u></b> هناسطر ملصق أول start","p:سطر ملصق ثان start"]] (7070 ms)
+ok   lines by the English keyboard's own return key: ["delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b",[true,true,true],7] (33874 ms)
