@@ -1,0 +1,9 @@
+ 9:09  up 5 mins, 1 user, load averages: 12.20 35.27 20.55
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 76.2  0.4   00:00 /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+ 35.8  0.7   00:00 npm     
+ 25.8  0.6   01:05 node rel/ios-lab/lab.mjs y28
+  5.2  0.2   04:38 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  4.5  1.0   01:38 /usr/libexec/ValidUpdater
+  4.3  0.3   03:30 /System/Library/PrivateFrameworks/PrivateCloudCompute.framework/privatecloudcomputed.app/Contents/MacOS/privatecloudcomputed
