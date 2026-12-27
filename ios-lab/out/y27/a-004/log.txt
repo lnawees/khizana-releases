@@ -10,3 +10,11 @@ ok   opens: 19240 ms (19240 ms)
 ok   place: {"y":32,"x":0,"width":820,"height":1123} (922 ms)
 ok   first screen: 1 (5039 ms)
 ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":321.53125,"width":444,"height":44,"top":321.53125,"right":632,"bottom":365.53125,"left":188}} (5747 ms)
+ok   type: قارئ (2374 ms)
+ok   go on: {"still":false,"ev":["touchstart@299 welname","touchend@347 welname","mousemove@765 welname y356","mousedown@768 welname y356","focusin@781 welname","mouseup@804 welname y356","click@804 welname y356","resize@1630 811","dom@6752 6","touchstart@8434 welgo","touchend@8498 welgo","mousemove@8501 welgo y705","mousedown@8502 welgo y705","change@8503 welname","focusout@8503 welname","mouseup@8505 welgo y705","click@8505 welgo y705","dom@8530 35","resize@8706 1123","dom@9882 37","dom@10959 2","dom@10983 1","dom@11147 1","dom@11148 1","dom@11149 1","dom@11164 1","dom@11171 1","dom@11192 1","dom@11193 2","dom@11193 1","dom@11193 2","dom@11193 1","dom@11193 1","dom@11194 1","dom@11194 1","dom@11194 1","dom@11194 1","dom@11195 1","dom@11310 1","dom@11349 1","dom@11352 1"]} (3605 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (3232 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (5708 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (7267 ms)
+all well
+memory: Khizana [50630]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [51289]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== home
