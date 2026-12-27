@@ -25,6 +25,8 @@ export default (d) => {
     for (const k of [1, 2, 3]) { await other(); await home(); await same(`another window and back, ${k}`, a); }
     if (flow) { await d.turn('PORTRAIT'); await nap(1800); await d.turn('LANDSCAPE'); await nap(2200); await same('turned upright and back', a, 6); }
     await other(); await letter(6); await home(); await same('larger letters chosen in the other', a, flow ? 5 : 40); await other(); await letter(-6); await home(); await same('and the size before', a, 5);
+    // (RDR-11: chosen in the book itself)
+    await letter(4); await same('larger letters chosen here', a, flow ? 5 : 60); await letter(4); await same('and larger', a, flow ? 5 : 60); await letter(-8); await same('and the size before', a, 5);
     await other(); await home(true); await same('the other closed', a, 5);
     await d.tapOn('[data-act=pdf]'); await nap(1500); await same('the PDF closed', first, 5, false);
     return was.splice(0).map((x) => x.join(' ')).join(' | ');
