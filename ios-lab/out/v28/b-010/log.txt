@@ -16,3 +16,51 @@ ok   the tools: {"size":[402,778],"letters":"1.25","wide":0,"over":[],"cut":[]} 
 ok   the prayers: {"size":[402,778],"letters":"1.25","wide":0,"over":[],"cut":[]} (2848 ms)
 ok   a prayer: {"size":[402,778],"letters":"1.25","wide":0,"over":[],"cut":[]} (2286 ms)
 ok   its lines: {"lines":373,"full":327,"past":0,"short":0,"most":[]} (20 ms)
+ok   the letters back: {"size":[402,778],"letters":"1","wide":0,"over":[],"cut":[]} (4363 ms)
+all well
+memory: Khizana [6731]: 64-bit    Footprint: 117 MB (16384 bytes per page)     phys_footprint: 117 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [6804]: 64-bit    Footprint: 155 MB (16384 bytes per page) 
+04:48:08.140 ["resize","750x220"]
+04:48:10.745 ["resize","750x364"]
+04:48:13.239 ["resize","750x220"]
+04:48:16.743 ["resize","750x364"]
+04:48:23.162 ["resize","750x220"]
+04:48:25.575 ["resize","750x364"]
+04:48:31.022 ["resize","750x220"]
+04:48:35.215 ["resize","750x364"]
+04:48:42.919 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:49:10.128 ["resize","750x220"]
+04:49:14.396 ["resize","750x364"]
+04:49:23.123 ["resize","750x220"]
+04:49:28.783 ["resize","750x364"]
+04:49:34.426 ["resize","750x220"]
+04:49:38.800 ["resize","750x364"]
+04:49:43.300 ["resize","750x220"]
+04:49:47.253 ["resize","750x364"]
+04:49:50.782 ["resize","750x220"]
+04:49:55.942 ["resize","750x364"]
+04:50:00.931 ["resize","750x220"]
+04:50:04.247 ["resize","750x364"]
+04:50:11.119 ["resize","750x220"]
+04:50:14.439 ["resize","750x364"]
+04:50:21.469 ["resize","750x220"]
+04:50:24.870 ["resize","750x364"]
+04:50:32.633 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:52:07.086 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:52:16.006 ["resize","402x778"]
+04:52:20.649 ["resize","750x364"]
+04:52:39.893 ["resize","402x778"]
+04:52:44.123 ["resize","750x364"]
+04:53:02.663 ["resize","402x778"]
+04:53:08.809 ["resize","750x364"]
+04:53:21.057 ["resize","402x778"]
+04:53:25.474 ["resize","750x364"]
+04:53:34.717 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:53:36.686 ["resize","402x778"]
+04:53:47.406 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:54:20.633 ["resize","402x504"]
+04:54:21.738 ["resize","402x599"]
+== wins
+ok   a book: 476 (9663 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5477 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid:  ٢ كتبي كتبي مقتل الحسين مقتل الحسين صفحة ٣٤ يشير عليه السّلام لمّا عرض الوليد البيعة فقال : « أيها الأمير إنّا أهل بيت النبوة ومعدن الرسالة ومختلف الملائكة بنا"]] (2465 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:مقتل الحسين مقتل الحسين صفحة ٣٤ يشير علي","winclose:","winto:مقتل الحسين صفحة ٣٤ يشير عليه السّلام لم"],["reader","٢","finger",[]]] (2464 ms)
