@@ -36,13 +36,14 @@ async function js(expression) {
   if (r.result?.exceptionDetails) throw new Error(r.result.exceptionDetails.exception?.description || 'js');
   return r.result?.result?.value;
 }
-const where = () => js(`return { head: [...document.querySelectorAll('h1,h2,.rt')].map((e)=>e.textContent.trim()).filter(Boolean).slice(0,3), focus: document.activeElement?.tagName, text: document.body.innerText.replace(/\\s+/g,' ').slice(0,160) }`);
+const where = () => (api < 31 ? soft('dumpsys activity activities').match(/mResumedActivity.*/)?.[0] || 'nothing' : js(`return { head: [...document.querySelectorAll('h1,h2,.rt')].map((e)=>e.textContent.trim()).filter(Boolean).slice(0,3), focus: document.activeElement?.tagName, text: document.body.innerText.replace(/\\s+/g,' ').slice(0,160) }`));
 const start = () => soft('monkey -p', PKG, '-c android.intent.category.LAUNCHER 1');
 let at = {};
 async function home(w, fresh = true) {
   if (w) { soft('am force-stop org.khizana.host'); execSync('adb logcat -c'); }
   sh('am start -n org.khizana.host/.Host', w ? `--es w ${w} --es pkg ${PKG} --ez fresh ${fresh}` : '');
   await sleep(4000);
+  if (w) { const bad = execSync('adb logcat -d', { encoding: 'utf8', maxBuffer: 9e7 }).split('\n').filter((l) => /Error inflating|RemoteViews.*(Exception|exceed)|AndroidRuntime|AppWidgetHostView: [a-z]+\.|KhizanaWidgets/.test(l)); if (bad.length) say('THE PHONE SAYS', bad.slice(0, 6).join('\n')); }
   if (w) { at = {}; for (const m of execSync('adb logcat -d -s KZHOST', { encoding: 'utf8' }).matchAll(/(at|bound)? ?(\w+Widget):(\d+)x(\d+) (bound \w+|\d+ \d+ \d+ \d+)/g)) { if (/bound/.test(m[5])) say(m[2], m[3], m[4], m[5]); else { const [x, y, ww, hh] = m[5].split(' ').map(Number); at[m[2]] = { x, y, w: ww, h: hh }; } } }
 }
 let top = 0; // (what stands over the host's page: the status bar)
@@ -80,6 +81,12 @@ await part('seed', async () => {
   soft('am force-stop', PKG); start(); await link(); await sleep(16000); shot('2-khizana');
   say('files', soft(`ls -la /data/data/${PKG}/files | head -30; find /data/data/${PKG} -path "*widget*" | head -40`));
 });
+if (api < 31) await part('given', async () => {
+  // this system's page engine (of 2020) can't draw Khizana's page: what the page would have handed over is put in its place
+  const own = soft(`stat -c %u:%g /data/data/${PKG}`).trim(), d = `/data/data/${PKG}/files/widgets`;
+  execSync(`adb push widget-lab/mac/state.json ${d}/state.json`); for (const f of fs.readdirSync('widget-lab/mac/covers')) execSync(`adb push widget-lab/mac/covers/${f} ${d}/${f}`, { stdio: 'ignore' });
+  sh(`chown -R ${own} ${d}; restorecon -R ${d}`); soft('am force-stop', PKG);
+});
 await part('four', async () => { await home(); await sleep(1500); shot('3-four-live'); await home(SETS.four); shot('3-four'); const s = soft('dumpsys window displays | grep -m1 -oE "mStatusBar.*|statusBars.*frame=\\[[^]]*\\]\\[[^]]*\\]"'); say('bars', s.trim()); });
 await part('sizes', async () => { for (const s of ['small', 'large', 'wide']) { await home(SETS[s]); shot(`4-${s}`); } });
 await part('ui', async () => { sh('uiautomator dump /sdcard/u.xml'); const x = sh('cat /sdcard/u.xml'); fs.writeFileSync(`${OUT}/ui.txt`, x.replace(/></g, '>\n<')); });
@@ -88,15 +95,15 @@ await part('presses', async () => {
   await home(SETS.four); sh('uiautomator dump /sdcard/u.xml'); const u = sh('cat /sdcard/u.xml');
   const b = u.match(/resource-id="android:id\/content"[^>]*bounds="\[(\d+),(\d+)\]/); top = b ? +b[2] : 0; say('top', top);
   for (const [n, w, x, y] of [['adiya-wall', 'AdiyaWidget', .75, .5], ['adiya-first', 'AdiyaWidget', .25, .2], ['adiya-button', 'AdiyaWidget', .25, .88], ['read', 'ReadWidget', .6, .5], ['pin', 'PinsWidget', .88, .3], ['search', 'SearchWidget', .5, .5]]) {
-    await home(); await press(w, x, y); await link(); await sleep(1500); say('PRESS', n, JSON.stringify(await where())); shot(`5-${n}`);
+    await home(); await press(w, x, y); if (api > 30) await link(); await sleep(1500); say('PRESS', n, JSON.stringify(await where())); shot(`5-${n}`);
   }
 });
 await part('cold', async () => {
   for (const [n, w, x, y] of [['cold-button', 'AdiyaWidget', .25, .88], ['cold-search', 'SearchWidget', .5, .5]]) {
-    await home(SETS.four); soft('am force-stop', PKG); await sleep(1500); await press(w, x, y); await link(); await sleep(6000); say('COLD', n, JSON.stringify(await where())); shot(`6-${n}`);
+    await home(SETS.four); soft('am force-stop', PKG); await sleep(1500); await press(w, x, y); if (api > 30) await link(); await sleep(6000); say('COLD', n, JSON.stringify(await where())); shot(`6-${n}`);
   }
 });
-await part('dark', async () => {
+if (api > 30) await part('dark', async () => {
   await js(`localStorage.setItem('khizana.night','true'); return 1`); soft('am force-stop', PKG); start(); await link(); await sleep(12000); await home(SETS.four); shot('7-night-look');
   await js(`localStorage.setItem('khizana.night','false'); return 1`).catch(() => link()); soft('am force-stop', PKG); start(); await link(); await js(`localStorage.setItem('khizana.night','false'); return 1`); soft('am force-stop', PKG); start(); await link(); await sleep(12000);
 });
