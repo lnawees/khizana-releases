@@ -1,0 +1,28 @@
+ 0:53  up 4 mins, 1 user, load averages: 12.64 34.34 19.35
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    14039.
+Pages active:                                 179829.
+Pages inactive:                               160769.
+Pages speculative:                             19375.
+Pages throttled:                                   0.
+Pages wired down:                              57359.
+Pages purgeable:                                 702.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner            3238  16.6  0.8 436131248  56144   ??  R<   12:53AM   0:06.46 node rel/ios-lab/lab.mjs v27
+root               503  14.7  0.7 435975456  52704   ??  Us   12:49AM   0:02.86 /usr/sbin/spindump
+root               126  11.2  0.4 435308704  29760   ??  Ss   12:49AM   0:07.64 /usr/libexec/opendirectoryd
+root               114   7.4  0.7 435330816  48688   ??  Ss   12:49AM   0:17.33 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+root                90   5.6  0.2 435267792  13600   ??  Ss   12:49AM   0:08.37 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+_mds_stores        550   3.7  1.6 439996912 120128   ??  Ss   12:50AM   0:28.00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root                 1   2.4  0.3 435245648  19616   ??  Ss   12:49AM   0:10.25 /sbin/launchd
+root              1062   2.3  0.6 436643152  42016   ??  S<   12:50AM   0:04.84 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd900955122
+root               135   1.7  0.4 435306384  31232   ??  Ss   12:49AM   0:10.60 /usr/libexec/dasd
+runner            3930   1.5  0.3 435325936  22192   ??  U    12:53AM   0:00.09 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            3057   1.5  0.4 435396544  28672   ??  U    12:53AM   0:00.82 /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+root               148   1.5  0.1 435264496   3760   ??  Ss   12:49AM   0:01.55 /usr/sbin/notifyd
+runner            3925   1.4  0.3 435266256  18832   ??  S    12:53AM   0:00.10 /usr/libexec/biomesyncd
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
