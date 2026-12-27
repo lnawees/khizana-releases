@@ -9,3 +9,48 @@ memory: Khizana [16610]: 64-bit    Footprint: 62 MB (16384 bytes per page)     p
 ok   Khizana: [1180,763,"touchsel night plainnotes android ios has-rail wbar ptr-top"] (7421 ms)
 ok   prayer: a passage in the middle: [0,"to",8263,165485,"11 8263 held"] (19110 ms)
 ok   settings: a section far down: [0,"to",970,176441,"107 970 held"] (7930 ms)
+ok   matn: another page from far down one: [1204,"to",0,130800,"81 0 held"] (22993 ms)
+ok   home (4238 ms)
+all well
+memory: Khizana [17765]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [17874]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+10:51:16.788 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+10:51:44.927 ["resize","820x1148"]
+10:51:47.069 ["resize","820x1123"]
+10:51:52.515 ["resize","1180x763"]
+10:54:24.395 ["resize","1180x366"]
+10:54:28.408 ["resize","1180x788"]
+10:54:34.824 ["resize","1180x391"]
+10:54:36.595 ["resize","1180x788"]
+10:54:39.501 ["resize","1180x763"]
+10:54:42.568 ["resize","820x1123"]
+11:19:14.199 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:19:40.570 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:21:09.216 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:22:31.554 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:06.268 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:25:18.756 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:25:50.629 ["resize","1180x788"]
+11:26:04.201 ["resize","1180x391"]
+11:26:04.289 ["resize","1180x788"]
+11:26:05.533 ["resize","1180x391"]
+11:26:08.161 ["resize","1180x763"]
+11:27:13.223 ["resize","1180x788"]
+11:27:15.732 ["resize","1180x763"]
+11:27:51.316 ["resize","820x1123"]
+11:28:14.944 ["resize","1180x763"]
+11:29:14.695 ["resize","820x1123"]
+11:29:45.504 ["resize","820x1148"]
+11:29:55.345 ["resize","820x1123"]
+11:30:20.260 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:30:42.015 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:31:04.780 ["resize","820x1123"]
+11:31:08.321 ["resize","820x1123"]
+11:31:11.107 ["resize","820x1148"]
+11:31:17.946 ["resize","820x1123"]
+11:31:38.878 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:31:41.536 ["resize","820x1148"]
+11:32:10.894 ["resize","820x1123"]
+11:32:14.742 ["resize","820x1148"]
+11:55:30.910 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:55:43.722 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+== late
