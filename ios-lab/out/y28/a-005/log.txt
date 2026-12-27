@@ -78,3 +78,6 @@ memory: Khizana [28856]: 64-bit    Footprint: 86 MB (16384 bytes per page)     p
 11:56:58.130 ["warn","[TAURI] Couldn't find callback id 2420868474. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
 11:58:20.645 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 == late
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (13559 ms)
+ok   home, come back to: asis: 420 420 95888 | long frames 13+282 295+33 561+142 711+33 (8888 ms)
+ok   mine, come back to: asis: 1500 289 83937 | long frames 5+60 65+69 152+25 (9852 ms)
