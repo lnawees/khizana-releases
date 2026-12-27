@@ -113,3 +113,51 @@ ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":4062,"
 ok   the folders, a new one by its box: {"button":[490,504],"folders":["دروس الأصول"]} (10332 ms)
 FAIL words of a book, put in a note: not there: main [data-act=open] «»
 FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
+ok   as it was: the notes taken out: 0 (4674 ms)
+2 failed
+memory: Khizana [40475]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [40489]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== pull
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (6413 ms)
+ok   a long note, a line in its middle: {"on":true,"caret":[276,303],"line":21,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1500,"head2":true,"sight":"yes"} (5740 ms)
+     1 f 402 504 1500 c276,303 ned titled
+     2671 f 402 504 1496 c280,307 ned titled
+     2702 f 402 504 1492 c284,311 ned titled
+     2718 f 402 504 1483 c293,320 ned titled
+     2750 f 402 504 1473 c303,330 ned titled
+     2790 f 402 504 1469 c307,334 ned titled
+     2801 f 402 504 1459 c317,344 ned titled
+     2817 f 402 504 1454 c322,349 ned titled
+     2851 f 402 504 1444 c332,359 ned titled
+     2868 f 402 504 1438 c338,365 ned titled
+     2900 f 402 504 1428 c348,375 ned titled
+     2937 f 402 504 1418 c358,385 ned titled
+     2968 f 402 504 1407 c369,396 ned titled
+     2985 f 402 504 1402 c374,401 ned titled
+     3001 f 402 504 1397 c379,406 ned titled
+     3018 f 402 504 1392 c384,411 ned titled
+     3041 f 402 504 1387 c389,416 ned titled
+     3069 f 402 504 1382 c394,421 ned titled
+     3085 f 402 504 1377 c399,426 ned titled
+     3101 f 402 504 1367 c409,436 ned titled
+     3135 f 402 504 1362 c414,441 ned titled
+     3151 f 402 504 1353 c423,450 ned titled
+     3168 f 402 504 1348 c428,455 ned titled
+     3185 f 402 504 1344 c432,459 ned titled
+     3203 f 402 504 1339 c437,464 ned titled
+     3217 f 402 504 1335 c441,468 ned titled
+     3234 f 402 504 1331 c445,472 ned titled
+     3267 f 402 504 1327 c449,476 ned titled
+     3284 f 402 504 1321 c455,482 ned titled
+     3317 f 402 504 1315 c461,488 ned titled
+     3351 f 402 504 1312 c464,491 ned titled
+     3409 f 402 504 1310 c466,493 ned titled
+     3556 f 402 504 1308 c468,495 ned titled
+     4206 RESIZE 402 598 1215 c561,588 ned titled
+     4206 f 402 598 1215 c561,588 ned titled
+     4499 RESIZE 402 620 1193 c583,610 ned titled
+     4499 f 402 620 1193 c583,610 ned titled
+     4835 RESIZE 402 687 1126 c650,677 ned titled
+     4835 f 402 687 1126 c650,677 ned titled
+     5076 RESIZE 402 734 1128 c648,675 ned titled
+     5076 f 402 734 1128 c648,675 ned titled
+ok   pulled down slowly to the foot of the screen: filmed: [94109,{"on":true,"caret":[648,675],"line":21,"bar":[56,103],"head":56,"h":734,"vv":[0,734,1],"top":1128,"head2":true,"sight":"yes"}] (9933 ms)
