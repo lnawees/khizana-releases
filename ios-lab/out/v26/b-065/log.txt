@@ -110,3 +110,9 @@ An error was encountered processing the command (domain=com.apple.CoreSimulator.
 Unable to lookup in current state: Shutdown
 
 FAIL place: Failed to parse URL from http://127.0.0.1:8100undefined/element
+FAIL first screen: Command failed: xcrun simctl io 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE screenshot --type=jpeg /tmp/lab/out/b-065/phone-03-first.jpg
+Note: No display specified. Defaulting to display: F5CABE61-3668-4400-AE62-1B7F34356D87 (screenID: 1, name: LCD)
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=60):
+The operation couldn’t be completed. Timeout waiting for screen surfaces
+Timeout waiting for screen surfaces
+
