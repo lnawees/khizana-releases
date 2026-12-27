@@ -61,3 +61,7 @@ ok   on its side: ["",[750,364,"touchsel android ios phone ptr-top"]] (8888 ms)
 all well
 memory: Khizana [42570]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [42574]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
 == pressbox
+ok   the tool: ["press","work","book",1,750,364,"touchsel android ios phone"] (8922 ms)
+ok   its names: [[["prmeta",220,89,131,[]],364,44],[["prmeta",220,89,131,[]],364,88]] (14541 ms)
+ok   and the book again: [[[-20,212,"block"]],364,88] (2131 ms)
+FAIL a paper of one’s own size: empty: the box is out of sight -57,-13 of 220; typed: the box is out of sight -57,-13 of 220 [{"box":"prmy","size":16,"h":220,"vh":220,"vtop":0,"zoom":1,"page":1028,"at":[-57,-13],"v":"٢٠"},{"box":"prmy","size":16,"h":220,"vh":220,"vtop":0,"zoom":1,"page":1028,"at":[-57,-13],"v":"٢٠"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":1221,"page":1028,"fixed":0}]
