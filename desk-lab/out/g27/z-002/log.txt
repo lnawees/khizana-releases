@@ -1,0 +1,91 @@
+12839   00:07 /Users/runner/work/_temp/lab/plain
+12878   00:07 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+12945   00:06 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+12978   00:05 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+0, 31, 1440, 860
+app 41: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) | frames in 1.5 s 92 | visible | body rgb(249, 250, 251) 1 | app 1 | 1
+1
+1
+13513   00:13 /Users/runner/work/_temp/lab/app-41/Khizana.app/Contents/MacOS/Khizana
+13532   00:12 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+13534   00:12 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+0, 31, 1440, 860
+app 40: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) | frames in 1.5 s 92 | visible | body rgb(249, 250, 251) 1 | app 1 | 1
+1
+1
+14117   00:14 /Users/runner/work/_temp/lab/app-40/Khizana.app/Contents/MacOS/Khizana
+14139   00:13 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+14141   00:13 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+36560   E Khizana (WebKit) WebContent[7240] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+9950   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (512 512) and format: (1)
+4546   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (416 512) and format: (1)
+3568   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (236 345) and format: (1)
+2388   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 512) and format: (0)
+1764   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (148 277) and format: (1)
+1412   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (236 344) and format: (1)
+1306   E Khizana (WebKit) WebContent[11179] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+1130   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (158 231) and format: (1)
+ 833   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (216 324) and format: (1)
+ 647   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (28 28) and format: (1)
+ 647   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (242 32) and format: (1)
+ 588   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (148 302) and format: (1)
+ 581   E Khizana (WebKit) WebContent[12248] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+ 525   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (84 758) and format: (0)
+ 512   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (512 138) and format: (1)
+ 479   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 88) and format: (1)
+ 479   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1356 758) and format: (1)
+ 429   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (10 512) and format: (1)
+ 366   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (371 512) and format: (1)
+ 360   E Khizana [com.apple.WebKit:Layers] WebContent[11179] IOSurface creation failed for size: (512 512) and format: (1)
+ 343   E com.apple.WebKit.Networking [com.apple.network:] nw_path_necp_check_for_updates Failed to copy updated result (22)
+ 287   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (88 39) and format: (1)
+ 287   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (148 39) and format: (1)
+ 287   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1176 10) and format: (1)
+ 286   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (16 18) and format: (1)
+ 286   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1590 215) and format: (1)
+ 267   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (236 339) and format: (1)
+ 266   E Khizana (WebKit) WebContent[14139] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+ 256   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (416 138) and format: (1)
+ 247   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (6 347) and format: (1)
+ 246   E Khizana [com.apple.WebKit:Layers] WebContent[12248] IOSurface creation failed for size: (148 277) and format: (1)
+ 236   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (146 205) and format: (1)
+ 232   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (112 46) and format: (1)
+ 221   E Khizana [com.apple.WebKit:Layers] WebContent[14139] IOSurface creation failed for size: (1440 860) and format: (0)
+ 220   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (6 53) and format: (1)
+ 197   E com.apple.WebKit.Networking [com.apple.network:] nw_utilities_port_for_string Unable to convert "tauri" to port: nodename nor servname provided, or not known
+ 180   E Khizana [com.apple.WebKit:Layers] WebContent[11179] IOSurface creation failed for size: (416 512) and format: (1)
+ 174   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (216 325) and format: (1)
+ 145   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 822) and format: (0)
+ 140   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 860) and format: (1)
+ 135   E Khizana [com.apple.WebKit:Layers] WebContent[11179] IOSurface creation failed for size: (158 231) and format: (1)
+ 133   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 860) and format: (0)
+ 128   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (148 205) and format: (1)
+ 128   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 138) and format: (0)
+ 122   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (30 30) and format: (1)
+ 122   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (17 758) and format: (1)
+ 122   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (17 646) and format: (1)
+ 122   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1035 68) and format: (1)
+ 120   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (147 205) and format: (1)
+ 119   E Khizana (WebKit) WebContent[13532] IOSurface creation failed. IOSurface open failed: e00002e2 (likely sandbox violation)
+ 118   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (148 212) and format: (1)
+ 117   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (19 21) and format: (1)
+ 112   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (144 192) and format: (1)
+ 111   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1280 512) and format: (0)
+ 110   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (20 21) and format: (1)
+ 110   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (150 212) and format: (1)
+ 110   E Khizana [com.apple.WebKit:Layers] WebContent[13532] IOSurface creation failed for size: (1440 860) and format: (0)
+ 104   E Khizana [com.apple.WebKit:Layers] WebContent[7240] IOSurface creation failed for size: (1440 1821) and format: (1)
+  99   E com.apple.WebKit.Networking [com.apple.defaults:cfprefsd] Couldn't open <private> due to No such file or directory
+/Library/Logs/DiagnosticReports:
+gtar_2026-12-27-032630_sat12-bq152-05bf8642-a378-4ccb-b6a1-6cebafe4fd96-AE904FC0E5CB.diag
+shutdown_stall_2026-12-16-130745_Ankas-Virtual-Machine.shutdownStall
+mds_stores_2026-12-16-125943_Ankas-Virtual-Machine.diag
+ditto_2026-12-16-125714_Ankas-Virtual-Machine.diag
+curl_2026-12-16-125306_Ankas-Virtual-Machine.diag
+ExcUserFault_nsattributedstringagent-2026-12-16-125223.ips
+bsdtar_2026-12-16-125052_Ankas-Virtual-Machine.diag
+shutdown_stall_2026-12-16-125007_Ankas-Virtual-Machine.shutdownStall
+STExtractionService.privileged_2026-12-16-124412_Ankas-Virtual-Machine.diag
+STExtractionService.privileged_2026-12-16-123236_Ankas-Virtual-Machine.diag
+unxip_2026-12-16-123102_Ankas-Virtual-Machine.diag
+03:33:34
