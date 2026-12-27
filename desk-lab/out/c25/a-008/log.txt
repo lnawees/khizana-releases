@@ -30,3 +30,8 @@ D:\a\_temp\lab\out\a-008\15.png 1920x1080
 D:\a\_temp\lab\out\a-008\3-after-calm.png 1920x1080
 == Esc, ←: reader | tabs 1 | page 13 | keys true | box - | page begun 58 s ago
 FAILED "لم يُقرأ أي ملف من ملفات هذا الكتاب."
+NEVER: return !!document.querySelector(".pdfpane canvas")
+nothing there: .pdfpane .pdfbody
+== a PDF in the hand: reader | tabs 1 | page 13 | keys true | box - | page begun 100 s ago
+D:\a\_temp\lab\out\a-008\4-pdf.png 1920x1080
+== Ctrl+T: reader | tabs 1 | page 13 | keys true | box - | page begun 103 s ago
