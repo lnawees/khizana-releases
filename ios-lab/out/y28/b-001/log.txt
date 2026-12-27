@@ -151,3 +151,12 @@ all well
 memory: Khizana [71749]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [71900]: 64-bit    Footprint: 89 MB (16384 bytes per page) 
 == opening
 ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (10090 ms)
+     from 659: 0 f 659 vv0 head38 page-557 2389 | 541 click 659 vv0 head38 page-557 2389 | 565 scroll 0 vv0 head38 page102 862
+     from 659: 0 f 659 vv0 head38 page-557 2389 | 180 click 659 vv0 head38 page-557 2389 | 193 scroll 0 vv0 head38 page102 862
+     from 659: 0 f 659 vv0 head38 page-557 2389 | 1741 click 659 vv0 head38 page-557 2389 | 1759 scroll 0 vv0 head38 page102 862
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14267 ms)
+     from 503: 0 f 503 vv0 head38 page-401 2389 | 200 click 503 vv0 head38 page-401 2389 | 216 scroll 0 vv0 head38 page102 985
+     from 503: 0 f 503 vv0 head38 page-401 2389 | 210 click 503 vv0 head38 page-401 2389 | 221 scroll 0 vv0 head38 page102 985
+     from 503: 0 f 503 vv0 head38 page-401 2389 | 1712 click 503 vv0 head38 page-401 2389 | 1722 scroll 0 vv0 head38 page102 985
+ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14018 ms)
+ok   «الكتب» far down, then a book: nothing to tap (2816 ms)
