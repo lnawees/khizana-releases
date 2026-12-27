@@ -53,3 +53,8 @@ memory: Khizana [60126]: 64-bit    Footprint: 118 MB (16384 bytes per page)     
 12:25:01.763 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 12:25:11.789 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
 == side
+ok   on its side: ["",[1080,790,"touchsel android ios ptr-top has-rail wbar"]] (10280 ms)
+all well
+memory: Khizana [63331]: 64-bit    Footprint: 116 MB (16384 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 142 MB com.apple.WebKit.WebContent [63351]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== winheld
+ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (6751 ms)
