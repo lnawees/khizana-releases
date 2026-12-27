@@ -367,8 +367,16 @@ jobs:
                   ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for v in (ios, mac) if v for w in far(v, 'appStoreVersionLocalizations') if w.get('description')), {})
                   FOUR = ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'); new = next((b for b in l if b['processingState'] == 'VALID'), None)
                   print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| what a page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
-                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   g = next((g['id'] for g in sets if not g['attributes'].get('isInternalGroup')), None)
+                  # (a further person, while a copy of theirs is being looked over or was let in: only put among them, nothing else is touched)
+                  look = lambda b: {x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])}
+                  theirs = {x['id'] for x in (quiet(f'/v1/betaGroups/{g}/relationships/builds', limit='200') or {}).get('data', [])} if g else set()
+                  has = [b['version'] for b in l if b['id'] in theirs and look(b) & {'WAITING_FOR_REVIEW', 'IN_REVIEW', 'APPROVED'}]
+                  print('the others have, or wait for, copy:', has or 'none')
+                  if has and not dry:
+                      if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+                      groups(); sys.exit()
+                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   if not g: g = must('a group of others', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Outside testers', 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
                   if not (quiet(f'/v1/apps/{APP}/betaAppLocalizations') or {}).get('data'):
                       must('what the trial is', why('/v1/betaAppLocalizations', {'data': {'type': 'betaAppLocalizations', 'attributes': {'locale': words['locale'], 'description': words['description'], 'feedbackEmail': 'support@khizanalibrary.org', 'marketingUrl': 'https://khizanalibrary.org', 'privacyPolicyUrl': 'https://khizanalibrary.org/privacy'}, 'relationships': {'app': app}}}))
