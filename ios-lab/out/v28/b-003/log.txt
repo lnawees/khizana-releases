@@ -15,3 +15,52 @@ ok   read by scrolling, 0 px on: flow 0 12 31 104 | the PDF opened 12 25 101 by 
 ok   read by scrolling, 260 px on: flow 260 12 420 25 | the PDF opened 12 420 25 by 0 13 | another window and back, 1 12 420 25 by 0 13 | another window and back, 2 12 420 25 by 0 13 | another window and back, 3 12 420 25 by 0 13 | turned upright and back 12 420 25 by 0 13 | larger letters chosen in the other 12 420 25 by 0 13 | and the size before 12 420 25 by 0 13 | larger letters chosen here 12 420 25 by 0.3 13 | and larger 12 420 26 by 0.9 13 | and the size before 12 420 26 by 0.9 13 | the other closed 12 420 25 by 0 13 | the PDF closed 12 420 25 by 0 0 (51177 ms)
 ok   read page by page, 0 px on: page 0 12 31 131 | the PDF opened 12 25 101 by -29.7 13 | another window and back, 1 12 25 101 by 0 13 | another window and back, 2 12 25 101 by 0 13 | another window and back, 3 12 25 101 by 0 13 | larger letters chosen in the other 12 18 115 by 13.4 13 | and the size before 12 25 101 by 0 13 | larger letters chosen here 12 22 110 by 8.9 13 | and larger 12 18 119 by 17.8 13 | and the size before 12 25 101 by 0 13 | the other closed 12 25 101 by 0 13 | the PDF closed 12 31 131 by 0 0 (39781 ms)
 ok   read page by page, 120 px on: page 120 12 31 26 | the PDF opened 12 25 26 by 0.3 13 | another window and back, 1 12 25 26 by 0 13 | another window and back, 2 12 25 26 by 0 13 | another window and back, 3 12 25 26 by 0 13 | larger letters chosen in the other 12 18 27 by 0.4 13 | and the size before 12 25 26 by 0 13 | larger letters chosen here 12 22 26 by -0.1 13 | and larger 12 18 26 by -0.2 13 | and the size before 12 25 26 by 0 13 | the other closed 12 25 26 by 0 13 | the PDF closed 12 31 26 by 0 0 (43420 ms)
+ok   left upright: 1 (4719 ms)
+ok   their books taken out: 8 (740 ms)
+all well
+memory: Khizana [69787]: 64-bit    Footprint: 110 MB (16384 bytes per page)     phys_footprint: 110 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [69797]: 64-bit    Footprint: 592 MB (16384 bytes per page) 
+02:37:34.248 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:38:13.855 ["resize","820x811"]
+02:38:15.088 ["resize","820x1123"]
+02:38:16.465 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:38:38.909 ["resize","1180x763"]
+02:38:47.735 ["resize","820x1123"]
+02:39:12.696 ["resize","1180x763"]
+02:39:20.480 ["resize","820x1123"]
+02:39:41.929 ["resize","1180x763"]
+02:39:49.772 ["resize","820x1123"]
+02:40:01.732 ["resize","1180x763"]
+02:40:06.901 ["resize","820x1123"]
+02:40:19.557 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:40:33.179 ["resize","1180x763"]
+02:40:40.289 ["resize","820x1123"]
+02:40:59.047 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:41:30.130 ["resize","820x1123"]
+02:41:33.520 ["resize","1180x763"]
+02:42:25.006 ["resize","820x1123"]
+02:42:28.229 ["resize","1180x763"]
+02:44:22.876 ["resize","820x1123"]
+02:44:32.458 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:45:37.710 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:46:17.562 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:47:06.688 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:47:18.362 ["resize","1180x763"]
+02:47:23.754 ["resize","820x1123"]
+02:47:44.903 ["resize","1180x763"]
+02:47:50.045 ["resize","820x1123"]
+02:48:08.844 ["resize","1180x763"]
+02:48:13.777 ["resize","820x1123"]
+02:48:25.274 ["resize","1180x763"]
+02:48:29.680 ["resize","820x1123"]
+02:48:41.072 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:49:03.870 ["resize","820x1123"]
+02:49:06.188 ["resize","1180x763"]
+02:49:55.404 ["resize","820x1123"]
+02:49:57.530 ["resize","1180x763"]
+02:51:49.147 ["resize","820x1123"]
+== reader
+ok   open a book: {"ms":419,"at":"م١ / ٣٩٦ | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو"} (11491 ms)
+ok   its lines: {"lines":252,"stretched":73,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3736 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين أبو مخنف الأزدي (ت","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص م١٢ ","jumpclose:إخفاء «عُد إلى ص م١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٣٩٦","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (31 ms)
+ok   down slowly: {"frames":122,"worst":105,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2195 ms)
+ok   down with a flick: {"frames":205,"worst":66,"late":5,"from":277,"to":2054,"back":0,"backBy":0,"big":[]} (3550 ms)
