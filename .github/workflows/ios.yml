@@ -96,6 +96,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/news"
           echo "${{ inputs.sha }}" > "$RUNNER_TEMP/news/commit.txt"
           for f in app/release-notes/next.md "$RUNNER_TEMP/left.txt"; do if [ -f "$f" ]; then cp "$f" "$RUNNER_TEMP/news/"; fi; done
+          # (a version's own commit has them under its number: UPD-6)
+          v="app/release-notes/$(node -p 'require("./app/src-tauri/tauri.conf.json").version').md"
+          if [ ! -s app/release-notes/next.md ] && [ -f "$v" ]; then cp "$v" "$RUNNER_TEMP/news/next.md"; fi
       - uses: actions/upload-artifact@v4
         with:
           name: khizana-ios-news
