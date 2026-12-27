@@ -340,3 +340,47 @@ ok   downloads: {"off":[],"wide":0,"top":0} (6899 ms)
 ok   news: {"off":[],"wide":0,"top":0} (7165 ms)
 ok   settings: {"off":[],"wide":0,"top":0} (8704 ms)
 ok   settings to its end: {"off":[],"wide":0,"top":1407} (7760 ms)
+ok   add: {"off":[],"wide":0,"top":0} (6937 ms)
+all well
+memory: Khizana [3255]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [3260]: 64-bit    Footprint: 133 MB (16384 bytes per page) 
+03:24:57.515 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:24:57.620 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:24:57.621 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:24:57.634 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:05.035 ["resize","1180x763"]
+03:25:06.160 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.262 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.355 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.429 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.506 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.606 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.701 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.775 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:15.511 ["resize","820x1123"]
+03:25:17.025 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.178 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.343 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.427 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.562 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.694 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:28.932 ["resize","1180x763"]
+03:25:43.095 ["resize","820x1123"]
+03:25:55.454 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:26:00.435 ["resize","820x811"]
+03:26:04.385 ["resize","820x1123"]
+03:26:06.574 ["resize","820x811"]
+03:26:10.585 ["resize","820x1123"]
+03:26:16.202 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:27:33.827 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:28:55.183 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:29:13.785 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,59,33,{\"w\":820,\"head\":false,\"page\":\"59\",\"k\":\"o\",\"o\":44,\"y\":26.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:29:31.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:29:51.029 ["hidden","490x1123","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5378,\"n\":11,"]
+03:29:56.282 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"o
+03:30:18.513 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,7,-60,{\"w\":820,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":120.015625}],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ا
+03:30:25.215 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:30:35.727 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:30:44.412 ["hidden","490x1123","{\"run\":1798342232535,\"list\":[{\"at\":[1,0,7,-60,{\"w\":820,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":120.015625}],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:30:49.910 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342232535,\"list\":[{\"at\":[1,0,7,-60,{\"w\":820,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":120.015625}],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:30:57.193 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+ 3:32  up  1:14, 1 user, load averages: 27.81 34.17 44.17
