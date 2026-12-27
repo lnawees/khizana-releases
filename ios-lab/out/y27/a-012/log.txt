@@ -6,3 +6,10 @@ khizana 38e82d6 PLAT-17, WIN-5: whatever was kept of what stood open, it never s
 /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == began
+ok   with which frame the shade begins: [{"told":2007,"drawn":2022,"frames":[[2090,2091],[2213,2213],[2228,2229],[2230,2231],[2251,2252],[2284,2285]],"starts":[["Animation","dialog typ",null],["Animation","overlay enter",null]]},{"told":2996,"drawn":3005,"frames":[[3005,3006],[3018,3018],[3034,3034],[3051,3051],[3068,3068],[3084,3084]],"starts":[["Animation","overlay enter",3005],["Animation","dialog typ",3005]]},{"told":3981,"drawn":3987,"frames":[[3993,3993],[4001,4002],[4017,4018],[4034,4034],[4051,4051],[4067,4068]],"starts":[["Animation","dialog typ",3993],["Animation","overlay enter",3993]]},{"told":4961,"drawn":4968,"frames":[[4969,4969],[4984,4984],[5001,5001],[5018,5018],[5034,5034],[5051,5051]],"starts":[["Animation","overlay enter",4962],["Animation","dialog typ",4962]]}] (17238 ms)
+all well
+memory: Khizana [52999]: 64-bit    Footprint: 50 MB (16384 bytes per page)     phys_footprint: 50 MB     phys_footprint_peak: 66 MB com.apple.WebKit.WebContent [53385]: 64-bit    Footprint: 87 MB (16384 bytes per page) 
+== strips
+ok   Khizana: 1 (7131 ms)
+ok   the home page: {"top":[],"foot":"80 places, 80 beside #f9fafb"} (5237 ms)
+ok   the side menu: {"top":[[61,62,"#9ca0a6","#94989f"],[62,63,"#9ca0a6","#90959b"],[64,100,"#9ca0a6","#ffffff"]],"foot":"54 places, 54 beside #9ca0a6"} (4555 ms)
