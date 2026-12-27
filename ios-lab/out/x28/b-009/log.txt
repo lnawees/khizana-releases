@@ -106,3 +106,8 @@ memory: Khizana [66987]: 64-bit    Footprint: 76 MB (16384 bytes per page)     p
 09:33:49.818 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 09:35:01.901 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 == boxes
+ok   a book, at a page of text: 778 (18729 ms)
+ok   a word marked: ["الأفضل",{"marks":[["ann-hl","الأفضل","var(--hl-green)"]],"sel":"","over":""}] (5677 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","الأفضل","var(--hl-green)"]],"sel":"","over":"لون التظليل «الأفضل» إضافة ملاحظة إزالة التظليل "} (2509 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","الأفضل","var(--hl-blue)"]],"sel":"","over":""}] (2677 ms)
+ok   a note written: ["الدفين","BODY",[{"box":"noteval","size":15,"h":504,"vh":504,"vtop":0,"zoom":1,"page":0,"at":[277,430],"win":[178,504],"btn":[448,490],"v":""},{"box":"noteval","size":15,"h":504,"vh":504,"vtop":0,"zoom":1,"page":0,"at":[277,430],"win":[178,504],"btn":[448,490],"v":"يراجع هذا الموضع في الكافي"},{"h":778,"vh":778,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-hl","الأفضل","var(--hl-blue)"],["ann-note","الدفين",""]],"sel":"","over":""}] (12290 ms)
