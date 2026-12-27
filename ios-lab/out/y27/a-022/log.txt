@@ -17,3 +17,21 @@ ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (20303 
      2238 RO HTML 820 811 1783 c772,799 d2786 ch811 ned titled
      2333 f 820 811 1783 c772,799 d2786 ch811 ned titled
 ok   a long note, a line in its middle: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (5557 ms)
+     3151 f 820 811 0 c393,420 d590 ch451 ned titled
+     3151 RO HTML+app 820 811 0 c393,420 d590 ch451 ned titled
+     3526 RESIZE 1180 366 0 c393,420 d590 ch366 ned titled
+     3527 f 1180 366 0 c393,420 d590 ch366 ned titled
+     3531 RO HTML 1180 366 0 c308,335 d590 ch366 ned titled
+     3666 f 1180 366 0 c308,335 d590 ch366 ned titled
+ok   on its side: {"on":true,"caret":[308,335],"line":55,"bar":[121,170],"head":102,"h":366,"vv":[0,366,1],"top":0,"head2":true,"sight":"yes"} (4176 ms)
+FAIL upright: 0: not turned; 1: not turned; 2: not turned
+     7268 f 1180 366 1868 c687,714 d2786 ch726 ned titled
+     7271 RO HTML+app 1180 366 1868 c687,714 d2786 ch726 ned titled
+     7553 RESIZE 820 811 1868 c687,714 d2786 ch811 ned titled
+     7553 f 820 811 1868 c687,714 d2786 ch811 ned titled
+     7555 RO HTML 820 811 1783 c772,799 d2786 ch811 ned titled
+     7595 f 820 811 1783 c772,799 d2786 ch811 ned titled
+     7603 f 820 811 1868 c687,714 d2786 ch811 ned titled
+     7619 f 820 811 1830 c725,752 d2786 ch811 ned titled
+     7654 f 820 811 1783 c772,799 d2786 ch811 ned titled
+ok   a letter typed: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (1267 ms)
