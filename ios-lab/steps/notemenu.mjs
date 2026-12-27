@@ -57,7 +57,7 @@ export default (d) => [
   ...[['at the head of a line', 'السطر'], ['in the middle of a line', 'مطلقا'], ['at the end of a line', 'هنا']].map(([where, word]) => [`words pasted over a word ${where}: the spaces beside it stay`, async () => {
     const LINE = `const l = [...document.querySelectorAll('.ned > .nb')].map((b) => b.textContent.replace(/\\u00a0/g, ' ')); return l.find((x) => x.includes(${JSON.stringify('WORD')}))`;
     execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'دليل قاطع', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } });
-    const was = await d.js(LINE.replace('WORD', word)), want = was.replace(word, 'دليل قاطع'), c = await choose(d, word), m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
+    const was = await d.js(LINE.replace('WORD', word)), c = await choose(d, word), want = was.replace(c.trim() || word, 'دليل قاطع') /* (two taps take «والسطر» whole) */, m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
     const now = await d.js(LINE.replace('WORD', 'دليل قاطع')); await d.js(`const l = [...document.querySelectorAll('.ned > .nb')].find((b) => b.textContent.includes('دليل قاطع')); return l.innerHTML`);
     if (now !== want) throw new Error(`${m} | chosen «${c}» | «${was}» became «${now}», not «${want}»`);
     // (one step back, as the reader asks for it: the note's own «تراجع» on every device, and an iPad's keyboard's. The word chosen is there again, and nothing
