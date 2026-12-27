@@ -209,3 +209,26 @@ inNames@tauri://localhost/js/morph.js:15:28
 render@tauri://localhost/js/app.js:283:26
 @
 @tauri://localhost/js/lab-hook.js:23:55
+ok   the settings: at the head استعادة نسخة احتياطية,13.1,2012,50,at the end | turned 477.6 (490.7,1339,50,at the end) | turned back 0 (13.1,2012,50,at the end) (21086 ms)
+ok   closed: 8 (795 ms)
+3 failed
+memory: Khizana [81799]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [81826]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:40:50.905 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:43:35.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:16.504 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:33.946 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:09.870 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:22.029 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:55.971 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:48:11.169 ["resize","1180x763"]
+09:48:54.636 ["resize","820x1123"]
+09:49:32.111 ["resize","1180x763"]
+09:50:18.519 ["REJECTED","nameNow@tauri://localhost/js/notes.js:146:191\nlistHead@tauri://localhost/js/notes.js:234:186\nviewNotes@tauri://localhost/js/notes.js:293:17\n@tauri://localhost/js/app.js:283:76\ninNames@tauri://localhost/js/morph.js:15:28\nrender@tauri://localhost/js/app.js:283:26\nreread@tauri://localhost/js/notes.js:41:33"]
+09:50:28.990 ["resize","820x1123"]
+09:50:36.575 ["resize","1180x763"]
+ 9:50  up 46 mins, 1 user, load averages: 26.36 62.59 158.77
