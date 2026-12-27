@@ -1,0 +1,12 @@
+ 9:09  up 5 mins, 1 user, load averages: 14.40 36.87 20.84
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 27.5  0.6   00:53 node rel/ios-lab/lab.mjs y28
+ 21.5  0.5   03:04 /var/folders/5n/5t77mfb93jd7q8v9s6f0dn0m0000gn/T/provjobd1830953560
+  7.1  0.2   04:26 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  5.2  0.1   00:00 git fetch -q --deepen=80 origin claude/project-thread-6phqo4
+  5.2  0.1   00:00 /opt/homebrew/opt/git/libexec/git-core/git-remote-https origin https://github.com/lnawees/khizana
+  4.7  0.8   03:02 /Users/runner/actions-runner/cached/bin/Runner.Worker spawnclient 143 146
+  3.7  0.1   00:00 /opt/homebrew/opt/git/libexec/git-core/git remote-https origin https://github.com/lnawees/khizana
+  3.5  0.3   04:30 /sbin/launchd
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/aarch64-apple-ios-sim/release
