@@ -11,3 +11,9 @@ ok   word: found far down its page: [["مقتل الحسين",6,"تسعمائة"
 ok   word2: in another book: [["نفس المهموم في مصيبة سيدنا الحسين المظلوم",6,"لشيعية"],57341,"1: library, 5 covers, 5 made anew | 168: 8 pages, 0 px empty | 247: 10 pages, 0 px empty | 426: 14 pages, 0 px empty"] (7405 ms)
 ok   title: a book opened at its beginning: ["مقتل الحسين",57066,"1: library, 5 covers, 5 made anew | 53: 1 pages, 0 px empty | 129: 6 pages, 0 px empty"] (7303 ms)
 ok   Khizana started anew: 5 (6406 ms)
+ok   the tools' covers, the first time after a start: [51976,"18: soon, 5 covers, 0 made anew | 188: soon, 5 covers, 1 made anew | 238: soon, 5 covers, 2 made anew | 305: soon, 5 covers, 3 made anew | 371: soon, 5 covers, 4 made anew | 421: soon, 5 covers, 5 made anew"] (6835 ms)
+ok   and from the home page again: [47708,"14: soon, 5 covers, 5 made anew"] (7759 ms)
+ok   home (2342 ms)
+all well
+memory: Khizana [73083]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 83 MB com.apple.WebKit.WebContent [73117]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== winheld
