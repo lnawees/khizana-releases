@@ -378,3 +378,10 @@ memory: Khizana [64759]: 64-bit    Footprint: 78 MB (16384 bytes per page)     p
 09:04:58.307 ["resize","820x811"]
 09:06:40.287 ["resize","820x1123"]
 == home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب","wins:١","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib:القرآن الكريم كتاب الله تبارك ","adiya:الأدعية والأعمال والزيارات","homeklib:العروة الوثقى (نسخة 41 تعليقة)","homeklib:المنهج في علم الأصول تقريراً ل","homeklib:مباحث الألفاظ تقريراً لأبحاث ا","homeklib:موسوعة المعارف الفاطمية الشيخ ","homeklib:وجود الله بين العلم والمنهج ال","soon:عرض الكل","qtool:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر","press:المطبعة","homenewall:عرض الكل","homeklib:الأزهار الأرجية الشيخ فرج آل ع","homeklib:الرياض البديعة في أصول الدين و","homeklib:تاريخ مكة المشرفة والمسجد الحر","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:سيرتنا وسنتنا الشيخ عبد الحسين","homeklib:تمام نهج البلاغة السيد صادق ال","homeklib:رجال حول أهل البيت: من الإمام ","ownall:عرض المزيد"]} (14171 ms)
+ok   a slow drag down the page: {"frames":166,"worst":45,"late":1,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (2824 ms)
+ok   a flick: {"frames":190,"worst":30,"late":0,"from":469,"to":537,"back":0,"backBy":0,"big":[]} (3185 ms)
+ok   a flick back: {"frames":190,"worst":27,"late":0,"from":537,"to":0,"back":0,"backBy":0,"big":[]} (3185 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (40 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1123","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية جديد","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات ١","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"]} (3228 ms)
+ok   the menu goes by a tap beside it: false (1108 ms)
