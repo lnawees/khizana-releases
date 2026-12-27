@@ -140,7 +140,9 @@ export class Device {
 /** Runs the steps one by one, telling each: a step that fails is told and the next goes on. */
 export async function steps(d, list) {
   let bad = 0;
-  for (const [name, f] of list) {
+  const part = process.env.PART && new RegExp(process.env.PART); // (only those parts of a step, with its first and its last)
+  for (const [i, [name, f]] of list.entries()) {
+    if (part && i && i < list.length - 1 && !part.test(name)) continue;
     const t = Date.now();
     try { const v = await f(); console.log(`ok   ${name}${v === undefined ? '' : `: ${typeof v === 'string' ? v : JSON.stringify(v)}`} (${Date.now() - t} ms)`); }
     catch (e) { bad++; console.log(`FAIL ${name}: ${e.message}`); try { await d.shot(`fail-${name.replace(/[^\w]+/g, '-').slice(0, 30)}`); } catch { /* no picture */ } }
