@@ -1,0 +1,9 @@
+khizana 4cba05362 Every place of the page brought in sight has its bars at once, and «الكتب» stands still (PLAT-17, KLIB-50)
+built /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== side
+ok   on its side: ["",[1080,790,"touchsel android ios fixed wbar"]] (12889 ms)
+all well
+memory: Khizana [68224]: 64-bit    Footprint: 100 MB (16384 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [68314]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== jumps
+ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4647 ms)
