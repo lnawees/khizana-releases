@@ -29,3 +29,16 @@ FAIL thrown down from page 20: {"frames":624,"settles":[[18914,-1,-9633]],"back"
 FAIL and up: {"frames":451,"settles":[[20474,-1.1,4723]],"back":[["from rest",17042,-63,-63]],"lost":0,"pauses":[[10676,1053,-4],[5892,1018,-57],[15201,994,-75],[4766,991,-486],[9530,990,-42],[6895,922,-1]],"far":-8438,"worst":1053,"many":16}
 FAIL thrown down from page 70: {"frames":574,"settles":[],"back":[["from rest",875,131,131]],"lost":0,"pauses":[[10774,634,438],[12129,589,1],[11414,557,10],[12742,536,1],[8785,518,9],[9350,494,2]],"far":12735,"worst":634,"many":24}
 FAIL and up: {"frames":479,"settles":[],"back":[["from rest",2753,-63,-63],["from rest",13620,-63,-63]],"lost":0,"pauses":[[7485,767,-40],[11163,712,-39],[11990,705,-8],[12798,678,-1],[4713,662,-10],[9049,647,-1]],"far":-8207,"worst":767,"many":16}
+FAIL book 1: not there: [data-act=drawer] «»
+FAIL thrown down from page 20: page: null is not an object (evaluating 'S.reader.part') @
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL and up: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL thrown down from page 110: page: null is not an object (evaluating 'S.reader.part') @
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL and up: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
