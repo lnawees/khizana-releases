@@ -196,3 +196,13 @@ memory: Khizana [19723]: 64-bit    Footprint: 97 MB (16384 bytes per page)     p
 08:44:09.266 ["resize","402x504"]
 08:44:11.209 ["resize","402x778"]
 == notebook
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (7553 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","notenew:ملاحظة جديدة"],"past":[]} (2182 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[146,192],"line":0,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"} (3698 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"}] (1746 ms)
+ok   bold, by the bar, the keyboard up: {"kept":true,"h":504,"html":"قال الأستاذ <b>إنه حجة</b> مطلقا"} (3022 ms)
+ok   a list, a heading, a thing to tick: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo:مراجعة الدرس","todo:كتابة التقرير"],{"on":true,"caret":[371,403],"line":6,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"}] (6442 ms)
+ok   every line begins at the right: 7 (21 ms)
+ok   saved by itself: {"title":"درس اليوم","lines":7,"bold":"{\"r\":[{\"x\":\"قال الأستاذ \"},{\"b\":1,\"x\":\"إنه حجة\"},{\"x\":\" مطلقا\"}],\"t\":\"p\"}"} (944 ms)
+ok   the keyboard away, then a tick by a finger: no keyboard: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo+:مراجعة الدرس","todo:كتابة التقرير"],{"typing":"touchsel android ios phone","h":778,"was":778}] (3478 ms)
+ok   «رجوع»: the list (or, side by side, as it was): {"acts":["drawer:القائمة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","noteopen:درس اليوم ٨:٤٤ ص قال الأستاذ إ","notedots:خيارات «درس اليوم»","notenew:ملاحظة جديدة"],"past":[],"view":"notes"} (1240 ms)
