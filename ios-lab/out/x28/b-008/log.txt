@@ -73,3 +73,7 @@ memory: Khizana [26784]: 64-bit    Footprint: 80 MB (16384 bytes per page)     p
 ok   open a book: {"ms":497,"at":"١ / ٢٥٨ | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا"} (15763 ms)
 ok   its lines: {"lines":313,"stretched":417,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3754 ms)
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:لواعج الأشجان السيد محسن الأمي","aboutbook:عن الكتاب","wins:٣ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٢٥٨","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (17 ms)
+ok   down slowly: {"frames":128,"worst":154,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2392 ms)
+ok   down with a flick: {"frames":203,"worst":84,"late":4,"from":277,"to":2032,"back":0,"backBy":0,"big":[]} (3579 ms)
+ok   and five more, one after the other: {"frames":587,"worst":348,"late":24,"from":2032,"to":14031,"back":0,"backBy":0,"big":[[33,264],[64,272],[144,188],[217,310],[311,276]]} (13685 ms)
+ok   where: ? | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا (1061 ms)
