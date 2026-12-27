@@ -6,3 +6,12 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:57:03 ok   opens: {"view":"library","history":0,"w":412,"h":842,"bar":58} (6110 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
