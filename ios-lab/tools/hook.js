@@ -3,6 +3,8 @@
   const d = Math.min(screen.width, screen.height) < 600 ? 'phone' : 'pad', H = 'http://127.0.0.1:9200', nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
   const send = (p, b) => fetch(`${H}${p}?d=${d}`, { method: 'POST', body: JSON.stringify(b) }).catch(() => {});
   window.__t0 = performance.now();
+  // (every place the page is put at by the program, ios.js's own word to the browser too: told among what the step `opening` writes down)
+  { const own = window.scrollTo; window.scrollTo = function (...a) { const y = Math.round(scrollY), r = own.apply(window, a); if (window.__op) window.__op.push(`${Math.round(performance.now() - (window.__op0 || 0))} PUT ${y}>${Math.round(scrollY)}`); return r; }; }
   // (the first page, drawing by drawing in its first four seconds: when, whether the letters are here, where each of its parts stands)
   { const L = window.__first = []; let last = ''; const look = () => { const m = document.querySelector('main'), at = m ? [...m.children].map((e) => Math.round(e.getBoundingClientRect().top + scrollY)).join(' ') : ''; if (at && at !== last) { last = at; L.push([Math.round(performance.now()), document.fonts.check('600 16px "IBM Plex Sans Arabic"', 'ا'), m.className, at]); } if (performance.now() < 4000) requestAnimationFrame(look); }; requestAnimationFrame(look); }
   // (USE-2: a copy under test is nobody's: it reports nothing)

@@ -18,13 +18,13 @@ const film = async (d, name, move) => {
   try { execFileSync('avconvert', ['--preset', 'Preset1280x720', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); } catch { return `no film: ${fs.readFileSync(say, 'utf8').trim().slice(-200)}`; }
   fs.rmSync(say); fs.rmSync(f); return fs.statSync(f.replace('.mp4', '-small.mp4')).size;
 };
-const REC = `const t0 = performance.now(), L = window.__op = []; let was = ''; const top = (s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return r ? Math.round(r.top) : null; };
+const REC = `const t0 = window.__op0 = performance.now(), L = window.__op = []; let was = ''; const top = (s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return r ? Math.round(r.top) : null; };
   const put = (w) => { const s = [Math.round(scrollY), 'vv' + Math.round(visualViewport.offsetTop), 'head' + top('header.top'), 'page' + top('main'), document.documentElement.scrollHeight].join(' '); if (w === 'f' && s === was) return; was = s; L.push(Math.round(performance.now() - t0) + ' ' + w + ' ' + s); };
   window.__opoff?.(); let on = true; const f = () => { if (!on) return; put('f'); requestAnimationFrame(f); }; f(); const sc = () => put('scroll'), ck = () => put('click'); addEventListener('scroll', sc, true); addEventListener('click', ck, true); window.__opoff = () => { on = false; removeEventListener('scroll', sc, true); removeEventListener('click', ck, true); }; return 1`;
 /** \`go\`: how the scrolled page is come to; \`on\`: what is tapped there. */
 const CURE = `if (!window.__cure) { window.__cure = 1; let left = null; addEventListener('click', () => { left = { y: scrollY, t: performance.now() }; }, true);
   addEventListener('scroll', () => { if (!left || left.y < 2 || performance.now() - left.t > 900 || Math.abs(scrollY - left.y) >= 1 || document.querySelector('.overlay')) return; window.__op?.push(Math.round(performance.now()) + ' PUT BACK from ' + Math.round(scrollY)); scrollTo(0, 0); }, true); } return 1`;
-const once = async (d, name, go, on, times = 3) => {
+const once = async (d, name, go, on, times = +(process.env.TIMES || 3)) => {
   const out = [];
   if (process.env.TRY) { name += '-cured'; await d.js(CURE); }
   for (let k = 0; k < times; k++) {
@@ -35,7 +35,7 @@ const once = async (d, name, go, on, times = 3) => {
     if (k === times - 1) await film(d, name, async () => { await d.tap(c.x, c.y); await nap(900); }); else { await d.tap(c.x, c.y); await nap(1100); }
     const l = await d.js('window.__opoff(); return window.__op'), v = await d.js(`${P} return S.view + (S.dialog ? ' ' + (S.dialog.kind || S.dialog.type || 'window') : '') + (document.querySelector('.bigcover, .bc') ? ' cover' : '')`); out.push(`from ${c.top}: ${l.join(' | ')} -> ${v}`);
   }
-  out.forEach((o) => console.log('     ' + o.slice(0, 900)));
+  out.forEach((o) => console.log('     ' + o.slice(0, 1400)));
   const lost = out.filter((o) => /head-\d/.test(o)).length;
   return `${lost} of ${times} with the head out of sight for a frame`;
 };
