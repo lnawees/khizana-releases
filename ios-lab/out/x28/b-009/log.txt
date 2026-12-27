@@ -41,3 +41,8 @@ ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoo
 ok   the sheet pulled a little and let go: true (1899 ms)
 FAIL download it: not there: [data-act=dobundle] «نزّل»
 ok   until every book is here: [[60,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20027 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (9042 ms)
+1 failed
+memory: Khizana [63579]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 80 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [63592]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":533,"at":"١ / ٣٥٨ | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا"} (18735 ms)
