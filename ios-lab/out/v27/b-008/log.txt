@@ -6,3 +6,9 @@ ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (18772 ms)
 FAIL «كتبي» as covers: moved: turned, turned back, three books came over it, two on their way, and none of it | at the head 50184,107,15445,184 | turned 4259 (4366,13882,184) | turned back 3644 (3751,11801,184) | three books came over it 3644 (3751,11801,187) | two on their way 3644 (3751,12167,187) | and none of it 3644 (3751,11801,184)
 FAIL «كتبي» as a list: moved: turned, turned back, three books came over it, two on their way, and none of it | at the head 50187,1,14307,187 | turned 15037 (15038,0,187) | turned back 14307 (14308,0,187) | three books came over it 14535 (14536,0,190) | two on their way 14737 (14738,0,190) | and none of it 14307 (14308,0,187)
 ok   «ملاحظاتي»: at the head 50003:7113,110,14491,113 | turned 0 (110,14525,113) | turned back 0 (110,14491,113) (18232 ms)
+ok   the settings: at the head المؤلفون والمحققون والتصنيفات,64,1277,36 | turned 6 (70,1439,36) | turned back 0 (64,1277,36) (17695 ms)
+ok   closed: 2 (1317 ms)
+2 failed
+memory: Khizana [93535]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [93570]: 64-bit    Footprint: 166 MB (16384 bytes per page) 
+== turnevents
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10266 ms)
