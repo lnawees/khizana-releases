@@ -1,0 +1,146 @@
+# PLAT-18 (Ali, 2026-12-26: «start building the Mac and Windows versions of the app, so you can submit them to be available on Mac
+# Store and Microsoft Windows Store»): Khizana for a Mac, built from a commit of lnawees/khizana for Apple's processors and
+# Intel's, and sent to App Store Connect, where it waits in TestFlight for the testers chosen there. It is never submitted to the
+# Mac App Store from here: that is pressed by hand in App Store Connect, after the copy was tried.
+# Started by hand: Actions › mac › Run workflow, with the commit and a number higher than the last one's of a Mac. With no
+# number it builds only and sends nothing; that run's id, given as «archive» with a number later, signs and sends the app it
+# built, in minutes. «look» signs it and lets Apple look at it, and sends nothing.
+#
+# Secrets of this repository, as ios.yml's: SOURCE_TOKEN (read lnawees/khizana), and APPLE_API_KEY, the text of the
+# AuthKey_….p8 file of App Store Connect (access «Admin», which Apple's cloud signing asks for). ASC_KEY_ID and ASC_ISSUER_ID below
+# only name that key: they open nothing without it.
+# The logs here are public; no secret is shown in them.
+name: mac
+run-name: "mac ${{ inputs.build || 'unsent' }} ${{ inputs.sha }}"
+
+on:
+  workflow_dispatch:
+    inputs:
+      sha:
+        description: "Commit of lnawees/khizana to build"
+        required: true
+      build:
+        description: "This copy's number, higher than the last one's (empty: it is built, and sent nowhere)"
+        required: false
+      look:
+        description: "Only sign it and let Apple look at it; nothing is sent"
+        type: boolean
+        default: false
+      archive:
+        description: "Instead of building: the id of a run here that built this commit in the last days"
+        required: false
+      mac:
+        description: "GitHub's Mac to build on (the Intel one when the others are all taken)"
+        type: choice
+        options: [macos-26, macos-26-intel]
+        default: macos-26
+
+permissions:
+  contents: read
+
+concurrency:
+  group: mac-${{ inputs.sha }}
+  cancel-in-progress: false
+
+env:
+  ASC_KEY_ID: "T7VBHWK5D6"
+  ASC_ISSUER_ID: "a72b9606-4145-4b98-a878-45ea0e709675"
+  APPLE_TEAM: 9SLM8659ZA
+  CARGO_TERM_COLOR: never
+
+jobs:
+  build:
+    if: inputs.archive == ''
+    runs-on: ${{ inputs.mac }}
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ inputs.sha }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - name: Build it
+        working-directory: app
+        run: |
+          npm ci --no-audit --no-fund
+          npx tauri build --ci --no-sign --bundles app --target universal-apple-darwin
+          APP=../target/universal-apple-darwin/release/bundle/macos/Khizana.app
+          lipo -archs "$APP/Contents/MacOS/"*
+          du -sh "$APP"
+          tar -czf "$RUNNER_TEMP/khizana-mac.tgz" -C "$(dirname "$APP")" Khizana.app -C "$PWD" macos
+      - uses: actions/upload-artifact@v4
+        with:
+          name: khizana-mac
+          path: ${{ runner.temp }}/khizana-mac.tgz
+          compression-level: 0
+          retention-days: 7
+
+  send:
+    needs: build
+    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' }}
+    runs-on: macos-26-intel
+    timeout-minutes: 60
+    permissions:
+      actions: read
+    env:
+      BUILD: ${{ inputs.build }}
+      LOOK: ${{ inputs.look }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: khizana-mac
+          path: ${{ runner.temp }}
+          run-id: ${{ inputs.archive || github.run_id }}
+          github-token: ${{ github.token }}
+      - name: Its number
+        working-directory: ${{ runner.temp }}
+        run: |
+          if ! [[ "$BUILD" =~ ^[0-9]+$ ]]; then echo "::error::the copy's number is not a number: $BUILD"; exit 1; fi
+          tar -xzf khizana-mac.tgz
+          bash macos/archive.sh Khizana.app khizana.xcarchive "$BUILD"
+      - name: Sign it and send it to TestFlight
+        working-directory: ${{ runner.temp }}
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          case "$KEY" in *"BEGIN PRIVATE KEY"*) ;; *) echo "::error::No APPLE_API_KEY secret here, or it is not the text of the .p8 file"; exit 1 ;; esac
+          mkdir -p ~/.appstoreconnect/private_keys
+          P8=~/.appstoreconnect/private_keys/AuthKey_$ASC_KEY_ID.p8
+          trap 'rm -f "$P8"' EXIT
+          (umask 077; printf '%s\n' "$KEY" | tr -d '\r' > "$P8")
+          cat > export.plist <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>teamID</key><string>$APPLE_TEAM</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+            <key>uploadSymbols</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath khizana.xcarchive -exportPath out -exportOptionsPlist export.plist \
+            -allowProvisioningUpdates -authenticationKeyPath "$P8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
+          PKG=$(ls out/*.pkg | head -1)
+          [ -n "$PKG" ] || { echo "::error::no .pkg came out"; exit 1; }
+          pkgutil --check-signature "$PKG" | head -4
+          pkgutil --expand-full "$PKG" pkg
+          APP=$(find pkg -type d -name Khizana.app | head -1)
+          codesign -d --entitlements - "$APP" 2>&1 | tee asks.txt
+          for a in com.apple.security.app-sandbox applinks:khizanalibrary.org; do grep -q "$a" asks.txt || { echo "::error::the signed app does not ask for $a"; exit 1; }; done
+          ls -l "$PKG"
+          # (altool ends well even where Apple refuses: what it says decides. Apple looks at the app first, then takes it, and says at
+          # the end whether it accepted it)
+          apple() {
+            xcrun altool "$@" --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > said.txt 2>&1 || echo "ERROR: altool ended with $?" >> said.txt
+            cat said.txt
+            if grep "ERROR" said.txt | grep -qv logKpi; then echo "::error::Apple did not take it"; exit 1; fi
+          }
+          apple --validate-app "$PKG"
+          if [ "$LOOK" = true ]; then echo "Apple finds nothing to say against this copy; it was not sent" >> "$GITHUB_STEP_SUMMARY"; exit 0; fi
+          apple --upload-package "$PKG" --wait
+          echo "Khizana for a Mac $(plutil -extract CFBundleShortVersionString raw "$APP/Contents/Info.plist") ($BUILD) is in App Store Connect: $(du -h "$PKG" | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
