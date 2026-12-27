@@ -1,28 +1,24 @@
-// RDR-11: what the program marks as the words being read, frame by frame, while a finger scrolls a book and its PDF is opened and shut:
-// where one letter stands, and what is marked, whenever either changes.
+// A cover's small mark (KLIB-26) stood on the glass two frames after its cover as the home page was come back to (iPadOS 16.4, filmed 2026-12-27): the same filmed
+// with one thing of its look taken away at a time.
+import { execFileSync, spawn } from 'node:child_process';
 import fs from 'node:fs';
+import path from 'node:path';
 import { nap } from '../tools/drive.mjs';
-import { past } from './look.mjs';
-import { letters } from './fine.mjs';
+import { past, toHome } from './look.mjs';
 
-const BYS = (process.env.BYS || '260,180,320,90').split(',').map(Number);
-const book = (title, f) => `const { api } = await import('/js/api.js'); const s = await api('add_book', { book: { title: '${title}', authors: ['مؤلف'], editors: [], category: 'العقائد', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null }, paths: ['${f}'], keep_pdf: true }); return s.book ?? s.id`;
-export default (d) => {
-  let P;
-  const watch = (o) => d.js(`const { spotMoved, wordsHeld } = await import('/js/reader.js'), { S } = await import('/js/state.js'); const l = window.kzM = [], t0 = performance.now(); window.kzMon = true; let last = '';
-    (function look() { if (!window.kzMon) return; const m = document.querySelector('[data-keep="main"]'); if (m) { const top = m.getBoundingClientRect().top, w = wordsHeld(), f = S.reader?.flow, now = [Math.round(m.scrollTop * 10) / 10, Math.round(10 * (spotMoved(m, { idx: '12', o: ${o}, k: 'o', y: 0 }) - top)) / 10, w ? w.page + ':' + w.o + '@' + Math.round(w.y * 10) / 10 : '-', m.clientWidth, f ? f.from + '-' + f.to : '']; const s = JSON.stringify(now); if (s !== last) { last = s; l.push([Math.round(performance.now() - t0), ...now]); } } requestAnimationFrame(look); })(); return 1`);
-  const told = () => d.js(`window.kzMon = false; return window.kzM`);
-  // (a glide is told by its first and last frames)
-  const say = (l) => l.filter((x, i) => i < 2 || i > l.length - 26).map((x) => x.join(' ')).join('\n       ');
-  return [
-    ['Khizana, on its side', async () => { await d.open(); await d.turn('LANDSCAPE'); await nap(1800); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
-    ['a book', async () => { fs.writeFileSync('/tmp/letters40.pdf', letters(40)); P = await d.js(book('كتاب معه نسخته', '/tmp/letters40.pdf')); return P; }],
-    ...BYS.map((by) => [`scrolled ${by} px, its PDF opened and shut`, async () => {
-      await d.js(`const { S } = await import('/js/state.js'), { actions } = await import('/js/actions.js'), { openBook } = await import('/js/reader.js'); S.dialog = null; if (!S.scroll) await actions.scrollmode(document.createElement('b')); await openBook(${P}, 0, 12, null, { fresh: true }); return 1`); await nap(1500);
-      await watch(540); await d.draw([[700, 560], [700, 560 - by, 260]], 220); await nap(2200); const a = await told();
-      await watch(540); await d.tapOn('[data-act=pdf]'); await nap(2600); const b = await told();
-      await watch(540); await d.tapOn('[data-act=pdf]'); await nap(2000); const c = await told();
-      return `\n  ms scrollTop y540 marked width pages\n  the finger:\n       ${say(a)}\n  the PDF opened:\n       ${say(b)}\n  shut:\n       ${say(c)}`;
-    }]),
-  ];
+const P = `const { S, home } = await import('/js/state.js'), { actions } = await import('/js/actions.js'); const nap = (ms) => new Promise((r) => setTimeout(r, ms)); const act = (n, x = {}) => { const b = document.createElement('button'); Object.assign(b.dataset, x); return actions[n](b); };`;
+const film = async (d, name, move) => {
+  const f = path.join(d.out, `${d.kind}-${name}.mp4`), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: 'ignore' });
+  await nap(1500); await move(); await nap(900); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 30e3); });
+  for (let i = 0; i < 40 && !(fs.existsSync(f) && fs.statSync(f).size); i++) await nap(500);
+  execFileSync('avconvert', ['--preset', 'Preset1280x720', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); fs.rmSync(f); return fs.statSync(f.replace('.mp4', '-small.mp4')).size;
 };
+const WAYS = { asis: '', noz: '.owncov { z-index: auto !important; }', noshadow: '.owncov { box-shadow: none !important; }', open: '.hm-tile { overflow: visible !important; }', still: '.hm-tile .cover { transition: none !important; }' };
+export default (d) => [
+  ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.querySelectorAll(".hm-klib .owncov").length]'); }],
+  ...Object.entries(WAYS).map(([k, css]) => [`the home page come back to: ${k}`, async () => {
+    await d.js(`${P} document.getElementById('kztry')?.remove(); const s = document.createElement('style'); s.id = 'kztry'; s.textContent = ${JSON.stringify(css)}; document.head.append(s); home({ ask: false }); await nap(700); scrollTo(0, 420); await nap(500); await act('sources'); await nap(900); return 1`);
+    return film(d, `marks-${k}`, async () => { await d.js(`document.querySelector('[data-act="back"]').click(); return 1`); await nap(500); });
+  }]),
+  ['as it was', async () => { await d.js(`document.getElementById('kztry')?.remove(); return 1`); await toHome(d); return 'home'; }],
+];
