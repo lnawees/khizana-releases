@@ -4,3 +4,11 @@
 
 جارٍ فتح نسخة PDF…
 asked for
+at first: FAILED null is not an object (evaluating 'document.querySelector(".pdfpane input").value') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:30:55
+next 1: FAILED null is not an object (evaluating 'document.querySelector(".pdfpane input").value') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:30:55
