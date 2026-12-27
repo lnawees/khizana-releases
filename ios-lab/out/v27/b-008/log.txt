@@ -102,3 +102,9 @@ ok   turn it by a swipe: ["? | 2 كتاب آخر Page 2, line 1: every letter of
 ok   three more, quickly: ٦ / ٤٠ | 6 كتاب آخر Page 6, line 1: every letter of it as sharp as th (3360 ms)
 ok   a swipe taken back: stays (1970 ms)
 FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1044 ms)
+ok   back to one long page: ? | 38 كتاب آخر Page 38, line 1: every letter of it as sharp as  (4702 ms)
+3 failed
+memory: Khizana [7980]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [8039]: 64-bit    Footprint: 85 MB (16384 bytes per page) 
+== wins
