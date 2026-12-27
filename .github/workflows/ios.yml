@@ -293,9 +293,9 @@ jobs:
                   more = {(x['type'], x['id']): x['attributes'] for x in page.get('included', [])}
                   far = lambda v, k: [more.get((x['type'], x['id']), {}) for x in (lambda d: d if isinstance(d, list) else [d] if d else [])(v['relationships'].get(k, {}).get('data'))]
                   mac = next((v for v in page.get('data', []) if v['attributes']['platform'] == 'MAC_OS'), None); ios = next((v for v in page.get('data', []) if v['attributes']['platform'] == 'IOS'), None)
-                  ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for w in (far(ios, 'appStoreVersionLocalizations') if ios else []) if w.get('description')), {})
+                  ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for v in (ios, mac) if v for w in far(v, 'appStoreVersionLocalizations') if w.get('description')), {})
                   FOUR = ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'); new = next((b for b in l if b['processingState'] == 'VALID'), None)
-                  print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| the iPhone’s page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
+                  print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| what a page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
                   if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   g = next((g['id'] for g in sets if not g['attributes'].get('isInternalGroup')), None)
                   if not g: g = must('a group of others', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Outside testers', 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
