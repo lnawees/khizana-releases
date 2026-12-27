@@ -37,3 +37,5 @@ memory: Khizana [59623]: 64-bit    Footprint: 126 MB (16384 bytes per page)     
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == leaves
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (12681 ms)
+ok   book: ["مقتل الحسين","111824 416065","IN 0: 1123 library, count ٦ | 203: 1123 reader, count ٦","OUT 1: 1123 reader, count ٦ | 189 ms into the flight: it flies | 265: 1123 library, count ٧ | 742 ms into the flight: over"] (16238 ms)
+ok   whole: ["مقتل الحسين","88332 441283","IN 1: 1123 library, count ٧ | 96: 1123 reader, count ٧ | 156: 1148 reader, count ٧","OUT 0: 1148 reader, count ٧ | 179 ms into the flight: it flies | 246: 1148 library, count ٨ | 352: 1123 library, count ٨ | 412 ms into the flight: over"] (15983 ms)
