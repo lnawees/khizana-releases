@@ -25,3 +25,10 @@ NEVER: return !!document.querySelector(".pdfpane canvas")
 == ⌃Tab: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
 == ⌘W: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
 == ⌘F over the PDF: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== the PDF alone: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌘F: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌘[ over the PDF: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+false
+== a tip: reader | tabs 0 | whole screen | page 0 | a tip | keys true | box -
+== ⌘F under a tip: reader | tabs 0 | whole screen | page 0 | a tip | keys true | box -
+⌘Q: STILL RUNNING
