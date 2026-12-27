@@ -97,3 +97,10 @@ memory: Khizana [59330]: 64-bit    Footprint: 127 MB (16384 bytes per page)     
 == side
 ok   on its side: ["",[1080,790,"touchsel android ios ptr-top has-rail wbar"]] (9005 ms)
 all well
+memory: Khizana [60719]: 64-bit    Footprint: 118 MB (16384 bytes per page)     phys_footprint: 118 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [60724]: 64-bit    Footprint: 92 MB (16384 bytes per page) 
+== opening
+ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4727 ms)
+     from 936: 0 f 936 vv0 head38 page-834 2632 | 352 click 936 vv0 head38 page-834 2632 | 409 scroll 0 vv0 head38 page102 1012
+     from 936: 1 f 936 vv0 head38 page-834 2632 | 204 click 936 vv0 head38 page-834 2632 | 247 scroll 0 vv0 head38 page102 1012
+     from 936: 0 f 936 vv0 head38 page-834 2632 | 1735 click 936 vv0 head38 page-834 2632 | 1775 scroll 0 vv0 head38 page102 1012
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (15409 ms)
