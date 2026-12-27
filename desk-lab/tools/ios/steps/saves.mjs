@@ -30,10 +30,10 @@ const mem = () => run('bash', '-c', 'for p in $(pgrep -f "Khizana.app/Khizana") 
 const act = (d, a, arg = {}) => d.js(`const { actions } = await import('/js/actions.js'); const b = document.createElement('button'); Object.assign(b.dataset, ${JSON.stringify(arg)}); await actions.${a}(b); return 1`);
 const show = (d, g) => d.js(`const { S } = await import('/js/state.js'), { render } = await import('/js/app.js'); S.dialog = ${JSON.stringify(g)}; render(); return 1`);
 const done = (d, t = 60000) => d.until(`const { S } = await import('/js/state.js'); const D = S.dialog; return D && !D.busy && (D.done || D.files || D.error) ? JSON.stringify({ done: D.done, files: D.files, error: D.error }) : null`, t);
-const SAVE = /^(save|حفظ)$/i, OPEN = /^(open|فتح)$/i;
+const SAVE = /^save$/i, OPEN = /^(open|فتح)$/i;
 let ids = []; const of = (t) => ids.find((b) => b[1].includes(t))?.[0];
 /** «حفظ» in the system's window, once it stands there; how long it took to come. */
-const keep = async (d, name, wait = 60000) => { const t = Date.now(); let n = 0; for (;;) { const l = await parts(d).catch(() => []); if (l.some((p) => p.seen && SAVE.test(p.words))) break; if (Date.now() - t > wait) throw new Error(`no window to save in: ${told(l)}`); await nap(300); n++; } const ms = Date.now() - t; await nap(2500); await d.shot(name); await touch(d, SAVE); return ms; };
+const keep = async (d, name, wait = 60000) => { const t = Date.now(); let n = 0; for (;;) { const l = await parts(d).catch(() => []); if (l.some((p) => p.seen && SAVE.test(p.words))) break; if (Date.now() - t > wait) throw new Error(`no window to save in: ${told(l)}`); await nap(300); n++; } const ms = Date.now() - t; await nap(900); await d.shot(name); await touch(d, SAVE); return ms; };
 
 /** The system's window drawn down by a finger, as one leaves it from inside a folder, where it has no «Cancel». */
 const away = (d) => d.draw([[201 - d.off.x, 88 - d.off.y], [201 - d.off.x, 300 - d.off.y, 120], [201 - d.off.x, 830 - d.off.y, 160]]);
