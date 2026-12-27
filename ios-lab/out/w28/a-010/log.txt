@@ -57,3 +57,15 @@ all well
 memory: Khizana [78529]: 64-bit    Footprint: 121 MB (16384 bytes per page)     phys_footprint: 121 MB     phys_footprint_peak: 134 MB com.apple.WebKit.WebContent [78559]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
 == opening
 ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4113 ms)
+     from 2400: 1 f 2400 vv0 head38 page-2298 14524 | 895 click 2400 vv0 head38 page-2298 14524
+     from 2400: 0 f 2400 vv0 head38 page-2298 14524 | 258 click 2400 vv0 head38 page-2298 14524
+     from 2400: 0 f 2400 vv0 head38 page-2298 14524 | 2004 click 2400 vv0 head38 page-2298 14524
+ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for a frame (17114 ms)
+     from 222: 0 f 222 vv0 head38 page-120 1012 | 264 click 222 vv0 head38 page-120 1012 | 366 scroll 420 vv0 head38 page-318 2646
+     from 222: 0 f 222 vv0 head38 page-120 1012 | 190 click 222 vv0 head38 page-120 1012 | 259 scroll 420 vv0 head38 page-318 2646
+     from 222: 0 f 222 vv0 head38 page-120 1012 | 1708 click 222 vv0 head38 page-120 1012 | 1802 scroll 420 vv0 head38 page-318 2646
+ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (18989 ms)
+ok   as it was: home (18 ms)
+all well
+memory: Khizana [78714]: 64-bit    Footprint: 126 MB (16384 bytes per page)     phys_footprint: 126 MB     phys_footprint_peak: 144 MB com.apple.WebKit.WebContent [78719]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
+== up
