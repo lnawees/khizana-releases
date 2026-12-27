@@ -161,3 +161,5 @@ ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم 
 ok   read at once: [1938,["reader",0,"","touchsel paper-grey android ios phone fixed bover mfull mglass"],[]] (7666 ms)
 ok   its pages turned: [["reader",0,"","touchsel paper-grey android ios phone fixed bover mfull mglass"],1,2,3,4] (15447 ms)
 ok   a tap: the bars: [["reader",4,"٥ / ٦٠٤","touchsel paper-grey android ios phone fixed bover mfull mglass mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة "]] (8465 ms)
+ok   a verse held: {"menus":[],"sel":"إِنَّ اللَّهَ لَا يَسْتَحْيِي أَنْ يَضْر"} (8485 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ٢٦ على هذه الآية ١٨ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد الل"],"sel":""}] (30515 ms)
