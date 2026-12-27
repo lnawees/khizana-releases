@@ -53,3 +53,7 @@ ok   «رجوع»: the list (or, side by side, as it was): {"acts":["drawer:ال
 ok   a long note: 60 (4185 ms)
 ok   a finger on its sixth line: it stays in sight: {"at":[410,402,388,421],"on":true,"caret":[391,418],"line":5,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"} (3694 ms)
 ok   three lines written there: [[6,"yes",[423,450],0],[7,"yes",[456,483],0],[8,"yes",[488,515],0]] (3059 ms)
+ok   the keyboard away, a line low on the screen: {"k":36,"at":[410,1062,1048,1080],"on":true,"caret":[771,798],"line":35,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":879,"head2":true,"sight":"yes"} (4953 ms)
+ok   letters typed there: nothing moves: [[0,0,"yes"],[0,0,"yes"],[0,0,"yes"]] (1947 ms)
+ok   at its end, lines more: [{"on":true,"caret":[771,798],"line":62,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":2042,"head2":true,"sight":"yes"},[63,"yes",[784,811],811,2061],[64,"yes",[742,769],811,2136],[65,"yes",[774,801],811,2136],[66,"yes",[784,811],811,2158],[67,"yes",[742,769],811,2233],[68,"yes",[774,801],811,2233]] (12013 ms)
+ok   the page thrown while one writes: {"after":[true,"UNDER THE KEYBOARD",747,811],"typed":[true,"yes",2266,811]} (4527 ms)
