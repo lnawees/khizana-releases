@@ -5,6 +5,11 @@ set -e
 cd "$KZ"
 git fetch -q --depth=1 origin "${REF:-claude/project-thread-6phqo4}"   # (REF: another branch of khizana)
 git reset -q --hard FETCH_HEAD
+# (MERGE: open pull requests put over it, as a test copy has them: MERGE="429 430")
+if [ -n "$MERGE" ]; then
+  git fetch -q --deepen=80 origin "${REF:-claude/project-thread-6phqo4}"
+  for n in $MERGE; do git fetch -q --depth=120 origin "pull/$n/head"; git -c user.name=lab -c user.email=lab@localhost merge -q --no-edit -X theirs FETCH_HEAD; git log -1 --format="with $n: %h %s"; done
+fi
 git log -1 --format='khizana %h %s'
 [ -z "$NOTES" ] || python3 "$TOOLS/notes.py" app/ios/plugin/ios/Sources/KhizanaPlugin.swift "$NOTES"
 cd app
