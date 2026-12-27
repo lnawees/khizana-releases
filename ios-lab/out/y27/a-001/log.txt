@@ -648,3 +648,51 @@ ok   details suggested: the last of its boxes: [{"box":"sgnote","size":18,"h":36
 ok   a shelf named: ["shelfname",[{"box":"shelfname","size":26,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[143,203],"win":[81,285],"btn":[219,271],"v":""},{"box":"shelfname","size":26,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[143,203],"win":[81,285],"btn":[219,271],"v":"كتب الفقه"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":1626,"page":0,"fixed":0}]] (10478 ms)
 ok   the dictionaries: [{"box":"lexq","size":20,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[283,329],"v":""},{"box":"lexq","size":20,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[283,329],"v":"صلاة"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":5103,"page":0,"fixed":0}] (9859 ms)
 ok   the prayers: [{"box":"adq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[125,161],"v":""},{"box":"adq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[154,190],"v":"كميل"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (11775 ms)
+ok   my notes: ["ملاحظاتي ٤ في كتاب واحد تصدير الكل إلى Word الكل الملاحظات التظليل العلامات المرجعية الأحدث ترتيب الكتاب ملاحظة · مقتل الحسين · ص ١٢ اليوم «منحها» يراجع هذا الموضع في الكافي اذهب إليها ← تظليل · مقتل الحسين · ص ١٢ اليوم «غنية» اذهب إليها ← ملاحظة · مقتل الحسين · ص ١٢ اليوم «واحدا» يراجع هذا الموضع ف",[{"box":"notesq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[200,236],"v":""},{"box":"notesq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[200,236],"v":"الكافي"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}]] (12686 ms)
+all well
+memory: Khizana [22268]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [22299]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[820,1123]] (10122 ms)
+all well
+memory: Khizana [31297]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 85 MB com.apple.WebKit.WebContent [31563]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
+04:28:21.776 ["resize","820x811"]
+04:28:26.257 ["resize","820x1123"]
+04:28:31.123 ["resize","820x811"]
+04:28:35.830 ["resize","820x1123"]
+04:28:42.204 ["resize","820x811"]
+04:28:45.522 ["resize","820x1123"]
+04:28:53.865 ["resize","820x811"]
+04:28:57.330 ["resize","820x1123"]
+04:29:05.406 ["resize","820x811"]
+04:29:08.669 ["resize","820x1123"]
+04:29:22.177 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:29:31.782 ["resize","820x811"]
+04:29:34.865 ["resize","820x1123"]
+04:29:38.741 ["resize","820x811"]
+04:29:42.644 ["resize","820x1123"]
+04:29:51.165 ["resize","820x811"]
+04:29:53.576 ["resize","820x1123"]
+04:29:57.377 ["resize","820x811"]
+04:29:59.925 ["resize","820x1123"]
+04:30:05.647 ["resize","820x811"]
+04:30:09.857 ["resize","820x1123"]
+04:30:25.730 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:30:37.842 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:31:03.897 ["resize","1180x366"]
+04:31:07.872 ["resize","1180x763"]
+04:31:18.358 ["resize","1180x366"]
+04:31:23.100 ["resize","1180x763"]
+04:31:30.188 ["resize","1180x366"]
+04:31:34.577 ["resize","1180x763"]
+04:31:41.225 ["resize","1180x366"]
+04:31:45.219 ["resize","1180x763"]
+04:31:50.545 ["resize","1180x366"]
+04:31:55.446 ["resize","1180x763"]
+04:32:02.097 ["resize","1180x366"]
+04:32:05.422 ["resize","1180x720"]
+04:32:13.743 ["resize","1180x366"]
+04:32:17.188 ["resize","1180x763"]
+04:32:25.894 ["resize","1180x366"]
+04:32:29.654 ["resize","1180x763"]
+04:32:43.427 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+ 4:32  up 48 mins, 1 user, load averages: 21.29 21.72 59.25
