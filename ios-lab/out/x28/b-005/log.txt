@@ -301,3 +301,7 @@ all well
 memory: Khizana [34477]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [34519]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
 == boxes
 ok   a book, at a page of text: 778 (18331 ms)
+ok   a word marked: ["التي",{"marks":[["ann-hl","التي","var(--hl-green)"]],"sel":"","over":""}] (6789 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","التي","var(--hl-green)"]],"sel":"","over":"لون التظليل «التي» إضافة ملاحظة إزالة التظليل "} (3304 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","التي","var(--hl-blue)"]],"sel":"","over":""}] (3580 ms)
+ok   a note written: ["منحها","BODY",[{"box":"noteval","size":15,"h":504,"vh":504,"vtop":0,"zoom":1,"page":0,"at":[277,430],"win":[178,504],"btn":[448,490],"v":""},{"box":"noteval","size":15,"h":504,"vh":504,"vtop":0,"zoom":1,"page":0,"at":[277,430],"win":[178,504],"btn":[448,490],"v":"يراجع هذا الموضع في الكافي"},{"h":778,"vh":778,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-hl","التي","var(--hl-blue)"],["ann-note","منحها",""]],"sel":"","over":""}] (12789 ms)
