@@ -3,3 +3,7 @@ as it opened: window -1600, 62, 1501, 860 | 1501x860 | max false | full false | 
 by hand: window 0, 31, 1501, 860 | 1501x860 | max false | full false | focus true | in front: Khizana
 kept: {"main":{"width":1501,"height":860,"x":0,"y":31,"prev_x":-3200,"prev_y":124,"maximized":false,"visible":true,"decorated":true,"fullscreen":false}}
 started again: window 0, 31, 1501, 860 | 1501x860 | max false | full false | focus true | in front: Khizana
+after the whole screen: window 0, 31, 1501, 860 | 1501x860 | max false | full false | focus false | in front: Khizana
+whole: window 0, 0, 1920, 1080 | 1920x1080 | max false | full true | focus false | in front: Khizana
+kept: {"main":{"width":1501,"height":860,"x":0,"y":31,"prev_x":0,"prev_y":0,"maximized":false,"visible":true,"decorated":true,"fullscreen":false}}
+opened after it was ended whole: window 0, 31, 1501, 860 | 1501x860 | max false | full false | focus true | in front: Khizana
