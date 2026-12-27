@@ -26,3 +26,7 @@ memory: Khizana [40823]: 64-bit    Footprint: 106 MB (16384 bytes per page)     
 == boxes
 ok   a book, at a page of text: 763 (14207 ms)
 ok   a word marked: ["بالنياحة",{"marks":[["ann-hl","بالنياحة","var(--hl-green)"]],"sel":"","over":""}] (6294 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","بالنياحة","var(--hl-green)"]],"sel":"","over":"لون التظليل «بالنياحة» إضافة ملاحظة إزالة التظليل "} (2490 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","بالنياحة","var(--hl-blue)"]],"sel":"","over":""}] (2386 ms)
+ok   a note written: ["الودائع","BODY",[{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[101,276],"win":[8,358],"btn":[292,344],"v":""},{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[101,276],"win":[8,358],"btn":[292,344],"v":"يراجع هذا الموضع في الكافي"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-blue)"]],"sel":"","over":""}] (11167 ms)
+ok   the note touched: {"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-blue)"]],"sel":"","over":"«الودائع» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة "} (4008 ms)
