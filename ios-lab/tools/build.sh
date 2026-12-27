@@ -14,6 +14,13 @@ git log -1 --format='khizana %h %s'
 [ -z "$NOTES" ] || python3 "$TOOLS/notes.py" app/ios/plugin/ios/Sources/KhizanaPlugin.swift "$NOTES"
 cd app
 cp "$TOOLS/hook.js" ui/js/lab-hook.js
+# (TRACE=1: what ios.js hears of the page's places, and what it does with it, among what the step `opening` writes down)
+[ -z "$TRACE" ] || python3 - <<'P'
+p = 'ui/js/ios.js'; s = open(p).read(); say = "window.__op?.push(`${Math.round(performance.now() - (window.__op0 || 0))} %s`);"
+for f, w in (('function strayed() {', 'HEARD ${window.scrollY} put ${putAt} old ${old.map((o) => o.y + "@" + Math.round(o.t - (window.__op0 || 0))).join(",")}'), ('function wentFrom(y, anew) {', 'WENT ${y}>${window.scrollY}')):
+    assert s.count(f) == 1, f; s = s.replace(f, f + ' ' + say % w)
+open(p, 'w').write(s)
+P
 sed -i '' 's#<script type="module" src="js/app.js">#<script src="js/lab-hook.js"></script><script type="module" src="js/app.js">#' ui/index.html
 [ "$(grep -c lab-hook ui/index.html)" = 1 ]
 plutil -insert NSAppTransportSecurity -json '{"NSAllowsArbitraryLoads":true}' src-tauri/Info.ios.plist
