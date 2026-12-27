@@ -1,0 +1,167 @@
+13:29:35 Android 14 userdebug Physical size: 1080x2400 Physical density: 420
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 2253 ms
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 947 ms
+13:29:50 bind 
+13:29:50 providers   [30] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+  [31] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
+  [32] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
+  [33] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
+13:29:54 AdiyaWidget 387 200 bound true
+13:29:54 ReadWidget 387 130 bound true
+13:29:54 PinsWidget 387 210 bound true
+13:29:54 SearchWidget 387 60 bound true
+13:29:55 shot 0-before
+13:29:55 ok: before
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+13:30:06 shot 1-first-start
+SELinux: Loaded file context from:
+		/system/etc/selinux/plat_file_contexts
+		/system_ext/etc/selinux/system_ext_file_contexts
+		/vendor/etc/selinux/vendor_file_contexts
+13:30:13 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+13:30:32 shot 2-khizana
+13:30:32 files total 52
+drwxrwx--x  3 u0_a192 u0_a192 4096 2026-12-27 16:29 .
+drwx------ 11 u0_a192 u0_a192 4096 2026-12-27 16:29 ..
+-rw-------  1 u0_a192 u0_a192  572 2026-12-27 16:29 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a192 u0_a192    0 2026-12-27 16:29 generatefid.lock
+-rw-------  1 u0_a192 u0_a192   24 2026-12-27 16:29 profileInstalled
+-rw-------  1 u0_a192 u0_a192    8 2026-12-27 16:29 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a192 u0_a192 4096 2026-12-27 16:30 widgets
+/data/data/org.khizanalibrary.app.test/files/widgets
+/data/data/org.khizanalibrary.app.test/files/widgets/txdu7xcgoq9.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/state.json
+/data/data/org.khizanalibrary.app.test/files/widgets/11qty42h9cqwq.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/178rkau1bs2s7y.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/19ca9jc1l10u14.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/1lho2faxr2ek8.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/olyeef1t13syz.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/16hkwofvvwkg7.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/1gry9eve6r1cl.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/1mtxtr61030a0g.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/1n2pz8pwfeq3p.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/1uhofj313wc411.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/7lprci18h0hsg.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/n3xe4w10ux4wc.jpg
+/data/data/org.khizanalibrary.app.test/files/widgets/uxnlm51i8evx.jpg
+
+13:30:32 ok: seed
+Warning: Activity not started, its current task has been brought to the front
+13:30:38 shot 3-four-live
+13:30:42 AdiyaWidget 387 200 bound true
+13:30:42 ReadWidget 387 130 bound true
+13:30:42 PinsWidget 387 210 bound true
+13:30:42 SearchWidget 387 60 bound true
+13:30:42 shot 3-four
+13:30:42 bars mStatusBar=Window{f5a44ac u0 StatusBar}
+13:30:42 ok: four
+13:30:47 AdiyaWidget 187 200 bound true
+13:30:47 ReadWidget 187 200 bound true
+13:30:47 PinsWidget 187 200 bound true
+13:30:47 SearchWidget 187 200 bound true
+13:30:47 AdiyaWidget 120 110 bound true
+13:30:47 SearchWidget 240 110 bound true
+13:30:47 AdiyaWidget 187 90 bound true
+13:30:47 ReadWidget 187 90 bound true
+13:30:47 shot 4-small
+13:30:51 AdiyaWidget 387 400 bound true
+13:30:51 PinsWidget 387 330 bound true
+13:30:51 shot 4-large
+13:30:56 SearchWidget 387 170 bound true
+13:30:56 ReadWidget 387 210 bound true
+13:30:56 AdiyaWidget 387 300 bound true
+13:30:56 shot 4-wide
+13:30:56 ok: sizes
+13:30:59 ok: ui
+13:31:03 AdiyaWidget 387 200 bound true
+13:31:03 ReadWidget 387 130 bound true
+13:31:03 PinsWidget 387 210 bound true
+13:31:03 SearchWidget 387 60 bound true
+13:31:05 top 128
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:15 PRESS adiya-wall {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة كفاية الأصول ص ٥ من ١٢ تابع القراءة وكنت تقرأ أيضاً معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين ص ١١ · اليو"}
+13:31:16 shot 5-adiya-wall
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:26 PRESS adiya-first {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة كفاية الأصول ص ٥ من ١٢ تابع القراءة وكنت تقرأ أيضاً معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين ص ١١ · اليو"}
+13:31:26 shot 5-adiya-first
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:36 PRESS adiya-button {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة كفاية الأصول ص ٥ من ١٢ تابع القراءة وكنت تقرأ أيضاً معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين ص ١١ · اليو"}
+13:31:36 shot 5-adiya-button
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:46 PRESS read {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة كفاية الأصول ص ٥ من ١٢ تابع القراءة وكنت تقرأ أيضاً معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين ص ١١ · اليو"}
+13:31:46 shot 5-read
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:57 PRESS pin {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة كفاية الأصول ص ٥ من ١٢ تابع القراءة وكنت تقرأ أيضاً معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين ص ١١ · اليو"}
+13:31:57 shot 5-pin
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:32:07 PRESS search {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة كفاية الأصول ص ٥ من ١٢ تابع القراءة وكنت تقرأ أيضاً معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين ص ١١ · اليو"}
+13:32:07 shot 5-search
+13:32:07 ok: presses
+13:32:11 AdiyaWidget 387 200 bound true
+13:32:11 ReadWidget 387 130 bound true
+13:32:11 PinsWidget 387 210 bound true
+13:32:11 SearchWidget 387 60 bound true
+13:33:18 FAILED: cold Error: no page to talk to
+    at link (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:31:9)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:96:97
+    at async part (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:10:38)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:94:1
+13:33:19 shot fail-cold
+13:34:19 FAILED: dark Error: js took too long
+    at file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:35:267
+    at async js (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:35:13)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:100:3
+    at async part (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:10:38)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:99:1
+13:34:19 shot fail-dark
+13:34:27 shot 8-menu
+13:34:33 shot 8-list
+13:34:47 shot 8-khizana
+13:34:50 shot 8-khizana-2
+13:34:54 shot 8-khizana-3
+13:34:54 ok: list
+13:34:58 AdiyaWidget 387 200 bound true
+13:34:58 ReadWidget 387 130 bound true
+13:34:58 PinsWidget 387 210 bound true
+13:34:58 SearchWidget 387 60 bound true
+13:34:58 alarms           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+          type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+          type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+          type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+          type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+          type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+          type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+13:35:04 shot 9-before-maghrib
+13:35:04 Sun Dec 27 16:50:05 +03 2026
+
+13:35:09 shot 9-after-maghrib
+13:35:09 Sun Dec 27 17:30:05 +03 2026
+
+13:35:15 shot 9-next-friday
+13:35:15 Fri Jan  1 17:30:05 +03 2027
+
+13:35:15 ok: evening
+13:35:15 done
