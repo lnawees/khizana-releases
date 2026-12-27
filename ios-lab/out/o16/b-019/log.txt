@@ -166,3 +166,33 @@ ok   the settings:
     11251 scroll 1080 790 1080 1914 2704 | head 0 72 72 0px | row نسخة احتياطية… -1 1914 1080
     11265 scroll 1080 790 1080 1914 2704 | head 0 72 72 0px | row نسخة احتياطية… -1 1914 1080
     11284 scroll 1080 790 1080 1914 2704 | head 0 72 72 0px | row نسخة احتياطية… -1 1914 1080 (17406 ms)
+ok   «كتبي» as covers: 
+  marked: [data-row="\35 0152"] 0 341 1080 14747 1|library|1|||||
+  turned: [data-row="\35 0152"] 0 299 810 12527 1|library|1|||||
+  back:   [data-row="\35 0152"] 0 299 1080 14789 1|library|1|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row: its px under the head, scrollY then, width then
+    55 frame 1080 790 1080 11579 14490 | head 38 102 64 38px | row [data-row="\35 0120"] 349 11579 1080
+    416 scroll 1080 790 1080 11702 14490 | head 38 102 64 38px | row [data-row="\35 0120"] 226 11702 1080
+    431 frame 1080 790 1080 11702 14490 | head 38 102 64 38px | row [data-row="\35 0120"] 226 11702 1080
+    2471 scroll 1080 790 1080 11798 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 130 11798 1080
+    2484 frame 1080 790 1080 11798 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 130 11798 1080
+    5182 frame 1080 790 1080 11887 15675 | head 38 102 64 38px | row [data-row="\35 0120"] 41 11887 1080
+    5412 frame 1080 790 1080 12777 15675 | head 38 102 64 38px | row [data-row="\35 0132"] 336 12777 1080
+    7265 scroll 1080 790 1080 14704 16860 | head 38 102 64 38px | row [data-row="\35 0152"] 384 14704 1080
+    7298 frame 1080 790 1080 14704 16860 | head 38 102 64 38px | row [data-row="\35 0152"] 384 14704 1080
+    8439 scroll 1080 790 1080 14747 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 341 14747 1080
+    8470 frame 1080 790 1080 14747 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 341 14747 1080
+    9054 scroll 1080 790 1080 14747 18045 | head 38 102 64 38px | row [data-row="\35 0152"] 341 14747 1080
+    --- turned
+    11641 orientationchange 810 1060 810 14747 15391 | head -378 -314 64 38px | row [data-row="\35 0176"] 143 14747 810
+    11679 resize 810 1060 810 14747 15391 | head -378 -314 64 38px | row [data-row="\35 0176"] 143 14747 810
+    11700 scroll 810 1060 810 14747 15391 | head -378 -314 64 38px | row [data-row="\35 0176"] 143 14747 810
+    11725 frame 810 1060 810 12527 15391 | head 38 102 64 38px | row [data-row="\35 0152"] 341 12527 810
+    14276 scroll 810 1060 810 12527 16422 | head 0 56 56 0px | row [data-row="\35 0152"] 299 12527 810
+    14340 frame 810 1060 810 12527 16422 | head 0 56 56 0px | row [data-row="\35 0152"] 299 12527 810
+    --- turned back
+    17025 orientationchange 810 790 1080 12527 20299 | head 0 72 72 0px | row [data-row="\35 0131"] 143 12527 1080
+    17070 resize 810 790 1080 12527 20299 | head 0 72 72 0px | row [data-row="\35 0131"] 143 12527 1080
+    19275 frame 810 790 1080 14789 20415 | head -232 -168 64 38px | row [data-row="\35 0152"] 299 14789 1080
+    19714 scroll 810 790 1080 14789 20415 | head -232 -168 64 38px | row [data-row="\35 0152"] 299 14789 1080
+    19739 frame 1080 790 1080 14789 20415 | head 38 102 64 38px | row [data-row="\35 0152"] 299 14789 1080 (41487 ms)
