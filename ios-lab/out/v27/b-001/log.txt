@@ -78,3 +78,10 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 1 failed
 memory: Khizana [38305]: 64-bit    Footprint: 108 MB (16384 bytes per page)     phys_footprint: 108 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [38337]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
 == placebeside
+/tmp/lab/bin/b-001/tools/go.sh: line 9: 43326 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [43592]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [43606]: 64-bit    Footprint: 97 MB (16384 bytes per page) 
+01:11:41.842 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:12:58.831 ["resize","820x811"]
+01:13:07.610 ["resize","820x1123"]
+01:13:27.791 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+== pdfstay
