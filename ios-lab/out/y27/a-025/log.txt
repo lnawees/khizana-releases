@@ -58,3 +58,5 @@ memory: Khizana [84888]: 64-bit    Footprint: 74 MB (16384 bytes per page)     p
 ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (13886 ms)
 ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5743 ms)
 FAIL «Bold» of the system's menu: no «Format»: قص, نسخ, لصق, الاستبدال…, التعبئة التلقائية | chosen «حجة» | p:قال الأستاذ إنه حجة مطلقا في كل حال start
+FAIL «Underline» of it: no «Format»: قص, نسخ, لصق, الاستبدال…, التعبئة التلقائية | chosen «مطلقا» | p:قال الأستاذ إنه حجة مطلقا في كل حال start
+ok   «Italic» of it: a note has none: ["no «Format»: قص, نسخ, لصق, الاستبدال…, التعبئة التلقائية","الأستاذ","p:قال الأستاذ إنه حجة مطلقا في كل حال start"] (11644 ms)
