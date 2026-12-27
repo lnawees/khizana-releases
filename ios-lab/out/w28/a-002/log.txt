@@ -72,3 +72,9 @@ all well
 memory: Khizana [70085]: 64-bit    Footprint: 148 MB (16384 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 197 MB com.apple.WebKit.WebContent [70108]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
 == reader
 ok   open a book: {"ms":476,"at":"م١ / ٣٩٦ | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو"} (8576 ms)
+ok   its lines: {"lines":255,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3758 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين أبو مخنف الأزدي (ت","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص م١٢ ","jumpclose:إخفاء «عُد إلى ص م١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٣٩٦","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (22 ms)
+ok   down slowly: {"frames":123,"worst":132,"late":4,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (2275 ms)
+ok   down with a flick: {"frames":196,"worst":62,"late":4,"from":282,"to":2090,"back":0,"backBy":0,"big":[]} (3404 ms)
+ok   and five more, one after the other: {"frames":488,"worst":288,"late":36,"from":2090,"to":13971,"back":0,"backBy":0,"big":[[65,205],[234,186],[238,200],[245,243]]} (11145 ms)
+ok   where: ? | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو (1884 ms)
