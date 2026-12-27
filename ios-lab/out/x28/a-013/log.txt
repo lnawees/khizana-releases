@@ -219,3 +219,4 @@ FAIL Khizana: Command failed: xcrun simctl launch B162E23C-3E15-4C71-AEEE-BEE216
 An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
 Unable to lookup in current state: Shutdown
 
+/tmp/lab/bin/a-013/tools/go.sh: line 9: 12406 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
