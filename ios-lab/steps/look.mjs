@@ -42,6 +42,8 @@ export const EAR = `window.__ev = []; const t0 = performance.now();
 /** Through the welcome and the first lines, to the home page; the system's question about notifications answered. */
 export async function past(d) {
   await d.until('return document.body?.innerText.length > 20');
+  // (PLAT-17: the screen as it was last seen lies over the page till what stood open is there again: a tap before that is lost)
+  await d.until(`return !(await import('/js/state.js')).live.coming`, 8e3, 100).catch(() => {}); await nap(250);
   if (await d.js(`return !!document.querySelector('[data-in=welname]')`)) {
     await d.tapOn('[data-in=welname]'); await nap(900); await d.type('قارئ'); await nap(300); await d.tapOn('[data-act=welgo]'); await nap(1200);
   }
