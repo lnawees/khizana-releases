@@ -3,18 +3,6 @@ INFO         | Graphics backend: gfxstream
 INFO         | Found systemPath /usr/local/lib/android/sdk/system-images/android-30/google_apis/x86_64/
 INFO         | Saving last run QEMU version for the AVD to 2
 WARNING      | Please update the emulator to one that supports the feature(s): Vulkan
-##############################################################################
-##                        WARNING - ACTION REQUIRED                         ##
-##  Consider using the '-metrics-collection' flag to help improve the       ##
-##  emulator by sending anonymized usage data. Or use the '-no-metrics'     ##
-##  flag to bypass this warning and turn off the metrics collection.        ##
-##  In a future release this warning will turn into a one-time blocking     ##
-##  prompt to ask for explicit user input regarding metrics collection.     ##
-##                                                                          ##
-##  Please see '-help-metrics-collection' for more details. You can use     ##
-##  '-metrics-to-file' or '-metrics-to-console' flags to see what type of   ##
-##  data is being collected by emulator as part of usage statistics.        ##
-##############################################################################
 INFO         | Guest GLES Driver: Auto (ext controls)
 INFO         | emuglConfig_init: vulkan_mode_selected:swiftshader gles_mode_selected:swiftshader
 INFO         | Checking system compatibility:
@@ -29,7 +17,7 @@ WARNING      | Failed to open /home/runner/.android/adbkey
 WARNING      | adbkey generation failed
 WARNING      | FeatureControl is requesting a non existing feature.
 ERROR        | Unable to connect to adb daemon on port: 5037
-INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 2772
+INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 2601
 INFO         | Initializing gfxstream backend
 INFO         | startOpenglesRendererImpl: gpu info
 INFO         | 
@@ -164,17 +152,19 @@ INFO         |   qemu.skin=1080x2400
 INFO         |   qemu.uirenderer=skiagl
 INFO         |   qemu.virtiowifi=1
 INFO         |   qemu.vsync=60
-WARNING: cannnot unmap ptr 0x7fdb2a601000 as it is in the protected range from 0x7fda2a600000 to 0x7fdb2a800000
+WARNING: cannnot unmap ptr 0x7ff145801000 as it is in the protected range from 0x7ff045800000 to 0x7ff145a00000
 pc_memory_init: above 4g size: 40000000
 INFO         | Monitoring duration of emulator setup.
 WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
 INFO         | Using security allow list from: /usr/local/lib/android/sdk/emulator/lib/emulator_access.json
-INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/2772/jwks/6760239f-1c25-4157-9d16-4172876f6c22/active.jwk
-INFO         | Scanning /run/user/1001/avd/running/2772/jwks/6760239f-1c25-4157-9d16-4172876f6c22 for jwk keys.
+INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/2601/jwks/6d8b9e52-a91f-408c-8662-6a4954ea81ee/active.jwk
+INFO         | Scanning /run/user/1001/avd/running/2601/jwks/6d8b9e52-a91f-408c-8662-6a4954ea81ee for jwk keys.
 INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
-INFO         | Advertising in: /run/user/1001/avd/running/pid_2772.ini
+INFO         | Advertising in: /run/user/1001/avd/running/pid_2601.ini
 INFO         | Successfully initialized netsim WiFi
 INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
 INFO         | setDisplayActiveConfig: id:0, 1080x2400
 INFO         | emulatorSetupEnvironment: Environment scene is not required
 USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
+INFO         | Boot completed in 27193 ms
+INFO         | Increasing screen off timeout, logcat buffer size to 2M.

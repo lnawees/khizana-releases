@@ -1,0 +1,74 @@
+12-27 16:34:19.660   523  1764 I ActivityManager: Force stopping org.khizana.host appid=10168 user=0: from pid 7476
+12-27 16:34:19.661   523  1764 I ActivityManager: Killing 6970:org.khizana.host/u0a168 (adj 700): stop org.khizana.host due to from pid 7476
+12-27 16:34:19.661   523  1764 W ActivityTaskManager: Force removing ActivityRecord{3380acd u0 org.khizana.host/.Host t17 f}}: app died, no saved state
+12-27 16:34:19.714   523  2731 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.khizana.host/.Host (has extras)} from uid 0
+12-27 16:34:19.768   523   569 I ActivityManager: Start proc 7491:org.khizana.host/u0a168 for pre-top-activity {org.khizana.host/org.khizana.host.Host}
+12-27 16:34:19.780  7491  7491 I rg.khizana.hos: Late-enabling -Xcheck:jni
+12-27 16:34:19.794  7491  7491 I rg.khizana.hos: Unquickening 12 vdex files!
+12-27 16:34:19.794  7491  7491 W rg.khizana.hos: Unexpected CPU variant for X86 using defaults: x86_64
+12-27 16:34:19.888   523   569 I ActivityManager: Start proc 7518:org.khizanalibrary.app.test/u0a167 for broadcast {org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10168, hostId:77, pkg:org.khizana.host}
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:264)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2143)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.access$1800(AppWidgetServiceImpl.java:142)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3731)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:223)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-27 16:34:19.904   523   523 E AppWidgetServiceImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-27 16:34:19.962  7518  7518 I TetheringManager: registerTetheringEventCallback:org.khizanalibrary.app.test
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10168, hostId:77, pkg:org.khizana.host}
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:264)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2143)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.access$1800(AppWidgetServiceImpl.java:142)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3731)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:223)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-27 16:34:19.922   523   523 E AppWidgetServiceImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-27 16:34:20.054   523  1765 D ConnectivityService: requestNetwork for uid/pid:10167/7518 NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ]
+12-27 16:34:20.054   523   684 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
+12-27 16:34:20.054   523   684 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
+12-27 16:34:20.055  1091  1091 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
+12-27 16:34:20.060  7518  7551 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=79e8c422-4583-45c3-a438-d2bc7e19d5aa, tags={ org.khizanalibrary.app.android.MoonWorker } ]
+12-27 16:34:20.067   523   688 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=50, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] (release request)
+12-27 16:34:20.244   523   567 D ArtManagerInternalImpl: /data/misc/iorapd/org.khizana.host/0/org.khizana.host.Host/compiled_traces/compiled_trace.pb doesn't exist
+12-27 16:34:20.245  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 16:34:20.245  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:34:20.245   523   567 I ActivityTaskManager: Displayed org.khizana.host/.Host: +529ms
+12-27 16:34:20.247  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 16:34:20.247  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:34:20.248  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 16:34:20.248  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:34:20.248  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 16:34:20.248  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:50:00.176   523   569 I ActivityManager: Start proc 7622:com.google.android.calendar/u0a145 for broadcast {com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider}
+12-27 16:50:00.361  7665  7665 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+12-27 16:50:00.567  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 16:50:00.567  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:50:00.640  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 16:50:00.640  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:50:00.930   450  7487 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/org.khizana.host/0/org.khizana.host.Host/raw_traces/1798379400930298331.perfetto_trace.pb
+12-27 16:50:01.941  7518  7977 D ProfileInstaller: Skipping profile installation for org.khizanalibrary.app.test
+12-27 17:30:00.067  7665  7665 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+12-27 17:30:00.115  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 17:30:00.116  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 17:30:00.174  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+12-27 17:30:00.175  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+01-01 17:30:00.071  7665  7665 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+01-01 17:30:00.111  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+01-01 17:30:00.112  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0
+01-01 17:30:00.164  7491  7491 E rg.khizana.hos: Invalid ID 0x00000000.
+01-01 17:30:00.165  7491  7491 W AppWidgetHostView: Error inflating RemoteViews : android.content.res.Resources$NotFoundException: Resource ID #0x0

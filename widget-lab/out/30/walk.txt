@@ -1,0 +1,143 @@
+13:29:08 Android 11 userdebug Physical size: 1080x2400 Physical density: 420
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 1159 ms
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 155 ms
+13:29:17 bind 
+13:29:17 providers   [13] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+  [14] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
+  [15] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
+  [16] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
+13:29:22 AdiyaWidget 387 200 bound true
+13:29:22 ReadWidget 387 130 bound true
+13:29:22 PinsWidget 387 210 bound true
+13:29:22 SearchWidget 387 60 bound true
+13:29:22 shot 0-before
+13:29:22 ok: before
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+13:29:31 shot 1-first-start
+SELinux: Loaded file_contexts
+13:29:35 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+13:29:52 shot 2-khizana
+13:29:52 files total 44
+drwxrwx--x  3 u0_a167 u0_a167 4096 2026-12-27 16:29 .
+drwx------ 11 u0_a167 u0_a167 4096 2026-12-27 16:29 ..
+-rw-------  1 u0_a167 u0_a167  573 2026-12-27 16:29 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a167 u0_a167    0 2026-12-27 16:29 generatefid.lock
+-rw-------  1 u0_a167 u0_a167    8 2026-12-27 16:29 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a167 u0_a167 4096 2026-12-27 16:29 widgets
+/data/data/org.khizanalibrary.app.test/files/widgets
+
+13:29:52 ok: seed
+Warning: Activity not started, its current task has been brought to the front
+13:29:58 shot 3-four-live
+13:30:02 AdiyaWidget 387 200 bound true
+13:30:02 ReadWidget 387 130 bound true
+13:30:02 PinsWidget 387 210 bound true
+13:30:02 SearchWidget 387 60 bound true
+13:30:02 shot 3-four
+Failed to write while dumping service window: Broken pipe
+13:30:02 bars mStatusBar=Window{3793093 u0 StatusBar}    mExpandedPanel=Window{993dbf6 u0 NotificationShade} isKeyguardShowing=false
+13:30:02 ok: four
+13:30:07 AdiyaWidget 187 200 bound true
+13:30:07 ReadWidget 187 200 bound true
+13:30:07 PinsWidget 187 200 bound true
+13:30:07 SearchWidget 187 200 bound true
+13:30:07 AdiyaWidget 120 110 bound true
+13:30:07 SearchWidget 240 110 bound true
+13:30:07 AdiyaWidget 187 90 bound true
+13:30:07 ReadWidget 187 90 bound true
+13:30:07 shot 4-small
+13:30:11 AdiyaWidget 387 400 bound true
+13:30:11 PinsWidget 387 330 bound true
+13:30:11 shot 4-large
+13:30:15 SearchWidget 387 170 bound true
+13:30:15 ReadWidget 387 210 bound true
+13:30:15 AdiyaWidget 387 300 bound true
+13:30:15 shot 4-wide
+13:30:15 ok: sizes
+13:30:17 ok: ui
+13:30:21 AdiyaWidget 387 200 bound true
+13:30:21 ReadWidget 387 130 bound true
+13:30:21 PinsWidget 387 210 bound true
+13:30:21 SearchWidget 387 60 bound true
+13:30:23 top 63
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:30:33 PRESS adiya-wall {"head":[],"focus":"BODY","text":""}
+13:30:33 shot 5-adiya-wall
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:30:44 PRESS adiya-first {"head":[],"focus":"BODY","text":""}
+13:30:44 shot 5-adiya-first
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:30:55 PRESS adiya-button {"head":[],"focus":"BODY","text":""}
+13:30:55 shot 5-adiya-button
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:05 PRESS read {"head":[],"focus":"BODY","text":""}
+13:31:05 shot 5-read
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:16 PRESS pin {"head":[],"focus":"BODY","text":""}
+13:31:16 shot 5-pin
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:31:27 PRESS search {"head":[],"focus":"BODY","text":""}
+13:31:27 shot 5-search
+13:31:27 ok: presses
+13:31:31 AdiyaWidget 387 200 bound true
+13:31:31 ReadWidget 387 130 bound true
+13:31:31 PinsWidget 387 210 bound true
+13:31:31 SearchWidget 387 60 bound true
+13:32:38 FAILED: cold Error: no page to talk to
+    at link (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:31:9)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:96:97
+    at async part (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:10:38)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:94:1
+13:32:38 shot fail-cold
+13:33:39 FAILED: dark Error: js took too long
+    at file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:35:267
+    at async js (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:35:13)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:100:3
+    at async part (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:10:38)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:99:1
+13:33:39 shot fail-dark
+13:33:47 shot 8-menu
+13:33:53 shot 8-list
+13:34:11 shot 8-khizana
+13:34:15 shot 8-khizana-2
+13:34:19 shot 8-khizana-3
+13:34:19 ok: list
+13:34:23 AdiyaWidget 387 200 bound true
+13:34:23 ReadWidget 387 130 bound true
+13:34:23 PinsWidget 387 210 bound true
+13:34:23 SearchWidget 387 60 bound true
+13:34:23 alarms 
+13:34:29 shot 9-before-maghrib
+13:34:29 Sun Dec 27 16:50:05 +03 2026
+
+13:34:35 shot 9-after-maghrib
+13:34:35 Sun Dec 27 17:30:05 +03 2026
+
+13:34:40 shot 9-next-friday
+13:34:40 Fri Jan  1 17:30:05 +03 2027
+
+13:34:40 ok: evening
+13:34:40 done
