@@ -196,3 +196,48 @@ ok   «كتبي» as covers:
     19275 frame 810 790 1080 14789 20415 | head -232 -168 64 38px | row [data-row="\35 0152"] 299 14789 1080
     19714 scroll 810 790 1080 14789 20415 | head -232 -168 64 38px | row [data-row="\35 0152"] 299 14789 1080
     19739 frame 1080 790 1080 14789 20415 | head 38 102 64 38px | row [data-row="\35 0152"] 299 14789 1080 (41487 ms)
+ok   «كتبي» as a list: 
+  marked: [data-row="\35 0184"] 0 52 1080 14746 1|library|1|||||
+  turned: [data-row="\35 0184"] 0 52 810 14028 1|library|1|||||
+  back:   [data-row="\35 0184"] 0 52 1080 14746 1|library|1|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row: its px under the head, scrollY then, width then
+    6 frame 1080 790 1080 11627 14671 | head 38 102 64 38px | row [data-row="\35 0145"] 51 11627 1080
+    81 scroll 1080 790 1080 11644 14671 | head 38 102 64 38px | row [data-row="\35 0145"] 34 11644 1080
+    129 frame 1080 790 1080 11644 14671 | head 38 102 64 38px | row [data-row="\35 0145"] 34 11644 1080
+    932 scroll 1080 790 1080 11772 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 66 11772 1080
+    1017 frame 1080 790 1080 11772 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 66 11772 1080
+    1148 frame 1080 790 1080 11783 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 55 11783 1080
+    1247 frame 1080 790 1080 11787 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 52 11786 1080
+    1391 scroll 1080 790 1080 11791 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 47 11791 1080
+    1417 frame 1080 790 1080 11791 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 47 11791 1080
+    2819 scroll 1080 790 1080 11796 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 42 11796 1080
+    2835 frame 1080 790 1080 11796 15631 | head 38 102 64 38px | row [data-row="\35 0147"] 42 11796 1080
+    7396 frame 1080 790 1080 11885 15631 | head 38 102 64 38px | row [data-row="\35 0148"] 33 11885 1080
+    7521 frame 1080 790 1080 12445 15631 | head 38 102 64 38px | row [data-row="\35 0155"] 33 12445 1080
+    9089 scroll 1080 790 1080 14640 16591 | head 38 102 64 38px | row [data-row="\35 0183"] 78 14640 1080
+    9123 frame 1080 790 1080 14640 16591 | head 38 102 64 38px | row [data-row="\35 0183"] 78 14640 1080
+    9642 scroll 1080 790 1080 14718 17551 | head 38 102 64 38px | row [data-row="\35 0183"] 1 14717 1080
+    9728 frame 1080 790 1080 14718 17551 | head 38 102 64 38px | row [data-row="\35 0183"] 1 14717 1080
+    10121 frame 1080 790 1080 14737 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 61 14737 1080
+    10230 frame 1080 790 1080 14739 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 59 14739 1080
+    10364 frame 1080 790 1080 14742 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 56 14742 1080
+    10450 frame 1080 790 1080 14743 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 55 14743 1080
+    10531 frame 1080 790 1080 14745 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 53 14745 1080
+    10609 scroll 1080 790 1080 14745 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 53 14745 1080
+    10713 scroll 1080 790 1080 14746 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 52 14746 1080
+    10734 frame 1080 790 1080 14746 18511 | head 38 102 64 38px | row [data-row="\35 0184"] 52 14746 1080
+    --- turned
+    14396 orientationchange 810 1060 810 14746 17555 | head 38 102 64 38px | row [data-row="\35 0194"] 60 14746 810
+    14452 resize 810 1060 810 14746 17555 | head 38 102 64 38px | row [data-row="\35 0194"] 60 14746 810
+    15577 frame 810 1060 810 14028 17671 | head 0 56 56 0px | row [data-row="\35 0184"] 52 14028 810
+    15910 scroll 810 1060 810 14028 18583 | head 0 56 56 0px | row [data-row="\35 0184"] 52 14028 810
+    --- turned back
+    19628 orientationchange 810 790 1080 14028 19457 | head 0 72 72 0px | row [data-row="\35 0175"] 66 14028 1080
+    19683 resize 810 790 1080 14028 19457 | head 0 72 72 0px | row [data-row="\35 0175"] 66 14028 1080
+    21289 frame 810 790 1080 14746 19471 | head -232 -168 64 38px | row [data-row="\35 0184"] 52 14746 1080
+    21653 scroll 810 790 1080 14746 19471 | head -232 -168 64 38px | row [data-row="\35 0184"] 52 14746 1080
+    21693 frame 1080 790 1080 14746 19471 | head 38 102 64 38px | row [data-row="\35 0184"] 52 14746 1080 (48151 ms)
+all well
+memory: Khizana [67455]: 64-bit    Footprint: 100 MB (4096 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [67471]: 64-bit    Footprint: 91 MB (4096 bytes per page) 
+== liststay
+ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (6977 ms)
