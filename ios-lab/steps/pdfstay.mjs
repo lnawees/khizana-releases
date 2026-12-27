@@ -22,7 +22,7 @@ const round = async (d, i, quick) => {
   return { arrow, a, b, c, stays: back > 0 && (quick ? b[0] === c[0] : a[0] === c[0] && Math.abs(a[1] - c[1]) < 40) };
 };
 export default (d) => [
-  ['Khizana', async () => { await d.open(); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
+  ['Khizana', async () => { await d.open(); if (process.env.WIDE) { await d.turn('LANDSCAPE'); await nap(1800); } await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
   ['a PDF of forty pages', async () => {
     fs.writeFileSync('/tmp/letters40.pdf', letters(40));
     const book = { title: 'كتاب من أربعين صفحة', authors: ['مؤلف'], editors: [], category: 'العقائد', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null };
@@ -34,4 +34,5 @@ export default (d) => [
     const out = JSON.stringify({ stays: all.length - bad.length, of: all.length, all: all.map((x) => [x.arrow, x.a, x.b, x.c]) });
     if (bad.length) throw new Error(out); return out;
   }]),
+  ...(process.env.WIDE ? [['left upright', async () => { await d.shot('stay-wide'); await d.turn('PORTRAIT'); await nap(1500); return 1; }]] : []),
 ];
