@@ -71,3 +71,8 @@ ok   the first page again: touchsel android ios phone (1142 ms)
 memory: Khizana [43178]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 85 MB com.apple.WebKit.WebContent [43223]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
 == boxes
 ok   a book, at a page of text: 364 (12869 ms)
+ok   a word marked: ["المسلك",{"marks":[["ann-hl","المسلك","var(--hl-green)"]],"sel":"","over":""}] (4492 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","المسلك","var(--hl-green)"]],"sel":"","over":"لون التظليل «المسلك» إضافة ملاحظة إزالة التظليل "} (2066 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","المسلك","var(--hl-blue)"]],"sel":"","over":""}] (2142 ms)
+ok   a note written: ["الأول","BODY",[{"box":"noteval","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[78,154],"win":[0,220],"btn":[170,212],"v":""},{"box":"noteval","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[78,154],"win":[0,220],"btn":[170,212],"v":"يراجع هذا الموضع في الكافي"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-hl","المسلك","var(--hl-blue)"],["ann-note","الأول",""]],"sel":"","over":""}] (11060 ms)
+ok   the note touched: {"marks":[["ann-hl","المسلك","var(--hl-blue)"],["ann-note","الأول",""]],"sel":"","over":"«الأول» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة "} (3716 ms)
