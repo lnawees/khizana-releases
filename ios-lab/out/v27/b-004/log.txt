@@ -33,3 +33,9 @@ com.facebook.WebDriverAgentRunner.xctrunner: 50048
 }
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == first
+ok   opens: 21711 ms (21712 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (946 ms)
+ok   first screen: 1 (7500 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (11635 ms)
+ok   type: قارئ (3726 ms)
+ok   go on: {"still":false,"ev":["touchstart@397 welname","touchend@404 welname","mousemove@937 welname y341","mousedown@939 welname y341","focusin@953 welname","mouseup@967 welname y341","click@968 welname y341","resize@2404 504","dom@13359 39","dom@13485 1","dom@13486 1","dom@13509 1","dom@13549 1","dom@13550 2","dom@13551 1","dom@13551 1","dom@13552 1","dom@13553 1","dom@13553 1","dom@13554 2","dom@13555 1","dom@13555 1","dom@13556 1","dom@13648 1","dom@13660 1","dom@13675 2","dom@13687 1","dom@13692 1","dom@13701 1","dom@13702 1","touchstart@15770 welgo","touchend@15835 welgo","mousemove@15839 welgo y460","mousedown@15840 welgo y460","change@15841 welname","focusout@15842 welname","mouseup@15845 welgo y460","click@15845 welgo y460","dom@15954 130","resize@16303 778"]} (1626 ms)
