@@ -222,3 +222,11 @@ ok   on its side: {"cls":"touchsel paper-green android ios phone ptr-top","size"
 ok   my books: {"cls":"touchsel paper-green android ios phone ptr-top has-fab","size":"750x364","zoom":1,"top":0,"acts":["drawer:القائمة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","libview:أغلفة ","libview:قائمة","libview:رفوف","menu:التصنيف: الكل ","menu:آخر ما قُرئ ","menu:تصفية","open:فتح المنهج في علم الأصول","open:فتح مثير الأحزان","open:فتح اصول البحث","open:فتح مقتل الحسين","add:إضافة كتاب"]} (1849 ms)
 ok   a book: {"cls":"touchsel paper-green android ios phone fixed bover mbars","size":"750x364","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:المنهج في علم الأصول تقريراً ل","aboutbook:عن الكتاب","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٢٠ / ٤٠٠","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (2230 ms)
 ok   scrolled: {"frames":351,"worst":174,"late":12,"from":10030,"to":10030,"back":0,"backBy":0,"big":[]} (6679 ms)
+ok   turned upright: the same words: [["الجهةالأولى:الجهودالمبذولةلع",119,750],["الجهةالأولى:الجهودالمبذولةلع",117,402]] (5360 ms)
+ok   and back on its side: ["الجهةالأولى:الجهودالمبذولةلع",117,750] (3923 ms)
+ok   upright again: ["الجهةالأولى:الجهودالمبذولةلع",117,402] (4292 ms)
+ok   scrolled on, and turned again: [["فيهذاالمجالنبحثعنتاريخبدءإحس",15,402],["فيهذاالمجالنبحثعنتاريخبدءإحس",44,750]] (7440 ms)
+ok   left upright: [402,778] (4805 ms)
+all well
+memory: Khizana [62639]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [62645]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== turnglide
