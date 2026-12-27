@@ -100,3 +100,55 @@ ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 wit
      from 99: 0 f 99 vv0 head38 page3 862 | 250 click 99 vv0 head38 page3 862 | 302 scroll 420 vv0 head38 page-318 2458
      from 99: 1 f 99 vv0 head38 page3 862 | 1774 click 99 vv0 head38 page3 862 | 1828 scroll 420 vv0 head38 page-318 2458
 ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (19286 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 345 click 333 vv0 head38 page-231 2916 | 355 scroll 0 vv0 head38 page102 2916
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 252 click 333 vv0 head38 page-231 2916 | 255 scroll 0 vv0 head38 page102 2916
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 1738 click 333 vv0 head38 page-231 2916 | 1746 scroll 0 vv0 head38 page102 2916
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (15160 ms)
+ok   as it was: home (137 ms)
+all well
+memory: Khizana [72593]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 84 MB com.apple.WebKit.WebContent [72625]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[820,1123]] (13923 ms)
+all well
+memory: Khizana [78049]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [78353]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+09:14:06.355 ["resize","1180x366"]
+09:14:10.317 ["resize","1180x763"]
+09:14:15.271 ["resize","1180x366"]
+09:14:20.765 ["resize","1180x763"]
+09:14:27.199 ["resize","1180x366"]
+09:14:30.620 ["resize","1180x720"]
+09:14:39.072 ["resize","1180x366"]
+09:14:42.500 ["resize","1180x763"]
+09:14:51.120 ["resize","1180x366"]
+09:14:55.168 ["resize","1180x763"]
+09:15:08.093 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:15:18.259 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:15:20.626 ["resize","1180x763"]
+09:15:56.369 ["resize","1180x366"]
+09:16:01.972 ["resize","1180x763"]
+09:17:10.964 ["resize","820x1123"]
+09:17:25.259 ["resize","820x811"]
+09:17:27.234 ["resize","820x1123"]
+09:17:36.248 ["resize","820x811"]
+09:17:38.057 ["resize","820x1123"]
+09:18:01.099 ["resize","1180x763"]
+09:18:24.533 ["resize","820x1123"]
+09:18:55.606 ["resize","1180x763"]
+09:19:25.019 ["resize","1180x366"]
+09:19:29.890 ["resize","1180x763"]
+09:20:44.992 ["resize","820x1123"]
+09:21:03.296 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:21:21.605 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:21:51.892 ["resize","1180x763"]
+09:22:44.257 ["resize","1180x366"]
+09:22:46.359 ["resize","1180x763"]
+09:24:26.109 ["resize","820x1123"]
+09:25:02.556 ["resize","820x811"]
+09:25:17.724 ["resize","820x1123"]
+09:26:11.053 ["resize","820x811"]
+09:26:13.903 ["resize","820x1123"]
+09:30:33.213 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:32:19.771 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:32:31.941 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:34:06.373 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== notemenu
