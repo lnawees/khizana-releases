@@ -7,3 +7,4 @@ installed /Users/runner/work/khizana-releases/khizana-releases/app/src-tauri/gen
 ok   home, with a folder of books in Files: 1 (34911 ms)
 ok   the window that adds books: back: | wins:١ | bulkpick:اختر ملفات | bulkfolder:اختر مجلداً | drawer: | drhome:الرئيسية | mybooks:كتبي | klib:الكتب | soon:الأدوات العلميةجديد | notes:ملاحظاتي | downloads:التنزيلات | news:الإشعارات١ | add:إضافة كتاب | soon:المزيد | night:الوضع الليلي | settings:الإعدادات | whatsnew:ما الجديد | about:عن خزانة | usageswitch: | privacy:سياسة الخصوصية | welgo:متابعة (1642 ms)
 FAIL the folder: left without one: not there: [data-act="bulkfolder"] «»
+FAIL the folder chosen: not there: [data-act="bulkfolder"] «»
