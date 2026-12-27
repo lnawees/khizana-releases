@@ -26,3 +26,13 @@ ok   the first page again: touchsel android ios phone (1177 ms)
 all well
 memory: Khizana [12925]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 87 MB com.apple.WebKit.WebContent [12935]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
 == up
+ok   upright: ["",[402,778]] (8588 ms)
+all well
+memory: Khizana [15887]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [15986]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== strips
+ok   Khizana: 1 (5633 ms)
+ok   the home page: {"top":[],"foot":[[7,8,"#f9fafb","#808285"],[12,13,"#f9fafb","#15171c"],[28,29,"#f9fafb","#4d4e52"],[30,31,"#f9fafb","#15171c"],[32,33,"#f9fafb","#15171c"],[37,38,"#f9fafb","#25262b"],[38,39,"#f9fafb","#aaacae"],[39,40,"#f9fafb","#15171c"],[58,59,"#f9fafb","#4a4c50"],[62,63,"#f9fafb","#c3c4c7"],[84,85,"#f9fafb","#15171c"],[92,93,"#f9fafb","#8a8b8f"]]} (2642 ms)
+ok   the side menu: {"top":[[20,21,"#9ca0a6","#969aa1"],[21,22,"#9ca0a6","#94989f"],[22,23,"#9ca0a6","#93979e"],[23,24,"#9ca0a6","#91959c"],[24,25,"#9ca0a6","#90949a"],[25,26,"#9ca0a6","#8f929a"],[26,100,"#9ca0a6","#ffffff"]],"foot":[[7,8,"#9ca0a6","#54585f"],[12,13,"#9ca0a6","#131720"],[20,21,"#9ca0a6","#969aa1"],[21,22,"#9ca0a6","#94989f"],[22,23,"#9ca0a6","#93979e"],[23,24,"#9ca0a6","#91959c"],[24,25,"#9ca0a6","#90949a"],[25,26,"#9ca0a6","#8f929a"],[26,100,"#9ca0a6","#ffffff"]]} (2382 ms)
+ok   «الكتب»: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (5282 ms)
+ok   a cover full screen: {"top":[],"foot":[]} (3597 ms)
+ok   and gone: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (2480 ms)
