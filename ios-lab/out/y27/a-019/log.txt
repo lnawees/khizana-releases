@@ -44,3 +44,8 @@ ok   its window: 1 (13732 ms)
      [1782,{"n":0,"win":null,"kind":null,"get":null,"acts":"","says":"","notices":["اكتمل تنزيل «اصول البحث» تجده في كتبي افتح"]}]
      [13841,{"n":0,"win":null,"kind":null,"get":null,"acts":"","says":"","notices":[]}]
 ok   «نزّل الكتاب»: 5 (93440 ms)
+FAIL opened from there: not there: .overlay [data-act=open] «»
+1 failed
+memory: com.apple.WebKit.WebContent [15729]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== before
+ok   Khizana, the older copy: {"books":["إبصار العين في أنصار الحسين","اصول البحث","اللهوف في قتلى الطفوف","لواعج الأشجان","مثير الأحزان","مقتل الحسين","مقتل الحسين","مقتل الحسين","نفس المهموم في مصيبة سيدنا الحسين المظلوم"],"notes":25,"many":0,"size":22,"look":null,"paper":"white","name":null,"view":"library"} (12599 ms)
