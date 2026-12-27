@@ -61,7 +61,12 @@ export default (d) => [
     mark(); await show(d, { kind: 'export', id: of('كفاية'), expKind: 'pdf', opts: { notes: true, highlights: true, bookmarks: true }, part: null }); await nap(800); await d.shot('export-window');
     await d.tapOn('[data-act="doexport"]'); const ms = await keep(d, 'export-save'); const r = await done(d); await nap(600); await d.shot('exported'); return { ms, r, f: saved('book') };
   }],
-  ['saving left without a place', async () => { mark(); await show(d, { kind: 'export', id: of('كفاية'), expKind: 'pdf', opts: { notes: true, highlights: true, bookmarks: true }, part: null }); await nap(600); await d.tapOn('[data-act="doexport"]'); await nap(4000); await touch(d, /^(cancel|إلغاء|close|إغلاق)$/i, 40000); await nap(1500); await d.shot('left'); return [await d.js('const { S } = await import("/js/state.js"); return JSON.stringify(S.dialog)'), saved('left')]; }],
+  ['saving left without a place', async () => {
+    mark(); await show(d, { kind: 'export', id: of('كفاية'), expKind: 'pdf', opts: { notes: true, highlights: true, bookmarks: true }, part: null }); await nap(600); await d.tapOn('[data-act="doexport"]');
+    const t = Date.now(); while (!(await parts(d).catch(() => [])).some((p) => p.seen && SAVE.test(p.words))) { if (Date.now() - t > 40000) throw new Error('no window to save in'); await nap(300); } await nap(1200); await d.shot('to-leave');
+    // (its window drawn down by a finger, as one leaves it from inside a folder, where it has no «Close»)
+    await d.draw([[201 - d.off.x, 88 - d.off.y], [201 - d.off.x, 300 - d.off.y, 120], [201 - d.off.x, 830 - d.off.y, 160]]); await nap(2500); await d.shot('left'); const l = await parts(d); if (l.some((p) => p.seen && SAVE.test(p.words))) throw new Error(`it stands there still: ${told(l)}`);
+    return [await d.js('const { S } = await import("/js/state.js"); return JSON.stringify(S.dialog)'), saved('left')]; }],
   ['a long book as PDF', async () => {
     mark(); await show(d, { kind: 'export', id: of('طويل'), expKind: 'pdf', opts: { notes: true, highlights: true, bookmarks: true }, part: null }); await nap(600); say('before', mem()); let top = '';
     await d.tapOn('[data-act="doexport"]'); const t = Date.now(), eye = setInterval(() => { top += `${Math.round((Date.now() - t) / 1000)}s ${mem()} ; `; }, 4000); await nap(2500); await d.shot('long-at-work'); let ms;
