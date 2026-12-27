@@ -20,7 +20,7 @@ on:
         description: "Commit of lnawees/khizana to build"
         required: true
       build:
-        description: "This copy's number, higher than the last one's (empty: it is built, and sent nowhere)"
+        description: "This copy's number, higher than the last one's (empty: it is built, and sent nowhere; «try-10»: Apple only looks at it)"
         required: false
       archive:
         description: "Instead of building: the id of a run here that built this commit in the last days"
@@ -118,6 +118,7 @@ jobs:
       - name: Its number
         working-directory: ${{ runner.temp }}
         run: |
+          BUILD=${BUILD#try-}
           if ! [[ "$BUILD" =~ ^[0-9]+$ ]]; then echo "::error::the copy's number is not a number: $BUILD"; exit 1; fi
           ditto -x -k khizana-ios.zip .
           APP=khizana_iOS.xcarchive/Products/Applications/Khizana.app
@@ -174,6 +175,7 @@ jobs:
             if grep "ERROR" said.txt | grep -qv logKpi; then echo "::error::Apple did not take it"; exit 1; fi
           }
           apple --validate-app "$IPA"
+          if [[ "$BUILD" == try-* ]]; then echo "Apple looked at it, and nothing was sent"; exit 0; fi
           apple --upload-package "$IPA" --wait
           echo "Khizana $(plutil -extract CFBundleShortVersionString raw ipa/Payload/Khizana.app/Info.plist) ($BUILD) is in App Store Connect: $(du -h "$IPA" | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
 
