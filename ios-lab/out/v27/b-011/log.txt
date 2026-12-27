@@ -206,3 +206,203 @@ ok   «كتبي» as covers:
     11988 orientationchange 1180 763 1180 12951 19230 | head -322 -258 64 38px | row on the page 13215 on the screen 264 the first row 180 rows 192
     12198 scroll 1180 763 1180 12951 19230 | head -322 -258 64 38px | row on the page 13215 on the screen 264 the first row 180 rows 192
     12239 frame 1180 763 1180 12951 19230 | head 38 102 64 38px | row on the page 13215 on the screen 264 the first row 180 rows 192 (20182 ms)
+ok   «كتبي» as a list: 
+  marked: [data-row="\35 0168"] 0 3 1180 13515 1|library|1|||||
+  turned: [data-row="\35 0168"] 0 3 820 12861 1|library|1|||||
+  back:   [data-row="\35 0168"] 0 3 1180 13515 1|library|1|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row marked
+    0 frame 1180 763 1180 9797 13711 | head 38 102 64 38px | row -
+    15 frame 1180 763 1180 9826 13711 | head 38 102 64 38px | row -
+    39 scroll 1180 763 1180 9854 13711 | head 38 102 64 38px | row -
+    40 frame 1180 763 1180 9854 13711 | head 38 102 64 38px | row -
+    59 frame 1180 763 1180 9881 13711 | head 38 102 64 38px | row -
+    74 frame 1180 763 1180 9932 13711 | head 38 102 64 38px | row -
+    106 scroll 1180 763 1180 9979 13711 | head 38 102 64 38px | row -
+    107 frame 1180 763 1180 9979 13711 | head 38 102 64 38px | row -
+    128 scroll 1180 763 1180 10002 13711 | head 38 102 64 38px | row -
+    129 frame 1180 763 1180 10002 13711 | head 38 102 64 38px | row -
+    143 scroll 1180 763 1180 10024 13711 | head 38 102 64 38px | row -
+    143 frame 1180 763 1180 10024 13711 | head 38 102 64 38px | row -
+    171 scroll 1180 763 1180 10045 13711 | head 38 102 64 38px | row -
+    172 frame 1180 763 1180 10045 13711 | head 38 102 64 38px | row -
+    189 scroll 1180 763 1180 10066 13711 | head 38 102 64 38px | row -
+    190 frame 1180 763 1180 10066 13711 | head 38 102 64 38px | row -
+    205 frame 1180 763 1180 10086 13711 | head 38 102 64 38px | row -
+    483 scroll 1180 763 1180 10328 13711 | head 38 102 64 38px | row -
+    484 frame 1180 763 1180 10328 13711 | head 38 102 64 38px | row -
+    606 scroll 1180 763 1180 10381 13711 | head 38 102 64 38px | row -
+    …
+    4307 frame 1180 763 1180 13395 16591 | head 38 102 64 38px | row -
+    4338 scroll 1180 763 1180 13400 16591 | head 38 102 64 38px | row -
+    4339 frame 1180 763 1180 13400 16591 | head 38 102 64 38px | row -
+    4356 scroll 1180 763 1180 13407 16591 | head 38 102 64 38px | row -
+    4358 frame 1180 763 1180 13407 16591 | head 38 102 64 38px | row -
+    4389 scroll 1180 763 1180 13411 16591 | head 38 102 64 38px | row -
+    4389 frame 1180 763 1180 13411 16591 | head 38 102 64 38px | row -
+    4406 scroll 1180 763 1180 13415 16591 | head 38 102 64 38px | row -
+    4407 frame 1180 763 1180 13415 16591 | head 38 102 64 38px | row -
+    4420 scroll 1180 763 1180 13418 16591 | head 38 102 64 38px | row -
+    4421 frame 1180 763 1180 13418 16591 | head 38 102 64 38px | row -
+    4437 scroll 1180 763 1180 13421 16591 | head 38 102 64 38px | row -
+    4438 frame 1180 763 1180 13421 16591 | head 38 102 64 38px | row -
+    4455 scroll 1180 763 1180 13428 16591 | head 38 102 64 38px | row -
+    4455 frame 1180 763 1180 13428 16591 | head 38 102 64 38px | row -
+    4472 scroll 1180 763 1180 13431 16591 | head 38 102 64 38px | row -
+    4472 frame 1180 763 1180 13431 16591 | head 38 102 64 38px | row -
+    4489 scroll 1180 763 1180 13434 16591 | head 38 102 64 38px | row -
+    4490 frame 1180 763 1180 13434 16591 | head 38 102 64 38px | row -
+    4521 scroll 1180 763 1180 13437 16591 | head 38 102 64 38px | row -
+    4521 frame 1180 763 1180 13437 16591 | head 38 102 64 38px | row -
+    4538 scroll 1180 763 1180 13439 16591 | head 38 102 64 38px | row -
+    4538 frame 1180 763 1180 13439 16591 | head 38 102 64 38px | row -
+    4555 scroll 1180 763 1180 13442 16591 | head 38 102 64 38px | row -
+    4555 frame 1180 763 1180 13442 16591 | head 38 102 64 38px | row -
+    4572 scroll 1180 763 1180 13447 16591 | head 38 102 64 38px | row -
+    4573 frame 1180 763 1180 13447 16591 | head 38 102 64 38px | row -
+    4604 scroll 1180 763 1180 13449 16591 | head 38 102 64 38px | row -
+    4604 frame 1180 763 1180 13449 16591 | head 38 102 64 38px | row -
+    4632 scroll 1180 763 1180 13454 17551 | head 38 102 64 38px | row -
+    4633 frame 1180 763 1180 13454 17551 | head 38 102 64 38px | row -
+    4639 frame 1180 763 1180 13456 17551 | head 38 102 64 38px | row -
+    4673 frame 1180 763 1180 13460 17551 | head 38 102 64 38px | row -
+    4689 scroll 1180 763 1180 13462 17551 | head 38 102 64 38px | row -
+    4689 frame 1180 763 1180 13462 17551 | head 38 102 64 38px | row -
+    4706 scroll 1180 763 1180 13464 17551 | head 38 102 64 38px | row -
+    4707 frame 1180 763 1180 13464 17551 | head 38 102 64 38px | row -
+    4722 scroll 1180 763 1180 13466 17551 | head 38 102 64 38px | row -
+    4723 frame 1180 763 1180 13466 17551 | head 38 102 64 38px | row -
+    4754 scroll 1180 763 1180 13469 17551 | head 38 102 64 38px | row -
+    4755 frame 1180 763 1180 13469 17551 | head 38 102 64 38px | row -
+    4773 scroll 1180 763 1180 13471 17551 | head 38 102 64 38px | row -
+    4775 frame 1180 763 1180 13471 17551 | head 38 102 64 38px | row -
+    4805 scroll 1180 763 1180 13473 17551 | head 38 102 64 38px | row -
+    4806 frame 1180 763 1180 13473 17551 | head 38 102 64 38px | row -
+    4823 scroll 1180 763 1180 13474 17551 | head 38 102 64 38px | row -
+    4823 frame 1180 763 1180 13474 17551 | head 38 102 64 38px | row -
+    4837 scroll 1180 763 1180 13476 17551 | head 38 102 64 38px | row -
+    4838 frame 1180 763 1180 13476 17551 | head 38 102 64 38px | row -
+    4854 scroll 1180 763 1180 13477 17551 | head 38 102 64 38px | row -
+    4854 frame 1180 763 1180 13477 17551 | head 38 102 64 38px | row -
+    4870 scroll 1180 763 1180 13479 17551 | head 38 102 64 38px | row -
+    4871 frame 1180 763 1180 13479 17551 | head 38 102 64 38px | row -
+    4888 scroll 1180 763 1180 13481 17551 | head 38 102 64 38px | row -
+    4888 frame 1180 763 1180 13481 17551 | head 38 102 64 38px | row -
+    4905 scroll 1180 763 1180 13483 17551 | head 38 102 64 38px | row -
+    4906 frame 1180 763 1180 13483 17551 | head 38 102 64 38px | row -
+    4937 scroll 1180 763 1180 13484 17551 | head 38 102 64 38px | row -
+    4937 frame 1180 763 1180 13484 17551 | head 38 102 64 38px | row -
+    4954 scroll 1180 763 1180 13485 17551 | head 38 102 64 38px | row -
+    4954 frame 1180 763 1180 13485 17551 | head 38 102 64 38px | row -
+    4973 scroll 1180 763 1180 13486 17551 | head 38 102 64 38px | row -
+    4974 frame 1180 763 1180 13486 17551 | head 38 102 64 38px | row -
+    4988 scroll 1180 763 1180 13488 17551 | head 38 102 64 38px | row -
+    4988 frame 1180 763 1180 13488 17551 | head 38 102 64 38px | row -
+    5022 scroll 1180 763 1180 13490 17551 | head 38 102 64 38px | row -
+    5022 frame 1180 763 1180 13490 17551 | head 38 102 64 38px | row -
+    5054 scroll 1180 763 1180 13491 17551 | head 38 102 64 38px | row -
+    5055 frame 1180 763 1180 13491 17551 | head 38 102 64 38px | row -
+    5071 scroll 1180 763 1180 13492 17551 | head 38 102 64 38px | row -
+    5071 frame 1180 763 1180 13492 17551 | head 38 102 64 38px | row -
+    5088 scroll 1180 763 1180 13493 17551 | head 38 102 64 38px | row -
+    5089 frame 1180 763 1180 13493 17551 | head 38 102 64 38px | row -
+    5104 scroll 1180 763 1180 13494 17551 | head 38 102 64 38px | row -
+    5104 frame 1180 763 1180 13494 17551 | head 38 102 64 38px | row -
+    5121 scroll 1180 763 1180 13495 17551 | head 38 102 64 38px | row -
+    5121 frame 1180 763 1180 13495 17551 | head 38 102 64 38px | row -
+    5138 scroll 1180 763 1180 13496 17551 | head 38 102 64 38px | row -
+    5138 frame 1180 763 1180 13496 17551 | head 38 102 64 38px | row -
+    5155 scroll 1180 763 1180 13497 17551 | head 38 102 64 38px | row -
+    5156 frame 1180 763 1180 13497 17551 | head 38 102 64 38px | row -
+    5188 scroll 1180 763 1180 13498 17551 | head 38 102 64 38px | row -
+    5188 frame 1180 763 1180 13498 17551 | head 38 102 64 38px | row -
+    5204 scroll 1180 763 1180 13499 17551 | head 38 102 64 38px | row -
+    5204 frame 1180 763 1180 13499 17551 | head 38 102 64 38px | row -
+    5239 scroll 1180 763 1180 13501 17551 | head 38 102 64 38px | row -
+    5241 frame 1180 763 1180 13501 17551 | head 38 102 64 38px | row -
+    5288 scroll 1180 763 1180 13502 17551 | head 38 102 64 38px | row -
+    5289 frame 1180 763 1180 13502 17551 | head 38 102 64 38px | row -
+    5305 scroll 1180 763 1180 13503 17551 | head 38 102 64 38px | row -
+    5305 frame 1180 763 1180 13503 17551 | head 38 102 64 38px | row -
+    5338 scroll 1180 763 1180 13504 17551 | head 38 102 64 38px | row -
+    5339 frame 1180 763 1180 13504 17551 | head 38 102 64 38px | row -
+    5371 scroll 1180 763 1180 13505 17551 | head 38 102 64 38px | row -
+    5372 frame 1180 763 1180 13505 17551 | head 38 102 64 38px | row -
+    5389 scroll 1180 763 1180 13506 17551 | head 38 102 64 38px | row -
+    5392 frame 1180 763 1180 13506 17551 | head 38 102 64 38px | row -
+    5437 scroll 1180 763 1180 13507 17551 | head 38 102 64 38px | row -
+    5439 frame 1180 763 1180 13507 17551 | head 38 102 64 38px | row -
+    5471 scroll 1180 763 1180 13508 17551 | head 38 102 64 38px | row -
+    5473 frame 1180 763 1180 13508 17551 | head 38 102 64 38px | row -
+    5522 scroll 1180 763 1180 13509 17551 | head 38 102 64 38px | row -
+    5523 frame 1180 763 1180 13509 17551 | head 38 102 64 38px | row -
+    5555 scroll 1180 763 1180 13510 17551 | head 38 102 64 38px | row -
+    5555 frame 1180 763 1180 13510 17551 | head 38 102 64 38px | row -
+    5606 scroll 1180 763 1180 13511 17551 | head 38 102 64 38px | row -
+    5606 frame 1180 763 1180 13511 17551 | head 38 102 64 38px | row -
+    5655 scroll 1180 763 1180 13512 17551 | head 38 102 64 38px | row -
+    5656 frame 1180 763 1180 13512 17551 | head 38 102 64 38px | row -
+    5722 scroll 1180 763 1180 13513 17551 | head 38 102 64 38px | row -
+    5722 frame 1180 763 1180 13513 17551 | head 38 102 64 38px | row -
+    5804 scroll 1180 763 1180 13514 17551 | head 38 102 64 38px | row -
+    5804 frame 1180 763 1180 13514 17551 | head 38 102 64 38px | row -
+    5887 scroll 1180 763 1180 13515 17551 | head 38 102 64 38px | row -
+    5888 frame 1180 763 1180 13515 17551 | head 38 102 64 38px | row -
+    --- turned
+    7271 frame 1180 763 1180 13515 17551 | head 38 102 64 38px | row on the page 13620 on the screen 105 the first row 181 rows 216
+    8008 resize 820 1123 820 13515 16643 | head 38 102 64 38px | row on the page 12932 on the screen -583 the first row 165 rows 216
+    8018 scroll 820 1123 820 12827 16643 | head 38 102 64 38px | row on the page 12932 on the screen 105 the first row 165 rows 216
+    8398 frame 820 1123 820 12861 16759 | head 0 56 56 0px | row on the page 12920 on the screen 59 the first row 153 rows 216
+    8442 orientationchange 820 1123 820 12861 17671 | head 0 56 56 0px | row on the page 12920 on the screen 59 the first row 153 rows 228
+    8604 scroll 820 1123 820 12861 17671 | head 0 56 56 0px | row on the page 12920 on the screen 59 the first row 153 rows 228
+    8606 frame 820 1123 820 12861 17671 | head 0 56 56 0px | row on the page 12920 on the screen 59 the first row 153 rows 228
+    --- turned back
+    11548 resize 1180 763 1180 12861 18497 | head 0 72 72 0px | row on the page 13605.5 on the screen 744.5 the first row 166.5 rows 228
+    11626 scroll 1180 763 1180 13530 18497 | head -360 -288 72 0px | row on the page 13605.5 on the screen 75.5 the first row 166.5 rows 228
+    12064 frame 1180 763 1180 13515 18511 | head -322 -258 64 38px | row on the page 13620 on the screen 105 the first row 181 rows 228
+    12104 orientationchange 1180 763 1180 13515 18511 | head -322 -258 64 38px | row on the page 13620 on the screen 105 the first row 181 rows 228
+    12316 scroll 1180 763 1180 13515 18511 | head -322 -258 64 38px | row on the page 13620 on the screen 105 the first row 181 rows 228
+    12338 frame 1180 763 1180 13515 18511 | head 38 102 64 38px | row on the page 13620 on the screen 105 the first row 181 rows 228 (22144 ms)
+all well
+memory: Khizana [33703]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [33773]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+02:10:31.788 ["resize","1180x763"]
+02:10:45.055 ["resize","820x1123"]
+02:11:08.051 ["resize","1180x763"]
+02:11:14.106 ["resize","820x1123"]
+02:11:34.984 ["resize","1180x763"]
+02:11:40.766 ["resize","820x1123"]
+02:11:52.932 ["resize","1180x763"]
+02:11:58.358 ["resize","820x1123"]
+02:12:11.107 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:12:24.081 ["resize","1180x763"]
+02:12:26.846 ["resize","820x1123"]
+02:12:48.543 ["hidden","490x1123","null"]
+02:13:07.931 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:13:32.180 ["resize","820x1123"]
+02:13:35.138 ["resize","1180x763"]
+02:14:11.287 ["resize","820x1123"]
+02:14:14.614 ["resize","1180x763"]
+02:15:22.870 ["resize","820x1123"]
+02:15:34.141 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:16:58.782 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:17:15.006 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:17:44.804 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:18:01.218 ["resize","820x1123"]
+02:18:04.842 ["resize","1180x763"]
+02:18:24.521 ["resize","820x1123"]
+02:18:28.184 ["resize","1180x763"]
+02:22:51.962 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:23:06.631 ["resize","820x1123"]
+02:23:14.130 ["resize","1180x763"]
+02:23:42.489 ["resize","820x1123"]
+02:23:48.662 ["resize","1180x763"]
+02:24:11.139 ["resize","820x1123"]
+02:24:16.032 ["resize","1180x763"]
+02:24:28.563 ["resize","820x1123"]
+02:24:33.610 ["resize","1180x763"]
+02:24:44.646 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:24:58.650 ["resize","820x1123"]
+02:25:02.810 ["resize","1180x763"]
+02:25:22.023 ["resize","820x1123"]
+02:25:25.527 ["resize","1180x763"]
+== liststay
+ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (8708 ms)
