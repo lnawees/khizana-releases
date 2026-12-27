@@ -60,16 +60,20 @@ export default (d) => [
     const was = await d.js(LINE.replace('WORD', word)), want = was.replace(word, 'دليل قاطع'), c = await choose(d, word), m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
     const now = await d.js(LINE.replace('WORD', 'دليل قاطع')); await d.js(`const l = [...document.querySelectorAll('.ned > .nb')].find((b) => b.textContent.includes('دليل قاطع')); return l.innerHTML`);
     if (now !== want) throw new Error(`${m} | chosen «${c}» | «${was}» became «${now}», not «${want}»`);
-    // (the words pasted are put back as they were by the page's own hand, for the next)
-    await d.js(`const l = [...document.querySelectorAll('.ned > .nb')].find((b) => b.textContent.includes('دليل قاطع')); l.textContent = ${JSON.stringify(was)}; l.dispatchEvent(new InputEvent('input', { bubbles: true })); return 1`); await nap(500);
-    return [c, now];
+    // (one step back, as the reader asks for it: the note's own «تراجع» on every device, and an iPad's keyboard's. The word chosen is there again, and nothing
+    //  written before the paste is gone)
+    const all = async () => (await d.js(`return [...document.querySelectorAll('.ned > .nb')].map((b) => b.textContent.replace(/\\u00a0/g, ' ')).join(' ¦ ')`)), full = await all(), before = full.replace(now, was);
+    const by = d.kind === 'pad' ? await sys(d, NAMES.Undo, 2500, { under: 300 }) : null; if (!by) await d.js(`document.activeElement.dispatchEvent(new InputEvent('beforeinput', { inputType: 'historyUndo', bubbles: true, cancelable: true })); return 1`); await nap(700);
+    const back = await all(), sel = await d.js('return getSelection().toString()');
+    if (back !== before) throw new Error(`one step back (${by || 'asked by the page'}): «${back}», not «${before}»`);
+    return [c, now, 'back in one step', by || 'asked by the page', sel];
   }]),
   ['two lines pasted at the end', async () => {
     execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'سطر ملصق أول\nسطر ملصق ثان', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); await d.js(end); await d.type(' ثم'); await nap(300); const c = await choose(d, 'ثم'); const m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
     const h = await d.js(HTML); if (!m || !h.some((x) => x.includes('ملصق ثان'))) throw new Error(`${m} ${h.join(' ¦ ')}`); return [c, h.slice(2)];
   }],
   ['lines by the English keyboard\'s own return key', async () => {
-    await d.js(end); await nap(300); const keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 90), out = [];
+    await d.js(end); let keys = ''; for (let i = 0; i < 12 && !keys; i++) { await nap(400); keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 90); } const out = [];
     for (let i = 0; i < 3; i++) { out.push(!!await sys(d, ['Return', 'return'], 3000)); await nap(350); await d.type(`سطر ${i + 1}`); await nap(250); }
     const h = await d.js(HTML), off = h.filter((x) => !/ (right|start)$/.test(x)); await d.shot('menu-english'); if (off.length) throw new Error(off.join(' ¦ ')); return [keys, out, h.length];
   }],
