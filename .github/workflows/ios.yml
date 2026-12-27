@@ -224,15 +224,22 @@ jobs:
             grep -q group.org.khizanalibrary.app asks.txt && grep -q group.org.khizanalibrary.app widgets.txt || { echo "::error::the app and its widgets do not share their folder"; exit 1; }
           fi
           ls -l "$IPA"
-          # (Apple looks at it first, then takes it, and says at the end whether it accepted it)
+          # (Apple looks at it first, then takes it. altool's own waiting for what Apple makes of it (--wait) once stood still for twenty
+          # minutes though Apple had the copy, 2026-12-27: here it only hands the copy over, in a quarter of an hour at most, and the job
+          # «answer» waits for Apple. A second try of the same run may find its number there already: its first try's copy.)
           apple() {
-            xcrun altool "$@" --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > said.txt 2>&1 || echo "ERROR: altool ended with $?" >> said.txt
+            xcrun altool "$@" --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > said.txt 2>&1 &
+            local pid=$! i
+            for i in $(seq 180); do kill -0 "$pid" 2>/dev/null || break; sleep 5; done
+            if kill "$pid" 2>/dev/null; then echo "altool stood still, and was called off" >> said.txt
+            else wait "$pid" || echo "ERROR: altool ended with $?" >> said.txt; fi
             cat said.txt
+            if [ "$GITHUB_RUN_ATTEMPT" -gt 1 ] && grep -q -- '-19232' said.txt; then echo "Apple has it since the try before"; return; fi
             if grep "ERROR" said.txt | grep -qv logKpi; then echo "::error::Apple did not take it"; exit 1; fi
           }
           apple --validate-app "$IPA"
           if [[ "$BUILD" == try-* ]]; then echo "Apple looked at it, and nothing was sent"; exit 0; fi
-          apple --upload-package "$IPA" --wait
+          apple --upload-package "$IPA"
           echo "Khizana $(plutil -extract CFBundleShortVersionString raw ipa/Payload/Khizana.app/Info.plist) ($BUILD) is in App Store Connect: $(du -h "$IPA" | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
 
   # A copy that was sent waits in TestFlight until Apple's question is answered: which encryption it uses. The answer is Ali's

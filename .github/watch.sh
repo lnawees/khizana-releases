@@ -105,7 +105,8 @@ fi
 # pull requests, so nothing has to be added there one by one. Once a day, from 04:00 UTC (7 in the morning in Baghdad), when the
 # program changed since their last copy: Apple writes to every tester of every copy, and he wants few of those letters. At once
 # when he asks: watch.yml started with `ios` = now. A run is named «ios <number> <commit> <key>»; one started by hand has no key.
-# A run no Mac took within GitHub's quarter of an hour is started again; one that failed waits for another push, three a day at most.
+# A run no Mac took within GitHub's quarter of an hour is started again, and one that only waited for Apple too long; one that
+# failed otherwise waits for another push, three a day at most.
 IOS='[]'
 for P in 1 2 3 4 5; do
   IOS=$(own "repos/$OWN/actions/workflows/ios.yml/runs?per_page=100&page=$P" | jq -c '[.workflow_runs[]
@@ -117,17 +118,17 @@ MORNING=$(date -u -d "$(date -u +%F) 04:00" +%s)
 [ "$(date +%s)" -ge "$MORNING" ] || MORNING=$((MORNING - 86400))
 ios() { jq -r --arg key "$KEY" --argjson morning "$MORNING" "$1" <<<"$IOS"; }
 N=$(ios '(map(.n) | max // 0) + 1')
-NOMAC=$(ios '[.[] | select(.at >= $morning)][0] // {} | select(.key != "" and .end == "failure" and .tries < 8) | .id // ""')
-if [ -n "$NOMAC" ] && [ "$(own "repos/$OWN/actions/runs/$NOMAC/jobs" --jq '[.jobs[] | select(.conclusion == "cancelled" and (.steps | length) == 0)] | length')" = 0 ]; then NOMAC=""; fi
+AGAIN=$(ios '[.[] | select(.at >= $morning)][0] // {} | select(.key != "" and .end == "failure" and .tries < 8) | .id // ""')
+if [ -n "$AGAIN" ] && [ "$(own "repos/$OWN/actions/runs/$AGAIN/jobs" --jq '[.jobs[] | select((.conclusion == "cancelled" and (.steps | length) == 0) or (.name == "answer" and .conclusion == "failure"))] | length')" = 0 ]; then AGAIN=""; fi
 if [ "$IOS" = '[]' ]; then
   echo "::warning::no numbered run of ios.yml was found, so the next number is not known: no copy for the iPhone and the iPad this time"
 elif [ "$(ios '[.[] | select(.end == "success")][0].key // ""')" = "$KEY" ]; then
   say "the iPhone and the iPad have it all (key $KEY)."
 elif [ "$(ios 'any(.[]; .open)')" = true ]; then
   say "a copy for the iPhone and the iPad is being made."
-elif [ -n "$NOMAC" ]; then
-  [ -n "${DRY_RUN:-}" ] || own -X POST "repos/$OWN/actions/runs/$NOMAC/rerun-failed-jobs" --silent
-  say "no Mac took the iPhone's and iPad's copy: started again."
+elif [ -n "$AGAIN" ]; then
+  [ -n "${DRY_RUN:-}" ] || own -X POST "repos/$OWN/actions/runs/$AGAIN/rerun-failed-jobs" --silent
+  say "no Mac took the iPhone's and iPad's copy, or Apple was slow with it: started again."
 elif [ -z "${IOS_NOW:-}" ] && [ "$(ios 'any(.[]; .at >= $morning and .end == "success")')" = true ]; then
   say "the iPhone and the iPad had a copy since 04:00 UTC: the next one tomorrow (at once: watch.yml with ios = now)."
 elif [ -z "${IOS_NOW:-}" ] && [ "$(ios 'map(select((.open | not) and .end != "success")) | (map(select(.at >= $morning)) | length) >= 3 or any(.[]; .key == $key)')" = true ]; then
