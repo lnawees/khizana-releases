@@ -76,3 +76,9 @@ ok   «النوافذ», another window: {"late":0,"first":9,"moves":137,"half":
 ok   الفهرس, a tap beside it: {"late":0,"first":3,"moves":3,"half":54,"light":37,"day":273,"over":null,"frames":54,"worst":34,"seen":"3/0.35/9 37/0.3/208 54/0.27/334 71/0.25/468 88/0.22/547 105/0.2/592 124/0.17/622 139/0.15/639 155/0.13/652 171/0.11/663 186/0.09/670 203/0.07/676 220/0.06/681 239/0.04/685"} (4824 ms)
 ok   «Aa», a tap beside it: {"late":1,"first":3,"moves":3,"half":80,"light":80,"day":278,"over":346,"frames":52,"worst":77,"seen":"3/0.35/10 80/0.23/386 97/0.2/425 113/0.18/448 130/0.16/464 146/0.14/476 164/0.11/484 178/0.1/490 195/0.08/495 211/0.06/499 228/0.05/503 245/0.03/505 262/0.02/507 278/0.01/508"} (4796 ms)
 ok   «عن الكتاب», a tap beside it: {"late":0,"first":2,"moves":null,"half":null,"light":null,"day":null,"over":null,"frames":56,"worst":23,"seen":"2/0.45/0 9/0.45/0 25/0.45/0 44/0.45/0 60/0.45/0 77/0.45/0 95/0.45/0 108/0.45/0 125/0.45/0 142/0.45/0 162/0.45/0 180/0.45/0 192/0.45/0 209/0.45/0"} (4842 ms)
+FAIL «عن الكتاب», its ✕ or «إغلاق»: waited 20000 ms: return !!window.__way
+ok   the side menu, a tap beside it: {"late":0,"first":5,"moves":5,"half":null,"light":64,"day":280,"over":null,"frames":53,"worst":59,"seen":"5/0.39/9 64/0.29/211 78/0.27/256 95/0.24/287 113/0.21/306 128/0.19/317 145/0.16/325 163/0.13/332 181/0.11/337 195/0.09/340 212/0.07/343 228/0.06/345 245/0.04/346 262/0.03/348"} (5652 ms)
+1 failed
+memory: Khizana [11251]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [11257]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+== pinches
+     asked: Open in “مكتبة خزانة”?
