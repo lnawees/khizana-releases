@@ -1,0 +1,9 @@
+13:45  up 4 mins, 1 user, load averages: 11.82 18.63 9.67
+total = 1024.00M  used = 0.62M  free = 1023.38M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 91.8 11.1   00:06 /opt/homebrew/opt/ruby@3.4/bin/ruby /opt/homebrew/opt/ruby@3.4/bin/gem outdated
+ 29.5  0.6   03:19 /usr/sbin/spindump
+ 25.0  0.6   00:07 /usr/libexec/ValidUpdater
+ 24.0  0.3   03:39 /sbin/launchd
+ 13.6  0.6   00:37 node rel/ios-lab/lab.mjs z29
+  8.9  0.2   00:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s md
