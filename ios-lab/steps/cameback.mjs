@@ -25,5 +25,6 @@ export default (d) => [
   ['a book, Khizana ended', async () => { await d.open(); console.log(`     asked: ${await d.allow(6e3)}`); await d.place(); await past(d); await act(d, 'mybooks'); await nap(900); await d.tapOn('main [data-act=open]'); await nap(2500); await swipe(d); return back(d, 'come-book', () => d.sim('terminate', '$', APP)); }],
   ['its page alone ended', async () => { await d.place(); await swipe(d); return back(d, 'come-page', page); }],
   ['«كتبي», covers and all', async () => { await act(d, 'mybooks'); await nap(1800); return back(d, 'come-mine', () => d.sim('terminate', '$', APP)); }],
+  ['a start like any other', async () => { d.sim('terminate', '$', APP); await nap(1500); const n = await film(d, 'come-anew', async () => d.front()); return n; }],
   ...(d.kind === 'pad' ? [['a book over the whole screen', async () => { await d.tapOn('main [data-act=open]'); await nap(2500); await act(d, 'calm'); await nap(2600); return back(d, 'come-whole', () => d.sim('terminate', '$', APP)); }], ['the bars there again', async () => { await act(d, 'calm'); await nap(700); return 1; }]] : []),
 ];
