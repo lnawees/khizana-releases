@@ -66,3 +66,9 @@ ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"810x106
 ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (2820 ms)
 ok   the sheet pulled a little and let go: true (1440 ms)
 ok   download it: 2302 ms (2303 ms)
+ok   until every book is here: [[15,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20144 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (8553 ms)
+all well
+memory: Khizana [70085]: 64-bit    Footprint: 148 MB (16384 bytes per page)     phys_footprint: 148 MB     phys_footprint_peak: 197 MB com.apple.WebKit.WebContent [70108]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":476,"at":"م١ / ٣٩٦ | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو"} (8576 ms)
