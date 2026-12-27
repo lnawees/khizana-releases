@@ -4,3 +4,5 @@ khizana 4525dc31 Merge commit 'refs/pull/430/head' of https://github.com/lnawees
 == notemenu
 ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (15529 ms)
 ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (6557 ms)
+ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (18321 ms)
+ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (12658 ms)
