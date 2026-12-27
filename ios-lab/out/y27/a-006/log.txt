@@ -9,3 +9,11 @@ khizana ae9a81f PLAT-5: the strips clear in the page's own way; an Android table
 -rw-r--r--  1 runner  wheel   3378564 Dec 27 05:26 /tmp/lab/out/a-006/app.zip.ab
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == up
+ok   upright: ["by way 1: 0: not turned",[820,1123]] (18950 ms)
+all well
+memory: Khizana [16036]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [16182]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== strips
+ok   Khizana: 1 (11798 ms)
+ok   the home page: {"top":[],"foot":"80 places, 80 beside #f9fafb"} (6619 ms)
+ok   the side menu: {"top":[[61,62,"#9ca0a6","#94989f"],[62,63,"#9ca0a6","#90959b"],[64,100,"#9ca0a6","#ffffff"]],"foot":"54 places, 54 beside #9ca0a6"} (5500 ms)
+ok   «الكتب»: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (8341 ms)
