@@ -21,3 +21,18 @@ ok   a new note there: [{"page":"nt-writing","writes":true,"w":1180,"h":366,"gla
 ok   «Aa» there, the caret stays: ["title:ملاحظة جديدة start","p:سطر<b> عريض</b> start"] (4765 ms)
 ok   the whole screen, and back: [{"page":"ntfull","writes":false,"w":1180,"h":763,"glass":[0,763],"head":[0,0,1180,64],"foot":null,"aa":null,"caret":[153,185]},false] (5936 ms)
 ok   the bin: [4,3,false] (4886 ms)
+FAIL upright again, a note over a book: not there: main [data-act=open] «»
+ok   as it was: 0 (3308 ms)
+1 failed
+memory: Khizana [74267]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [74293]: 64-bit    Footprint: 141 MB (16384 bytes per page) 
+18:12:23.921 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+18:12:33.061 ["resize","820x811"]
+18:12:39.344 ["resize","820x1123"]
+18:12:44.452 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+18:13:05.665 ["resize","820x811"]
+18:13:31.788 ["resize","820x1123"]
+18:13:55.835 ["resize","1180x763"]
+18:14:03.226 ["resize","1180x366"]
+18:14:15.266 ["resize","1180x763"]
+18:14:26.322 ["resize","820x1123"]
+18:14:33.975 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
