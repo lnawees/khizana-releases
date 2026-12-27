@@ -16,8 +16,11 @@ const REC = `const t0 = performance.now(), L = window.__op = []; let was = ''; c
   const put = (w) => { const s = [Math.round(scrollY), 'vv' + Math.round(visualViewport.offsetTop), 'head' + top('header.top'), 'page' + top('main'), document.documentElement.scrollHeight].join(' '); if (w === 'f' && s === was) return; was = s; L.push(Math.round(performance.now() - t0) + ' ' + w + ' ' + s); };
   window.__opoff?.(); let on = true; const f = () => { if (!on) return; put('f'); requestAnimationFrame(f); }; f(); const sc = () => put('scroll'), ck = () => put('click'); addEventListener('scroll', sc, true); addEventListener('click', ck, true); window.__opoff = () => { on = false; removeEventListener('scroll', sc, true); removeEventListener('click', ck, true); }; return 1`;
 /** \`go\`: how the scrolled page is come to; \`on\`: what is tapped there. */
+const CURE = `if (!window.__cure) { window.__cure = 1; let left = null; addEventListener('click', () => { left = { y: scrollY, t: performance.now() }; }, true);
+  addEventListener('scroll', () => { if (!left || left.y < 2 || performance.now() - left.t > 900 || Math.abs(scrollY - left.y) >= 1 || document.querySelector('.overlay')) return; window.__op?.push(Math.round(performance.now()) + ' PUT BACK from ' + Math.round(scrollY)); scrollTo(0, 0); }, true); } return 1`;
 const once = async (d, name, go, on, times = 3) => {
   const out = [];
+  if (process.env.TRY) { name += '-cured'; await d.js(CURE); }
   for (let k = 0; k < times; k++) {
     await d.js(`${P} ${go}; await nap(700); return 1`);
     const c = await d.js(`const e = ${on}; if (!e) return null; const r = e.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2, top: Math.round(scrollY) }`);
@@ -34,7 +37,7 @@ export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
   ['a tool from the home page', () => once(d, 'open-tool', `home({ ask: false }); await nap(700); document.querySelector('main [data-act="sources"]')?.scrollIntoView({ block: 'center' })`, `document.querySelector('main [data-act="sources"]')`)],
   ['the tools\' page from the home page', () => once(d, 'open-tools', `home({ ask: false }); await nap(700); document.querySelector('main [data-act="soon"]')?.scrollIntoView({ block: 'center' })`, `document.querySelector('main [data-act="soon"]')`)],
-  ['«الكتب» far down, then a book', () => once(d, 'open-book', `await act('allbooks').catch?.(() => {}); await nap(1500); scrollTo(0, 2400); await nap(500)`, `[...document.querySelectorAll('main [data-kv], main [data-row]')].map((e) => e.querySelector('button, [data-act]') || e).find((e) => { const r = e.getBoundingClientRect(); return r.top > 180 && r.bottom < innerHeight - 120; })`)],
+  ['«الكتب» far down, then a book', () => once(d, 'open-book', `await act('allbooks'); await nap(1500); scrollTo(0, 2400); await nap(500)`, `[...document.querySelectorAll('main [data-kv], main [data-row]')].map((e) => e.querySelector('button, [data-act]') || e).find((e) => { const r = e.getBoundingClientRect(); return r.top > 180 && r.bottom < innerHeight - 120; })`)],
   ['the window closed, «كتبي» far down, then a book, and back', () => once(d, 'open-mine', `S.dialog = null; render(); act('mybooks'); await nap(700); scrollTo(0, 1e6); await nap(400)`, `[...document.querySelectorAll('main [data-row]')].map((e) => e.querySelector('button, [data-act]') || e).findLast((e) => { const r = e.getBoundingClientRect(); return r.top > 100 && r.bottom < innerHeight - 80; })`)],
   ['as it was', async () => { await d.js(`${P} S.dialog = null; render(); home({ ask: false }); return 1`); return 'home'; }],
 ];
