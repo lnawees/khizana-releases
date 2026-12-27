@@ -11,3 +11,7 @@ ok   a book from كتبي: {"run":1798353296061,"born":1798353302531,"view":"rea
 ok   its page ended as it is read: {"was":{"run":1798353296061,"born":1798353302531,"view":"reader","list":false,"idx":52,"dy":-276,"y":0,"trail":["كتبي"],"stood":16129},"ms":3671,"at":{"run":1798353296061,"born":1798353321850,"view":"reader","list":false,"idx":52,"dy":-276,"y":0,"trail":["كتبي"],"stood":3559}} (9769 ms)
 ok   ended again within seconds: the home page: {"was":{"run":1798353296061,"born":1798353321850,"view":"reader","list":false,"idx":52,"dy":-276,"y":0,"trail":["كتبي"],"stood":5364},"ms":3026,"at":{"run":1798353296061,"born":1798353329866,"view":"library","list":false,"idx":null,"dy":null,"y":0,"trail":[],"stood":3519}} (7982 ms)
 ok   ended, and once more before it stands there again: the home page: {"old":524,"ms":4479,"at":{"run":1798353296061,"born":1798353352312,"view":"library","list":false,"idx":null,"dy":null,"y":0,"trail":[],"stood":4023}} (22995 ms)
+ok   كتبي, down it, Khizana itself ended as it is seen: {"was":{"run":1798353296061,"born":1798353352312,"view":"library","list":true,"idx":null,"dy":null,"y":0,"trail":[],"stood":12453},"ms":11228,"at":{"run":1798353371111,"born":1798353378269,"view":"library","list":true,"idx":null,"dy":null,"y":0,"trail":[],"stood":3941}} (25942 ms)
+all well
+memory: Khizana [35551]: 64-bit    Footprint: 65 MB (16384 bytes per page)     phys_footprint: 65 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [36031]: 64-bit    Footprint: 78 MB (16384 bytes per page) 
+== killed
