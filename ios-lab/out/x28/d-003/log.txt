@@ -1,0 +1,21 @@
+ 9:02  up  1:05, 1 user, load averages: 16.86 82.94 84.07
+ %CPU   PID  ELAPSED COMM
+ 14.7  3692 01:00:30 node
+ 14.1 11932    56:45 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+  8.7 33668    15:09 /usr/libexec/diagnosticd
+  8.0 11936    56:44 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  3.4 59325    03:25 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/WebContentExtension.appex/com.apple.WebKit.WebContent
+  3.3 59295    03:27 /Users/runner/Library/Developer/CoreSimulator/Devices/2842ADE0-EA39-4B18-B79F-3874B9EB5ECE/data/Containers/Bundle/Application/EA51142D-EDD1-4FF3-A651-E591948E6F69/Khizana.app/Khizana
+  2.8    90 01:04:28 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  1.0 18967    52:35 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/trustd
+  0.6 11949    56:40 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/securityd
+  0.5  1045 01:03:13 /Users/runner/actions-runner/cached/bin/Runner.Worker
+  0.4 11909    56:47 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/backboardd
+  0.3     1 01:04:33 /sbin/launchd
+  0.3 59327    03:25 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/GPUExtension.appex/com.apple.WebKit.GPU
+
+total 136
+drwxr-xr-x   4 runner  wheel    128 Dec 27 09:01 .
+drwxr-xr-x  18 runner  wheel    576 Dec 27 09:02 ..
+-rw-r--r--   1 runner  wheel   5627 Dec 27 09:01 log.txt
+-rw-r--r--   1 runner  wheel  60073 Dec 27 09:01 phone-01-fail-a-tool-from-the-home-page.jpg
