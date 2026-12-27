@@ -48,7 +48,7 @@ export default (d) => [
       trail.push(what); did[what.split(/[ =]/)[0]] = (did[what.split(/[ =]/)[0]] || 0) + 1;
       await nap(420 + r() * 500);
       const was = L; try { L = await d.js(LISTEN, 12e3); } catch (e) { await say(`no answer from the page: ${e.message}`); await d.open(); await d.place(); await nap(2500); L = await d.js(LISTEN); continue; }
-      for (const e of L.errs) await say(`error: ${e}`);
+      for (const e of L.errs) if (!/^(Uncaught )?ResizeObserver loop /.test(e)) await say(`error: ${e}`); // (told at the next frame: nothing breaks, usage.js NOISE)
       if (press && !L.clicks.length && !was.typing && press.a !== 'in:pgslide') { await say(`a tap was lost: ${press.a} «${press.t}» in ${was.view}/${was.dlg}`); console.log('        ' + (await d.js(`return window.__mk.ev.slice(-46).join(' | ') + ' | now ' + Math.round(performance.now())`).catch((e) => e.message))); }
       if (L.over > 1 && !(L.view === 'reader' && L.over < 40)) await say(`wider than the screen by ${L.over}: ${L.view}/${L.dlg}`);
       if (L.sx) await say(`moved aside by ${L.sx}: ${L.view}/${L.dlg}`);
