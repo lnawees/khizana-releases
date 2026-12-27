@@ -222,3 +222,25 @@ all well
 memory: Khizana [92727]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 60 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [92758]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
 == turnevents
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10541 ms)
+ok   the settings: 
+  marked: b:دليل كل صفحة وأداة 0 9 820 1223 1|settings|0|||||
+  turned: b:دليل كل صفحة وأداة 0 9 1180 1365 1|settings|0|||||
+  back:   b:دليل كل صفحة وأداة 0 9 820 1223 1|settings|0|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row marked
+    0 frame 820 1123 820 1223 2346 | head 0 56 56 0px | row -
+    --- turned
+    4883 frame 820 1123 1180 1365 2657 | head 38 102 64 38px | row -
+    5020 resize 1180 763 1180 1365 2657 | head -104 -40 64 38px | row -
+    5022 scroll 1180 763 1180 1365 2657 | head -104 -40 64 38px | row -
+    5023 frame 1180 763 1180 1365 2657 | head -104 -40 64 38px | row -
+    5096 frame 1180 763 1180 1365 2657 | head 38 102 64 38px | row -
+    5266 orientationchange 1180 763 1180 1365 2657 | head 38 102 64 38px | row -
+    --- turned back
+    7388 resize 820 1123 820 1365 2392 | head -58 6 64 38px | row -
+    7390 scroll 820 1123 820 1223 2392 | head 38 102 64 38px | row -
+    7424 frame 820 1123 820 1223 2346 | head 0 56 56 0px | row -
+    7523 scroll 820 1123 820 1365 2346 | head -142 -86 56 0px | row -
+    7523 frame 820 1123 820 1365 2346 | head -142 -86 56 0px | row -
+    7532 scroll 820 1123 820 1223 2346 | head 0 56 56 0px | row -
+    7533 frame 820 1123 820 1223 2346 | head 0 56 56 0px | row -
+    7779 orientationchange 820 1123 820 1223 2346 | head 0 56 56 0px | row - (13184 ms)
