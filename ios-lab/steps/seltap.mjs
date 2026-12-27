@@ -1,0 +1,14 @@
+// QRN-3: what a tap on what is chosen tells the page (a chosen verse tapped lets them all go; in a book the words stay chosen).
+import { nap } from '../tools/drive.mjs';
+import { past } from './look.mjs';
+import { toBook } from './reader.mjs';
+
+const LOG = `if (!window.__st) { const A = window.__st = []; for (const k of ['touchstart', 'touchend', 'touchcancel', 'pointerdown', 'pointerup', 'pointercancel', 'mousedown', 'mouseup', 'click', 'contextmenu', 'selectionchange']) document.addEventListener(k, (ev) => A.push([Math.round(performance.now()), k, k === 'selectionchange' ? String(getSelection()).length : (ev.target.className || ev.target.tagName || '').toString().slice(0, 20)]), true); } __st.length = 0; return 1`;
+const SAID = `const A = __st, t = A[0]?.[0] || 0; return { ev: A.map((x) => (x[0] - t) + ' ' + x[1] + ' ' + x[2]).slice(0, 30), sel: String(getSelection()).length, bars: document.querySelector('.main, main')?.className || '' }`;
+const tap = async (d, x, y, ms) => { await d.js(LOG); await d.fingers([d.at(x, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: ms }, { type: 'pointerUp', button: 0 }]); await nap(1100); return d.js(SAID); };
+export default (d) => [
+  ['the Quran, page 5', async () => { await d.open(); await d.place(); await past(d); await d.js(`const { openBook } = await import('/js/reader.js'); await openBook(1000003442, 0, 4); return 1`); await d.until(`return document.querySelectorAll('.mushaf .mw').length > 60`, 30e3); await nap(3000); return d.js('return [innerWidth, innerHeight]'); }],
+  ...[60, 160].map((ms) => [`a chosen verse tapped for ${ms} ms`, async () => { const [w, h] = await d.js('return [innerWidth, innerHeight]'); await d.press(w * 0.25, h * 0.36, 800); await nap(1200); const was = await d.js('return String(getSelection()).length'), r = await tap(d, w * 0.4, h * 0.36, ms); await d.js('getSelection().removeAllRanges(); return 1'); await nap(500); return { was, ...r }; }]),
+  ['the margin tapped', async () => { const [w, h] = await d.js('return [innerWidth, innerHeight]'); await d.press(w * 0.25, h * 0.36, 800); await nap(1200); const was = await d.js('return String(getSelection()).length'), r = await tap(d, w * 0.5, h * 0.14, 60); await d.js('getSelection().removeAllRanges(); return 1'); return { was, ...r }; }],
+  ['words chosen in a book, tapped', async () => { await toBook(d); await nap(1500); const p = await d.js(`const r = [...document.querySelectorAll('.main .text p, main .text p, .text .pl')].map((e) => e.getBoundingClientRect()).find((b) => b.top > 250 && b.bottom < innerHeight - 200 && b.width > 200); return r ? [r.left + r.width / 2, r.top + 14] : null`); if (!p) throw new Error('no line'); await d.press(p[0], p[1], 800); await nap(1200); const was = await d.js('return String(getSelection())'), r = await tap(d, p[0], p[1], 60); return { was, ...r }; }],
+];

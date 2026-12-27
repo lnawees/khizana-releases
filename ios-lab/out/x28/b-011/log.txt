@@ -1,0 +1,100 @@
+2026-12-27 10:00:17.153 simctl[45819:790811] Logging connection interrupted: <OS_xpc_error: <dictionary: 0x1ee9e5f18> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1ee9e6080> { string cache = 0x0, length = 22, contents = "Connection interrupted" }
+}>
+2026-12-27 10:00:17.154 simctl[45819:790830] CoreSimulatorService connection interrupted.  Resubscribing to notifications.
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
+Error returned in reply from CoreSimulatorService: Connection interrupted
+Software caused connection abort
+phone: iPhone 17 26.5 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
+Device already booted, nothing to do.
+
+
+real	0m59.401s
+user	0m0.271s
+sys	0m0.333s
+10:06  up  2:09, 1 user, load averages: 12.39 38.62 37.43
+com.facebook.WebDriverAgentRunner.xctrunner: 62425
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 08:05:28",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.10"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+Note: No display specified. Defaulting to display: F17F36AF-35ED-44E1-B1C6-12E40F4F1FEA (screenID: 1, name: LCD)
+Recording started
+Recording completed. Writing to disk.
+
+Wrote video to: /tmp/try.mp4
+-rw-r--r--  1 runner  wheel  81321 Dec 27 10:07 /tmp/try.mp4
+== late
+ok   Khizana: [402,778,"touchsel paper-book android ios phone ptr-top"] (12307 ms)
+ok   home, come back to: asis: 420 420 74750 | long frames 6+164 170+128 (10972 ms)
+ok   home, come back to: land: 420 420 53093 | long frames 12+157 169+28 334+157 (8742 ms)
+ok   mine, come back to: asis: 1500 287 71808 | long frames 10+90 119+29 (9906 ms)
+ok   mine, come back to: land: 1500 287 47318 | long frames 2+77 79+44 (10044 ms)
+ok   today, come back to: asis: 8 0 63270 | long frames 3+127 130+80 233+29 262+36 298+28 345+25 445+28 (9394 ms)
+ok   today, come back to: land: 8 0 76003 | long frames 0+119 119+94 213+27 240+32 (9334 ms)
+ok   all, come back to: asis: 2400 2400 66439 | long frames 12+96 108+63 171+67 238+49 287+27 (11317 ms)
+ok   all, come back to: land: 2400 2400 61841 | long frames 8+57 82+104 186+42 (9802 ms)
+ok   as it was: home (12746 ms)
+all well
+memory: Khizana [62883]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [62889]: 64-bit    Footprint: 156 MB (16384 bytes per page) 
+08:58:26.680 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:58:31.721 ["resize","402x504"]
+08:58:55.065 ["resize","402x778"]
+08:59:04.112 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:17:32.463 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:21:41.324 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:22:52.238 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:24:20.770 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:24:29.571 ["resize","402x504"]
+09:26:22.864 ["resize","402x778"]
+09:32:32.926 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:33:49.818 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:35:01.901 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:36:41.909 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:37:12.718 ["resize","402x504"]
+09:37:16.878 ["resize","402x778"]
+09:37:24.486 ["resize","402x504"]
+09:37:29.282 ["resize","402x778"]
+09:37:34.888 ["resize","402x504"]
+09:37:38.905 ["resize","402x778"]
+09:37:44.501 ["resize","402x504"]
+09:37:49.068 ["resize","402x778"]
+09:37:53.406 ["resize","402x504"]
+09:37:59.727 ["resize","402x778"]
+09:38:05.194 ["resize","402x504"]
+09:38:08.781 ["resize","402x778"]
+09:38:16.378 ["resize","402x504"]
+09:38:20.030 ["resize","402x778"]
+09:38:26.746 ["resize","402x504"]
+09:38:30.568 ["resize","402x778"]
+09:38:38.794 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:40:08.233 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:42:07.589 ["resize","402x504"]
+09:42:10.461 ["resize","402x778"]
+09:42:57.285 ["resize","402x504"]
+09:42:59.758 ["resize","402x504"]
+09:43:21.954 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:43:27.393 ["resize","402x504"]
+09:45:30.464 ["resize","402x778"]
+10:07:26.758 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:09  up  2:11, 1 user, load averages: 23.61 36.37 36.92

@@ -1,0 +1,21 @@
+Filesystem        Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk2s5     320Gi   218Gi    80Gi    74%    2.0M  842M    0%   /System/Volumes/Data
+/dev/disk2s1s1   320Gi    12Gi    80Gi    13%    459k  842M    0%   /
+total 17160
+drwxr-xr-x   8 runner  wheel      256 Dec 27 09:19 .
+drwxr-xr-x  23 runner  wheel      736 Dec 27 09:19 ..
+-rw-r--r--   1 runner  wheel     1933 Dec 27 09:19 log.txt
+-rw-r--r--   1 runner  wheel      476 Dec 27 09:19 phone-open-book.txt
+-rw-r--r--   1 runner  wheel        0 Dec 27 09:17 phone-open-tool.mp4
+-rw-r--r--   1 runner  wheel  8432782 Dec 27 09:19 phone-open-tool.mp4.sb-b8c50d81-7cwmLr
+-rw-r--r--   1 runner  wheel      113 Dec 27 09:17 phone-open-tool.txt
+-rw-r--r--   1 runner  wheel      476 Dec 27 09:18 phone-open-tools.txt
+lrwxr-xr-x@ 1 root  wheel  11 Nov  6 05:12 /tmp -> private/tmp
+ 12K	/tmp/page-phone.log
+112K	/tmp/build-a.txt
+132K	/tmp/build-b.txt
+2.4M	/tmp/wda-build.log
+5.6M	/tmp/wda-src
+ 25M	/tmp/xg
+130M	/tmp/wda
+4.7G	/tmp/lab

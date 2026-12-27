@@ -1,0 +1,207 @@
+/tmp/lab/bin/b-009/run.sh: line 2: 10707 Terminated: 15          xcrun simctl shutdown "$(cat /tmp/pad.udid)"
+
+real	1m11.301s
+user	0m6.454s
+sys	0m3.373s
+khizana e5a17ce DUA-1: a short phone (iPhone SE) has all nine tiles of the prayers in sight
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+phone: iPhone 17 26.5 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
+	Finished
+
+
+real	1m44.156s
+user	0m0.269s
+sys	0m0.316s
+ 4:40  up  2:22, 1 user, load averages: 44.11 127.06 80.21
+com.facebook.WebDriverAgentRunner.xctrunner: 74584
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 02:25:31",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.14"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== first
+ok   opens: 21668 ms (21668 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (1323 ms)
+ok   first screen: 1 (3150 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (8544 ms)
+ok   type: قارئ (1782 ms)
+ok   go on: {"still":false,"ev":["touchstart@589 welname","touchend@595 welname","mousemove@1137 welname y341","mousedown@1142 welname y341","focusin@1157 welname","mouseup@1166 welname y341","click@1167 welname y341","resize@3117 504","dom@9527 7","touchstart@10727 welgo","touchend@10784 welgo","mousemove@10787 welgo y398","mousedown@10788 welgo y398","change@10789 welname","focusout@10790 welname","mouseup@10792 welgo y398","click@10792 welgo y398","dom@11036 50","resize@11490 778"]} (2319 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (1753 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (4319 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (6366 ms)
+all well
+memory: Khizana [75840]: 64-bit    Footprint: 109 MB (16384 bytes per page)     phys_footprint: 109 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [75854]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب ","wins:١ ","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (27816 ms)
+ok   a slow drag down the page: {"frames":181,"worst":385,"late":5,"from":0,"to":462,"back":0,"backBy":0,"big":[[19,165]]} (3778 ms)
+ok   a flick: {"frames":197,"worst":48,"late":1,"from":462,"to":881,"back":0,"backBy":0,"big":[]} (3366 ms)
+ok   a flick back: {"frames":202,"worst":139,"late":3,"from":881,"to":0,"back":0,"backBy":0,"big":[[16,467],[17,278]]} (3707 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (253 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ١ ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات ","firsthelp:كيف أستعمل هذه الصفحة؟ ","whatsnew:ما الجديد "]} (15089 ms)
+ok   the menu goes by a tap beside it: false (1472 ms)
+ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","menu:المزيد","wins:١ ","bookstab:كل الكتب","bookstab:كتب خزانة ٣٧","bookstab:تقريرات ١٧","bundle:تراث السيد السيستاني ٠/٥٤ ٥٤ ك","bundle:أصول فقه الشيعة ٠/٣١ ٣١ كتاباً","kshelfall:عرض الكل","netpickall: الأزهار الأرجية ","netpickall: الرياض البديعة في أصول الدين ","netpickall: تاريخ مكة المشرفة والمسجد الح","netpickall: فقه الثقلين في شرح تحرير الوس","netpickall: فقه الثقلين في شرح تحرير الوس","menu:تصفية","menu:اسم الكتاب ","libview:أغلفة ","libview:قائمة ","coverbig:غلاف «101 سوال و جواب پيرامون ","coverbig:غلاف «110 سرمشق از سخنان حضرت ","coverbig:غلاف «444 مسألة فقهية»"]} (16235 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨) "]} (11535 ms)
+ok   the sheet pulled a little and let go: true (3171 ms)
+ok   download it: 15608 ms (15609 ms)
+ok   until every book is here: [[137,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20214 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (32369 ms)
+all well
+memory: Khizana [77839]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 131 MB com.apple.WebKit.WebContent [77881]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
+== sidephone
+ok   on its side: ["",{"size":[750,364],"look":"android ios phone ptr-top","wide":0,"off":[]}] (20065 ms)
+ok   the side menu: {"size":[750,220],"look":"android ios phone ptr-top find-open","wide":0,"off":[],"box":[11,47,true]} (4313 ms)
+ok   «الكتب»: {"size":[750,220],"look":"android ios phone ptr-top find-open","wide":0,"off":[],"box":[11,47,true]} (3439 ms)
+ok   «كتبي»: {"size":[750,220],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[],"box":[11,47,true]} (2278 ms)
+FAIL a book: not there: main [data-act=open] «»
+ok   its page alone: {"size":[750,364],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[]} (2355 ms)
+ok   a throw in it: {"size":[750,364],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[]} (3099 ms)
+FAIL «Aa»: not there: [data-menu=raa] «»
+FAIL a page to go to: page: null is not an object (evaluating 'r.part') gotodlg@tauri://localhost/js/actions.js:863:89
+@
+FAIL words looked for: not there: [data-search=all] «»
+FAIL the windows: not there: .ab-wins «»
+ok   the tools: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (5810 ms)
+ok   the prayers: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (5319 ms)
+ok   the settings: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (3823 ms)
+ok   upright again: ["",{"size":[402,778],"look":"android ios phone find-open ptr-top","wide":0,"off":[]}] (9853 ms)
+5 failed
+memory: Khizana [81475]: 64-bit    Footprint: 132 MB (16384 bytes per page)     phys_footprint: 132 MB     phys_footprint_peak: 143 MB com.apple.WebKit.WebContent [81483]: 64-bit    Footprint: 144 MB (16384 bytes per page) 
+04:41:24.745 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:41:35.237 ["resize","402x504"]
+04:41:43.103 ["resize","402x778"]
+04:42:03.197 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:42:04.506 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:42:04.508 ["warn","[TAURI] Couldn't find callback id 140079317. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:44:48.757 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:44:52.347 ["resize","750x364"]
+04:44:57.528 ["resize","750x220"]
+04:45:14.889 ["resize","750x364"]
+04:46:17.090 ["resize","402x778"]
+== side
+ok   on its side: ["",[750,364,"touchsel android ios phone ptr-top"]] (60972 ms)
+all well
+memory: Khizana [86718]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [86724]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== pressbox
+ok   the tool: ["press","work","book",1,750,364,"touchsel android ios phone"] (30735 ms)
+ok   its names: [[["prmeta",220,89,131,[]],364,44],[["prmeta",220,89,131,[]],364,88]] (14271 ms)
+ok   and the book again: [[[-20,212,"block"]],364,88] (2130 ms)
+FAIL a paper of one’s own size: empty: the box is out of sight -57,-13 of 220; typed: the box is out of sight -57,-13 of 220 [{"box":"prmy","size":16,"h":220,"vh":220,"vtop":0,"zoom":1,"page":1028,"at":[-57,-13],"v":"٢٠"},{"box":"prmy","size":16,"h":220,"vh":220,"vtop":0,"zoom":1,"page":1028,"at":[-57,-13],"v":"٢٠"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":1221,"page":1028,"fixed":0}]
+ok   a title’s words: [["ixword",220,65,155,[]],364,130] (9688 ms)
+ok   the first page again: touchsel android ios phone (1004 ms)
+1 failed
+memory: Khizana [87694]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 101 MB com.apple.WebKit.WebContent [87696]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 364 (11510 ms)
+ok   a word marked: ["الكريم",{"marks":[["ann-hl","الكريم","var(--hl-green)"]],"sel":"","over":""}] (6494 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","الكريم","var(--hl-green)"]],"sel":"","over":"لون التظليل «الكريم» إضافة ملاحظة إزالة التظليل "} (2740 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","الكريم","var(--hl-blue)"]],"sel":"","over":""}] (3100 ms)
+ok   a note written: ["فيكفيه","BODY",[{"box":"noteval","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[78,154],"win":[0,220],"btn":[170,212],"v":""},{"box":"noteval","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[78,154],"win":[0,220],"btn":[170,212],"v":"يراجع هذا الموضع في الكافي"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-hl","الكريم","var(--hl-blue)"],["ann-note","فيكفيه",""]],"sel":"","over":""}] (13225 ms)
+ok   the note touched: {"marks":[["ann-hl","الكريم","var(--hl-blue)"],["ann-note","فيكفيه",""]],"sel":"","over":"«فيكفيه» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة "} (4853 ms)
+ok   a page gone to: ["gotopage",[{"box":"gotopage","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[110,154],"win":[15,220],"btn":[170,212],"v":""},{"box":"gotopage","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[110,154],"win":[15,220],"btn":[170,212],"v":"25"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],"٢٥ / ٤٢٤"] (9403 ms)
+ok   a mistake reported: [{"box":"repfix","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[41,118],"win":[0,220],"btn":[170,212],"v":""},{"box":"repfix","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[41,118],"win":[0,220],"btn":[170,212],"v":"الصواب هكذا"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (9800 ms)
+ok   details suggested: the last of its boxes: [{"box":"sgnote","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[110,154],"win":[0,220],"btn":[170,212],"v":""},{"box":"sgnote","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[110,154],"win":[0,220],"btn":[170,212],"v":"طبعة أخرى"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (8301 ms)
+ok   a shelf named: ["shelfname",[{"box":"shelfname","size":19,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[106,154],"win":[46,220],"btn":[170,212],"v":""},{"box":"shelfname","size":19,"h":220,"vh":220,"vtop":0,"zoom":1,"page":0,"at":[106,154],"win":[46,220],"btn":[170,212],"v":"كتب الفقه"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":1347,"page":0,"fixed":0}]] (8780 ms)
+ok   the dictionaries: [{"box":"lexq","size":20,"h":220,"vh":220,"vtop":72,"zoom":1,"page":278,"at":[87,133],"v":""},{"box":"lexq","size":20,"h":220,"vh":220,"vtop":0,"zoom":1,"page":278,"at":[87,133],"v":"صلاة"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":4610,"page":278,"fixed":0}] (8399 ms)
+ok   the prayers: [{"box":"adq","size":15,"h":220,"vh":220,"vtop":125,"zoom":1,"page":125,"at":[94,125],"v":""},{"box":"adq","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":28,"at":[68,100],"v":"كميل"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (10437 ms)
+ok   my notes: ["٢ في كتاب واحد تصدير الكل إلى Word الكل الملاحظات التظليل العلامات المرجعية الأحدث ترتيب الكتاب ملاحظة · مقتل الحسين · ص ١٢ اليوم «فيكفيه» يراجع هذا الموضع في الكافي اذهب إليها ← تظليل · مقتل الحسين · ص ١٢ اليوم «الكريم» اذهب إليها ← ",[{"box":"notesq","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":84,"at":[94,126],"v":""},{"box":"notesq","size":15,"h":220,"vh":220,"vtop":0,"zoom":1,"page":84,"at":[94,126],"v":"الكافي"},{"h":364,"vh":364,"zoom":1,"over":0,"in":"BODY","most":71,"page":71,"fixed":0}]] (10307 ms)
+all well
+memory: Khizana [90264]: 64-bit    Footprint: 118 MB (16384 bytes per page)     phys_footprint: 118 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [90267]: 64-bit    Footprint: 126 MB (16384 bytes per page) 
+== comeback
+ok   a book: {"view":"reader","into":-60,"id":8,"read":30,"page":30,"o":48,"y":116,"flow":true,"n":13,"w":750,"whole":false} (13489 ms)
+ok   one long page: «التنزيلات», and back: {"view":"reader","into":-60,"id":8,"read":30,"page":30,"o":48,"y":116,"flow":true,"n":13,"w":750,"whole":false,"mid":"downloads"}
+     {"view":"reader","into":-60,"id":8,"read":30,"page":30,"o":48,"y":116,"flow":true,"n":13,"w":750,"whole":false} (10522 ms)
+ok   another book over it, and back: {"view":"reader","into":-60,"id":8,"read":30,"page":30,"o":48,"y":116,"flow":true,"n":13,"w":750,"whole":false,"mid":1}
+     {"view":"reader","into":-60,"id":8,"read":30,"page":30,"o":48,"y":116,"flow":true,"n":13,"w":750,"whole":false} (18188 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","into":-60,"id":8,"read":30,"page":30,"o":48,"y":116,"flow":true,"n":13,"w":750,"whole":false}
+     {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (8215 ms)
+ok   chosen again in it: the words stay: {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false}
+     {"view":"reader","into":-51,"id":8,"read":30,"page":30,"o":48,"y":107,"flow":true,"n":13,"w":750,"whole":false} (3763 ms)
+ok   page by page: «التنزيلات», and back: {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false,"mid":"downloads"}
+     {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (7995 ms)
+ok   another book over it, and back: {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false,"mid":1}
+     {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (9486 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false}
+     {"view":"reader","into":-51,"id":8,"read":30,"page":30,"o":48,"y":107,"flow":true,"n":13,"w":750,"whole":false} (10131 ms)
+ok   chosen again in it: the words stay: {"view":"reader","into":-51,"id":8,"read":30,"page":30,"o":48,"y":107,"flow":true,"n":13,"w":750,"whole":false}
+     {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (3855 ms)
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","into":0,"id":8,"read":33,"page":33,"o":47,"y":63,"flow":false,"n":1,"w":750,"whole":true}
+     {"view":"reader","into":-61,"id":8,"read":33,"page":33,"o":47,"y":117,"flow":true,"n":13,"w":750,"whole":false} (8118 ms)
+ok   home: {"view":"library","into":null,"id":8,"read":33,"page":null,"y":null,"flow":true,"n":0,"w":750,"whole":false} (1133 ms)
+all well
+memory: Khizana [95760]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [95839]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== liststay
+ok   Khizana: [750,364,"touchsel android ios phone ptr-top"] (5341 ms)
+FAIL «كتبي» as covers: moved: turned | at the head 50056,272,4220,56, | turned -54 (218,4558,56,) | turned back 0 (272,4220,56,) | three books came over it 0 (272,4220,59,) | two on their way 0 (272,4564,59,) | and none of it 0 (272,4220,56,)
+ok   «كتبي» as a list: at the head 50056,50,4302,56, | turned 0 (50,4302,56,) | turned back 0 (50,4302,56,) | three books came over it 0 (50,4530,59,) | two on their way 0 (50,4732,59,) | and none of it 0 (50,4302,56,) (22511 ms)
+ok   «ملاحظاتي»: at the head 50002:7032,59,4226,32, | turned 0 (59,5132,32,) | turned back 0 (59,4226,32,) (18184 ms)
+ok   the settings: at the head مسح الملاحظات أو الكتب أو كل شيء,15,1971,54,at the end | turned 350 (365,1812,54,at the end) | turned back 0 (15,1971,54,at the end) (16499 ms)
+ok   closed: 8 (896 ms)
+1 failed
+memory: Khizana [1187]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [1231]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[402,778]] (6786 ms)
+all well
+memory: Khizana [6111]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [6120]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+04:47:11.771 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:47:18.333 ["resize","750x364"]
+04:47:57.636 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:48:08.140 ["resize","750x220"]
+04:48:10.745 ["resize","750x364"]
+04:48:13.239 ["resize","750x220"]
+04:48:16.743 ["resize","750x364"]
+04:48:23.162 ["resize","750x220"]
+04:48:25.575 ["resize","750x364"]
+04:48:31.022 ["resize","750x220"]
+04:48:35.215 ["resize","750x364"]
+04:48:42.919 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:49:10.128 ["resize","750x220"]
+04:49:14.396 ["resize","750x364"]
+04:49:23.123 ["resize","750x220"]
+04:49:28.783 ["resize","750x364"]
+04:49:34.426 ["resize","750x220"]
+04:49:38.800 ["resize","750x364"]
+04:49:43.300 ["resize","750x220"]
+04:49:47.253 ["resize","750x364"]
+04:49:50.782 ["resize","750x220"]
+04:49:55.942 ["resize","750x364"]
+04:50:00.931 ["resize","750x220"]
+04:50:04.247 ["resize","750x364"]
+04:50:11.119 ["resize","750x220"]
+04:50:14.439 ["resize","750x364"]
+04:50:21.469 ["resize","750x220"]
+04:50:24.870 ["resize","750x364"]
+04:50:32.633 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:52:07.086 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:52:16.006 ["resize","402x778"]
+04:52:20.649 ["resize","750x364"]
+04:52:39.893 ["resize","402x778"]
+04:52:44.123 ["resize","750x364"]
+04:53:02.663 ["resize","402x778"]
+04:53:08.809 ["resize","750x364"]
+04:53:21.057 ["resize","402x778"]
+04:53:25.474 ["resize","750x364"]
+04:53:34.717 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:53:36.686 ["resize","402x778"]
+ 4:53  up  2:35, 1 user, load averages: 23.25 78.29 96.28

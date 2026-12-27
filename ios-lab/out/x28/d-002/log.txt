@@ -1,0 +1,23 @@
+/dev/disk2s1s1   320Gi    12Gi    81Gi    13%    459k  847M    0%   /
+total 2288
+drwxr-xr-x  10 runner  wheel     320 Dec 27 08:54 .
+drwxr-xr-x  15 runner  wheel     480 Dec 27 08:55 ..
+-rw-r--r--   1 runner  wheel       7 Dec 27 08:54 exit.txt
+-rw-r--r--   1 runner  wheel    3746 Dec 27 08:54 log.txt
+-rw-r--r--   1 runner  wheel   60191 Dec 27 08:53 phone-01-fail-a-tool-from-the-home-page.jpg
+-rw-r--r--   1 runner  wheel  113242 Dec 27 08:53 phone-02-fail-the-tools-page-from-the-home-p.jpg
+-rw-r--r--   1 runner  wheel   93240 Dec 27 08:54 phone-03-fail--far-down-then-a-book.jpg
+-rw-r--r--   1 runner  wheel   89265 Dec 27 08:54 phone-04-fail-the-window-closed-far-down-the.jpg
+-rw-r--r--   1 runner  wheel       0 Dec 27 08:54 phone-open-mine.mp4
+-rw-r--r--   1 runner  wheel  761564 Dec 27 08:55 phone-open-mine.mp4.sb-b8c50d81-53I9YM
+avconvert:  unable to read file:///tmp/lab/out/b-006/phone-open-mine.mp4
+avconvert 0
+ls: /tmp/try-small.mp4: No such file or directory
+1
+340e6859 Merge commit 'refs/pull/430/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+c408c8c6 Merge commit 'refs/pull/429/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+876b3068 A finger pulls a note onto the keyboard and the page closes it; the page's head stays as the keyboard comes (PLAT-17)
+f4217a35 ANN-16: words pasted over a word chosen by two taps leave the space beside it, in Safari too
+241a4ef9 The box under the tools' shelf tells by a mouse or the keyboard alone (KID-11)
+1ef3b16a A tool opens at the first tap on an iPad held on its side (PLAT-17, KID-11)
+ 8:55  up 58 mins, 1 user, load averages: 181.58 106.24 79.15

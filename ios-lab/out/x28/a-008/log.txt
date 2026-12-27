@@ -1,0 +1,102 @@
+khizana 11a6e24d3 Merge commit 'refs/pull/430/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+built /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== side
+ok   on its side: ["",[1180,763,"touchsel android ios has-rail wbar"]] (14577 ms)
+all well
+memory: Khizana [74583]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [74671]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
+11:09:58.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:10:21.250 ["resize","820x811"]
+11:11:19.263 ["resize","820x1123"]
+11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:02.269 ["resize","1180x763"]
+11:16:13.782 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:45.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+== late
+ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (6461 ms)
+ok   mine, come back to: asis: 1500 296 132973 | long frames 8+129 137+52 (10188 ms)
+ok   results, come back to: asis: 1800 1800 75458 | long frames 11+131 142+60 (11596 ms)
+ok   settings, come back to: asis: 900 900 78532 | long frames 6+53 74+32 (9378 ms)
+ok   book, come back to: asis: 37030 37030 82270 | long frames 10+138 148+33 (11275 ms)
+ok   all, come back to: asis: 2400 2400 140401 | long frames 16+155 171+62 435+43 (10246 ms)
+ok   as it was: home (8869 ms)
+all well
+memory: Khizana [74903]: 64-bit    Footprint: 142 MB (16384 bytes per page)     phys_footprint: 142 MB     phys_footprint_peak: 146 MB com.apple.WebKit.WebContent [74915]: 64-bit    Footprint: 168 MB (16384 bytes per page) 
+11:09:58.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:10:21.250 ["resize","820x811"]
+11:11:19.263 ["resize","820x1123"]
+11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:02.269 ["resize","1180x763"]
+11:16:13.782 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:45.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:56.996 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+== opening
+ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (8478 ms)
+     from 657: 0 f 657 vv0 head38 page-555 2383 | 2036 click 657 vv0 head38 page-555 2383 | 2069 PUT 97>0 | 2079 scroll 0 vv0 head38 page102 860 -> sources
+ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (8125 ms)
+     from 501: 0 f 501 vv0 head38 page-399 2383 | 1671 click 501 vv0 head38 page-399 2383 | 1685 PUT 222>0 | 1688 scroll 0 vv0 head38 page102 985 -> soon
+ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (7967 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 15449 | 1847 click 2400 vv0 head38 page-2298 15449 -> online
+ok   «الكتب» far down, then a book: 0 of 1 with the head out of sight for a frame (9299 ms)
+     from 16096: 0 f 16096 vv0 head38 page-15994 16859 | 2192 click 16096 vv0 head38 page-15994 16859 | 2236 scroll 0 vv0 head38 page102 763 | 2383 scroll 0 vv0 head38 page102 763 | 2490 PUT 0>0 | 2717 scroll 0 vv0 head38 page102 763 -> reader
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 1 with the head out of sight for a frame (9977 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 15449 | 1864 click 2400 vv0 head38 page-2298 15449 | 1928 PUT 1620>420 | 1939 scroll 420 vv0 head38 page-318 2383 -> library
+ok   «رجوع» from a page far down to one far down: 0 of 1 with the head out of sight for a frame (10252 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2909 | 1826 click 333 vv0 head38 page-231 2909 | 1832 PUT 333>0 | 1839 scroll 0 vv0 head38 page102 2909 -> settings
+ok   a page begun anew in its place: 0 of 1 with the head out of sight for a frame (8434 ms)
+ok   as it was: home (158 ms)
+all well
+memory: Khizana [78798]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [78845]: 64-bit    Footprint: 135 MB (16384 bytes per page) 
+11:09:58.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:10:21.250 ["resize","820x811"]
+11:11:19.263 ["resize","820x1123"]
+11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:02.269 ["resize","1180x763"]
+11:16:13.782 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:45.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:56.996 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:26:08.606 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+== up
+ok   upright: ["",[820,1123]] (8969 ms)
+all well
+memory: Khizana [81963]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 101 MB com.apple.WebKit.WebContent [82012]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+11:09:58.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:10:21.250 ["resize","820x811"]
+11:11:19.263 ["resize","820x1123"]
+11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:02.269 ["resize","1180x763"]
+11:16:13.782 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:45.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:56.996 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:26:08.606 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:27:10.740 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== late
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (7579 ms)
+ok   results, come back to: asis: 1800 1800 98579 | long frames 20+149 169+43 (11497 ms)
+ok   book, come back to: asis: 20989 20989 53371 | long frames 15+167 182+29 (11624 ms)
+ok   all, come back to: asis: 2400 2400 125302 | long frames 0+32 32+241 273+82 355+181 536+119 655+51 706+32 738+38 875+27 902+59 1005+135 (10421 ms)
+ok   as it was: home (5364 ms)
+all well
+memory: Khizana [82339]: 64-bit    Footprint: 126 MB (16384 bytes per page)     phys_footprint: 126 MB     phys_footprint_peak: 129 MB com.apple.WebKit.WebContent [82382]: 64-bit    Footprint: 186 MB (16384 bytes per page) 
+11:09:58.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:10:21.250 ["resize","820x811"]
+11:11:19.263 ["resize","820x1123"]
+11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:02.269 ["resize","1180x763"]
+11:16:13.782 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:45.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:24:56.996 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:26:08.606 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:27:10.740 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:27:21.200 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:28  up  3:30, 1 user, load averages: 51.92 95.79 120.57

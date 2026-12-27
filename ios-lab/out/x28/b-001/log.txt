@@ -1,0 +1,269 @@
+System Integrity Protection status: disabled.
+ 8:02  up 5 mins, 1 user, load averages: 6.70 21.14 12.54
+vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 8:02  up 5 mins, 1 user, load averages: 7.00 20.48 12.45
+ %CPU %MEM ELAPSED COMM
+  1.0  0.3   00:13 /System/Library/PrivateFrameworks/HelpData.framework/Versions/A/Resources/helpd
+  1.0  0.6   01:00 node
+  0.6  0.2   04:58 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  0.4  0.2   04:46 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  0.3  0.6   03:46 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd1659152681
+  0.2  0.5   00:06 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents
+  0.2  0.0   00:15 bash
+  0.1  0.5   00:05 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+  0.1  0.7   04:49 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  0.1  0.3   04:57 /usr/libexec/symptomsd
+  0.1  0.1   04:58 /usr/sbin/notifyd
+
+/tmp/wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app
+phone: iPhone 17 26.5 2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
+	Finished
+
+
+real	2m39.120s
+user	0m0.253s
+sys	0m0.383s
+ 8:14  up 16 mins, 1 user, load averages: 134.89 208.58 126.48
+com.facebook.WebDriverAgentRunner.xctrunner: 27028
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 08:05:28",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "iphone",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.10"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== first
+ok   opens: 37157 ms (37157 ms)
+ok   place: {"y":62,"x":0,"width":402,"height":778} (800 ms)
+ok   first screen: 1 (2990 ms)
+ok   name box: {"h":504,"zoom":1,"active":"INPUT","top":0,"box":{"x":38,"y":308.15625,"width":326,"height":44,"top":308.15625,"right":364,"bottom":352.15625,"left":38}} (6928 ms)
+ok   type: قارئ (2547 ms)
+ok   go on: {"still":false,"ev":["touchstart@177 welname","touchend@214 welname","mousemove@605 welname y341","mousedown@607 welname y341","focusin@617 welname","mouseup@622 welname y341","click@622 welname y341","resize@2054 504","dom@7715 2","touchstart@11703 welgo","touchend@11775 welgo","mousemove@11782 welgo y398","mousedown@11782 welgo y398","change@11783 welname","focusout@11784 welname","mouseup@11785 welgo y398","click@11785 welgo y398","dom@11911 50","resize@12278 778"]} (3726 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (1840 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (4394 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (9255 ms)
+all well
+memory: Khizana [30227]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [30271]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== turnkeys
+     asked: null
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (30858 ms)
+     1 f 402 778 1500 cnull d4726 ch778 touchsel and
+     1 RO HTML+app 402 778 1500 cnull d4726 ch778 touchsel and
+     825 f 402 778 1500 c660,687 d4726 ch778 ned titled
+     1610 RESIZE 402 504 1500 c660,687 d4726 ch504 ned titled
+     1611 f 402 504 1500 c660,687 d4726 ch504 ned titled
+     1613 RO HTML 402 504 1695 c465,492 d4726 ch504 ned titled
+     1715 f 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (5717 ms)
+     3103 RESIZE 750 224 1105 c184,211 d2774 ch224 ned titled
+     3104 f 750 224 1105 c184,211 d2774 ch224 ned titled
+     3105 RO HTML+app 750 224 1105 c184,211 d2774 ch224 ned titled
+ok   on its side: {"on":true,"caret":[184,211],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1105,"head2":true,"sight":"yes"} (4801 ms)
+     7889 RESIZE 402 504 1695 c465,492 d4726 ch504 ned titled
+     7891 f 402 504 1695 c465,492 d4726 ch504 ned titled
+     7892 RO HTML+app 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   upright: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (4143 ms)
+ok   a letter typed: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"} (1307 ms)
+     17816 RESIZE 402 504 1695 c465,492 d4726 ch504 ned titled
+     17818 f 402 504 1695 c465,492 d4726 ch504 ned titled
+     17819 RO HTML+app 402 504 1695 c465,492 d4726 ch504 ned titled
+ok   on its side and upright once more: [{"on":true,"caret":[184,211],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1105,"head2":true,"sight":"yes"},{"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"}] (9149 ms)
+ok   as it was: 0 (5930 ms)
+all well
+memory: Khizana [32577]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [32603]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+== notebook
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (14282 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","notenew:ملاحظة جديدة"],"past":[]} (2244 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[146,192],"line":0,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"} (3415 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"}] (1655 ms)
+ok   bold, by the bar, the keyboard up: {"kept":true,"h":504,"html":"قال الأستاذ <b>إنه حجة</b> مطلقا"} (3158 ms)
+ok   a list, a heading, a thing to tick: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo:مراجعة الدرس","todo:كتابة التقرير"],{"on":true,"caret":[371,403],"line":6,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"}] (7862 ms)
+ok   every line begins at the right: 7 (16 ms)
+ok   saved by itself: {"title":"درس اليوم","lines":7,"bold":"{\"r\":[{\"x\":\"قال الأستاذ \"},{\"b\":1,\"x\":\"إنه حجة\"},{\"x\":\" مطلقا\"}],\"t\":\"p\"}"} (955 ms)
+ok   the keyboard away, then a tick by a finger: no keyboard: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo+:مراجعة الدرس","todo:كتابة التقرير"],{"typing":"touchsel android ios phone","h":778,"was":778}] (4052 ms)
+ok   «رجوع»: the list (or, side by side, as it was): {"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","noteopen:درس اليوم ٨:١٨ ص قال الأستاذ إ","notedots:خيارات «درس اليوم»","notenew:ملاحظة جديدة"],"past":[],"view":"notes"} (1676 ms)
+ok   a long note: 60 (3601 ms)
+ok   a finger on its sixth line: it stays in sight: {"at":[201,604,590,654],"on":true,"caret":[465,492],"line":5,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":127,"head2":true,"sight":"yes"} (3074 ms)
+ok   three lines written there: [[6,"yes",[476,503],148],[7,"yes",[239,266],418],[8,"yes",[271,298],418]] (2965 ms)
+ok   the keyboard away, a line low on the screen: {"k":17,"at":[201,677,663,727],"on":true,"caret":[464,491],"line":16,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":801,"head2":true,"sight":"yes"} (4934 ms)
+ok   letters typed there: nothing moves: [[0,0,"yes"],[0,0,"yes"],[0,0,"yes"]] (1975 ms)
+ok   at its end, lines more: [{"on":true,"caret":[464,491],"line":62,"bar":[-156,-109],"head":-156,"h":504,"vv":[212,504,1],"top":4225,"head2":false,"sight":"yes"},[63,"yes",[476,503],504,4245],[64,"yes",[402,429],504,4352],[65,"yes",[434,461],504,4352],[66,"yes",[466,493],504,4352],[67,"yes",[477,504],504,4374],[68,"yes",[402,429],504,4481]] (13896 ms)
+ok   the page thrown while one writes: {"after":[true,"UNDER THE KEYBOARD",3559,504],"typed":[true,"yes",4481,504]} (7685 ms)
+ok   a finger pulls the page down a little: the keyboard stays; down to the keyboard: it goes: {"little":[true,504],"down":[false,778,3932],"again":[true,504,"yes",true]} (11105 ms)
+ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[115,142],"line":55,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":2396,"head2":true,"sight":"yes"},"typed":[true,"yes"],"up":[true,"yes",[115,142],4062]} (11265 ms)
+ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":4062,"saved":69} (6860 ms)
+ok   the folders, a new one by its box: {"button":[490,504],"folders":["دروس الأصول"]} (10332 ms)
+FAIL words of a book, put in a note: not there: main [data-act=open] «»
+FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
+ok   as it was: the notes taken out: 0 (4674 ms)
+2 failed
+memory: Khizana [40475]: 64-bit    Footprint: 92 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [40489]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== pull
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (6413 ms)
+ok   a long note, a line in its middle: {"on":true,"caret":[276,303],"line":21,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1500,"head2":true,"sight":"yes"} (5740 ms)
+     1 f 402 504 1500 c276,303 ned titled
+     2671 f 402 504 1496 c280,307 ned titled
+     2702 f 402 504 1492 c284,311 ned titled
+     2718 f 402 504 1483 c293,320 ned titled
+     2750 f 402 504 1473 c303,330 ned titled
+     2790 f 402 504 1469 c307,334 ned titled
+     2801 f 402 504 1459 c317,344 ned titled
+     2817 f 402 504 1454 c322,349 ned titled
+     2851 f 402 504 1444 c332,359 ned titled
+     2868 f 402 504 1438 c338,365 ned titled
+     2900 f 402 504 1428 c348,375 ned titled
+     2937 f 402 504 1418 c358,385 ned titled
+     2968 f 402 504 1407 c369,396 ned titled
+     2985 f 402 504 1402 c374,401 ned titled
+     3001 f 402 504 1397 c379,406 ned titled
+     3018 f 402 504 1392 c384,411 ned titled
+     3041 f 402 504 1387 c389,416 ned titled
+     3069 f 402 504 1382 c394,421 ned titled
+     3085 f 402 504 1377 c399,426 ned titled
+     3101 f 402 504 1367 c409,436 ned titled
+     3135 f 402 504 1362 c414,441 ned titled
+     3151 f 402 504 1353 c423,450 ned titled
+     3168 f 402 504 1348 c428,455 ned titled
+     3185 f 402 504 1344 c432,459 ned titled
+     3203 f 402 504 1339 c437,464 ned titled
+     3217 f 402 504 1335 c441,468 ned titled
+     3234 f 402 504 1331 c445,472 ned titled
+     3267 f 402 504 1327 c449,476 ned titled
+     3284 f 402 504 1321 c455,482 ned titled
+     3317 f 402 504 1315 c461,488 ned titled
+     3351 f 402 504 1312 c464,491 ned titled
+     3409 f 402 504 1310 c466,493 ned titled
+     3556 f 402 504 1308 c468,495 ned titled
+     4206 RESIZE 402 598 1215 c561,588 ned titled
+     4206 f 402 598 1215 c561,588 ned titled
+     4499 RESIZE 402 620 1193 c583,610 ned titled
+     4499 f 402 620 1193 c583,610 ned titled
+     4835 RESIZE 402 687 1126 c650,677 ned titled
+     4835 f 402 687 1126 c650,677 ned titled
+     5076 RESIZE 402 734 1128 c648,675 ned titled
+     5076 f 402 734 1128 c648,675 ned titled
+ok   pulled down slowly to the foot of the screen: filmed: [94109,{"on":true,"caret":[648,675],"line":21,"bar":[56,103],"head":56,"h":734,"vv":[0,734,1],"top":1128,"head2":true,"sight":"yes"}] (9933 ms)
+     15850 f 402 734 1486 c290,317 ned titled
+     15886 f 402 734 1470 c306,333 ned titled
+     15903 f 402 734 1462 c314,341 ned titled
+     16159 RESIZE 402 540 1419 c357,384 ned titled
+     16159 f 402 540 1419 c357,384 ned titled
+     16544 RESIZE 402 732 1227 cnull touchsel and
+     16545 f 402 732 1227 cnull touchsel and
+     16994 RESIZE 402 778 1147 cnull touchsel and
+     16996 f 402 778 1147 cnull touchsel and
+     17268 f 402 778 1148 cnull touchsel and
+     17305 f 402 778 1156 cnull touchsel and
+     17339 f 402 778 1160 cnull touchsel and
+     17352 f 402 778 1164 cnull touchsel and
+     17367 f 402 778 1172 cnull touchsel and
+     17402 f 402 778 1180 cnull touchsel and
+     17419 f 402 778 1184 cnull touchsel and
+     17451 f 402 778 1193 cnull touchsel and
+     17490 f 402 778 1201 cnull touchsel and
+     17520 f 402 778 1205 cnull touchsel and
+     17538 f 402 778 1213 cnull touchsel and
+     17552 f 402 778 1217 cnull touchsel and
+     17567 f 402 778 1221 cnull touchsel and
+     17603 f 402 778 1228 cnull touchsel and
+     17618 f 402 778 1232 cnull touchsel and
+     17634 f 402 778 1236 cnull touchsel and
+     17669 f 402 778 1243 cnull touchsel and
+     17701 f 402 778 1250 cnull touchsel and
+     17719 f 402 778 1253 cnull touchsel and
+     17734 f 402 778 1256 cnull touchsel and
+     17768 f 402 778 1261 cnull touchsel and
+     … 125
+     19183 f 402 504 1662 cnull touchsel and
+     19200 f 402 504 1664 cnull touchsel and
+     19216 f 402 504 1665 cnull touchsel and
+     19233 f 402 504 1666 cnull touchsel and
+     19250 f 402 504 1667 cnull touchsel and
+     19267 f 402 504 1668 cnull touchsel and
+     19284 f 402 504 1669 cnull touchsel and
+     19300 f 402 504 1671 cnull touchsel and
+     19333 f 402 504 1672 cnull touchsel and
+     19350 f 402 504 1673 cnull touchsel and
+     19367 f 402 504 1674 cnull touchsel and
+     19403 f 402 504 1675 cnull touchsel and
+     19417 f 402 504 1676 cnull touchsel and
+     19434 f 402 504 1677 cnull touchsel and
+     19451 f 402 504 1678 cnull touchsel and
+     19468 f 402 504 1679 cnull touchsel and
+     19500 f 402 504 1680 cnull touchsel and
+     19533 f 402 504 1681 cnull touchsel and
+     19567 f 402 504 1682 cnull touchsel and
+     19601 f 402 504 1684 cnull touchsel and
+     19634 f 402 504 1685 cnull touchsel and
+     19701 f 402 504 1686 cnull touchsel and
+     19733 f 402 504 1687 cnull touchsel and
+     19768 f 402 504 1688 cnull touchsel and
+     19818 f 402 504 1689 cnull touchsel and
+     19866 f 402 504 1690 cnull touchsel and
+     19933 f 402 504 1691 cnull touchsel and
+     20000 f 402 504 1692 cnull touchsel and
+     20068 f 402 504 1693 cnull touchsel and
+     20149 f 402 504 1694 cnull touchsel and
+ok   pulled half way and back up: it stays: [5932319,{"on":false,"caret":null,"line":null,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1694,"head2":true,"sight":null}] (14102 ms)
+ok   as it was: 0 (5478 ms)
+all well
+memory: Khizana [42113]: 64-bit    Footprint: 99 MB (16384 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [42245]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+08:17:04.044 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:17:10.281 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:17:11.264 ["warn","[TAURI] Couldn't find callback id 2683842873. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+08:17:29.812 ["resize","402x504"]
+08:17:31.141 ["resize","750x224"]
+08:17:36.271 ["resize","402x504"]
+08:17:41.744 ["resize","750x224"]
+08:17:46.202 ["resize","402x504"]
+08:17:50.354 ["resize","402x778"]
+08:18:07.203 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:18:14.857 ["resize","402x504"]
+08:18:30.527 ["resize","402x778"]
+08:18:40.237 ["resize","402x504"]
+08:18:45.871 ["resize","402x778"]
+08:18:48.024 ["resize","402x504"]
+08:18:52.779 ["resize","402x778"]
+08:18:54.910 ["resize","402x504"]
+08:19:18.898 ["resize","402x589"]
+08:19:19.155 ["resize","402x714"]
+08:19:19.202 ["resize","402x778"]
+08:19:23.570 ["resize","402x504"]
+08:19:26.555 ["resize","750x224"]
+08:19:31.908 ["resize","750x220"]
+08:19:33.448 ["resize","402x504"]
+08:19:38.949 ["hidden","402x504","null"]
+08:19:40.681 ["visible","402x778","null"]
+08:19:41.228 ["resize","402x778"]
+08:19:47.777 ["resize","402x504"]
+08:19:52.382 ["resize","402x778"]
+08:20:01.891 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:40.067 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:46.574 ["resize","402x504"]
+08:20:51.735 ["resize","402x598"]
+08:20:51.993 ["resize","402x620"]
+08:20:52.451 ["resize","402x687"]
+08:20:52.501 ["resize","402x734"]
+08:21:04.051 ["resize","402x540"]
+08:21:04.259 ["resize","402x732"]
+08:21:04.456 ["resize","402x778"]
+08:21:05.856 ["resize","402x504"]
+ 8:21  up 23 mins, 1 user, load averages: 97.07 168.78 142.85

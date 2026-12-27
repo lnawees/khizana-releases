@@ -1,0 +1,108 @@
+iOS 16.4 (16.4 - 20E247) - com.apple.CoreSimulator.SimRuntime.iOS-16-4
+iOS 17.5 (17.5 - 21F79) - com.apple.CoreSimulator.SimRuntime.iOS-17-5
+iOS 26.2 (26.2 - 23C54) - com.apple.CoreSimulator.SimRuntime.iOS-26-2
+iOS 26.4 (26.4.1 - 23E254a) - com.apple.CoreSimulator.SimRuntime.iOS-26-4
+iOS 26.5 (26.5 - 23F77) - com.apple.CoreSimulator.SimRuntime.iOS-26-5
+16.4: 984BF0C3-8326-4E26-BBC8-9AAE4A18264A
+    Old16 (984BF0C3-8326-4E26-BBC8-9AAE4A18264A) (Shutdown) 
+    Old17 (052D4C30-3CAA-4F96-88C5-02859BED849E) (Shutdown) 
+pad: Old17 17.5 052D4C30-3CAA-4F96-88C5-02859BED849E
+Device already booted, nothing to do.
+
+
+real	0m40.532s
+user	0m0.254s
+sys	0m0.275s
+ 9:45  up  2:31, 1 user, load averages: 11.92 25.91 17.27
+com.facebook.WebDriverAgentRunner.xctrunner: 59201
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 07:21:35",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.4",
+      "version" : "17.5"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "17.5",
+      "ip" : "192.168.64.7"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1136","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة مقتل الحسين","open:تابع القراءة","open: مقتل الحسين ج١ · ص ٣٣ · اليوم","open: نفس المهموم في مصيبة سيدنا ال","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل","homeklib: الأزهار الأرجية الشيخ فرج آل ","homeklib: الرياض البديعة في أصول الدين ","homeklib: تاريخ مكة المشرفة والمسجد الح","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: سيرتنا وسنتنا الشيخ عبد الحسي","homeklib: تمام نهج البلاغة السيد صادق ا","homeklib: رجال حول أهل البيت: من الإمام"]} (9715 ms)
+ok   a slow drag down the page: {"frames":159,"worst":156,"late":5,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (2933 ms)
+ok   a flick: {"frames":173,"worst":159,"late":4,"from":469,"to":762,"back":0,"backBy":0,"big":[]} (3206 ms)
+ok   a flick back: {"frames":190,"worst":26,"late":0,"from":762,"to":0,"back":0,"backBy":0,"big":[]} (3177 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (12 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1136","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية ","mybooks:كتبي ٨ ","klib:الكتب ","soon:الأدوات العلمية ","notes:ملاحظاتي ","downloads:التنزيلات ١ ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","drcat:السيرة والتاريخ ٨ ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات ","firsthelp:كيف أستعمل هذه الصفحة؟ ","whatsnew:ما الجديد ","about:عن خزانة "]} (2139 ms)
+ok   the menu goes by a tap beside it: false (1120 ms)
+ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"820x1136","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","menu:المزيد","wins:١ ","bookstab:كل الكتب","bookstab:كتب خزانة ٣٧","bookstab:تقريرات ١٧","bundle:تراث السيد السيستاني ٠/٥٤ ٥٤ ك","bundle:أصول فقه الشيعة ٠/٣١ ٣١ كتاباً","bundle:كتب المقاتل ٨/٨ ٨ كتب · نحو ٨ ","bundle:متون الدرس الحوزوي ٠/٥٦ ٥٦ كتا","kshelfall:عرض الكل","netpickall: الأزهار الأرجية ","netpickall: الرياض البديعة في أصول الدين ","netpickall: تاريخ مكة المشرفة والمسجد الح","netpickall: فقه الثقلين في شرح تحرير الوس","netpickall: فقه الثقلين في شرح تحرير الوس","netpickall: سيرتنا وسنتنا ","netpickall: تمام نهج البلاغة ","netpickall: رجال حول أهل البيت: من الإمام","netpickall: تفصيل الشريعة في شرح تحرير ال","netpickall: من حياة الخليفة عثمان ","menu:تصفية","menu:اسم الكتاب ","libview:أغلفة ","libview:قائمة ","coverbig:غلاف «101 سوال و جواب پيرامون ","netpickall:101 سوال و جواب پيرامون حقوق م","coverbig:غلاف «110 سرمشق از سخنان حضرت ","netpickall:110 سرمشق از سخنان حضرت على ال","coverbig:غلاف «444 مسألة فقهية»","netpickall:444 مسألة فقهية السيد صادق الش","coverbig:غلاف «48 سؤالا في الصيام»","netpickall:48 سؤالا في الصيام ابن عثيمين ","coverbig:غلاف «60 سؤال وجواب في أحكام ا","coverbig:غلاف «[شرح] تسهيل العقيدة الإس","coverbig:غلاف «« اللّهم وال من والاه و ","coverbig:غلاف ««خصائص سيد العالمين وما "]} (4998 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1136","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (2614 ms)
+ok   the sheet pulled a little and let go: true (1428 ms)
+FAIL download it: not there: [data-act=dobundle] «نزّل»
+ok   until every book is here: [[17,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20123 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1136","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (8501 ms)
+1 failed
+memory: Khizana [59535]: 64-bit    Footprint: 106 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 139 MB com.apple.WebKit.WebContent [59617]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== marks
+ok   Khizana: [820,1136,3] (5811 ms)
+ok   the home page come back to: asis: 206362 |  (7884 ms)
+ok   the home page come back to: open: 303183 |  (7596 ms)
+ok   the home page come back to: asis2: 280321 |  (7610 ms)
+ok   the home page come back to: open2: 267944 |  (7512 ms)
+ok   as it was: home (267 ms)
+all well
+memory: Khizana [63264]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [63277]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+09:17:12.126 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:17:19.411 ["resize","810x740"]
+09:17:20.104 ["resize","810x1060"]
+09:18:32.576 ["resize","810x790"]
+09:18:36.640 ["resize","1080x382"]
+09:18:39.300 ["resize","810x701"]
+09:18:39.740 ["resize","810x740"]
+09:20:03.540 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:20:44.989 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:20:46.987 ["resize","810x790"]
+09:20:53.865 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:21:35.030 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:21:36.631 ["resize","810x1059"]
+09:21:37.239 ["resize","810x1060"]
+09:28:35.851 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:28:40.550 ["resize","810x740"]
+09:28:46.649 ["resize","810x740"]
+09:29:28.196 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:30:47.332 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:31:24.965 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:31:50.965 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:32:20.090 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:32:36.819 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:32:38.313 ["resize","810x790"]
+09:32:46.754 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:33:32.121 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:33:33.605 ["resize","810x1060"]
+09:33:40.722 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:33:43.470 ["resize","810x740"]
+09:33:53.140 ["resize","810x714"]
+09:34:23.390 ["resize","810x714"]
+09:35:45.152 ["resize","810x740"]
+09:37:44.534 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:37:46.516 ["resize","810x790"]
+09:37:53.741 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:38:31.068 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:38:33.474 ["resize","810x1060"]
+09:38:38.711 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:45:39.811 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1136 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:46:44.468 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1136 screen 820x1180 dpr 2 vv 1","visible","null"]
+ 9:47  up  2:33, 1 user, load averages: 5.89 19.74 16.01

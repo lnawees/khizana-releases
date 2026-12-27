@@ -1,0 +1,234 @@
+System Integrity Protection status: disabled.
+ 9:08  up 4 mins, 1 user, load averages: 14.52 37.27 20.88
+vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 9:09  up 5 mins, 1 user, load averages: 12.73 35.77 20.63
+ %CPU %MEM ELAPSED COMM
+ 43.6  0.9   01:36 /usr/libexec/ValidUpdater
+ 12.6  0.3   00:01 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/PasscodeSettingsSubscriber.xpc/Contents/MacOS/PasscodeSettingsSubscr
+  9.5  0.2   03:28 /System/Library/PrivateFrameworks/PrivateCloudCompute.framework/privatecloudcomputed.app/Contents/MacOS/privatecloudcomputed
+  8.6  0.2   00:17 /System/Library/PrivateFrameworks/AppleIntelligenceReportingProcessing.framework/Versions/A/XPCServices/AppleIntelligenceReportingProcessingS
+  4.3  0.3   00:01 /System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/LegacyProfilesSubscriber.xpc/Contents/MacOS/LegacyProfilesSubscriber
+  4.1  0.6   01:03 node
+  3.5  0.2   00:01 /opt/homebrew/opt/git/libexec/git-core/git-remote-https
+  2.9  0.3   04:40 /sbin/launchd
+  1.6  0.5   03:53 /System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework/Versions/A/generativeexperiencesd
+  1.5  0.3   00:03 /usr/libexec/mdmclient
+  1.3  0.9   02:19 /System/Library/PrivateFrameworks/UIFoundation.framework/Versions/A/XPCServices/nsattributedstringagent.xpc/Contents/MacOS/nsattributedstring
+
+/tmp/wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app
+pad: iPad (A16) 27.2 6B8BB7FC-886A-41FC-BC7D-EA9DDDEAA624
+Device already booted, nothing to do.
+
+
+real	7m12.986s
+user	0m0.367s
+sys	0m1.132s
+Device already booted, nothing to do.
+
+
+real	1m50.174s
+user	0m0.316s
+sys	0m0.354s
+0
+ 9:28  up 24 mins, 1 user, load averages: 317.88 347.64 270.80
+com.facebook.WebDriverAgentRunner.xctrunner: 31333
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 09:11:45",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "27.0",
+      "version" : "27.2"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "27.2",
+      "ip" : "192.168.64.7"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== first
+ok   opens: 37843 ms (37843 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (3268 ms)
+ok   first screen: 1 (12052 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":321.53125,"width":444,"height":44,"top":321.53125,"right":632,"bottom":365.53125,"left":188}} (8019 ms)
+ok   type: قارئ (2331 ms)
+ok   go on: {"still":false,"ev":["touchstart@514 welname","touchend@538 welname","mousemove@1712 welname y356","mousedown@1718 welname y356","focusin@1724 welname","mouseup@1736 welname y356","click@1736 welname y356","resize@3663 811","dom@9017 1","touchstart@10577 welgo","touchend@10658 welgo","mousemove@10662 welgo y705","mousedown@10665 welgo y705","change@10665 welname","focusout@10666 welname","mouseup@10667 welgo y705","click@10667 welgo y705","dom@10744 130","resize@11107 1123"]} (1434 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (3371 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (6678 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (8574 ms)
+all well
+memory: Khizana [48323]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [48398]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب","wins:١","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib:القرآن الكريم كتاب الله تبارك ","adiya:الأدعية والأعمال والزيارات","homeklib:العروة الوثقى (نسخة 41 تعليقة)","homeklib:المنهج في علم الأصول تقريراً ل","homeklib:مباحث الألفاظ تقريراً لأبحاث ا","homeklib:موسوعة المعارف الفاطمية الشيخ ","homeklib:وجود الله بين العلم والمنهج ال","soon:عرض الكل","qtool:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر","press:المطبعة","homenewall:عرض الكل","homeklib:الأزهار الأرجية الشيخ فرج آل ع","homeklib:الرياض البديعة في أصول الدين و","homeklib:تاريخ مكة المشرفة والمسجد الحر","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:سيرتنا وسنتنا الشيخ عبد الحسين","homeklib:تمام نهج البلاغة السيد صادق ال","homeklib:رجال حول أهل البيت: من الإمام ","ownall:عرض المزيد"]} (35983 ms)
+ok   a slow drag down the page: {"frames":164,"worst":154,"late":5,"from":0,"to":463,"back":0,"backBy":0,"big":[]} (3090 ms)
+ok   a flick: {"frames":225,"worst":40,"late":2,"from":463,"to":537,"back":0,"backBy":0,"big":[]} (3847 ms)
+ok   a flick back: {"frames":199,"worst":43,"late":3,"from":537,"to":0,"back":0,"backBy":0,"big":[]} (3446 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (57 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1123","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية جديد","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات ١","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"]} (8871 ms)
+ok   the menu goes by a tap beside it: false (1227 ms)
+ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","menu:المزيد","wins:١","bookstab:كل الكتب","bookstab:كتب خزانة ٣٧","bookstab:تقريرات ١٧","bundle:تراث السيد السيستاني ٠/٥٤ ٥٤ ك","bundle:أصول فقه الشيعة ٠/٣١ ٣١ كتاباً","bundle:كتب المقاتل ٠/٨ ٨ كتب · نحو ٨ ","bundle:متون الدرس الحوزوي ٠/٥٦ ٥٦ كتا","kshelfall:عرض الكل","netpickall:الأزهار الأرجية","netpickall:الرياض البديعة في أصول الدين و","netpickall:تاريخ مكة المشرفة والمسجد الحر","netpickall:فقه الثقلين في شرح تحرير الوسي","netpickall:فقه الثقلين في شرح تحرير الوسي","netpickall:سيرتنا وسنتنا","netpickall:تمام نهج البلاغة","netpickall:رجال حول أهل البيت: من الإمام ","netpickall:تفصيل الشريعة في شرح تحرير الو","netpickall:من حياة الخليفة عثمان","menu:تصفية","menu:اسم الكتاب","libview:أغلفة","libview:قائمة","coverbig:غلاف «101 سوال و جواب پيرامون ","netpickall:101 سوال و جواب پيرامون حقوق م","coverbig:غلاف «110 سرمشق از سخنان حضرت ","netpickall:110 سرمشق از سخنان حضرت على ال","coverbig:غلاف «444 مسألة فقهية»","netpickall:444 مسألة فقهية السيد صادق الش","coverbig:غلاف «48 سؤالا في الصيام»","netpickall:48 سؤالا في الصيام ابن عثيمين ","coverbig:غلاف «60 سؤال وجواب في أحكام ا","coverbig:غلاف «[شرح] تسهيل العقيدة الإس","coverbig:غلاف «« اللّهم وال من والاه و ","coverbig:غلاف ««خصائص سيد العالمين وما "]} (6463 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨)"]} (4764 ms)
+ok   the sheet pulled a little and let go: true (1771 ms)
+ok   download it: 4240 ms (4241 ms)
+ok   until every book is here: [[31,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب"]] (20029 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (10958 ms)
+all well
+memory: Khizana [50317]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [50668]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== reader
+ok   open a book: {"ms":397,"at":"١ / ٣٥٨ | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا"} (20633 ms)
+ok   its lines: {"lines":250,"stretched":263,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3748 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين الموفق الخوارزمي (","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٢","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٥٨","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (23 ms)
+ok   down slowly: {"frames":128,"worst":336,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (3080 ms)
+ok   down with a flick: {"frames":203,"worst":283,"late":4,"from":277,"to":2037,"back":0,"backBy":0,"big":[]} (4145 ms)
+ok   and five more, one after the other: {"frames":490,"worst":1627,"late":27,"from":2037,"to":14034,"back":0,"backBy":0,"big":[[24,197],[59,462],[115,554],[176,558],[240,586]]} (24858 ms)
+ok   where: ? | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (2992 ms)
+ok   up with flicks: nothing jumps: {"frames":547,"worst":2713,"late":23,"from":14034,"to":2064,"back":0,"backBy":0,"big":[[35,408],[36,188],[68,621],[141,642],[226,640],[302,582]]} (44208 ms)
+ok   at rest nothing moves: [["الألم الكربلائي التي تعبق بأري",258],["الألم الكربلائي التي تعبق بأري",258]] (1529 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (11941 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","pagelook:كتاب","pagelook:رواية","pagelook:رقمي","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي","notetint:تمييز الملاحظات","windup:افتح الكتاب في نافذة جديدة","share:مشاركة"] (19148 ms)
+ok   turn it by a swipe: ["? | ٤ مقتل الحسين (ج١) والديمومة للدين الاسلامي الحنيف ، حيث بدا","? | مقدمة الناشر ٥ الألم الكربلائي التي تعبق بأريج الشهادة الفوا"] (3770 ms)
+ok   three more, quickly: ? | ٨ مقتل الحسين (ج١) مشغوفا بها حتى هيأ اللّه تعالى لي العلامة (3295 ms)
+ok   a swipe taken back: stays (1999 ms)
+ok   hold a word: {"held":"إسماعيل بن أ","sel":{"s":"إسماعيل","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (9040 ms)
+ok   copy: {"s":"","toast":""} (2564 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1064 ms)
+ok   back to one long page: ? | ٣٦ مقتل الحسين (ج١) وقتلوا الّذين يأمرون بالقسط ، دعا قوم مو (4719 ms)
+all well
+memory: Khizana [55320]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [55630]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== opening
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (17857 ms)
+     from 171: 0 f 171 vv0 head0 page-113 1712 | 190 click 171 vv0 head0 page-113 1712 | 270 scroll 0 vv0 head0 page56 1123
+     from 171: 0 f 171 vv0 head0 page-113 1712 | 184 click 171 vv0 head0 page-113 1712 | 281 scroll 0 vv0 head0 page56 1123 | 346 scroll 0 vv0 head0 page56 1123
+     from 171: 0 f 171 vv0 head0 page-113 1712 | 1741 click 171 vv0 head0 page-113 1712 | 1967 scroll 0 vv0 head0 page56 1123 | 2046 scroll 0 vv0 head0 page56 1123
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14221 ms)
+     from 52: 1 f 52 vv0 head0 page6 1712 | 207 click 52 vv0 head0 page6 1712 | 221 scroll 0 vv0 head0 page56 1123 | 242 scroll 0 vv0 head0 page56 1123 | 251 scroll 0 vv0 head0 page56 1123 | 267 scroll 0 vv0 head0 page56 1123
+     from 52: 0 f 52 vv0 head0 page6 1712 | 202 click 52 vv0 head0 page6 1712 | 207 scroll 0 vv0 head0 page56 1123 | 233 scroll 0 vv0 head0 page56 1123 | 249 scroll 0 vv0 head0 page56 1123
+     from 52: 0 f 52 vv0 head0 page6 1712 | 1687 click 52 vv0 head0 page6 1712 | 1694 scroll 0 vv0 head0 page56 1123 | 1730 scroll 0 vv0 head0 page56 1123 | 1747 scroll 0 vv0 head0 page56 1123
+ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14051 ms)
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 422 click 2400 vv0 head0 page-2344 12393
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 224 click 2400 vv0 head0 page-2344 12393
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 1889 click 2400 vv0 head0 page-2344 12393
+ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for a frame (19197 ms)
+     from 0: 0 f 0 vv0 head0 page56 1123 | 226 click 0 vv0 head0 page56 1123 | 309 f 0 vv0 head0 page0 1123
+     from 0: 0 f 0 vv0 head0 page56 1123 | 222 click 0 vv0 head0 page56 1123 | 280 f 0 vv0 head0 page0 1123
+     from 0: 0 f 0 vv0 head0 page56 1123 | 1760 click 0 vv0 head0 page56 1123 | 1944 f 0 vv0 head0 page0 1123
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15421 ms)
+ok   «رجوع» from a page far down to one far down: nothing to tap (3249 ms)
+     from 333: 0 f 333 vv0 head0 page-277 2593 | 225 click 333 vv0 head0 page-277 2593 | 228 scroll 0 vv0 head0 page56 2593
+     from 333: 0 f 333 vv0 head0 page-277 2593 | 189 click 333 vv0 head0 page-277 2593 | 192 scroll 0 vv0 head0 page56 2593
+     from 333: 1 f 333 vv0 head0 page-277 2593 | 1696 click 333 vv0 head0 page-277 2593 | 1701 scroll 0 vv0 head0 page56 2593
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (14874 ms)
+ok   as it was: home (160 ms)
+all well
+memory: Khizana [65638]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [65683]: 64-bit    Footprint: 146 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:40:50.905 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:43:35.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== side
+ok   on its side: ["",[1180,763,"touchsel android ios has-rail wbar ptr-top"]] (18299 ms)
+all well
+memory: Khizana [71749]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [71900]: 64-bit    Footprint: 89 MB (16384 bytes per page) 
+== opening
+ok   Khizana: [1180,763,"touchsel android ios has-rail wbar ptr-top"] (10090 ms)
+     from 659: 0 f 659 vv0 head38 page-557 2389 | 541 click 659 vv0 head38 page-557 2389 | 565 scroll 0 vv0 head38 page102 862
+     from 659: 0 f 659 vv0 head38 page-557 2389 | 180 click 659 vv0 head38 page-557 2389 | 193 scroll 0 vv0 head38 page102 862
+     from 659: 0 f 659 vv0 head38 page-557 2389 | 1741 click 659 vv0 head38 page-557 2389 | 1759 scroll 0 vv0 head38 page102 862
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14267 ms)
+     from 503: 0 f 503 vv0 head38 page-401 2389 | 200 click 503 vv0 head38 page-401 2389 | 216 scroll 0 vv0 head38 page102 985
+     from 503: 0 f 503 vv0 head38 page-401 2389 | 210 click 503 vv0 head38 page-401 2389 | 221 scroll 0 vv0 head38 page102 985
+     from 503: 0 f 503 vv0 head38 page-401 2389 | 1712 click 503 vv0 head38 page-401 2389 | 1722 scroll 0 vv0 head38 page102 985
+ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14018 ms)
+ok   «الكتب» far down, then a book: nothing to tap (2816 ms)
+     from 296: 0 f 296 vv0 head38 page-194 1059 | 261 click 296 vv0 head38 page-194 1059 | 419 scroll 0 vv0 head38 page102 763 | 419 scroll 0 vv0 head38 page102 763 | 519 scroll 0 vv0 head38 page102 763
+     from 296: 0 f 296 vv0 head38 page-194 1059 | 234 click 296 vv0 head38 page-194 1059 | 262 scroll 0 vv0 head38 page102 763 | 262 scroll 0 vv0 head38 page102 763
+     from 296: 0 f 296 vv0 head38 page-194 1059 | 1689 click 296 vv0 head38 page-194 1059 | 1715 scroll 0 vv0 head38 page102 763 | 1716 scroll 0 vv0 head38 page102 763 | 1827 scroll 0 vv0 head38 page102 763 | 1845 scroll 0 vv0 head38 page102 763
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15446 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 195 click 333 vv0 head38 page-231 2916 | 223 scroll 420 vv0 head38 page-318 2376
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 211 click 333 vv0 head38 page-231 2916 | 228 scroll 420 vv0 head38 page-318 2376
+     from 333: 1 f 333 vv0 head38 page-231 2916 | 1887 click 333 vv0 head38 page-231 2916 | 1914 scroll 420 vv0 head38 page-318 2376
+ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (19339 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 291 click 333 vv0 head38 page-231 2916 | 294 scroll 0 vv0 head38 page102 2916
+     from 333: 1 f 333 vv0 head38 page-231 2916 | 297 click 333 vv0 head38 page-231 2916 | 304 scroll 0 vv0 head38 page102 2916
+     from 333: 0 f 333 vv0 head38 page-231 2916 | 1781 click 333 vv0 head38 page-231 2916 | 1788 scroll 0 vv0 head38 page102 2916
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (15196 ms)
+ok   as it was: home (170 ms)
+all well
+memory: Khizana [72678]: 64-bit    Footprint: 73 MB (16384 bytes per page)     phys_footprint: 73 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [72704]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[820,1123]] (15991 ms)
+all well
+memory: Khizana [78369]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 80 MB com.apple.WebKit.WebContent [78844]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:40:50.905 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:43:35.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:16.504 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:33.946 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:09.870 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== wins
+ok   a book: 464 (13981 ms)
+ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5029 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid: ٢ كتبي كتبي لواعج الأشجان لواعج الأشجان صفحة ١ لواعج الأشجان في مقتل الحسين تأليف العلامة المجاهد الكبير الحجة السيد محسن الأمين العاملي قدس سره ويليه كتاب أصدق"]] (6399 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:لواعج الأشجان لواعج الأشجان صفحة ١ لواعج","winclose:","winto:لواعج الأشجان صفحة ١ لواعج الأشجان في مق"],["reader","٢","finger",[]]] (4227 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «لواعج الأشجان» أعده"]] (3947 ms)
+all well
+memory: Khizana [79254]: 64-bit    Footprint: 70 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [79294]: 64-bit    Footprint: 87 MB (16384 bytes per page) 
+== liststay
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top has-fab"] (10568 ms)
+FAIL «كتبي» as covers: moved: and none of it | at the head 50180,309.7,14933,180, | turned 0.3 (310,17543,180,) | turned back 0 (309.7,14933,180,) | three books came over it 0 (309.7,14933,183,) | two on their way 0.3 (310,15299,183,) | and none of it gone (undefined)
+FAIL «كتبي» as a list: page: no answer from the page
+FAIL «ملاحظاتي»: page: undefined is not an object (evaluating 'N.my.notes') all@tauri://localhost/js/notes.js:55:20
+shownNotes@tauri://localhost/js/notes.js:131:50
+viewNotes@tauri://localhost/js/notes.js:285:66
+@tauri://localhost/js/app.js:283:76
+inNames@tauri://localhost/js/morph.js:15:28
+render@tauri://localhost/js/app.js:283:26
+@
+@tauri://localhost/js/lab-hook.js:23:55
+ok   the settings: at the head استعادة نسخة احتياطية,13.1,2012,50,at the end | turned 477.6 (490.7,1339,50,at the end) | turned back 0 (13.1,2012,50,at the end) (21086 ms)
+ok   closed: 8 (795 ms)
+3 failed
+memory: Khizana [81799]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [81826]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:40:50.905 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:43:35.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:16.504 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:33.946 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:09.870 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:22.029 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:55.971 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:48:11.169 ["resize","1180x763"]
+09:48:54.636 ["resize","820x1123"]
+09:49:32.111 ["resize","1180x763"]
+09:50:18.519 ["REJECTED","nameNow@tauri://localhost/js/notes.js:146:191\nlistHead@tauri://localhost/js/notes.js:234:186\nviewNotes@tauri://localhost/js/notes.js:293:17\n@tauri://localhost/js/app.js:283:76\ninNames@tauri://localhost/js/morph.js:15:28\nrender@tauri://localhost/js/app.js:283:26\nreread@tauri://localhost/js/notes.js:41:33"]
+09:50:28.990 ["resize","820x1123"]
+09:50:36.575 ["resize","1180x763"]
+ 9:50  up 46 mins, 1 user, load averages: 26.36 62.59 158.77

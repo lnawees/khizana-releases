@@ -1,0 +1,1 @@
+date; uptime; ps -Ao pid,pcpu,etime,command -r | head -8 | cut -c1-150; ps -Ao pid,etime,command | grep -E "boot.sh|go.sh|simctl|a-016" | grep -v grep | cut -c1-200 | head; tail -4 /tmp/lab/out/a-016/log.txt | cut -c1-300; vm_stat | head -8; df -h / | tail -1

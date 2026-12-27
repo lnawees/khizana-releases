@@ -1,0 +1,12 @@
+ 2:22  up 4 mins, 1 user, load averages: 14.32 38.89 21.58
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 12.1  1.2   00:01 npm exec tauri ios init --ci     
+  3.8  0.7   00:01 node /Users/runner/work/khizana-releases/khizana-releases/kz/app/node_modules/.bin/tauri ios init --ci
+  3.7  0.3   00:23 /System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+  1.6  0.4   04:03 /usr/libexec/transparencyd
+  1.0  0.2   04:13 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  1.0  0.4   04:13 /usr/libexec/dasd
+  0.9  0.5   04:06 /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+  0.9  0.1   04:12 /usr/sbin/cfprefsd daemon
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/aarch64-apple-ios-sim/release

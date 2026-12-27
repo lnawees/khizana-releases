@@ -1,0 +1,28 @@
+ 2:22  up 4 mins, 1 user, load averages: 15.31 39.49 21.69
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                    14192.
+Pages active:                                 172930.
+Pages inactive:                               157468.
+Pages speculative:                             17703.
+Pages throttled:                                   0.
+Pages wired down:                              57608.
+Pages purgeable:                                 189.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner             355  30.4  0.5 435390320  33856   ??  R     2:18AM   0:01.06 /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+_mds_stores        476  18.2  1.2 442220688  89648   ??  Rs    2:18AM   0:25.78 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+root               114   9.4  0.6 435330368  47424   ??  Rs    2:18AM   0:16.43 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+runner            3467   6.8  0.6 436132208  41216   ??  R<    2:22AM   0:04.40 node rel/ios-lab/lab.mjs v28
+root                90   6.2  0.2 435267664  11216   ??  Ss    2:18AM   0:07.06 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+_mdnsresponder     182   4.4  0.3 435391168  21936   ??  Ss    2:18AM   0:00.70 /usr/sbin/mDNSResponder
+runner            3832   4.2  0.8 435442832  59568   ??  U     2:22AM   0:00.20 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+runner             437   3.2  0.4 435314928  29680   ??  U     2:18AM   0:00.46 /usr/libexec/transparencyd
+runner            3859   3.1  0.3 435320448  23264   ??  U     2:22AM   0:00.11 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner             353   3.0  0.3 435378832  20112   ??  S     2:18AM   0:02.02 /usr/libexec/trustd --agent
+runner            3860   3.0  0.3 435319824  22400   ??  S     2:22AM   0:00.09 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            3874   2.9  0.3 435321088  25536   ??  U     2:22AM   0:00.09 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            4044   2.6  0.4 435319856  32224   ??  S     2:22AM   0:00.08 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1

@@ -1,0 +1,67 @@
+== taps
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (8151 ms)
+ok   the home page: {"taps":13,"slowest":174,"late":["BUTTON drawer ab-btn «القائمة، فيها إشعارات جديد» 174 ms"]} (12232 ms)
+ok   … lower: {"taps":6,"slowest":7} (6194 ms)
+ok   «الكتب»: {"taps":10,"slowest":10} (14564 ms)
+ok   «كتبي»: {"taps":4,"slowest":6} (4412 ms)
+ok   «كتبي» as a list: {"taps":13,"slowest":21} (12629 ms)
+ok   the tools: {"taps":7,"slowest":6} (6898 ms)
+ok   «ملاحظاتي»: {"taps":5,"slowest":5} (5200 ms)
+ok   «الإعدادات»: {"taps":9,"slowest":7} (9488 ms)
+ok   «الإشعارات»: {"taps":4,"slowest":4} (4345 ms)
+ok   the downloads: {"taps":3,"slowest":5} (3567 ms)
+FAIL «صفحة المصادر»: 1 of 3 lost: BUTTON wins ab-btn.ab-wins «النوافذ: ١» (no finger seen) {"taps":3,"slowest":5}
+ok   «شرح المتون»: {"taps":4,"slowest":6} (8352 ms)
+ok   «المعاجم»: {"taps":6,"slowest":9} (7800 ms)
+ok   «المطبعة»: {"taps":5,"slowest":10} (6755 ms)
+ok   «الأدعية»: {"taps":7,"slowest":5} (8536 ms)
+ok   a prayer: {"taps":6,"slowest":12} (13501 ms)
+ok   a book: {"taps":4,"slowest":6} (8061 ms)
+ok   «Aa»: {"taps":0,"slowest":0} (967 ms)
+ok   «عن الكتاب»: {"taps":1,"slowest":39} (1809 ms)
+ok   a results page: {"taps":10,"slowest":19} (12570 ms)
+FAIL the windows: page: undefined is not an object (evaluating 'act('wins').catch') @
+ok   as it was: 1 (460 ms)
+2 failed
+memory: Khizana [44848]: 64-bit    Footprint: 149 MB (16384 bytes per page)     phys_footprint: 149 MB     phys_footprint_peak: 177 MB com.apple.WebKit.WebContent [44941]: 64-bit    Footprint: 170 MB (16384 bytes per page) 
+08:17:10.281 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:17:11.264 ["warn","[TAURI] Couldn't find callback id 2683842873. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+08:17:29.812 ["resize","402x504"]
+08:17:31.141 ["resize","750x224"]
+08:17:36.271 ["resize","402x504"]
+08:17:41.744 ["resize","750x224"]
+08:17:46.202 ["resize","402x504"]
+08:17:50.354 ["resize","402x778"]
+08:18:07.203 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:18:14.857 ["resize","402x504"]
+08:18:30.527 ["resize","402x778"]
+08:18:40.237 ["resize","402x504"]
+08:18:45.871 ["resize","402x778"]
+08:18:48.024 ["resize","402x504"]
+08:18:52.779 ["resize","402x778"]
+08:18:54.910 ["resize","402x504"]
+08:19:18.898 ["resize","402x589"]
+08:19:19.155 ["resize","402x714"]
+08:19:19.202 ["resize","402x778"]
+08:19:23.570 ["resize","402x504"]
+08:19:26.555 ["resize","750x224"]
+08:19:31.908 ["resize","750x220"]
+08:19:33.448 ["resize","402x504"]
+08:19:38.949 ["hidden","402x504","null"]
+08:19:40.681 ["visible","402x778","null"]
+08:19:41.228 ["resize","402x778"]
+08:19:47.777 ["resize","402x504"]
+08:19:52.382 ["resize","402x778"]
+08:20:01.891 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:40.067 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:46.574 ["resize","402x504"]
+08:20:51.735 ["resize","402x598"]
+08:20:51.993 ["resize","402x620"]
+08:20:52.451 ["resize","402x687"]
+08:20:52.501 ["resize","402x734"]
+08:21:04.051 ["resize","402x540"]
+08:21:04.259 ["resize","402x732"]
+08:21:04.456 ["resize","402x778"]
+08:21:05.856 ["resize","402x504"]
+08:21:28.926 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+ 8:24  up 26 mins, 1 user, load averages: 34.91 110.13 123.30

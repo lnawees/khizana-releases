@@ -1,0 +1,77 @@
+== Disk Images ==
+-- iOS --
+iOS 27.2 (24B91016s) - DEC8B34C-4D6E-4B0D-B455-A3DEA4D5941D (Ready)
+iOS 27.0 (24A434) - 8A299024-C8E9-4F2B-93C9-C2A2CBDB41E3 (Ready)
+iOS 27.2 (24B8117) - FB175DD3-0A36-4CE1-BBB7-C48DE8B8D002 (Ready)
+iOS 27.1 (24A94425) - 8968DAC7-93F2-488A-87E1-0AAFF8416233 (Ready)
+-- tvOS --
+tvOS 27.2 (24K150) - DF43C447-10C5-4662-A22D-4718DEC1B811 (Ready)
+tvOS 27.0 (24J360) - 415301AD-2E09-48DC-92AE-5FA72A062D3C (Ready)
+-- watchOS --
+watchOS 27.2 (24S118) - FF53F928-AE73-4726-8718-C687F2C22E9E (Ready)
+watchOS 27.0 (24R362) - BCED0C25-B02A-48E1-BF10-FE2CE91DCA67 (Ready)
+-- xrOS --
+xrOS 27.0 (24M362) - 76AC4792-5753-4F5B-89B7-2F75C4E78C98 (Ready)
+xrOS 27.2 (24N120) - AE69D0AC-480D-45C7-87EC-9780514D0CBF (Ready)
+
+Total Disk Images: 10 (58.5G)
+gone 8A299024-C8E9-4F2B-93C9-C2A2CBDB41E3
+gone 76AC4792-5753-4F5B-89B7-2F75C4E78C98
+An error was encountered processing the command (domain=com.apple.CoreSimulator.simdiskimaged.SimDiskImageError, code=30):
+Removed the runtime, but did not reclaim its MobileAsset: /System/Library/AssetsV2/com_apple_MobileAsset_iOSSimulatorRuntime/1d40f14271d1b0588751a983be44d71887c32527.asset/AssetData/
+Run 'xcrun simctl runtime scan-and-mount' to re-register the runtime, then delete it again.
+Underlying error (domain=DVTDownloadsUtilitiesErrorDomain, code=-1):
+	Failed querying assets for assetType (com.apple.MobileAsset.iOSSimulatorRuntime), queryDict ({
+    Build = 24A94425;
+}), installedOnly (1)
+gone 415301AD-2E09-48DC-92AE-5FA72A062D3C
+An error was encountered processing the command (domain=com.apple.CoreSimulator.simdiskimaged.SimDiskImageError, code=30):
+Removed the runtime, but did not reclaim its MobileAsset: /System/Library/AssetsV2/com_apple_MobileAsset_xrOSSimulatorRuntime/c7808306262ca3d8a618e83435315e1e0c1730ac.asset/AssetData/
+Run 'xcrun simctl runtime scan-and-mount' to re-register the runtime, then delete it again.
+Underlying error (domain=DVTDownloadsUtilitiesErrorDomain, code=-1):
+	Failed querying assets for assetType (com.apple.MobileAsset.xrOSSimulatorRuntime), queryDict ({
+    Build = 24N120;
+}), installedOnly (1)
+gone BCED0C25-B02A-48E1-BF10-FE2CE91DCA67
+An error was encountered processing the command (domain=com.apple.CoreSimulator.simdiskimaged.SimDiskImageError, code=30):
+Removed the runtime, but did not reclaim its MobileAsset: /System/Library/AssetsV2/com_apple_MobileAsset_appleTVOSSimulatorRuntime/26e058a7e71f6667cf062c33c3b3d95705b35641.asset/AssetData/
+Run 'xcrun simctl runtime scan-and-mount' to re-register the runtime, then delete it again.
+Underlying error (domain=DVTDownloadsUtilitiesErrorDomain, code=-1):
+	Failed querying assets for assetType (com.apple.MobileAsset.appleTVOSSimulatorRuntime), queryDict ({
+    Build = 24K150;
+}), installedOnly (1)
+An error was encountered processing the command (domain=com.apple.CoreSimulator.simdiskimaged.SimDiskImageError, code=30):
+Removed the runtime, but did not reclaim its MobileAsset: /System/Library/AssetsV2/com_apple_MobileAsset_watchOSSimulatorRuntime/3aff592da3c35d0a31902be45adcec78a043cc14.asset/AssetData/
+Run 'xcrun simctl runtime scan-and-mount' to re-register the runtime, then delete it again.
+Underlying error (domain=DVTDownloadsUtilitiesErrorDomain, code=-1):
+	Failed querying assets for assetType (com.apple.MobileAsset.watchOSSimulatorRuntime), queryDict ({
+    Build = 24S118;
+}), installedOnly (1)
+/dev/disk2s1s1   190Gi    13Gi    47Gi    22%    484k  489M    0%   /
+/dev/disk2s5     190Gi   117Gi    47Gi    72%    1.7M  489M    0%   /System/Volumes/Data
+Finding content...
+2026-12-27 10:06:59.583 xcodebuild[54218:365963]  DVTDownloadable: Download Failed. Downloadable: DVTDownloadable(identifier: com.apple.dmg.iPhoneSimulatorSDK26_5_arm64_rc, version: 26.5.0.0, category: simulator, contentType: cryptexDiskImage, downloadMethod: mobileAsset, platform: com.apple.platform.iphoneos). Download failed.
+
+Download was cancelled.
+real	0m2.373s
+user	0m1.368s
+sys	0m0.499s
+Finding content...
+2026-12-27 10:07:11.795 xcodebuild[54834:367338]  DVTDownloadable: Download Failed. Downloadable: DVTDownloadable(identifier: com.apple.dmg.iPhoneSimulatorSDK26_5_arm64_rc, version: 26.5.0.0, category: simulator, contentType: cryptexDiskImage, downloadMethod: mobileAsset, platform: com.apple.platform.iphoneos). Download failed.
+
+Download was cancelled.
+real	0m1.711s
+user	0m1.265s
+sys	0m0.367s
+Finding content...
+2026-12-27 10:07:23.850 xcodebuild[55287:368341]  DVTDownloadable: Download Failed. Downloadable: DVTDownloadable(identifier: com.apple.dmg.iPhoneSimulatorSDK26_5_arm64, version: 26.5.0.0, category: simulator, contentType: cryptexDiskImage, downloadMethod: mobileAsset, platform: com.apple.platform.iphoneos). Download failed.
+
+Download was cancelled.
+real	0m1.676s
+user	0m1.268s
+sys	0m0.337s
+== Runtimes ==
+iOS 27.2 (27.2 - 24B8117) - com.apple.CoreSimulator.SimRuntime.iOS-27-2
+iOS 27.2 (27.2 - 24B91016s) - com.apple.CoreSimulator.SimRuntime.iOS-27-2-iPhone19-4
+/dev/disk2s1s1   190Gi    13Gi    47Gi    22%    484k  489M    0%   /
+/dev/disk2s5     190Gi   117Gi    47Gi    72%    1.7M  489M    0%   /System/Volumes/Data

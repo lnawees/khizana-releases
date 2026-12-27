@@ -1,0 +1,537 @@
+System Integrity Protection status: disabled.
+ 8:34  up 6 mins, 1 user, load averages: 6.99 26.94 17.92
+vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 8:35  up 6 mins, 1 user, load averages: 7.83 26.17 17.81
+ %CPU %MEM ELAPSED COMM
+ 74.1  1.4   00:08 (xcodebuild)
+ 71.9  1.3   05:52 /System/Library/CoreServices/iconservicesagent
+  3.0  0.3   00:04 /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+  2.7  0.3   05:56 /usr/libexec/trustd
+  2.6  0.2   00:04 /usr/libexec/duetexpertd
+  1.8  0.4   05:53 /usr/libexec/nsurlsessiond
+  1.6  0.5   02:42 /System/Library/PrivateFrameworks/HelpData.framework/Versions/A/Resources/helpd
+  1.2  0.4   00:48 /usr/libexec/mlhostd
+  1.1  0.4   06:05 /usr/libexec/dasd
+  1.1  0.3   06:05 /System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework/Support/accessoryupdaterd
+  1.0  0.3   06:08 /sbin/launchd
+
+/tmp/wda/Build/Products/Debug-iphonesimulator/WebDriverAgentRunner-Runner.app
+pad: iPad (A16) 27.2 6B8BB7FC-886A-41FC-BC7D-EA9DDDEAA624
+	Finished
+
+
+real	1m52.751s
+user	0m0.166s
+sys	0m0.163s
+Device already booted, nothing to do.
+
+
+real	1m43.791s
+user	0m0.205s
+sys	0m0.242s
+0
+ 8:52  up 24 mins, 1 user, load averages: 422.24 412.35 283.86
+com.facebook.WebDriverAgentRunner.xctrunner: 28638
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 08:37:20",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "27.0",
+      "version" : "27.2"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "27.2",
+      "ip" : "192.168.64.9"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== first
+ok   opens: 27308 ms (27308 ms)
+ok   place: {"y":32,"x":0,"width":820,"height":1123} (1207 ms)
+ok   first screen: 1 (13261 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":321.53125,"width":444,"height":44,"top":321.53125,"right":632,"bottom":365.53125,"left":188}} (6343 ms)
+ok   type: قارئ (2041 ms)
+ok   go on: {"still":false,"ev":["touchstart@305 welname","touchend@334 welname","mousemove@971 welname y356","mousedown@974 welname y356","focusin@978 welname","mouseup@990 welname y356","click@991 welname y356","resize@1886 811","dom@7164 1","touchstart@8558 welgo","touchend@8621 welgo","mousemove@8623 welgo y705","mousedown@8625 welgo y705","change@8626 welname","focusout@8627 welname","mouseup@8628 welgo y705","click@8628 welgo y705","dom@8679 130","resize@8911 1123"]} (1259 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2878 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (5581 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (7891 ms)
+all well
+memory: Khizana [43429]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [43442]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== pull
+     asked: null
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (27232 ms)
+ok   a long note, a line in its middle: {"on":true,"caret":[344,371],"line":39,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1500,"head2":true,"sight":"yes"} (5159 ms)
+     5 f 820 811 1500 c344,371 ned titled
+     3002 f 820 811 1494 c350,377 ned titled
+     3014 f 820 811 1487 c357,384 ned titled
+     3029 f 820 811 1472 c372,399 ned titled
+     3068 f 820 811 1465 c379,406 ned titled
+     3080 f 820 811 1457 c387,414 ned titled
+     3112 f 820 811 1433 c411,438 ned titled
+     3148 f 820 811 1425 c419,446 ned titled
+     3165 f 820 811 1417 c427,454 ned titled
+     3179 f 820 811 1400 c444,471 ned titled
+     3212 f 820 811 1392 c452,479 ned titled
+     3231 f 820 811 1375 c469,496 ned titled
+     3247 f 820 811 1358 c486,513 ned titled
+     3263 f 820 811 1350 c494,521 ned titled
+     3296 f 820 811 1341 c503,530 ned titled
+     3330 f 820 811 1333 c511,538 ned titled
+     3346 f 820 811 1316 c528,555 ned titled
+     3379 f 820 811 1308 c536,563 ned titled
+     3397 f 820 811 1300 c544,571 ned titled
+     3415 f 820 811 1284 c560,587 ned titled
+     3432 f 820 811 1276 c568,595 ned titled
+     3458 f 820 811 1268 c576,603 ned titled
+     3481 f 820 811 1253 c591,618 ned titled
+     3513 f 820 811 1246 c598,625 ned titled
+     3531 f 820 811 1239 c605,632 ned titled
+     3545 f 820 811 1232 c612,639 ned titled
+     3563 f 820 811 1226 c618,645 ned titled
+     3580 f 820 811 1214 c630,657 ned titled
+     3596 f 820 811 1209 c635,662 ned titled
+     3614 f 820 811 1204 c640,667 ned titled
+     … 105
+     4664 f 820 1123 1054 c790,817 touchsel and
+     4695 f 820 1123 1049 c795,822 touchsel and
+     4730 f 820 1123 1043 c801,828 touchsel and
+     4746 f 820 1123 1040 c804,831 touchsel and
+     4763 f 820 1123 1037 c807,834 touchsel and
+     4780 f 820 1123 1034 c810,837 touchsel and
+     4812 f 820 1123 1031 c813,840 touchsel and
+     4829 f 820 1123 1028 c816,843 touchsel and
+     4845 f 820 1123 1022 c822,849 touchsel and
+     4880 f 820 1123 1019 c825,852 touchsel and
+     4896 f 820 1123 1013 c831,858 touchsel and
+     4931 f 820 1123 1007 c837,864 touchsel and
+     4962 f 820 1123 1005 c839,866 touchsel and
+     4979 f 820 1123 1002 c842,869 touchsel and
+     4996 f 820 1123 999 c845,872 touchsel and
+     5013 f 820 1123 996 c848,875 touchsel and
+     5029 f 820 1123 993 c851,878 touchsel and
+     5046 f 820 1123 988 c856,883 touchsel and
+     5063 f 820 1123 986 c858,885 touchsel and
+     5080 f 820 1123 983 c861,888 touchsel and
+     5097 f 820 1123 981 c863,890 touchsel and
+     5113 f 820 1123 978 c866,893 touchsel and
+     5130 f 820 1123 976 c868,895 touchsel and
+     5147 f 820 1123 974 c870,897 touchsel and
+     5163 f 820 1123 972 c872,899 touchsel and
+     5181 f 820 1123 970 c874,901 touchsel and
+     5213 f 820 1123 968 c876,903 touchsel and
+     5229 f 820 1123 966 c878,905 touchsel and
+     5246 f 820 1123 965 c879,906 touchsel and
+     5263 f 820 1123 963 c881,908 touchsel and
+ok   pulled down slowly to the foot of the screen: filmed: [4348555,{"on":false,"caret":[881,908],"line":39,"bar":[56,103],"head":56,"h":1123,"vv":[0,1123,1],"top":963,"head2":true,"sight":"yes"}] (11002 ms)
+     16981 f 820 811 1492 c352,379 ned titled
+     16998 f 820 811 1475 c369,396 ned titled
+     17030 f 820 811 1467 c377,404 ned titled
+     17047 f 820 811 1458 c386,413 ned titled
+     17062 f 820 811 1449 c395,422 ned titled
+     17079 f 820 811 1439 c405,432 ned titled
+     17096 f 820 811 1430 c414,441 ned titled
+     17113 f 820 811 1420 c424,451 ned titled
+     17130 f 820 811 1401 c443,470 ned titled
+     17147 f 820 811 1391 c453,480 ned titled
+     17163 f 820 811 1381 c463,490 ned titled
+     17180 f 820 811 1372 c472,499 ned titled
+     17214 f 820 811 1362 c482,509 ned titled
+     17230 f 820 811 1342 c502,529 ned titled
+     17247 f 820 811 1332 c512,539 ned titled
+     17263 f 820 811 1323 c521,548 ned titled
+     17280 f 820 811 1313 c531,558 ned titled
+     17296 f 820 811 1304 c540,567 ned titled
+     17313 f 820 811 1294 c550,577 ned titled
+     17330 f 820 811 1285 c559,586 ned titled
+     17346 f 820 811 1276 c568,595 ned titled
+     17379 f 820 811 1267 c577,604 ned titled
+     17396 f 820 811 1258 c586,613 ned titled
+     17413 f 820 811 1250 c594,621 ned titled
+     17430 f 820 811 1234 c610,637 ned titled
+     17464 f 820 811 1227 c617,644 ned titled
+     17481 f 820 811 1213 c631,658 ned titled
+     17498 f 820 811 1208 c636,663 ned titled
+     17529 f 820 811 1203 c641,668 ned titled
+     17546 f 820 811 1202 c642,669 ned titled
+     … 158
+     19595 f 820 1123 1553 c291,318 touchsel and
+     19611 f 820 1123 1559 c285,312 touchsel and
+     19628 f 820 1123 1565 c279,306 touchsel and
+     19645 f 820 1123 1570 c274,301 touchsel and
+     19662 f 820 1123 1575 c269,296 touchsel and
+     19678 f 820 1123 1580 c264,291 touchsel and
+     19695 f 820 1123 1585 c259,286 touchsel and
+     19712 f 820 1123 1590 c254,281 touchsel and
+     19728 f 820 1123 1595 c249,276 touchsel and
+     19745 f 820 1123 1599 c245,272 touchsel and
+     19762 f 820 1123 1604 c240,267 touchsel and
+     19778 f 820 1123 1608 c236,263 touchsel and
+     19795 f 820 1123 1612 c232,259 touchsel and
+     19812 f 820 1123 1616 c228,255 touchsel and
+     19828 f 820 1123 1619 c225,252 touchsel and
+     19845 f 820 1123 1623 c221,248 touchsel and
+     19864 f 820 1123 1627 c217,244 touchsel and
+     19878 f 820 1123 1630 c214,241 touchsel and
+     19895 f 820 1123 1633 c211,238 touchsel and
+     19911 f 820 1123 1637 c207,234 touchsel and
+     19929 f 820 1123 1640 c204,231 touchsel and
+     19947 f 820 1123 1643 c201,228 touchsel and
+     19962 f 820 1123 1646 c198,225 touchsel and
+     19978 f 820 1123 1648 c196,223 touchsel and
+     19995 f 820 1123 1651 c193,220 touchsel and
+     20011 f 820 1123 1654 c190,217 touchsel and
+     20028 f 820 1123 1656 c188,215 touchsel and
+     20045 f 820 1123 1659 c185,212 touchsel and
+     20061 f 820 1123 1661 c183,210 touchsel and
+     20078 f 820 1123 1663 c181,208 touchsel and
+ok   pulled half way and back up: it stays: [7268083,{"on":false,"caret":[181,208],"line":39,"bar":[54,101],"head":54,"h":1123,"vv":[2,1123,1],"top":1663,"head2":true,"sight":"yes"}] (15104 ms)
+ok   as it was: 0 (5463 ms)
+all well
+memory: Khizana [45571]: 64-bit    Footprint: 88 MB (16384 bytes per page)     phys_footprint: 88 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [45639]: 64-bit    Footprint: 136 MB (16384 bytes per page) 
+== noteend
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (13102 ms)
+ok   a long note: 60 (2152 ms)
+     1 f 1123 y1663 off0 vh1123 bar56 d2786
+     272 touchstart 1123 y1663 off0 vh1123 bar56 d2786
+     329 touchend 1123 y1663 off0 vh1123 bar56 d2786
+     636 focusin 1123 y1663 off0 vh1123 bar56 d2786
+     1170 RESIZE 811 y1663 off0 vh811 bar56 d2786
+     1170 vv resize 811 y1663 off0 vh811 bar56 d2786
+     1211 scroll 811 y1945 off282 vh811 bar-226 d2786
+     1211 vv scroll 811 y1945 off282 vh811 bar-226 d2786
+     1226 vv scroll 811 y1945 off0 vh811 bar56 d2786
+     0 f 1123 y1663 off0 vh1123 bar56 d2786
+     195 touchstart 1123 y1663 off0 vh1123 bar56 d2786
+     260 touchend 1123 y1663 off0 vh1123 bar56 d2786
+     261 focusin 1123 y1663 off0 vh1123 bar56 d2786
+     491 RESIZE 811 y1945 off282 vh811 bar-226 d2786
+     491 vv resize 811 y1945 off282 vh811 bar-226 d2786
+     491 scroll 811 y1945 off282 vh811 bar-226 d2786
+     491 vv scroll 811 y1945 off282 vh811 bar-226 d2786
+     509 vv scroll 811 y1945 off0 vh811 bar56 d2786
+ok   its end tapped, again and again: {"bad":0,"of":10,"out":["right","right","right","right","right","right","right","right","right","right"]} (39837 ms)
+ok   as it was: 0 (5503 ms)
+all well
+memory: Khizana [49343]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [49361]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+08:58:03.124 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:58:20.996 ["resize","820x811"]
+08:58:27.947 ["resize","820x1123"]
+08:58:54.753 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:58:58.078 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:58:58.161 ["warn","[TAURI] Couldn't find callback id 3704093796. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+08:59:16.910 ["resize","820x811"]
+08:59:21.770 ["resize","820x1123"]
+08:59:30.200 ["resize","820x811"]
+08:59:35.675 ["resize","820x1123"]
+09:00:00.740 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:00:08.215 ["resize","820x811"]
+09:00:09.420 ["resize","820x1123"]
+09:00:11.527 ["resize","820x811"]
+09:00:13.423 ["resize","820x1123"]
+09:00:15.386 ["resize","820x811"]
+09:00:17.261 ["resize","820x1123"]
+09:00:19.304 ["resize","820x811"]
+09:00:21.300 ["resize","820x1123"]
+09:00:23.340 ["resize","820x811"]
+09:00:25.303 ["resize","820x1123"]
+09:00:27.407 ["resize","820x811"]
+09:00:29.328 ["resize","820x1123"]
+09:00:31.407 ["resize","820x811"]
+09:00:33.333 ["resize","820x1123"]
+09:00:35.501 ["resize","820x811"]
+09:00:37.476 ["resize","820x1123"]
+09:00:39.488 ["resize","820x811"]
+09:00:41.442 ["resize","820x1123"]
+09:00:43.494 ["resize","820x811"]
+09:00:45.348 ["resize","820x1123"]
+== turnkeys
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (11725 ms)
+     1 f 820 1123 1500 cnull d2786 ch1123 touchsel and
+     1 RO HTML+app 820 1123 1500 cnull d2786 ch1123 touchsel and
+     653 f 820 1123 1500 c1055,1082 d2786 ch1123 ned titled
+     1044 f 820 1123 1500 c1055,1082 d2786 ch811 ned titled
+     1045 RO HTML 820 1123 1663 c892,919 d2786 ch811 ned titled
+     1200 RESIZE 820 811 1783 c772,799 d2786 ch811 ned titled
+     1201 f 820 811 1783 c772,799 d2786 ch811 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (5794 ms)
+     2963 f 820 811 0 c393,420 d490 ch451 ned titled
+     2963 RO HTML+app 820 811 0 c393,420 d490 ch451 ned titled
+     3565 RESIZE 1180 366 1783 c-1307,-1280 d488 ch366 ned titled
+     3565 f 1180 366 1783 c-1307,-1280 d488 ch366 ned titled
+     3570 RO HTML+app 1180 366 122 c269,296 d488 ch366 ned titled
+     3678 f 1180 366 122 c186,213 d488 ch366 ned titled
+     3718 f 1180 366 122 c269,296 d488 ch366 ned titled
+ok   on its side: {"on":true,"caret":[269,296],"line":55,"bar":[82,131],"head":102,"h":366,"vv":[0,366,1],"top":122,"head2":true,"sight":"yes"} (4689 ms)
+     7676 f 1180 366 1783 c772,799 d2786 ch811 ned titled
+     7677 RO HTML+app 1180 366 1783 c772,799 d2786 ch811 ned titled
+     7721 RESIZE 820 811 1783 c772,799 d2786 ch811 ned titled
+     7721 f 820 811 1783 c772,799 d2786 ch811 ned titled
+     7779 f 820 811 1830 c725,752 d2786 ch811 ned titled
+     7815 f 820 811 1783 c772,799 d2786 ch811 ned titled
+ok   upright: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (3686 ms)
+ok   a letter typed: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (1269 ms)
+     16241 f 1180 366 1868 c687,714 d2786 ch726 ned titled
+     16242 RO HTML+app 1180 366 1868 c687,714 d2786 ch726 ned titled
+     16432 RESIZE 820 811 1868 c687,714 d2786 ch811 ned titled
+     16433 f 820 811 1868 c687,714 d2786 ch811 ned titled
+     16434 RO HTML 820 811 1830 c725,752 d2786 ch811 ned titled
+     16503 f 820 811 1830 c725,752 d2786 ch811 ned titled
+     16531 f 820 811 1783 c772,799 d2786 ch811 ned titled
+ok   on its side and upright once more: [{"on":true,"caret":[308,335],"line":55,"bar":[121,170],"head":102,"h":366,"vv":[0,366,1],"top":37,"head2":true,"sight":"yes"},{"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"}] (7491 ms)
+ok   as it was: 0 (5456 ms)
+all well
+memory: Khizana [52981]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [53060]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== notebook
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (11023 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١","notefolders:الملاحظات","noteview:المزيد","notenew:ملاحظة جديدة"],"past":[]} (2993 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[146,192],"line":0,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"} (3817 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"}] (1733 ms)
+ok   bold, by the bar, the keyboard up: {"kept":true,"h":811,"html":"قال الأستاذ <b>إنه حجة</b> مطلقا"} (3074 ms)
+ok   a list, a heading, a thing to tick: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo:مراجعة الدرس","todo:كتابة التقرير"],{"on":true,"caret":[371,403],"line":6,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"}] (7104 ms)
+ok   every line begins at the right: 7 (20 ms)
+ok   saved by itself: {"title":"درس اليوم","lines":7,"bold":"{\"r\":[{\"x\":\"قال الأستاذ \"},{\"b\":1,\"x\":\"إنه حجة\"},{\"x\":\" مطلقا\"}],\"t\":\"p\"}"} (924 ms)
+ok   the keyboard away, then a tick by a finger: no keyboard: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo+:مراجعة الدرس","todo:كتابة التقرير"],{"typing":"touchsel android ios phone","h":1123,"was":1123}] (4633 ms)
+ok   «رجوع»: the list (or, side by side, as it was): {"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١","notefolders:الملاحظات","noteview:المزيد","noteopen:درس اليوم ٩:٠٢ ص قال الأستاذ إ","notedots:خيارات «درس اليوم»","notenew:ملاحظة جديدة"],"past":[],"view":"notes"} (2530 ms)
+ok   a long note: 60 (3782 ms)
+ok   a finger on its sixth line: it stays in sight: {"at":[410,402,388,421],"on":true,"caret":[391,418],"line":5,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"} (3368 ms)
+ok   three lines written there: [[6,"yes",[423,450],0],[7,"yes",[456,483],0],[8,"yes",[488,515],0]] (3025 ms)
+ok   the keyboard away, a line low on the screen: {"k":36,"at":[410,1062,1048,1080],"on":true,"caret":[771,798],"line":35,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":879,"head2":true,"sight":"yes"} (4838 ms)
+ok   letters typed there: nothing moves: [[0,0,"yes"],[0,0,"yes"],[0,0,"yes"]] (1910 ms)
+ok   at its end, lines more: [{"on":true,"caret":[771,798],"line":62,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":2042,"head2":true,"sight":"yes"},[63,"yes",[784,811],811,2061],[64,"yes",[742,769],811,2136],[65,"yes",[774,801],811,2136],[66,"yes",[784,811],811,2158],[67,"yes",[742,769],811,2233],[68,"yes",[774,801],811,2233]] (11858 ms)
+ok   the page thrown while one writes: {"after":[true,"UNDER THE KEYBOARD",708,811],"typed":[true,"yes",2266,811]} (4515 ms)
+ok   a finger pulls the page down a little: the keyboard stays; down to the keyboard: it goes: {"little":[true,811],"down":[false,1123,1349],"again":[true,811,"yes",true]} (10260 ms)
+ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[233,260],"line":33,"bar":[82,131],"head":102,"h":366,"vv":[0,366,1],"top":198,"head2":true,"sight":"yes"},"typed":[true,"yes"],"up":[true,"yes",[205,232],1349]} (9120 ms)
+ok   out of Khizana and back, a note open: {"on":false,"sight":"yes","top":1349,"saved":69} (8149 ms)
+ok   the folders, a new one by its box: {"button":[795,811],"folders":["دروس الأصول"]} (10962 ms)
+FAIL words of a book, put in a note: not there: main [data-act=open] «»
+FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
+ok   as it was: the notes taken out: 0 (4433 ms)
+2 failed
+memory: Khizana [62048]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [62108]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== notemenu
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10489 ms)
+ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5698 ms)
+ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (16211 ms)
+ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11733 ms)
+ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (12104 ms)
+ok   the buttons over an iPad's keyboard: [["قص@770","نسخ@724","لصق@678","غامق@212","مائل@166","تسطير@120","الانتقال لأعلى@74","الانتقال لأسفل@28"],["Bold",[212,844,22,49],"p:والسطر <b>الثالث</b> هنا start"],["Underline",null,"p:والسطر <b>الثالث</b> هنا start"]] (11940 ms)
+FAIL words pasted over a word at the head of a line: the spaces beside it stay: 619,305,61,44 | chosen «والسطر» | «والسطر الثالث هنا» became «دليل قاطعالثالث هنا», not «ودليل قاطع الثالث هنا»
+FAIL words pasted over a word in the middle of a line: the spaces beside it stay: 607,273,61,44 | chosen «مطلقا» | «قال الأستاذ إنه حجة مطلقا في كل حال» became «قال الأستاذ إنه حجةدليل قاطع في كل حال», not «قال الأستاذ إنه حجة دليل قاطع في كل حال»
+FAIL words pasted over a word at the end of a line: the spaces beside it stay: 609,305,61,44 | chosen «هنا» | «دليل قاطعالثالث هنا» became «قال الأستاذ إنه حجةدليل قاطع في كل حال», not «دليل قاطعالثالث دليل قاطع»
+ok   two lines pasted at the end: ["ثم",["p:<b></b>دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start","p:سطر ملصق ثان<b></b> start"]] (6144 ms)
+ok   lines by the English keyboard's own return key: ["",[false,false,false],4] (14671 ms)
+ok   … and the Arabic one's: [null,"delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b v c x z numbers فراغ numbers",true,true,true,["p:<br> start","p:<br> start","p:<br> start"]] (46425 ms)
+ok   undo by the system: [[770,844,22,49],"لأستاذ إنه <b>حجة</b>دليل قاطع في كل حال start|p:دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start|p:سطر ملصق ثانسطر 1سطر 2سطر 3 start|p:<br> start|p:<br> start"] (1591 ms)
+ok   as it was: 1 (1083 ms)
+3 failed
+memory: Khizana [64759]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 78 MB     phys_footprint_peak: 83 MB com.apple.WebKit.WebContent [64776]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+09:00:35.501 ["resize","820x811"]
+09:00:37.476 ["resize","820x1123"]
+09:00:39.488 ["resize","820x811"]
+09:00:41.442 ["resize","820x1123"]
+09:00:43.494 ["resize","820x811"]
+09:00:45.348 ["resize","820x1123"]
+09:01:00.373 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:01:07.348 ["resize","820x811"]
+09:01:10.138 ["resize","1180x366"]
+09:01:13.874 ["resize","820x811"]
+09:01:19.023 ["resize","1180x366"]
+09:01:22.697 ["resize","820x811"]
+09:01:25.983 ["resize","820x1123"]
+09:01:41.198 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:01:47.518 ["resize","820x811"]
+09:02:03.321 ["resize","820x1123"]
+09:02:14.777 ["resize","820x811"]
+09:02:20.675 ["resize","820x1123"]
+09:02:22.635 ["resize","820x811"]
+09:02:27.491 ["resize","820x1123"]
+09:02:29.656 ["resize","820x811"]
+09:02:47.276 ["resize","820x1123"]
+09:02:52.360 ["resize","820x811"]
+09:02:54.585 ["resize","1180x366"]
+09:03:00.232 ["resize","820x802"]
+09:03:05.492 ["hidden","820x811","null"]
+09:03:06.783 ["visible","820x1123","null"]
+09:03:06.786 ["resize","820x1123"]
+09:03:16.772 ["resize","820x811"]
+09:03:20.840 ["resize","820x1123"]
+09:03:29.877 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:04:11.158 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:04:15.140 ["resize","820x811"]
+09:04:25.719 ["resize","820x849"]
+09:04:32.184 ["resize","820x811"]
+09:04:39.695 ["resize","820x849"]
+09:04:46.220 ["resize","820x811"]
+09:04:51.942 ["resize","820x849"]
+09:04:58.307 ["resize","820x811"]
+09:06:40.287 ["resize","820x1123"]
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب","wins:١","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib:القرآن الكريم كتاب الله تبارك ","adiya:الأدعية والأعمال والزيارات","homeklib:العروة الوثقى (نسخة 41 تعليقة)","homeklib:المنهج في علم الأصول تقريراً ل","homeklib:مباحث الألفاظ تقريراً لأبحاث ا","homeklib:موسوعة المعارف الفاطمية الشيخ ","homeklib:وجود الله بين العلم والمنهج ال","soon:عرض الكل","qtool:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر","press:المطبعة","homenewall:عرض الكل","homeklib:الأزهار الأرجية الشيخ فرج آل ع","homeklib:الرياض البديعة في أصول الدين و","homeklib:تاريخ مكة المشرفة والمسجد الحر","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:فقه الثقلين في شرح تحرير الوسي","homeklib:سيرتنا وسنتنا الشيخ عبد الحسين","homeklib:تمام نهج البلاغة السيد صادق ال","homeklib:رجال حول أهل البيت: من الإمام ","ownall:عرض المزيد"]} (14171 ms)
+ok   a slow drag down the page: {"frames":166,"worst":45,"late":1,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (2824 ms)
+ok   a flick: {"frames":190,"worst":30,"late":0,"from":469,"to":537,"back":0,"backBy":0,"big":[]} (3185 ms)
+ok   a flick back: {"frames":190,"worst":27,"late":0,"from":537,"to":0,"back":0,"backBy":0,"big":[]} (3185 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (40 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"820x1123","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية","mybooks:كتبي","klib:الكتب","soon:الأدوات العلمية جديد","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات ١","add:إضافة كتاب","soon:المزيد","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"]} (3228 ms)
+ok   the menu goes by a tap beside it: false (1108 ms)
+ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","menu:المزيد","wins:١","bookstab:كل الكتب","bookstab:كتب خزانة ٣٧","bookstab:تقريرات ١٧","bundle:تراث السيد السيستاني ٠/٥٤ ٥٤ ك","bundle:أصول فقه الشيعة ٠/٣١ ٣١ كتاباً","bundle:كتب المقاتل ٠/٨ ٨ كتب · نحو ٨ ","bundle:متون الدرس الحوزوي ٠/٥٦ ٥٦ كتا","kshelfall:عرض الكل","netpickall:الأزهار الأرجية","netpickall:الرياض البديعة في أصول الدين و","netpickall:تاريخ مكة المشرفة والمسجد الحر","netpickall:فقه الثقلين في شرح تحرير الوسي","netpickall:فقه الثقلين في شرح تحرير الوسي","netpickall:سيرتنا وسنتنا","netpickall:تمام نهج البلاغة","netpickall:رجال حول أهل البيت: من الإمام ","netpickall:تفصيل الشريعة في شرح تحرير الو","netpickall:من حياة الخليفة عثمان","menu:تصفية","menu:اسم الكتاب","libview:أغلفة","libview:قائمة","coverbig:غلاف «101 سوال و جواب پيرامون ","netpickall:101 سوال و جواب پيرامون حقوق م","coverbig:غلاف «110 سرمشق از سخنان حضرت ","netpickall:110 سرمشق از سخنان حضرت على ال","coverbig:غلاف «444 مسألة فقهية»","netpickall:444 مسألة فقهية السيد صادق الش","coverbig:غلاف «48 سؤالا في الصيام»","netpickall:48 سؤالا في الصيام ابن عثيمين ","coverbig:غلاف «60 سؤال وجواب في أحكام ا","coverbig:غلاف «[شرح] تسهيل العقيدة الإس","coverbig:غلاف «« اللّهم وال من والاه و ","coverbig:غلاف ««خصائص سيد العالمين وما "]} (5744 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","dobundle:نزّل الحزمة","bundlelist:اختر الكتب (٨)"]} (4084 ms)
+ok   the sheet pulled a little and let go: true (1718 ms)
+ok   download it: 3799 ms (3799 ms)
+ok   until every book is here: [[17,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب"]] (20151 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (9858 ms)
+all well
+memory: Khizana [74811]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [74923]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":481,"at":"م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في "} (19010 ms)
+ok   its lines: {"lines":341,"stretched":113,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3757 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ٨","jumpclose:إخفاء «عُد إلى ص ٨»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (23 ms)
+ok   down slowly: {"frames":127,"worst":382,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (3420 ms)
+ok   down with a flick: {"frames":204,"worst":377,"late":4,"from":277,"to":2084,"back":0,"backBy":0,"big":[]} (4714 ms)
+ok   and five more, one after the other: {"frames":496,"worst":1481,"late":26,"from":2084,"to":13897,"back":0,"backBy":0,"big":[[62,374],[124,540],[188,546],[253,646],[293,163]]} (22744 ms)
+ok   where: ? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (1869 ms)
+ok   up with flicks: nothing jumps: {"frames":549,"worst":2231,"late":20,"from":13897,"to":1897,"back":0,"backBy":0,"big":[[75,632],[150,614],[221,640],[296,627]]} (45031 ms)
+ok   at rest nothing moves: [["وعندما حل المرجع الديني الحاج ",179],["وعندما حل المرجع الديني الحاج ",179]] (1537 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (11043 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","pagelook:كتاب","pagelook:رواية","pagelook:رقمي","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي","notetint:تمييز الملاحظات","windup:افتح الكتاب في نافذة جديدة","share:مشاركة"] (14674 ms)
+ok   turn it by a swipe: ["? | ٢ نفس المهموم في مصيبة سيدنا الحسين المظلوم وعندما حل المرجع","? | مؤلفاته : ٣ ٤ - الشيخ حسين المقدس المشهدي ، أجازه في ٢٣ ذي ا"] (3481 ms)
+ok   three more, quickly: ? | ٦ نفس المهموم في مصيبة سيدنا الحسين المظلوم ٥٩ - منتهى الآما (3805 ms)
+ok   a swipe taken back: stays (2156 ms)
+ok   hold a word: {"held":"والأشعار هكذ","sel":{"s":"والأشعار","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (5609 ms)
+ok   copy: {"s":"","toast":""} (2365 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1068 ms)
+ok   back to one long page: ? | ٣٠ نفس المهموم في مصيبة سيدنا الحسين المظلوم وأزواجه طود الم (4878 ms)
+all well
+memory: Khizana [79718]: 64-bit    Footprint: 55 MB (16384 bytes per page)     phys_footprint: 55 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [79737]: 64-bit    Footprint: 91 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 1123 (22056 ms)
+ok   a word marked: ["والمعتمد",{"marks":[["ann-hl","والمعتمد","var(--hl-green)"]],"sel":"","over":""}] (8010 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","والمعتمد","var(--hl-green)"]],"sel":"","over":"لون التظليل «والمعتمد» إضافة ملاحظة إزالة التظليل"} (4570 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":""}] (4644 ms)
+ok   a note written: ["ببغداد","BODY",[{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[488,811],"btn":[753,795],"v":""},{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[488,811],"btn":[753,795],"v":"يراجع هذا الموضع في الكافي"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":""}] (15326 ms)
+ok   the note touched: {"marks":[["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":"«ببغداد» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة"} (7206 ms)
+ok   a page gone to: ["gotopage",[{"box":"gotopage","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[697,741],"win":[601,811],"btn":[753,795],"v":""},{"box":"gotopage","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[697,741],"win":[601,811],"btn":[753,795],"v":"25"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],"٢٥ / ٦٤٤"] (9832 ms)
+ok   a mistake reported: [{"box":"repfix","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[628,705],"win":[354,811],"btn":[753,795],"v":""},{"box":"repfix","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[628,705],"win":[354,811],"btn":[753,795],"v":"الصواب هكذا"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (10096 ms)
+ok   details suggested: the last of its boxes: [{"box":"sgnote","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[691,735],"win":[255,811],"btn":[747,789],"v":""},{"box":"sgnote","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[691,735],"win":[255,811],"btn":[747,789],"v":"طبعة أخرى"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (9974 ms)
+ok   a shelf named: ["shelfname",[{"box":"shelfname","size":19,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[693,741],"win":[632,811],"btn":[753,795],"v":""},{"box":"shelfname","size":19,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[693,741],"win":[632,811],"btn":[753,795],"v":"كتب الفقه"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":589,"page":0,"fixed":0}]] (10103 ms)
+ok   the dictionaries: [{"box":"lexq","size":20,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[365,411],"v":""},{"box":"lexq","size":20,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[365,411],"v":"صلاة"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":3692,"page":0,"fixed":0}] (9797 ms)
+ok   the prayers: [{"box":"adq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[283,315],"v":""},{"box":"adq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[96,128],"v":"كميل"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (11857 ms)
+ok   my notes: ["الملاحظات ١ اليوم يراجع هذا الموضع في الكافي ٩:١١ ص ببغداد نفس المهموم في مصيبة سيدنا الحسين المظلوم · ص ٨",[{"box":"notesq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[130,162],"v":""},{"box":"notesq","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[130,162],"v":"الكافي"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}]] (12419 ms)
+all well
+memory: Khizana [89108]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [89279]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
+09:02:27.491 ["resize","820x1123"]
+09:02:29.656 ["resize","820x811"]
+09:02:47.276 ["resize","820x1123"]
+09:02:52.360 ["resize","820x811"]
+09:02:54.585 ["resize","1180x366"]
+09:03:00.232 ["resize","820x802"]
+09:03:05.492 ["hidden","820x811","null"]
+09:03:06.783 ["visible","820x1123","null"]
+09:03:06.786 ["resize","820x1123"]
+09:03:16.772 ["resize","820x811"]
+09:03:20.840 ["resize","820x1123"]
+09:03:29.877 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:04:11.158 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:04:15.140 ["resize","820x811"]
+09:04:25.719 ["resize","820x849"]
+09:04:32.184 ["resize","820x811"]
+09:04:39.695 ["resize","820x849"]
+09:04:46.220 ["resize","820x811"]
+09:04:51.942 ["resize","820x849"]
+09:04:58.307 ["resize","820x811"]
+09:06:40.287 ["resize","820x1123"]
+09:06:49.999 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:08:03.300 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:10:35.495 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:11:14.132 ["resize","820x811"]
+09:11:18.520 ["resize","820x1123"]
+09:11:30.644 ["resize","820x811"]
+09:11:35.510 ["resize","820x1123"]
+09:11:41.624 ["resize","820x811"]
+09:11:45.608 ["resize","820x1123"]
+09:11:51.650 ["resize","820x811"]
+09:11:55.578 ["resize","820x1123"]
+09:12:00.521 ["resize","820x811"]
+09:12:05.380 ["resize","820x1123"]
+09:12:11.923 ["resize","820x811"]
+09:12:15.337 ["resize","820x811"]
+09:12:23.649 ["resize","820x811"]
+09:12:27.007 ["resize","820x1123"]
+09:12:35.761 ["resize","820x811"]
+09:12:39.660 ["resize","820x1123"]
+== side
+ok   on its side: ["",[1180,763,"touchsel android ios has-rail wbar"]] (13721 ms)
+all well
+memory: Khizana [98532]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 64 MB com.apple.WebKit.WebContent [98562]: 64-bit    Footprint: 69 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 763 (13719 ms)
+ok   a word marked: ["اللهوف",{"marks":[["ann-hl","اللهوف","var(--hl-green)"],["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":""}] (6749 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","اللهوف","var(--hl-green)"],["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":"لون التظليل «اللهوف» إضافة ملاحظة إزالة التظليل"} (3934 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","اللهوف","var(--hl-blue)"],["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":""}] (4234 ms)
+ok   a note written: ["البقعة","BODY",[{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[96,276],"win":[8,358],"btn":[292,344],"v":""},{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[96,276],"win":[8,358],"btn":[292,344],"v":"يراجع هذا الموضع في الكافي"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-note","البقعة",""],["ann-hl","اللهوف","var(--hl-blue)"],["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":""}] (13668 ms)
+ok   the note touched: {"marks":[["ann-note","البقعة",""],["ann-hl","اللهوف","var(--hl-blue)"],["ann-note","ببغداد",""],["ann-hl","والمعتمد","var(--hl-blue)"]],"sel":"","over":"«البقعة» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة"} (6087 ms)
+ok   a page gone to: ["25",[{"box":"pagejump","size":17,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[308,352],"v":"٨"},{"box":"pagejump","size":17,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[308,352],"v":"٨"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}]] (9190 ms)
+ok   a mistake reported: [{"box":"repfix","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[182,270],"win":[8,358],"btn":[292,344],"v":""},{"box":"repfix","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[182,270],"win":[8,358],"btn":[292,344],"v":"الصواب هكذا"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (9079 ms)
+ok   details suggested: the last of its boxes: [{"box":"sgnote","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[224,276],"win":[8,358],"btn":[292,344],"v":""},{"box":"sgnote","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[224,276],"win":[8,358],"btn":[292,344],"v":"طبعة أخرى"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (9190 ms)
+ok   a shelf named: ["shelfname",[{"box":"shelfname","size":26,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[143,203],"win":[81,285],"btn":[219,271],"v":""},{"box":"shelfname","size":26,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[143,203],"win":[81,285],"btn":[219,271],"v":"كتب الفقه"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":1626,"page":0,"fixed":0}]] (10672 ms)
+ok   the dictionaries: [{"box":"lexq","size":20,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[283,329],"v":""},{"box":"lexq","size":20,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[283,329],"v":"صلاة"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":5103,"page":0,"fixed":0}] (10035 ms)
+ok   the prayers: [{"box":"adq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[125,161],"v":""},{"box":"adq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[154,190],"v":"كميل"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (11971 ms)
+ok   my notes: ["الملاحظات ملاحظة جديدة الأحدث ترتيب الكتاب تصدير إلى Word اليوم يراجع هذا الموضع في الكافي ٩:١٣ ص البقعة نفس المهموم في مصيبة سيدنا الحسين المظلوم · ص ٨ يراجع هذا الموضع في الكافي ٩:١١ ص ببغداد نفس المهموم في مصيبة سيدنا الحسين المظلوم · ص ٨ عنوان عريض تسطير «البقعة» نفس المهموم في مصيبة سيدنا الحسي",[{"box":"notesq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[184,220],"v":""},{"box":"notesq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[184,220],"v":"الكافي"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":39,"page":0,"fixed":0}]] (12633 ms)
+all well
+memory: Khizana [99442]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [99471]: 64-bit    Footprint: 91 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[820,1123]] (10482 ms)
+all well
+memory: Khizana [8846]: 64-bit    Footprint: 51 MB (16384 bytes per page)     phys_footprint: 51 MB     phys_footprint_peak: 69 MB com.apple.WebKit.WebContent [9115]: 64-bit    Footprint: 72 MB (16384 bytes per page) 
+09:04:58.307 ["resize","820x811"]
+09:06:40.287 ["resize","820x1123"]
+09:06:49.999 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:08:03.300 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:10:35.495 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:11:14.132 ["resize","820x811"]
+09:11:18.520 ["resize","820x1123"]
+09:11:30.644 ["resize","820x811"]
+09:11:35.510 ["resize","820x1123"]
+09:11:41.624 ["resize","820x811"]
+09:11:45.608 ["resize","820x1123"]
+09:11:51.650 ["resize","820x811"]
+09:11:55.578 ["resize","820x1123"]
+09:12:00.521 ["resize","820x811"]
+09:12:05.380 ["resize","820x1123"]
+09:12:11.923 ["resize","820x811"]
+09:12:15.337 ["resize","820x811"]
+09:12:23.649 ["resize","820x811"]
+09:12:27.007 ["resize","820x1123"]
+09:12:35.761 ["resize","820x811"]
+09:12:39.660 ["resize","820x1123"]
+09:12:52.118 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:13:04.882 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:13:32.538 ["resize","1180x366"]
+09:13:36.796 ["resize","1180x763"]
+09:13:47.411 ["resize","1180x366"]
+09:13:51.955 ["resize","1180x763"]
+09:13:57.224 ["resize","1180x366"]
+09:14:01.114 ["resize","1180x763"]
+09:14:06.355 ["resize","1180x366"]
+09:14:10.317 ["resize","1180x763"]
+09:14:15.271 ["resize","1180x366"]
+09:14:20.765 ["resize","1180x763"]
+09:14:27.199 ["resize","1180x366"]
+09:14:30.620 ["resize","1180x720"]
+09:14:39.072 ["resize","1180x366"]
+09:14:42.500 ["resize","1180x763"]
+09:14:51.120 ["resize","1180x366"]
+09:14:55.168 ["resize","1180x763"]
+09:15:08.093 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+ 9:15  up 46 mins, 1 user, load averages: 34.47 33.41 99.94

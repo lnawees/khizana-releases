@@ -1,0 +1,62 @@
+== throwwords
+ok   book 0: ["اصول البحث",277,"paper print"] (14181 ms)
+FAIL thrown down from page 20: {"frames":683,"settles":[[16660,-0.9,-7163]],"back":[["from rest",1379,67,67],[16660,-0.9,-7163]],"lost":0,"pauses":[[12311,340,8],[9840,338,9],[334,317,0],[10680,311,1],[2695,309,9],[11776,308,45]],"far":13099,"worst":340,"many":24}
+FAIL and up: {"frames":535,"settles":[],"back":[["from rest",1612,-124,-124]],"lost":0,"pauses":[[3912,361,-3],[7815,360,-20],[5173,339,-40],[6142,307,-3],[3403,301,-7],[2497,295,-20]],"far":-8555,"worst":361,"many":16}
+FAIL thrown down from page 70: {"frames":596,"settles":[],"back":[["from rest",633,67,67]],"lost":0,"pauses":[[6138,242,45],[6488,240,11],[5129,215,4],[4291,212,45],[7119,206,6],[8933,202,4]],"far":12997,"worst":242,"many":21}
+FAIL and up: {"frames":501,"settles":[],"back":[["from rest",1450,-129,-129]],"lost":0,"pauses":[[288,281,0],[3474,263,-2],[2288,248,-42],[3055,246,-4],[5202,245,-11],[6953,243,-10]],"far":-8360,"worst":281,"many":16}
+ok   book 1: ["إبصار العين في أنصار الحسين",291,"paper print"] (15635 ms)
+FAIL thrown down from page 20: {"frames":744,"settles":[[19721,-0.7,-3519]],"back":[["from rest",1628,67,67],["from rest",13553,67,67],[19721,-0.7,-3519]],"lost":0,"pauses":[[12011,426,12],[2629,412,359],[5999,411,116],[11344,409,43],[4159,389,1],[13273,387,0]],"far":13264,"worst":426,"many":24}
+FAIL and up: {"frames":592,"settles":[[15050,-0.6,2394],[15260,-0.7,1123]],"back":[["from rest",2352,-64,-64]],"lost":0,"pauses":[[10178,440,-6],[3373,421,-41],[7124,421,-12],[4120,401,-8],[407,388,0],[10798,377,-1]],"far":-8527,"worst":440,"many":16}
+/tmp/lab/bin/b-029/tools/go.sh: line 9: 41702 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [45518]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [45520]: 64-bit    Footprint: 136 MB (16384 bytes per page) 
+== flickcost
+ok   a book: 379 (15616 ms)
+     49006 436976 0.5
+ok   four flicks down: {"long":[[16,259,0,8],[365,145,0,8],[581,128,0,8],[767,194,0,8],[1998,247,24,8],[2314,208,60,8],[2582,241,4,8],[2915,216,3,8],[4181,232,24,8],[4568,269,5,8],[4965,215,2,8],[5350,281,2,8],[6749,387,11,13],[7264,278,8,13],[7714,298,3,13],[8214,289,2,13]],"e":["touchstart 1089 14","touchmove 1116 24","touchend 1200 8"],"frames":444} (47045 ms)
+     49006 201568 0.0
+ok   four up: {"long":[[280,483,0,13],[1089,423,0,13],[1672,405,0,13],[2155,85,0,13],[2273,711,0,13],[3361,101,-334,13],[3756,125,-204,13],[4207,864,-11,13],[5323,554,-3,13],[6174,479,-1,13],[6855,835,0,13],[8857,927,-12,13],[10040,461,-1,13],[10755,529,-1,13],[11489,475,0,13],[13155,528,-24,13],[13990,564,-2,13],[14826,481,0,13],[15505,445,0,13]],"e":["touchstart 3323 51","touchmove 3325 19","touchend 3415 26","touchstart 7960 20","touchmove 7973 16","touchend 8075 19","touchstart 12247 17","touchmove 12261 14","touchend 12362 15","touchstart 16175 15","touchmove 16190 14","touchend 16290 14"],"frames":555} (21078 ms)
+     49006 289744 25.7
+ok   touched only, four times: {"long":[[45,396,0,13],[612,357,0,13],[2214,403,0,13],[2779,474,0,13],[4445,375,0,13],[5012,359,0,13],[6579,326,0,13],[7045,319,0,13]],"e":["touchstart 1205 27","touchend 1267 22","touchstart 3450 18","touchend 3515 16","touchstart 5582 18","touchend 5648 18","touchstart 7532 12","touchend 7597 10"],"frames":423} (12422 ms)
+all well
+memory: Khizana [49004]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [49006]: 64-bit    Footprint: 149 MB (16384 bytes per page) 
+06:30:29.003 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:30:43.106 ["hidden","402x778","null"]
+06:30:50.436 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:31:12.141 ["hidden","402x778","null"]
+06:31:17.971 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:31:34.519 ["hidden","402x778","null"]
+06:31:40.736 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:31:44.673 ["hidden","402x778","null"]
+06:31:49.004 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:31:56.237 ["hidden","402x778","null"]
+06:32:02.761 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:32:18.787 ["hidden","402x778","null"]
+06:32:25.030 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:32:34.480 ["hidden","402x778","null"]
+06:32:41.303 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:32:54.388 ["hidden","402x778","null"]
+06:33:05.112 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:37:34.630 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:37:53.986 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:38:01.100 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:38:14.461 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:38:16.080 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:38:33.435 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:38:40.999 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:40:47.585 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:41:00.264 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:42:34.054 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:50:45.842 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:52:15.962 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:53:00.601 ["resize","750x364"]
+06:53:04.660 ["resize","402x778"]
+06:53:11.625 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:56:06.932 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:56:52.689 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:57:40.123 ["resize","750x364"]
+06:57:44.365 ["resize","402x778"]
+06:57:52.149 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:08:14.690 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:09:26.136 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:10:35.642 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+ 7:12  up  4:54, 1 user, load averages: 14.71 10.59 12.26

@@ -1,0 +1,67 @@
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== notebook
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (17323 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","noteopen:يراجع هذا الموضع في الكافي ٥:٠","notedots:خيارات «يراجع هذا الموضع في ال","noteopen:يراجع هذا الموضع في الكافي ٤:٤","notedots:خيارات «يراجع هذا الموضع في ال","notenew:ملاحظة جديدة"],"past":[]} (6191 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[182,228],"line":0,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"sight":"yes"} (3852 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"sight":"yes"}] (1738 ms)
+ok   bold, by the bar, the keyboard up: {"kept":true,"h":504,"html":"قال الأستاذ إنه حجة<b> مطلقا</b>"} (3104 ms)
+ok   a list, a heading, a thing to tick: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo:مراجعة الدرس","todo:كتابة التقرير"],{"on":true,"caret":[371,403],"line":6,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"sight":"yes"}] (7859 ms)
+ok   saved by itself: {"title":"درس اليوم","lines":7,"bold":"{\"r\":[{\"x\":\"قال الأستاذ إنه حجة\"},{\"b\":1,\"x\":\" مطلقا\"}],\"t\":\"p\"}"} (951 ms)
+ok   the keyboard away, then a tick by a finger: no keyboard: [["p:درس اليوم","p:قال الأستاذ إنه حجة مطلقا","li:الأول","li:الثاني","h:المطلوب","todo+:مراجعة الدرس","todo:كتابة التقرير"],{"typing":"touchsel android ios phone","h":778,"was":778}] (4316 ms)
+ok   «رجوع»: the list (or, side by side, as it was): {"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","noteopen:درس اليوم ٧:٣١ ص قال الأستاذ إ","notedots:خيارات «درس اليوم»","noteopen:يراجع هذا الموضع في الكافي ٥:٠","notedots:خيارات «يراجع هذا الموضع في ال","noteopen:يراجع هذا الموضع في الكافي ٤:٤","notedots:خيارات «يراجع هذا الموضع في ال","notenew:ملاحظة جديدة"],"past":[],"view":"notes"} (1399 ms)
+ok   a long note: 60 (2853 ms)
+ok   a finger on its sixth line: it stays in sight: {"at":[201,604,590,654],"on":true,"caret":[446,473],"line":5,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":146,"sight":"yes"} (3402 ms)
+ok   three lines written there: [[6,"yes",[476,503],148],[7,"yes",[239,266],418],[8,"yes",[271,298],418]] (3105 ms)
+ok   the keyboard away, a line low on the screen: {"k":17,"at":[201,677,663,727],"on":true,"caret":[468,495],"line":16,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":797,"sight":"yes"} (5821 ms)
+ok   letters typed there: nothing moves: [[0,0,"yes"],[0,0,"yes"],[0,0,"yes"]] (2002 ms)
+ok   at its end, lines more: [{"on":true,"caret":[468,495],"line":62,"bar":[-152,-105],"head":-152,"h":504,"vv":[208,504,1],"top":4221,"sight":"yes"},[63,"yes",[476,503],504,4245],[64,"yes",[402,429],504,4352],[65,"yes",[434,461],504,4352],[66,"yes",[466,493],504,4352],[67,"yes",[477,504],504,4374],[68,"yes",[402,429],504,4481]] (13178 ms)
+ok   the page thrown while one writes: {"after":[true,"UNDER THE KEYBOARD",3558,504],"typed":[true,"yes",4481,504]} (4629 ms)
+ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[2848,2875],"line":68,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":146,"sight":"UNDER THE KEYBOARD"},"typed":[true,"yes"],"up":[false,null,null,2413]} (10149 ms)
+ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":2413,"saved":69} (7921 ms)
+ok   the folders, a new one by its box: {"button":[490,504],"folders":["دروس الأصول"]} (10667 ms)
+ok   words of a book, put in a note: {"notes":["ملاحظة جديدة\n","السطر 1 من ملاحظة طويلة كُتبت ","درس اليوم\n٧:٣١ ص\n"],"last":["بالناس","(الشيخ محمد السماوي، إبصار العين في أنصار الحسين، ص١٢)"]} (29888 ms)
+FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
+ok   as it was: the notes taken out: 0 (3175 ms)
+1 failed
+memory: Khizana [13659]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [13691]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+06:53:11.625 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:56:06.932 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:56:52.689 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+06:57:40.123 ["resize","750x364"]
+06:57:44.365 ["resize","402x778"]
+06:57:52.149 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:08:14.690 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:09:26.136 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:10:35.642 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:12:15.533 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:15:13.445 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:16:42.788 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:17:22.903 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:18:34.629 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:20:02.787 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:20:12.883 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:21:28.954 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:30:51.998 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+07:31:08.410 ["resize","402x504"]
+07:31:12.804 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:119","at@tauri://localhost/js/noteedit.js:119:21\ncaret@tauri://localhost/js/noteedit.js:121:16\nchosen@tauri://localhost/js/noteedit.js:137:18\nformat@tauri://localhost/js/noteedit.js:265:19\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]
+07:31:12.825 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:31:12.826 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:31:14.293 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:267","execCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[nativ
+07:31:14.301 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:31:14.307 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:31:14.312 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:31:24.620 ["resize","402x778"]
+07:31:33.736 ["resize","402x504"]
+07:31:39.684 ["resize","402x778"]
+07:31:42.573 ["resize","402x504"]
+07:31:47.443 ["resize","402x778"]
+07:31:49.561 ["resize","402x504"]
+07:32:06.236 ["resize","750x224"]
+07:32:11.798 ["resize","402x504"]
+07:32:12.284 ["resize","402x778"]
+07:32:17.988 ["hidden","402x778","null"]
+07:32:19.521 ["visible","402x778","null"]
+07:32:28.104 ["resize","402x504"]
+07:32:32.486 ["resize","402x778"]
+07:32:39.199 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+ 7:33  up  5:15, 1 user, load averages: 23.18 27.07 21.55

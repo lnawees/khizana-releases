@@ -1,0 +1,3 @@
+# the foreign word of a book as its text has it
+sleep 1
+bash "$TOOLS/peek.sh" phone "const { api } = await import('/js/api.js'), { S } = await import('/js/state.js'), { pageArgs } = await import('/js/reader.js'); const b = S.books.find((x) => /البحث/.test(x.title)); const d = await api('book', { id: b.id }); const out = [JSON.stringify(d.source)]; for (let i = 8; i < 14; i++) { const p = await api('page', pageArgs({ detail: { summary: { id: b.id } }, part: 0 }, i, false)).catch((e) => String(e)); const t = p.text || JSON.stringify(p).slice(0, 200); out.push([i, [...t.matchAll(/.{0,30}[A-Za-z]{3,}.{0,30}/g)].map((x) => x[0])]); } return out"

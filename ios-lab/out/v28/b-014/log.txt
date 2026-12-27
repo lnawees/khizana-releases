@@ -1,0 +1,69 @@
+== side
+ok   on its side: ["",[750,364,"touchsel android ios phone ptr-top"]] (8276 ms)
+all well
+memory: Khizana [74270]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [74276]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== pressboxlog
+ok   the tool: [750,364] (7444 ms)
+ok   the box, 1: 1 1115,1159,page 0,most 1221,h 364,vv 364+0,head 56 | 17 INTO prmy {"block":"center"} at 1115-1159 by   < eval code  < eval [native code] <  lab-hook.js:23:55 | 47 160,204,page 955,most 1221,h 364,vv 364+0,head 56 | 277 touchstart 364 prmy in BODY | 333 touchend 364 prmy in BODY | 467 focusin 364 prmy in prmy | 469 click 364 prmy in prmy | 798 160,204,page 955,most 1365,h 364,vv 364+0,head 56 | 837 resize 220  in prmy | 838 87,131,page 1028,most 1365,h 220,vv 220+73,head -17 | 863 -57,-13,page 1028,most 1221,h 220,vv 220+0,head 56 (6282 ms)
+ok   the box, 2: 1 87,131,page 1028,most 1221,h 364,vv 364+0,head 56 | 6336 touchstart 364 prmy in BODY | 6397 touchend 364 prmy in BODY | 6400 focusin 364 prmy in prmy | 6400 click 364 prmy in prmy | 6497 resize 220  in prmy | 268 87,131,page 1028,most 1365,h 220,vv 220+0,head 56 | 316 -57,-13,page 1028,most 1221,h 220,vv 220+0,head 56 (6171 ms)
+ok   the first page again: 1 (1197 ms)
+all well
+memory: Khizana [74455]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [74469]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[402,778]] (6655 ms)
+all well
+memory: Khizana [75789]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [75792]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== killedany
+     asked: null
+ok   the settings, down them: {"ms":1733,"at":{"born":1798348588033,"view":"settings","list":false,"soon":false,"q":"","book":null,"press":null,"y":2007}} (23579 ms)
+ok   «كتبي»: {"ms":2452,"at":{"born":1798348598526,"view":"library","list":true,"soon":false,"q":"","book":null,"press":null,"y":0}} (10677 ms)
+ok   the tools: {"ms":2046,"at":{"born":1798348608857,"view":"soon","list":false,"soon":"tools","q":"","book":null,"press":null,"y":0}} (9857 ms)
+ok   a search, down its results: {"ms":2125,"at":{"born":1798348622566,"view":"results","list":false,"soon":false,"q":"الصلاة","book":null,"press":null,"y":1554}} (14163 ms)
+ok   the dictionaries: {"ms":1557,"at":{"born":1798348633037,"view":"lexicon","list":false,"soon":false,"q":"كتب","book":null,"press":null,"y":0}} (10011 ms)
+ok   «المطبعة» with a file, named and turned: {"ms":1558,"at":{"born":1798348643011,"view":"press","list":false,"soon":false,"q":"","book":null,"press":["work",true,"ink","اسم كتبته",4],"y":0}} (9886 ms)
+ok   the mushaf: {"ms":2220,"at":{"born":1798348654084,"view":"reader","list":false,"soon":false,"q":"","book":[1000003442,24,true,false],"press":null,"y":0}} (11728 ms)
+ok   a book: {"ms":2545,"at":{"born":1798348670965,"view":"reader","list":false,"soon":false,"q":"","book":[1,34,false,false],"press":null,"y":0}} (16274 ms)
+ok   home again: {"born":1798348670965,"view":"library","list":false,"soon":false,"q":"","book":null,"press":null,"y":0} (1173 ms)
+all well
+memory: Khizana [75893]: 64-bit    Footprint: 143 MB (16384 bytes per page)     phys_footprint: 143 MB     phys_footprint_peak: 156 MB com.apple.WebKit.WebContent [81176]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+05:08:17.559 ["resize","750x220"]
+05:08:20.751 ["resize","750x364"]
+05:08:26.569 ["resize","750x220"]
+05:08:29.497 ["resize","750x364"]
+05:08:36.020 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+05:10:08.927 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+05:10:19.060 ["resize","402x778"]
+05:10:29.251 ["resize","750x364"]
+05:10:52.919 ["resize","402x778"]
+05:10:58.810 ["resize","750x364"]
+05:11:18.394 ["resize","402x778"]
+05:11:24.158 ["resize","750x364"]
+05:11:37.686 ["resize","402x778"]
+05:11:43.437 ["resize","750x364"]
+05:11:54.710 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+05:14:01.915 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:15:34.187 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:15:41.407 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+05:15:48.514 ["resize","750x220"]
+05:15:51.242 ["resize","750x364"]
+05:15:54.215 ["resize","750x220"]
+05:15:57.486 ["resize","750x364"]
+05:16:04.270 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+05:16:11.633 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:16:23.762 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الإعدادات\",\"by\":\"\",\"group\":null,\"go\":[\"settings\",\"\",null,\"gear\"],\"y\":2007}],\"cur\":0,\"groups\":[]}"]
+05:16:28.266 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الإعدادات\",\"by\":\"\",\"group\":null,\"go\":[\"settings\",\"\",null,\"gear\"],\"y\":2007}],\"cur\":0,\"groups\":[]}"]
+05:16:34.231 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"كتبي\",\"by\":\"\",\"group\":null,\"lib\":1}],\"cur\":0,\"groups\":[]}"]
+05:16:38.684 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"كتبي\",\"by\":\"\",\"group\":null,\"lib\":1}],\"cur\":0,\"groups\":[]}"]
+05:16:44.585 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الأدوات العلمية\",\"by\":\"\",\"group\":null,\"go\":[\"soon\",\"tools\",null,\"tools\"]}],\"cur\":0,\"groups\":[]}"]
+05:16:49.018 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الأدوات العلمية\",\"by\":\"\",\"group\":null,\"go\":[\"soon\",\"tools\",null,\"tools\"]}],\"cur\":0,\"groups\":[]}"]
+05:16:58.539 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"بحث: الصلاة\",\"by\":\"\",\"group\":null,\"q\":\"الصلاة\",\"y\":1554}],\"cur\":0,\"groups\":[]}"]
+05:17:02.734 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"بحث: الصلاة\",\"by\":\"\",\"group\":null,\"q\":\"الصلاة\",\"y\":1554}],\"cur\":0,\"groups\":[]}"]
+05:17:09.276 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"المعاجم اللغوية\",\"by\":\"\",\"group\":null,\"go\":[\"lexicon\",\"\",{\"q\":\"كتب\",\"mode\":\"madda\",\"key\":\"كتب\"},\"lexicon\"]}],\"cur\":0,\"groups\":[]}"]
+05:17:13.127 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"المعاجم اللغوية\",\"by\":\"\",\"group\":null,\"go\":[\"lexicon\",\"\",{\"q\":\"كتب\",\"mode\":\"madda\",\"key\":\"كتب\"},\"lexicon\"]}],\"cur\":0,\"groups\":[]}"]
+05:17:19.433 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"المطبعة\",\"by\":\"\",\"group\":null,\"go\":[\"press\",\"\",{\"paths\":[\"/Users/runner/Library/Developer/CoreSimulator/Devices/2842ADE0-EA39-4B18-B79F-3874B9EB5ECE/data/Containers/Data/Application/29B39B16-6E51-4B7B-914F-855B3806C03E/Library/Caches/picked/plain.txt\"],\"papers\":[{\"title\":\"plain\",\"m\":{}}],\"T\":{\"step\":\"work\",\"kind\":\"book\",\"full\":true,\"piece\""]
+05:17:23.194 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"المطبعة\",\"by\":\"\",\"group\":null,\"go\":[\"press\",\"\",{\"paths\":[\"/Users/runner/Library/Developer/CoreSimulator/Devices/2842ADE0-EA39-4B18-B79F-3874B9EB5ECE/data/Containers/Data/Application/29B39B16-6E51-4B7B-914F-855B3806C03E/Library/Caches/picked/plain.txt\"],\"papers\":[{\"title\":\"plain\",\"m\":{}}],\"T\":{\"s
+05:17:30.215 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"مصحف القراءات والتفسير\",\"by\":\"كتاب الله تبارك وتعالى\",\"group\":null,\"go\":[\"mushaf\",\"\",24,\"mushaf\"]}],\"cur\":0,\"groups\":[]}"]
+05:17:34.224 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"مصحف القراءات والتفسير\",\"by\":\"كتاب الله تبارك وتعالى\",\"group\":null,\"go\":[\"mushaf\",\"\",24,\"mushaf\"]}],\"cur\":0,\"groups\":[]}"]
+05:17:46.361 ["hidden","402x778","{\"run\":1798348568546,\"list\":[{\"at\":[1,0,34,355,{\"w\":402,\"head\":false,\"page\":\"34\",\"k\":\"o\",\"o\":407,\"y\":34.015625}],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:17:51.237 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798348568546,\"list\":[{\"at\":[1,0,34,355,{\"w\":402,\"head\":false,\"page\":\"34\",\"k\":\"o\",\"o\":407,\"y\":34.015625}],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+ 5:17  up  2:59, 1 user, load averages: 16.97 20.25 34.63

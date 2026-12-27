@@ -1,0 +1,9 @@
+ 2:22  up 4 mins, 1 user, load averages: 12.75 37.33 21.32
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 42.2  1.7   00:02 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+ 35.7  0.3   04:17 /usr/libexec/secinitd
+ 14.3  0.2   00:01 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/XPCServices/remotepairingd.xpc/Contents/MacOS/re
+ 12.5  0.3   00:01 /Library/Developer/PrivateFrameworks/CoreDevice.framework/Versions/A/XPCServices/CoreDeviceService.xpc/Contents/MacOS/CoreDeviceSer
+  7.7  0.5   00:02 /System/Library/PrivateFrameworks/RemoteManagement.framework/RemoteManagementAgent
+  6.9  0.1   00:00 /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/Resources/bin/RemotePairingDataVaultHelper

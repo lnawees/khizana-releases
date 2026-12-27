@@ -1,0 +1,2 @@
+for w in "02:49:44 02:49:48" "02:49:59 02:50:05"; do set -- $w; echo "=== $w"
+xcrun simctl spawn "$(cat /tmp/pad.udid)" log show --start "2026-12-26 $1" --end "2026-12-26 $2" --style compact --info --predicate 'process == "Khizana" AND (subsystem == "com.apple.WebKit" OR eventMessage CONTAINS "KZE")' 2>/dev/null | grep -iE "ViewState|visib|applicationDid|applicationWill|_endLive|KZE|background|updateThrottle|hidden|suspend" | cut -c12-24,60-330 | head -70; done

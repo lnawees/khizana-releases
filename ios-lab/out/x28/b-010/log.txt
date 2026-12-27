@@ -1,0 +1,61 @@
+with 429: d0c0d7a4f Merge commit 'refs/pull/429/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+with 430: 804cf0331 Merge commit 'refs/pull/430/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+khizana 804cf0331 Merge commit 'refs/pull/430/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+== notemenu
+ok   Khizana: [402,778,"touchsel paper-book android ios phone ptr-top"] (9247 ms)
+ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5449 ms)
+ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (12502 ms)
+ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11431 ms)
+ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11315 ms)
+ok   the buttons over an iPad's keyboard: none on an iPhone (0 ms)
+ok   words pasted over a word at the head of a line: the spaces beside it stay: ["والسطر","دليل قاطع الثالث هنا","back in one step","asked by the page","مطلقا"] (7220 ms)
+ok   words pasted over a word in the middle of a line: the spaces beside it stay: ["مطلقا","قال الأستاذ إنه حجة دليل قاطع في كل حال","back in one step","asked by the page","مطلقا"] (6695 ms)
+ok   words pasted over a word at the end of a line: the spaces beside it stay: ["هنا","والسطر الثالث دليل قاطع","back in one step","asked by the page","مطلقا"] (7237 ms)
+ok   two lines pasted at the end: ["ثم",["p:والسطر الثالث هنا سطر ملصق أول start","p:سطر ملصق ثان start"]] (6869 ms)
+ok   lines by the English keyboard's own return key: ["ض ج ح خ ه ع غ ف ق ث ص ض ة ك م ن ت ا ل ب ي س ش حذف ى و ر ز د ذ ط ظ ء   أعداد",[true,true,true],7] (31660 ms)
+FAIL … and the Arabic one's: no Arabic keyboard: p o i u y t r e w q l k j h g f d s a delete m n b v c x z   numbers
+ok   undo by the system: [null,"nothing changed"] (963 ms)
+ok   as it was: 1 (1106 ms)
+1 failed
+memory: Khizana [92317]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [92400]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+08:52:45.206 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:58:26.680 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:58:31.721 ["resize","402x504"]
+08:58:55.065 ["resize","402x778"]
+08:59:04.112 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:17:32.463 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:21:41.324 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:22:52.238 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:24:20.770 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:24:29.571 ["resize","402x504"]
+09:26:22.864 ["resize","402x778"]
+09:32:32.926 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:33:49.818 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:35:01.901 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:36:41.909 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:37:12.718 ["resize","402x504"]
+09:37:16.878 ["resize","402x778"]
+09:37:24.486 ["resize","402x504"]
+09:37:29.282 ["resize","402x778"]
+09:37:34.888 ["resize","402x504"]
+09:37:38.905 ["resize","402x778"]
+09:37:44.501 ["resize","402x504"]
+09:37:49.068 ["resize","402x778"]
+09:37:53.406 ["resize","402x504"]
+09:37:59.727 ["resize","402x778"]
+09:38:05.194 ["resize","402x504"]
+09:38:08.781 ["resize","402x778"]
+09:38:16.378 ["resize","402x504"]
+09:38:20.030 ["resize","402x778"]
+09:38:26.746 ["resize","402x504"]
+09:38:30.568 ["resize","402x778"]
+09:38:38.794 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:40:08.233 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:42:07.589 ["resize","402x504"]
+09:42:10.461 ["resize","402x778"]
+09:42:57.285 ["resize","402x504"]
+09:42:59.758 ["resize","402x504"]
+09:43:21.954 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:43:27.393 ["resize","402x504"]
+09:45:30.464 ["resize","402x778"]
+ 9:45  up  1:48, 1 user, load averages: 22.99 33.99 46.68

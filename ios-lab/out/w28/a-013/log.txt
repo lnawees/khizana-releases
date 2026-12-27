@@ -1,0 +1,66 @@
+with 429: b9d08cf75 Merge commit 'refs/pull/429/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+with 430: 5f375e21c Merge commit 'refs/pull/430/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+with 431: 1f114f5ab Merge commit 'refs/pull/431/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+with 432: 5cb62c6c6 Merge commit 'refs/pull/432/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+with 434: d1d16b47a Merge commit 'refs/pull/434/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+khizana d1d16b47a Merge commit 'refs/pull/434/head' of https://github.com/lnawees/khizana into claude/project-thread-6phqo4
+     Running beforeBuildCommand `node ../tools/press-pack/pack.mjs ui`
+press-pack: scrambled 25 files of المطبعة, 426112 -> 326940 bytes
+== notemenu
+ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (4312 ms)
+ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5201 ms)
+ok   «Bold» of the system's menu: ["Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (7386 ms)
+ok   «Underline» of it: ["Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (6870 ms)
+ok   «Italic» of it: a note has none: ["Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (6509 ms)
+ok   the buttons over an iPad's keyboard: [["Continue@248"],["Bold",null,"p:والسطر الثالث هنا start"],["Underline",null,"p:والسطر الثالث هنا start"]] (10412 ms)
+ok   words pasted over a word at the head of a line: the spaces beside it stay: ["والسطر","دليل قاطع الثالث هنا","back in one step",[756,760,40,55],"مطلقا"] (6997 ms)
+ok   words pasted over a word in the middle of a line: the spaces beside it stay: ["مطلقا","قال الأستاذ إنه حجة دليل قاطع في كل حال","back in one step",[756,760,40,55],"مطلقا"] (6841 ms)
+ok   words pasted over a word at the end of a line: the spaces beside it stay: ["هنا","والسطر الثالث دليل قاطع","back in one step",[756,760,40,55],"مطلقا"] (6137 ms)
+ok   two lines pasted at the end: ["ثم",["p:والسطر الثالث هنا سطر ملصق أول start","p:سطر ملصق ثان start"]] (5102 ms)
+ok   lines by the English keyboard's own return key: ["delete p o i u y t r e w q l k j h g f d s a . , m n b v c x z shift numbers فراغ numbers",[true,true,true],7] (23711 ms)
+ok   … and the Arabic one's: [[71,1016,73,60],"حذف ج ح خ ه ع غ ف ق ث ص ض ة ك م ن ت ا ل ب ي س ش ، ى و ر ز د ذ ط ظ ء أعداد فراغ أعداد",true,true,true,["p:سطر start","p:سطر start","p:سطر start"]] (36341 ms)
+ok   undo by the system: [[756,760,40,55],"ا</u> في كل حال start|p:والسطر الثالث هنا سطر ملصق أول start|p:سطر ملصق ثان start|p:سطر 1 start|p:سطر 2 start|p:سطر 3 start|p:سطر start|p:سطر start|p:<br> start"] (1628 ms)
+ok   as it was: 1 (1091 ms)
+all well
+memory: Khizana [20761]: 64-bit    Footprint: 123 MB (16384 bytes per page)     phys_footprint: 123 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [20765]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+09:06:27.396 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:12:37.772 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:13:54.374 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:14:59.666 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:15:24.515 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:15:26.744 ["resize","1080x790"]
+09:15:34.945 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:17:02.108 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:17:12.126 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:17:19.411 ["resize","810x740"]
+09:17:20.104 ["resize","810x1060"]
+09:18:32.576 ["resize","810x790"]
+09:18:36.640 ["resize","1080x382"]
+09:18:39.300 ["resize","810x701"]
+09:18:39.740 ["resize","810x740"]
+09:20:03.540 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:20:44.989 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:20:46.987 ["resize","810x790"]
+09:20:53.865 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:21:35.030 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:21:36.631 ["resize","810x1059"]
+09:21:37.239 ["resize","810x1060"]
+09:28:35.851 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:28:40.550 ["resize","810x740"]
+09:28:46.649 ["resize","810x740"]
+09:29:28.196 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:30:47.332 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:31:24.965 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:31:50.965 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:32:20.090 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:32:36.819 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:32:38.313 ["resize","810x790"]
+09:32:46.754 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:33:32.121 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:33:33.605 ["resize","810x1060"]
+09:33:40.722 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+09:33:43.470 ["resize","810x740"]
+09:33:53.140 ["resize","810x714"]
+09:34:23.390 ["resize","810x714"]
+09:35:45.152 ["resize","810x740"]
+ 9:35  up  2:21, 1 user, load averages: 5.15 8.33 7.92

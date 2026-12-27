@@ -1,0 +1,9 @@
+ 8:02  up 5 mins, 1 user, load averages: 7.00 20.48 12.45
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 82.1  1.2   00:00 npm exec tauri ios init --ci     
+ 13.0  0.2   00:00 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild build-for-testing -project WebDriverAgent.xcodeproj -scheme WebD
+  6.8  0.2   05:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  2.8  0.2   05:00 /System/Library/CoreServices/launchservicesd
+  2.5  1.1   03:48 /Users/runner/actions-runner/cached/bin/Runner.Listener run
+  0.7  0.7   04:10 /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
