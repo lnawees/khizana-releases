@@ -324,3 +324,6 @@ ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأست
 ok   the buttons over an iPad's keyboard: none on an iPhone (0 ms)
 ok   words pasted over chosen ones: ["والسطر","p:دليل قاطعالثالث هنا start"] (6484 ms)
 ok   two lines pasted at the end: ["ثم",["p:دليل قاطعالثالث هناسطر ملصق أول start","p:سطر ملصق ثان start"]] (6563 ms)
+ok   lines by the English keyboard's own return key: ["",[true,true,true],7] (6782 ms)
+FAIL … and the Arabic one's: no Arabic keyboard: p o i u y t r e w q l k j h g f d s a delete m n b v c x z   numbers
+ok   undo by the system: [null,"nothing changed"] (954 ms)
