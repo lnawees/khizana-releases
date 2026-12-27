@@ -66,7 +66,8 @@ export default (d) => [
     const h = await d.js(HTML), off = h.filter((x) => !/ (right|start)$/.test(x)); await d.shot('menu-english'); if (off.length) throw new Error(off.join(' ¦ ')); return [keys, out, h.length];
   }],
   ['… and the Arabic one\'s', async () => {
-    const at = await sys(d, ['Arabic', 'العربية', 'Next keyboard', 'أ ب ج', 'اب ج', 'ABC'], 3000); await nap(1200); const keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 120), out = [at, keys];
+    const at = await sys(d, ['التبديل من المفاتيح الرومانية', 'Switch from Roman keys', 'Next keyboard', 'لوحة المفاتيح التالية', 'العربية', 'Arabic'], 3000); await nap(1200); const keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 120), out = [at, keys];
+    if (!/[ء-ي]/.test(keys.replace(/التبديل من المفاتيح الرومانية/g, ''))) throw new Error(`no Arabic keyboard: ${keys}`);
     for (let i = 0; i < 3; i++) { out.push(!!await sys(d, ['Return', 'return', 'إدخال', 'رجوع'], 3000)); await nap(350); for (const k of ['س', 'ط', 'ر']) await sys(d, [k], 1500); await nap(250); }
     const h = await d.js(HTML), off = h.filter((x) => !/ (right|start)$/.test(x)); await d.shot('menu-arabic'); out.push(h.slice(-3)); if (off.length) throw new Error(off.join(' ¦ ')); return out;
   }],
