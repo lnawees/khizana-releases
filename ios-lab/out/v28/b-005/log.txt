@@ -329,3 +329,8 @@ ok   Khizana itself closed and opened: the first page: {"view":"library","book":
 all well
 memory: Khizana [2939]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [2993]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
 == pages
+ok   home: ["drhome:الرئيسية","mybooks:كتبي\n١٠","klib:الكتب","soon:الأدوات العلمية","soon:المكتبات التخصّصية","soon:الرسائل العملية","notes:ملاحظاتي","downloads:التنزيلات","news:الإشعارات","add:إضافة كتاب","soon:المزيد","drcat:أصول الفقه\n١","drcat:السيرة والتاريخ\n٨","drcat:علوم أخرى\n١","refreshall:تحديث قائمة الكتب","night:الوضع الليلي","settings:الإعدادات","firsthelp:كيف أستعمل هذه الصفحة؟","whatsnew:ما الجديد","about:عن خزانة"] (7869 ms)
+ok   mybooks: {"off":[],"wide":0,"top":0} (4246 ms)
+ok   books: {"off":[],"wide":0,"top":0} (8012 ms)
+ok   notes: {"off":[],"wide":0,"top":0} (5292 ms)
+ok   tools: {"off":[],"wide":0,"top":0} (7431 ms)
