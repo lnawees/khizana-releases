@@ -38,3 +38,10 @@ ok   a mistake reported: [{"box":"repfix","size":18,"h":366,"vh":366,"vtop":0,"z
 ok   details suggested: the last of its boxes: [{"box":"sgnote","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[246,298],"win":[110,310],"btn":[310,362],"v":""},{"box":"sgnote","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[246,298],"win":[110,310],"btn":[310,362],"v":"طبعة أخرى"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}] (7954 ms)
 ok   a shelf named: ["shelfname",[{"box":"shelfname","size":26,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[189,249],"win":[110,345],"btn":[265,317],"v":""},{"box":"shelfname","size":26,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[189,249],"win":[110,345],"btn":[265,317],"v":"كتب الفقه"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":1620,"page":0,"fixed":0}]] (10087 ms)
 FAIL the dictionaries: 366 tall after, not 763 [{"box":"lexq","size":20,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[253,299],"v":""},{"box":"lexq","size":20,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[253,299],"v":"صلاة"},{"h":366,"vh":366,"zoom":1,"over":0,"in":"INPUT","most":5500,"page":0,"fixed":0}]
+FAIL the prayers: 366 tall after, not 763 [{"box":"adq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[125,161],"v":""},{"box":"adq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[154,190],"v":"كميل"},{"h":366,"vh":366,"zoom":1,"over":0,"in":"INPUT","most":40,"page":0,"fixed":0}]
+FAIL my notes: 366 tall after, not 763 [{"box":"notesq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[200,236],"v":""},{"box":"notesq","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[200,236],"v":"الكافي"},{"h":366,"vh":366,"zoom":1,"over":0,"in":"INPUT","most":125,"page":0,"fixed":0}]
+5 failed
+memory: Khizana [22510]: 64-bit    Footprint: 123 MB (16384 bytes per page)     phys_footprint: 123 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [22565]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+== edges
+ok   home: [1180,763] (6852 ms)
+ok   at home: nothing to go back to: page home (3427 ms)
