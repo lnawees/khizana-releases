@@ -19,3 +19,48 @@ ok   a place in شرح كفاية: ["shuruh","read",56,true] (8173 ms)
 ok   place: a finger across its window: {"before":["العبارة ٣ من ١٧ في الصفحة ١٠",0,""],"slow to the left":["العبارة ٣ من ١٧ في الصفحة ١٠",0,"0,16"],"slow to the right":["العبارة ٣ من ١٧ في الصفحة ١٠",0,"0,16"],"hard to the right":["العبارة ٤ من ١٧ في الصفحة ١٠",0,"0,16 | 0,13 | 0,15 | 0,16"],"hard to the left":["العبارة ٣ من ١٧ في الصفحة ١٠",0,"0,16 | 0,37 | 0,21 | 0,20 | 0,19 | 0,18 | 0,17 | 0,16"],"pulled down":["closed",null,"0,16 | closed"]} (14123 ms)
 ok   «print»: pages turned by quick fingers, their footnotes: [[4,22,10],2211605,"page 22: 1076; page 23: 1021; page 24: 1021; page 25: 1076; page 26: 1076; page 27: 827"] (13728 ms)
 ok   «novel»: pages turned by quick fingers, their footnotes: [[4,22,10],2249785,"page 22: 1008; page 23: 949; page 24: 919; page 25: 1008; page 26: 1008; page 27: 712"] (13134 ms)
+ok   «old»: pages turned by quick fingers, their footnotes: [[4,22,10],2262700,"page 22: 661; page 23: 783; page 24: 671; page 25: 714; page 26: 671; page 27: 500"] (13178 ms)
+ok   home: 1 (395 ms)
+all well
+memory: Khizana [72919]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [72949]: 64-bit    Footprint: 169 MB (16384 bytes per page) 
+14:08:05.165 ["resize","820x1148"]
+14:08:18.926 ["resize","820x1123"]
+14:08:19.261 ["resize","820x1148"]
+14:08:33.228 ["resize","820x1123"]
+14:10:55.625 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:11:17.455 ["resize","820x1148"]
+14:11:25.156 ["resize","820x1123"]
+14:11:34.311 ["resize","820x1180"]
+14:11:41.420 ["resize","820x1123"]
+14:11:49.767 ["resize","820x1123"]
+14:11:57.412 ["resize","820x1123"]
+14:12:22.512 ["resize","820x1123"]
+14:12:30.012 ["resize","820x1123"]
+14:13:17.297 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:13:20.877 ["resize","820x1123"]
+14:13:37.386 ["resize","820x1123"]
+14:14:00.402 ["resize","820x1123"]
+14:14:13.268 ["resize","820x1123"]
+14:14:13.639 ["resize","820x1148"]
+14:14:26.202 ["resize","820x1123"]
+14:14:26.570 ["resize","820x1123"]
+14:14:39.317 ["resize","820x1123"]
+14:32:05.559 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:32:11.420 ["resize","820x1180"]
+14:32:19.212 ["resize","820x1123"]
+14:32:27.101 ["resize","820x1180"]
+14:32:35.051 ["resize","820x1123"]
+14:32:43.165 ["resize","820x1148"]
+14:32:50.891 ["resize","820x1123"]
+14:33:00.173 ["resize","820x1180"]
+14:33:08.025 ["resize","820x1123"]
+14:34:10.346 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:34:13.852 ["resize","820x1180"]
+14:34:32.280 ["resize","820x1123"]
+14:34:55.188 ["resize","820x1148"]
+14:35:08.188 ["resize","820x1123"]
+14:35:08.522 ["resize","820x1148"]
+14:35:21.394 ["resize","820x1123"]
+14:35:21.816 ["resize","820x1148"]
+14:35:34.604 ["resize","820x1123"]
+14:35  up 54 mins, 1 user, load averages: 14.52 23.29 37.72
