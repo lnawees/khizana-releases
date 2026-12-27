@@ -106,3 +106,8 @@ FAIL a slow drag down the page: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/ac
 FAIL a flick: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/actions: invalid session id: Session does not exist
 FAIL a flick back: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/actions: invalid session id: Session does not exist
 ok   the covers’ row moved by a finger: hrow hm-row 0 (20 ms)
+FAIL side menu: not there: [data-act=drawer] «»
+FAIL the menu goes by a tap beside it: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/actions: invalid session id: Session does not exist
+FAIL «الكتب»: not there: [data-act=drawer] «»
+FAIL a bundle: not there: [data-act=bundle] «كتب المقاتل»
+FAIL the sheet pulled a little and let go: not there: .overlay h2, .overlay h3, .overlay b «»
