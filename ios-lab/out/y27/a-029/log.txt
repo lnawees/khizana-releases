@@ -5,3 +5,5 @@ ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قا�
 ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (13087 ms)
 ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (13004 ms)
 ok   the buttons over an iPad's keyboard: [["قص@770","نسخ@724","لصق@678","غامق@212","مائل@166","تسطير@120","الانتقال لأعلى@74","الانتقال لأسفل@28"],["Bold",[212,844,22,49],"p:والسطر <b>الثالث</b> هنا start"],["Underline",[120,844,22,49],"p:والسطر <b><u>الثالث</u></b> هنا start"]] (10631 ms)
+ok   words pasted over chosen ones: ["والسطر","p:<b><u></u></b>دليل قاطع<b><u>الثالث</u></b> هنا start"] (5828 ms)
+ok   two lines pasted at the end: ["ثم",["p:<b><u></u></b>دليل قاطع<b><u>الثالث</u></b> هناسطر ملصق أول start","p:سطر ملصق ثان start"]] (7070 ms)
