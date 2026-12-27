@@ -16,7 +16,7 @@ WARNING      | Feature QuickbootFileBacked is disabled due to stability issues, 
 WARNING      | Failed to open /home/runner/.android/adbkey
 WARNING      | adbkey generation failed
 ERROR        | Unable to connect to adb daemon on port: 5037
-INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 3082
+INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 3399
 INFO         | Initializing gfxstream backend
 INFO         | startOpenglesRendererImpl: gpu info
 INFO         | 
@@ -153,28 +153,39 @@ INFO         |   androidboot.vbmeta.digest=7466b5c28e6a3e1427b22ed2c317c6c706629
 INFO         |   androidboot.vbmeta.hash_alg=sha256
 INFO         |   androidboot.vbmeta.size=6848
 INFO         |   androidboot.veritymode=enforcing
-WARNING: cannnot unmap ptr 0x7f82cf001000 as it is in the protected range from 0x7f81cf000000 to 0x7f82cf200000
+WARNING: cannnot unmap ptr 0x7f7edaa01000 as it is in the protected range from 0x7f7ddaa00000 to 0x7f7edac00000
 pc_memory_init: above 4g size: 40000000
 INFO         | Monitoring duration of emulator setup.
 WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
 INFO         | Using security allow list from: /usr/local/lib/android/sdk/emulator/lib/emulator_access.json
-INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/3082/jwks/ad0e09c5-afc9-48c0-85df-e49c0e3797cd/active.jwk
-INFO         | Scanning /run/user/1001/avd/running/3082/jwks/ad0e09c5-afc9-48c0-85df-e49c0e3797cd for jwk keys.
+INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/3399/jwks/42529fb1-6303-400e-a835-68da88e431df/active.jwk
+INFO         | Scanning /run/user/1001/avd/running/3399/jwks/42529fb1-6303-400e-a835-68da88e431df for jwk keys.
 INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
-INFO         | Advertising in: /run/user/1001/avd/running/pid_3082.ini
-INFO         | Activated packet streamer for bluetooth emulation
+INFO         | Advertising in: /run/user/1001/avd/running/pid_3399.ini
 INFO         | Successfully initialized netsim WiFi
+INFO         | Activated packet streamer for bluetooth emulation
 INFO         | Activated packet streamer for uwb emulation
 INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420 
 INFO         | setDisplayActiveConfig: id:0, 1080x2400
 INFO         | emulatorSetupEnvironment: Environment scene is not required
 USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
-INFO         | Boot completed in 35453 ms
+INFO         | Boot completed in 49588 ms
 INFO         | Increasing screen off timeout, logcat buffer size to 2M.
+WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put system accelerometer_rotation 1 ' failed: 'adb: device offline'
 WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put system accelerometer_rotation 1 ' failed: 'adb: device 'emulator-5554' not found'
-INFO         | Created VkInstance:0x55bb5ca37000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55bb5ca37000 for application:'' engine:''.
-INFO         | Created VkInstance:0x55bb5ca37000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55bb5ca37000 for application:'' engine:''.
-INFO         | Created VkInstance:0x55bb4e6f1000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55bb4e6f1000 for application:'' engine:''.
+INFO         | Created VkInstance:0x55599ca67000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55599ca67000 for application:'' engine:''.
+INFO         | Created VkInstance:0x555989353800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x555989353800 for application:'' engine:''.
+INFO         | Created VkInstance:0x555984ae8000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x555984ae8000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5559acdd3000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5559acdd3000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5559a15a5000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5559a15a5000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5559a0f85000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5559a0f85000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5559a0f85000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5559a0f85000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5559a017b000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5559a017b000 for application:'' engine:''.
