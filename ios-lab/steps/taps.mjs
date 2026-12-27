@@ -1,6 +1,6 @@
 // A finger on one of every kind of thing that can be pressed, on every page, menu and window: does a tap give its click the first time, and how
 // soon? The clicks are taken before Khizana hears them, so the page stays as it is. (WebKit gives none for a finger that brought something to press
-// on the screen as it landed.)   SIDE=1: held on its side
+// on the screen as it landed.)   SIDE=1: held on its side; ONLY=«part of a page's name,…», TIMES=n: these pages, again and again
 import { nap } from '../tools/drive.mjs';
 import { past, toHome } from './look.mjs';
 
@@ -17,10 +17,10 @@ const PAGES = [['the home page', `home({ ask: false }); scrollTo(0, 0)`], ['… 
   ['«ملاحظاتي»', `await act('notes')`], ['«الإعدادات»', `await act('settings')`], ['«الإشعارات»', `await act('news')`], ['the downloads', `await act('downloads')`], ['«صفحة المصادر»', `await act('sources'); await nap(1200)`], ['«شرح المتون»', `await act('shuruh', { v: '194' }); await nap(2500)`],
   ['«المعاجم»', `await act('lexicon'); await nap(1200)`], ['«المطبعة»', `await act('press'); await nap(1200)`], ['«الأدعية»', `await act('adiya'); await nap(1500)`], ['a prayer', `await (await import('/js/adiya.js')).openAdiyaText('m126.4'); await nap(2500)`],
   ['a book', `await act('mybooks'); await nap(700); document.querySelector('main [data-act=open]')?.click(); await nap(3000)`], ['«Aa»', `S.menu = 'raa'; render()`], ['«عن الكتاب»', `S.menu = null; await act('aboutbook')`], ['a results page', `S.dialog = null; render(); await (await import('/js/results.js')).searchAll('الصلاة'); await nap(2500)`],
-  ['the windows', `S.dialog = null; await act('wins').catch(() => {}); await nap(600)`]];
+  ['the windows', `S.dialog = null; await act('wins'); await nap(600)`]];
 export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); if (process.env.SIDE) { await d.turn('LANDSCAPE'); await nap(1500); await d.place(); } await d.js(EAR); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
-  ...PAGES.map(([name, code]) => [name, async () => {
+  ...Array.from({ length: +(process.env.TIMES || 1) }, () => PAGES.filter(([n]) => !process.env.ONLY || process.env.ONLY.split(',').some((x) => n.includes(x)))).flat().map(([name, code]) => [name, async () => {
     await d.js(`window.__tp.on = false; ${P} S.menu = S.menu === 'raa' ? null : S.menu; ${code}; await nap(900); return S.view`, 40e3); const list = (await d.js(LIST)).slice(0, 34), lost = [], late = [], times = [];
     for (const a of list) {
       const n = await d.js('window.__tp.on = true; window.__tp.clicks.length = 0; return window.__tp.ends'); await d.tap(a.x, a.y); await nap(420);
