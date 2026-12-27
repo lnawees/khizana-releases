@@ -1,3 +1,16 @@
 System Integrity Protection status: disabled.
  8:02  up 5 mins, 1 user, load averages: 6.70 21.14 12.54
 vm.swapusage: total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ 8:02  up 5 mins, 1 user, load averages: 7.00 20.48 12.45
+ %CPU %MEM ELAPSED COMM
+  1.0  0.3   00:13 /System/Library/PrivateFrameworks/HelpData.framework/Versions/A/Resources/helpd
+  1.0  0.6   01:00 node
+  0.6  0.2   04:58 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  0.4  0.2   04:46 /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  0.3  0.6   03:46 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd1659152681
+  0.2  0.5   00:06 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents
+  0.2  0.0   00:15 bash
+  0.1  0.5   00:05 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Resources/bin/simdiskimaged
+  0.1  0.7   04:49 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  0.1  0.3   04:57 /usr/libexec/symptomsd
+  0.1  0.1   04:58 /usr/sbin/notifyd
