@@ -47,3 +47,19 @@ no .pdfpane [data-p="prev"]
 › (last): 66 frames, late 0, longest 22 ms
 no .pdfpane [data-p="close"]
 the PDF closed: 72 frames, late 0, longest 25 ms
+new tab: 90 frames, late 1, longest 38 ms (at 93: 38)
+to the book's tab: 66 frames, late 0, longest 24 ms
+to the new tab: 63 frames, late 2, longest 52 ms (at 137: 52, 175: 38)
+a third tab: 77 frames, late 2, longest 149 ms (at 149: 114, 298: 149)
+closed: 66 frames, late 0, longest 24 ms
+the second closed: 65 frames, late 2, longest 40 ms (at 115: 40, 141: 26)
+back in: {"view":"reader","menu":false,"ctx":false,"tabs":2,"part":0,"idx":8,"font":22,"letters":"25.691px","scrolled":["main 8297"],"chosen":"","full":false,"calm":false}
+errors: []
+ 
+95813 fold.mov
+4053 log.txt
+107102 pdf-false.jpg
+154698 pdf-true.jpg
+341783 tabs.mov
+393261 turn.mov
+00:35:11
