@@ -50,3 +50,8 @@ data="android.intent.category.LAUNCHER"
     at js (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:42:41)
     at async step (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:13:80)
     at async file:///home/runner/work/_temp/lab/a1.mjs:26:1
+18:01:15 FAIL a book as PDF: Error: not on the screen: /^save$/i; there is: Pixel Launcher isn't responding | Close app | Wait
+    at touch (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:63:33)
+    at async file:///home/runner/work/_temp/lab/a1.mjs:29:63
+    at async step (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/a1.mjs:27:1
