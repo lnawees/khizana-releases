@@ -100,11 +100,11 @@ await part('presses', async () => {
 });
 await part('cold', async () => {
   for (const [n, w, x, y] of [['cold-button', 'AdiyaWidget', .25, .88], ['cold-search', 'SearchWidget', .5, .5]]) {
-    await home(SETS.four); soft('am force-stop', PKG); await sleep(1500); await press(w, x, y); if (api > 30) await link(); await sleep(6000); say('COLD', n, JSON.stringify(await where())); shot(`6-${n}`);
+    await home(SETS.four); await sleep(1500); soft('am kill', PKG); await sleep(1500); say('running', soft('pidof', PKG).trim() || 'no'); await press(w, x, y); if (api > 30) await link(); await sleep(6000); say('COLD', n, JSON.stringify(await where())); shot(`6-${n}`);
   }
 });
 if (api > 30) await part('dark', async () => {
-  await js(`localStorage.setItem('khizana.night','true'); return 1`); soft('am force-stop', PKG); start(); await link(); await sleep(12000); await home(SETS.four); shot('7-night-look');
+  await js(`localStorage.setItem('khizana.night','true'); return 1`); await sleep(8000); soft('am force-stop', PKG); start(); await link(); await sleep(12000); await home(SETS.four); shot('7-night-look');
   await js(`localStorage.setItem('khizana.night','false'); return 1`).catch(() => link()); soft('am force-stop', PKG); start(); await link(); await js(`localStorage.setItem('khizana.night','false'); return 1`); soft('am force-stop', PKG); start(); await link(); await sleep(12000);
 });
 await part('list', async () => {
