@@ -25,6 +25,9 @@ on:
       archive:
         description: "Instead of building: the id of a run here that built this commit in the last days"
         required: false
+      answer:
+        description: "Nothing is built: the encryption question of the copy with this number is answered as the copies' before it were («look»: only shown)"
+        required: false
       mac:
         description: "GitHub's Mac to build on (the Intel one when the others are all taken)"
         type: choice
@@ -46,7 +49,7 @@ env:
 
 jobs:
   build:
-    if: inputs.archive == ''
+    if: inputs.archive == '' && inputs.answer == ''
     runs-on: ${{ inputs.mac }}
     timeout-minutes: 120
     steps:
@@ -173,3 +176,49 @@ jobs:
           apple --validate-app "$IPA"
           apple --upload-package "$IPA" --wait
           echo "Khizana $(plutil -extract CFBundleShortVersionString raw ipa/Payload/Khizana.app/Info.plist) ($BUILD) is in App Store Connect: $(du -h "$IPA" | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
+
+  # A copy that was sent waits in TestFlight until Apple's question is answered: which encryption it uses. The answer is Ali's
+  # (2026-12-26), the same for every copy, given in App Store Connect for the first ones; here it is given again through the key.
+  answer:
+    if: inputs.answer != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ANSWER: ${{ inputs.answer }}
+      APP: "6852458264"
+    steps:
+      - name: The question of the copies
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          pip install -q pyjwt cryptography
+          cat > "$RUNNER_TEMP/ask.py" <<'PY'
+          import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+          import jwt
+          KEY, KID, ISS, APP, ANSWER = (os.environ[k] for k in ('KEY', 'ASC_KEY_ID', 'ASC_ISSUER_ID', 'APP', 'ANSWER'))
+          BASE = 'https://api.appstoreconnect.apple.com'
+          def ask(path, body=None, method='GET', **q):
+              now = int(time.time())
+              token = jwt.encode({'iss': ISS, 'iat': now, 'exp': now + 600, 'aud': 'appstoreconnect-v1'}, KEY.replace('\r', ''), algorithm='ES256', headers={'kid': KID, 'typ': 'JWT'})
+              url = BASE + path + ('?' + urllib.parse.urlencode(q) if q else '')
+              r = urllib.request.Request(url, method=method, data=json.dumps(body).encode() if body else None, headers={'Authorization': 'Bearer ' + token, 'Content-Type': 'application/json'})
+              try:
+                  with urllib.request.urlopen(r, timeout=60) as a: t = a.read()
+                  return json.loads(t) if t else {}
+              except urllib.error.HTTPError as e:
+                  print('Apple said', e.code, path, e.read().decode()[:600]); return None
+          def copies():
+              a = ask('/v1/builds', **{'filter[app]': APP, 'sort': '-uploadedDate', 'limit': '8', 'include': 'buildBetaDetail,appEncryptionDeclaration',
+                                       'fields[builds]': 'version,processingState,usesNonExemptEncryption,buildBetaDetail,appEncryptionDeclaration', 'fields[buildBetaDetails]': 'internalBuildState,externalBuildState'})
+              more = {(x['type'], x['id']): x.get('attributes', {}) for x in (a or {}).get('included', [])}
+              out = []
+              for b in (a or {}).get('data', []):
+                  rel = {k: (v.get('data') or {}).get('id') for k, v in b.get('relationships', {}).items() if isinstance(v.get('data'), dict)}
+                  out.append({'id': b['id'], **b['attributes'], 'state': more.get(('buildBetaDetails', rel.get('buildBetaDetail')), {}).get('internalBuildState'), 'declaration': rel.get('appEncryptionDeclaration')})
+              return out
+          l = copies()
+          for b in l: print(b['version'], b['processingState'], 'usesNonExemptEncryption:', b['usesNonExemptEncryption'], '|', b['state'], '| declaration', b['declaration'])
+          d = ask(f'/v1/apps/{APP}/appEncryptionDeclarations', limit='20')
+          for x in (d or {}).get('data', []): print('declaration', x['id'], json.dumps({k: v for k, v in x['attributes'].items() if v is not None and k != 'documentUrl'}))
+          PY
+          python3 "$RUNNER_TEMP/ask.py"
