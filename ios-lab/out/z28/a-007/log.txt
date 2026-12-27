@@ -58,3 +58,11 @@ memory: Khizana [88846]: 64-bit    Footprint: 74 MB (16384 bytes per page)     p
 10:04:21.047 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == opening
 ok   Khizana: [820,1123,"touchsel plainnotes android ios phone ptr-top"] (14506 ms)
+     from 428: 0 f 428 vv0 head0 page-370 1969 | 652 click 428 vv0 head0 page-370 1969 | 678 scroll 0 vv0 head0 page56 1123 | 779 scroll 0 vv0 head0 page56 1123 -> sources
+     from 428: 0 f 428 vv0 head0 page-370 1969 | 262 click 428 vv0 head0 page-370 1969 | 343 scroll 0 vv0 head0 page56 1123 | 393 scroll 0 vv0 head0 page56 1123 | 409 scroll 0 vv0 head0 page56 1123 -> sources
+     from 428: 0 f 428 vv0 head0 page-370 1969 | 1715 click 428 vv0 head0 page-370 1969 | 1811 scroll 0 vv0 head0 page56 1123 | 1906 scroll 0 vv0 head0 page56 1123 -> sources
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14228 ms)
+     from 308: 0 f 308 vv0 head0 page-250 1969 | 190 click 308 vv0 head0 page-250 1969 | 206 scroll 0 vv0 head0 page56 1123 | 231 scroll 0 vv0 head0 page56 1123 | 238 scroll 0 vv0 head0 page56 1123 | 255 scroll 0 vv0 head0 page56 1123 -> soon
+     from 308: 0 f 308 vv0 head0 page-250 1969 | 243 click 308 vv0 head0 page-250 1969 | 250 scroll 0 vv0 head0 page56 1123 | 286 scroll 0 vv0 head0 page56 1123 | 302 scroll 0 vv0 head0 page56 1123 -> soon
+     from 308: 0 f 308 vv0 head0 page-250 1969 | 1774 click 308 vv0 head0 page-250 1969 | 1789 scroll 0 vv0 head0 page56 1123 | 1828 scroll 0 vv0 head0 page56 1123 | 1845 scroll 0 vv0 head0 page56 1123 -> soon
+ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14158 ms)
