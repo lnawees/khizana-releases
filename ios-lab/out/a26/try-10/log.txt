@@ -6,3 +6,4 @@ FAIL handed over: waited 30000 ms: return document.body?.innerText.length > 20
 3 failed
 memory: Khizana [58686]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [58775]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
 [3, 4, 2, 1, 14]
+Warning: Please switch to user/foreground/com.apple.SpringBoard service identifier (rdar://78126471)
