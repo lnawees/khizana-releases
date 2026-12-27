@@ -19,14 +19,16 @@ const Q = {
 };
 // (a part of a widget says where it stands in its widget: here is where each widget stands on an iPhone 17's screen)
 const AT = { button: [26.3, 90], occasion: [26.3, 90], read: [26.3, 290.7], pin: [26.3, 491.3], search: [26.3, 290.7], tool: [26.3, 290.7], small: [26.3, 90], large: [26.3, 90] };
+// (… and on an iPad (A16)'s, whose pages are those of run/a26-pad-*.sh)
+const PAD = { button: [0, 96.6, 58.4], occasion: [0, 96.6, 58.4], read: [0, 424, 58.4], pin: [0, 96.6, 220.6], search: [0, 424, 220.6], tool: [0, 424, 220.6], small: [0, 96.6, 383], large: [1, 96.6, 58.4] };
 /** The first of them that stands on the screen, with its place. */
 async function seen(d, q, t = 40000) {
   for (const id of await find(d, q, t) || []) { const r = await box(d, id); if (r.width > 8 && r.x >= 0 && r.x + r.width <= 1400 && r.y >= 0) return r; }
   return null;
 }
 async function press(d, n) {
-  const [page, q, there] = Q[n]; await onPage(d, page);
-  const r = await seen(d, q), [ox, oy] = AT[n]; if (!r) { await d.shot(`no-${n}`); throw new Error('not on the home screen'); }
+  const [first, q, there] = Q[n], pad = d.kind === 'pad' && PAD[n], page = pad ? pad[0] : first; await onPage(d, page);
+  const r = await seen(d, q), [ox, oy] = pad ? pad.slice(1) : AT[n]; if (!r) { await d.shot(`no-${n}`); throw new Error('not on the home screen'); }
   console.log(`${n} at ${JSON.stringify(r)}`); const t0 = Date.now();
   await d.tap(ox + r.x + r.width / 2, oy + r.y + Math.min(r.height / 2, 40)); await nap(1500);
   const ok = await d.until(there, 60e3).then(() => true, () => false), ms = Date.now() - t0;
