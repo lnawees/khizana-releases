@@ -83,3 +83,51 @@ ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mba
 ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","pagelook:كتاب ","pagelook:رواية ","pagelook:رقمي ","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة ","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (6347 ms)
 ok   turn it by a swipe: ["? | مقدمة ٣ القربى ، وتعرضا لمثوبته تعالى في الدار الأخرى ، وشفا","٤ / ٢٥٨ | ٤ لواعج الأشجان الله بها في الجنة غرفا يسكنها أحقابا وأيما م"] (2130 ms)
 ok   three more, quickly: ٧ / ٢٥٨ | مقدمة – فصل ٧ فاستبشر به واذن في أذنه اليمنى وأقام في اليسرى (3431 ms)
+ok   a swipe taken back: stays (2053 ms)
+ok   hold a word: {"held":"أورثه الله ت","sel":{"s":"أورثه","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (5423 ms)
+ok   copy: {"s":"","toast":""} (1987 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1028 ms)
+ok   back to one long page: ? | ٣٤ لواعج الأشجان رضا منها ثم قتل خيارها واستسقى شرارها وجعل  (5148 ms)
+all well
+memory: Khizana [29665]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [29701]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+08:45:26.008 ["resize","402x504"]
+08:45:28.588 ["resize","750x224"]
+08:45:31.878 ["resize","750x220"]
+08:45:34.081 ["resize","402x504"]
+08:45:38.744 ["hidden","402x504","null"]
+08:45:40.029 ["visible","402x778","null"]
+08:45:40.032 ["resize","402x778"]
+08:45:47.011 ["resize","402x504"]
+08:45:50.713 ["resize","402x778"]
+08:45:56.944 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:46:30.743 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:47:33.386 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:49:06.955 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:49:40.362 ["resize","402x504"]
+08:49:44.890 ["resize","402x778"]
+08:49:53.121 ["resize","402x504"]
+08:49:58.325 ["resize","402x778"]
+08:50:04.084 ["resize","402x504"]
+08:50:08.503 ["resize","402x778"]
+08:50:13.813 ["resize","402x504"]
+08:50:17.944 ["resize","402x778"]
+08:50:21.462 ["resize","402x504"]
+08:50:26.727 ["resize","402x778"]
+08:50:31.995 ["resize","402x504"]
+08:50:35.437 ["resize","402x724"]
+08:50:42.883 ["resize","402x504"]
+08:50:45.993 ["resize","402x778"]
+08:50:52.537 ["resize","402x504"]
+08:50:56.145 ["resize","402x778"]
+08:51:04.954 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:51:11.625 ["resize","402x504"]
+08:52:33.908 ["resize","402x778"]
+08:52:45.206 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:58:26.680 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:58:31.721 ["resize","402x504"]
+08:58:55.065 ["resize","402x778"]
+08:59:04.112 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:17:32.463 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:21:41.324 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:22:52.238 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== notemenu
