@@ -7,3 +7,6 @@ all well
 memory: Khizana [66033]: 64-bit    Footprint: 119 MB (16384 bytes per page)     phys_footprint: 119 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [66039]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
 == jumps
 ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4563 ms)
+ok   prayer: a passage in the middle: [0,"to",7968,225648,"20 7968 held"] (19032 ms)
+ok   settings: a section far down: [0,"to",956,219724,"117 956 held"] (7954 ms)
+ok   matn: another page from far down one: [1373,"to",0,244669,"115 0 held"] (13323 ms)
