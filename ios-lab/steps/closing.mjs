@@ -26,7 +26,9 @@ const WATCH = (panel) => `
 const way = (name, show, panel, at) => [name, async (d) => {
   await d.js(DO(`S.dialog = null; S.menu = null; ${show}`)); await nap(2500);
   await d.js(WATCH(panel));
-  const p = typeof at === 'string' ? await d.js(`const e = [...document.querySelectorAll(${J(at)})].find((x) => x.getClientRects().length); const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]`) : at;
+  // (a tall window: its button is brought into sight; the place beside it is over it, whatever the screen)
+  const p = typeof at === 'string' ? await d.js(`const e = [...document.querySelectorAll(${J(at)})].find((x) => x.getClientRects().length); e.scrollIntoView({ block: 'nearest' }); await new Promise((f) => setTimeout(f, 300)); const r = e.getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]`)
+    : await d.js(`const r = [...document.querySelectorAll(${J(panel)})].find((x) => x.getClientRects().length)?.getBoundingClientRect(), [x, y] = [Math.min(${at[0]}, innerWidth - 30), ${at[1]}]; return r && x > r.left && x < r.right && y > r.top && y < r.bottom ? [x, r.top / 2] : [x, y]`);
   await d.tap(...p);
   await d.until('return !!window.__way', 20e3); await nap(600);
   return d.js('return window.__way');
