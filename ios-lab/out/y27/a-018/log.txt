@@ -10,3 +10,5 @@ FAIL thrown down from page 70: {"frames":557,"settles":[],"back":[["from rest",2
 /tmp/lab/bin/a-018/tools/go.sh: line 9: 57516 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
 memory: Khizana [57607]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [57644]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
 == flickcost
+ok   a book: 477 (26558 ms)
+     65117 491920 0.3
