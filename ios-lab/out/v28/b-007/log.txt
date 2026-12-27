@@ -122,3 +122,8 @@ all well
 memory: Khizana [56020]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [56059]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
 == boxes
 ok   a book, at a page of text: 1123 (13096 ms)
+ok   a word marked: ["الله",{"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-blue)"],["ann-hl","الله","var(--hl-green)"]],"sel":"","over":""}] (4671 ms)
+ok   the mark touched: its colours: {"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-blue)"],["ann-hl","الله","var(--hl-green)"]],"sel":"","over":"لون التظليل «بالنياحة» إضافة ملاحظة إزالة التظليل "} (2162 ms)
+ok   another colour: ["var(--hl-blue)",{"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-green)"],["ann-hl","الله","var(--hl-green)"]],"sel":"","over":""}] (2288 ms)
+ok   a note written: ["القيامة","BODY",[{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[489,811],"btn":[753,795],"v":""},{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[489,811],"btn":[753,795],"v":"يراجع هذا الموضع في الكافي"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-green)"],["ann-note","القيامة",""],["ann-hl","الله","var(--hl-green)"]],"sel":"","over":""}] (10628 ms)
+ok   the note touched: {"marks":[["ann-note","الودائع",""],["ann-hl","بالنياحة","var(--hl-green)"],["ann-note","القيامة",""],["ann-hl","الله","var(--hl-green)"]],"sel":"","over":"«الودائع» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة "} (4586 ms)
