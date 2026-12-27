@@ -13,3 +13,38 @@ FAIL words pasted over a word in the middle of a line: the spaces beside it stay
 FAIL words pasted over a word at the end of a line: the spaces beside it stay: 624,274,61,44 | chosen «هنا» | «دليل قاطعالثالث هنا» became «قال الأستاذ إنه حجةدليل قاطع في كل حال», not «دليل قاطعالثالث دليل قاطع»
 ok   two lines pasted at the end: ["ثم",["p:<b></b>دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start","p:سطر ملصق ثان<b></b> start"]] (6327 ms)
 ok   lines by the English keyboard's own return key: ["",[false,false,false],4] (24377 ms)
+ok   … and the Arabic one's: [null,"delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b v c x z numbers فراغ numbers",true,true,true,["p:<br> start","p:<br> start","p:<br> start"]] (46202 ms)
+ok   undo by the system: [[1130,399,22,49],"لأستاذ إنه <b>حجة</b>دليل قاطع في كل حال start|p:دليل قاطع<b>الثالث</b>دليل قاطعسطر ملصق أول start|p:سطر ملصق ثانسطر 1سطر 2سطر 3 start|p:<br> start|p:<br> start"] (1654 ms)
+ok   as it was: 1 (1319 ms)
+3 failed
+memory: Khizana [92632]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 94 MB com.apple.WebKit.WebContent [93031]: 64-bit    Footprint: 87 MB (16384 bytes per page) 
+09:38:08.652 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:38:28.731 ["resize","820x811"]
+09:38:36.252 ["resize","820x1123"]
+09:39:08.692 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:39:12.197 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:40:50.905 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:43:35.065 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:16.504 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:45:33.946 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:09.870 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:22.029 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:55.971 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:48:11.169 ["resize","1180x763"]
+09:48:54.636 ["resize","820x1123"]
+09:49:32.111 ["resize","1180x763"]
+09:50:18.519 ["REJECTED","nameNow@tauri://localhost/js/notes.js:146:191\nlistHead@tauri://localhost/js/notes.js:234:186\nviewNotes@tauri://localhost/js/notes.js:293:17\n@tauri://localhost/js/app.js:283:76\ninNames@tauri://localhost/js/morph.js:15:28\nrender@tauri://localhost/js/app.js:283:26\nreread@tauri://localhost/js/notes.js:41:33"]
+09:50:28.990 ["resize","820x1123"]
+09:50:36.575 ["resize","1180x763"]
+09:50:58.976 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:51:03.638 ["resize","1180x366"]
+09:51:15.524 ["resize","1180x407"]
+09:51:22.421 ["resize","1180x366"]
+09:51:29.995 ["resize","1180x407"]
+09:51:37.286 ["resize","1180x366"]
+09:51:43.235 ["resize","1180x407"]
+09:51:50.278 ["resize","1180x366"]
+09:52:03.732 ["resize","1180x376"]
+09:53:04.594 ["resize","1180x366"]
+09:53:47.670 ["resize","1180x763"]
+ 9:53  up 49 mins, 1 user, load averages: 18.40 43.06 131.91
