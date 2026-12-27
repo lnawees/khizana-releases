@@ -7,3 +7,21 @@ Success
 Success
 Package com.google.android.apps.wellbeing new state: disabled-user
 /tmp/seed/كتب/: 7 files pushed, 0 skipped. 6.8 MB/s (2114976 bytes in 0.296s)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:34:34 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"149","stackTrace":{"callFrames":[{"functionName":"","scriptId":"149","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6139131788
+18:34:34 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"150","stackTrace":{"callFrames":[{"functionName":"","scriptId":"150","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6139131788
+18:34:34 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"151","stackTrace":{"callFrames":[{"functionName":"","scriptId":"151","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6139131788
+18:34:38 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"149","stackTrace":{"callFrames":[{"functionName":"","scriptId":"149","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6139131788
+18:34:38 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"150","stackTrace":{"callFrames":[{"functionName":"","scriptId":"150","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6139131788
+18:34:38 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"151","stackTrace":{"callFrames":[{"functionName":"","scriptId":"151","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6139131788
+18:34:39 ok   opens: 13593 (6862 ms)
+18:34:41 ok   the window that adds books: back: | wins:١ | bulkpick:اختر ملفات | bulkfolder:اختر مجلداً | drawer: | drhome:الرئيسية | mybooks:كتبي | klib:الكتب | soon:الأدوات العلميةجديد | soon:المكتبات التخصّصية | soon:الرسائل العملية | notes:ملاحظاتي | downloads:التنزيلات | news:الإشعارات | add:إضافة كتاب | soon:المزيد | night:الوضع الليلي | settings:الإعدادات | update:البحث عن تحديث | whatsnew:ما الجديد | about:عن خزانة (1675 ms)
+18:34:48 sdk_gphone64_x86_64 | Files on sdk_gphone64_x86_64 | List view | sdk_gphone64_x86_64 | New folder | Sort by... | More options | Can’t use this folder | To protect your privacy, choose another folder | CREATE NEW FOLDER | Alarms | Android | Audiobooks | DCIM | Documents | Download | Movies | Music | Notifications | Pictures | Podcasts | Recordings | Ringtones | Preview the file u.xml | u.xml | USE THIS FOLDER
+18:34:49 ok   the folder: left without one: ["bulk",null,0] (8467 ms)
