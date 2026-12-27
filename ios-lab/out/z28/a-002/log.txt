@@ -78,3 +78,12 @@ memory: Khizana [64577]: 64-bit    Footprint: 83 MB (16384 bytes per page)     p
 09:26:13.903 ["resize","820x1123"]
 09:30:33.213 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == side
+ok   on its side: ["",[1180,763,"touchsel plainnotes android ios has-rail wbar ptr-top"]] (14010 ms)
+all well
+memory: Khizana [71644]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [71666]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+== opening
+ok   Khizana: [1180,763,"touchsel plainnotes android ios has-rail wbar ptr-top"] (7691 ms)
+     from 645: 0 f 645 vv0 head38 page-543 2376 | 602 click 645 vv0 head38 page-543 2376 | 630 scroll 0 vv0 head38 page102 862
+     from 645: 0 f 645 vv0 head38 page-543 2376 | 187 click 645 vv0 head38 page-543 2376 | 212 scroll 0 vv0 head38 page102 862
+     from 645: 0 f 645 vv0 head38 page-543 2376 | 1781 click 645 vv0 head38 page-543 2376 | 1806 scroll 0 vv0 head38 page102 862
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14163 ms)
