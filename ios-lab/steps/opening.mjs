@@ -1,0 +1,40 @@
+// A page opened by a tap from another that was scrolled down: filmed, with what the page itself is told frame by frame. («صفحة المصادر» opened from the
+// home page scrolled by 359 px stood for one frame at 359 px once more, its head out of sight, iPadOS 27.2: does the glass show it?)
+import { execFileSync, spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { nap } from '../tools/drive.mjs';
+import { past, toHome } from './look.mjs';
+
+const P = `const { S, live, back, home } = await import('/js/state.js'), { render } = await import('/js/app.js'), { actions } = await import('/js/actions.js'); const nap = (ms) => new Promise((r) => setTimeout(r, ms)); const act = (n, x = {}) => { const b = document.createElement('button'); Object.assign(b.dataset, x); return actions[n](b); };`;
+const film = async (d, name, move) => {
+  const f = path.join(d.out, `${d.kind}-${name}.mp4`), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: 'ignore' });
+  await nap(1500); await move(); await nap(1200); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 60e3); });
+  execFileSync('avconvert', ['--preset', 'Preset1280x720', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); fs.rmSync(f); return fs.statSync(f.replace('.mp4', '-small.mp4')).size;
+};
+const REC = `const t0 = performance.now(), L = window.__op = []; let was = ''; const top = (s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return r ? Math.round(r.top) : null; };
+  const put = (w) => { const s = [Math.round(scrollY), 'vv' + Math.round(visualViewport.offsetTop), 'head' + top('header.top'), 'page' + top('main'), document.documentElement.scrollHeight].join(' '); if (w === 'f' && s === was) return; was = s; L.push(Math.round(performance.now() - t0) + ' ' + w + ' ' + s); };
+  window.__opoff?.(); let on = true; const f = () => { if (!on) return; put('f'); requestAnimationFrame(f); }; f(); const sc = () => put('scroll'), ck = () => put('click'); addEventListener('scroll', sc, true); addEventListener('click', ck, true); window.__opoff = () => { on = false; removeEventListener('scroll', sc, true); removeEventListener('click', ck, true); }; return 1`;
+/** \`go\`: how the scrolled page is come to; \`on\`: what is tapped there. */
+const once = async (d, name, go, on, times = 3) => {
+  const out = [];
+  for (let k = 0; k < times; k++) {
+    await d.js(`${P} ${go}; await nap(700); return 1`);
+    const c = await d.js(`const e = ${on}; if (!e) return null; const r = e.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2, top: Math.round(scrollY) }`);
+    if (!c) return 'nothing to tap';
+    await d.js(REC);
+    if (k === times - 1) await film(d, name, async () => { await d.tap(c.x, c.y); await nap(900); }); else { await d.tap(c.x, c.y); await nap(1100); }
+    const l = await d.js('window.__opoff(); return window.__op'); out.push(`from ${c.top}: ${l.join(' | ')}`);
+  }
+  out.forEach((o) => console.log('     ' + o.slice(0, 900)));
+  const lost = out.filter((o) => /head-\d/.test(o)).length;
+  return `${lost} of ${times} with the head out of sight for a frame`;
+};
+export default (d) => [
+  ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
+  ['a tool from the home page', () => once(d, 'open-tool', `home({ ask: false }); await nap(700); document.querySelector('main [data-act="sources"]')?.scrollIntoView({ block: 'center' })`, `document.querySelector('main [data-act="sources"]')`)],
+  ['the tools\' page from the home page', () => once(d, 'open-tools', `home({ ask: false }); await nap(700); document.querySelector('main [data-act="soon"]')?.scrollIntoView({ block: 'center' })`, `document.querySelector('main [data-act="soon"]')`)],
+  ['«الكتب» far down, then a book', () => once(d, 'open-book', `await act('allbooks').catch?.(() => {}); await nap(1500); scrollTo(0, 2400); await nap(500)`, `[...document.querySelectorAll('main [data-kv], main [data-row]')].map((e) => e.querySelector('button, [data-act]') || e).find((e) => { const r = e.getBoundingClientRect(); return r.top > 180 && r.bottom < innerHeight - 120; })`)],
+  ['the window closed, «كتبي» far down, then a book, and back', () => once(d, 'open-mine', `S.dialog = null; render(); act('mybooks'); await nap(700); scrollTo(0, 1e6); await nap(400)`, `[...document.querySelectorAll('main [data-row]')].map((e) => e.querySelector('button, [data-act]') || e).findLast((e) => { const r = e.getBoundingClientRect(); return r.top > 100 && r.bottom < innerHeight - 80; })`)],
+  ['as it was', async () => { await d.js(`${P} S.dialog = null; render(); home({ ask: false }); return 1`); return 'home'; }],
+];
