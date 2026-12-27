@@ -26,3 +26,6 @@ FAIL another book opened in a window behind it: page: undefined is not an object
 @tauri://localhost/js/lab-hook.js:23:55
 FAIL the one behind it: page: undefined is not an object (evaluating 'W.W.list.find((w) => w.id !== W.W.cur).id') @
 @tauri://localhost/js/lab-hook.js:23:55
+ok   a long prayer: {"ms":4479,"was":{"view":"adiya","book":null,"idx":null,"dy":-181,"n":11,"back":"library","wins":["*here"],"words":"اللهُمَّ إِنِّي أَتَقَرَّبُ إِلَيْكَ بِذِكْرِكَ وَأَسْتَشْفِ","run":1798347780606,"born":1798347822861},"at":{"view":"adiya","book":null,"idx":null,"dy":-180,"n":11,"back":"library","wins":["*here"],"words":"اللهُمَّ إِنِّي أَتَقَرَّبُ إِلَيْكَ بِذِكْرِكَ وَأَسْتَشْفِ","run":1798347780606,"born":1798347858738}} (28288 ms)
+FAIL a link, then another book: the link is not opened again: page: undefined is not an object (evaluating 'S.books[0].id') @
+@tauri://localhost/js/lab-hook.js:23:55
