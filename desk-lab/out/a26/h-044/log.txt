@@ -1,0 +1,12 @@
+enabled 0 chosen 0
+com.apple.keylayout.Arabic
+true
+start: {"keys":"","tabs":1,"on":0,"view":"reader","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd t: {"keys":"t KeyT cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd f: {"keys":"f KeyF cmd ","tabs":2,"on":1,"view":"library","focus":"INPUT ","typed":"","scale":"","page":22,"chosen":"","menu":null}
+typed h g v h t with the Arabic keyboard: {"keys":"ا KeyH   ; ل KeyG   ; د KeyV   ; ا KeyH   ; ف KeyT  ","tabs":2,"on":1,"view":"library","focus":"INPUT ","typed":"الداف","scale":"","page":22,"chosen":"","menu":null}
+cmd a, cmd x: {"keys":"a KeyA cmd  ; x KeyX cmd ","tabs":2,"on":1,"view":"library","focus":"INPUT ","typed":"","scale":"","page":22,"chosen":"","menu":null}
+cmd v: {"keys":"v KeyV cmd ","tabs":2,"on":1,"view":"library","focus":"INPUT ","typed":"الداف","scale":"","page":22,"chosen":"","menu":null}
+cmd z: {"keys":"z KeyZ cmd ","tabs":2,"on":1,"view":"library","focus":"INPUT ","typed":"","scale":"","page":22,"chosen":"","menu":null}
+cmd 1: {"keys":"Escape Escape   ; 1 Digit1 cmd ","tabs":2,"on":0,"view":"reader","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd 2: {"keys":"2 Digit2 cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
