@@ -28,3 +28,8 @@ ok   home: {"view":"library","id":5,"read":33,"page":null,"y":null,"flow":false,
 memory: Khizana [16579]: 64-bit    Footprint: 105 MB (16384 bytes per page)     phys_footprint: 105 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [16632]: 64-bit    Footprint: 145 MB (16384 bytes per page) 
 == boxes
 ok   a book, at a page of text: 763 (16519 ms)
+ok   a word marked: ["القاموس",{"marks":[["ann-hl","القاموس","var(--hl-green)"]],"sel":"","over":""}] (5043 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","القاموس","var(--hl-green)"]],"sel":"","over":"لون التظليل «القاموس» إضافة ملاحظة إزالة التظليل "} (2431 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","القاموس","var(--hl-blue)"]],"sel":"","over":""}] (2425 ms)
+FAIL a note written: empty: the button is out of sight 370,422 of 366; typed: the button is out of sight 370,422 of 366 [{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[174,354],"win":[57,450],"btn":[370,422],"v":""},{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[174,354],"win":[57,450],"btn":[370,422],"v":"يراجع هذا الموضع في الكافي"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}]
+ok   the note touched: {"marks":[["ann-hl","القاموس","var(--hl-blue)"],["ann-note","شيعي",""]],"sel":"","over":"«شيعي» يراجع هذا الموضع في الكافي تعديل الملاحظة حذف الملاحظة "} (3919 ms)
