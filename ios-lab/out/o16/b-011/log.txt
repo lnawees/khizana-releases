@@ -29,3 +29,8 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom"
 all well
 memory: Khizana [16963]: 64-bit    Footprint: 140 MB (4096 bytes per page)     phys_footprint: 140 MB     phys_footprint_peak: 187 MB com.apple.WebKit.WebContent [16979]: 64-bit    Footprint: 116 MB (4096 bytes per page) 
 == reader
+ok   open a book: {"ms":622,"at":"١ / ٢٥٨ | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا"} (13175 ms)
+ok   its lines: {"lines":246,"stretched":0,"joins":false,"w":[79.58984375,137.5],"past":[]} (3731 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:لواعج الأشجان السيد محسن الأمي","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٢٥٨","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (23 ms)
+ok   down slowly: {"frames":130,"worst":294,"late":10,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3094 ms)
+ok   down with a flick: {"frames":202,"worst":299,"late":8,"from":282,"to":2042,"back":0,"backBy":0,"big":[[51,364],[57,182]]} (4493 ms)
