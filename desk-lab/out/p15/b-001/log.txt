@@ -24,3 +24,14 @@ Macmini6,2
 /Applications/Xcode_26.3.0.app
 /Applications/Xcode_26.3.app
 /Applications/Xcode.app
+Xcode 26.3
+Build version 17C529
+khizana 3593e38 Android: Khizana opened again at once after being swiped away stays open (PLAT-10)
+
+added 4 packages in 2s
+        Warn --no-sign flag detected: Signing will be skipped.
+        Info Looking up installed tauri packages to check mismatched versions...
+        Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+     Running beforeBuildCommand `node ../tools/press-pack/pack.mjs ui`
+press-pack: scrambled 27 files of المطبعة, 425843 -> 327658 bytes
+    Updating crates.io index
