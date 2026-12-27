@@ -1,0 +1,15 @@
+Success
+13:await step('opens', async () => { start(); const p = await link(); await until('return 
+14:await step('the window that adds books', async () => { await js(`const { actions } = aw
+18:await step('notes in the book', () => js(`const { api } = await import('/js/api.js'); a
+19:await step('saving left without a place', async () => { mark(); await show({ kind: 'exp
+20:await step('a long book as PDF', async () => {
+25:await step('nothing is left behind', () => [soft(`ls -la /data/data/${PKG}/cache /data/
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
