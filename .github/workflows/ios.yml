@@ -177,7 +177,10 @@ jobs:
               grep -aviE 'authorization|bearer|cookie|eyJ|x-apple|session' "$f" \
                 | grep -aoiE '(userString|resultString|resultCode|"?detail"?|"?title"?|"?code"?|httpCode|statusCode|status code|NSLocalizedDescription|NSLocalizedFailureReason|NSLocalizedRecoverySuggestion|Error Domain)["= :]+[^,;}]{1,220}' \
                 | sed -E 's/[A-Za-z0-9._+-]+@[A-Za-z0-9.-]+/(address)/g; s/[A-Za-z0-9+\/_-]{60,}/(long)/g' | awk '!n[$0]++' | head -40
-            done; exit 1; }
+            done
+            echo "== what was asked, in order"
+            grep -aoE '(GET|POST|PATCH|DELETE|PUT) |https://[a-z0-9.]*apple.com/[A-Za-z0-9/_.-]*|"code" : "[A-Z_.]*"|"title" : "[^"]*"|"detail" : "[^"]*"|"status" : "[0-9]*"|Response (code|status)[^,;]{0,30}|"type" ?: ?"[a-zA-Z]*"|"(capabilityType|identifier|name)" ?: ?"[^"@]*"' "$TMPDIR"khizana_iOS_*.xcdistributionlogs/IDEDistributionProvisioning.log | uniq | tail -90
+            exit 1; }
           IPA=$(ls out/*.ipa | head -1)
           [ -n "$IPA" ] || { echo "::error::no .ipa came out"; exit 1; }
           unzip -q "$IPA" -d ipa
