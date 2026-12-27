@@ -27,3 +27,27 @@ data="android.intent.category.LAUNCHER"
 18:55:56 ok   notes in the book: 1 (61 ms)
 18:56:13 ok   saving left without a place: [1,"{\"kind\":\"export\",\"id\":2,\"expKind\":\"pdf\",\"opts\":{\"notes\":true,\"highlights\":true,\"bookmarks\":true},\"part\":null,\"busy\":false,\"done\":null}",[]] (16989 ms)
 18:56:14 before TOTAL PSS: 148364 TOTAL RSS: 319704 TOTAL SWAP (KB): 0
+18:56:55 the save screen came after 41195 ms; memory (KB): 6s 151998 · 12s 148211 · 18s 147146 · 24s 146358 · 30s 147052 · 36s 144942 · 
+/sdcard/Download/كتاب طويل.pdf: 1 file pulled, 0 skipped. 37.5 MB/s (5943197 bytes in 0.151s)
+18:56:56 Title:           كتاب طويل · Creator:         خزانة · Producer:        خزانة · Pages:           761 · Page size:       594.96 x 841.92 pts (A4) · File size:       5943197 bytes
+18:56:56 ok   a long book as PDF: {"r":"{\"done\":\"حُفظ الملف.\",\"ms\":1798397815445}","f":["/sdcard/Download/كتاب طويل.pdf"]} (43514 ms)
+18:56:57 ok   nothing is left behind: /data/data/org.khizanalibrary.app.test/cache:
+total 40
+drwxrws--x  5 u0_a209 u0_a209_cache 4096 2026-12-27 18:55 .
+drwx------ 12 u0_a209 u0_a209       4096 2026-12-27 18:53 ..
+drwx--S---  6 u0_a209 u0_a209_cache 4096 2026-12-27 18:34 WebView
+drwx--S---  3 u0_a209 u0_a209_cache 4096 2026-12-27 18:34 data
+drwx--S---  3 u0_a209 u0_a209_cache 4096 2026-12-27 18:35 picked
+
+/data/data/org.khizanalibrary.app.test/files:
+total 52
+drwxrwx--x  3 u0_a209 u0_a209 4096 2026-12-27 18:55 .
+drwx------ 12 u0_a209 u0_a209 4096 2026-12-27 18:53 ..
+-rw-------  1 u0_a209 u0_a209  572 2026-12-27 18:34 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a209 u0_a209    0 2026-12-27 18:34 generatefid.lock
+-rw-------  1 u0_a209 u0_a209   24 2026-12-27 18:55 profileInstalled
+-rw-------  1 u0_a209 u0_a209    8 2026-12-27 18:53 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a209 u0_a209 4096 2026-12-27 18:55 widgets
+
+TOTAL PSS: 152915 TOTAL RSS: 324536 TOTAL SWAP (KB): 0
+19963 (86 ms)
