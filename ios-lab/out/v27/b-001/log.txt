@@ -117,3 +117,17 @@ ok   after: {"cls":"touchsel android ios phone ptr-top find-open","size":"820x11
 9 failed
 memory: Khizana [50657]: 64-bit    Footprint: 135 MB (16384 bytes per page)     phys_footprint: 135 MB     phys_footprint_peak: 138 MB com.apple.WebKit.WebContent [50697]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
 == reader
+FAIL open a book: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/element: invalid session id: Session does not exist
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+ok   what is on it: {"cls":"touchsel android ios phone ptr-top find-open","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:رجوع","BUTTON:ابحث عن «hgh teh adn recieve» "]} (25 ms)
+FAIL down slowly: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL down with a flick: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL and five more, one after the other: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+ok   where: ? |  (624 ms)
+FAIL up with flicks: nothing jumps: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL at rest nothing moves: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL a tap in the middle: the bars: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL page by page: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
