@@ -4,3 +4,8 @@ started again: window 0, 31, 1501, 860 | 1501x860 | max false | full false
 after the whole screen: window 0, 31, 1501, 860 | 1501x860 | max false | full false
 after the system's own keys: window 0, 31, 1501, 860 | 1501x860 | max false | full false
 started once more: window 0, 31, 1501, 860 | 1501x860 | max false | full false
+whole: window 0, 0, 1920, 1080 | 1920x1080 | max false | full true
+    "NSWindow Frame GoToSheet" = "282 290 460 247 0 0 1024 737 ";
+    "NSWindow Frame main" = "0 189 1501 860 0 0 1920 1050 ";
+opened after it was ended whole: window -1600, 31, 1501, 860 | 1501x860 | max false | full false
+01:21:25
