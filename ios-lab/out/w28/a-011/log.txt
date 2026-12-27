@@ -15,3 +15,6 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == notemenu
 ok   Khizana: [810,1060,"touchsel android ios phone"] (9254 ms)
 ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (6950 ms)
+FAIL «Bold» of the system's menu: no menu | chosen «» | undefined
+FAIL «Underline» of it: «مطلقا» is not in the note
+FAIL «Italic» of it: a note has none: «الأستاذ» is not in the note
