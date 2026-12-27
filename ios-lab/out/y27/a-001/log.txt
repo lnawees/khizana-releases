@@ -609,3 +609,6 @@ memory: Khizana [3978]: 64-bit    Footprint: 71 MB (16384 bytes per page)     ph
 == boxes
 ok   a book, at a page of text: 1123 (14251 ms)
 ok   a word marked: ["بحرا",{"marks":[["ann-hl","بحرا","var(--hl-green)"]],"sel":"","over":""}] (7155 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","بحرا","var(--hl-green)"]],"sel":"","over":"لون التظليل «بحرا» إضافة ملاحظة إزالة التظليل"} (4233 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","بحرا","var(--hl-blue)"]],"sel":"","over":""}] (4193 ms)
+ok   a note written: ["واحدا","BODY",[{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[488,811],"btn":[753,795],"v":""},{"box":"noteval","size":15,"h":811,"vh":811,"vtop":0,"zoom":1,"page":0,"at":[588,741],"win":[488,811],"btn":[753,795],"v":"يراجع هذا الموضع في الكافي"},{"h":1123,"vh":1123,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-hl","بحرا","var(--hl-blue)"],["ann-note","واحدا",""]],"sel":"","over":""}] (14295 ms)
