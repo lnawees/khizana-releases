@@ -1,3 +1,32 @@
 ######## A: SupportedTypes alone
 Khizana.exe
 uninstall.exe
+--- key +{F10}
+18:16:49 key +{F10}
+--- look A-pdf-menu
+D:\a\_temp\lab\out\c-002\A-pdf-menu.png 1920x1080
+--- key h
+18:16:52 key h
+--- look A-pdf-openwith
+D:\a\_temp\lab\out\c-002\A-pdf-openwith.png 1920x1080
+--- key {ESC}
+18:16:56 key {ESC}
+--- key {ESC}
+18:16:56 key {ESC}
+--- key {ESC}
+18:16:57 key {ESC}
+--- key %{F4}
+18:16:58 key %{F4}
+######## B: and OpenWithList of each kind
+.pdf
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.html
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.epub
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+--- openwith default .pdf,.html,.epub,.docx,.txt
+.pdf -> Microsoft Edge
+.html -> Microsoft Edge
+.epub -> Pick an app
+.docx -> Pick an app
+.txt -> Notepad
