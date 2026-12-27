@@ -26,7 +26,8 @@ export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
   ...Object.entries(PLACES).filter(([p]) => !process.env.PLACES || process.env.PLACES.split(' ').includes(p)).flatMap(([p, go]) => Object.entries(WAYS).map(([k, css]) => [`${p}, come back to: ${k}`, async () => {
     const at = await d.js(`${P} document.getElementById('kztry')?.remove(); const s = document.createElement('style'); s.id = 'kztry'; s.textContent = ${JSON.stringify(css)}; document.head.append(s); S.dialog = null; render(); ${go} const at = scrollY; await act('sources'); await nap(1200); return at`);
-    const f = await film(d, `late-${p}-${k}`, async () => { await d.js(`document.querySelector('[data-act="back"]').click(); return 1`); await nap(500); });
+    // («land…»: what scrolls sideways is no layer of its own for the first moments: html.kzland)
+    const f = await film(d, `late-${p}-${k}`, async () => { await d.js(`${k.startsWith('land') ? "document.documentElement.classList.add('kzland'); setTimeout(() => document.documentElement.classList.remove('kzland'), 450);" : ''} document.querySelector('[data-act="back"]').click(); return 1`); await nap(900); });
     return [at, await d.js('return Math.round(scrollY)'), f].join(' ');
   }])),
   ['as it was', async () => { await d.js(`${P} document.getElementById('kztry')?.remove(); if (window.kzReal) { S.books = window.kzReal; window.kzReal = null; } return 1`); await toHome(d); return 'home'; }],
