@@ -1,0 +1,20 @@
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+19:18:37 ok   opens: {"view":"library","h":842,"bar":58} (7353 ms)
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+19:18:51 ok   put away and opened again after 0 ms: ["was 21376","0: 21376 → 1: 21587","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=17 (ISOLATED NOT NEEDED) status=0"]] (13495 ms)
