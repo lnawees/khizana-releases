@@ -86,3 +86,11 @@ ok   a letter typed: {"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head
      17818 f 402 504 1695 c465,492 d4726 ch504 ned titled
      17819 RO HTML+app 402 504 1695 c465,492 d4726 ch504 ned titled
 ok   on its side and upright once more: [{"on":true,"caret":[184,211],"line":26,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":1105,"head2":true,"sight":"yes"},{"on":true,"caret":[465,492],"line":26,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1695,"head2":true,"sight":"yes"}] (9149 ms)
+ok   as it was: 0 (5930 ms)
+all well
+memory: Khizana [32577]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [32603]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+== notebook
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (14282 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","notenew:ملاحظة جديدة"],"past":[]} (2244 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[146,192],"line":0,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"} (3415 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":0,"head2":true,"sight":"yes"}] (1655 ms)
