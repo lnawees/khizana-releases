@@ -107,3 +107,7 @@ ok   letters 1: {"settings":{"off":[],"cut":[],"wide":0,"cls":"touchsel paper-gr
 all well
 memory: Khizana [40051]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [40063]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
 == mushaf
+ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (19204 ms)
+ok   read at once: [1014,["reader",0,"","touchsel paper-green android ios phone fixed bover mfull mglass"],[]] (5510 ms)
+ok   its pages turned: [["reader",0,"","touchsel paper-green android ios phone fixed bover mfull mglass"],1,2,3,4] (8307 ms)
+ok   a tap: the bars: [["reader",4,"٥ / ٦٠٤","touchsel paper-green android ios phone fixed bover mfull mglass mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة "]] (1941 ms)
