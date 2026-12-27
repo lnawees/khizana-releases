@@ -40,7 +40,7 @@ export default (d) => [
     const at = d.sim('get_app_container', '$', 'com.apple.DocumentsApp', 'groups').trim(); say(at.replace(/\n/g, ' ; ').slice(0, 600));
     const own = at.split('\n').map((l) => l.trim().split(/\t|\s{2,}/)).find((l) => /FileProvider\.LocalStorage/.test(l[0])); STORE = path.join(own ? own[1] : d.sim('get_app_container', '$', 'com.apple.DocumentsApp', 'group.com.apple.FileProvider.LocalStorage').trim(), 'File Provider Storage');
     fs.rmSync(path.join(STORE, 'كتب'), { recursive: true, force: true }); fs.mkdirSync(path.join(STORE, 'كتب'), { recursive: true }); run('python3', path.join(process.env.TOOLS, '..', 'books.py'), path.join(STORE, 'كتب')); say(files(STORE).map((f) => f.slice(STORE.length + 1)).join(' | '));
-    await d.open(); await d.place(); await past(d); await nap(1500); await d.shot('home'); return 1;
+    await d.open(); await d.place(); await past(d); say('asked:', await d.allow(15e3)); await nap(1500); await d.shot('home'); return 1;
   }],
   ['the window that adds books', async () => { await act(d, 'bulk'); await nap(1000); await d.shot('bulk'); return d.js('return [...document.querySelectorAll("[data-act]")].filter((e) => e.getClientRects().length).map((e) => e.dataset.act + ":" + e.textContent.trim().slice(0, 20)).join(" | ")'); }],
   ['the folder: left without one', async () => { await d.tapOn('[data-act="bulkfolder"]'); await nap(3500); await d.shot('folder'); say(told(await parts(d))); await touch(d, /^(cancel|إلغاء|close|إغلاق)$/i); await nap(1500); return d.js('const { S } = await import("/js/state.js"); return JSON.stringify([S.view, S.bulk.copying, S.bulk.books.length])'); }],
