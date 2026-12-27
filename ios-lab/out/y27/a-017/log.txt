@@ -4,3 +4,4 @@ ok   a book, the tablet on its side: [1180,763,"touchsel android ios fixed wbar"
 FAIL «print» thrown: ["paper print raw",{"frames":620,"worst":1499,"late":36,"from":24960,"to":29334,"back":2,"backBy":8738,"big":[[72,432],[143,496],[216,542],[293,566],[381,486],[402,8738]]},[0,["32…828","32…828","32…828"]]]
 ok   «novel» thrown: ["paper flowed novel",{"frames":533,"worst":77,"late":29,"from":21330,"to":45759,"back":0,"backBy":0,"big":[[218,163],[266,202],[267,195],[268,188],[270,182],[271,177]]},[0,["32…828","32…828","32…828"]]] (11975 ms)
 ok   «old» thrown: ["paper old",{"frames":612,"worst":204,"late":27,"from":45759,"to":58564,"back":0,"backBy":0,"big":[[116,206],[292,165]]},[0,["32…828","32…828","32…828"]]] (16303 ms)
+ok   «print» thrown again: ["paper print raw",{"frames":633,"worst":791,"late":30,"from":72136,"to":85331,"back":0,"backBy":0,"big":[[76,231],[156,317],[233,357],[308,368],[385,390]]},[0,["32…828","32…828","32…828"]]] (22575 ms)
