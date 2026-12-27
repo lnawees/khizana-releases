@@ -157,3 +157,6 @@ ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأست�
 ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (16133 ms)
 ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11757 ms)
 ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (12603 ms)
+ok   the buttons over an iPad's keyboard: [["قص@770","نسخ@724","لصق@678","غامق@212","مائل@166","تسطير@120","الانتقال لأعلى@74","الانتقال لأسفل@28"],["Bold",[212,844,22,49],"p:والسطر <b>الثالث</b> هنا start"],["Underline",[120,844,22,49],"p:والسطر <b><u>الثالث</u></b> هنا start"]] (10063 ms)
+FAIL words pasted over a word at the head of a line: the spaces beside it stay: 619,305,61,44 | chosen «والسطر» | «والسطر الثالث هنا» became «دليل قاطع الثالث هنا», not «ودليل قاطع الثالث هنا»
+ok   words pasted over a word in the middle of a line: the spaces beside it stay: ["مطلقا","قال الأستاذ إنه حجة دليل قاطع في كل حال","back in one step",[770,844,22,49],""] (6943 ms)
