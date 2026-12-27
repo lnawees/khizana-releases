@@ -60,3 +60,13 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == first
 ok   opens: 27308 ms (27308 ms)
 ok   place: {"y":32,"x":0,"width":820,"height":1123} (1207 ms)
+ok   first screen: 1 (13261 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":321.53125,"width":444,"height":44,"top":321.53125,"right":632,"bottom":365.53125,"left":188}} (6343 ms)
+ok   type: قارئ (2041 ms)
+ok   go on: {"still":false,"ev":["touchstart@305 welname","touchend@334 welname","mousemove@971 welname y356","mousedown@974 welname y356","focusin@978 welname","mouseup@990 welname y356","click@991 welname y356","resize@1886 811","dom@7164 1","touchstart@8558 welgo","touchend@8621 welgo","mousemove@8623 welgo y705","mousedown@8625 welgo y705","change@8626 welname","focusout@8627 welname","mouseup@8628 welgo y705","click@8628 welgo y705","dom@8679 130","resize@8911 1123"]} (1259 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2878 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (5581 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (7891 ms)
+all well
+memory: Khizana [43429]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [43442]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== pull
