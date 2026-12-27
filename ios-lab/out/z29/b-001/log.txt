@@ -60,3 +60,9 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == first
 ok   opens: 22080 ms (22080 ms)
 ok   place: {"y":32,"x":0,"width":820,"height":1123} (1678 ms)
+ok   first screen: 1 (10293 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":321.53125,"width":444,"height":44,"top":321.53125,"right":632,"bottom":365.53125,"left":188}} (4951 ms)
+ok   type: قارئ (4467 ms)
+ok   go on: {"still":false,"ev":["touchstart@229 welname","touchend@267 welname","mousemove@767 welname y356","mousedown@768 welname y356","focusin@776 welname","mouseup@785 welname y356","click@786 welname y356","resize@1425 811","dom@5853 38","touchstart@9555 welgo","touchend@9630 welgo","mousemove@9631 welgo y705","mousedown@9632 welgo y705","change@9633 welname","focusout@9633 welname","mouseup@9634 welgo y705","click@9634 welgo y705","dom@9677 112","resize@9835 1123"]} (946 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (3004 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (5578 ms)
