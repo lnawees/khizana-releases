@@ -31,3 +31,47 @@ ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":0,"sav
 ok   the folders, a new one by its box: {"button":[795,811],"folders":["دروس الأصول"]} (10974 ms)
 ok   words of a book, put in a note: {"notes":["ملاحظة جديدة","السطر 1 من ملاحظة طويلة كُتبت ","درس اليوم\n٧:٤٢ ص"],"last":["العابدين","(ابن نما الحلي، مثير الأحزان، ص٥)"]} (38805 ms)
 ok   «ملاحظاتي» again, the note with the book's words: ["reader",11] (8021 ms)
+ok   as it was: the notes taken out: 0 (7457 ms)
+1 failed
+memory: Khizana [84183]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [84522]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+07:29:30.095 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:29:35.701 ["resize","820x811"]
+07:29:44.891 ["resize","820x1123"]
+07:30:13.424 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:30:14.585 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:30:14.586 ["warn","[TAURI] Couldn't find callback id 2531357059. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+07:31:46.561 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:33:53.620 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:34:20.701 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:34:43.206 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:42:07.968 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:42:19.158 ["resize","820x811"]
+07:42:24.109 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:267","execCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[nativ
+07:42:24.117 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:42:24.120 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:42:24.120 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:42:25.598 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:42:25.582 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:113","caret@tauri://localhost/js/noteedit.js:113:18\nchosen@tauri://localhost/js/noteedit.js:137:18\nformat@tauri://localhost/js/noteedit.js:265:19\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:26
+07:42:25.602 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:42:25.582 ["ERROR","RangeError: Maximum call stack size exceeded.","tauri://localhost/js/noteedit.js:145","stringify@[native code]\nremember@tauri://localhost/js/noteedit.js:145:27\nchanged@tauri://localhost/js/noteedit.js:80:11\nformat@tauri://localhost/js/noteedit.js:268:10\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri://localhost/js/noteedit.js:267:167\n@tauri://localhost/js/noteedit.js:287:83\nexecCommand@[native code]\nformat@tauri:/
+07:42:36.036 ["resize","820x1123"]
+07:42:47.808 ["resize","820x811"]
+07:42:53.785 ["resize","820x1123"]
+07:42:55.923 ["resize","820x811"]
+07:43:00.890 ["resize","820x1123"]
+07:43:02.916 ["resize","820x811"]
+07:43:21.867 ["resize","820x933"]
+07:43:21.881 ["resize","820x977"]
+07:43:21.888 ["resize","820x1123"]
+07:43:26.989 ["resize","820x811"]
+07:43:30.573 ["resize","1180x665"]
+07:43:36.648 ["resize","820x1123"]
+07:43:41.124 ["hidden","820x1123","null"]
+07:43:42.293 ["visible","820x1123","null"]
+07:43:42.294 ["resize","820x1123"]
+07:43:52.283 ["resize","820x811"]
+07:43:56.376 ["resize","820x1123"]
+07:44:07.573 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+07:44:43.085 ["resize","820x811"]
+07:44:43.116 ["resize","820x811"]
+ 7:44  up  4:01, 1 user, load averages: 28.28 44.78 42.96
