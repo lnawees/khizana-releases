@@ -117,3 +117,8 @@ ok   back to one long page: ? | ٣٠ نفس المهموم في مصيبة سي�
 all well
 memory: Khizana [38955]: 64-bit    Footprint: 92 MB (4096 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [38987]: 64-bit    Footprint: 90 MB (4096 bytes per page) 
 == sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (9721 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (7630 ms)
+ok   pulled a little: comes back: [{"frames":76,"way":[773,777,783,793,803,809,818,820,783,776,775,774,773]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1713 ms)
+ok   pulled down: goes: [{"frames":32,"way":[773,850,935,1016,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1698 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3886 ms)
