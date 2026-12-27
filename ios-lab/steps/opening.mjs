@@ -11,6 +11,8 @@ const film = async (d, name, move) => {
   const f = path.join(d.out, `${d.kind}-${name}.mp4`), say = f.replace('.mp4', '.txt'), log = fs.openSync(say, 'w'), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: ['ignore', log, log] });
   await nap(1500); await move(); await nap(1200); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 30e3); });
   for (let i = 0; i < 40 && !(fs.existsSync(f) && fs.statSync(f).size); i++) await nap(500); // (a busy Mac puts the film in its place a while after)
+  // (now and then the film is left beside its place, under a name of its own)
+  const by = fs.readdirSync(d.out).find((x) => x.startsWith(`${path.basename(f)}.sb-`)); if (by && !(fs.existsSync(f) && fs.statSync(f).size)) fs.renameSync(path.join(d.out, by), f);
   try { execFileSync('avconvert', ['--preset', 'Preset1280x720', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); } catch { return `no film: ${fs.readFileSync(say, 'utf8').trim().slice(-200)}`; }
   fs.rmSync(say); fs.rmSync(f); return fs.statSync(f.replace('.mp4', '-small.mp4')).size;
 };
