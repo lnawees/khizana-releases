@@ -74,3 +74,4 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:55:27 ok   put away while books download, opened again: ["{\"view\":\"reader\",\"idx\":11,\"y\":0,\"history\":3,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}","{\"done\":141,\"running\":3,\"queued\":14}",["16956","* ServiceRecord{5df58d7 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.android.DownloadService c:org.khizanalibrary.app.test} isForeground=true foregroundId=4107 types=0x00000001 foregroundNoti=Notification(channel=downloads shortcut=null contentView=null vibrate=null sound=null defaults=0 fl","android.title=String (تتنزّل ٢٦ كتاباً) android.title=String (تتنزّل ١٧ كتاباً)"]] (37927 ms)
