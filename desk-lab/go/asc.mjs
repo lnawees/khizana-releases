@@ -18,13 +18,20 @@ export async function ask(path, method = 'GET', data) {
 }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
-// what is still to be answered, as it stands (nothing is changed): the age questions, the books' rights, the price, the countries, the reviewers' contact
-const attempt = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 700)}`); } };
-const INFO = 'fe6d0943-a7d3-452e-b4b6-0b7a505bf8ca', MAC = 'b2dc842b-a8f4-425e-a7f1-bfe5c5241bc2', IOS = '9dfd4f36-0037-4908-8c3b-e62b72c12d02';
-await attempt('the age questions', async () => (await ask(`/v1/appInfos/${INFO}/ageRatingDeclaration`)).data);
-await attempt('the record', async () => (await ask(`/v1/apps/${APP}`)).data.attributes);
-await attempt('its rating', async () => (await ask(`/v1/appInfos/${INFO}`)).data.attributes);
-await attempt('the price', async () => { const r = await ask(`/v1/apps/${APP}/appPriceSchedule?include=baseTerritory,manualPrices`); return { base: r.data.relationships?.baseTerritory?.data || null, prices: (r.included || []).filter((x) => x.type === 'appPrices').length }; });
-await attempt('the countries', async () => { const r = await ask(`/v1/apps/${APP}/appAvailabilityV2`); const t = await ask(`/v2/appAvailabilities/${r.data.id}/territoryAvailabilities?limit=200`); return { new: r.data.attributes, on: t.data.filter((x) => x.attributes.available).length, of: t.data.length, states: [...new Set(t.data.flatMap((x) => x.attributes.contentStatuses || []))] }; });
-await attempt('all countries', async () => (await ask('/v1/territories?limit=200')).data.length);
-for (const [n, v] of [['the Mac', MAC], ['the iPhone', IOS]]) await attempt(`${n}: the reviewers' contact`, async () => { const d = (await ask(`/v1/appStoreVersions/${v}/appStoreReviewDetail`)).data; const a = d?.attributes || {}; return { first: !!a.contactFirstName, last: !!a.contactLastName, phone: !!a.contactPhone, mail: !!a.contactEmail, account: a.demoAccountRequired, notes: (a.notes || '').length }; });
+// free, and in every country but mainland China (which asks a program of books for a Chinese publisher's licence): nothing is submitted
+const attempt = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 900)}`); } };
+const app = { data: { type: 'apps', id: APP } };
+await attempt('the price', async () => {
+  const free = (await ask(`/v1/apps/${APP}/appPricePoints?filter[territory]=USA&limit=200`)).data.find((x) => +x.attributes.customerPrice === 0);
+  if (!free) throw new Error('no free price point');
+  await ask('/v1/appPriceSchedules', 'POST', { data: { type: 'appPriceSchedules', relationships: { app, baseTerritory: { data: { type: 'territories', id: 'USA' } }, manualPrices: { data: [{ type: 'appPrices', id: '${free}' }] } } }, included: [{ type: 'appPrices', id: '${free}', attributes: { startDate: null }, relationships: { appPricePoint: { data: { type: 'appPricePoints', id: free.id } } } }] });
+  const r = await ask(`/v1/apps/${APP}/appPriceSchedule?include=baseTerritory,manualPrices`);
+  const m = await ask(`/v1/appPriceSchedules/${r.data.id}/manualPrices?include=appPricePoint,territory`);
+  return { base: r.data.relationships.baseTerritory?.data?.id, price: (m.included || []).filter((x) => x.type === 'appPricePoints').map((x) => x.attributes.customerPrice) };
+});
+await attempt('the countries', async () => {
+  const all = (await ask('/v1/territories?limit=200')).data.map((t) => t.id), one = (id) => `\${${id}}`;
+  await ask('/v2/appAvailabilities', 'POST', { data: { type: 'appAvailabilities', attributes: { availableInNewTerritories: true }, relationships: { app, territoryAvailabilities: { data: all.map((id) => ({ type: 'territoryAvailabilities', id: one(id) })) } } }, included: all.map((id) => ({ type: 'territoryAvailabilities', id: one(id), attributes: { available: id !== 'CHN' }, relationships: { territory: { data: { type: 'territories', id } } } })) });
+  const r = await ask(`/v1/apps/${APP}/appAvailabilityV2`), t = (await ask(`/v2/appAvailabilities/${r.data.id}/territoryAvailabilities?limit=200`)).data;
+  return { new: r.data.attributes, on: t.filter((x) => x.attributes.available).length, of: t.length, states: Object.fromEntries([...new Set(t.flatMap((x) => x.attributes.contentStatuses || []))].map((k) => [k, t.filter((x) => (x.attributes.contentStatuses || []).includes(k)).length])) };
+});
