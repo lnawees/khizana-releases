@@ -49,3 +49,8 @@ memory: Khizana [51681]: 64-bit    Footprint: 51 MB (16384 bytes per page)     p
 == monkey
      !! no answer from the page: page: no answer from the page
         after: homeklib «المنهج في علم الأص»
+FAIL at random: Command failed: xcrun simctl launch 6B8BB7FC-886A-41FC-BC7D-EA9DDDEAA624 org.khizanalibrary.app
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
+Error returned in reply from CoreSimulatorService: Connection interrupted
+Software caused connection abort
+
