@@ -8,3 +8,5 @@ press() { echo "const b = document.querySelector('$1'); if (!b) return 'NO BUTTO
 chosen() { sleep 2; hand key cmd+shift+g; sleep 1.8; hand text "$1"; sleep 1.2; hand key return; sleep 1.8; [ -z "$2" ] || shot "$2"; hand key return; sleep 2.5; }
 front() { osascript -e 'tell application id "org.khizanalibrary.app" to activate'; sleep 0.6; }
 faults() { ls ~/Library/Logs/DiagnosticReports 2>/dev/null | grep -i khizana; log show --last ${1:-5m} --style compact --predicate 'process == "Khizana" AND (messageType == error OR messageType == fault)' 2>/dev/null | grep -v "intents\|linkd\|SafeBrowsing\|launchservicesd\|RunningBoard" | cut -c1-240 | sort -k4 -u | tail -${2:-12}; }
+# saved NAME: the Mac's own window that saves, once it is there: seen, and taken as it is
+saved() { local n; for i in $(seq 60); do n=$(osascript -e 'tell application "System Events" to tell process "Khizana" to get (count of windows) + (count of sheets of window 1)' 2>/dev/null); [ "${n:-1}" -gt 1 ] && break; sleep 0.5; done; sleep 1.2; echo "the window that saves after $i halves of a second: $(win)"; shot "$1"; hand key return; }
