@@ -7,3 +7,6 @@ all well
 memory: Khizana [38647]: 64-bit    Footprint: 99 MB (16384 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [38734]: 64-bit    Footprint: 135 MB (16384 bytes per page) 
 == found
 ok   Khizana: [402,778,"touchsel paper-book android ios phone ptr-top"] (10994 ms)
+ok   word: found far down its page: [["مقتل الحسين",6,"تسعمائة"],32948,"3: library, 5 covers, 5 made anew | 246: 3 pages, 0 px empty, word at 260 | 462: 8 pages, 0 px empty, word at 260 | 570: 10 pages, 0 px empty, word at 260 | 643: 14 pages, 0 px empty, word at 260 | 849: 14 pages, 0 px empty, word at 261"] (8740 ms)
+ok   word2: in another book: [["نفس المهموم في مصيبة سيدنا الحسين المظلوم",6,"لشيعية"],61318,"1: library, 5 covers, 5 made anew | 137: 3 pages, 0 px empty | 226: 8 pages, 0 px empty | 370: 10 pages, 0 px empty | 578: 14 pages, 0 px empty"] (7495 ms)
+ok   title: a book opened at its beginning: ["مقتل الحسين",35984,"3: library, 5 covers, 5 made anew | 120: 3 pages, 0 px empty | 216: 8 pages, 0 px empty"] (7486 ms)
