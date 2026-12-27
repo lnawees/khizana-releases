@@ -103,3 +103,11 @@ ok   the other way chosen in the book over it, and back: {"view":"reader","into"
      {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":true,"n":13,"w":750,"whole":false} (10494 ms)
 ok   chosen again in it: the words stay: {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":true,"n":13,"w":750,"whole":false}
      {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":false,"n":1,"w":750,"whole":false} (3755 ms)
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","into":0,"id":1,"read":33,"page":33,"o":59,"y":63,"flow":false,"n":1,"w":750,"whole":true}
+     {"view":"reader","into":-60,"id":1,"read":33,"page":33,"o":46,"y":116,"flow":true,"n":13,"w":750,"whole":false} (8428 ms)
+ok   home: {"view":"library","into":null,"id":1,"read":33,"page":null,"y":null,"flow":true,"n":0,"w":750,"whole":false} (1205 ms)
+all well
+memory: Khizana [51116]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [51119]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== liststay
+ok   Khizana: [750,364,"touchsel android ios phone ptr-top"] (5554 ms)
