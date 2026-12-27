@@ -127,3 +127,5 @@ ok   its lines: {"lines":260,"stretched":213,"joins":true,"w":[79.58984375,79.58
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين السيد عبد الرزاق ا","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ١٢","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٢٤","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (21 ms)
 ok   down slowly: {"frames":132,"worst":271,"late":5,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (3008 ms)
 ok   down with a flick: {"frames":198,"worst":224,"late":6,"from":277,"to":2074,"back":0,"backBy":0,"big":[]} (4046 ms)
+ok   and five more, one after the other: {"frames":506,"worst":1626,"late":24,"from":2074,"to":14243,"back":0,"backBy":0,"big":[[65,414],[127,423],[192,561],[259,571]]} (23566 ms)
+ok   where: ? | مقتل الحسين ١ مقتل الحسين عليه السلام تأليف العلامة السيد عب (3368 ms)
