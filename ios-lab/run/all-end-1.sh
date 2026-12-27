@@ -1,1 +1,0 @@
-pkill -f "bin/home-1/"; pkill -f "bin/home-2/"; pkill -f "bin/go-1/"; pkill -f go.mjs; ps aux | grep -c rustc; tail -3 /tmp/lab/out/app-2/log.txt; ps aux | grep "rustc" | grep -o "crate-name [a-z_]*" | head -4; uptime
