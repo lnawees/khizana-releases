@@ -45,3 +45,8 @@ help: replace the use of the deprecated method
    |
 
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 2m 34s
+       Built application at: D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe
+        Info Patching D:\a\khizana-releases\khizana-releases\target\release\Khizana.exe with bundle type information: nsis
+        Info Target: x64
+     Running makensis to produce D:\a\khizana-releases\khizana-releases\target\release\bundle\nsis\Khizana_1.1.0_x64-setup.exe
