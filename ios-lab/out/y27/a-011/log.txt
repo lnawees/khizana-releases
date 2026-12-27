@@ -7,3 +7,6 @@ khizana d72b1ca Merge remote-tracking branch 'origin/main' into claude/project-t
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == inuse
      asked: null
+ok   a book from كتبي: {"run":1798353296061,"born":1798353302531,"view":"reader","list":false,"idx":52,"dy":-275,"y":0,"trail":["كتبي"],"stood":14899} (26099 ms)
+ok   its page ended as it is read: {"was":{"run":1798353296061,"born":1798353302531,"view":"reader","list":false,"idx":52,"dy":-276,"y":0,"trail":["كتبي"],"stood":16129},"ms":3671,"at":{"run":1798353296061,"born":1798353321850,"view":"reader","list":false,"idx":52,"dy":-276,"y":0,"trail":["كتبي"],"stood":3559}} (9769 ms)
+ok   ended again within seconds: the home page: {"was":{"run":1798353296061,"born":1798353321850,"view":"reader","list":false,"idx":52,"dy":-276,"y":0,"trail":["كتبي"],"stood":5364},"ms":3026,"at":{"run":1798353296061,"born":1798353329866,"view":"library","list":false,"idx":null,"dy":null,"y":0,"trail":[],"stood":3519}} (7982 ms)
