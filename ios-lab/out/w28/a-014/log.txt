@@ -1,2 +1,8 @@
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == side
+ok   on its side: ["",[1080,790,"touchsel android ios ptr-top has-rail wbar"]] (10807 ms)
+all well
+memory: Khizana [34829]: 64-bit    Footprint: 121 MB (16384 bytes per page)     phys_footprint: 121 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [34858]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
+== marks
+ok   Khizana: [1080,790,2] (4767 ms)
+ok   the home page come back to: asis: 482543 | Khizana [35401]: 64-bit Footprint: 122 MB (16384 bytes per page) ;  13 MB 0 B 0 B 1 CoreAnimation ;  0 B 0 B 0 B 1 IOSurface ; com.apple.WebKit.WebContent [35419]: 64-bit Footprint: 115 MB (16384 bytes per page) ; 2048 KB 0 B 0 B 6 CG raster data ; bash [35876]: 64-bit Footprint: 929 KB (16384 bytes per page) (8135 ms)
