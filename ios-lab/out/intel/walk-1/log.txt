@@ -14,3 +14,75 @@ ok   handed over: ["/Users/runner/Library/Developer/CoreSimulator/Devices/9B6F56
 all well
 memory: Khizana [49307]: 64-bit    Footprint: 86 MB (4096 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 98 MB com.apple.WebKit.WebContent [49536]: 64-bit    Footprint: 100 MB (4096 bytes per page) 
 == place
+ →Application, 0x106443df0, pid: 12848, label: ' '
+    Application, 0x106375200, pid: 12848, label: ' '
+      Window, 0x106590e30, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x10656e560, pid: 12848, label: ' '
+    Application, 0x106377ca0, pid: 12848, label: ' '
+      Window, 0x10665c0a0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x106377fe0, pid: 12848, label: ' '
+    Application, 0x10655bbe0, pid: 12848, label: ' '
+      Window, 0x106463900, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x10637a360, pid: 12848, label: ' '
+    Application, 0x106463fc0, pid: 12848, label: ' '
+      Window, 0x106460f60, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x10637a360, pid: 12848, label: ' '
+    Application, 0x1063919f0, pid: 12848, label: ' '
+      Window, 0x106670da0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x1065a9540, pid: 12848, label: ' '
+    Application, 0x106462340, pid: 12848, label: ' '
+      Window, 0x106391020, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+Attributes: Window, 0x106395130, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Window, 0x106395130, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+            Other, 0x106395860, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'AppSwitcherContentView'
+              Other, 0x106395ce0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'card:com.apple.Bridge:sceneID:com.apple.Bridge-default', label: 'Watch'
+                                                    StaticText, 0x106397240, {{55.7, 22.3}, {36.7, 20.3}}, label: '2:20 PM'
+                                                    Other, 0x106397360, {{288.3, 26.3}, {19.3, 12.3}}, label: 'Cellular', value: No signal
+                                                    Other, 0x106397480, {{315.0, 26.3}, {17.0, 12.3}}, identifier: '3 of 3 Wi-Fi bars', value: SSID, 3 of 3 Wi-Fi...
+                                                    Other, 0x1063975a0, {{339.3, 26.0}, {27.3, 13.0}}, label: '100% battery power', value: Not charging
+ →Application, 0x106392560, pid: 12848, label: ' '
+  ↳Window, 0x106395130, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+    Application, 0x10659a5f0, pid: 12848, label: ' '
+      Window, 0x106590e30, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+        Window, 0x1064832a0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x106392470, pid: 12848, label: ' '
+    Application, 0x1064744c0, pid: 12848, label: ' '
+      Window, 0x1065304f0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x106392470, pid: 12848, label: ' '
+    Application, 0x1066848e0, pid: 12848, label: ' '
+      Window, 0x10647a9c0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x10655e860, pid: 12848, label: ' '
+    Application, 0x106673270, pid: 12848, label: ' '
+      Window, 0x10647ad20, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x10655e860, pid: 12848, label: ' '
+    Application, 0x106673270, pid: 12848, label: ' '
+      Window, 0x106467d40, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x10655e860, pid: 12848, label: ' '
+    Application, 0x10648d640, pid: 12848, label: ' '
+      Window, 0x1063c3570, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x1063a4050, pid: 12848, label: ' '
+    Application, 0x10668e0f0, pid: 12848, label: ' '
+      Window, 0x1065df860, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x1064632a0, pid: 12848, label: ' '
+    Application, 0x10668e0f0, pid: 12848, label: ' '
+      Window, 0x106468ac0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+ →Application, 0x1063c4b40, pid: 12848, label: ' '
+    Application, 0x1065e5a30, pid: 12848, label: ' '
+      Window, 0x1065dfb30, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+      Alert, 0x1066aedb0, {{41.0, 344.0}, {320.0, 214.0}}, label: '“Watch” Would Like to Send You Notifications'
+                  StaticText, 0x1066af590, {{71.0, 366.0}, {260.0, 42.3}}, label: '“Watch” Would Like to Send You Notifications'
+                  StaticText, 0x1066af6b0, {{71.0, 415.7}, {260.0, 58.0}}, label: 'Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.'
+                Other, 0x1066af8f0, {{328.0, 344.0}, {30.0, 134.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                Other, 0x1066afb30, {{41.0, 445.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                Other, 0x1066afd70, {{328.0, 344.0}, {30.0, 134.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                Other, 0x1066affb0, {{41.0, 445.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Button, 0x106684d90, {{57.0, 494.0}, {140.0, 48.0}}, label: 'Don’t Allow'
+                    Button, 0x106684eb0, {{205.0, 494.0}, {140.0, 48.0}}, label: 'Allow'
+                Other, 0x106684fd0, {{328.0, 478.0}, {30.0, 80.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x106685210, {{41.0, 525.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                Other, 0x106685450, {{328.0, 478.0}, {30.0, 80.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x106685690, {{41.0, 525.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+ →Application, 0x1066b2c60, pid: 12848, label: ' '
+    Application, 0x1063dfca0, pid: 12848, label: ' '
+      Window, 0x1064694e0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
+FAIL adiya medium: no search
