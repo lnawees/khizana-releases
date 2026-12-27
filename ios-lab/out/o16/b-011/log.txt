@@ -111,3 +111,6 @@ ok   a double tap: [{"bar":" صفحة من ٢٩٢ مع النص اكتب ","top"
 all well
 memory: Khizana [44254]: 64-bit    Footprint: 104 MB (4096 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [44259]: 64-bit    Footprint: 183 MB (4096 bytes per page) 
 == mushaf
+ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (24389 ms)
+ok   read at once: [633,["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],[]] (6505 ms)
+ok   its pages turned: [["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],20,20,21,22] (11684 ms)
