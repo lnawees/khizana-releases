@@ -140,3 +140,7 @@ ok   type: قارئ (2475 ms)
 ok   go on: {"still":false,"ev":["touchstart@715 welname","touchend@763 welname","mousemove@1195 welname y354","mousedown@1196 welname y354","mouseup@1197 welname y354","click@1198 welname y354","resize@2457 366","dom@15495 33","touchstart@17216 welgo","touchend@17278 welgo","mousemove@17280 welgo y318","mousedown@17281 welgo y318","change@17282 welname","focusout@17282 welname","mouseup@17284 welgo y318","click@17284 welgo y318","dom@17325 88","resize@17515 763"]} (1734 ms)
 ok   the home page and its first line: {"cls":"touchsel android ios has-rail wbar ptr-top","size":"1180x763","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2950 ms)
 ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٨ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","(الرئيسية): للعودة إلى الصفحة الرئيسة من أي مكان في التطبيق. ٣ من ٨ تخطَّ التالي","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٤ من ٨ تخطَّ التالي","(الكتب): لتصفّح كلّ كتب مكتبة خزانة المتاحة، وحزم الكتب المقترحة. ٥ من ٨ تخطَّ التالي","(الأدوات العلمية): أدوات تعين الباحث في بحثه، كمصحف القراءات والتفسير، وشرح المتون الحوزوي"] (11269 ms)
+ok   the system asks, after them: [true,null] (16873 ms)
+all well
+memory: Khizana [67280]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [67732]: 64-bit    Footprint: 74 MB (16384 bytes per page) 
+== up
