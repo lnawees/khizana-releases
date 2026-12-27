@@ -55,3 +55,5 @@ ok   another book over it, and back: {"view":"reader","id":1,"read":36,"page":36
      {"view":"reader","id":1,"read":36,"page":36,"o":870,"y":136,"flow":false,"n":1,"w":1180,"whole":false} (9033 ms)
 ok   the other way chosen in the book over it, and back: {"view":"reader","id":1,"read":36,"page":36,"o":870,"y":136,"flow":false,"n":1,"w":1180,"whole":false}
      {"view":"reader","id":1,"read":36,"page":36,"o":870,"y":137,"flow":true,"n":8,"w":1180,"whole":false} (12454 ms)
+ok   chosen again in it: the words stay: {"view":"reader","id":1,"read":36,"page":36,"o":870,"y":137,"flow":true,"n":8,"w":1180,"whole":false}
+     {"view":"reader","id":1,"read":36,"page":36,"o":841,"y":137,"flow":false,"n":1,"w":1180,"whole":false} (3863 ms)
