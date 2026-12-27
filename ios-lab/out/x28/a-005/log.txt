@@ -59,3 +59,9 @@ memory: Khizana [61039]: 64-bit    Footprint: 107 MB (16384 bytes per page)     
 ok   Khizana: [402,778,"touchsel paper-book android ios phone ptr-top"] (8306 ms)
      from 600: 0 f 600 vv0 head0 page-542 1969 | 1970 click 600 vv0 head0 page-542 1969 | 1987 PUT 166>0 | 1994 scroll 0 vv0 head0 page56 944 -> sources
 ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (8421 ms)
+     from 481: 0 f 481 vv0 head0 page-423 1969 | 1737 click 481 vv0 head0 page-423 1969 | 1763 PUT 165>0 | 1767 scroll 0 vv0 head0 page56 943 -> soon
+ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (8139 ms)
+     from 2400: 0 f 2400 vv0 head0 page-2344 12839 | 1967 click 2400 vv0 head0 page-2344 12839 -> online
+ok   «الكتب» far down, then a book: 0 of 1 with the head out of sight for a frame (9625 ms)
+     from 14047: 0 f 14047 vv0 head0 page-13991 14825 | 2035 click 14047 vv0 head0 page-13991 14825 | 2573 scroll 0 vv0 head0 page0 778 | 2611 PUT 0>0 | 2620 PUT 14047>0 | 2621 scroll 0 vv0 head0 page0 778 | 2698 scroll 0 vv0 head0 page0 778 -> reader
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 1 with the head out of sight for a frame (9845 ms)
