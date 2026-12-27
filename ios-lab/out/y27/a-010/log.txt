@@ -22,3 +22,7 @@ memory: Khizana [5583]: 64-bit    Footprint: 50 MB (16384 bytes per page)     ph
 == strips
 ok   Khizana: 1 (8468 ms)
 ok   the home page: {"top":[],"foot":"80 places, 80 beside #f9fafb"} (4806 ms)
+ok   the side menu: {"top":[[61,62,"#9ca0a6","#94989f"],[62,63,"#9ca0a6","#90959b"],[64,100,"#9ca0a6","#ffffff"]],"foot":"54 places, 54 beside #9ca0a6"} (4918 ms)
+ok   «الكتب»: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (8026 ms)
+ok   a cover full screen: {"top":[],"foot":[]} (7259 ms)
+ok   and gone: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (5422 ms)
