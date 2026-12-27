@@ -35,3 +35,10 @@ eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:23:55
 FAIL … and the Arabic one's: no Arabic keyboard: 
+ok   undo by the system: [null,"nothing changed"] (3806 ms)
+ok   as it was: 1 (976 ms)
+10 failed
+memory: Khizana [2964]: 64-bit    Footprint: 125 MB (16384 bytes per page)     phys_footprint: 125 MB     phys_footprint_peak: 136 MB com.apple.WebKit.WebContent [3000]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== press
+ok   the tool: {"cls":"touchsel android ios phone","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى المطبعة","wins:١ ","home:الرئيسية","prbig:","prturn:السابق","prturn:التالي","prbig:تكبير","prname:تعديل الاسم","pradd:إضافة ملفات","prpaper:وزيري ١٧ × ٢٤ سم حجم الكتب ","prpaper:A4 ٢١ × ٢٩٫٧ سم ورق الطابعات ","prset:١ الكلاسيكي ","prset:٢ المحقق ","prset:٣ البيروتي ","prset:٤ الحديث ","prset:٥ الدراسي ","prpdf:إنشاء PDF","prword:إنشاء Word","prfull:الخيارات المتقدمة"]} (10223 ms)
+ok   PDF: يُصنع الكتاب… ١١ من ١١ صفحة  (6830 ms)
