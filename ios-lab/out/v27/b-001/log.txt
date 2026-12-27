@@ -131,3 +131,14 @@ eval@[native code]
 @tauri://localhost/js/lab-hook.js:23:55
 FAIL a tap in the middle: the bars: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
 FAIL page by page: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL turn it by a swipe: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL three more, quickly: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL a swipe taken back: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL hold a word: page: null is not an object (evaluating 'S.reader.part') @
+FAIL copy: not there: .selbar button «نسخ»
+FAIL the choice goes by a tap: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+FAIL back to one long page: /session/648CB027-B43A-4E29-80F1-A089CE810CA3/actions: invalid session id: Session does not exist
+16 failed
+memory: Khizana [55534]: 64-bit    Footprint: 124 MB (16384 bytes per page)     phys_footprint: 124 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [55626]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== wins
+ok   a book: 562 (11923 ms)
