@@ -130,3 +130,24 @@ ok   as it was: 0 (5544 ms)
 all well
 memory: Khizana [17483]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [17665]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
 == noteend
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (9955 ms)
+ok   a long note: 60 (2205 ms)
+     1 f 778 y3948 off0 vh778 bar56 d4726
+     363 touchstart 778 y3948 off0 vh778 bar56 d4726
+     422 touchend 778 y3948 off0 vh778 bar56 d4726
+     703 focusin 778 y3948 off0 vh778 bar56 d4726
+     1100 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     1100 vv resize 504 y3948 off0 vh504 bar56 d4726
+     1217 scroll 504 y4159 off211 vh504 bar-155 d4726
+     1218 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     1237 vv scroll 504 y4159 off0 vh504 bar56 d4726
+     1 f 778 y3948 off0 vh778 bar56 d4726
+     232 touchstart 778 y3948 off0 vh778 bar56 d4726
+     292 touchend 778 y3948 off0 vh778 bar56 d4726
+     294 focusin 778 y3948 off0 vh778 bar56 d4726
+     478 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     478 vv resize 504 y3948 off0 vh504 bar56 d4726
+     519 scroll 504 y4159 off211 vh504 bar-155 d4726
+     519 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     541 scroll 504 y4159 off0 vh504 bar56 d4726
+     541 vv scroll 504 y4159 off0 vh504 bar56 d4726
