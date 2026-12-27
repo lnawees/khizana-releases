@@ -97,3 +97,6 @@ ok   its lines: {"lines":250,"stretched":0,"joins":false,"w":[79.58984375,137.5]
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1136","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:مقتل الحسين الموفق الخوارزمي (","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٣٥٨","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (11 ms)
 ok   down slowly: {"frames":123,"worst":117,"late":4,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (2258 ms)
 ok   down with a flick: {"frames":199,"worst":81,"late":5,"from":282,"to":2090,"back":0,"backBy":0,"big":[]} (3464 ms)
+ok   and five more, one after the other: {"frames":509,"worst":238,"late":25,"from":2090,"to":13971,"back":0,"backBy":0,"big":[[128,188],[193,186],[259,234]]} (11369 ms)
+ok   where: ? | الجزء الأول ١ مقتل الحسين عليه السلام للخوارزمي أبي المؤيد ا (624 ms)
+ok   up with flicks: nothing jumps: {"frames":604,"worst":442,"late":24,"from":13971,"to":1823,"back":0,"backBy":0,"big":[[48,381],[49,250],[79,219],[161,230],[249,340],[342,253]]} (15321 ms)
