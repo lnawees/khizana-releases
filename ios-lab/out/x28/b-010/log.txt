@@ -12,3 +12,5 @@ ok   words pasted over a word at the head of a line: the spaces beside it stay: 
 ok   words pasted over a word in the middle of a line: the spaces beside it stay: ["مطلقا","قال الأستاذ إنه حجة دليل قاطع في كل حال","back in one step","asked by the page","مطلقا"] (6695 ms)
 ok   words pasted over a word at the end of a line: the spaces beside it stay: ["هنا","والسطر الثالث دليل قاطع","back in one step","asked by the page","مطلقا"] (7237 ms)
 ok   two lines pasted at the end: ["ثم",["p:والسطر الثالث هنا سطر ملصق أول start","p:سطر ملصق ثان start"]] (6869 ms)
+ok   lines by the English keyboard's own return key: ["ض ج ح خ ه ع غ ف ق ث ص ض ة ك م ن ت ا ل ب ي س ش حذف ى و ر ز د ذ ط ظ ء   أعداد",[true,true,true],7] (31660 ms)
+FAIL … and the Arabic one's: no Arabic keyboard: p o i u y t r e w q l k j h g f d s a delete m n b v c x z   numbers
