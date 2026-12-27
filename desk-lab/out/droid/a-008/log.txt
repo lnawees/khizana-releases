@@ -21,3 +21,9 @@ data="android.intent.category.LAUNCHER"
     at async file:///tmp/a8.mjs:16:218
     at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
     at async file:///tmp/a8.mjs:16:1
+18:59:50 FAIL put away while books download, opened again: Error: the page did not answer: const { api } = await import('/js/api.js'); await api('net_add_many', { site: 'khizana', ids: Array.from({ length: 260 }
+    at file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a8.mjs:20:3
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:19:1
