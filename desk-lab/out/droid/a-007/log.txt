@@ -15,3 +15,17 @@ data="android.intent.category.LAUNCHER"
 18:53:29 books 1 2
 18:53:33 ok   a book at its page 321: {"view":"reader","idx":320,"y":0,"history":1,"w":412,"h":842,"dpr":2.625,"letters":"15px","bar":56} (4026 ms)
 18:53:40 ok   letters larger, Khizana in front: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"19.5px\",\"bar\":56}",true,"the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (7063 ms)
+18:53:47 ok   size of everything on the screen: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":320,\"h\":650,\"dpr\":3.375,\"letters\":\"15px\",\"bar\":56}",true,"the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (7185 ms)
+18:53:47 
+18:53:51 
+18:53:54 ok   language Arabic for Khizana: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}",true,"the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (7070 ms)
+18:54:01 ok   bold letters: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}",true,"the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (7073 ms)
+18:54:08 ok   dark phone: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}",true,"the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (7211 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
