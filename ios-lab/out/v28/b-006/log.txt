@@ -20,3 +20,56 @@ ok   the other way chosen in the book over it, and back: {"view":"reader","id":1
      {"view":"reader","id":1,"read":46,"page":46,"o":45,"y":110,"flow":true,"n":18,"w":820,"whole":false} (12223 ms)
 ok   chosen again in it: the words stay: {"view":"reader","id":1,"read":46,"page":46,"o":45,"y":110,"flow":true,"n":18,"w":820,"whole":false}
      {"view":"reader","id":1,"read":46,"page":46,"o":45,"y":110,"flow":false,"n":1,"w":820,"whole":false} (3796 ms)
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","id":1,"read":33,"page":33,"o":46,"y":63,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":34,"view":"reader","id":1,"read":33,"page":33,"y":208,"flow":true,"n":8,"w":1180,"whole":false}
+     {"o":46,"view":"reader","id":1,"read":33,"page":33,"y":63,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":34,"view":"reader","id":1,"read":33,"page":33,"y":208,"flow":true,"n":8,"w":1180,"whole":false}
+     {"o":46,"view":"reader","id":1,"read":33,"page":33,"y":63,"flow":false,"n":1,"w":820,"whole":true}
+     {"view":"reader","id":1,"read":33,"page":33,"o":46,"y":120,"flow":true,"n":18,"w":820,"whole":false} (27858 ms)
+ok   home: {"view":"library","id":1,"read":33,"page":null,"y":null,"flow":true,"n":0,"w":820,"whole":false} (1067 ms)
+all well
+memory: Khizana [8838]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 133 MB com.apple.WebKit.WebContent [8845]: 64-bit    Footprint: 156 MB (16384 bytes per page) 
+03:25:06.701 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:06.775 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:15.511 ["resize","820x1123"]
+03:25:17.025 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.178 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.343 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.427 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.562 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:17.694 ["ERROR","ResizeObserver loop completed with undelivered notifications.","tauri://localhost:0",""]
+03:25:28.932 ["resize","1180x763"]
+03:25:43.095 ["resize","820x1123"]
+03:25:55.454 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:26:00.435 ["resize","820x811"]
+03:26:04.385 ["resize","820x1123"]
+03:26:06.574 ["resize","820x811"]
+03:26:10.585 ["resize","820x1123"]
+03:26:16.202 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:27:33.827 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:28:55.183 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:29:13.785 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,59,33,{\"w\":820,\"head\":false,\"page\":\"59\",\"k\":\"o\",\"o\":44,\"y\":26.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:29:31.984 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,12],\"title\":\"مثير الأحزان\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:29:51.029 ["hidden","490x1123","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5378,\"n\":11,"]
+03:29:56.282 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"ad\":null,\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"o
+03:30:18.513 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342132965,\"list\":[{\"at\":[10,0,61,179,{\"w\":820,\"head\":false,\"page\":\"61\",\"k\":\"o\",\"o\":445,\"y\":36.515625}],\"title\":\"المنهج في علم الأصول\",\"by\":\"الشيخ مهدي مرواريد، تقريراً لأبحاث السيد علي السيستاني\",\"group\":null},{\"at\":[1,0,7,-60,{\"w\":820,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":120.015625}],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ا
+03:30:25.215 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:30:35.727 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:30:44.412 ["hidden","490x1123","{\"run\":1798342232535,\"list\":[{\"at\":[1,0,7,-60,{\"w\":820,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":120.015625}],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:30:49.910 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","{\"run\":1798342232535,\"list\":[{\"at\":[1,0,7,-60,{\"w\":820,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":120.015625}],\"ad\":null,\"title\":\"مثير الأحزان\",\"by\":\"ابن نما الحلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+03:30:57.193 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:32:22.411 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:32:29.559 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:34:04.512 ["resize","820x1148"]
+03:34:07.412 ["resize","1180x788"]
+03:34:08.135 ["resize","1180x763"]
+03:34:13.620 ["resize","820x1123"]
+03:34:14.088 ["resize","820x1123"]
+03:34:18.198 ["resize","1180x763"]
+03:34:22.781 ["resize","820x1123"]
+03:34:23.245 ["resize","820x1148"]
+03:34:26.771 ["resize","820x1123"]
+{"id":2754,"ok":true,"v":1}
+== comeback
+ok   a book: {"view":"reader","id":1,"read":30,"page":30,"o":47,"y":116,"flow":true,"n":18,"w":820,"whole":false} (13960 ms)
