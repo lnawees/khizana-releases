@@ -168,3 +168,13 @@ ok   brought: [2,[20,"نسخة PDF لـ«اصول البحث» جارٍ التن
 ok   the reader with it: [["pdf:الصفحة في نسخة PDF "],{"bar":" من ٢٩٢ مع النص ","top":1116,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390]],"zoom":1}] (8593 ms)
 ok   down slowly: {"frames":127,"worst":113,"late":6,"from":1116,"to":1393,"back":0,"backBy":0,"big":[]} (2395 ms)
 ok   flicks down: {"frames":425,"worst":513,"late":78,"from":1393,"to":15577,"back":0,"backBy":0,"big":[[31,269],[32,524],[33,325],[34,449],[43,176],[59,213]]} (13423 ms)
+ok   sharp again: {"bar":" من ٢٩٢ مع النص ","top":15577,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390]],"zoom":1} (2459 ms)
+ok   bigger by two fingers: {"bar":" من ٢٩٢ مع النص ","top":51302,"left":-454,"h":529639,"w":[402,1307],"msg":"","pics":[["IMG",1170,1268],["IMG",1170,1268],["IMG",1170,1268],["IMG",1170,1268],["IMG",1725,1268]],"zoom":1} (3738 ms)
+ok   moved about: {"frames":139,"worst":71,"late":7,"from":51302,"to":51748,"back":0,"backBy":0,"big":[]} (2498 ms)
+ok   smaller by two fingers: {"bar":" من ٢٩٢ مع النص ","top":14571,"left":0,"h":151326,"w":[402,402],"msg":"","pics":[["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1725,362]],"zoom":1} (4038 ms)
+ok   a double tap: [{"bar":" من ٢٩٢ مع النص ","top":14571,"left":0,"h":151326,"w":[402,402],"msg":"","pics":[["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1170,362],["IMG",1725,362]],"zoom":1},{"bar":" من ٢٩٢ مع النص ","top":34934,"left":-242,"h":358525,"w":[402,885],"msg":"","pics":[["IMG",1170,858],["IMG",1170,858],["IMG",1170,858],["IMG",1170,858],["IMG",1725,858]],"zoom":1},{"bar":" من ٢٩٢ مع النص ","top":15714,"left":0,"h":162966,"w":[402,402],"msg":"","pics":[["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1170,390],["IMG",1725,390]],"zoom":1}] (5010 ms)
+all well
+memory: Khizana [87566]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [87621]: 64-bit    Footprint: 191 MB (16384 bytes per page) 
+== pdfzoom
+ok   Khizana: [402,778,3] (6868 ms)
+ok   a PDF of forty pages: 10 (3488 ms)
