@@ -96,6 +96,9 @@ jobs:
           mkdir -p "$RUNNER_TEMP/news"
           echo "${{ inputs.sha }}" > "$RUNNER_TEMP/news/commit.txt"
           for f in app/release-notes/next.md "$RUNNER_TEMP/left.txt"; do if [ -f "$f" ]; then cp "$f" "$RUNNER_TEMP/news/"; fi; done
+          # (a version's own commit has them under its number: UPD-6)
+          v="app/release-notes/$(node -p 'require("./app/src-tauri/tauri.conf.json").version').md"
+          if [ ! -s app/release-notes/next.md ] && [ -f "$v" ]; then cp "$v" "$RUNNER_TEMP/news/next.md"; fi
       - uses: actions/upload-artifact@v4
         with:
           name: khizana-ios-news
@@ -142,15 +145,46 @@ jobs:
           compression-level: 0
           retention-days: 7
 
+  # Once a version is let into the App Store, Apple takes no more copies told as it, or as one before it: from then on the copies for
+  # TestFlight are told as the next one (1.1.1 is out: 1.1.2), till main has a higher number itself. Only what Apple is told changes;
+  # the program goes on saying what it was made from.
+  number:
+    if: inputs.build != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      out: ${{ steps.ask.outputs.out }}
+    steps:
+      - name: Which version Apple has let in
+        id: ask
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          pip install -q pyjwt cryptography
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          import jwt
+          now = int(time.time())
+          token = jwt.encode({'iss': os.environ['ASC_ISSUER_ID'], 'iat': now, 'exp': now + 600, 'aud': 'appstoreconnect-v1'}, os.environ['KEY'].replace('\r', ''), algorithm='ES256', headers={'kid': os.environ['ASC_KEY_ID'], 'typ': 'JWT'})
+          url = 'https://api.appstoreconnect.apple.com/v1/apps/6852458264/appStoreVersions?filter%5Bplatform%5D=IOS&fields%5BappStoreVersions%5D=versionString,appVersionState&limit=200'
+          l = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token}), timeout=60).read())['data']
+          LET = {'ACCEPTED', 'PENDING_APPLE_RELEASE', 'PENDING_DEVELOPER_RELEASE', 'PROCESSING_FOR_DISTRIBUTION', 'READY_FOR_DISTRIBUTION', 'REPLACED_WITH_NEW_VERSION'}
+          let = [x['attributes']['versionString'] for x in l if x['attributes'].get('appVersionState') in LET]
+          top = max(let, key=lambda v: [int(n) for n in v.split('.')], default='')
+          print('its versions:', [(x['attributes']['versionString'], x['attributes'].get('appVersionState')) for x in l], '| the highest let in:', top or 'none')
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f'out={top}\n')
+          PY
+
   send:
-    needs: build
-    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' }}
+    needs: [build, number]
+    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' && needs.number.result == 'success' }}
     runs-on: macos-26-intel
     timeout-minutes: 60
     permissions:
       actions: read
     env:
       BUILD: ${{ inputs.build }}
+      OUT: ${{ needs.number.outputs.out }}
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -168,12 +202,19 @@ jobs:
           ditto -x -k khizana-ios.zip .
           APP=khizana_iOS.xcarchive/Products/Applications/Khizana.app
           codesign -d --entitlements asks.plist --xml "$APP"
+          V=$(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist")
+          if [ -n "$OUT" ] && [ "$(printf '%s\n' "$V" "$OUT" | sort -t. -k1,1n -k2,2n -k3,3n | tail -1)" = "$OUT" ]; then
+            V=$(echo "$OUT" | awk -F. '{print $1 "." $2 + 0 "." $3 + 1}'); echo "$OUT is in the App Store: this copy is told as $V"
+          fi
           plutil -replace CFBundleVersion -string "$BUILD" "$APP/Info.plist"
+          plutil -replace CFBundleShortVersionString -string "$V" "$APP/Info.plist"
           plutil -replace ApplicationProperties.CFBundleVersion -string "$BUILD" khizana_iOS.xcarchive/Info.plist
+          plutil -replace ApplicationProperties.CFBundleShortVersionString -string "$V" khizana_iOS.xcarchive/Info.plist
           W="$APP/PlugIns/KhizanaWidgets.appex"
           if [ -d "$W" ]; then
             codesign -d --entitlements widgets.plist --xml "$W"
             plutil -replace CFBundleVersion -string "$BUILD" "$W/Info.plist"
+            plutil -replace CFBundleShortVersionString -string "$V" "$W/Info.plist"
             codesign --force --sign - --entitlements widgets.plist "$W"
           fi
           codesign --force --sign - --entitlements asks.plist "$APP"
@@ -367,8 +408,16 @@ jobs:
                   ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for v in (ios, mac) if v for w in far(v, 'appStoreVersionLocalizations') if w.get('description')), {})
                   FOUR = ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'); new = next((b for b in l if b['processingState'] == 'VALID'), None)
                   print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| what a page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
-                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   g = next((g['id'] for g in sets if not g['attributes'].get('isInternalGroup')), None)
+                  # (a further person, while a copy of theirs is being looked over or was let in: only put among them, nothing else is touched)
+                  look = lambda b: {x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])}
+                  theirs = {x['id'] for x in (quiet(f'/v1/betaGroups/{g}/relationships/builds', limit='200') or {}).get('data', [])} if g else set()
+                  has = [b['version'] for b in l if b['id'] in theirs and look(b) & {'WAITING_FOR_REVIEW', 'IN_REVIEW', 'APPROVED'}]
+                  print('the others have, or wait for, copy:', has or 'none')
+                  if has and not dry:
+                      if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+                      groups(); sys.exit()
+                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   if not g: g = must('a group of others', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Outside testers', 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
                   if not (quiet(f'/v1/apps/{APP}/betaAppLocalizations') or {}).get('data'):
                       must('what the trial is', why('/v1/betaAppLocalizations', {'data': {'type': 'betaAppLocalizations', 'attributes': {'locale': words['locale'], 'description': words['description'], 'feedbackEmail': 'support@khizanalibrary.org', 'marketingUrl': 'https://khizanalibrary.org', 'privacyPolicyUrl': 'https://khizanalibrary.org/privacy'}, 'relationships': {'app': app}}}))
