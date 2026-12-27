@@ -197,3 +197,52 @@ ok   a letter typed: {"on":true,"caret":[700,727],"line":53,"bar":[56,103],"head
      16292 RO HTML+app 810 487 1746 c700,727 d2774 ch740 ned titled
      16491 f 810 740 1746 c700,727 d2774 ch740 ned titled
 ok   on its side and upright once more: [{"on":true,"caret":[285,312],"line":53,"bar":[82,131],"head":102,"h":382,"vv":[0,382,1],"top":105,"head2":true,"sight":"yes"},{"on":true,"caret":[700,727],"line":53,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":1746,"head2":true,"sight":"yes"}] (8261 ms)
+ok   as it was: 0 (5336 ms)
+all well
+memory: Khizana [65451]: 64-bit    Footprint: 139 MB (16384 bytes per page)     phys_footprint: 139 MB     phys_footprint_peak: 153 MB com.apple.WebKit.WebContent [65476]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+08:23:08.079 ["resize","810x790"]
+08:23:18.678 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+08:23:21.021 ["resize","810x790"]
+08:29:57.558 ["resize","810x1060"]
+08:43:28.454 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+08:43:46.982 ["resize","1080x790"]
+08:44:19.054 ["resize","810x921"]
+08:44:27.634 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+08:44:34.612 ["resize","810x740"]
+08:44:39.634 ["resize","810x1060"]
+08:44:47.834 ["resize","810x740"]
+08:44:53.398 ["resize","810x1060"]
+08:45:10.077 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+08:45:17.372 ["resize","810x740"]
+08:45:18.754 ["resize","810x1060"]
+08:45:20.649 ["resize","810x740"]
+08:45:22.584 ["resize","810x1060"]
+08:45:24.505 ["resize","810x740"]
+08:45:26.450 ["resize","810x1060"]
+08:45:28.381 ["resize","810x740"]
+08:45:30.293 ["resize","810x1060"]
+08:45:32.263 ["resize","810x740"]
+08:45:34.252 ["resize","810x1060"]
+08:45:36.070 ["resize","810x740"]
+08:45:38.049 ["resize","810x1060"]
+08:45:39.879 ["resize","810x740"]
+08:45:41.859 ["resize","810x1060"]
+08:45:43.985 ["resize","810x740"]
+08:45:45.892 ["resize","810x1060"]
+08:45:47.855 ["resize","810x740"]
+08:45:49.765 ["resize","810x1060"]
+08:45:51.632 ["resize","810x740"]
+08:45:53.628 ["resize","810x1060"]
+08:46:04.192 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","810x1060 screen 810x1080 dpr 2 vv 1","visible","null"]
+08:46:09.717 ["resize","810x740"]
+08:46:12.060 ["resize","810x382"]
+08:46:16.011 ["resize","810x487"]
+08:46:20.892 ["resize","810x382"]
+08:46:25.251 ["resize","810x487"]
+08:46:28.995 ["resize","810x1060"]
+== notebook
+ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (6327 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة","wins:١ ","notefolders:الملاحظات ","noteview:المزيد","notenew:ملاحظة جديدة"],"past":[]} (1961 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[146,192],"line":0,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":0,"head2":true,"sight":"yes"} (2902 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":0,"head2":true,"sight":"yes"}] (1695 ms)
+ok   bold, by the bar, the keyboard up: {"kept":true,"h":740,"html":"قال الأستاذ <b>إنه حجة</b> مطلقا"} (3076 ms)
