@@ -123,3 +123,7 @@ ok   down slowly: {"frames":131,"worst":227,"late":4,"from":0,"to":401,"back":0,
 ok   down with a flick: {"frames":211,"worst":165,"late":4,"from":403,"to":2176,"back":0,"backBy":0,"big":[]} (4040 ms)
 ok   and five more, one after the other: {"frames":539,"worst":841,"late":24,"from":2176,"to":14287,"back":0,"backBy":0,"big":[[62,436],[138,334],[210,480],[289,478]]} (18512 ms)
 ok   where: ? | لواعج الأشجان ١ لواعج الأشجان في مقتل الحسين تأليف العلامة ا (1142 ms)
+ok   up with flicks: nothing jumps: {"frames":624,"worst":1215,"late":25,"from":14287,"to":2183,"back":0,"backBy":0,"big":[[87,552],[172,525],[268,511],[320,383],[354,511]]} (27841 ms)
+ok   at rest nothing moves: [["الله بها في الجنة غرفا يسكنها ",234],["الله بها في الجنة غرفا يسكنها ",234]] (1539 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (6401 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","pagelook:كتاب","pagelook:رواية","pagelook:رقمي","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي","notetint:تمييز الملاحظات","windup:افتح الكتاب في نافذة جديدة","share:مشاركة","rdeds:الموضع نفسه في طبعة أخرى طبعتا"] (8983 ms)
