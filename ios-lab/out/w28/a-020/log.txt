@@ -198,3 +198,6 @@ memory: Khizana [35436]: 64-bit    Footprint: 120 MB (16384 bytes per page)     
 11:15:35.799 ["resize","810x1060"]
 == late
 ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (3137 ms)
+ok   results, come back to: asis: 1800 1800 102602 | long frames 2+175 177+46 1005+43 (11066 ms)
+ok   book, come back to: asis: 21017 21017 78367 | long frames 7+81 (11227 ms)
+ok   all, come back to: asis: 2400 2400 476952 | long frames 24+154 178+126 304+204 508+110 618+150 768+179 947+190 (10904 ms)
