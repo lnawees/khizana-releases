@@ -74,3 +74,14 @@ memory: Khizana [44182]: 64-bit    Footprint: 124 MB (16384 bytes per page)     
 11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == side
+ok   on its side: ["",[1180,763,"touchsel android ios ptr-top has-rail wbar"]] (69914 ms)
+all well
+memory: Khizana [48593]: 64-bit    Footprint: 100 MB (16384 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [48599]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+11:09:58.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:10:21.250 ["resize","820x811"]
+11:11:19.263 ["resize","820x1123"]
+11:13:04.725 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:13:08.808 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:14:57.718 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:15:02.269 ["resize","1180x763"]
+== late
