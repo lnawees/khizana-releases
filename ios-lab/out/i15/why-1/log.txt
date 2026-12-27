@@ -1,0 +1,85 @@
+NotificationCenter-2026-12-27-181254.ips
+NotificationCenter-2026-12-27-181209.ips
+Retired
+localspeechrecognition-2026-12-15-045058.ips
+{'codes': '0x0000000000000000, 0x0000000000000000', 'rawCodes': [0, 0], 'type': 'EXC_CRASH', 'signal': 'SIGABRT'} {'flags': 0, 'code': 6, 'namespace': 'SIGNAL', 'indicator': 'Abort trap: 6', 'byProc': 'NotificationCenter', 'byPid': 55122} None
+libsystem_kernel.dylib __pthread_kill
+libsystem_pthread.dylib pthread_kill
+libsystem_c.dylib abort
+libsystem_c.dylib __assert_rtn
+Metal MTLReportFailure.cold.1
+Metal MTLReportFailure
+Metal +[MTLLoader sliceIDForDevice:legacyDriverVersion:airntDriverVersion:]
+Metal +[_MTLBinaryArchive deserializeBinaryArchiveHeader:fileData:device:]
+Metal -[_MTLBinaryArchive loadFromURL:error:]
+Metal -[_MTLBinaryArchive initWithOptions:device:url:error:]
+RenderBox RB::(anonymous namespace)::load_library_archive(NSBundle*, id<MTLDevice>)
+RenderBox RB::Device::render_pipeline_state(RB::FormattedRenderState, RB::shared_vector<RB::Function const*>::snapshot const&)
+RenderBox RB::RenderQueue::encode(RB::RenderQueue::EncoderState&)
+RenderBox RB::RenderFrame::encode(RB::RenderFrame::EncoderData&, RB::RenderQueue&)
+RenderBox RB::RenderFrame::flush_pass(RB::RenderPass&, bool)::$_0::__invoke(void*)
+libdispatch.dylib _dispatch_client_callout
+libdispatch.dylib _dispatch_lane_barrier_sync_invoke_and_complete
+RenderBox RB::RenderFrame::flush_pass(RB::RenderPass&, bool)
+RenderBox RB::RenderPass::~RenderPass()
+RenderBox RB::DisplayList::RootTexture::render(void*)
+RenderBox RB::DisplayList::render_many(RB::RenderParams const&, id<MTLTexture> () block_pointer, unsigned long, RB::DisplayList::Renderable const*)
+RenderBox RB::DisplayList::render(RB::DisplayList::Contents const&, RB::RenderParams const&, id<MTLTexture> () block_pointer, RB::Bounds, RB::RenderPass::InitialState, float vector[4], void*)
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+58903 /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+~/Library/Containers/com.apple.notificationcenterui/Data/Library/Application Support/CrashReporter/NotificationCenter_4203018E-580F-C1B5-9525-B745CECA79EB.plist
+~/Library/Containers/com.apple.notificationcenterui/Data/Library/Preferences/com.apple.notificationcenterui.plist
+~/Library/Group Containers/group.com.apple.chronod/chronod/chrono.sql
+~/Library/Group Containers/group.com.apple.chronod/chronod/chrono.sql-wal
+~/Library/Preferences/com.apple.imagent.plist
+~/Library/Preferences/com.apple.siriknowledged.plist
+~/Library/Preferences/com.apple.DataDeliveryServices.plist
+~/Library/Preferences/com.apple.sociallayerd.plist
+~/Library/Preferences/com.apple.StatusKitAgent.plist
+~/Library/Preferences/com.apple.Accessibility.plist
+~/Library/Preferences/com.apple.madrid.plist
+~/Library/Preferences/com.apple.tipsd.plist
+~/Library/Preferences/com.apple.CloudKit.plist
+~/Library/Preferences/ByHost/com.apple.configurationprofiles.user.4203018E-580F-C1B5-9525-B745CECA79EB.plist
+~/Library/Preferences/ByHost/com.apple.loginwindow.4203018E-580F-C1B5-9525-B745CECA79EB.plist
+~/Library/Preferences/com.apple.SafariBookmarksSyncAgent.plist
+~/Library/Preferences/com.apple.keyboardservicesd.plist
+~/Library/Preferences/com.apple.amp.mediasharingd.plist
+~/Library/Preferences/com.apple.dock.plist
+~/Library/Preferences/com.apple.Maps.mapssyncd.plist
+~/Library/Preferences/com.apple.triald.plist
+~/Library/Preferences/com.apple.spaces.plist
+~/Library/Preferences/com.apple.TV.plist
+~/Library/Preferences/com.apple.ReportCrash.plist
+~/Library/Preferences/com.apple.AddressBook.plist
+~/Library/Preferences/com.apple.proactive.PersonalizationPortrait.plist
+~/Library/Preferences/com.apple.AMPLibraryAgent.plist
+~/Library/Preferences/com.apple.seserviced.plist
+~/Library/Preferences/.GlobalPreferences.plist
+~/Library/Preferences/com.apple.Accessibility.Assets.plist
+~/Library/Preferences/com.apple.ncprefs.plist
+~/Library/Preferences/com.apple.AppleMediaServices.plist
+~/Library/Preferences/com.apple.Safari.SafeBrowsing.plist
+~/Library/Preferences/com.apple.icloud.searchpartyuseragent.plist
+~/Library/Preferences/com.apple.SpeakSelection.plist
+~/Library/Preferences/com.apple.financed.plist
+~/Library/Preferences/com.apple.textInput.keyboardServices.textReplacement.plist
+~/Library/Preferences/ContextStoreAgent.plist
+~/Library/Preferences/com.apple.Passwords.plist
+~/Library/Preferences/com.apple.chronod.plist
+{
+    "last-analytics-stamp" = "820087878.0387419";
+    widgets =     {
+        DesktopWidgetPlacementStorage = {length = 110, bytes = 0x62706c69 73743030 d2010203 045f1014 ... 00000000 00000049 };
+        instances =         (
+            {length = 2983, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 00000b7d },
+            {length = 2717, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 00000a73 },
+            {length = 4500, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 0000116a },
+            {length = 1748, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 000006aa },
+            {length = 1114, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 00000430 }
+        );
+        vers = 1;
+    };
+}
