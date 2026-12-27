@@ -211,7 +211,7 @@ jobs:
         run: |
           pip install -q pyjwt cryptography
           cat > "$RUNNER_TEMP/ask.py" <<'PY'
-          import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+          import io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
           import jwt
           KEY, KID, ISS, APP, ANSWER = (os.environ[k] for k in ('KEY', 'ASC_KEY_ID', 'ASC_ISSUER_ID', 'APP', 'ANSWER'))
           BASE = 'https://api.appstoreconnect.apple.com'
@@ -262,6 +262,55 @@ jobs:
               full = lambda l: [{k: bool(v) for k, v in x['attributes'].items()} for x in (l or {}).get('data', [])]
               print('what Apple is told of the trial:', full(quiet(f'/v1/apps/{APP}/betaAppLocalizations')))
               d = quiet(f'/v1/apps/{APP}/betaAppReviewDetail'); print('whom its reviewers may ask:', {k: bool(v) for k, v in ((d or {}).get('data') or {}).get('attributes', {}).items()})
+              # «tester-look» stops here. «tester-team»: asked to join the team as «Marketing», for this app alone; once he has (Apple's
+              # letter), the same word puts him among our own testers. «tester-out»: outside the team, among «others»: Apple looks the
+              # newest copy over first, asks whom the Mac's page names, and lets him in by itself. Only as Ali chose.
+              def must(what, r):
+                  print(what + ':', 'yes' if r is not None else 'NO')
+                  if r is None: sys.exit(1)
+                  return r.get('data')
+              def why(path, body, method='POST'):
+                  r, e = None, None
+                  try:
+                      t = io.StringIO(); sys.stdout, was = t, sys.stdout
+                      try: r = ask(path, body, method)
+                      finally: sys.stdout = was
+                      e = t.getvalue()
+                  finally:
+                      if r is None: print('Apple’s codes:', sorted(set(re.findall(r'"code"\s*:\s*"([A-Z_.]+)', e or ''))), sorted(set(re.findall(r'"pointer"\s*:\s*"([\w/]+)', e or ''))))
+                  return r
+              app = {'data': {'type': 'apps', 'id': APP}}
+              names = {k: who[k] for k in ('firstName', 'lastName') if who.get(k)}
+              sets = (quiet(f'/v1/apps/{APP}/betaGroups', limit='20') or {}).get('data', [])
+              if ANSWER == 'tester-team':
+                  if not user and not asked:
+                      must('asked to join the team', why('/v1/userInvitations', {'data': {'type': 'userInvitations', 'attributes': {'email': who['email'], **names, 'roles': ['MARKETING'], 'allAppsVisible': False, 'provisioningAllowed': False}, 'relationships': {'visibleApps': {'data': [app['data']]}}}}))
+                  if user and not known:
+                      g = next(g['id'] for g in sets if g['attributes'].get('isInternalGroup'))
+                      must('among our own testers', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+              if ANSWER in ('tester-out', 'tester-out-dry'):
+                  dry = ANSWER.endswith('dry'); page = quiet(f'/v1/apps/{APP}/appStoreVersions', include='appStoreReviewDetail,appStoreVersionLocalizations', limit='10') or {}
+                  more = {(x['type'], x['id']): x['attributes'] for x in page.get('included', [])}
+                  far = lambda v, k: [more.get((x['type'], x['id']), {}) for x in (lambda d: d if isinstance(d, list) else [d] if d else [])(v['relationships'].get(k, {}).get('data'))]
+                  mac = next((v for v in page.get('data', []) if v['attributes']['platform'] == 'MAC_OS'), None); ios = next((v for v in page.get('data', []) if v['attributes']['platform'] == 'IOS'), None)
+                  ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for w in (far(ios, 'appStoreVersionLocalizations') if ios else []) if w.get('description')), {})
+                  FOUR = ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'); new = next((b for b in l if b['processingState'] == 'VALID'), None)
+                  print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| the iPhone’s page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
+                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
+                  g = next((g['id'] for g in sets if not g['attributes'].get('isInternalGroup')), None)
+                  if not g: g = must('a group of others', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Outside testers', 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
+                  if not (quiet(f'/v1/apps/{APP}/betaAppLocalizations') or {}).get('data'):
+                      must('what the trial is', why('/v1/betaAppLocalizations', {'data': {'type': 'betaAppLocalizations', 'attributes': {'locale': words['locale'], 'description': words['description'], 'feedbackEmail': 'support@khizanalibrary.org', 'marketingUrl': 'https://khizanalibrary.org', 'privacyPolicyUrl': 'https://khizanalibrary.org/privacy'}, 'relationships': {'app': app}}}))
+                  must('whom to ask', why(f'/v1/betaAppReviewDetails/{d["data"]["id"]}', {'data': {'type': 'betaAppReviewDetails', 'id': d['data']['id'], 'attributes': {**{k: ring[k] for k in FOUR}, 'demoAccountRequired': False, 'notes': who.get('notes')}}}, 'PATCH'))
+                  said = (quiet(f'/v1/builds/{new["id"]}/betaBuildLocalizations') or {}).get('data', []); w = who.get('whatsNew')
+                  if w and not any(x['attributes'].get('whatsNew') for x in said):
+                      if said: must('what to try', why('/v1/betaBuildLocalizations/' + said[0]['id'], {'data': {'type': 'betaBuildLocalizations', 'id': said[0]['id'], 'attributes': {'whatsNew': w}}}, 'PATCH'))
+                      else: must('what to try', why('/v1/betaBuildLocalizations', {'data': {'type': 'betaBuildLocalizations', 'attributes': {'locale': words['locale'], 'whatsNew': w}, 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
+                  must('the copy is given to them', why(f'/v1/betaGroups/{g}/relationships/builds', {'data': [{'type': 'builds', 'id': new['id']}]}))
+                  if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+                  if not (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data'):
+                      must('sent to be looked over', why('/v1/betaAppReviewSubmissions', {'data': {'type': 'betaAppReviewSubmissions', 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
+                  print('Apple’s look at it:', [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data', [])])
               groups(); sys.exit()
           if ANSWER == 'rejoin':
               me = next((u['attributes'] for u in (quiet('/v1/users', limit='50') or {}).get('data', []) if 'ACCOUNT_HOLDER' in (u['attributes'].get('roles') or [])), None)
