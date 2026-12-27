@@ -97,3 +97,8 @@ ok   where: ? | كتاب آخر 1 Page 1, line 1: every letter of it as sharp as
 ok   up with flicks: nothing jumps: {"frames":524,"worst":144,"late":23,"from":13418,"to":2060,"back":0,"backBy":0,"big":[]} (9991 ms)
 ok   at rest nothing moves: [["Page 2, line 7: every letter o",73],["Page 2, line 7: every letter o",73]] (1550 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (3850 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة "] (5552 ms)
+ok   turn it by a swipe: ["? | 2 كتاب آخر Page 2, line 1: every letter of it as sharp as th","٣ / ٤٠ | كتاب آخر 3 Page 3, line 1: every letter of it as sharp as th"] (2190 ms)
+ok   three more, quickly: ٦ / ٤٠ | 6 كتاب آخر Page 6, line 1: every letter of it as sharp as th (3360 ms)
+ok   a swipe taken back: stays (1970 ms)
+FAIL hold a word: no word in sight
