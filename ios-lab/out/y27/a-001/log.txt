@@ -156,3 +156,7 @@ ok   page by page: «التنزيلات», and back: {"view":"reader","id":7,"re
      {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":false,"n":1,"w":820,"whole":false} (8017 ms)
 ok   another book over it, and back: {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":false,"n":1,"w":820,"whole":false,"mid":1}
      {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":false,"n":1,"w":820,"whole":false} (8356 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":false,"n":1,"w":820,"whole":false}
+     {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":true,"n":13,"w":820,"whole":false} (24983 ms)
+ok   chosen again in it: the words stay: {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":true,"n":13,"w":820,"whole":false}
+     {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":false,"n":1,"w":820,"whole":false} (3774 ms)
