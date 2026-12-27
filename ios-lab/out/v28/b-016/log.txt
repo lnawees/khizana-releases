@@ -33,3 +33,15 @@ ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","
 ok   turn it by a swipe: ["? | ٦ اللهوف في قتلى الطفوف استماع أسراره وقلوبهم مستبشرة بحلاوة","٧ / ١٩٩ | المقدمة ٧ لبسنا لتلك النعمة الكبرى أثواب المسرة والبشرى . وح"] (1769 ms)
 ok   three more, quickly: ١٠ / ١٩٩ | ١٠ اللهوف في قتلى الطفوف وروى مولانا الصادق عليه السلام أنه  (3383 ms)
 ok   a swipe taken back: stays (1962 ms)
+ok   hold a word: {"held":"منكم استشه","sel":{"s":"منكم","bar":["نسخ","مع المرجع","تظليل","ملاحظة","الفقرة","المعاجم","المزيد"]}} (4036 ms)
+ok   copy: {"s":"","toast":""} (1590 ms)
+ok   the choice goes by a tap: {"s":"","bar":0} (1009 ms)
+ok   back to one long page: ? | ٣٤ اللهوف في قتلى الطفوف بايعه إلى حرب عبيد الله بن زياد فتح (5052 ms)
+all well
+memory: Khizana [25512]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [25517]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== sheets
+ok   home: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (4557 ms)
+ok   a book’s window: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: القرآن الكريم كتاب الله تبارك","netcardclose:إغلاق","cardcoverbig:غلاف «القرآن الكريم»","netauthor:كتاب الله تبارك وتعالى","netabout:عن الكتاب ","sharecard:مشاركة ","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"]} (2553 ms)
+ok   pulled a little: comes back: [{"frames":78,"way":[491,494,507,514,517,524,530,536,538,502,500,497,495,494,492,491]},{"ov":[" القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مش"],"drawer":false,"menu":0,"view":"page home","top":0}] (1516 ms)
+ok   pulled down: goes: [{"frames":93,"way":[491,515,568,625,653,681,709,735,760,774,813,817,818,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1591 ms)
+ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3394 ms)
