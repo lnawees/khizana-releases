@@ -45,3 +45,7 @@ memory: Khizana [88882]: 64-bit    Footprint: 69 MB (16384 bytes per page)     p
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == opening
 ok   Khizana: [820,1123,"touchsel plainnotes android ios phone ptr-top"] (9067 ms)
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 908 click 2400 vv0 head0 page-2344 12393
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 190 click 2400 vv0 head0 page-2344 12393
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 1813 click 2400 vv0 head0 page-2344 12393
+ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for a frame (16860 ms)
