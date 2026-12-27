@@ -259,3 +259,6 @@ ok   letters typed there: nothing moves: [[0,0,"yes"],[0,0,"yes"],[0,0,"yes"]] (
 ok   at its end, lines more: [{"on":true,"caret":[700,727],"line":62,"bar":[56,103],"head":56,"h":740,"vv":[0,740,1],"top":2100,"head2":true,"sight":"yes"},[63,"yes",[713,740],740,2120],[64,"yes",[670,697],740,2195],[65,"yes",[702,729],740,2195],[66,"yes",[713,740],740,2217],[67,"yes",[670,697],740,2292],[68,"yes",[702,729],740,2292]] (10788 ms)
 ok   the page thrown while one writes: {"after":[true,"UNDER THE KEYBOARD",901,740],"typed":[true,"yes",2325,740]} (4275 ms)
 ok   a finger pulls the page down a little: the keyboard stays; down to the keyboard: it goes: {"little":[true,740],"down":[false,1060,1455],"again":[true,740,"yes",true]} (9429 ms)
+ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[287,314],"line":36,"bar":[121,170],"head":102,"h":382,"vv":[0,382,1],"top":0,"head2":true,"sight":"yes"},"typed":[true,"yes"],"up":[false,null,null,1455]} (9665 ms)
+ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":1455,"saved":69} (5999 ms)
+ok   the folders, a new one by its box: {"button":[724,740],"folders":["دروس الأصول"]} (9887 ms)
