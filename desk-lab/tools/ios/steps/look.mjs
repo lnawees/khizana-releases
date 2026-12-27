@@ -47,6 +47,8 @@ export async function past(d) {
   if (await d.js(`return !!document.querySelector('[data-in=welname]')`)) {
     await d.tapOn('[data-in=welname]'); await nap(900); await d.type('قارئ'); await nap(300); await d.tapOn('[data-act=welgo]'); await nap(1200);
   }
+  // (PLAT-19: Apple's first screen asks for no name)
+  if (await d.js(`return !!document.querySelector('[data-act=welgo]')`)) { await d.shot('first-screen'); await d.tapOn('[data-act=welgo]'); await nap(1200); }
   // (the lines a place shows the first time one comes to it, FST-1: looked at once in first.mjs, then off)
   if (!(await d.js(`return JSON.parse(localStorage.getItem('khizana.firsts') || '{}').off`))) {
     await d.js(`localStorage.setItem('khizana.firsts', JSON.stringify({ off: true })); setTimeout(() => location.reload(), 50); return 1`);
