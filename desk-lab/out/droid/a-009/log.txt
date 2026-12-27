@@ -40,3 +40,8 @@ Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
+19:20:17 FAIL put away and opened again after 1000 ms: Error: no page to talk to
+    at link (file:///home/runner/work/_temp/lab/bin/a-009/tools/droid/droid.mjs:36:9)
+    at async again (file:///tmp/a9.mjs:14:15)
+    at async step (file:///home/runner/work/_temp/lab/bin/a-009/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a9.mjs:18:40
