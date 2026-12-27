@@ -35,3 +35,9 @@ NO BUTTON [data-act=placepick]
 NEVER: const { S } = await import("/js/state.js"); return !!(S.dialog?.check && !S.dialog.checking)
 == the disk: FAILED Cannot access 'S' before initialization. @
 NO BUTTON [data-act=placego]
+== on the disk: no answer Expecting value: line 1 column 1 (char 0) | 
+   named:  | crash.txt device.kz library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal 
+== on the disk: no answer Expecting value: line 1 column 1 (char 0)
+left in the folder before: 
+"disk22" ejected.
+Macintosh HD
