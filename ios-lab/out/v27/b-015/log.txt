@@ -37,3 +37,7 @@ ok   a tap at the edge: «رجوع»: [{"x":374,"y":27.5,"w":44,"h":44,"t":""},"
 ok   a book: 489 (10030 ms)
 ok   its text scrolled at the edge: {"frames":170,"worst":288,"late":5,"from":25042,"to":26812,"back":0,"backBy":0,"big":[]} (3436 ms)
 ok   «رجوع» out of the book: ? | page (7315 ms)
+ok   into it again, page by page: ? | main (17512 ms)
+ok   a page turned back from the middle: ["? | main","? | main"] (1773 ms)
+ok   drawn from the edge and let go: neither back nor a turn: ["? | main","? | main",["touchstart@1581","touchmove@1611","touchcancel@1615"]] (3022 ms)
+ok   and back: ? | page (2391 ms)
