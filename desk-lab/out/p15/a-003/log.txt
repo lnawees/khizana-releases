@@ -86,3 +86,44 @@ pressed انقل المكتبة
 == home: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":44410813},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 60183 
    named:  | library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal pdfs.place places.marks 
 == home: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+== home, the next start: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":44423173},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 60356 
+   named:  | library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal pdfs.place places.marks 
+== home, the next start: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana:
+total 88352
+drwxr-xr-x  11 runner  staff       352 Dec 27 19:52 .
+drwxr-xr-x   7 runner  staff       224 Dec 27 19:47 ..
+drwxr-xr-x@ 19 runner  staff       608 Dec 27 19:52 library.idx
+-rw-r--r--@  1 runner  staff  42999808 Dec 27 19:52 library.sqlite
+-rw-r--r--@  1 runner  staff     32768 Dec 27 19:52 library.sqlite-shm
+-rw-r--r--@  1 runner  staff     24752 Dec 27 19:52 library.sqlite-wal
+-rw-r--r--@  1 runner  staff   1355776 Dec 27 19:52 online.sqlite
+-rw-r--r--@  1 runner  staff     32768 Dec 27 19:52 online.sqlite-shm
+-rw-r--r--@  1 runner  staff         0 Dec 27 19:52 online.sqlite-wal
+-rw-r--r--@  1 runner  staff        28 Dec 27 19:52 pdfs.place
+-rw-r--r--@  1 runner  staff      3455 Dec 27 19:52 places.marks
+
+/Volumes/قرص آخر/كتب:
+total 0
+drwxr-xr-x  2 runner  staff   64 Dec 27 19:52 .
+drwxr-xr-x@ 4 runner  staff  128 Dec 27 19:47 ..
+2026-12-27 19:49:18.589 E  Khizana[50744:1e122] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:49:30.208 E  Khizana[54533:1e51d] [com.apple.libsqlite3:logging-persist] cannot open file at line 49455 of [1b37c146ee]
+2026-12-27 19:49:30.208 E  Khizana[54533:1e51d] [com.apple.libsqlite3:logging-persist] os_unix.c:49455: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 19:49:30.473 F  Khizana[54533:1e552] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:49:30.472 E  Khizana[54533:1e552] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:49:30.474 E  Khizana[54533:1e552] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:49:30.522 E  Khizana[54533:1e556] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:52:08.441 E  Khizana[60183:214dc] [com.apple.AppKit:StateRestoration] -[NSApplication(NSWindowRestoration) restoreWindowWithIdentifier:state:completionHandler:] Unable to find className=(null)
+2026-12-27 19:52:08.597 E  Khizana[60183:214dc] [com.apple.libsqlite3:logging-persist] cannot open file at line 49455 of [1b37c146ee]
+2026-12-27 19:52:08.597 E  Khizana[60183:214dc] [com.apple.libsqlite3:logging-persist] os_unix.c:49455: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 19:52:08.847 E  Khizana[60183:214e9] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:52:08.773 F  Khizana[60183:214fd] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:52:08.772 E  Khizana[60183:214fd] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:52:08.773 E  Khizana[60183:214fd] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:52:14.061 E  Khizana[60356:21700] [com.apple.libsqlite3:logging-persist] cannot open file at line 49455 of [1b37c146ee]
+2026-12-27 19:52:14.061 E  Khizana[60356:21700] [com.apple.libsqlite3:logging-persist] os_unix.c:49455: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 19:52:14.375 F  Khizana[60356:21715] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:52:14.374 E  Khizana[60356:21715] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:52:14.375 E  Khizana[60356:21715] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:52:14.415 E  Khizana[60356:2176b] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
