@@ -10,3 +10,14 @@ ENDPOINT NOISE SLOW_TAP count memoryLine noteCall noteError noteExits noteMemory
 {"book":4,"fallbacks":[{"kind":"no_headings","part":1}],"headings":0,"pages":6,"parts":1,"skipped":[]}
 NEVER: return !!document.querySelector(".pdfpane canvas")
 == a PDF in the hand: reader | tabs 1 | page 0 | pdf | a tip | keys true | box -
+== ⌘T: library | tabs 2 | page 0 | keys true | box -
+== ⌃⇧Tab: reader | tabs 2 | page 0 | pdf | keys true | box -
+== ⌃Tab: library | tabs 2 | page 0 | keys true | box -
+== ⌘W: reader | tabs 1 | page 0 | pdf | keys true | box -
+== ⌘F over the PDF: reader | tabs 1 | page 0 | pdf | keys true | box reader
+== the PDF alone: reader | tabs 1 | page 0 | pdf alone | keys true | box -
+== ⌘F: reader | tabs 1 | page 0 | pdf | keys true | box reader
+== ⌘[ over the PDF: reader | tabs 2 | page 0 | a tip | keys true | box -
+true
+== a tip: reader | tabs 2 | page 0 | a tip | keys true | box -
+== ⌘F under a tip: reader | tabs 2 | page 0 | keys true | box reader
