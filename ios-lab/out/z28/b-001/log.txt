@@ -323,3 +323,5 @@ memory: Khizana [62048]: 64-bit    Footprint: 71 MB (16384 bytes per page)     p
 == notemenu
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10489 ms)
 ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5698 ms)
+ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (16211 ms)
+ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11733 ms)
