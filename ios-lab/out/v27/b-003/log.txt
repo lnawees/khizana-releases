@@ -165,3 +165,8 @@ FAIL its lines: {"lines":0,"stretched":0,"joins":true,"w":[79.58984375,79.589843
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:كتاب من أربعين صفحة مؤلف ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٠","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ✓","fitpage:صفحة كاملة "]} (23 ms)
 ok   down slowly: {"frames":123,"worst":78,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (2114 ms)
 ok   down with a flick: {"frames":201,"worst":55,"late":4,"from":277,"to":1985,"back":0,"backBy":0,"big":[]} (3408 ms)
+ok   and five more, one after the other: {"frames":474,"worst":97,"late":19,"from":1985,"to":12788,"back":0,"backBy":0,"big":[]} (8507 ms)
+ok   where: ? | كتاب من أربعين صفحة 1 Page 1, line 1: every letter of it as  (351 ms)
+ok   up with flicks: nothing jumps: {"frames":503,"worst":129,"late":20,"from":12788,"to":1438,"back":0,"backBy":0,"big":[]} (9708 ms)
+ok   at rest nothing moves: [["Page 2, line 3: every letter o",105],["Page 2, line 3: every letter o",105]] (1526 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (3203 ms)
