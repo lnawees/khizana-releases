@@ -124,7 +124,7 @@ export class Device {
   front() { sim('launch', this.udid, APP); }
   /** Turned «PORTRAIT» or «LANDSCAPE», and the page as wide or as tall as that. */
   async turn(o) {
-    const side = o === 'LANDSCAPE', want = `return ${side ? 'innerWidth > innerHeight' : 'innerWidth < innerHeight'}`, said = [];
+    const side = o === 'LANDSCAPE', want = `return innerWidth ${side ? '>' : '<='} Math.min(screen.width, screen.height) + 8`, said = [];
     const ways = [() => this.ask('POST', `${this.s}/orientation`, { orientation: o }), () => this.ask('POST', `${this.s}/rotation`, { x: 0, y: 0, z: side ? 90 : 0 }), () => this.ask('POST', `${this.s}/rotation`, { x: 0, y: 0, z: side ? 270 : 0 })];
     for (const [i, w] of ways.entries()) {
       try { await w(); } catch (e) { said.push(`${i}: ${e.message.slice(0, 120)}`); }
