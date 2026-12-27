@@ -8,3 +8,8 @@ FAILED Cannot access '$app' before initialization. module code@tauri://localhost
 == a word and Enter: FAILED Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:87:5
 FAILED Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:87:5
 == a book: FAILED Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:87:5
+the word: FAILED null is not an object (evaluating '(document.querySelector("article.paper [data-text]") || document.querySelector("article.paper")).innerText') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:30:55
+== ⌘F: FAILED Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:87:5
