@@ -74,3 +74,15 @@ ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for
      from 13319: 1 f 13319 vv0 head0 page-13263 14442 | 456 click 13319 vv0 head0 page-13263 14442 | 528 scroll 0 vv0 head0 page0 1123 | 529 scroll 0 vv0 head0 page0 1123 | 619 scroll 0 vv0 head0 page0 1123 | 691 scroll 0 vv0 head0 page0 1123 | 984 scroll 0 vv0 head0 page0 1123 -> reader
      from 13319: 0 f 13319 vv0 head0 page-13263 14442 | 2061 click 13319 vv0 head0 page-13263 14442 | 2140 scroll 0 vv0 head0 page0 1123 | 2141 scroll 0 vv0 head0 page0 1123 | 2589 scroll 0 vv0 head0 page0 1123 -> reader
 ok   the window closed, «كتبي» far down, then a book, and back: 1 of 3 with the head out of sight for a frame (20639 ms)
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 350 click 2400 vv0 head0 page-2344 12393 | 393 scroll 420 vv0 head0 page-362 1969 -> library
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 298 click 2400 vv0 head0 page-2344 12393 | 341 scroll 420 vv0 head0 page-362 1969 -> library
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 1964 click 2400 vv0 head0 page-2344 12393 | 2020 scroll 420 vv0 head0 page-362 1969 -> library
+ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (20790 ms)
+     from 333: 0 f 333 vv0 head0 page-277 2593 | 246 click 333 vv0 head0 page-277 2593 | 250 scroll 0 vv0 head0 page56 2593 -> settings
+     from 333: 1 f 333 vv0 head0 page-277 2593 | 225 click 333 vv0 head0 page-277 2593 | 228 scroll 0 vv0 head0 page56 2593 -> settings
+     from 333: 0 f 333 vv0 head0 page-277 2593 | 1758 click 333 vv0 head0 page-277 2593 | 1764 scroll 0 vv0 head0 page56 2593 -> settings
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (15150 ms)
+ok   as it was: home (123 ms)
+all well
+memory: Khizana [93268]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [93644]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== liststay
