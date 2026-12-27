@@ -7,13 +7,14 @@ import { P, BOOKS, NOTES } from './longs.mjs';
 
 const HEAD = `const key = (e) => e.dataset.row || e.dataset.kv || e.textContent.trim(), y0 = document.querySelector('header.top').getBoundingClientRect().bottom, y = (e) => Math.round(10 * (e.getBoundingClientRect().top - y0)) / 10,
   all = () => { const l = [...document.querySelectorAll('main [data-row], main [data-kv]')]; return l.length ? l : [...document.querySelectorAll('main *')].filter((e) => !e.childElementCount && e.textContent.trim().length > 3).filter((e, i, l) => l.filter((x) => x.textContent.trim() === e.textContent.trim()).length === 1); };`;
-const REST = `for (let k = -1, i = 0; i < 40 && k !== scrollY; i++) { k = scrollY; await nap(260); }`;
+// (at rest: the same place read six times over, a throw's last points come slowly, and late to a page that is busy)
+const REST = `for (let k = -1, i = 0, same = 0; i < 60 && same < 6; i++) { same = k === scrollY ? same + 1 : 0; k = scrollY; await nap(200); }`;
 export default (d) => {
   const at = (k) => d.js(`${P} ${REST} ${HEAD} const l = all(), k = ${JSON.stringify(k ?? null)}, e = l.find((e) => e.getClientRects().length && (k ? key(e) === k : y(e) >= 0)); return e ? [key(e), y(e), Math.round(scrollY), l.indexOf(e)] : null;`);
   const list = (what, code, books) => [what, async () => {
     const [w, h] = await d.js(`${P} ${BOOKS} ${code} await nap(900); return [innerWidth, innerHeight];`);
     for (let i = 0; i < 4; i++) await d.draw([[w / 2, h * 0.8], [w / 2 + 4, h * 0.25, 70]]);
-    await nap(2600); const was = await at(), said = [`at the head ${was}`], bad = [];
+    await nap(3200); const was = await at(), said = [`at the head ${was}`], bad = [];
     const look = async (how, off) => { const now = await at(was[0]), by = now ? Math.round(10 * (now[1] - was[1])) / 10 : null; said.push(`${how} ${by ?? 'gone'} (${now?.slice(1)})`); if (by == null || Math.abs(by) > off) bad.push(how); };
     await d.turn(w < h ? 'LANDSCAPE' : 'PORTRAIT'); await nap(2200); await look('turned', books == null ? 40 : 3); await d.shot(`stay-${what.length}`);
     await d.turn(w < h ? 'PORTRAIT' : 'LANDSCAPE'); await nap(2200); await look('turned back', 1.5);
