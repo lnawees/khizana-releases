@@ -26,3 +26,21 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
 18:24:23 the page as it is, an edge {"ready":"complete","load":587,"open":[],"n":43,"wait":[]}
+18:24:33    → "NOT DONE in 10000 ms"
+18:24:33     {"ready":"complete","load":587,"open":[],"n":43,"wait":[]}
+Segmentation fault 
+18:24:33 12-27 18:24:11.891   573   594 I ActivityManager: Killing 10469:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0a209i6 (adj 0): isolated not needed
+12-27 18:24:13.248 10622 10622 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-27 18:24:13.998 10635 10635 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Dr49JLrT13d9bkZXkQq7eQ==/com.google.android.webview-QPrVWlSW9tHKee-Q9xzjUw==/WebViewGoogle.apk): ok
+12-27 18:24:14.067   573  2653 I ActivityManager: Start proc 10677:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i7 for  {org.khizanalibrary.app.test/org.chromium.content.app.SandboxedProcessService0:0}
+12-27 18:24:14.101 10677 10677 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:24:43 two small pages {"ready":"complete","load":484,"open":[],"n":43,"wait":[]}
