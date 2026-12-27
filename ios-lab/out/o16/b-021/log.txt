@@ -4,3 +4,49 @@ ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (9313 ms)
 ok   «كتبي» as covers: at the head 50116,229,11304,116 | turned 0 (229,9582,116) | turned back 0 (229,11304,116) | three books came over it 0 (229,11304,119) | two on their way 0 (229,11722,119) | and none of it 0 (229,11304,116) (49520 ms)
 ok   «كتبي» as a list: at the head 50147,42,11796,147 | turned 0 (42,11226,147) | turned back 0 (42,11796,147) | three books came over it 0 (42,12036,150) | two on their way 0 (42,12247,150) | and none of it 0 (42,11796,147) (51165 ms)
 ok   «ملاحظاتي»: at the head 50001:7091,0,11797,91 | turned 0 (0,11763,91) | turned back 0 (0,11797,91) (28581 ms)
+FAIL the settings: moved: turned | at the head استعادة نسخة احتياطية,37,1944,48 | turned 387 (424,1362,48) | turned back 0 (37,1944,48)
+ok   closed: 2 (1107 ms)
+1 failed
+memory: Khizana [98223]: 64-bit    Footprint: 110 MB (4096 bytes per page)     phys_footprint: 110 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [98312]: 64-bit    Footprint: 112 MB (4096 bytes per page) 
+02:05:35.742 ["resize","810x1060"]
+02:05:42.234 ["resize","810x790"]
+02:05:57.965 ["resize","810x1060"]
+02:06:04.080 ["resize","810x790"]
+02:08:42.256 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:09:12.213 ["resize","810x1060"]
+02:09:19.321 ["resize","810x790"]
+02:10:00.701 ["resize","810x1060"]
+02:10:06.914 ["resize","810x790"]
+02:10:41.048 ["resize","810x1060"]
+02:10:47.904 ["resize","810x790"]
+02:11:03.437 ["resize","810x1060"]
+02:11:10.117 ["resize","810x790"]
+02:11:23.203 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:11:36.959 ["resize","810x1060"]
+02:11:40.359 ["resize","810x790"]
+02:12:14.293 ["resize","810x1060"]
+02:12:19.732 ["resize","810x790"]
+02:13:03.216 ["resize","810x1060"]
+02:13:08.448 ["resize","810x790"]
+02:13:19.300 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:13:49.257 ["resize","810x1060"]
+02:13:57.233 ["resize","810x790"]
+02:14:49.479 ["resize","810x1060"]
+02:14:59.017 ["resize","810x790"]
+02:15:33.839 ["resize","810x1060"]
+02:15:41.401 ["resize","810x790"]
+02:15:58.647 ["resize","810x1060"]
+02:16:07.360 ["resize","810x790"]
+02:16:23.802 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:19:01.526 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:23:13.261 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 16_4 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1080x790 screen 810x1080 dpr 2 vv 1","visible","null"]
+02:23:42.557 ["resize","810x1060"]
+02:23:51.276 ["resize","810x790"]
+02:24:36.309 ["resize","810x1060"]
+02:24:43.881 ["resize","810x790"]
+02:25:15.159 ["resize","810x1060"]
+02:25:20.871 ["resize","810x790"]
+02:25:35.776 ["resize","810x1060"]
+02:25:41.101 ["resize","810x790"]
+== turnevents
+ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (8751 ms)
