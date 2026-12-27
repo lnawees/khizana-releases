@@ -10,3 +10,5 @@ ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-to
 ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت "] (6440 ms)
 ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (10132 ms)
 all well
+memory: Khizana [14989]: 64-bit    Footprint: 124 MB (4096 bytes per page)     phys_footprint: 124 MB     phys_footprint_peak: 138 MB com.apple.WebKit.WebContent [15040]: 64-bit    Footprint: 72 MB (4096 bytes per page) 
+== home
