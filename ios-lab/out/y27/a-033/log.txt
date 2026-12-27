@@ -4,3 +4,13 @@ all well
 memory: Khizana [13664]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 63 MB com.apple.WebKit.WebContent [13975]: 64-bit    Footprint: 71 MB (16384 bytes per page) 
 == opening
 ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (10215 ms)
+     from 359: 0 f 359 vv0 head0 page-301 1900 | 944 click 359 vv0 head0 page-301 1900 | 972 scroll 0 vv0 head0 page56 1123
+     from 359: 0 f 359 vv0 head0 page-301 1900 | 208 click 359 vv0 head0 page-301 1900 | 292 scroll 0 vv0 head0 page56 1123
+     from 359: 0 f 359 vv0 head0 page-301 1900 | 1763 click 359 vv0 head0 page-301 1900 | 1844 scroll 0 vv0 head0 page56 1123 | 1908 scroll 359 vv359 head-359 page-303 1123 | 1925 scroll 0 vv0 head0 page56 1123
+ok   a tool from the home page: 1 of 3 with the head out of sight for a frame (14865 ms)
+     from 239: 0 f 239 vv0 head0 page-181 1900 | 216 click 239 vv0 head0 page-181 1900 | 248 scroll 0 vv0 head0 page56 1123 | 278 scroll 239 vv239 head-239 page-183 1123 | 294 scroll 0 vv0 head0 page56 1123
+     from 239: 0 f 239 vv0 head0 page-181 1900 | 185 click 239 vv0 head0 page-181 1900 | 191 scroll 0 vv0 head0 page56 1123 | 225 scroll 239 vv239 head-239 page-183 1123 | 242 scroll 0 vv0 head0 page56 1123
+     from 239: 0 f 239 vv0 head0 page-181 1900 | 1700 click 239 vv0 head0 page-181 1900 | 1707 scroll 0 vv0 head0 page56 1123 | 1727 scroll 239 vv239 head-239 page-183 1123 | 1747 scroll 0 vv0 head0 page56 1123
+ok   the tools' page from the home page: 3 of 3 with the head out of sight for a frame (14054 ms)
+FAIL «الكتب» far down, then a book: page: undefined is not an object (evaluating 'act('allbooks').catch') @
+@tauri://localhost/js/lab-hook.js:23:55
