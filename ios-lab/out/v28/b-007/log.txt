@@ -16,3 +16,5 @@ all well
 memory: Khizana [40058]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 92 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [40100]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == pressbox
 ok   the tool: ["press","work","book",1,1180,763,"touchsel paper-grey android ios has-rail wbar"] (11515 ms)
+ok   its names: [[["prmeta",366,195,237,[]],763,0],[["prmeta",366,238,280,[]],763,0]] (16748 ms)
+ok   and the book again: [[[0,0,"none"],[261,613,"block"]],763,0] (3435 ms)
