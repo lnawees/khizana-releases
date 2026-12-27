@@ -287,3 +287,8 @@ ok   half a second later: {"widths":[820,860],"before":48.66,"first":48.66,"end"
 ok   and back, going up: {"widths":[860,820],"before":47.09,"first":47.12,"end":47.12,"far":[47.12,0],"speed":-0.62,"frames":241} (8422 ms)
 ok   a second and a half later: {"widths":[820,860],"before":52.53,"first":52.52,"end":52.52,"far":[52.52,0],"speed":0.2,"frames":325} (9552 ms)
 ok   and back: {"widths":[860,820],"before":50.86,"first":50.87,"end":50.87,"far":[50.87,0],"speed":-0.09,"frames":340} (10594 ms)
+ok   at rest: {"widths":[820,860],"before":55.08,"first":55.12,"end":55.12,"far":[55.12,0],"speed":0,"frames":548} (13857 ms)
+ok   and back at rest: {"widths":[860,820],"before":56.94,"first":56.85,"end":56.85,"far":[56.85,0],"speed":0,"frames":550} (13646 ms)
+all well
+memory: Khizana [81015]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [81057]: 64-bit    Footprint: 135 MB (16384 bytes per page) 
+== typed
