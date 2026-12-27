@@ -77,3 +77,11 @@ ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (1
 ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14073 ms)
 FAIL «الكتب» far down, then a book: page: undefined is not an object (evaluating 'act('allbooks').catch') @
 @tauri://localhost/js/lab-hook.js:23:55
+     from 663: 0 f 663 vv0 head38 page-561 1426 | 219 click 663 vv0 head38 page-561 1426 | 403 scroll 0 vv0 head38 page102 763 | 404 scroll 0 vv0 head38 page102 763 | 404 scroll 0 vv0 head38 page102 763 | 404 scroll 0 vv0 head38 page102 763
+     from 663: 0 f 663 vv0 head38 page-561 1426 | 216 click 663 vv0 head38 page-561 1426 | 283 scroll 0 vv0 head38 page102 763 | 284 scroll 0 vv0 head38 page102 763 | 385 scroll 663 vv663 head-625 page-561 763 | 402 scroll 0 vv0 head38 page102 763
+     from 663: 0 f 663 vv0 head38 page-561 1426 | 1714 click 663 vv0 head38 page-561 1426 | 1791 scroll 0 vv0 head38 page102 763 | 1792 scroll 0 vv0 head38 page102 763 | 1906 scroll 663 vv663 head-625 page-561 763 | 1926 scroll 0 vv0 head38 page102 763
+ok   the window closed, «كتبي» far down, then a book, and back: 2 of 3 with the head out of sight for a frame (15395 ms)
+ok   as it was: home (203 ms)
+1 failed
+memory: Khizana [18971]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 91 MB com.apple.WebKit.WebContent [19091]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
+== up
