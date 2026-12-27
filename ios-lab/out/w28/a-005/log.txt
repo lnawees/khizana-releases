@@ -1,3 +1,36 @@
     Old16 (984BF0C3-8326-4E26-BBC8-9AAE4A18264A) (Shutdown) 
     Old17 (052D4C30-3CAA-4F96-88C5-02859BED849E) (Shutdown) 
 pad: Old16 16.4 984BF0C3-8326-4E26-BBC8-9AAE4A18264A
+Device already booted, nothing to do.
+
+
+real	0m36.297s
+user	0m0.193s
+sys	0m0.208s
+ 8:17  up  1:03, 1 user, load averages: 11.99 19.57 21.50
+com.facebook.WebDriverAgentRunner.xctrunner: 70930
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 07:21:35",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.4",
+      "version" : "16.4"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "16.4",
+      "ip" : "192.168.64.7"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+== tooltap
