@@ -1,25 +1,29 @@
-13:45:04 Android 14 userdebug Physical size: 1080x2400 Physical density: 420
+14:01:27 Android 14 userdebug Physical size: 1080x2400 Physical density: 420
 Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 2622 ms
+Install command complete in 2729 ms
 Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 1392 ms
-13:45:19 bind 
-13:45:19 providers   [29] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
-  [30] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
-  [31] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
-  [32] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
-13:45:24 AdiyaWidget 387 200 bound true
-13:45:24 ReadWidget 387 130 bound true
-13:45:24 PinsWidget 387 210 bound true
-13:45:24 SearchWidget 387 60 bound true
-13:45:25 shot 0-before
-13:45:25 ok: before
+Install command complete in 623 ms
+14:01:39 bind 
+14:01:39 providers   [30] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+  [31] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
+  [32] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
+  [33] provider ProviderId{user:0, app:10192, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
+14:01:43 AdiyaWidget 387 200 bound true
+14:01:43 ReadWidget 387 130 bound true
+14:01:43 PinsWidget 387 210 bound true
+14:01:43 SearchWidget 387 60 bound true
+14:01:43 AdiyaWidget 387 200 bound true
+14:01:43 ReadWidget 387 130 bound true
+14:01:43 PinsWidget 387 210 bound true
+14:01:43 SearchWidget 387 60 bound true
+14:01:44 shot 0-before
+14:01:44 ok: before
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -28,12 +32,12 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-13:45:34 shot 1-first-start
+14:01:53 shot 1-first-start
 SELinux: Loaded file context from:
 		/system/etc/selinux/plat_file_contexts
 		/system_ext/etc/selinux/system_ext_file_contexts
 		/vendor/etc/selinux/vendor_file_contexts
-13:45:39 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
+14:01:59 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -42,15 +46,15 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-13:46:00 shot 2-khizana
-13:46:00 files total 52
-drwxrwx--x  3 u0_a192 u0_a192 4096 2026-12-27 16:45 .
-drwx------ 11 u0_a192 u0_a192 4096 2026-12-27 16:45 ..
--rw-------  1 u0_a192 u0_a192  573 2026-12-27 16:45 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
--rw-------  1 u0_a192 u0_a192    0 2026-12-27 16:45 generatefid.lock
--rw-------  1 u0_a192 u0_a192   24 2026-12-27 16:45 profileInstalled
--rw-------  1 u0_a192 u0_a192    8 2026-12-27 16:45 profileinstaller_profileWrittenFor_lastUpdateTime.dat
-drwx------  2 u0_a192 u0_a192 4096 2026-12-27 16:45 widgets
+14:02:19 shot 2-khizana
+14:02:19 files total 52
+drwxrwx--x  3 u0_a192 u0_a192 4096 2026-12-27 17:01 .
+drwx------ 11 u0_a192 u0_a192 4096 2026-12-27 17:01 ..
+-rw-------  1 u0_a192 u0_a192  573 2026-12-27 17:01 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a192 u0_a192    0 2026-12-27 17:01 generatefid.lock
+-rw-------  1 u0_a192 u0_a192   24 2026-12-27 17:01 profileInstalled
+-rw-------  1 u0_a192 u0_a192    8 2026-12-27 17:01 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a192 u0_a192 4096 2026-12-27 17:02 widgets
 /data/data/org.khizanalibrary.app.test/files/widgets
 /data/data/org.khizanalibrary.app.test/files/widgets/pkaii99gl0d9.jpg
 /data/data/org.khizanalibrary.app.test/files/widgets/state.json
@@ -68,71 +72,74 @@ drwx------  2 u0_a192 u0_a192 4096 2026-12-27 16:45 widgets
 /data/data/org.khizanalibrary.app.test/files/widgets/txdu7xcgoq9.jpg
 /data/data/org.khizanalibrary.app.test/files/widgets/uxnlm51i8evx.jpg
 
-13:46:00 ok: seed
+14:02:19 ok: seed
 Warning: Activity not started, its current task has been brought to the front
-13:46:06 shot 3-four-live
-13:46:10 AdiyaWidget 387 200 bound true
-13:46:10 ReadWidget 387 130 bound true
-13:46:10 PinsWidget 387 210 bound true
-13:46:10 SearchWidget 387 60 bound true
-13:46:11 shot 3-four
-13:46:11 bars mStatusBar=Window{74bece7 u0 StatusBar}
-13:46:11 ok: four
-13:46:16 AdiyaWidget 187 200 bound true
-13:46:16 ReadWidget 187 200 bound true
-13:46:16 PinsWidget 187 200 bound true
-13:46:16 SearchWidget 187 200 bound true
-13:46:16 AdiyaWidget 120 110 bound true
-13:46:16 SearchWidget 240 110 bound true
-13:46:16 AdiyaWidget 187 90 bound true
-13:46:16 ReadWidget 187 90 bound true
-13:46:16 shot 4-small
-13:46:21 AdiyaWidget 387 400 bound true
-13:46:21 PinsWidget 387 330 bound true
-13:46:22 shot 4-large
-13:46:26 SearchWidget 387 170 bound true
-13:46:26 ReadWidget 387 210 bound true
-13:46:26 AdiyaWidget 387 300 bound true
-13:46:27 shot 4-wide
-13:46:27 ok: sizes
-13:46:30 ok: ui
-13:46:34 AdiyaWidget 387 200 bound true
-13:46:34 ReadWidget 387 130 bound true
-13:46:34 PinsWidget 387 210 bound true
-13:46:34 SearchWidget 387 60 bound true
-13:46:36 top 128
+14:02:26 shot 3-four-live
+14:02:30 AdiyaWidget 387 200 bound true
+14:02:30 ReadWidget 387 130 bound true
+14:02:30 PinsWidget 387 210 bound true
+14:02:30 SearchWidget 387 60 bound true
+14:02:31 shot 3-four
+Failed to write while dumping service window: Broken pipe
+14:02:31 bars mStatusBar=Window{2332b86 u0 StatusBar}
+14:02:31 ok: four
+14:02:35 AdiyaWidget 187 200 bound true
+14:02:35 ReadWidget 187 200 bound true
+14:02:35 PinsWidget 187 200 bound true
+14:02:35 SearchWidget 187 200 bound true
+14:02:35 AdiyaWidget 120 110 bound true
+14:02:35 SearchWidget 240 110 bound true
+14:02:35 AdiyaWidget 187 90 bound true
+14:02:35 ReadWidget 187 90 bound true
+14:02:36 shot 4-small
+14:02:41 AdiyaWidget 387 400 bound true
+14:02:41 PinsWidget 387 330 bound true
+14:02:41 shot 4-large
+14:02:46 SearchWidget 387 170 bound true
+14:02:46 ReadWidget 387 210 bound true
+14:02:46 AdiyaWidget 387 300 bound true
+14:02:47 shot 4-wide
+14:02:47 ok: sizes
+14:02:49 ok: ui
+14:02:53 AdiyaWidget 387 200 bound true
+14:02:53 ReadWidget 387 130 bound true
+14:02:53 PinsWidget 387 210 bound true
+14:02:53 SearchWidget 387 60 bound true
+14:02:55 top 128
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:46:46 PRESS adiya-wall {"head":["أعمال هذا اليوم","أعمال يوم الأحد","أعمال شهر رجب"],"focus":"BODY","text":"أعمال هذا اليوم ١ الأحد ١٧ رجب ١٤٤٨هـ يوم الأحد شهر رجب أعمال يوم الأحد ١ دعاء يوم الأحد بِسْمِ الله الرَّحْمنِ الرَّحِيمِ بِسْمِ الله الَّذِي لا أَرْجو إِلاّ ف"}
-13:46:46 shot 5-adiya-wall
+14:03:05 PRESS adiya-wall {"head":["أعمال هذا اليوم","أعمال يوم الأحد","أعمال شهر رجب"],"focus":"BODY","text":"أعمال هذا اليوم ١ الأحد ١٧ رجب ١٤٤٨هـ يوم الأحد شهر رجب أعمال يوم الأحد ١ دعاء يوم الأحد بِسْمِ الله الرَّحْمنِ الرَّحِيمِ بِسْمِ الله الَّذِي لا أَرْجو إِلاّ ف"}
+14:03:06 shot 5-adiya-wall
 Warning: Activity not started, its current task has been brought to the front
-13:46:57 PRESS adiya-first {"head":["الرابع والعشرون من رجب","أعمال الليلة الرابعة والعشرون من رجب","أعمال اليوم الرابع والعشرون من رجب"],"focus":"BODY","text":"الرابع والعشرون من رجب ١ شهر رجب أعمال الليلة الرابعة والعشرون من رجب فتح خيبر اليوم الرابع والعشرون من رجب من إقبال الأعمال ١ صلاة الليلة الرابعة والعشرين ومن "}
-13:46:57 shot 5-adiya-first
+14:03:16 PRESS adiya-first {"head":["الرابع والعشرون من رجب","أعمال الليلة الرابعة والعشرون من رجب","أعمال اليوم الرابع والعشرون من رجب"],"focus":"BODY","text":"الرابع والعشرون من رجب ١ شهر رجب أعمال الليلة الرابعة والعشرون من رجب فتح خيبر اليوم الرابع والعشرون من رجب من إقبال الأعمال ١ صلاة الليلة الرابعة والعشرين ومن "}
+14:03:16 shot 5-adiya-first
 Warning: Activity not started, its current task has been brought to the front
-13:47:07 PRESS adiya-button {"head":["أعمال هذا اليوم","أعمال يوم الأحد","أعمال شهر رجب"],"focus":"BODY","text":"أعمال هذا اليوم ١ الأحد ١٧ رجب ١٤٤٨هـ يوم الأحد شهر رجب أعمال يوم الأحد ١ دعاء يوم الأحد بِسْمِ الله الرَّحْمنِ الرَّحِيمِ بِسْمِ الله الَّذِي لا أَرْجو إِلاّ ف"}
-13:47:07 shot 5-adiya-button
+14:03:26 PRESS adiya-button {"head":["أعمال هذا اليوم","أعمال يوم الأحد","أعمال شهر رجب"],"focus":"BODY","text":"أعمال هذا اليوم ١ الأحد ١٧ رجب ١٤٤٨هـ يوم الأحد شهر رجب أعمال يوم الأحد ١ دعاء يوم الأحد بِسْمِ الله الرَّحْمنِ الرَّحِيمِ بِسْمِ الله الَّذِي لا أَرْجو إِلاّ ف"}
+14:03:26 shot 5-adiya-button
 Warning: Activity not started, its current task has been brought to the front
-13:47:17 PRESS read {"head":[],"focus":"BODY","text":"كفاية الأصول الآخوند الخراساني ١ الفهرس علاماتي لا يوجد فهرس لهذا الكتاب. كفاية الأصول ١ بسم الله الرحمن الرحيم. الحمد لله رب العالمين، نص الصفحة ١ من الكتاب. ٢"}
-13:47:17 shot 5-read
+14:03:37 PRESS read {"head":[],"focus":"BODY","text":"كفاية الأصول الآخوند الخراساني ١ الفهرس علاماتي لا يوجد فهرس لهذا الكتاب. كفاية الأصول ١ بسم الله الرحمن الرحيم. الحمد لله رب العالمين، نص الصفحة ١ من الكتاب. ٢"}
+14:03:37 shot 5-read
 Warning: Activity not started, its current task has been brought to the front
-13:47:28 PRESS pin {"head":[],"focus":"BODY","text":"السور الأجزاء علاماتي ١ سُورَةُ الفَاتِحَةِ مكية، ٧ آيات ١ ٢ سُورَةُ البَقَرَةِ مدنية، ٢٨٦ آية ٢ ٣ سُورَةُ آلِ عِمْرَانَ مدنية، ٢٠٠ آية ٥٠ ٤ سُورَةُ النِّسَاءِ"}
-13:47:28 shot 5-pin
+14:03:47 PRESS pin {"head":[],"focus":"BODY","text":"السور الأجزاء علاماتي ١ سُورَةُ الفَاتِحَةِ مكية، ٧ آيات ١ ٢ سُورَةُ البَقَرَةِ مدنية، ٢٨٦ آية ٢ ٣ سُورَةُ آلِ عِمْرَانَ مدنية، ٢٠٠ آية ٥٠ ٤ سُورَةُ النِّسَاءِ"}
+14:03:47 shot 5-pin
 Warning: Activity not started, its current task has been brought to the front
-13:47:38 PRESS search {"head":[],"focus":"INPUT","text":"السور الأجزاء علاماتي ١ سُورَةُ الفَاتِحَةِ مكية، ٧ آيات ١ ٢ سُورَةُ البَقَرَةِ مدنية، ٢٨٦ آية ٢ ٣ سُورَةُ آلِ عِمْرَانَ مدنية، ٢٠٠ آية ٥٠ ٤ سُورَةُ النِّسَاءِ"}
-13:47:38 shot 5-search
-13:47:38 ok: presses
-13:47:42 AdiyaWidget 387 200 bound true
-13:47:42 ReadWidget 387 130 bound true
-13:47:42 PinsWidget 387 210 bound true
-13:47:42 SearchWidget 387 60 bound true
-13:47:55 COLD cold-button {"head":["أعمال هذا اليوم","أعمال يوم الأحد","أعمال شهر رجب"],"focus":"BODY","text":"أعمال هذا اليوم ١ الأحد ١٧ رجب ١٤٤٨هـ يوم الأحد شهر رجب أعمال يوم الأحد ١ دعاء يوم الأحد بِسْمِ الله الرَّحْمنِ الرَّحِيمِ بِسْمِ الله الَّذِي لا أَرْجو إِلاّ ف"}
-13:47:55 shot 6-cold-button
-13:47:59 AdiyaWidget 387 200 bound true
-13:47:59 ReadWidget 387 130 bound true
-13:47:59 PinsWidget 387 210 bound true
-13:47:59 SearchWidget 387 60 bound true
-13:48:12 COLD cold-search {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"INPUT","text":"كل الكتب ١ تابع القراءة القرآن الكريم ص ١ تابع القراءة وكنت تقرأ أيضاً كفاية الأصول ص ٥ · اليوم معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب ا"}
-13:48:12 shot 6-cold-search
-13:48:12 ok: cold
+14:03:57 PRESS search {"head":[],"focus":"INPUT","text":"السور الأجزاء علاماتي ١ سُورَةُ الفَاتِحَةِ مكية، ٧ آيات ١ ٢ سُورَةُ البَقَرَةِ مدنية، ٢٨٦ آية ٢ ٣ سُورَةُ آلِ عِمْرَانَ مدنية، ٢٠٠ آية ٥٠ ٤ سُورَةُ النِّسَاءِ"}
+14:03:58 shot 5-search
+14:03:58 ok: presses
+14:04:02 AdiyaWidget 387 200 bound true
+14:04:02 ReadWidget 387 130 bound true
+14:04:02 PinsWidget 387 210 bound true
+14:04:02 SearchWidget 387 60 bound true
+14:04:05 running ! Command failed: adb shell pidof org.khizanalibrary.app.test
+14:04:15 COLD cold-button {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة القرآن الكريم ص ١ من ٦٠٤ تابع القراءة وكنت تقرأ أيضاً كفاية الأصول ص ٥ · اليوم معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان "}
+14:04:16 shot 6-cold-button
+14:04:20 AdiyaWidget 387 200 bound true
+14:04:20 ReadWidget 387 130 bound true
+14:04:20 PinsWidget 387 210 bound true
+14:04:20 SearchWidget 387 60 bound true
+14:04:23 running ! Command failed: adb shell pidof org.khizanalibrary.app.test
+14:04:34 COLD cold-search {"head":["الكتب المثبّتة","موصى به","الأدوات العلمية"],"focus":"BODY","text":"كل الكتب ١ تابع القراءة القرآن الكريم ص ١ من ٦٠٤ تابع القراءة وكنت تقرأ أيضاً كفاية الأصول ص ٥ · اليوم معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان "}
+14:04:34 shot 6-cold-search
+14:04:34 ok: cold
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -141,11 +148,11 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-13:48:30 AdiyaWidget 387 200 bound true
-13:48:30 ReadWidget 387 130 bound true
-13:48:30 PinsWidget 387 210 bound true
-13:48:30 SearchWidget 387 60 bound true
-13:48:30 shot 7-night-look
+14:05:00 AdiyaWidget 387 200 bound true
+14:05:00 ReadWidget 387 130 bound true
+14:05:00 PinsWidget 387 210 bound true
+14:05:00 SearchWidget 387 60 bound true
+14:05:00 shot 7-night-look
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -162,18 +169,20 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-13:48:46 ok: dark
-13:48:53 shot 8-menu
-13:49:00 shot 8-list
-13:49:14 shot 8-khizana
-13:49:17 shot 8-khizana-2
-13:49:21 shot 8-khizana-3
-13:49:21 ok: list
-13:49:25 AdiyaWidget 387 200 bound true
-13:49:25 ReadWidget 387 130 bound true
-13:49:25 PinsWidget 387 210 bound true
-13:49:25 SearchWidget 387 60 bound true
-13:49:25 alarms           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
+14:05:15 ok: dark
+14:05:23 shot 8-menu
+14:05:29 shot 8-list
+14:05:43 shot 8-khizana
+14:05:47 shot 8-khizana-2
+14:05:51 shot 8-khizana-3
+14:05:51 ok: list
+14:05:55 AdiyaWidget 387 200 bound true
+14:05:55 ReadWidget 387 130 bound true
+14:05:55 PinsWidget 387 210 bound true
+14:05:55 SearchWidget 387 60 bound true
+14:05:55 alarms     RTC #12: Alarm{1133e2f type 1 origWhen 1798381265000 whenElapsed 1207956 org.khizanalibrary.app.test}
+      tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN
+      operation=PendingIntent{97dfc3c: PendingIntentRecord{fe6ddc5 org.khizanalibrary.app.test broadcastIntent}}
           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
@@ -181,14 +190,14 @@ data="android.intent.category.LAUNCHER"
           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
           type=RTC tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN 
-13:49:31 shot 9-before-maghrib
-13:49:31 Sun Dec 27 16:50:05 +03 2026
+14:06:01 shot 9-before-maghrib
+14:06:01 Sun Dec 27 16:50:05 +03 2026
 
-13:49:36 shot 9-after-maghrib
-13:49:36 Sun Dec 27 17:30:05 +03 2026
+14:06:06 shot 9-after-maghrib
+14:06:06 Sun Dec 27 17:30:05 +03 2026
 
-13:49:42 shot 9-next-friday
-13:49:42 Fri Jan  1 17:30:05 +03 2027
+14:06:12 shot 9-next-friday
+14:06:12 Fri Jan  1 17:30:05 +03 2027
 
-13:49:42 ok: evening
-13:49:42 done
+14:06:12 ok: evening
+14:06:12 done
