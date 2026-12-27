@@ -141,3 +141,15 @@ ok   page by page: «التنزيلات», and back: {"view":"reader","into":-50
      {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (7995 ms)
 ok   another book over it, and back: {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false,"mid":1}
      {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (9486 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false}
+     {"view":"reader","into":-51,"id":8,"read":30,"page":30,"o":48,"y":107,"flow":true,"n":13,"w":750,"whole":false} (10131 ms)
+ok   chosen again in it: the words stay: {"view":"reader","into":-51,"id":8,"read":30,"page":30,"o":48,"y":107,"flow":true,"n":13,"w":750,"whole":false}
+     {"view":"reader","into":-50,"id":8,"read":30,"page":30,"o":48,"y":106,"flow":false,"n":1,"w":750,"whole":false} (3855 ms)
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","into":0,"id":8,"read":33,"page":33,"o":47,"y":63,"flow":false,"n":1,"w":750,"whole":true}
+     {"view":"reader","into":-61,"id":8,"read":33,"page":33,"o":47,"y":117,"flow":true,"n":13,"w":750,"whole":false} (8118 ms)
+ok   home: {"view":"library","into":null,"id":8,"read":33,"page":null,"y":null,"flow":true,"n":0,"w":750,"whole":false} (1133 ms)
+all well
+memory: Khizana [95760]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [95839]: 64-bit    Footprint: 128 MB (16384 bytes per page) 
+== liststay
+ok   Khizana: [750,364,"touchsel android ios phone ptr-top"] (5341 ms)
