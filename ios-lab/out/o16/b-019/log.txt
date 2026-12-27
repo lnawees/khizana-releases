@@ -296,3 +296,7 @@ ok   down slowly: {"frames":151,"worst":434,"late":4,"from":30,"to":312,"back":0
 ok   down with a flick: {"frames":222,"worst":201,"late":5,"from":312,"to":2116,"back":0,"backBy":0,"big":[]} (4379 ms)
 ok   and five more, one after the other: {"frames":757,"worst":936,"late":40,"from":2116,"to":13828,"back":0,"backBy":0,"big":[[83,318],[166,172],[167,250],[179,501],[286,168],[322,365]]} (21969 ms)
 ok   where: ? | كتاب معه نسخته 1 Page 1, line 1: every letter of it as sharp (1004 ms)
+ok   up with flicks: nothing jumps: {"frames":883,"worst":930,"late":60,"from":13828,"to":1813,"back":0,"backBy":0,"big":[[112,400],[248,515],[402,491],[551,249],[553,259],[587,354]]} (27578 ms)
+ok   at rest nothing moves: [["Page 2, line 11: every letter ",203],["Page 2, line 11: every letter ",203]] (1542 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios wbar fixed","touchsel android ios wbar fixed","touchsel android ios wbar fixed"] (8456 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
