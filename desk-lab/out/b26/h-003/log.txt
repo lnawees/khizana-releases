@@ -16,3 +16,21 @@ NEVER: const { S } = await import("/js/state.js"); return S.view === "reader" &&
 read online: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
 three swipes: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
 ←: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+a word looked for: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+no such key: comma
+⌘,: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+ended
+opened again: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+  21   E Khizana[42068:1cf91] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[42089] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  15   E Khizana[54383:23645] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[54393] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+  15   E Khizana[48903:20972] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[48920] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+   9   E Khizana[54383:235bf] [com.apple.SkyLight:default] WebContent[54393] Conn 0x0 is not a valid connection ID.
+   9   E Khizana[48903:208dc] [com.apple.SkyLight:default] WebContent[48920] Conn 0x0 is not a valid connection ID.
+   9   E Khizana[42068:1cea2] [com.apple.SkyLight:default] WebContent[42089] Conn 0x0 is not a valid connection ID.
+   9   Connection init failed at lookup with error 159 - Sandbox restriction
+   9   <string: 0x1f0af60b0> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+   9  
+   4   E Khizana[48903:208eb] [com.apple.TextInputUI:CandidateGeneration] containerToPush is nil, will not push anything to candidate receiver for request token: <private>
+   2   E Khizana[54383:235d2] [com.apple.appintents:Connection] Unable to get synchronousRemoteObjectProxy, error: Error Domain=NSCocoaErrorDomain Code=4097 "connection to service na
+   2   E Khizana[54383:235bf] [com.apple.CFPasteboard:general] WebContent[54393] Failed to set up CFPasteboardRef 'Apple CFPasteboard general'. Error: <dictionary: 0x1f0af5f70> { cou
+01:54:21
