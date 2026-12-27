@@ -63,3 +63,4 @@ ok   «Italic» of it: a note has none: ["no «Format»: قص, نسخ, لصق, �
 ok   the buttons over an iPad's keyboard: [[],["Bold",null,"p:والسطر الثالث هنا start"],["Underline",null,"p:والسطر الثالث هنا start"]] (15216 ms)
 ok   words pasted over chosen ones: ["والسطر","p:دليل قاطعالثالث هنا start"] (6213 ms)
 ok   two lines pasted at the end: ["pasted","ثم",["p:دليل قاطعالثالث هناسطر ملصق أول start","p:سطر ملصق ثان start"]] (6310 ms)
+ok   lines by the English keyboard's own return key: ["delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b",[true,true,true],7] (27551 ms)
