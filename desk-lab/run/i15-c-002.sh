@@ -1,0 +1,3 @@
+# a book of 650 pages stands at «جارٍ التصدير…»: what each of the two processes waits for
+for p in $(pgrep -f "Khizana.app/Khizana") $(pgrep -f com.apple.WebKit.WebContent) $(pgrep -f com.apple.WebKit.GPU); do echo "=== $p $(ps -o comm= -p $p | sed 's/.*\///') $(ps -o %cpu=,rss=,time= -p $p)"; sample $p 1 -file /tmp/s.txt >/dev/null 2>&1; grep -A60 "Thread_.*main-thread\|Thread_.*com.apple.main" /tmp/s.txt | cut -c1-170 | sed -n '1,60p'; done
+C=$(xcrun simctl get_app_container booted org.khizanalibrary.app data); ls -laR "$C/tmp" "$C/Library/Caches" 2>/dev/null | grep -i "pdf" | head -40; ls -la "$C/Documents" "$C/Library/Application Support" 2>/dev/null | head -20; find "$C" -name "export-*.pdf" -exec ls -la {} \; | awk '{print $5,$8,$NF}' | tail -30
