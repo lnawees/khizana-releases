@@ -14,8 +14,12 @@ const round = async (d, i, quick) => {
   await openAt(d, 6 + 3 * i); await nap(1800);
   const arrow = await d.js(ARROW); await nap(quick ? 120 : 1100);
   const a = await d.js(AT); await d.js(TAP()); await nap(1000);
-  const b = await d.js(AT); await d.js(TAP()); await nap(1000);
-  const c = await d.js(AT); return { arrow, a, b, c, stays: quick ? b[0] === c[0] : a[0] === c[0] && Math.abs(a[1] - c[1]) < 40 };
+  const b = await d.js(AT);
+  // (how long until it is at its size again, told by the page itself)
+  await d.js(`const b = document.querySelector('.pdfbody'), y = b.scrollTop, t0 = performance.now(); window.__back = 0; const f = () => { if (!document.querySelector('.pdfpages').style.transform && b.scrollTop !== y) window.__back = Math.round(performance.now() - t0); else if (performance.now() - t0 < 4000) setTimeout(f, 10); }; setTimeout(f, 30); ${TAP()}`);
+  for (let i = 0; i < 30 && !(await d.js('return window.__back')); i++) await nap(100);
+  await nap(400); const c = await d.js(AT), back = await d.js('return window.__back'); c.push(back);
+  return { arrow, a, b, c, stays: back > 0 && (quick ? b[0] === c[0] : a[0] === c[0] && Math.abs(a[1] - c[1]) < 40) };
 };
 export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
