@@ -46,3 +46,12 @@ ok   the tools' page from the home page: 0 of 3 with the head out of sight for a
      from 2400: 0 f 2400 vv0 head0 page-2344 12839 | 237 click 2400 vv0 head0 page-2344 12839
      from 2400: 1 f 2400 vv0 head0 page-2344 12839 | 2172 click 2400 vv0 head0 page-2344 12839
 ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for a frame (66424 ms)
+     from 267: 0 f 267 vv0 head0 page-211 1045 | 212 click 267 vv0 head0 page-211 1045 | 316 scroll 0 vv0 head0 page0 778
+     from 267: 1 f 267 vv0 head0 page-211 1045 | 214 click 267 vv0 head0 page-211 1045 | 263 scroll 0 vv0 head0 page0 778
+     from 267: 0 f 267 vv0 head0 page-211 1045 | 1752 click 267 vv0 head0 page-211 1045 | 1808 scroll 0 vv0 head0 page0 778
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (63228 ms)
+ok   as it was: home (151 ms)
+all well
+memory: Khizana [13680]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [13689]: 64-bit    Footprint: 141 MB (16384 bytes per page) 
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:٣ ","open:تابع قراءة لواعج الأشجان","open:تابع القراءة","open: نفس المهموم في مصيبة سيدنا ال","open:مقتل الحسين ص ٢٥ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل"]} (14717 ms)
