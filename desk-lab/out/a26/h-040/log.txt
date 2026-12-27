@@ -1,0 +1,3 @@
+NEVER: return !!document.querySelector(".pdfpane .pg img, .pdfpane .pg canvas")
+/Users/runner/work/_temp/lab/bin/h-040/run.sh: line 11: not an object (evaluating 'document.querySelector(".pdfpane .pdfbody").getBoundingClientRect') @: syntax error in expression (error token is "an object (evaluating 'document.querySelector(".pdfpane .pdfbody").getBoundingClientRect') @")
+00:05:43
