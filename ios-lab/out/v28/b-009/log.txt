@@ -76,3 +76,7 @@ ok   «كتبي»: {"size":[750,220],"look":"android ios phone ptr-top find-open
 FAIL a book: not there: main [data-act=open] «»
 ok   its page alone: {"size":[750,364],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[]} (2355 ms)
 ok   a throw in it: {"size":[750,364],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[]} (3099 ms)
+FAIL «Aa»: not there: [data-menu=raa] «»
+FAIL a page to go to: page: null is not an object (evaluating 'r.part') gotodlg@tauri://localhost/js/actions.js:863:89
+@
+FAIL words looked for: not there: [data-search=all] «»
