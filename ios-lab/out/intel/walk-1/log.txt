@@ -86,3 +86,49 @@ Attributes: Window, 0x106395130, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSw
     Application, 0x1063dfca0, pid: 12848, label: ' '
       Window, 0x1064694e0, {{0.0, 0.0}, {402.0, 874.0}}, identifier: 'SBSwitcherWindow:Main'
 FAIL adiya medium: no search
+ →Application, 0x1065a9640, pid: 12848, label: ' '
+    Application, 0x106380cd0, pid: 12848, label: ' '
+ →Application, 0x106444030, pid: 12848, label: ' '
+    Application, 0x106406510, pid: 12848, label: ' '
+ →Application, 0x1065a9640, pid: 12848, label: ' '
+    Application, 0x106386ce0, pid: 12848, label: ' '
+ →Application, 0x10643df60, pid: 12848, label: ' '
+    Application, 0x106591190, pid: 12848, label: ' '
+ →Application, 0x10643de80, pid: 12848, label: ' '
+    Application, 0x106441c70, pid: 12848, label: ' '
+ →Application, 0x10655ef30, pid: 12848, label: ' '
+    Application, 0x106441c70, pid: 12848, label: ' '
+ →Application, 0x1065af710, pid: 12848, label: ' '
+    Application, 0x106441c70, pid: 12848, label: ' '
+ →Application, 0x10665b3a0, pid: 12848, label: ' '
+    Application, 0x106657d40, pid: 12848, label: ' '
+ →Application, 0x1065b2010, pid: 12848, label: ' '
+    Application, 0x10635e4d0, pid: 12848, label: ' '
+          StaticText, 0x1065c0290, {{57.0, 22.3}, {34.0, 20.3}}, label: '2:21 PM'
+          Other, 0x1065c03b0, {{288.3, 26.3}, {19.3, 12.3}}, label: 'Cellular', value: No signal
+          Other, 0x1065c04d0, {{315.0, 26.3}, {17.0, 12.3}}, identifier: '3 of 3 Wi-Fi bars', value: SSID, 3 of 3 Wi-Fi...
+          Other, 0x1065c05f0, {{339.3, 26.0}, {27.3, 13.0}}, label: '100% battery power', value: Not charging
+ →Application, 0x1065bcb10, pid: 12848, label: ' '
+    Application, 0x106665b30, pid: 12848, label: ' '
+ →Application, 0x10635f3f0, pid: 12848, label: ' '
+    Application, 0x1063a5cd0, pid: 12848, label: ' '
+ →Application, 0x106374850, pid: 12848, label: ' '
+    Application, 0x1065c8570, pid: 12848, label: ' '
+ →Application, 0x106374850, pid: 12848, label: ' '
+    Application, 0x10664c670, pid: 12848, label: ' '
+      Alert, 0x106449050, {{41.0, 344.0}, {320.0, 214.0}}, label: '“Watch” Would Like to Send You Notifications'
+                  StaticText, 0x106449830, {{71.0, 366.0}, {260.0, 42.3}}, label: '“Watch” Would Like to Send You Notifications'
+                  StaticText, 0x106449950, {{71.0, 415.7}, {260.0, 58.0}}, label: 'Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.'
+                Other, 0x106449b90, {{328.0, 344.0}, {30.0, 134.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                Other, 0x106449dd0, {{41.0, 445.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                Other, 0x10644a010, {{328.0, 344.0}, {30.0, 134.0}}, label: 'Vertical scroll bar, 2 pages', value: 0%
+                Other, 0x10644a250, {{41.0, 445.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                    Button, 0x10644a7f0, {{57.0, 494.0}, {140.0, 48.0}}, label: 'Don’t Allow'
+                    Button, 0x10644a910, {{205.0, 494.0}, {140.0, 48.0}}, label: 'Allow'
+                Other, 0x10644aa30, {{328.0, 478.0}, {30.0, 80.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x10644ac70, {{41.0, 525.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+                Other, 0x10644aeb0, {{328.0, 478.0}, {30.0, 80.0}}, label: 'Vertical scroll bar, 1 page', value: 0%
+                Other, 0x10644b0f0, {{41.0, 525.0}, {320.0, 30.0}}, label: 'Horizontal scroll bar, 1 page', value: 0%
+ →Application, 0x10646b770, pid: 12848, label: ' '
+    Application, 0x10666ed40, pid: 12848, label: ' '
+FAIL read medium: not there: label == 'Add Widget'
