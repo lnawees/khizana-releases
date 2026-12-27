@@ -6,3 +6,23 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:24:11 the page as it is, no edge {"ready":"complete","load":557,"open":[],"n":43,"wait":[]}
+18:24:12    → 757
+18:24:12     {"ready":"complete","load":557,"open":[],"n":43,"wait":[]}
+Segmentation fault 
+18:24:12 12-27 18:24:00.611   573  2653 D ActivityManager: sync unfroze 3694 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0 for 6
+12-27 18:24:01.923 10405 10405 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-27 18:24:02.794 10417 10417 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Dr49JLrT13d9bkZXkQq7eQ==/com.google.android.webview-QPrVWlSW9tHKee-Q9xzjUw==/WebViewGoogle.apk): ok
+12-27 18:24:02.846   573   614 I ActivityManager: Start proc 10469:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i6 for  {org.khizanalibrary.app.test/org.chromium.content.app.SandboxedProcessService0:0}
+12-27 18:24:02.854 10417 10472 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/org.khizanalibrary.app.test/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-27 18:24:02.854 10417 10472 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-27 18:24:02.85
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:24:23 the page as it is, an edge {"ready":"complete","load":587,"open":[],"n":43,"wait":[]}
