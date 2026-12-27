@@ -12,3 +12,8 @@ ok   «ملاحظاتي», and up: {"frames":365,"over20":14,"over34":1,"over60"
 ok   «الكتب»: 18 (5293 ms)
 ok   «الكتب», thrown down: {"frames":158,"over20":4,"over34":0,"over60":0,"over90":0,"worst":24,"long":"","px":6633,"seconds":2.6} (8756 ms)
 ok   «الكتب», and up: {"frames":155,"over20":6,"over34":4,"over60":1,"over90":0,"worst":63,"long":"","px":6629,"seconds":2.7} (7316 ms)
+ok   a book: ["إبصار العين في أنصار الحسين","print"] (24251 ms)
+ok   a book in «print»: 1 (2649 ms)
+ok   a book in «print», thrown down: {"frames":447,"over20":64,"over34":18,"over60":0,"over90":0,"worst":58,"long":"","px":37443,"seconds":7.9} (9042 ms)
+ok   a book in «print», and up: {"frames":384,"over20":29,"over34":0,"over60":0,"over90":0,"worst":29,"long":"","px":15700,"seconds":6.4} (7341 ms)
+ok   a book in «novel»: 1 (2817 ms)
