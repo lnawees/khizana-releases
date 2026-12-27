@@ -45,3 +45,32 @@ data="android.intent.category.LAUNCHER"
   '* ServiceRecord{5df58d7 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.android.DownloadService c:org.khizanalibrary.app.test} isForeground=true foregroundId=4107 types=0x00000001 foregroundNoti=Notification(channel=downloads shortcut=null contentView=null vibrate=null sound=null defaults=0 fl',
   ''
 ]
+18:55:02 put away [
+  '* Recent #0: Task{ebb8d2a #7 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}\n' +
+    '    realActivity={org.khizanalibrary.app.test/org.khizana',
+  '16956',
+  '10'
+]
+18:55:06 4 s later [
+  '16956',
+  '* ServiceRecord{5df58d7 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.android.DownloadService c:org.khizanalibrary.app.test} isForeground=true foregroundId=4107 types=0x00000001 foregroundNoti=Notification(channel=downloads shortcut=null contentView=null vibrate=null sound=null defaults=0 fl',
+  'android.title=String (تتنزّل ١٣١ كتاباً)'
+]
+18:55:10 8 s later [
+  '16956',
+  '* ServiceRecord{5df58d7 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.android.DownloadService c:org.khizanalibrary.app.test} isForeground=true foregroundId=4107 types=0x00000001 foregroundNoti=Notification(channel=downloads shortcut=null contentView=null vibrate=null sound=null defaults=0 fl',
+  'android.title=String (تتنزّل ١٢٠ كتاباً)'
+]
+18:55:15 12 s later [
+  '16956',
+  '* ServiceRecord{5df58d7 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.android.DownloadService c:org.khizanalibrary.app.test} isForeground=true foregroundId=4107 types=0x00000001 foregroundNoti=Notification(channel=downloads shortcut=null contentView=null vibrate=null sound=null defaults=0 fl',
+  'android.title=String (تتنزّل ٩٧ كتاباً)'
+]
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
