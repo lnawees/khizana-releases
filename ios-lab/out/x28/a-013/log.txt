@@ -2,3 +2,8 @@ khizana 8480bc0aa PLAT-2: a window's ground is no text: held there, an iPhone ch
 built /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == side
+ok   on its side: ["",[750,364,"touchsel paper-book android ios phone ptr-top"]] (16120 ms)
+all well
+memory: Khizana [53311]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [53562]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+== winheld
+ok   Khizana: [750,364,"touchsel paper-book android ios phone ptr-top"] (8368 ms)
