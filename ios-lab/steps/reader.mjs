@@ -1,6 +1,6 @@
 // A book of the reader's own, read: scrolled as one long page, turned page by page, words chosen, the bars.
 import { nap } from '../tools/drive.mjs';
-import { LOOK, follow, past } from './look.mjs';
+import { LOOK, follow, past, toHome } from './look.mjs';
 
 const MAIN = '[data-keep=main]';
 const AT = `const m = document.querySelector('[data-keep=main]'); return (document.querySelector('[data-act=gotodlg]')?.innerText || '?') + ' | ' + (m?.innerText || '').replace(/\\s+/g, ' ').slice(0, 60)`;
@@ -9,6 +9,7 @@ const EYE = `const m = document.querySelector('[data-keep=main]').getBoundingCli
 
 export async function toBook(d, words = '') {
   await d.open(); await d.place(); await past(d);
+  if (await d.js(`return !document.querySelector('[data-act=drawer], [data-act=mybooks]')`)) await toHome(d); // (PLAT-17: begun again where the last walk left it, in a book)
   if (await d.js(`return innerWidth < 840`)) { await d.tapOn('[data-act=drawer]'); await nap(800); } // (on its side an iPad has them in its rail)
   await d.tapOn('[data-act=mybooks]'); await nap(1200);
   const t = Date.now();
