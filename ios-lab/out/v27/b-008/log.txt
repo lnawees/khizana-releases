@@ -12,3 +12,22 @@ ok   closed: 2 (1317 ms)
 memory: Khizana [93535]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [93570]: 64-bit    Footprint: 166 MB (16384 bytes per page) 
 == turnevents
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10266 ms)
+ok   the settings: 
+  marked: h2:مكتبتك 0 24 820 1277 1|settings|0|||||
+  turned: h2:مكتبتك 0 24 1180 1439 1|settings|0|||||
+  back:   h2:مكتبتك 0 24 820 1277 1|settings|0|||||
+  ms what innerWidth innerHeight clientWidth scrollY height | the head: top bottom height its top | the row: its px under the head, scrollY then, width then
+    0 frame 820 1123 820 1277 2400 | head 0 56 56 0px | row مكتبتك 24 1277 820
+    --- turned
+    5039 resize 1180 763 1180 1277 2699 | head 0 72 72 0px | row الإصدار الحالي 31 1277 1180
+    5043 scroll 1180 763 1180 1439 2699 | head -162 -90 72 0px | row مكتبتك 24 1439 1180
+    5043 frame 1180 763 1180 1439 2699 | head -162 -90 72 0px | row مكتبتك 24 1439 1180
+    5150 frame 1180 763 1180 1439 2699 | head 0 72 72 0px | row مكتبتك 24 1439 1180
+    5376 frame 1180 763 1180 1439 2729 | head 38 102 64 38px | row مكتبتك 24 1439 1180
+    5525 orientationchange 1180 763 1180 1439 2729 | head 38 102 64 38px | row مكتبتك 24 1439 1180
+    --- turned back
+    7646 resize 820 1123 820 1439 2446 | head -78 -14 64 38px | row نسخ PDF على جه 32 1439 820
+    7653 scroll 820 1123 820 1277 2446 | head 38 102 64 38px | row مكتبتك 24 1277 820
+    7654 frame 820 1123 820 1277 2446 | head 38 102 64 38px | row مكتبتك 24 1277 820
+    8104 orientationchange 820 1123 820 1277 2400 | head 0 56 56 0px | row مكتبتك 24 1277 820
+    8155 frame 820 1123 820 1277 2400 | head 0 56 56 0px | row مكتبتك 24 1277 820 (13950 ms)
