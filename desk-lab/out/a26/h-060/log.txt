@@ -7,3 +7,11 @@ next: reader | idx 8 | calm false | full false | 1440x860 | pages seen 2 | turni
 next: reader | idx 10 | calm false | full false | 1440x860 | pages seen 2 | turning 0 | dialog -
 whole screen: reader | idx 10 | calm true | full true | 1920x1080 | pages seen 2 | turning 0 | dialog -
 next: reader | idx 12 | calm true | full true | 1920x1080 | pages seen 2 | turning 0 | dialog -
+next: reader | idx 14 | calm true | full true | 1920x1080 | pages seen 2 | turning 0 | dialog -
+last: reader | idx 12 | calm true | full true | 1920x1080 | pages seen 2 | turning 0 | dialog -
+left: reader | idx 12 | calm false | full false | 1280x860 | pages seen 2 | turning 0 | dialog -
+1
+a cover at none
+/Users/runner/work/_temp/lab/bin/h-060/tools/mac/mac.sh: line 6: 30548 Trace/BPT trap: 5       "$HAND" "$@"
+pressed: library | idx 12 | calm false | full false | 1280x860 | pages seen 0 | turning 0 | dialog -
+01:13:47
