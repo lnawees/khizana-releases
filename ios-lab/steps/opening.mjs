@@ -8,6 +8,7 @@ import { past, toHome } from './look.mjs';
 
 const P = `const { S, live, back, home } = await import('/js/state.js'), { render } = await import('/js/app.js'), { actions } = await import('/js/actions.js'); const nap = (ms) => new Promise((r) => setTimeout(r, ms)); const act = (n, x = {}) => { const b = document.createElement('button'); Object.assign(b.dataset, x); return actions[n](b); };`;
 const film = async (d, name, move) => {
+  if (process.env.NOFILM) { await move(); return 'no film asked for'; } // (a Mac whose recorder does not end: what the page tells, frame by frame, is enough)
   const f = path.join(d.out, `${d.kind}-${name}.mp4`), say = f.replace('.mp4', '.txt'), log = fs.openSync(say, 'w'), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: ['ignore', log, log] });
   await nap(1500); await move(); await nap(1200); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 30e3); });
   for (let i = 0; i < 40 && !(fs.existsSync(f) && fs.statSync(f).size); i++) await nap(500); // (a busy Mac puts the film in its place a while after)
