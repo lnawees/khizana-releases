@@ -36,7 +36,7 @@ const notes = (d, look) => [`«${look}»: pages turned by quick fingers, their f
 }];
 export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
-  ['a verse of مصحف القراءات', async () => d.js(`${P} localStorage.setItem('khizana.qtSeen', 'true'); await act('qtool'); await nap(700); act('qtgo', { s: '2', a: '10' }); await nap(2500); return [S.view, !!document.querySelector('.dialog.shrdlg')]`)],
+  ['a verse of مصحف القراءات', async () => d.js(`${P} localStorage.setItem('khizana.qtSeen', 'true'); await act('qtool'); await nap(700); await act('qtgo', { s: '2', a: '10' }); await nap(1500); (await import('/js/qtafsir.js')).openVerse(16); await nap(1800); return [S.view, !!document.querySelector('.dialog.shrdlg')]`)],
   across(d, 'verse'),
   ['a place in شرح كفاية', async () => d.js(`${P} home({ ask: false }); await nap(600); await act('shuruh', { v: '194' }); await nap(2500); for (const m of ['use', 'pick']) if (S.shr.mode === m) { (m === 'use' ? document.querySelector('.shr-use button') : document.querySelector('[data-act=shrpickgo]'))?.click(); await nap(1500); }
     act('shrtoc', { v: '9' }); await nap(2500); const l = [...document.querySelectorAll('.shr-lk')].filter((e) => e.getClientRects().length); const e = l[Math.min(3, l.length - 1)]; e?.scrollIntoView({ block: 'center' }); await nap(200); e?.click(); await nap(1800); return [S.view, S.shr.mode, l.length, !!document.querySelector('.dialog.shrdlg')]`)],
