@@ -1,3 +1,95 @@
 khizana 7461949
 npm warn install-scripts
 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+    |
+377 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+377 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(p.saturating_sub(100)));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<u64>::fetch_update`: renamed to `try_update` for consistency
+   --> core/src/net/http.rs:380:33
+    |
+380 | ...   let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000...
+    |                               ^^^^^^^^^^^^
+    |
+help: replace the use of the deprecated method
+    |
+380 -         let _ = self.penalty_ms.fetch_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+380 +         let _ = self.penalty_ms.try_update(Ordering::Relaxed, Ordering::Relaxed, |p| Some(if p == 0 { 500 } else { (p * 2).min(8000) }));
+    |
+
+warning: use of deprecated method `std::sync::atomic::Atomic::<usize>::fetch_update`: renamed to `try_update` for consistency
+  --> core/src/par.rs:65:22
+   |
+65 |         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |                      ^^^^^^^^^^^^
+   |
+help: replace the use of the deprecated method
+   |
+65 -         let _ = BUSY.fetch_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
+   |
+
+warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 6m 34s
+       Built application at: /Users/runner/work/khizana-releases/khizana-releases/kz/target/release/Khizana
+     Running beforeBundleCommand `bash macos/widgets.sh`
+macos/made/KhizanaWidgets.appex: replacing existing signature
+made macos/made/KhizanaWidgets.appex: x86_64 arm64
+    Bundling Khizana.app (/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app)
+        Warn Skipping signing due to --no-sign flag.
+    Finished 1 bundle at:
+        /Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app (38.76 MiB)
+
+
+real	6m52.440s
+user	15m24.344s
+sys	0m51.441s
+Info.plist
+MacOS
+PlugIns
+Resources
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/MacOS:
+Khizana
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns:
+KhizanaWidgets.appex
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex:
+Contents
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents:
+_CodeSignature
+Info.plist
+MacOS
+Resources
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/_CodeSignature:
+CodeResources
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/MacOS:
+KhizanaWidgets
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources:
+amiri-bold.ttf
+amiri.ttf
+foot.webp
+plex-medium.ttf
+plex-semibold.ttf
+plex.ttf
+strip.webp
+wall.webp
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/Resources:
+ar.lproj
+icon.icns
+PrivacyInfo.xcprivacy
+
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/Resources/ar.lproj:
+InfoPlist.strings
+ 39M	/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex: replacing existing signature
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app: replacing existing signature
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app: valid on disk
+/Users/runner/work/khizana-releases/khizana-releases/kz/target/release/bundle/macos/Khizana.app: satisfies its Designated Requirement
