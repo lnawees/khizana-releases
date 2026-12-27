@@ -106,3 +106,9 @@ ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (12526 ms)
 ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (8010 ms)
      from 0: 0 f 0 vv0 head0 page58 1501 | 1799 click 0 vv0 head0 page58 1501 | 1806 PUT 0>0 | 1807 f 0 vv0 head0 page56 1123 -> soon
 ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (8080 ms)
+     from 2400: 0 f 2400 vv0 head0 page-2344 12393 | 1972 click 2400 vv0 head0 page-2344 12393 -> online
+ok   «الكتب» far down, then a book: 0 of 1 with the head out of sight for a frame (9501 ms)
+     from 13319: 0 f 13319 vv0 head0 page-13263 14442 | 1985 click 13319 vv0 head0 page-13263 14442 | 2184 scroll 0 vv0 head0 page0 1123 | 2219 PUT 0>0 | 2235 scroll 13319 vv13319 head-13319 page-13319 1123 | 2308 scroll 0 vv0 head0 page0 1123 -> reader
+ok   the window closed, «كتبي» far down, then a book, and back: 1 of 1 with the head out of sight for a frame (9666 ms)
+     from 2400: 1 f 2400 vv0 head0 page-2344 12393 | 1862 click 2400 vv0 head0 page-2344 12393 | 1909 PUT 589>420 | 1919 scroll 420 vv0 head0 page-362 1712 -> library
+ok   «رجوع» from a page far down to one far down: 0 of 1 with the head out of sight for a frame (10280 ms)
