@@ -10,7 +10,7 @@ for i in $(seq 400); do [ -e "$DESK/app-31/Khizana.app/Contents/_CodeSignature/C
 APP="$DESK/app-31/Khizana.app"; ear; down; up; sleep 1.5; named; sleep 1.5; down; up; sleep 1.5; osascript -e 'tell application "System Events" to tell process "Khizana" to set frontmost to true' > /dev/null; place 1440 860; sleep 1
 echo "$A await act('klib'); return 1" | page; until_ 'return document.querySelectorAll(".kcv img, .kcv .cvb").length > 5' 60; sleep 2.5; now "«الكتب»"
 echo 'return [...document.querySelectorAll(".kcv")].slice(0, 6).map((e) => e.getAttribute("aria-label") || e.title || e.dataset.id).join(" ؛ ")' | page
-press .kcv; sleep 1.2; now "pressed"; shot cover
+echo 'document.querySelector(".kcv").scrollIntoView({ block: "center" }); return 1' | page; sleep 0.8; press .kcv; sleep 1.2; now "pressed"; shot cover
 screencapture -x -v -V 5 -R "0,31,1440,860" "$OUT/turn.mov" & sleep 1.8; hand swipe 700 450 300 0 12 1; wait; now "next by two fingers"
 for k in 1 2; do hand swipe 700 450 300 0 12 1; sleep 1.4; now "next"; done; hand swipe 700 450 -300 0 12 1; sleep 1.4; now "back"; hand key left; sleep 0.8; now "←"; hand key right; sleep 0.8; now "→"
 hand key esc; sleep 0.8; now "Esc"
