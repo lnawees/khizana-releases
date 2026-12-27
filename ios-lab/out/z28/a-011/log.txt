@@ -119,3 +119,11 @@ ok   the tools' page from the home page: 0 of 1 with the head out of sight for a
 ok   «الكتب» far down, then a book: nothing to tap (17442 ms)
      from 12947: 0 f 12947 vv0 head38 page-12845 13710 | 2333 click 12947 vv0 head38 page-12845 13710 | 2378 scroll 0 vv0 head38 page102 763 | 2519 scroll 0 vv0 head38 page102 763 | 2682 PUT 0>0 | 2954 scroll 0 vv0 head38 page102 763 -> reader
 ok   the window closed, «كتبي» far down, then a book, and back: 0 of 1 with the head out of sight for a frame (10346 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 6281 | 1975 click 2400 vv0 head38 page-2298 6281 | 2059 PUT 1695>420 | 2075 scroll 420 vv0 head38 page-318 2458 -> library
+ok   «رجوع» from a page far down to one far down: 0 of 1 with the head out of sight for a frame (25469 ms)
+     from 333: 0 f 333 vv0 head38 page-231 2923 | 1825 click 333 vv0 head38 page-231 2923 | 1831 PUT 333>0 | 1839 scroll 0 vv0 head38 page102 2923 -> settings
+ok   a page begun anew in its place: 0 of 1 with the head out of sight for a frame (8505 ms)
+ok   as it was: home (80 ms)
+all well
+memory: Khizana [92233]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [92696]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== inner
