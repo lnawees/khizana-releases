@@ -101,3 +101,8 @@ memory: Khizana [9309]: 64-bit    Footprint: 77 MB (16384 bytes per page)     ph
 11:14:29.206 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 11:14:42.426 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 == opening
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (12526 ms)
+     from 0: 0 f 0 vv0 head0 page58 1501 | 2011 click 0 vv0 head0 page58 1501 | 2034 PUT 0>0 | 2038 f 0 vv0 head0 page56 1123 -> sources
+ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (8010 ms)
+     from 0: 0 f 0 vv0 head0 page58 1501 | 1799 click 0 vv0 head0 page58 1501 | 1806 PUT 0>0 | 1807 f 0 vv0 head0 page56 1123 -> soon
+ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (8080 ms)
