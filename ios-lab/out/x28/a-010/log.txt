@@ -152,3 +152,5 @@ memory: Khizana [36712]: 64-bit    Footprint: 128 MB (16384 bytes per page)     
 11:47:26.700 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 == late
 ok   Khizana: [402,778,"touchsel paper-book android ios phone ptr-top"] (9486 ms)
+ok   home, come back to: asis: 420 420 52971 | long frames 8+118 126+28 391+132 (9074 ms)
+ok   mine, come back to: asis: 1500 563 79790 | long frames 3+139 142+62 407+26 (9984 ms)
