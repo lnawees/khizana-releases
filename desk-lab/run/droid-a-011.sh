@@ -1,5 +1,5 @@
 # (with the copy of b-009) Android 15: put away and opened again after many waits
-until [ -f "$DESK/out/b-006/exit.txt" ]; do sleep 1; done
+until [ -f "$DESK/out/b-009/exit.txt" ]; do sleep 1; done
 A=$ANDROID_HOME/platform-tools/adb; export OUT; $A shell pm grant org.khizanalibrary.app.test android.permission.POST_NOTIFICATIONS; $A logcat -c
 cat > /tmp/a10.mjs <<'JS'
 const { start, link, js, soft, sh, nap, say, shot, step, until, parts, press, PKG, calm, pid } = await import(`${process.env.TOOLS}/droid/droid.mjs`);
