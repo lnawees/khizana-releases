@@ -10,3 +10,12 @@ cmd v: {"keys":"v KeyV cmd ","tabs":2,"on":1,"view":"library","focus":"INPUT ","
 cmd z: {"keys":"z KeyZ cmd ","tabs":2,"on":1,"view":"library","focus":"INPUT ","typed":"","scale":"","page":22,"chosen":"","menu":null}
 cmd 1: {"keys":"Escape Escape   ; 1 Digit1 cmd ","tabs":2,"on":0,"view":"reader","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
 cmd 2: {"keys":"2 Digit2 cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd =: {"keys":"= Equal cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd -: {"keys":"- Minus cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd 0: {"keys":"0 Digit0 cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd ,: {"keys":", Comma cmd ","tabs":2,"on":1,"view":"settings","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd [: {"keys":"[ BracketLeft cmd ","tabs":2,"on":1,"view":"library","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+cmd w: {"keys":"w KeyW cmd ","tabs":1,"on":0,"view":"reader","focus":"BODY mac lights-left in-a","scale":"","page":22,"chosen":"","menu":null}
+enabled 0 chosen 0
+com.apple.keylayout.US
+00:13:16
