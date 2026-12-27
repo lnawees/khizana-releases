@@ -7,3 +7,6 @@ FAIL and up: {"frames":501,"settles":[],"back":[["from rest",1450,-129,-129]],"l
 ok   book 1: ["إبصار العين في أنصار الحسين",291,"paper print"] (15635 ms)
 FAIL thrown down from page 20: {"frames":744,"settles":[[19721,-0.7,-3519]],"back":[["from rest",1628,67,67],["from rest",13553,67,67],[19721,-0.7,-3519]],"lost":0,"pauses":[[12011,426,12],[2629,412,359],[5999,411,116],[11344,409,43],[4159,389,1],[13273,387,0]],"far":13264,"worst":426,"many":24}
 FAIL and up: {"frames":592,"settles":[[15050,-0.6,2394],[15260,-0.7,1123]],"back":[["from rest",2352,-64,-64]],"lost":0,"pauses":[[10178,440,-6],[3373,421,-41],[7124,421,-12],[4120,401,-8],[407,388,0],[10798,377,-1]],"far":-8527,"worst":440,"many":16}
+/tmp/lab/bin/b-029/tools/go.sh: line 9: 41702 Terminated: 15          node "$TOOLS/go.mjs" "$k" "$STEPS/$s.mjs"
+memory: Khizana [45518]: 64-bit    Footprint: 81 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [45520]: 64-bit    Footprint: 136 MB (16384 bytes per page) 
+== flickcost
