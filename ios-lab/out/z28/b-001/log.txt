@@ -221,3 +221,39 @@ ok   a long note: 60 (2152 ms)
      491 scroll 811 y1945 off282 vh811 bar-226 d2786
      491 vv scroll 811 y1945 off282 vh811 bar-226 d2786
      509 vv scroll 811 y1945 off0 vh811 bar56 d2786
+ok   its end tapped, again and again: {"bad":0,"of":10,"out":["right","right","right","right","right","right","right","right","right","right"]} (39837 ms)
+ok   as it was: 0 (5503 ms)
+all well
+memory: Khizana [49343]: 64-bit    Footprint: 74 MB (16384 bytes per page)     phys_footprint: 74 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [49361]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+08:58:03.124 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:58:20.996 ["resize","820x811"]
+08:58:27.947 ["resize","820x1123"]
+08:58:54.753 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:58:58.078 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:58:58.161 ["warn","[TAURI] Couldn't find callback id 3704093796. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+08:59:16.910 ["resize","820x811"]
+08:59:21.770 ["resize","820x1123"]
+08:59:30.200 ["resize","820x811"]
+08:59:35.675 ["resize","820x1123"]
+09:00:00.740 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:00:08.215 ["resize","820x811"]
+09:00:09.420 ["resize","820x1123"]
+09:00:11.527 ["resize","820x811"]
+09:00:13.423 ["resize","820x1123"]
+09:00:15.386 ["resize","820x811"]
+09:00:17.261 ["resize","820x1123"]
+09:00:19.304 ["resize","820x811"]
+09:00:21.300 ["resize","820x1123"]
+09:00:23.340 ["resize","820x811"]
+09:00:25.303 ["resize","820x1123"]
+09:00:27.407 ["resize","820x811"]
+09:00:29.328 ["resize","820x1123"]
+09:00:31.407 ["resize","820x811"]
+09:00:33.333 ["resize","820x1123"]
+09:00:35.501 ["resize","820x811"]
+09:00:37.476 ["resize","820x1123"]
+09:00:39.488 ["resize","820x811"]
+09:00:41.442 ["resize","820x1123"]
+09:00:43.494 ["resize","820x811"]
+09:00:45.348 ["resize","820x1123"]
+== turnkeys
