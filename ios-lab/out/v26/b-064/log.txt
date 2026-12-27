@@ -81,3 +81,6 @@ memory: Khizana [57832]: 64-bit    Footprint: 119 MB (16384 bytes per page)     
 == longs
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (7483 ms)
 ok   «كتبي» as covers: opens 164 | 38 304 62 171 19 2 9 17, 60 rows (1543 ms)
+ok   «كتبي» as covers, thrown on and on: {"went":39996,"rows":528,"left":2662,"twice":0,"empty":0,"frames":459,"over34":73,"longest":373} (16573 ms)
+ok   «كتبي» as covers: the menu of a book down there: {"opens":"67 | 1 166 35 12 17 17 16 25","same":true,"moved":0} (1676 ms)
+ok   «كتبي» as a list: opens 89 | 4 97 82 47 4 18 17 16, 60 rows (1098 ms)
