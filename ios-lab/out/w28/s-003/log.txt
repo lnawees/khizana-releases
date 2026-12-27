@@ -1,0 +1,9 @@
+ 7:19  up 5 mins, 1 user, load averages: 8.71 22.70 13.38
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+ %CPU %MEM ELAPSED COMMAND
+ 68.1  1.7   00:13 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -downloadPlatform iOS -buildVersion 17.5
+ 24.0  0.6   00:53 node rel/ios-lab/lab.mjs w28
+  3.2  0.4   04:42 /usr/libexec/airportd
+  3.2  0.2   04:45 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  2.4  0.4   04:34 /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+  2.2  0.7   04:36 /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
