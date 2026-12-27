@@ -7,3 +7,5 @@ all well
 memory: Khizana [53311]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [53562]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
 == winheld
 ok   Khizana: [750,364,"touchsel paper-book android ios phone ptr-top"] (8368 ms)
+FAIL a window: set: row dlgactions: 0 letters, the window is gone
+ok   a window: notice: ["dgrip at 263: 0 letters, closed by the next tap | dgrip at 263: 0 letters, closed by the next tap | dgrip at 263: 0 letters, closed by the next tap | dialog at 296: 0 letters, closed by the next tap","«تنبيه» held: «تنبيه»"] (19892 ms)
