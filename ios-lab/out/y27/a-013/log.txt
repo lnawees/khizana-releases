@@ -48,3 +48,13 @@ FAIL turned on its side and back: the same words: page: null is not an object (e
 FAIL a new start: the look is kept, and the letters are there from the first: page: null is not an object (evaluating 'S.reader.detail') @
 @tauri://localhost/js/lab-hook.js:23:55
 FAIL «رقمي» chosen: not there: [data-act=menu] «الخط»
+FAIL «رقمي»: down and up by a thumb: page: null is not an object (evaluating 'm.querySelectorAll') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL «رقمي»: a word held: page: Argument 1 ('root') to Document.createTreeWalker must be an instance of Node createTreeWalker@[native code]
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL «رقمي»: page by page: not there: [data-act=menu] «الخط»
