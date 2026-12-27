@@ -3,3 +3,14 @@ ok   on its side: ["",[750,364,"touchsel android ios phone ptr-top"]] (8276 ms)
 all well
 memory: Khizana [74270]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [74276]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
 == pressboxlog
+ok   the tool: [750,364] (7444 ms)
+ok   the box, 1: 1 1115,1159,page 0,most 1221,h 364,vv 364+0,head 56 | 17 INTO prmy {"block":"center"} at 1115-1159 by   < eval code  < eval [native code] <  lab-hook.js:23:55 | 47 160,204,page 955,most 1221,h 364,vv 364+0,head 56 | 277 touchstart 364 prmy in BODY | 333 touchend 364 prmy in BODY | 467 focusin 364 prmy in prmy | 469 click 364 prmy in prmy | 798 160,204,page 955,most 1365,h 364,vv 364+0,head 56 | 837 resize 220  in prmy | 838 87,131,page 1028,most 1365,h 220,vv 220+73,head -17 | 863 -57,-13,page 1028,most 1221,h 220,vv 220+0,head 56 (6282 ms)
+ok   the box, 2: 1 87,131,page 1028,most 1221,h 364,vv 364+0,head 56 | 6336 touchstart 364 prmy in BODY | 6397 touchend 364 prmy in BODY | 6400 focusin 364 prmy in prmy | 6400 click 364 prmy in prmy | 6497 resize 220  in prmy | 268 87,131,page 1028,most 1365,h 220,vv 220+0,head 56 | 316 -57,-13,page 1028,most 1221,h 220,vv 220+0,head 56 (6171 ms)
+ok   the first page again: 1 (1197 ms)
+all well
+memory: Khizana [74455]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [74469]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== up
+ok   upright: ["",[402,778]] (6655 ms)
+all well
+memory: Khizana [75789]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [75792]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== killedany
