@@ -1,1 +1,0 @@
-ls -la /tmp/lab/out/a-016/ | grep mp4; f=$(ls /tmp/lab/out/a-016/*.sb-* 2>/dev/null | head -1); [ -n "$f" ] && { file "$f"; cp "$f" /tmp/x.mp4; avconvert --preset Preset640x480 --source /tmp/x.mp4 --output /tmp/x-small.mp4 --replace; ls -la /tmp/x*.mp4; }; df -h /tmp | tail -1; uptime; ps -Ao pid,etime,command | grep recordVideo | grep -v grep
