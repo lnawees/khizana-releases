@@ -20,3 +20,17 @@ D:\a\_temp\lab\out\a-010\1-whole.png 1024x768
 kept: {"main":{"width":1024,"height":768,"x":0,"y":0,"prev_x":160,"prev_y":60,"maximized":false,"visible":true,"decorated":false,"fullscreen":true}}
 --- openx C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe
 01:22:05 started C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe
+opened after it was ended whole: 0, 0, 1024, 768 | 1024x768 | max false | full true | in-app has-rail ptr-top
+--- look 2-opened
+D:\a\_temp\lab\out\a-010\2-opened.png 1024x768
+--- key {F11}
+01:22:12 key {F11}
+F11: 0, 0, 1024, 768 | 1024x768 | max false | full true | in-app has-rail ptr-top
+--- key {F11}
+01:22:15 key {F11}
+F11 again: 0, 0, 1024, 768 | 1024x768 | max false | full true | in-app has-rail ptr-top
+--- look 3-after
+D:\a\_temp\lab\out\a-010\3-after.png 1024x768
+--- key %{F4}
+01:22:19 key %{F4}
+kept: {"main":{"width":1024,"height":768,"x":0,"y":0,"prev_x":160,"prev_y":60,"maximized":false,"visible":true,"decorated":false,"fullscreen":true}}
