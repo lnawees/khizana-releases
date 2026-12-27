@@ -24,3 +24,12 @@ ok   home: {"view":"library","id":10,"read":33,"page":null,"y":null,"flow":false
 all well
 memory: Khizana [11261]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [11386]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
 == boxes
+ok   a book, at a page of text: 364 (16989 ms)
+FAIL a word marked: no word in sight
+FAIL the mark touched: its colours: not there: .ann-hl «»
+FAIL another colour: page: null is not an object (evaluating 'document.querySelector('.ann-hl').style') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL a note written: no word in sight
+FAIL the note touched: not there: .ann-note «»
