@@ -25,14 +25,15 @@ async function seen(d, q, t = 40000) {
 async function press(d, n) {
   const [page, q, there] = Q[n]; await onPage(d, page);
   const r = await seen(d, q); if (!r) { await d.shot(`no-${n}`); throw new Error('not on the home screen'); }
-  const t0 = Date.now();
+  console.log(`${n} at ${JSON.stringify(r)}`); const t0 = Date.now();
   await d.tap(r.x + r.width / 2, r.y + Math.min(r.height / 2, 40)); await nap(1500);
   const ok = await d.until(there, 60e3).then(() => true, () => false), ms = Date.now() - t0;
   await nap(1500); await d.shot(n); const s = await d.js(SEE);
   if (!ok) throw new Error(`opened something else: ${JSON.stringify(s)}`);
   return { ms, ...s };
 }
+const ONLY = process.env.ONLY?.split(' ');
 export default (d) => [
-  ...Object.keys(Q).map((n) => [`press: ${n}`, () => press(d, n)]),
-  ...['occasion', 'search'].map((n) => [`Khizana closed, then: ${n}`, async () => { await goHome(d); d.sim('terminate', '$', 'org.khizanalibrary.app'); await nap(1000); return press(d, n); }]),
+  ...(ONLY || Object.keys(Q)).map((n) => [`press: ${n}`, () => press(d, n)]),
+  ...(ONLY ? [] : ['occasion', 'search']).map((n) => [`Khizana closed, then: ${n}`, async () => { await goHome(d); d.sim('terminate', '$', 'org.khizanalibrary.app'); await nap(1000); return press(d, n); }]),
 ];
