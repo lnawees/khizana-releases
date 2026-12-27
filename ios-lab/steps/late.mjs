@@ -1,0 +1,33 @@
+// Pages come back to far down, filmed: do the rows and the covers stand on the glass with the page, or after it? (On iPadOS 16.4 what lies outside the place the
+// old page stood at, and is a layer of its own, is painted only once the system has heard of the new place: the home page's rows came 0.1 to 0.2 s late, 2026-12-27.)
+// WAYS='{"name":"css", …}' tries each with a rule more.
+import { execFileSync, spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { nap } from '../tools/drive.mjs';
+import { BOOKS } from './longs.mjs';
+import { past, toHome } from './look.mjs';
+
+const P = `const { S, home } = await import('/js/state.js'), { render } = await import('/js/app.js'), { actions } = await import('/js/actions.js'); const nap = (ms) => new Promise((r) => setTimeout(r, ms)); const act = (n, x = {}) => { const b = document.createElement('button'); Object.assign(b.dataset, x); return actions[n](b); };`;
+const film = async (d, name, move) => {
+  const f = path.join(d.out, `${d.kind}-${name}.mp4`), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: 'ignore' });
+  await nap(1500); await move(); await nap(900); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 30e3); });
+  for (let i = 0; i < 40 && !(fs.existsSync(f) && fs.statSync(f).size); i++) await nap(500);
+  const by = fs.readdirSync(d.out).find((x) => x.startsWith(`${path.basename(f)}.sb-`)); if (by && !(fs.existsSync(f) && fs.statSync(f).size)) fs.renameSync(path.join(d.out, by), f);
+  const s = f.replace('.mp4', '-small.mp4'); execFileSync('avconvert', ['--preset', 'Preset640x480', '--source', f, '--output', s, '--replace'], { stdio: 'ignore' }); fs.rmSync(f); return fs.statSync(s).size;
+};
+const WAYS = process.env.WAYS ? JSON.parse(process.env.WAYS) : { asis: '' };
+const PLACES = {
+  home: `home({ ask: false }); await nap(700); scrollTo(0, 420); await nap(500);`,
+  mine: `if (window.kzReal) S.books = window.kzReal; else window.kzReal = S.books; { const real = S.books; ${BOOKS} S.books = [...S.books.slice(0, 160), ...real]; } S.libView = 'covers'; act('mybooks'); await nap(1200); scrollTo(0, 1500); await nap(900);`,
+  all: `await act('allbooks'); for (let i = 0; i < 60 && document.querySelectorAll('main [data-kv], main [data-row]').length < 20; i++) await nap(250); await nap(700); scrollTo(0, 2400); await nap(1500);`,
+};
+export default (d) => [
+  ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
+  ...Object.entries(PLACES).filter(([p]) => !process.env.PLACES || process.env.PLACES.split(' ').includes(p)).flatMap(([p, go]) => Object.entries(WAYS).map(([k, css]) => [`${p}, come back to: ${k}`, async () => {
+    const at = await d.js(`${P} document.getElementById('kztry')?.remove(); const s = document.createElement('style'); s.id = 'kztry'; s.textContent = ${JSON.stringify(css)}; document.head.append(s); S.dialog = null; render(); ${go} const at = scrollY; await act('sources'); await nap(1200); return at`);
+    const f = await film(d, `late-${p}-${k}`, async () => { await d.js(`document.querySelector('[data-act="back"]').click(); return 1`); await nap(500); });
+    return [at, await d.js('return Math.round(scrollY)'), f].join(' ');
+  }])),
+  ['as it was', async () => { await d.js(`${P} document.getElementById('kztry')?.remove(); if (window.kzReal) { S.books = window.kzReal; window.kzReal = null; } return 1`); await toHome(d); return 'home'; }],
+];
