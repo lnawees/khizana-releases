@@ -217,3 +217,50 @@ ok   a finger pulls the page down a little: the keyboard stays; down to the keyb
 ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[115,142],"line":55,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":2396,"head2":true,"sight":"yes"},"typed":[true,"yes"],"up":[true,"yes",[115,142],4062]} (9546 ms)
 ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":4062,"saved":69} (5900 ms)
 ok   the folders, a new one by its box: {"button":[490,504],"folders":["دروس الأصول"]} (8954 ms)
+FAIL words of a book, put in a note: not there: main [data-act=open] «»
+FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
+ok   as it was: the notes taken out: 0 (4480 ms)
+2 failed
+memory: Khizana [28527]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [28626]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+08:43:23.163 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:43:32.237 ["resize","402x504"]
+08:43:34.284 ["resize","402x778"]
+08:43:36.432 ["resize","402x504"]
+08:43:38.462 ["resize","402x778"]
+08:43:40.692 ["resize","402x504"]
+08:43:42.564 ["resize","402x778"]
+08:43:44.742 ["resize","402x504"]
+08:43:46.725 ["resize","402x778"]
+08:43:49.078 ["resize","402x504"]
+08:43:51.029 ["resize","402x778"]
+08:43:53.279 ["resize","402x504"]
+08:43:55.234 ["resize","402x778"]
+08:43:57.355 ["resize","402x504"]
+08:43:59.278 ["resize","402x778"]
+08:44:01.186 ["resize","402x504"]
+08:44:03.174 ["resize","402x778"]
+08:44:05.095 ["resize","402x504"]
+08:44:07.063 ["resize","402x778"]
+08:44:09.266 ["resize","402x504"]
+08:44:11.209 ["resize","402x778"]
+08:44:22.982 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:44:28.208 ["resize","402x504"]
+08:44:43.182 ["resize","402x778"]
+08:44:50.773 ["resize","402x504"]
+08:44:56.470 ["resize","402x778"]
+08:44:58.396 ["resize","402x504"]
+08:45:02.861 ["resize","402x778"]
+08:45:04.664 ["resize","402x504"]
+08:45:22.425 ["resize","402x778"]
+08:45:26.008 ["resize","402x504"]
+08:45:28.588 ["resize","750x224"]
+08:45:31.878 ["resize","750x220"]
+08:45:34.081 ["resize","402x504"]
+08:45:38.744 ["hidden","402x504","null"]
+08:45:40.029 ["visible","402x778","null"]
+08:45:40.032 ["resize","402x778"]
+08:45:47.011 ["resize","402x504"]
+08:45:50.713 ["resize","402x778"]
+08:45:56.944 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (7492 ms)
