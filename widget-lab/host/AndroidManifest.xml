@@ -3,6 +3,6 @@
   <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="30" />
   <queries><package android:name="org.khizanalibrary.app.test" /></queries>
   <application android:label="Host" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:debuggable="true">
-    <activity android:name=".Host" android:exported="true" android:launchMode="singleTop"><intent-filter><action android:name="android.intent.action.MAIN" /></intent-filter></activity>
+    <activity android:name=".Host" android:exported="true" android:launchMode="singleTop" android:configChanges="uiMode"><intent-filter><action android:name="android.intent.action.MAIN" /></intent-filter></activity>
   </application>
 </manifest>

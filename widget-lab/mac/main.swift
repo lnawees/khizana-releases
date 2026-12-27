@@ -23,7 +23,7 @@ for f in ["a", "b"] {
 let began = Date()
 for line in try! String(contentsOf: lab.appendingPathComponent("jobs.txt"), encoding: .utf8).split(separator: "\n") {
   let p = line.split(separator: "|", omittingEmptySubsequences: false).map(String.init)
-  let art = WidgetArt(p[1] == "-" ? nil : read(p[1]), at: Date(timeIntervalSince1970: Double(p[5])! * 60), asset: { files.appendingPathComponent($0) }, cover: { lab.appendingPathComponent("covers/\($0).jpg") })
+  let art = WidgetArt(p[1] == "-" ? nil : read(p[1]), at: Date(timeIntervalSince1970: Double(p[5])! * 60), night: p[1] == "state-night.json" || p[0].hasPrefix("dark"), asset: { files.appendingPathComponent($0) }, cover: { lab.appendingPathComponent("covers/\($0).jpg") })
   guard let pic = art.draw(p[2], CGFloat(Double(p[3])!), CGFloat(Double(p[4])!), scale: 2) else { print("nothing for", p[0]); continue }
   let d = CGImageDestinationCreateWithURL(out.appendingPathComponent(p[0] + ".jpg") as CFURL, "public.jpeg" as CFString, 1, nil)!
   CGImageDestinationAddImage(d, pic.map, [kCGImageDestinationLossyCompressionQuality: 0.88] as CFDictionary)

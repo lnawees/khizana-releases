@@ -89,6 +89,18 @@ if (api < 31) await part('given', async () => {
 });
 await part('four', async () => { await home(); await sleep(1500); shot('3-four-live'); await home(SETS.four); shot('3-four'); const s = soft('dumpsys window displays | grep -m1 -oE "mStatusBar.*|statusBars.*frame=\\[[^]]*\\]\\[[^]]*\\]"'); say('bars', s.trim()); });
 await part('sizes', async () => { for (const s of ['small', 'large', 'wide']) { await home(SETS[s]); shot(`4-${s}`); } });
+// WID-7: the phone's own dark mode, turned on and off with Khizana closed; Khizana's «الوضع الليلي» changes nothing
+const mode = async (d) => { say('dark mode', soft('cmd uimode night', d ? 'yes' : 'no').trim()); await sleep(3500); };
+const running = () => (/^\d+$/.test(soft('pidof', PKG).trim()) ? 'yes' : 'no');
+await part('dark', async () => {
+  for (const s of ['four', 'small', 'large', 'wide']) {
+    await home(SETS[s]); await sleep(1500); soft('am kill', PKG); await sleep(1200); const was = running(); await mode(true); say('DARK', s, 'Khizana running:', was, '→', running()); shot(`7-${s}-dark`);
+    if (s === 'four') { await mode(false); shot('7-four-light-again'); say('LIGHT', 'Khizana running:', running()); }
+    else await mode(false);
+  }
+  await mode(true); await home(SETS.four); shot('7-put-in-the-dark'); await mode(false); shot('7-put-in-the-dark-light');
+});
+await mode(true);
 await part('ui', async () => { sh('uiautomator dump /sdcard/u.xml'); const x = sh('cat /sdcard/u.xml'); fs.writeFileSync(`${OUT}/ui.txt`, x.replace(/></g, '>\n<')); });
 await part('presses', async () => {
   // where the page under the status bar begins
@@ -98,6 +110,7 @@ await part('presses', async () => {
     await home(); await press(w, x, y); if (api > 30) await link(); await sleep(1500); say('PRESS', n, JSON.stringify(await where())); shot(`5-${n}`);
   }
 });
+await mode(false);
 await part('cold', async () => {
   for (const [n, w, x, y] of [['cold-button', 'AdiyaWidget', .25, .88], ['cold-search', 'SearchWidget', .5, .5]]) {
     await home(SETS.four); await sleep(1500); soft('am kill', PKG); await sleep(1500); say('running', /^\d+$/.test(soft('pidof', PKG).trim()) ? 'yes' : 'no'); await press(w, x, y); if (api > 30) await link(); await sleep(6000); say('COLD', n, JSON.stringify(await where())); shot(`6-${n}`);
@@ -113,10 +126,7 @@ if (api === 34) await part('brought back', async () => {
   sh('input keyevent HOME'); await sleep(2500); soft('am kill', PKG); await sleep(1500);
   say(soft(`am start -n ${PKG}/.MainActivity --el khizana.news 1 -f 0x20000000`)); await link(); await sleep(7000); say('NEWS', JSON.stringify(await where())); shot('6-news');
 });
-if (api > 30) await part('dark', async () => {
-  await js(`localStorage.setItem('khizana.night','true'); return 1`); await sleep(8000); soft('am force-stop', PKG); start(); await link(); await sleep(12000); await home(SETS.four); shot('7-night-look');
-  await js(`localStorage.setItem('khizana.night','false'); return 1`).catch(() => link()); soft('am force-stop', PKG); start(); await link(); await js(`localStorage.setItem('khizana.night','false'); return 1`); soft('am force-stop', PKG); start(); await link(); await sleep(12000);
-});
+await mode(true);
 await part('list', async () => {
   // the system's own list of widgets: a long press on the home screen, «Widgets», Khizana's
   sh('input keyevent HOME'); await sleep(3000);
@@ -126,6 +136,7 @@ await part('list', async () => {
   for (let i = 0; i < 12; i++) { const k = find(/خزانة|Khizana/); if (k) { sh('input tap', ...k.map(Math.round)); await sleep(3500); shot('8-khizana'); sh(`input swipe ${size[0] / 2} ${Math.round(size[1] * .8)} ${size[0] / 2} ${Math.round(size[1] * .35)} 600`); await sleep(2500); shot('8-khizana-2'); sh(`input swipe ${size[0] / 2} ${Math.round(size[1] * .8)} ${size[0] / 2} ${Math.round(size[1] * .35)} 600`); await sleep(2500); shot('8-khizana-3'); return; } sh(`input swipe ${size[0] / 2} ${Math.round(size[1] * .8)} ${size[0] / 2} ${Math.round(size[1] * .45)} 500`); await sleep(1500); }
   throw new Error('Khizana not in the list');
 });
+await mode(false);
 await part('evening', async () => {
   // Khizana closed; the clock two minutes before مغرب, then past it: the widget turns by itself
   await home(SETS.four); soft('am force-stop org.none');
