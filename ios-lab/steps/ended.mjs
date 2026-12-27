@@ -50,7 +50,9 @@ export default (d) => [
     await homePage(d); await book(d); const [w, h] = await d.js('return [screen.width, screen.height]'), was = await d.js(AT); d.off = { x: 0, y: 0 };
     await d.home(); await nap(1500);
     await d.draw([[w / 2, h - 2], [w / 2, h * 0.75, 250], [w / 2, h * 0.52, 350]], 1300, 0); await nap(1200); await d.shot('switcher');
-    for (let i = 0; i < 3 && pids('Khizana.app/Khizana').length; i++) { await d.draw([[w / 2, h * 0.5], [w / 2, h * 0.04, 140]]); await nap(1500); await d.shot('put-away'); }
+    // (its card: in the middle of an iPhone, at the upper right of an iPad with few apps open)
+    const [x, y] = d.kind === 'pad' ? [w * 0.79, h * 0.34] : [w / 2, h * 0.5];
+    for (let i = 0; i < 3 && pids('Khizana.app/Khizana').length; i++) { await d.draw([[x, y], [x, h * 0.02, 140]]); await nap(1500); await d.shot('put-away'); }
     if (pids('Khizana.app/Khizana').length) throw new Error('it was not put away');
     await d.home(); await nap(900); d.front(); await d.until(BEGUN, 40e3, 60); await nap(3000); await d.shot('from-anew'); const at = await d.js(AT); await d.place();
     if (at.view !== 'library' || at.list || at.wins !== 1 || at.trail.length || at.run === was.run) throw new Error(JSON.stringify(at)); return at;
