@@ -1,0 +1,75 @@
+Analysis of sampling com.apple.WebKit.GPU (pid 16383) every 1 millisecond
+Process:         com.apple.WebKit.GPU [16383]
+Path:            /Volumes/VOLUME/*/com.apple.WebKit.GPU
+Load Address:    0x100568000
+Identifier:      com.apple.WebKit.GPU
+Version:         8624.2.5.10.4
+Code Type:       ARM64
+Platform:        iOS Simulator
+Parent Process:  launchd_sim [4078]
+Target Type:     live task
+
+Date/Time:       2026-12-26 23:59:49.722 +0000
+Launch Time:     2026-12-26 23:59:40.467 +0000
+OS Version:      macOS 26.7.3 (25G342)
+Report Version:  7
+Analysis Tool:   /usr/bin/sample
+
+Physical footprint:         24.8M
+Physical footprint (peak):  78.7M
+Idle exit:                  untracked
+----
+
+Call graph:
+    3890 Thread_1619689   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 3890 start  (in dyld) + 6992  [0x1007484e4]
+    +   3890 start_sim  (in dyld_sim) + 20  [0x10088b0e4]
+    +     3890 NSExtensionMain  (in Foundation) + 172  [0x181172068]
+    +       3890 EXExtensionMain(_:_:)  (in ExtensionFoundation) + 720  [0x1cd7e3508]
+    +         3890 _EXRunningExtension.start(withArguments:count:)  (in ExtensionFoundation) + 72  [0x1cd7ec7c4]
+    +           3890 _EXRunningLibXPCServiceExtension.resume()  (in ExtensionFoundation) + 1248  [0x1cd8680ac]
+    +             3890 xpc_main  (in libxpc.dylib) + 60  [0x1800dcd40]
+    +               3890 _xpc_main  (in libxpc.dylib) + 60  [0x1800dcb8c]
+    +                 3890 _xpc_objc_main  (in libxpc.dylib) + 332  [0x1800da870]
+    +                   3890 -[NSRunLoop(NSRunLoop) run]  (in Foundation) + 60  [0x18112fc18]
+    +                     3890 -[NSRunLoop(NSRunLoop) runMode:beforeDate:]  (in Foundation) + 208  [0x18112fa4c]
+    +                       3890 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18041c904]
+    +                         3890 __CFRunLoopRun  (in CoreFoundation) + 1128  [0x180421978]
+    +                           3890 __CFRunLoopServiceMachPort  (in CoreFoundation) + 156  [0x1804227c0]
+    +                             3890 mach_msg  (in libsystem_kernel.dylib) + 20  [0x10058cef0]
+    +                               3890 mach_msg_overwrite  (in libsystem_kernel.dylib) + 484  [0x100594c44]
+    +                                 3890 mach_msg2_internal  (in libsystem_kernel.dylib) + 72  [0x10059de84]
+    +                                   3890 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x10058cb70]
+    3890 Thread_1619722
+    + 3890 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1006b5a28]
+    +   3890 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1006b6c74]
+    +     3890 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x10058e698]
+    3890 Thread_1619723: RemoteRenderingBackend work queue
+    + 3890 thread_start  (in libsystem_pthread.dylib) + 8  [0x1006b5a34]
+    +   3890 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1006ba63c]
+    +     3890 WTF::wtfThreadEntryPoint(void*)  (in JavaScriptCore) + 12  [0x19ab9b8c0]
+    +       3890 WTF::Thread::entryPoint(WTF::Thread::NewThreadContext*)  (in JavaScriptCore) + 280  [0x19ab98258]
+    +         3890 WTF::Detail::CallableWrapper<IPC::StreamConnectionWorkQueue::startProcessingThread()::$_0, void>::call()  (in WebKit) + 48  [0x18ee3cb44]
+    +           3890 semaphore_wait_trap  (in libsystem_kernel.dylib) + 8  [0x10058caec]
+    3251 Thread_1619694: JavaScriptCore libpas scavenger
+    + 3251 thread_start  (in libsystem_pthread.dylib) + 8  [0x1006b5a34]
+    +   3251 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1006ba63c]
+    +     3251 scavenger_thread_main  (in JavaScriptCore) + 1348  [0x19c38ba08]
+    +       3251 _pthread_cond_wait  (in libsystem_pthread.dylib) + 972  [0x1006bab00]
+    +         3251 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x10059002c]
+    1911 Thread_1619812
+    + 1911 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1006b5a28]
+    +   1911 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1006b6c74]
+    +     1911 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x10058e698]
+    8 Thread_1619693
+      8 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x1006b5a28]
+        8 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x1006b6c74]
+          8 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x10058e698]
+
+Total number in stack (recursive counted multiple, when >=5):
+
+Sort by top of stack, same collapsed (when >= 5):
+        __workq_kernreturn  (in libsystem_kernel.dylib)        5809
+        mach_msg2_trap  (in libsystem_kernel.dylib)        3890
+        semaphore_wait_trap  (in libsystem_kernel.dylib)        3890
+        __psynch_cvwait  (in libsystem_kernel.dylib)        3251
