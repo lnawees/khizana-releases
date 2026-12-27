@@ -1,2 +1,7 @@
 Sun Dec 27 19:22:07 UTC 2026
 71:119: execution error: TextEdit got an error: AppleEvent timed out. (-1712)
+after 1 halves of a second: 2
+root               770   0.0  0.0 33683952   3924   ??  Ss    7:19PM   0:00.05 /System/Library/CoreServices/iconservicesagent runAsRoot
+runner             440   0.0  0.3 33909468  44280   ??  S     7:19PM   0:24.77 /System/Library/CoreServices/iconservicesagent
+runner             430   0.0  0.1 34228060  19568   ??  S     7:19PM   0:00.45 /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+_iconservices      112   0.0  0.0 33692656   4012   ??  Ss    7:19PM   0:00.25 /System/Library/CoreServices/iconservicesd
