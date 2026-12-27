@@ -1,0 +1,28 @@
+ 3:47  up 4 mins, 1 user, load averages: 12.35 23.46 12.18
+3
+7516192768
+total = 0.00M  used = 0.00M  free = 0.00M  (encrypted)
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     6035.
+Pages active:                                 168765.
+Pages inactive:                               172045.
+Pages speculative:                              4926.
+Pages throttled:                                   0.
+Pages wired down:                              62043.
+Pages purgeable:                                  56.
+USER               PID  %CPU %MEM      VSZ    RSS   TT  STAT STARTED      TIME COMMAND
+runner            3027  15.8  0.6 489610176  40864   ??  R<    3:47AM   0:05.63 node rel/ios-lab/lab.mjs y27
+root               123   9.8  0.5 488807008  35824   ??  Ss    3:44AM   0:13.33 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+root                99   8.1  0.2 488745760  11152   ??  Ss    3:44AM   0:07.18 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+root               135   6.9  0.3 488786272  19680   ??  Ss    3:44AM   0:06.13 /usr/libexec/opendirectoryd
+_rmd              3204   6.7  0.1 488716080   8640   ??  Us    3:47AM   0:00.23 /System/Library/PrivateFrameworks/RemoteManagement.framework/remotemanagementd
+runner            3620   5.1  0.4 488797440  31568   ??  U     3:47AM   0:00.10 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+root              2074   4.6  0.6 492299760  44816   ??  Us    3:46AM   0:02.98 /usr/sbin/spindump
+runner            3597   3.9  0.1 488715584  10128   ??  U     3:47AM   0:00.14 /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+_mds_stores        334   3.7  2.1 494129136 155504   ??  Us    3:44AM   0:19.05 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+runner            3621   3.6  0.4 488797824  31568   ??  U     3:47AM   0:00.08 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            3619   3.5  0.4 488798064  31616   ??  U     3:47AM   0:00.08 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            3412   3.3  0.4 488797248  30112   ??  U     3:47AM   0:00.18 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+runner            3413   2.5  0.4 488797520  30224   ??  U     3:47AM   0:00.19 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_s
+/Users/runner/work/_temp/xcodegen/bin/xcodegen
+Version: 2.49.1
