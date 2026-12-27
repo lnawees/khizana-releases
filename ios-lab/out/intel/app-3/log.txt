@@ -873,3 +873,218 @@ CompileStoryboard /Users/runner/work/khizana-releases/khizana-releases/kz/app/sr
 CompileAssetCatalogVariant thinned /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets (in target 'khizana_iOS' from project 'khizana')
     cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
     /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/actool /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets --compile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone14,6 --filter-for-device-os-version 26.2 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 16.4 --platform iphonesimulator
+/* com.apple.actool.document.notices */
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets:./AppIcon.appiconset/[][ipad][76x76][][][1x][][][][]: notice: 76x76@1x app icons only apply to iPad apps targeting releases of iOS prior to 10.0.
+/* com.apple.actool.compilation-results */
+/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist_thinned
+/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned/Assets.car
+
+
+Ld /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana normal (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang++ -Xlinker -reproducible -target x86_64-apple-ios16.4-simulator -isysroot /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk -Os -L/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/EagerLinkingTBDs/release-iphonesimulator -L/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator -L/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Externals/x86_64/release -L/Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/usr/lib/swift -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift-5.0/iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/EagerLinkingTBDs/release-iphonesimulator -F/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator -F. -filelist /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Objects-normal/x86_64/Khizana.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -dead_strip -Xlinker -object_path_lto -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Objects-normal/x86_64/Khizana_lto.o -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -dependency_info -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Objects-normal/x86_64/Khizana_dependency_info.dat -stdlib\=libc++ -fobjc-arc -fobjc-link-runtime -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __entitlements -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Khizana.app-Simulated.xcent -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __ents_der -Xlinker /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Khizana.app-Simulated.xcent.der -lapp -framework CoreGraphics -framework Metal -framework MetalKit -framework QuartzCore -framework Security -framework UIKit -framework WebKit -Xlinker -no_adhoc_codesign -o /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana
+
+LinkAssetCatalog /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/Assets.xcassets (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-linkAssetCatalog --thinned /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/thinned --thinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist_thinned --unthinned /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_output/unthinned --unthinned-dependencies /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist_unthinned --output /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app --plist-output /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Assets.car (in target 'khizana_iOS' from project 'khizana')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/AppIcon76x76@2x~ipad.png (in target 'khizana_iOS' from project 'khizana')
+note: Emplaced /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/AppIcon60x60@2x.png (in target 'khizana_iOS' from project 'khizana')
+
+LinkStoryboards (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/ibtool --errors --warnings --notices --module Khizana --target-device iphone --target-device ipad --minimum-deployment-target 16.4 --output-format human-readable-text --link /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/LaunchScreen.storyboardc
+
+CpResource /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PrivacyInfo.xcprivacy /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana_iOS/PrivacyInfo.xcprivacy (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana_iOS/PrivacyInfo.xcprivacy /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+Copy /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/KhizanaWidgets.appex (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -exclude Headers -exclude PrivateHeaders -exclude Modules -exclude \*.tbd -resolve-src-symlinks -remove-static-executable /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/KhizanaWidgets.appex /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns
+
+ProcessInfoPlistFile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Info.plist /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana_iOS/Info.plist (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-infoPlistUtility /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana_iOS/Info.plist -producttype com.apple.product-type.application -genpkginfo /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/LaunchScreen-SBPartialInfo.plist -additionalcontentfile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/assetcatalog_generated_info.plist -scanforprivacyfile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex -o /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Info.plist
+
+CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-swiftStdLibTool --copy --verbose --sign - --scan-executable /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Frameworks --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/SystemExtensions --scan-folder /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Extensions --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/CoreGraphics.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/Metal.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/MetalKit.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/QuartzCore.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/Security.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/UIKit.framework --scan-folder /Applications/Xcode_26.3.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator26.2.sdk/System/Library/Frameworks/WebKit.framework --platform iphonesimulator --toolchain /Users/runner/Library/Developer/DVTDownloads/MetalToolchain/mounts/058e1b31129b642e40598a87b55aa54b2a29e538/Metal.xctoolchain --toolchain /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+GenerateDSYMFile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app.dSYM /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana -o /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app.dSYM
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Khizana.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+ValidateEmbeddedBinary /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex -signing-cert - -info-plist-path /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Info.plist
+warning: The CFBundleVersion of an app extension ('1') must match that of its containing parent app ('1.1.0').
+
+Validate /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    builtin-validationUtility /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app -shallow-bundle -infoplist-subpath Info.plist
+
+note: Run script build phase 'Build Rust Code' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'khizana_iOS' from project 'khizana')
+** BUILD SUCCEEDED **
+
+Setting version of project khizana to: 
+    1.1.0.
+
+Also setting CFBundleVersion key (assuming it exists)
+
+Updating CFBundleVersion in Info.plist(s)...
+
+Updated CFBundleVersion in "khizana.xcodeproj/../khizana_iOS/Info.plist" to 1.1.0
+Updated CFBundleVersion in "khizana.xcodeproj/../widgets/Info.plist" to 1.1.0
+
+
+2026-12-27 15:39:03.447 xcodebuild[81022:823014] [MT] DVTAssertions: Warning in IDEFrameworks/IDEFoundation/Execution/RunDestinations/IDERunDestinationManager.m:1085
+Details:  There are multiple run destinations that support deployment for the current scheme; selecting anyObject: (
+    "<IDERunDestination:'Any iOS Device' sdk:iphoneos26.2 variant:iphoneos arch:undefined_arch>",
+    "<IDERunDestination:'Any iOS Simulator Device' sdk:iphonesimulator26.2 variant:iphonesimulator arch:undefined_arch>"
+)
+Object:   <IDERunDestinationManager: 0x600000f1f380>
+Method:   -genericRunDestinationForRunDestination:scheme:schemeCommands:executionEnvironment:requiresSupportsArchiving:requiresDeploymentPlatformMatches:allowMultipleRunDestinationMatches:allowNoRunDestinationMatches:error:
+Thread:   <_NSMainThread: 0x600001820280>{number = 1, name = main}
+Please file a bug at https://feedbackassistant.apple.com with this warning message and any useful information you can provide.
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj: error: No Accounts: Add a new account in Accounts settings. (in target 'khizana_widgets' from project 'khizana')
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj: error: No profiles for 'org.khizanalibrary.app.widgets' were found: Xcode couldn't find any iOS App Development provisioning profiles matching 'org.khizanalibrary.app.widgets'. (in target 'khizana_widgets' from project 'khizana')
+warning: None of the architectures in ARCHS (x86_64) are valid. Consider setting ARCHS to $(ARCHS_STANDARD) or updating it to include at least one value from VALID_ARCHS (arm64, arm64e, armv7, armv7s). (in target 'khizana_widgets' from project 'khizana')
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj: error: No Accounts: Add a new account in Accounts settings. (in target 'khizana_iOS' from project 'khizana')
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/khizana.xcodeproj: error: No profiles for 'org.khizanalibrary.app' were found: Xcode couldn't find any iOS App Development provisioning profiles matching 'org.khizanalibrary.app'. (in target 'khizana_iOS' from project 'khizana')
+warning: None of the architectures in ARCHS (x86_64) are valid. Consider setting ARCHS to $(ARCHS_STANDARD) or updating it to include at least one value from VALID_ARCHS (arm64, x86_64) which is not in EXCLUDED_ARCHS (x86_64). (in target 'khizana_iOS' from project 'khizana')
+note: Run script build phase 'Build Rust Code' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'khizana_iOS' from project 'khizana')
+** ARCHIVE FAILED **
+
+failed to archive iOS app: Failed to archive via `xcodebuild`: command ["xcodebuild"] exited with code 65
+       Error failed to archive iOS app: Failed to archive via `xcodebuild`: command ["xcodebuild"] exited with code 65
+built /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+{
+  "BGTaskSchedulerPermittedIdentifiers" => [
+    0 => "org.khizanalibrary.app.downloads.*"
+  ]
+  "BuildMachineOSBuild" => "24H241"
+  "CADisableMinimumFrameDurationOnPhone" => 1
+  "CFBundleDevelopmentRegion" => "ar"
+  "CFBundleDisplayName" => "مكتبة خزانة"
+  "CFBundleDocumentTypes" => [
+    0 => {
+      "CFBundleTypeName" => "كتاب أو مستند"
+      "CFBundleTypeRole" => "Viewer"
+      "LSHandlerRank" => "Alternate"
+      "LSItemContentTypes" => [
+        0 => "com.adobe.pdf"
+        1 => "org.openxmlformats.wordprocessingml.document"
+        2 => "com.microsoft.word.doc"
+        3 => "org.idpf.epub-container"
+        4 => "public.rtf"
+        5 => "org.oasis-open.opendocument.text"
+        6 => "public.html"
+        7 => "public.plain-text"
+      ]
+    }
+  ]
+  "CFBundleExecutable" => "Khizana"
+  "CFBundleIcons" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIcons~ipad" => {
+    "CFBundlePrimaryIcon" => {
+      "CFBundleIconFiles" => [
+        0 => "AppIcon60x60"
+        1 => "AppIcon76x76"
+      ]
+      "CFBundleIconName" => "AppIcon"
+    }
+  }
+  "CFBundleIdentifier" => "org.khizanalibrary.app"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleLocalizations" => [
+    0 => "ar"
+  ]
+  "CFBundleName" => "Khizana"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.1.0"
+  "CFBundleSupportedPlatforms" => [
+    0 => "iPhoneSimulator"
+  ]
+  "CFBundleURLTypes" => [
+    0 => {
+      "CFBundleTypeRole" => "Viewer"
+      "CFBundleURLName" => "org.khizanalibrary.app"
+      "CFBundleURLSchemes" => [
+        0 => "khizana"
+      ]
+    }
+  ]
+  "CFBundleVersion" => "1.1.0"
+  "DTCompiler" => "com.apple.compilers.llvm.clang.1_0"
+  "DTPlatformBuild" => "23C57"
+  "DTPlatformName" => "iphonesimulator"
+  "DTPlatformVersion" => "26.2"
+  "DTSDKBuild" => "23C57"
+  "DTSDKName" => "iphonesimulator26.2"
+  "DTXcode" => "2630"
+  "DTXcodeBuild" => "17C529"
+  "LSRequiresIPhoneOS" => 1
+  "LSSupportsOpeningDocumentsInPlace" => 0
+  "MinimumOSVersion" => "16.4"
+  "NSAppTransportSecurity" => {
+    "NSAllowsArbitraryLoads" => 1
+  }
+  "NSCameraUsageDescription" => "لتصوير غلاف كتابك."
+  "NSPhotoLibraryUsageDescription" => "لاختيار صورة غلاف لكتابك."
+  "UIApplicationSceneManifest" => {
+    "UIApplicationSupportsMultipleScenes" => 0
+  }
+  "UIDeviceFamily" => [
+    0 => 1
+    1 => 2
+  ]
+  "UILaunchStoryboardName" => "LaunchScreen"
+  "UIRequiredDeviceCapabilities" => [
+    0 => "arm64"
+    1 => "metal"
+  ]
+  "UISupportedInterfaceOrientations" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationLandscapeLeft"
+    2 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UISupportedInterfaceOrientations~ipad" => [
+    0 => "UIInterfaceOrientationPortrait"
+    1 => "UIInterfaceOrientationPortraitUpsideDown"
+    2 => "UIInterfaceOrientationLandscapeLeft"
+    3 => "UIInterfaceOrientationLandscapeRight"
+  ]
+  "UIUserInterfaceStyle" => "Light"
+}
+ 46M	/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+total 91360
+drwxr-xr-x   3 runner  staff        96 Dec 27 14:16 _CodeSignature
+drwxr-xr-x  13 runner  staff       416 Dec 27 15:38 .
+drwxr-xr-x@  7 runner  staff       224 Dec 27 14:16 ..
+-rw-r--r--   1 runner  staff      3096 Dec 27 15:38 AppIcon60x60@2x.png
+-rw-r--r--   1 runner  staff      3550 Dec 27 15:38 AppIcon76x76@2x~ipad.png
+drwxr-xr-x   2 runner  staff        64 Dec 27 14:15 assets
+-rw-r--r--   1 runner  staff     30504 Dec 27 15:38 Assets.car
+-rw-r--r--   1 runner  staff      2383 Dec 27 14:58 Info.plist
+-rwxr-xr-x   1 runner  staff  46718512 Dec 27 15:38 Khizana
+drwxr-xr-x   5 runner  staff       160 Dec 27 15:38 LaunchScreen.storyboardc
+-rw-r--r--   1 runner  staff         8 Dec 27 14:16 PkgInfo
+drwxr-xr-x   3 runner  staff        96 Dec 27 15:38 PlugIns
+-rw-r--r--   1 runner  staff      4697 Dec 27 15:38 PrivacyInfo.xcprivacy
