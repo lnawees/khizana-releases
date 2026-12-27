@@ -29,7 +29,8 @@ export default (d) => [
   ['at random', async () => {
     const seed = +(process.env.SEED || 1), n = +(process.env.COUNT || 100), r = dice(seed), pick = (l) => l[Math.floor(r() * l.length)], trail = [], bad = new Map(), did = {};
     await d.open(); await d.place(); await past(d);
-    let L = await d.js(LISTEN), empty = 0, side = false;
+    if (process.env.SIDE) { await d.turn('LANDSCAPE'); await nap(1200); } // (SIDE=1: held on its side from the first move)
+    let L = await d.js(LISTEN), empty = 0, side = !!process.env.SIDE;
     const say = async (what) => { const k = what.slice(0, 70); if (bad.has(k)) { bad.get(k).n++; return; } bad.set(k, { n: 1 }); console.log(`     !! ${what}\n        after: ${trail.slice(-7).join(' > ')}`); try { await d.shot(`odd-${bad.size}`); } catch { /* no picture */ } };
     for (let i = 0; i < n; i++) {
       const x = r(); let what = '', press = null;
