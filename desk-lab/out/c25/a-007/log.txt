@@ -3,3 +3,19 @@ NEVER: return !!document.querySelector(".pdfpane canvas")
 nothing there: .pdfpane .pdfbody
 == a PDF in the hand: library | tabs 1 | page - | keys true | box - | page begun 56 s ago
 D:\a\_temp\lab\out\a-007\5-pdf.png 1920x1080
+== Ctrl+T: library | tabs 1 | page - | keys true | box - | page begun 59 s ago
+== Ctrl+Shift+Tab: library | tabs 1 | page - | keys true | box - | page begun 63 s ago
+nothing there: .pdfpane .pdfbody
+== Ctrl+Tab: library | tabs 1 | page - | keys true | box - | page begun 65 s ago
+== Ctrl+W: library | tabs 1 | page - | keys true | box - | page begun 69 s ago
+nothing there: .pdfpane .pdfbody
+== Ctrl+F over the PDF: library | tabs 1 | page - | keys true | box all | page begun 71 s ago
+nothing there: .pdfpane [data-p="full"]
+== the PDF alone: library | tabs 1 | page - | keys true | box all | page begun 72 s ago
+== Ctrl+F: library | tabs 1 | page - | keys true | box all | page begun 74 s ago
+D:\a\_temp\lab\out\a-007\6-beside.png 1920x1080
+nothing there: .pdfpane .pdfbody
+== F11 over the PDF: library | tabs 1 | page - | keys true | box all | page begun 78 s ago
+D:\a\_temp\lab\out\a-007\7-pdf-whole.png 1920x1080
+== F11: library | tabs 1 | page - | keys true | box all | page begun 80 s ago
+false
