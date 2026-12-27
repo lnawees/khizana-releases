@@ -7,3 +7,9 @@ ok   whole: ["مقتل الحسين","112708 459426","IN 1: 1123 library, count 
 ok   qtopen: ["qtool","106787 275842","IN 1: 1123 qtool, count ١٥ | 249: 1180 reader qt, drawn, count ١٥","OUT 1: 1180 reader qt, drawn, count ١٥ | 144: 1180 qtool, drawn, a page flies, count ١٦ | 464: 1123 qtool, drawn, a page flies, count ١٦ | 1194: 1123 qtool, count ١٦"] (16963 ms)
 ok   kifaya: [1,"92497 61267","IN 1: 1123 library, count ١٦ | 574: 1123 shuruh start, count ١٦","OUT 1: 1123 shuruh start, count ١٦ | 86: 1123 library, count ١٦"] (16025 ms)
 ok   read: ["start shrresume shrpick shroffgo shrfold shrtoc shrfold shrtoc shrfold","90056 540332","IN 0: 1123 shuruh start, count ١٦ | 175: 1123 shuruh read, count ١٦","OUT 0: 1123 shuruh read, count ١٦ | 50 ms into the flight: it flies | 120: 1123 shuruh start, count ١٧ | 489 ms into the flight: over"] (18507 ms)
+ok   book: ["مقتل الحسين","134102 434616","IN 1: 1123 library, count ١٧ | 111: 1123 reader, count ١٧","OUT 1: 1123 reader, count ١٧ | 193 ms into the flight: it flies | 259: 1123 library, count ١٨ | 747 ms into the flight: over"] (16074 ms)
+ok   home: 1 (43 ms)
+all well
+memory: Khizana [63171]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [63593]: 64-bit    Footprint: 181 MB (16384 bytes per page) 
+== finger
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (7893 ms)
