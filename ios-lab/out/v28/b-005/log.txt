@@ -92,3 +92,6 @@ ok   the page still moves: [0,1670] (5173 ms)
 all well
 memory: Khizana [40918]: 64-bit    Footprint: 125 MB (16384 bytes per page)     phys_footprint: 125 MB     phys_footprint_peak: 140 MB com.apple.WebKit.WebContent [40931]: 64-bit    Footprint: 143 MB (16384 bytes per page) 
 == closing
+ok   Khizana: [820,1123,"touchsel night paper-grey android ios ptr-top phone"] (10997 ms)
+ok   three books in three windows: [3,22467] (13874 ms)
+ok   «النوافذ», a tap beside it: {"late":2,"first":20,"moves":20,"half":117,"light":117,"day":277,"over":361,"frames":49,"worst":97,"seen":"20/0.33/115 117/0.18/950 136/0.16/989 153/0.13/1014 170/0.11/1031 187/0.09/1045 203/0.08/1055 220/0.06/1064 236/0.04/1070 263/0.03/1077 277/0.02/1080 287/0.01/1081 302/0.01/1083 318/0/1084"} (5535 ms)
