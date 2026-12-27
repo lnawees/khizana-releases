@@ -145,15 +145,46 @@ jobs:
           compression-level: 0
           retention-days: 7
 
+  # Once a version is let into the App Store, Apple takes no more copies told as it, or as one before it: from then on the copies for
+  # TestFlight are told as the next one (1.1.1 is out: 1.1.2), till main has a higher number itself. Only what Apple is told changes;
+  # the program goes on saying what it was made from.
+  number:
+    if: inputs.build != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      out: ${{ steps.ask.outputs.out }}
+    steps:
+      - name: Which version Apple has let in
+        id: ask
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          pip install -q pyjwt cryptography
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          import jwt
+          now = int(time.time())
+          token = jwt.encode({'iss': os.environ['ASC_ISSUER_ID'], 'iat': now, 'exp': now + 600, 'aud': 'appstoreconnect-v1'}, os.environ['KEY'].replace('\r', ''), algorithm='ES256', headers={'kid': os.environ['ASC_KEY_ID'], 'typ': 'JWT'})
+          url = 'https://api.appstoreconnect.apple.com/v1/apps/6852458264/appStoreVersions?filter%5Bplatform%5D=IOS&fields%5BappStoreVersions%5D=versionString,appVersionState&limit=200'
+          l = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token}), timeout=60).read())['data']
+          LET = {'ACCEPTED', 'PENDING_APPLE_RELEASE', 'PENDING_DEVELOPER_RELEASE', 'PROCESSING_FOR_DISTRIBUTION', 'READY_FOR_DISTRIBUTION', 'REPLACED_WITH_NEW_VERSION'}
+          let = [x['attributes']['versionString'] for x in l if x['attributes'].get('appVersionState') in LET]
+          top = max(let, key=lambda v: [int(n) for n in v.split('.')], default='')
+          print('its versions:', [(x['attributes']['versionString'], x['attributes'].get('appVersionState')) for x in l], '| the highest let in:', top or 'none')
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f'out={top}\n')
+          PY
+
   send:
-    needs: build
-    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' }}
+    needs: [build, number]
+    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' && needs.number.result == 'success' }}
     runs-on: macos-26-intel
     timeout-minutes: 60
     permissions:
       actions: read
     env:
       BUILD: ${{ inputs.build }}
+      OUT: ${{ needs.number.outputs.out }}
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -171,12 +202,19 @@ jobs:
           ditto -x -k khizana-ios.zip .
           APP=khizana_iOS.xcarchive/Products/Applications/Khizana.app
           codesign -d --entitlements asks.plist --xml "$APP"
+          V=$(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist")
+          if [ -n "$OUT" ] && [ "$(printf '%s\n' "$V" "$OUT" | sort -t. -k1,1n -k2,2n -k3,3n | tail -1)" = "$OUT" ]; then
+            V=$(echo "$OUT" | awk -F. '{print $1 "." $2 + 0 "." $3 + 1}'); echo "$OUT is in the App Store: this copy is told as $V"
+          fi
           plutil -replace CFBundleVersion -string "$BUILD" "$APP/Info.plist"
+          plutil -replace CFBundleShortVersionString -string "$V" "$APP/Info.plist"
           plutil -replace ApplicationProperties.CFBundleVersion -string "$BUILD" khizana_iOS.xcarchive/Info.plist
+          plutil -replace ApplicationProperties.CFBundleShortVersionString -string "$V" khizana_iOS.xcarchive/Info.plist
           W="$APP/PlugIns/KhizanaWidgets.appex"
           if [ -d "$W" ]; then
             codesign -d --entitlements widgets.plist --xml "$W"
             plutil -replace CFBundleVersion -string "$BUILD" "$W/Info.plist"
+            plutil -replace CFBundleShortVersionString -string "$V" "$W/Info.plist"
             codesign --force --sign - --entitlements widgets.plist "$W"
           fi
           codesign --force --sign - --entitlements asks.plist "$APP"
