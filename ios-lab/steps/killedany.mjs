@@ -13,6 +13,8 @@ const kill = () => { const p = execSync('pgrep -f "com.apple.WebKit.WebContent" 
 async function away(d, name, by = 2) {
   let was = await d.js(AT); for (let i = 0; i < 12; i++) { await nap(400); const at = await d.js(AT), rests = at.y === was.y; was = at; if (rests) break; }
   await d.home(); await nap(1800); const n = kill(); await nap(1500); d.front(); const t = Date.now(); let at = null, ms = 0;
+  // (asked for a module of the program's before the program itself has begun, the page would begin with that one, and all of them fail)
+  await d.until(`return (document.querySelector('main')?.innerText || '').trim().length > 5`, 25e3, 60);
   const same = (a) => a && a.born !== was.born && JSON.stringify({ ...a, born: 0, y: 0 }) === JSON.stringify({ ...was, born: 0, y: 0 }) && Math.abs(a.y - was.y) <= by;
   for (; Date.now() - t < 25e3;) { at = await d.js(AT, 6e3).catch(() => null); if (same(at)) break; await nap(150); }
   ms = Date.now() - t; await nap(900); await d.shot(`again-${name}`); at = await d.js(AT);
@@ -22,7 +24,7 @@ async function away(d, name, by = 2) {
 }
 const swipe = async (d, n = 1) => { const [w, h] = await d.js('return [innerWidth, innerHeight]'); for (let i = 0; i < n; i++) { await d.draw([[w / 2, h * 0.75], [w / 2 + 3, h * 0.3, 130]]); await nap(1900); } };
 export default (d) => [
-  ['the settings, down them', async () => { await d.open(); await d.place(); await past(d); await act(d, 'settings'); await nap(1000); await swipe(d, 2); return away(d, 'settings'); }],
+  ['the settings, down them', async () => { await d.open(); console.log(`     asked: ${await d.allow(6e3)}`); await d.place(); await past(d); await act(d, 'settings'); await nap(1000); await swipe(d, 2); return away(d, 'settings'); }],
   ['«كتبي»', async () => { await act(d, 'mybooks'); await nap(1200); return away(d, 'mine'); }],
   ['the tools', async () => { await act(d, 'soon', { v: 'tools' }); await nap(1200); return away(d, 'tools'); }],
   ['a search, down its results', async () => { await d.js(`const s = await import('/js/state.js'); s.live.searchAgain('الصلاة'); return 1`); await d.until(`return document.querySelectorAll('.hitcard').length > 3`, 30e3); await nap(900); await swipe(d, 1); return away(d, 'search', 80); }],
