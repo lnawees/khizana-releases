@@ -4,3 +4,4 @@ all well
 memory: Khizana [2363]: 64-bit    Footprint: 103 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [2378]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
 == late
 ok   Khizana: [820,1123,"touchsel android ios phone"] (13456 ms)
+FAIL home, come back to: asis: Command failed: avconvert --preset Preset640x480 --source /tmp/lab/out/a-017/pad-late-home-asis.mp4 --output /tmp/lab/out/a-017/pad-late-home-asis-small.mp4 --replace
