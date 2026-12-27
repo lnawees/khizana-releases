@@ -89,3 +89,11 @@ memory: Khizana [45825]: 64-bit    Footprint: 105 MB (16384 bytes per page)     
 ok   a book: {"view":"reader","into":-60,"id":1,"read":30,"page":30,"o":26,"y":116,"flow":true,"n":13,"w":750,"whole":false} (11583 ms)
 ok   one long page: «التنزيلات», and back: {"view":"reader","into":-60,"id":1,"read":30,"page":30,"o":26,"y":116,"flow":true,"n":13,"w":750,"whole":false,"mid":"downloads"}
      {"view":"reader","into":-60,"id":1,"read":30,"page":30,"o":26,"y":116,"flow":true,"n":13,"w":750,"whole":false} (9315 ms)
+ok   another book over it, and back: {"view":"reader","into":-60,"id":1,"read":30,"page":30,"o":26,"y":116,"flow":true,"n":13,"w":750,"whole":false,"mid":2}
+     {"view":"reader","into":-60,"id":1,"read":30,"page":30,"o":26,"y":116,"flow":true,"n":13,"w":750,"whole":false} (19144 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","into":-60,"id":1,"read":30,"page":30,"o":26,"y":116,"flow":true,"n":13,"w":750,"whole":false}
+     {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":false,"n":1,"w":750,"whole":false} (7636 ms)
+ok   chosen again in it: the words stay: {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":false,"n":1,"w":750,"whole":false}
+     {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":true,"n":13,"w":750,"whole":false} (3816 ms)
+ok   page by page: «التنزيلات», and back: {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":false,"n":1,"w":750,"whole":false,"mid":"downloads"}
+     {"view":"reader","into":-50,"id":1,"read":30,"page":30,"o":26,"y":106,"flow":false,"n":1,"w":750,"whole":false} (8030 ms)
