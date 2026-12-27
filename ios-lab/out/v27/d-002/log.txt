@@ -1,3 +1,25 @@
 == typed
 FAIL the keyboard as a reader has it: /session/1EDA7F82-3628-46B5-B66D-54DF90DA5F94/appium/settings: invalid session id: Session does not exist
 ok   Khizana: 1 (8331 ms)
+ok   the search box: {"in":"INPUT 1","says":"hgh teh adn recieve ","attrs":[null,null,null]} (6392 ms)
+ok   a bare box, for comparison: {"in":"INPUT ","says":"hgh teh adn recieve ","attrs":[null,null,null]} (5655 ms)
+1 failed
+memory: Khizana [55534]: 64-bit    Footprint: 123 MB (16384 bytes per page)     phys_footprint: 123 MB     phys_footprint_peak: 132 MB com.apple.WebKit.WebContent [55626]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+01:11:41.842 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:12:58.831 ["resize","820x811"]
+01:13:07.610 ["resize","820x1123"]
+01:13:27.791 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:14:12.422 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:14:16.888 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:21.645 ["resize","820x1123"]
+01:15:34.993 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:43.150 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:46.302 ["resize","820x811"]
+01:15:49.620 ["resize","820x1123"]
+01:15:50.847 ["resize","820x811"]
+01:15:54.477 ["resize","820x1123"]
+01:17:05.285 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:17:09.640 ["resize","820x811"]
+01:17:14.056 ["resize","820x1123"]
+01:17:14.939 ["resize","820x811"]
+01:17:19.110 ["resize","820x1123"]
