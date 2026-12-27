@@ -21,5 +21,6 @@ export default (d) => {
     ['Khizana', async () => { await d.open(); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
     list('the settings', `S.dialog = null; act('settings');`),
     list('«كتبي» as covers', `S.libView = 'covers'; act('mybooks');`),
+    list('«كتبي» as a list', `S.libView = 'list'; act('mybooks');`),
   ];
 };
