@@ -26,3 +26,55 @@ ok   «الكتب» far down, then a book: 0 of 3 with the head out of sight for
      from 0: 1 f 0 vv0 head0 page56 1123 | 170 click 0 vv0 head0 page56 1123 | 216 f 0 vv0 head0 page0 1123
      from 0: 0 f 0 vv0 head0 page56 1123 | 1791 click 0 vv0 head0 page56 1123 | 1863 f 0 vv0 head0 page0 1123
 ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15197 ms)
+     from 0: 0 f 0 vv0 head0 page56 1123 | 164 click 0 vv0 head0 page56 1123 | 233 scroll 420 vv0 head0 page-362 1888
+     from 0: 0 f 0 vv0 head0 page56 1123 | 151 click 0 vv0 head0 page56 1123 | 188 scroll 420 vv0 head0 page-362 1888
+     from 0: 0 f 0 vv0 head0 page56 1123 | 1670 click 0 vv0 head0 page56 1123 | 1720 scroll 420 vv0 head0 page-362 1888
+ok   «رجوع» from a page far down to one far down: 0 of 3 with the head out of sight for a frame (18837 ms)
+     from 333: 0 f 333 vv0 head0 page-277 2745 | 218 click 333 vv0 head0 page-277 2745 | 232 scroll 0 vv0 head0 page56 2745
+     from 333: 0 f 333 vv0 head0 page-277 2745 | 212 click 333 vv0 head0 page-277 2745 | 215 scroll 0 vv0 head0 page56 2745
+     from 333: 0 f 333 vv0 head0 page-277 2745 | 1735 click 333 vv0 head0 page-277 2745 | 1737 scroll 0 vv0 head0 page56 2745
+ok   a page begun anew in its place: 0 of 3 with the head out of sight for a frame (14905 ms)
+ok   as it was: home (54 ms)
+all well
+memory: Khizana [64577]: 64-bit    Footprint: 83 MB (16384 bytes per page)     phys_footprint: 83 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [64795]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
+09:13:51.955 ["resize","1180x763"]
+09:13:57.224 ["resize","1180x366"]
+09:14:01.114 ["resize","1180x763"]
+09:14:06.355 ["resize","1180x366"]
+09:14:10.317 ["resize","1180x763"]
+09:14:15.271 ["resize","1180x366"]
+09:14:20.765 ["resize","1180x763"]
+09:14:27.199 ["resize","1180x366"]
+09:14:30.620 ["resize","1180x720"]
+09:14:39.072 ["resize","1180x366"]
+09:14:42.500 ["resize","1180x763"]
+09:14:51.120 ["resize","1180x366"]
+09:14:55.168 ["resize","1180x763"]
+09:15:08.093 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:15:18.259 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:15:20.626 ["resize","1180x763"]
+09:15:56.369 ["resize","1180x366"]
+09:16:01.972 ["resize","1180x763"]
+09:17:10.964 ["resize","820x1123"]
+09:17:25.259 ["resize","820x811"]
+09:17:27.234 ["resize","820x1123"]
+09:17:36.248 ["resize","820x811"]
+09:17:38.057 ["resize","820x1123"]
+09:18:01.099 ["resize","1180x763"]
+09:18:24.533 ["resize","820x1123"]
+09:18:55.606 ["resize","1180x763"]
+09:19:25.019 ["resize","1180x366"]
+09:19:29.890 ["resize","1180x763"]
+09:20:44.992 ["resize","820x1123"]
+09:21:03.296 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:21:21.605 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:21:51.892 ["resize","1180x763"]
+09:22:44.257 ["resize","1180x366"]
+09:22:46.359 ["resize","1180x763"]
+09:24:26.109 ["resize","820x1123"]
+09:25:02.556 ["resize","820x811"]
+09:25:17.724 ["resize","820x1123"]
+09:26:11.053 ["resize","820x811"]
+09:26:13.903 ["resize","820x1123"]
+09:30:33.213 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+== side
