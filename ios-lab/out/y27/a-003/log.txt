@@ -19,3 +19,6 @@ FAIL home again: page: no answer from the page
 memory: Khizana [2396]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 79 MB com.apple.WebKit.WebContent [27521]: 64-bit    Footprint: 46 MB (16384 bytes per page) 
 == killed
      asked: null
+FAIL a book: not there: main [data-act=open] «»
+ok   out of sight, ended, seen again: {"ms":4862,"was":{"view":"library","book":null,"idx":null,"dy":null,"n":-1,"back":"","wins":["*here"],"words":"خزانتك فارغة أضف أول كتاب: من ملفات على جهازك أو من الكتب، و","run":1798347780606,"born":1798347785961},"at":{"view":"library","book":null,"idx":null,"dy":null,"n":-1,"back":"","wins":["*here"],"words":"خزانتك فارغة أضف أول كتاب: من ملفات على جهازك أو من الكتب، و","run":1798347780606,"born":1798347822861}} (15246 ms)
+FAIL and it answers a finger: it does not move
