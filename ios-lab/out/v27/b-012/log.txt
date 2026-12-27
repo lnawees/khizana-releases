@@ -143,3 +143,11 @@ ok   pulled a little: comes back: [{"frames":79,"way":[491,501,521,530,538,500,4
 ok   pulled down: goes: [{"frames":84,"way":[491,540,568,596,625,681,709,735,760,768,776,817,818,null]},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (1682 ms)
 ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (3489 ms)
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (5342 ms)
+ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2827 ms)
+ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (6512 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (4587 ms)
+ok   a flick through all the books: {"frames":331,"worst":181,"late":70,"from":0,"to":9006,"back":0,"backBy":0,"big":[[29,161],[43,195],[65,200],[66,375],[67,217],[69,172]]} (8968 ms)
+ok   what stands there: {"top":9006,"pics":[354,354,354,354,449,354,354,354,354]} (1629 ms)
+all well
+memory: Khizana [80239]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 97 MB com.apple.WebKit.WebContent [80267]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
+== wins
