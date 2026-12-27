@@ -17,3 +17,13 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:38:56 ok   Android ends it behind, and it is opened again: ["! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"reader\",\"part\":0,\"idx\":320,\"y\":0,\"history\":1,\"tabs\":1}"] (14556 ms)
+18:38:59 ok   «رجوع» from there: {"view":"library","y":0,"history":0,"tabs":2} (2991 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
