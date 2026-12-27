@@ -1,3 +1,34 @@
 == noteend
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (10516 ms)
 ok   a long note: 60 (2218 ms)
+     2 f 778 y3948 off0 vh778 bar56 d4726
+     294 touchstart 778 y3948 off0 vh778 bar56 d4726
+     346 touchend 778 y3948 off0 vh778 bar56 d4726
+     742 focusin 778 y3948 off0 vh778 bar56 d4726
+     1368 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     1368 vv resize 504 y3948 off0 vh504 bar56 d4726
+     1458 scroll 504 y3948 off0 vh504 bar56 d4726
+     1458 vv scroll 504 y3948 off0 vh504 bar56 d4726
+     1475 scroll 504 y4159 off211 vh504 bar-155 d4726
+     1475 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     WRONG off 211 bar -155 > the same place asked for: off 0 bar 56
+     1 f 778 y3948 off0 vh778 bar56 d4726
+     222 touchstart 778 y3948 off0 vh778 bar56 d4726
+     282 touchend 778 y3948 off0 vh778 bar56 d4726
+     284 focusin 778 y3948 off0 vh778 bar56 d4726
+     461 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     461 vv resize 504 y3948 off0 vh504 bar56 d4726
+     508 scroll 504 y4159 off211 vh504 bar-155 d4726
+     508 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     531 vv scroll 504 y4159 off0 vh504 bar56 d4726
+     0 f 778 y3948 off0 vh778 bar56 d4726
+     209 touchstart 778 y3948 off0 vh778 bar56 d4726
+     275 touchend 778 y3948 off0 vh778 bar56 d4726
+     277 focusin 778 y3948 off0 vh778 bar56 d4726
+     464 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     464 vv resize 504 y3948 off0 vh504 bar56 d4726
+     464 scroll 504 y3948 off0 vh504 bar56 d4726
+     464 vv scroll 504 y3948 off0 vh504 bar56 d4726
+     489 scroll 504 y4159 off211 vh504 bar-155 d4726
+     489 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     WRONG off 211 bar -155 > one px up: off 0 bar 56
