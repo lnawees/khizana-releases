@@ -56,3 +56,48 @@ memory: Khizana [64827]: 64-bit    Footprint: 124 MB (16384 bytes per page)     
 FAIL Khizana: not there: [data-act=drawer] «»
 ok   prayer: a passage in the middle: [0,"to",8959,109664,"15 8959 held"] (19399 ms)
 ok   settings: a section far down: [0,"to",992,146050,"107 992 held"] (8079 ms)
+ok   matn: another page from far down one: [1500,"to",0,61751,"124 0 held"] (13644 ms)
+ok   home (6115 ms)
+1 failed
+memory: Khizana [79442]: 64-bit    Footprint: 112 MB (16384 bytes per page)     phys_footprint: 112 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [79526]: 64-bit    Footprint: 166 MB (16384 bytes per page) 
+09:40:08.233 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:42:07.589 ["resize","402x504"]
+09:42:10.461 ["resize","402x778"]
+09:42:57.285 ["resize","402x504"]
+09:42:59.758 ["resize","402x504"]
+09:43:21.954 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+09:43:27.393 ["resize","402x504"]
+09:45:30.464 ["resize","402x778"]
+10:07:26.758 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:20:42.358 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:21:37.820 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:39:08.780 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:40:08.601 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:51:14.324 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:51:51.572 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:52:18.407 ["resize","402x504"]
+10:52:19.660 ["resize","402x778"]
+10:53:57.731 ["resize","402x504"]
+10:54:05.171 ["resize","402x778"]
+10:54:22.441 ["resize","750x364"]
+10:54:51.696 ["resize","750x220"]
+10:54:54.411 ["resize","750x364"]
+10:55:42.127 ["resize","402x778"]
+10:55:52.157 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+10:57:40.342 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:47:26.700 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:48:37.828 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:55.677 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:57:08.013 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:57:32.712 ["resize","750x364"]
+11:58:16.855 ["resize","402x778"]
+11:58:50.228 ["resize","402x504"]
+11:59:07.819 ["resize","402x778"]
+11:59:10.409 ["resize","402x504"]
+11:59:18.766 ["resize","402x589"]
+11:59:20.076 ["resize","402x504"]
+11:59:23.735 ["resize","402x778"]
+12:00:43.558 ["resize","402x504"]
+12:00:54.319 ["resize","402x778"]
+12:02:21.931 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+12:03  up  4:05, 1 user, load averages: 28.27 33.77 51.38
