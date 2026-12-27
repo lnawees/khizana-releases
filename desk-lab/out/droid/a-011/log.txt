@@ -115,3 +115,10 @@ Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+19:33:44 ok   put away and opened again after 5000 ms: ["was 27676","0: ! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test (not in front) → 1: 27971","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]] (17933 ms)
+Failed to write while dumping service activity: Broken pipe
+19:33:53 ok   Khizana starting again by itself: ["27971","28225","28225",true,"{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0"]] (9667 ms)
+Failed to write while dumping service activity: Broken pipe
+19:34:06 ok   put away, a file opened with Khizana at once: [true,"{\"view\":\"library\",\"dlg\":\"notice\",\"h\":842,\"bar\":58}","كل الكتب ١ كفاية الأصول تابع القراءة كفاية الأصول ص ١٢ من ٤٠ تابع القراءة وكنت تقرأ أيضاً كتاب طويل ص ٣٢١ · اليوم موصى به عرض الكل القرآن الكريم كتاب الله تبارك وتعالى الأدعية والأعمال والزيارات العرو"] (12542 ms)
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
