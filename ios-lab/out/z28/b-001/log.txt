@@ -317,3 +317,9 @@ ok   out of Khizana and back, a note open: {"on":false,"sight":"yes","top":1349,
 ok   the folders, a new one by its box: {"button":[795,811],"folders":["دروس الأصول"]} (10962 ms)
 FAIL words of a book, put in a note: not there: main [data-act=open] «»
 FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
+ok   as it was: the notes taken out: 0 (4433 ms)
+2 failed
+memory: Khizana [62048]: 64-bit    Footprint: 71 MB (16384 bytes per page)     phys_footprint: 71 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [62108]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== notemenu
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10489 ms)
+ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5698 ms)
