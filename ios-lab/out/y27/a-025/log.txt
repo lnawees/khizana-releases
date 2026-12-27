@@ -64,3 +64,50 @@ ok   the buttons over an iPad's keyboard: [[],["Bold",null,"p:والسطر ال�
 ok   words pasted over chosen ones: ["والسطر","p:دليل قاطعالثالث هنا start"] (6213 ms)
 ok   two lines pasted at the end: ["pasted","ثم",["p:دليل قاطعالثالث هناسطر ملصق أول start","p:سطر ملصق ثان start"]] (6310 ms)
 ok   lines by the English keyboard's own return key: ["delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b",[true,true,true],7] (27551 ms)
+ok   … and the Arabic one's: [null,"delete P O I U Y T R E W Q L K J H G F D S A التبديل من المفاتيح الرومانية shift . , M N B V C X Z numbers فراغ numbers",true,true,true,["p:<br> start","p:<br> start","p:<br> start"]] (48595 ms)
+ok   undo by the system: [[770,844,22,49],"ذ إنه حجة مطلقا في كل حال start|p:دليل قاطعالثالث هناسطر ملصق أول start|p:سطر ملصق ثان start|p:سطر 1 start|p:سطر 2 start|p:سطر 3 start|p:<br> start|p:<br> start"] (1585 ms)
+FAIL as it was: page: undefined is not an object (evaluating 'act('home').catch') @
+@tauri://localhost/js/lab-hook.js:23:55
+3 failed
+memory: Khizana [87020]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [87412]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+08:00:03.781 ["resize","820x811"]
+08:00:09.888 ["resize","820x1123"]
+08:00:11.940 ["resize","820x811"]
+08:00:16.943 ["resize","820x1123"]
+08:00:19.204 ["resize","820x811"]
+08:00:37.418 ["resize","820x857"]
+08:00:37.426 ["resize","820x880"]
+08:00:37.427 ["resize","820x1018"]
+08:00:37.433 ["resize","820x1123"]
+08:00:42.207 ["resize","820x811"]
+08:00:44.407 ["resize","820x726"]
+08:00:44.852 ["resize","1180x366"]
+08:00:50.694 ["resize","820x811"]
+08:01:09.373 ["hidden","820x811","null"]
+08:01:10.452 ["visible","820x1123","null"]
+08:01:10.456 ["resize","820x1123"]
+08:01:20.539 ["resize","820x811"]
+08:01:24.657 ["resize","820x1123"]
+08:01:34.503 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:02:08.343 ["resize","820x811"]
+08:02:08.375 ["resize","820x1123"]
+08:02:28.929 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:02:35.538 ["resize","1180x763"]
+08:02:58.452 ["resize","820x1123"]
+08:03:15.985 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:03:33.288 ["resize","1180x763"]
+08:10:08.962 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:11:10.517 ["resize","820x1123"]
+08:11:25.165 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:11:32.390 ["resize","820x811"]
+08:11:34.444 ["resize","1180x366"]
+08:11:38.164 ["resize","820x726"]
+08:11:38.185 ["resize","820x811"]
+08:11:43.161 ["resize","1180x451"]
+08:11:43.165 ["resize","1180x366"]
+08:11:47.277 ["resize","820x811"]
+08:11:50.450 ["resize","820x1123"]
+08:12:07.917 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+08:12:12.259 ["resize","820x811"]
+08:14:42.156 ["resize","820x1123"]
+ 8:14  up  4:30, 1 user, load averages: 21.74 35.37 39.89
