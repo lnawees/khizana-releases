@@ -96,3 +96,10 @@ ok   closed: true (1271 ms)
 all well
 memory: Khizana [61567]: 64-bit    Footprint: 107 MB (16384 bytes per page)     phys_footprint: 107 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [61625]: 64-bit    Footprint: 160 MB (16384 bytes per page) 
 == reader
+ok   open a book: {"ms":495,"at":"م١ / ٦٤٤ | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في "} (12173 ms)
+ok   its lines: {"lines":341,"stretched":113,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3738 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ٨ ","jumpclose:إخفاء «عُد إلى ص ٨»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (21 ms)
+ok   down slowly: {"frames":133,"worst":211,"late":4,"from":0,"to":390,"back":0,"backBy":0,"big":[]} (2608 ms)
+ok   down with a flick: {"frames":206,"worst":126,"late":5,"from":392,"to":2133,"back":0,"backBy":0,"big":[]} (3801 ms)
+ok   and five more, one after the other: {"frames":542,"worst":369,"late":31,"from":2133,"to":14113,"back":0,"backBy":0,"big":[[106,383],[135,280],[212,201],[259,269],[262,181],[288,306]]} (12719 ms)
+ok   where: ? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (561 ms)
