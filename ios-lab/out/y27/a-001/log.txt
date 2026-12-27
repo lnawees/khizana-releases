@@ -217,3 +217,8 @@ ok   and back, going up: {"widths":[860,820],"before":45.46,"first":45.48,"end":
 ok   a second and a half later: {"widths":[820,860],"before":49.46,"first":49.44,"end":49.44,"far":[49.44,0],"speed":0.22,"frames":330} (14262 ms)
 ok   and back: {"widths":[860,820],"before":47.93,"first":47.94,"end":47.94,"far":[47.94,0],"speed":-0.11,"frames":289} (13848 ms)
 ok   at rest: {"widths":[820,860],"before":51.85,"first":51.88,"end":51.88,"far":[51.88,0],"speed":0,"frames":548} (18994 ms)
+ok   and back at rest: {"widths":[860,820],"before":53.65,"first":53.61,"end":53.61,"far":[53.61,0],"speed":0,"frames":558} (19502 ms)
+all well
+memory: Khizana [92727]: 64-bit    Footprint: 60 MB (16384 bytes per page)     phys_footprint: 60 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [92758]: 64-bit    Footprint: 104 MB (16384 bytes per page) 
+== turnevents
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10541 ms)
