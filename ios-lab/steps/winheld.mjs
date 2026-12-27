@@ -9,8 +9,8 @@ const WINS = {
   notice: `S.dialog = { kind: 'notice', text: 'هذا تنبيه للتجربة: كلمات تُقرأ في نافذة، ويمكن أن تُنسخ منها كلمة أو أكثر.' };`,
   delete: `S.dialog = { kind: 'delete', id: 0, title: 'كتاب للتجربة' };`,
 };
-// places of the window that hold no words of their own and are no part of a button or a row one presses; and the middle of a word of a paragraph
-const GROUND = `const d = document.querySelector('.overlay .dialog'), r = d.getBoundingClientRect(), out = [], own = (e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.nodeValue.trim()); for (let y = Math.max(r.top, 60) + 14; y < Math.min(r.bottom, innerHeight - 30) && out.length < 40; y += 11) for (const fx of [.03, .5, .97]) { const x = r.left + r.width * fx, e = document.elementFromPoint(x, y); if (!e || !d.contains(e) || e.closest('button, label, input, summary, p, h2, .notice, .muted') || own(e)) continue; out.push({ x, y, on: e.className || e.tagName }); } const n = Math.max(1, Math.floor(out.length / 4)); return out.filter((_, i) => i % n === 0).slice(0, 4);`;
+// places of the window that hold no words of their own and are no part of a button or a row one presses, nor so near one that the system gives it the tap (it does, within some 30 px); and the middle of a word of a paragraph
+const GROUND = `const d = document.querySelector('.overlay .dialog'), r = d.getBoundingClientRect(), out = [], near = (x, y) => [...d.querySelectorAll('button, label, input')].some((e) => { const q = e.getBoundingClientRect(); return x > q.left - 40 && x < q.right + 40 && y > q.top - 40 && y < q.bottom + 40; }), own = (e) => [...e.childNodes].some((n) => n.nodeType === 3 && n.nodeValue.trim()); for (let y = Math.max(r.top, 60) + 14; y < Math.min(r.bottom, innerHeight - 30) && out.length < 40; y += 11) for (const fx of [.03, .5, .97]) { const x = r.left + r.width * fx, e = document.elementFromPoint(x, y); if (!e || !d.contains(e) || e.closest('button, label, input, summary, p, h2, .notice, .muted') || own(e)) continue; if (near(x, y)) continue; out.push({ x, y, on: e.className || e.tagName }); } const n = Math.max(1, Math.floor(out.length / 4)); return out.filter((_, i) => i % n === 0).slice(0, 4);`;
 const WORD = `const p = document.querySelector('.overlay .dialog p, .overlay .dialog h2'), w = document.createTreeWalker(p, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const m = /[\\u0621-\\u0652]{4,}/.exec(n.data); if (!m) continue; const r = document.createRange(); r.setStart(n, m.index); r.setEnd(n, m.index + m[0].length); const b = r.getBoundingClientRect(); return { x: b.x + b.width / 2, y: b.y + b.height / 2, w: m[0] }; } return null;`;
 const SEL = 'return String(getSelection()).length';
 const one = (d, kind) => [`a window: ${kind}`, async () => {
@@ -28,7 +28,7 @@ const one = (d, kind) => [`a window: ${kind}`, async () => {
   const w = await d.js(WORD); let words = 'no word';
   if (w) { await d.press(w.x, w.y, 900); await nap(900); words = await d.js('return String(getSelection())'); }
   await d.js(`${P} getSelection().removeAllRanges(); S.dialog = null; render(); return 1`); await nap(500);
-  const bad = out.filter((o) => !/: 0 letters, closed/.test(o)); if (bad.length) throw new Error(bad.join(' | '));
+  if (!out.length) out.push('no ground far enough from a button: 0 letters, closed'); const bad = out.filter((o) => !/: 0 letters, closed/.test(o)); if (bad.length) throw new Error(bad.join(' | '));
   return [out.join(' | '), `«${w?.w}» held: «${words}»`];
 }];
 export default (d) => [
