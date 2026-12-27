@@ -9,7 +9,7 @@ const EYE = `const m = document.querySelector('[data-keep=main]').getBoundingCli
 
 export async function toBook(d, words = '') {
   await d.open(); await d.place(); await past(d);
-  if (await d.js(`return !document.querySelector('[data-act=drawer], [data-act=mybooks]')`)) await toHome(d); // (PLAT-17: begun again where the last walk left it, in a book)
+  if (await d.js(`return (await import('/js/state.js')).S.view !== 'library' || !!document.querySelector('.overlay, .menu')`)) await toHome(d); // (PLAT-17: begun again where the last walk left it, in a book)
   if (await d.js(`return innerWidth < 840`)) { await d.tapOn('[data-act=drawer]'); await nap(800); } // (on its side an iPad has them in its rail)
   await d.tapOn('[data-act=mybooks]'); await nap(1200);
   const t = Date.now();
