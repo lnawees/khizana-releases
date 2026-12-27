@@ -1,0 +1,2 @@
+# (which size the walk by chance left the book's page at)
+bash "$TOOLS/peek.sh" pad "const { S } = await import('/js/state.js'); const m = document.querySelector('[data-keep=main]'); return JSON.stringify([S.pageZoom, S.size, S.scroll, S.fitPage, S.dark, S.view, innerWidth, m && [m.clientWidth, m.scrollWidth, m.scrollLeft, m.scrollTop], S.uiScale, S.paper, localStorage.getItem('khizana.pagezoom')])"
