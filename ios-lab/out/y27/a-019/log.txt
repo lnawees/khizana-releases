@@ -12,3 +12,7 @@ ok   type: قارئ (3570 ms)
 ok   go on: {"still":false,"ev":["touchstart@307 welname","touchend@332 welname","mousemove@941 welname y356","mousedown@942 welname y356","focusin@967 welname","mouseup@986 welname y356","click@987 welname y356","resize@2228 811","dom@10168 43","touchstart@12908 welgo","touchend@12975 welgo","mousemove@12979 welgo y705","mousedown@12981 welgo y705","change@12982 welname","focusout@12983 welname","mouseup@12984 welgo y705","click@12984 welgo y705","dom@13057 130","resize@13292 1123"]} (1571 ms)
 ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2905 ms)
 ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي","تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفح","كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. ٣ من ٣ فهمت"] (6007 ms)
+ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (7485 ms)
+all well
+memory: com.apple.WebKit.WebContent [7680]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== home
