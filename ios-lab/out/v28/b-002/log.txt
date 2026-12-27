@@ -15,3 +15,12 @@ FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
 ok   what is on it: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","add:أضف كتابك الأول"]} (11 ms)
 ok   down slowly: {"frames":112,"worst":34,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (1883 ms)
 ok   down with a flick: {"frames":188,"worst":24,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3149 ms)
+ok   and five more, one after the other: {"frames":402,"worst":23,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (6714 ms)
+ok   where: ? |  (332 ms)
+ok   up with flicks: nothing jumps: {"frames":407,"worst":25,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (6790 ms)
+FAIL at rest nothing moves: page: null is not an object (evaluating 'document.querySelector('[data-keep=main]').getBoundingClientRect') @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+ok   a tap in the middle: the bars: ["touchsel android ios phone ptr-top","touchsel android ios phone ptr-top","touchsel android ios phone ptr-top"] (2456 ms)
+FAIL page by page: not there: [data-act=menu] «الخط»
