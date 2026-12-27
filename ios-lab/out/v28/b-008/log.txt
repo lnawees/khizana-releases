@@ -16,3 +16,11 @@ FAIL left and come back to, 3: rest {"page":44,"o":318,"k":"o","y":9.2,"idx":44,
      left {"page":44,"o":318,"k":"o","y":9.2,"idx":44,"into":194.7,"words":["44","o",318,9.2],"top":21520,"art":["set","34.545",781],"next":604,"bars":"fixed bover"}
      back {"page":44,"o":378,"k":"o","y":46.2,"idx":44,"into":194.7,"words":["44","o",318,9.2],"top":21520,"art":["set","34.545",781],"next":604,"bars":"fixed bover mbars"}
      on the way: 4: no book | 2481: 44 set -195 781 21520
+FAIL left and come back to, 4: rest {"page":54,"o":149,"k":"o","y":16.6,"idx":54,"into":76.3,"words":["54","o",149,16.6],"top":28059,"art":["set","34.545",559],"next":501,"bars":"fixed bover"}
+     left {"page":54,"o":149,"k":"o","y":16.6,"idx":54,"into":76.3,"words":["54","o",149,16.6],"top":28059,"art":["set","34.545",559],"next":501,"bars":"fixed bover"}
+     back {"page":54,"o":249,"k":"o","y":53.6,"idx":54,"into":76.3,"words":["54","o",149,16.6],"top":28059,"art":["set","34.545",559],"next":501,"bars":"fixed bover mbars"}
+     on the way: 2: no book | 2486: 54 set -76 559 28059
+ok   left and come back to, 5: rest {"page":64,"o":510,"k":"o","y":28,"idx":64,"into":213,"words":["64","o",510,28],"top":34631,"art":["set","34.545",596],"next":401,"bars":"fixed bover"}
+     left {"page":64,"o":510,"k":"o","y":28,"idx":64,"into":213,"words":["64","o",510,28],"top":34631,"art":["set","34.545",596],"next":401,"bars":"fixed bover"}
+     back {"page":64,"o":510,"k":"o","y":28,"idx":64,"into":213,"words":["64","o",510,28],"top":34631,"art":["set","34.545",596],"next":401,"bars":"fixed bover mbars"}
+     on the way: 3: no book | 2295: 64 set -213 596 34631 (14129 ms)
