@@ -8,3 +8,6 @@ FAIL a tool: the page went to qtool {"view":"qtool","menu":null,"in":null,"chose
 ok   a tab: {"view":"qtool","menu":"ctx نافذة جديدة بجانبه, أضف النافذة إلى مج, تكرار, أغلق","in":true,"chosen":""} (6577 ms)
 FAIL a place of the side bar: the page went to library {"view":"library","menu":null,"in":null,"chosen":""}
 FAIL a note: not there: main [data-act=opennote], .ncard, main article «»
+ok   a word of a book: {"view":"reader","menu":"selbar نسخ, مع المرجع, تظليل, ملاحظة, الفقرة","in":true,"chosen":"غرفهم"} (12561 ms)
+ok   a line of its فهرس: {"view":"reader","menu":null,"in":null,"chosen":""} (6344 ms)
+FAIL a button of its bar: the page went to library {"view":"library","menu":null,"in":null,"chosen":""}
