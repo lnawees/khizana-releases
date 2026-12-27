@@ -18,3 +18,20 @@ ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأست�
 FAIL «Bold» of the system's menu: no menu | chosen «» | undefined
 FAIL «Underline» of it: «مطلقا» is not in the note
 FAIL «Italic» of it: a note has none: «الأستاذ» is not in the note
+FAIL the buttons over an iPad's keyboard: «الثالث» is not in the note
+FAIL words pasted over a word at the head of a line: the spaces beside it stay: Cannot read properties of undefined (reading 'replace')
+FAIL words pasted over a word in the middle of a line: the spaces beside it stay: Cannot read properties of undefined (reading 'replace')
+FAIL words pasted over a word at the end of a line: the spaces beside it stay: Cannot read properties of undefined (reading 'replace')
+FAIL two lines pasted at the end: page: Argument 1 ('node') to Range.selectNodeContents must be an instance of Node selectNodeContents@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL lines by the English keyboard's own return key: page: Argument 1 ('node') to Range.selectNodeContents must be an instance of Node selectNodeContents@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL … and the Arabic one's: no Arabic keyboard: 
