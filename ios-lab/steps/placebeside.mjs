@@ -6,7 +6,9 @@ import { past } from './look.mjs';
 import { letters } from './fine.mjs';
 
 const NOW = `const { S } = await import('/js/state.js'), { readSpot } = await import('/js/reader.js'), m = document.querySelector('[data-keep="main"]'), w = S.view === 'reader' && m ? readSpot(m) : null, i = [...document.querySelectorAll('[data-p="jump"]')].find((x) => x.offsetParent);
-  return { read: S.reader?.idx, page: w ? +w.idx : null, o: w?.o ?? null, y: w ? Math.round(w.y - m.getBoundingClientRect().top) : null, pdf: i ? +i.value.replace(/[٠-٩]/g, (c) => c.charCodeAt(0) - 0x660) : 0, w: m?.clientWidth, n: m?.querySelectorAll('article[data-pidx]').length }`;
+  return { read: S.reader?.idx, page: w ? +w.idx : null, o: w?.o ?? null, k: w?.k, exact: w ? w.y - m.getBoundingClientRect().top : null, y: w ? Math.round(w.y - m.getBoundingClientRect().top) : null, pdf: i ? +i.value.replace(/[٠-٩]/g, (c) => c.charCodeAt(0) - 0x660) : 0, w: m?.clientWidth, n: m?.querySelectorAll('article[data-pidx]').length }`;
+/** How far (px) the letter marked in `a` stands from where it stood, however the lines fall now. */
+const MOVED = (a) => `const { spotMoved } = await import('/js/reader.js'), m = document.querySelector('[data-keep="main"]'); return Math.round(10 * spotMoved(m, { idx: '${a.page}', o: ${a.o}, k: '${a.k}', y: ${a.exact} + m.getBoundingClientRect().top })) / 10`;
 const book = (title, f, more = '') => `const { api } = await import('/js/api.js'); const s = await api('add_book', { book: { title: '${title}', authors: ['مؤلف'], editors: [], category: 'العقائد', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null }, paths: ['${f}']${more} }); return s.book ?? s.id`;
 let P, B;
 export default (d) => {
@@ -14,11 +16,12 @@ export default (d) => {
   const other = () => d.js(`const { W, show, openInWindow } = await import('/js/windows.js'), { openBook } = await import('/js/reader.js'); if (W.list.length > 1) show(W.list[1].id); else await openInWindow({ title: '…', book: ${B}, open: () => openBook(${B}, 0, 5, null, { fresh: true }) }); return W.list.length`).then(() => nap(900));
   const home = (shut = false) => d.js(`const { W, show, closeWin } = await import('/js/windows.js'), o = W.list[1]; show(W.list[0].id); if (${shut}) closeWin(o); return 1`).then(() => nap(1500));
   const letter = (v) => d.js(`const e = document.createElement('b'); e.dataset.v = ${v}; (await import('/js/actions.js')).actions.size(e); return 1`).then(() => nap(700));
-  const same = async (what, a, off = 3, pdf = true) => { const b = await d.js(NOW); was.push([what, b.page, b.o, b.y, b.pdf]); if (b.read !== a.read || b.page !== a.page || Math.abs(b.o - a.o) > 60 || Math.abs(b.y - a.y) > off || (pdf && b.pdf !== b.read + 1)) { await d.shot('beside-bad'); throw new Error(`${what}: ${JSON.stringify(a)} then ${JSON.stringify(b)}`); } return b; };
+  const same = async (what, a, off = 3, pdf = true) => { const b = await d.js(NOW), by = await d.js(MOVED(a)); was.push([what, b.page, b.o, b.y, `by ${by}`, b.pdf]); if (b.read !== a.read || Math.abs(by) > off || (pdf && b.pdf !== b.read + 1)) { await d.shot('beside-bad'); throw new Error(`${what}, moved by ${by}: ${JSON.stringify(a)} then ${JSON.stringify(b)}`); } return b; };
   const walk = async (flow, by) => {
     await d.js(`const { S } = await import('/js/state.js'), { actions } = await import('/js/actions.js'), { openBook } = await import('/js/reader.js'); S.dialog = null; if (S.scroll !== ${flow}) await actions.scrollmode(document.createElement('b')); await openBook(${P}, 0, 12, null, { fresh: true }); return 1`); await nap(1500);
     // (read on by a finger, and rested)
     if (by) { await d.draw([[700, 560], [700, 560 - by, 260]], 220); await nap(1200); }
+    if ((await d.js(NOW)).pdf) { await d.tapOn('[data-act=pdf]'); await nap(1800); } // (left open by the walk before)
     const first = await d.js(NOW); was.push([`${flow ? 'flow' : 'page'} ${by}`, first.page, first.o, first.y]);
     await d.tapOn('[data-act=pdf]'); await nap(2600);
     const a = await same('the PDF opened', first, flow ? 4 : 40);
