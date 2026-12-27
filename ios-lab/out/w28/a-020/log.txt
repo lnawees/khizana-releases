@@ -99,3 +99,5 @@ memory: Khizana [28557]: 64-bit    Footprint: 150 MB (16384 bytes per page)     
 ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4515 ms)
      from 950: 0 f 950 vv0 head38 page-848 2646 | 1766 click 950 vv0 head38 page-848 2646 | 1790 PUT 222>0 | 1794 scroll 0 vv0 head38 page102 1012 -> sources
 ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (7828 ms)
+     from 804: 0 f 804 vv0 head38 page-702 2646 | 1697 click 804 vv0 head38 page-702 2646 | 1715 PUT 195>0 | 1724 scroll 0 vv0 head38 page102 985 -> soon
+ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (7906 ms)
