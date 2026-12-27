@@ -9,3 +9,6 @@ press-pack: scrambled 25 files of المطبعة, 426112 -> 326940 bytes
 == notemenu
 ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (4312 ms)
 ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5201 ms)
+ok   «Bold» of the system's menu: ["Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (7386 ms)
+ok   «Underline» of it: ["Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (6870 ms)
+ok   «Italic» of it: a note has none: ["Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (6509 ms)
