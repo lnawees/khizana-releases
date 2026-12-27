@@ -2,3 +2,8 @@ khizana 3babea3a1 The first window or tool after a start has its title from its 
 built /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == side
+ok   on its side: ["",[1080,790,"touchsel android ios has-rail wbar ptr-top"]] (11101 ms)
+all well
+memory: Khizana [66033]: 64-bit    Footprint: 119 MB (16384 bytes per page)     phys_footprint: 119 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [66039]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== jumps
+ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4563 ms)
