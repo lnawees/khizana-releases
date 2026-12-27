@@ -38,3 +38,7 @@ ok   «رواية»: page by page: {"a":7,"b":8,"one":{"looks":["novel"],"past":
 ok   turned on its side and back: the same words: {"x":0,"y":0,"side":{"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"}} (7968 ms)
 ok   a new start: the look is kept, and the letters are there from the first: {"heights":[1397,1604.5],"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"} (8552 ms)
 ok   «رقمي» chosen: {"by":0,"ms":497,"looks":["old"],"past":[],"font":"Amiri 22px true"} (4554 ms)
+ok   «رقمي»: down and up by a thumb: {"down":{"frames":477,"worst":125,"late":21,"from":30037,"to":38461,"back":0,"backBy":0,"big":[]},"up":{"frames":366,"worst":105,"late":12,"from":38461,"to":33172,"back":0,"backBy":0,"big":[]},"looks":["old"],"past":[],"font":"Amiri 22px true"} (16140 ms)
+ok   «رقمي»: a word held: {"held":"النظرية-في واق","s":"النظرية","left":""} (4712 ms)
+ok   «رقمي»: page by page: {"a":32,"b":33,"one":{"looks":["old"],"past":[],"font":"Amiri 22px true"},"two":{"looks":["old"],"past":[],"font":"Amiri 22px true"}} (9874 ms)
+ok   «كتاب» again: {"by":0,"ms":657,"looks":["print"],"past":[],"font":"\"Khizana Print\" 22px true"} (5630 ms)
