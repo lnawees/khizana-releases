@@ -194,3 +194,11 @@ ok   page 0 (13838 ms)
 ok   page 1 (15145 ms)
 ok   page 2 (16271 ms)
 ok   page 3 (18145 ms)
+ok   page 4 (19445 ms)
+all well
+memory: 
+18:50:01.760 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+18:50:35.376 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+18:50:46.688 ["resize","820x811"]
+18:50:50.678 ["resize","820x1123"]
+18:50:52.293 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
