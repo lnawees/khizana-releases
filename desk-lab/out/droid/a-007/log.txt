@@ -3,3 +3,15 @@ All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
 Install command complete in 905 ms
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:53:29 ok   opens: {"view":"library","y":0,"history":0,"w":412,"h":842,"dpr":2.625,"letters":"15px","bar":58} (6822 ms)
+18:53:29 books 1 2
+18:53:33 ok   a book at its page 321: {"view":"reader","idx":320,"y":0,"history":1,"w":412,"h":842,"dpr":2.625,"letters":"15px","bar":56} (4026 ms)
+18:53:40 ok   letters larger, Khizana in front: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"19.5px\",\"bar\":56}",true,"the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (7063 ms)
