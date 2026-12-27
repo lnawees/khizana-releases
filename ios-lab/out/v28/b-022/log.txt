@@ -9,3 +9,8 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
      asked: null
 ok   a book from كتبي: {"run":1798352867744,"born":1798352871570,"view":"reader","list":true,"idx":46,"dy":-858,"y":0,"trail":["كتبي"],"stood":16268} (22954 ms)
 FAIL its page ended as it is read: {"was":{"run":1798352867744,"born":1798352871570,"view":"reader","list":true,"idx":46,"dy":-858,"y":0,"trail":["كتبي"],"stood":17506},"ms":2543,"at":{"run":1798352867744,"born":1798352890503,"view":"reader","list":false,"idx":46,"dy":-858,"y":0,"trail":["كتبي"],"stood":4345}}
+ok   ended again within seconds: the home page: {"was":{"run":1798352867744,"born":1798352890503,"view":"reader","list":false,"idx":46,"dy":-858,"y":0,"trail":["كتبي"],"stood":5675},"ms":1339,"at":{"run":1798352867744,"born":1798352897139,"view":"library","list":false,"idx":null,"dy":null,"y":0,"trail":[],"stood":3560}} (4967 ms)
+ok   كتبي, down it, Khizana itself ended as it is seen: {"was":{"run":1798352867744,"born":1798352897139,"view":"library","list":true,"idx":null,"dy":null,"y":287,"trail":[],"stood":12241},"ms":2296,"at":{"run":1798352912069,"born":1798352914013,"view":"library","list":true,"idx":null,"dy":null,"y":287,"trail":[],"stood":3698}} (17132 ms)
+1 failed
+memory: Khizana [19721]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [19743]: 64-bit    Footprint: 93 MB (16384 bytes per page) 
+== killed
