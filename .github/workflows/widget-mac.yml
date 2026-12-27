@@ -1,0 +1,39 @@
+# WID-*: the iPhone's widgets drawn on a Mac by themselves, and their code checked for an iPhone (branch claude/project-thread-93b66l only).
+name: widget-mac
+on:
+  push:
+    branches: [claude/project-thread-93b66l]
+    paths: [widget-lab/mac/start.json]
+permissions:
+  contents: write
+jobs:
+  draw:
+    runs-on: macos-15-intel
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "sha=$(jq -r .sha widget-lab/mac/start.json)" >> $GITHUB_ENV
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: ${{ env.sha }}
+          token: ${{ secrets.SOURCE_TOKEN }}
+          path: src
+          sparse-checkout: |
+            app/ios
+            app/widgets
+            app/ui/img/adiya
+      - run: |
+          D=widget-lab/out/mac; rm -rf $D; mkdir -p $D files
+          cp src/app/widgets/fonts/*.ttf src/app/ui/img/adiya/{wall,foot,strip}.webp files/
+          W=src/app/ios/widgets
+          (swiftc -O -o draw $W/Days.swift $W/Art.swift widget-lab/mac/main.swift && ./draw widget-lab/mac files $D) > $D/draw.txt 2>&1 || echo "drawing failed" >> $D/draw.txt
+          for s in iphonesimulator iphoneos; do
+            T=$([ $s = iphoneos ] && echo arm64-apple-ios16.4 || echo x86_64-apple-ios16.4-simulator)
+            xcrun --sdk $s swiftc -typecheck -parse-as-library -target $T -application-extension -sdk "$(xcrun --sdk $s --show-sdk-path)" $W/*.swift > $D/check-$s.txt 2>&1 || echo "FAILED" >> $D/check-$s.txt
+          done
+          sed -i '' -E 's#/Users/[^ ]*/src/#src/#g' $D/*.txt
+          gzip -9 $D/*.json || true
+          git config user.name "khizana build"; git config user.email "build@khizana.invalid"
+          git add $D; git commit -qm "widget-lab: drawn on a Mac"
+          for i in 1 2 3 4 5; do git pull -q --rebase origin $GITHUB_REF_NAME && git push -q origin HEAD:$GITHUB_REF_NAME && exit 0; sleep $((i*3)); done; exit 1
