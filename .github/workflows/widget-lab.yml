@@ -79,7 +79,9 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - run: echo "sha=$(jq -r .sha widget-lab/start.json)" >> $GITHUB_ENV
+      - run: |
+          echo "sha=$(jq -r .sha widget-lab/start.json)" >> $GITHUB_ENV
+          mkdir -p "$HOME/avd"; echo "ANDROID_AVD_HOME=$HOME/avd" >> $GITHUB_ENV
       - uses: actions/cache/restore@v4
         with: { path: apk, key: "widget-apk-${{ env.sha }}", fail-on-cache-miss: true }
       - uses: actions/setup-node@v4
@@ -100,6 +102,7 @@ jobs:
         run: |
           mkdir -p out
           ($ANDROID_HOME/emulator/emulator -avd kz -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -memory 4096 -cores 4 > out/emulator.txt 2>&1 &)
+          sleep 8; if grep -q ERROR out/emulator.txt; then cat out/emulator.txt; exit 1; fi
           timeout 300 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           timeout 1500 node widget-lab/walk.mjs ${{ matrix.api }} 2>&1 | tee out/walk.txt || true
