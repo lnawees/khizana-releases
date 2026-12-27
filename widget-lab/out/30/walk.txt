@@ -1,31 +1,30 @@
-14:16:18 Android 11 userdebug Physical size: 1080x2400 Physical density: 420
+17:31:49 Android 11 userdebug Physical size: 1080x2400 Physical density: 420
 Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 939 ms
+Install command complete in 2402 ms
 Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 291 ms
-14:16:29 bind 
-14:16:29 providers   [13] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+Install command complete in 578 ms
+17:32:02 bind 
+17:32:02 providers   [13] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
   [14] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
   [15] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
   [16] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
-14:16:33 THE PHONE SAYS 12-27 17:16:25.917  3168  3168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 17:16:25.946  3168  3168 I AndroidRuntime: Using default boot image
-12-27 17:16:25.947  3168  3168 I AndroidRuntime: Leaving lock profiling enabled
-12-27 17:16:26.258  3168  3168 D AndroidRuntime: Calling main entry com.android.commands.input.Input
-12-27 17:16:26.284  3168  3168 D AndroidRuntime: Shutting down VM
-12-27 17:16:28.219  3384  3384 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-14:16:33 AdiyaWidget 387 200 bound true
-14:16:33 ReadWidget 387 130 bound true
-14:16:33 PinsWidget 387 210 bound true
-14:16:33 SearchWidget 387 60 bound true
-14:16:34 shot 0-before
-14:16:34 ok: before
+17:32:07 THE PHONE SAYS 12-27 20:32:00.698  3320  3320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 20:32:00.702  3320  3320 I AndroidRuntime: Using default boot image
+12-27 20:32:00.702  3320  3320 I AndroidRuntime: Leaving lock profiling enabled
+12-27 20:32:00.971  3320  3320 D AndroidRuntime: Calling main entry com.android.commands.appwidget.AppWidget
+12-27 20:32:01.004  3320  3320 D AndroidRuntime: Shutting down VM
+17:32:08 AdiyaWidget 387 200 bound true
+17:32:08 ReadWidget 387 130 bound true
+17:32:08 PinsWidget 387 210 bound true
+17:32:08 SearchWidget 387 60 bound true
+17:32:09 shot 0-before
+17:32:09 ok: before
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -34,9 +33,9 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-14:16:44 shot 1-first-start
+17:32:19 shot 1-first-start
 SELinux: Loaded file_contexts
-14:16:49 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
+17:32:24 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -45,113 +44,161 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-14:17:06 shot 2-khizana
-14:17:06 files total 44
-drwxrwx--x  3 u0_a167 u0_a167 4096 2026-12-27 17:16 .
-drwx------ 11 u0_a167 u0_a167 4096 2026-12-27 17:16 ..
--rw-------  1 u0_a167 u0_a167  573 2026-12-27 17:16 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
--rw-------  1 u0_a167 u0_a167    0 2026-12-27 17:16 generatefid.lock
--rw-------  1 u0_a167 u0_a167    8 2026-12-27 17:16 profileinstaller_profileWrittenFor_lastUpdateTime.dat
-drwx------  2 u0_a167 u0_a167 4096 2026-12-27 17:16 widgets
+17:32:43 shot 2-khizana
+17:32:43 files total 44
+drwxrwx--x  3 u0_a167 u0_a167 4096 2026-12-27 20:32 .
+drwx------ 11 u0_a167 u0_a167 4096 2026-12-27 20:32 ..
+-rw-------  1 u0_a167 u0_a167  567 2026-12-27 20:32 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a167 u0_a167    0 2026-12-27 20:32 generatefid.lock
+-rw-------  1 u0_a167 u0_a167    8 2026-12-27 20:32 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a167 u0_a167 4096 2026-12-27 20:32 widgets
 /data/data/org.khizanalibrary.app.test/files/widgets
 
-14:17:06 ok: seed
-widget-lab/mac/state.json: 1 file pushed, 0 skipped. 208.7 MB/s (22290 bytes in 0.000s)
+17:32:43 ok: seed
+widget-lab/mac/state.json: 1 file pushed, 0 skipped. 204.8 MB/s (22290 bytes in 0.000s)
 SELinux: Loaded file_contexts
-14:17:07 ok: given
+17:32:44 ok: given
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
-14:17:13 shot 3-four-live
-14:17:17 AdiyaWidget 387 200 bound true
-14:17:17 ReadWidget 387 130 bound true
-14:17:17 PinsWidget 387 210 bound true
-14:17:17 SearchWidget 387 60 bound true
-14:17:17 shot 3-four
+17:32:50 shot 3-four-live
+17:32:54 AdiyaWidget 387 200 bound true
+17:32:54 ReadWidget 387 130 bound true
+17:32:54 PinsWidget 387 210 bound true
+17:32:54 SearchWidget 387 60 bound true
+17:32:55 shot 3-four
 Failed to write while dumping service window: Broken pipe
-14:17:17 bars mStatusBar=Window{307acbc u0 StatusBar}    mExpandedPanel=Window{47df253 u0 NotificationShade} isKeyguardShowing=false
-14:17:17 ok: four
-14:17:21 AdiyaWidget 187 200 bound true
-14:17:21 ReadWidget 187 200 bound true
-14:17:21 PinsWidget 187 200 bound true
-14:17:21 SearchWidget 187 200 bound true
-14:17:21 AdiyaWidget 120 110 bound true
-14:17:21 SearchWidget 240 110 bound true
-14:17:21 AdiyaWidget 187 90 bound true
-14:17:21 ReadWidget 187 90 bound true
-14:17:22 shot 4-small
-14:17:26 AdiyaWidget 387 400 bound true
-14:17:26 PinsWidget 387 330 bound true
-14:17:26 shot 4-large
-14:17:31 SearchWidget 387 170 bound true
-14:17:31 ReadWidget 387 210 bound true
-14:17:31 AdiyaWidget 387 300 bound true
-14:17:31 shot 4-wide
-14:17:31 ok: sizes
-14:17:33 ok: ui
-14:17:37 THE PHONE SAYS 12-27 17:17:31.187  7129  7129 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
-12-27 17:17:31.189  7129  7129 I AndroidRuntime: Using default boot image
-12-27 17:17:31.189  7129  7129 I AndroidRuntime: Leaving lock profiling enabled
-12-27 17:17:31.238  7129  7129 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
-12-27 17:17:32.264  7129  7129 D AndroidRuntime: Shutting down VM
-14:17:37 AdiyaWidget 387 200 bound true
-14:17:37 ReadWidget 387 130 bound true
-14:17:37 PinsWidget 387 210 bound true
-14:17:37 SearchWidget 387 60 bound true
-14:17:38 top 63
+17:32:55 bars mStatusBar=Window{5d108cf u0 StatusBar}    mExpandedPanel=Window{f361ce2 u0 NotificationShade} isKeyguardShowing=false
+17:32:55 ok: four
+17:32:59 AdiyaWidget 187 200 bound true
+17:32:59 ReadWidget 187 200 bound true
+17:32:59 PinsWidget 187 200 bound true
+17:32:59 SearchWidget 187 200 bound true
+17:32:59 AdiyaWidget 120 110 bound true
+17:32:59 SearchWidget 240 110 bound true
+17:32:59 AdiyaWidget 187 90 bound true
+17:32:59 ReadWidget 187 90 bound true
+17:33:00 shot 4-small
+17:33:04 AdiyaWidget 387 400 bound true
+17:33:04 PinsWidget 387 330 bound true
+17:33:04 shot 4-large
+17:33:09 SearchWidget 387 170 bound true
+17:33:09 ReadWidget 387 210 bound true
+17:33:09 AdiyaWidget 387 300 bound true
+17:33:09 shot 4-wide
+17:33:09 ok: sizes
+17:33:14 AdiyaWidget 387 200 bound true
+17:33:14 ReadWidget 387 130 bound true
+17:33:14 PinsWidget 387 210 bound true
+17:33:14 SearchWidget 387 60 bound true
+17:33:16 dark mode Night mode: yes
+17:33:20 DARK four Khizana running: no → no
+17:33:21 shot 7-four-dark
+17:33:21 dark mode Night mode: no
+17:33:25 shot 7-four-light-again
+17:33:25 LIGHT Khizana running: no
+17:33:29 AdiyaWidget 187 200 bound true
+17:33:29 ReadWidget 187 200 bound true
+17:33:29 PinsWidget 187 200 bound true
+17:33:29 SearchWidget 187 200 bound true
+17:33:29 AdiyaWidget 120 110 bound true
+17:33:29 SearchWidget 240 110 bound true
+17:33:29 AdiyaWidget 187 90 bound true
+17:33:29 ReadWidget 187 90 bound true
+17:33:32 dark mode Night mode: yes
+17:33:35 DARK small Khizana running: no → no
+17:33:36 shot 7-small-dark
+17:33:36 dark mode Night mode: no
+17:33:44 AdiyaWidget 387 400 bound true
+17:33:44 PinsWidget 387 330 bound true
+17:33:47 dark mode Night mode: yes
+17:33:50 DARK large Khizana running: no → no
+17:33:51 shot 7-large-dark
+17:33:51 dark mode Night mode: no
+17:33:58 SearchWidget 387 170 bound true
+17:33:58 ReadWidget 387 210 bound true
+17:33:58 AdiyaWidget 387 300 bound true
+17:34:01 dark mode Night mode: yes
+17:34:05 DARK wide Khizana running: no → no
+17:34:05 shot 7-wide-dark
+17:34:05 dark mode Night mode: no
+17:34:09 dark mode Night mode: yes
+17:34:17 AdiyaWidget 387 200 bound true
+17:34:17 ReadWidget 387 130 bound true
+17:34:17 PinsWidget 387 210 bound true
+17:34:17 SearchWidget 387 60 bound true
+17:34:17 shot 7-put-in-the-dark
+17:34:17 dark mode Night mode: no
+17:34:21 shot 7-put-in-the-dark-light
+17:34:21 ok: dark
+17:34:21 dark mode Night mode: yes
+17:34:26 ok: ui
+17:34:31 THE PHONE SAYS 12-27 20:34:24.188  7747  7747 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 20:34:24.190  7747  7747 I AndroidRuntime: Using default boot image
+12-27 20:34:24.190  7747  7747 I AndroidRuntime: Leaving lock profiling enabled
+12-27 20:34:24.271  7747  7747 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 20:34:25.311  7747  7747 D AndroidRuntime: Shutting down VM
+17:34:31 AdiyaWidget 387 200 bound true
+17:34:31 ReadWidget 387 130 bound true
+17:34:31 PinsWidget 387 210 bound true
+17:34:31 SearchWidget 387 60 bound true
+17:34:32 top 63
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
-14:17:49 PRESS adiya-wall "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:17:49 shot 5-adiya-wall
+17:34:43 PRESS adiya-wall "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:34:43 shot 5-adiya-wall
 Warning: Activity not started, its current task has been brought to the front
-14:18:00 PRESS adiya-first "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:18:00 shot 5-adiya-first
+17:34:54 PRESS adiya-first "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:34:54 shot 5-adiya-first
 Warning: Activity not started, its current task has been brought to the front
-14:18:11 PRESS adiya-button "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:18:11 shot 5-adiya-button
+17:35:05 PRESS adiya-button "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:35:05 shot 5-adiya-button
 Warning: Activity not started, its current task has been brought to the front
-14:18:21 PRESS read "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:18:21 shot 5-read
+17:35:16 PRESS read "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:35:16 shot 5-read
 Warning: Activity not started, its current task has been brought to the front
-14:18:32 PRESS pin "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:18:32 shot 5-pin
+17:35:27 PRESS pin "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:35:27 shot 5-pin
 Warning: Activity not started, its current task has been brought to the front
-14:18:43 PRESS search "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:18:43 shot 5-search
-14:18:43 ok: presses
-14:18:47 AdiyaWidget 387 200 bound true
-14:18:47 ReadWidget 387 130 bound true
-14:18:47 PinsWidget 387 210 bound true
-14:18:47 SearchWidget 387 60 bound true
-14:18:50 running no
-14:19:01 COLD cold-button "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:19:01 shot 6-cold-button
-14:19:05 AdiyaWidget 387 200 bound true
-14:19:05 ReadWidget 387 130 bound true
-14:19:05 PinsWidget 387 210 bound true
-14:19:05 SearchWidget 387 60 bound true
-14:19:09 running no
-14:19:20 COLD cold-search "mResumedActivity: ActivityRecord{f7ea1d8 u0 org.khizanalibrary.app.test/.MainActivity t17}"
-14:19:20 shot 6-cold-search
-14:19:20 ok: cold
-14:19:28 shot 8-menu
-14:19:34 shot 8-list
-14:19:53 shot 8-khizana
-14:19:57 shot 8-khizana-2
-14:20:01 shot 8-khizana-3
-14:20:01 ok: list
-14:20:05 AdiyaWidget 387 200 bound true
-14:20:05 ReadWidget 387 130 bound true
-14:20:05 PinsWidget 387 210 bound true
-14:20:05 SearchWidget 387 60 bound true
-14:20:05 alarms     RTC #1: Alarm{90399a4 type 1 when 1798381266186 org.khizanalibrary.app.test}
+17:35:38 PRESS search "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:35:38 shot 5-search
+17:35:38 ok: presses
+17:35:38 dark mode Night mode: no
+17:35:46 AdiyaWidget 387 200 bound true
+17:35:46 ReadWidget 387 130 bound true
+17:35:46 PinsWidget 387 210 bound true
+17:35:46 SearchWidget 387 60 bound true
+17:35:49 running no
+17:36:00 COLD cold-button "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:36:00 shot 6-cold-button
+17:36:04 AdiyaWidget 387 200 bound true
+17:36:04 ReadWidget 387 130 bound true
+17:36:04 PinsWidget 387 210 bound true
+17:36:04 SearchWidget 387 60 bound true
+17:36:07 running no
+17:36:19 COLD cold-search "mResumedActivity: ActivityRecord{ecf3173 u0 org.khizanalibrary.app.test/.MainActivity t22}"
+17:36:19 shot 6-cold-search
+17:36:19 ok: cold
+17:36:19 dark mode Night mode: yes
+17:36:31 shot 8-menu
+17:36:38 shot 8-list
+17:36:57 shot 8-khizana
+17:37:01 shot 8-khizana-2
+17:37:05 shot 8-khizana-3
+17:37:05 ok: list
+17:37:05 dark mode Night mode: no
+17:37:13 AdiyaWidget 387 200 bound true
+17:37:13 ReadWidget 387 130 bound true
+17:37:13 PinsWidget 387 210 bound true
+17:37:13 SearchWidget 387 60 bound true
+17:37:13 alarms     RTC #2: Alarm{fe6f322 type 1 when 1798425365000 org.khizanalibrary.app.test}
       tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN
-      operation=PendingIntent{830930d: PendingIntentRecord{28ac2c2 org.khizanalibrary.app.test broadcastIntent}}
-14:20:11 shot 9-before-maghrib
-14:20:11 Sun Dec 27 16:50:06 +03 2026
+      operation=PendingIntent{1b611b3: PendingIntentRecord{75c4370 org.khizanalibrary.app.test broadcastIntent}}
+17:37:20 shot 9-before-maghrib
+17:37:20 Sun Dec 27 16:50:06 +03 2026
 
-14:20:17 shot 9-after-maghrib
-14:20:17 Sun Dec 27 17:30:05 +03 2026
+17:37:26 shot 9-after-maghrib
+17:37:26 Sun Dec 27 17:30:06 +03 2026
 
-14:20:23 shot 9-next-friday
-14:20:23 Fri Jan  1 17:30:05 +03 2027
+17:37:32 shot 9-next-friday
+17:37:32 Fri Jan  1 17:30:05 +03 2027
 
-14:20:23 ok: evening
-14:20:23 done
+17:37:32 ok: evening
+17:37:32 done

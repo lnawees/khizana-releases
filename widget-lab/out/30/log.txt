@@ -1,50 +1,51 @@
-12-27 17:20:00.815   522  2697 I ActivityManager: Force stopping org.khizana.host appid=10168 user=0: from pid 8524
-12-27 17:20:00.815   522  2697 I ActivityManager: Killing 8015:org.khizana.host/u0a168 (adj 900): stop org.khizana.host due to from pid 8524
-12-27 17:20:00.816   522  2697 W ActivityTaskManager: Force removing ActivityRecord{2fc99bd u0 org.khizana.host/.Host t19 f}}: app died, no saved state
-12-27 17:20:00.876   522  1902 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.khizana.host/.Host (has extras)} from uid 0
-12-27 17:20:00.938   522   568 I ActivityManager: Start proc 8539:org.khizana.host/u0a168 for pre-top-activity {org.khizana.host/org.khizana.host.Host}
-12-27 17:20:00.943  8539  8539 I rg.khizana.hos: Late-enabling -Xcheck:jni
-12-27 17:20:00.954  8539  8539 I rg.khizana.hos: Unquickening 12 vdex files!
-12-27 17:20:00.957  8539  8539 W rg.khizana.hos: Unexpected CPU variant for X86 using defaults: x86_64
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10168, hostId:77, pkg:org.khizana.host}
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:264)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2143)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.access$1800(AppWidgetServiceImpl.java:142)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3731)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:223)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.run(SystemServer.java:622)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.main(SystemServer.java:408)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at java.lang.reflect.Method.invoke(Native Method)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10168, hostId:77, pkg:org.khizana.host}
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:264)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2143)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.access$1800(AppWidgetServiceImpl.java:142)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3731)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:223)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.run(SystemServer.java:622)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.main(SystemServer.java:408)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at java.lang.reflect.Method.invoke(Native Method)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
-12-27 17:20:01.059   522   522 E AppWidgetServiceImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
-12-27 17:20:01.211   522  1902 D ConnectivityService: requestNetwork for uid/pid:10167/8089 NetworkRequest [ TRACK_DEFAULT id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ]
-12-27 17:20:01.212   522   684 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
-12-27 17:20:01.212   522   684 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
-12-27 17:20:01.213  1115  1115 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
-12-27 17:20:01.454   522   566 D ArtManagerInternalImpl: /data/misc/iorapd/org.khizana.host/0/org.khizana.host.Host/compiled_traces/compiled_trace.pb doesn't exist
-12-27 17:20:01.455   522   566 I ActivityTaskManager: Displayed org.khizana.host/.Host: +575ms
-12-27 17:20:02.073  8089  8565 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=0769139b-a77b-45a1-8207-8a272ba7144d, tags={ org.khizanalibrary.app.android.MoonWorker } ]
-12-27 17:20:02.078   522   688 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=60, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] (release request)
-12-27 16:50:00.208   522   568 I ActivityManager: Start proc 8636:com.google.android.calendar/u0a145 for broadcast {com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider}
-12-27 16:50:00.405  8680  8680 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
-12-27 17:30:00.074  8680  8680 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
-01-01 17:30:00.082  8680  8680 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+12-27 20:37:07.922   529  2026 I ActivityManager: Force stopping org.khizana.host appid=10168 user=0: from pid 8991
+12-27 20:37:07.923   529  2026 I ActivityManager: Killing 8455:org.khizana.host/u0a168 (adj 900): stop org.khizana.host due to from pid 8991
+12-27 20:37:07.923   529  2026 W ActivityTaskManager: Force removing ActivityRecord{3de3b8c u0 org.khizana.host/.Host t24 f}}: app died, no saved state
+12-27 20:37:08.048   529  1989 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=org.khizana.host/.Host (has extras)} from uid 0
+12-27 20:37:08.089   529   578 I ActivityManager: Start proc 9007:org.khizana.host/u0a168 for pre-top-activity {org.khizana.host/org.khizana.host.Host}
+12-27 20:37:08.112  9007  9007 I rg.khizana.hos: Late-enabling -Xcheck:jni
+12-27 20:37:08.137  9007  9007 I rg.khizana.hos: Unquickening 12 vdex files!
+12-27 20:37:08.144  9007  9007 W rg.khizana.hos: Unexpected CPU variant for X86 using defaults: x86_64
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10168, hostId:77, pkg:org.khizana.host}
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:264)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2143)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.access$1800(AppWidgetServiceImpl.java:142)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3731)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:223)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-27 20:37:08.274   529   529 E AppWidgetServiceImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10168, hostId:77, pkg:org.khizana.host}
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:540)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:264)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:2143)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.access$1800(AppWidgetServiceImpl.java:142)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:3731)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:106)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:223)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.run(SystemServer.java:622)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.server.SystemServer.main(SystemServer.java:408)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:592)
+12-27 20:37:08.275   529   529 E AppWidgetServiceImpl: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:925)
+12-27 20:37:08.529   529  1796 D ConnectivityService: requestNetwork for uid/pid:10167/8531 NetworkRequest [ TRACK_DEFAULT id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ]
+12-27 20:37:08.530   529   695 D WifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
+12-27 20:37:08.530  1133  1133 D PhoneSwitcherNetworkRequstListener: got request NetworkRequest [ TRACK_DEFAULT id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
+12-27 20:37:08.530   529   695 D UntrustedWifiNetworkFactory: got request NetworkRequest [ TRACK_DEFAULT id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] with score 60 and providerId 3
+12-27 20:37:08.804   529   576 D ArtManagerInternalImpl: /data/misc/iorapd/org.khizana.host/0/org.khizana.host.Host/compiled_traces/compiled_trace.pb doesn't exist
+12-27 20:37:08.805   529   576 I ActivityTaskManager: Displayed org.khizana.host/.Host: +755ms
+12-27 20:37:09.283  8531  9033 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=c30b6f03-45ff-4d78-842b-8b6f430972d4, tags={ org.khizanalibrary.app.android.MoonWorker } ]
+12-27 20:37:09.294   529   699 D ConnectivityService: releasing NetworkRequest [ TRACK_DEFAULT id=64, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED Uid: 10167 AdministratorUids: [] RequestorUid: 10167 RequestorPackageName: org.khizanalibrary.app.test] ] (release request)
+12-27 16:50:00.269   529   578 I ActivityManager: Start proc 9103:com.google.android.calendar/u0a145 for broadcast {com.google.android.calendar/com.android.calendar.widget.CalendarAppWidgetProvider}
+12-27 16:50:00.553  9146  9146 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+12-27 16:50:00.873   455  9003 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/org.khizana.host/0/org.khizana.host.Host/raw_traces/1798379400873776534.perfetto_trace.pb
+12-27 17:30:00.082  9146  9146 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
+01-01 17:30:00.108  9146  9146 I AlarmClock: DigitalAppWidgetProvider processing Intent { act=android.intent.action.TIME_SET flg=0x25200010 cmp=com.google.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider }
