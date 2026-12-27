@@ -46,3 +46,7 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [21981]: 64-bit    Footprint: 79 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [21996]: 64-bit    Footprint: 94 MB (16384 bytes per page) 
 == home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب","wins:١","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib:القرآن الكريم كتاب الله تبارك ","adiya:الأدعية والأعمال والزيارات","homeklib:العروة الوثقى (نسخة 41 تعليقة)","homeklib:المنهج في علم الأصول تقريراً ل","soon:عرض الكل","qtool:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر"]} (25368 ms)
+ok   a slow drag down the page: {"frames":152,"worst":135,"late":5,"from":0,"to":477,"back":0,"backBy":0,"big":[]} (2882 ms)
+ok   a flick: {"frames":189,"worst":36,"late":1,"from":477,"to":882,"back":0,"backBy":0,"big":[]} (3203 ms)
