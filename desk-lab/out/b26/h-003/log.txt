@@ -6,3 +6,9 @@ put aside: Library/Preferences/org.khizanalibrary.app.plist
 0, 31, 1440, 860
 opened for the first time: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
 the home page: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+NEVER: return document.querySelectorAll(".kcv img, .kcv .cvb").length > 5
+«الكتب»: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+nothing there: .kcv
+nothing there: .bigcov .bc-open
+the book's window: library | window - | reader - | tabs 1 | says - | keys true | 1440x860
+nothing there: [data-act="onreadbook"]
