@@ -128,7 +128,9 @@ export class Device {
     const ways = [() => this.ask('POST', `${this.s}/orientation`, { orientation: o }), () => this.ask('POST', `${this.s}/rotation`, { x: 0, y: 0, z: side ? 90 : 0 }), () => this.ask('POST', `${this.s}/rotation`, { x: 0, y: 0, z: side ? 270 : 0 })];
     for (const [i, w] of ways.entries()) {
       try { await w(); } catch (e) { said.push(`${i}: ${e.message.slice(0, 120)}`); }
-      try { await this.until(want, 5e3, 100); return i ? `by way ${i}: ${said}` : ''; } catch { said.push(`${i}: not turned`); }
+      try { await this.until(want, 5e3, 100); } catch { said.push(`${i}: not turned`); continue; }
+      await nap(700); await this.place(); // (an iPhone on its side keeps its notch's width at the page's left: a finger is counted from there)
+      return i ? `by way ${i}: ${said}` : '';
     }
     throw new Error(said.join('; '));
   }
