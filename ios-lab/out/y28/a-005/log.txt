@@ -66,3 +66,15 @@ memory: Khizana [23835]: 64-bit    Footprint: 71 MB (16384 bytes per page)     p
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (14822 ms)
 ok   prayer: a passage in the middle: [0,"to",10596,42656,"41 10596 held"] (19232 ms)
 ok   settings: a section far down: [0,"to",1001,106438,"225 1001 held"] (8260 ms)
+ok   matn: another page from far down one: [1500,"to",1500,62480,""] (22672 ms)
+ok   home (6059 ms)
+all well
+memory: Khizana [28856]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [29246]: 64-bit    Footprint: 131 MB (16384 bytes per page) 
+11:55:57.796 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:24.726 ["resize","402x511"]
+11:56:35.014 ["resize","402x778"]
+11:56:56.708 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:58.127 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+11:56:58.130 ["warn","[TAURI] Couldn't find callback id 2420868474. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+11:58:20.645 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== late
