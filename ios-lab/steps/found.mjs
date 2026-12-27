@@ -17,7 +17,7 @@ const film = async (d, name, move) => {
 };
 // what stands on the screen, frame by frame, till a second and a half after
 const SEE = `const g = window.kzG = [], t0 = performance.now(); let was = ''; requestAnimationFrame(function f() { const t = performance.now() - t0, a = [...document.querySelectorAll('.flow article')], foot = Math.min(innerHeight, document.querySelector('.pager, .pbar')?.getBoundingClientRect().top || innerHeight), end = a.length ? Math.max(...a.map((e) => e.getBoundingClientRect().bottom)) : 0, m = document.querySelector('#firsthit'), c = [...document.querySelectorAll('.tcover.tpic')], sh = c.filter((e) => e.style.backgroundImage.includes('blob:')).length;
-  const s = S.view === 'reader' ? a.length + ' pages, ' + Math.max(0, Math.round(foot - end)) + ' px empty' + (m ? ', word at ' + Math.round(m.getBoundingClientRect().top) : '') : S.view + (c.length ? ', ' + c.length + ' covers, ' + sh + ' made anew' : ''); if (s !== was) { g.push(Math.round(t) + ': ' + s); was = s; } if (t < 1500) requestAnimationFrame(f); });`;
+  const s = S.view === 'reader' ? a.length + ' pages, ' + Math.max(0, Math.round(foot - end)) + ' px empty' + (m ? ', word at ' + (Math.round(m.getBoundingClientRect().top * 10) / 10) : '') : S.view + (c.length ? ', ' + c.length + ' covers, ' + sh + ' made anew' : ''); if (s !== was) { g.push(Math.round(t) + ': ' + s); was = s; } if (t < 1500) requestAnimationFrame(f); });`;
 const go = (d, name, before, jump) => [name, async () => {
   const from = await d.js(`${P} S.dialog = null; home({ ask: false }); await nap(700); ${before}`);
   const f = await film(d, `found-${name.split(' ')[0]}`, async () => { await d.js(`${P} ${SEE} ${jump} return 1`); await nap(1700); });
