@@ -21,3 +21,5 @@ ok   a finger pulls the page down a little: the keyboard stays; down to the keyb
 ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[115,142],"line":53,"bar":[56,103],"head":56,"h":224,"vv":[0,224,1],"top":2300,"head2":true,"sight":"yes"},"typed":[true,"yes"],"up":[true,"UNDER THE KEYBOARD",[608,635],3409]} (8252 ms)
 ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":3409,"saved":69} (6175 ms)
 ok   the folders, a new one by its box: {"button":[490,504],"folders":["دروس الأصول"]} (8776 ms)
+ok   words of a book, put in a note: {"notes":["ملاحظة جديدة\n","السطر 1 من ملاحظة طويلة كُتبت ","درس اليوم\n٧:٤٢ ص\n"],"last":["بالناس","(الشيخ محمد السماوي، إبصار العين في أنصار الحسين، ص١٢)"]} (26855 ms)
+ok   «ملاحظاتي» again, the note with the book's words: ["reader",11] (6148 ms)
