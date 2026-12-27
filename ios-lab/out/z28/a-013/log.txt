@@ -11,3 +11,49 @@ ok   word: found far down its page: [["مقتل الحسين",6,"تسعمائة"
 ok   word2: in another book: [["نفس المهموم في مصيبة سيدنا الحسين المظلوم",6,"لشيعية"],76179,"2: library, 5 covers, 5 made anew | 119: 0 pages, 1024 px empty | 194: 0 pages, 1049 px empty | 244: 0 pages, 1024 px empty | 265: 0 pages, 1049 px empty"] (7373 ms)
 ok   title: a book opened at its beginning: ["مقتل الحسين",31860,"1: library, 5 covers, 5 made anew | 52: 0 pages, 1123 px empty | 109: 0 pages, 1148 px empty"] (7385 ms)
 ok   Khizana started anew: 5 (6393 ms)
+ok   the tools' covers, the first time after a start: [54714,"38: soon, 5 covers, 0 made anew | 148: soon, 5 covers, 1 made anew | 198: soon, 5 covers, 2 made anew | 265: soon, 5 covers, 3 made anew | 315: soon, 5 covers, 4 made anew | 359: soon, 5 covers, 5 made anew"] (6991 ms)
+ok   and from the home page again: [66515,"8: soon, 5 covers, 5 made anew"] (7691 ms)
+ok   home (4146 ms)
+all well
+memory: Khizana [23504]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 101 MB com.apple.WebKit.WebContent [23563]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+11:31:08.321 ["resize","820x1123"]
+11:31:11.107 ["resize","820x1148"]
+11:31:17.946 ["resize","820x1123"]
+11:31:38.878 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:31:41.536 ["resize","820x1148"]
+11:32:10.894 ["resize","820x1123"]
+11:32:14.742 ["resize","820x1148"]
+11:55:30.910 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:55:43.722 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:56:47.622 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:57:28.228 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:57:37.128 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:58:31.287 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+11:58:39.359 ["resize","820x1148"]
+11:58:44.861 ["resize","820x1123"]
+11:59:48.988 ["resize","820x811"]
+11:59:49.473 ["resize","820x1123"]
+12:00:03.739 ["resize","820x1123"]
+12:00:05.075 ["resize","820x1123"]
+12:00:54.570 ["resize","820x811"]
+12:00:57.173 ["resize","820x1123"]
+12:01:02.758 ["resize","820x811"]
+12:01:04.272 ["resize","820x1123"]
+12:01:18.118 ["resize","820x1148"]
+12:01:19.208 ["resize","820x1123"]
+12:01:27.775 ["resize","820x1148"]
+12:01:30.978 ["resize","820x1123"]
+12:01:33.901 ["resize","820x1123"]
+12:01:35.725 ["resize","820x1123"]
+12:01:37.219 ["resize","820x1148"]
+12:20:47.991 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:20:50.314 ["resize","820x1123"]
+12:21:05.890 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:21:12.412 ["resize","820x1123"]
+12:21:18.302 ["resize","820x1123"]
+12:21:20.261 ["resize","820x1148"]
+12:21:25.386 ["resize","820x1123"]
+12:21:27.461 ["resize","820x1148"]
+12:21:32.667 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1148 screen 820x1180 dpr 2 vv 1","visible","null"]
+12:21:33.260 ["resize","820x1123"]
+== side
