@@ -264,3 +264,5 @@ memory: Khizana [28527]: 64-bit    Footprint: 89 MB (16384 bytes per page)     p
 08:45:56.944 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
 == home
 ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (7492 ms)
+ok   a slow drag down the page: {"frames":166,"worst":80,"late":4,"from":0,"to":471,"back":0,"backBy":0,"big":[]} (2955 ms)
+ok   a flick: {"frames":191,"worst":39,"late":2,"from":471,"to":881,"back":0,"backBy":0,"big":[]} (3255 ms)
