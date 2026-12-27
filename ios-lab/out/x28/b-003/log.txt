@@ -116,3 +116,12 @@ FAIL «Bold» of the system's menu: no «Format»: more >  | chosen «حجة» |
 FAIL «Underline» of it: no menu | chosen «حجة» | p:قال الأستاذ إنه حجة مطلقا في كل حال start
 ok   «Italic» of it: a note has none: ["no menu","حجة","p:قال الأستاذ إنه حجة مطلقا في كل حال start"] (4553 ms)
 ok   the buttons over an iPad's keyboard: none on an iPhone (0 ms)
+ok   words pasted over chosen ones: ["والسطر","p:دليل قاطعالثالث هنا start"] (5991 ms)
+ok   two lines pasted at the end: ["ثم",["p:دليل قاطعالثالث هناسطر ملصق أول start","p:سطر ملصق ثان start"]] (6565 ms)
+ok   lines by the English keyboard's own return key: ["",[true,true,true],7] (7194 ms)
+FAIL … and the Arabic one's: no Arabic keyboard: 
+ok   undo by the system: [null,"nothing changed"] (945 ms)
+FAIL as it was: page: undefined is not an object (evaluating 'act('home').catch') @
+4 failed
+memory: Khizana [57348]: 64-bit    Footprint: 106 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [57402]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+== boxes
