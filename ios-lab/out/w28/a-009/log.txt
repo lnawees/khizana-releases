@@ -9,3 +9,12 @@ khizana 1bb1e5838 Merge commit 'refs/pull/430/head' of https://github.com/lnawee
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == opening
 ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (16303 ms)
+     from 391: 0 f 391 vv0 head0 page-333 1902 | 226 click 391 vv0 head0 page-333 1902 | 278 scroll 0 vv0 head0 page56 1060 | 334 scroll 0 vv0 head0 page56 1060 | 346 scroll 0 vv0 head0 page56 1060
+     from 391: 0 f 391 vv0 head0 page-333 1902 | 212 click 391 vv0 head0 page-333 1902 | 233 scroll 0 vv0 head0 page56 1060 | 267 scroll 0 vv0 head0 page56 1060 | 277 scroll 0 vv0 head0 page56 1060
+     from 391: 0 f 391 vv0 head0 page-333 1902 | 1789 click 391 vv0 head0 page-333 1902 | 1846 scroll 0 vv0 head0 page56 1060
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14655 ms)
+     from 271: 2 f 271 vv0 head0 page-213 1902 | 216 click 271 vv0 head0 page-213 1902 | 233 scroll 0 vv0 head0 page56 1060 | 275 scroll 0 vv0 head0 page56 1060 | 287 scroll 0 vv0 head0 page56 1060
+     from 271: 0 f 271 vv0 head0 page-213 1902 | 170 click 271 vv0 head0 page-213 1902 | 182 scroll 0 vv0 head0 page56 1060 | 226 scroll 0 vv0 head0 page56 1060 | 234 scroll 0 vv0 head0 page56 1060
+     from 271: 0 f 271 vv0 head0 page-213 1902 | 1701 click 271 vv0 head0 page-213 1902 | 1712 scroll 0 vv0 head0 page56 1060 | 1760 scroll 0 vv0 head0 page56 1060 | 1789 scroll 0 vv0 head0 page56 1060
+ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14224 ms)
+ok   «الكتب» far down, then a book: nothing to tap (2811 ms)
