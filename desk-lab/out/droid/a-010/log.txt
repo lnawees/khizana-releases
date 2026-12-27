@@ -70,3 +70,44 @@ Failed to write while dumping service activity: Broken pipe
     at async file:///tmp/a10.mjs:18:144
     at async step (file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:13:80)
     at async file:///tmp/a10.mjs:18:75
+19:36:23 FAIL put away and opened again after 5000 ms: Error: the page did not answer: const { openBook } = await import('/js/reader.js'); await openBook(2, 0, 11); return 1
+    at file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a10.mjs:18:144
+    at async step (file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a10.mjs:18:75
+19:37:23 FAIL Khizana starting again by itself: Error: the page did not answer: const { openBook } = await import('/js/reader.js'); await openBook(2, 0, 11); return 1
+    at file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a10.mjs:19:81
+    at async step (file:///home/runner/work/_temp/lab/bin/a-010/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a10.mjs:19:1
+Failed to write while dumping service activity: Broken pipe
+19:37:35 ok   put away, a file opened with Khizana at once: [true,"{\"view\":\"library\",\"dlg\":\"notice\",\"h\":842,\"bar\":58}","كل الكتب ١ كفاية الأصول تابع القراءة كفاية الأصول ص ١٢ من ٤٠ تابع القراءة وكنت تقرأ أيضاً كتاب طويل ص ٣٢١ · اليوم موصى به عرض الكل القرآن الكريم كتاب الله تبارك وتعالى الأدعية والأعمال والزيارات العرو"] (12052 ms)
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+Failed to write while dumping service activity: Broken pipe
+19:37:41 ok   left by «رجوع», opened again at once: ["31000","31000",true,"{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]] (6147 ms)
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+19:37:58 ok   the phone's letters changed, then put away and opened again: [true,["was 31000","0: ! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test (not in front) → 1: 31284","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]]] (16475 ms)
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+19:38:26 ok   put away while books download, opened again at once: ["{\"done\":280,\"cancelled\":159,\"running\":3,\"queued\":37}",["was 31284","0: ! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test (not in front) → 1: 32015","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]],"{\"done\":293,\"cancelled\":159,\"running\":3,\"queued\":24}"] (28389 ms)
+19:38:47 ok   … its bars, a book, the phone's window that chooses: ["com.google.android.documentsui","{\"view\":\"bulk\",\"idx\":11,\"h\":842,\"bar\":56}"] (20887 ms)
+19:38:47 ok   called off: 2 (84 ms)
+19:38:47 ends ["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]
