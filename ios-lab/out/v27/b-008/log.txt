@@ -31,3 +31,50 @@ ok   the settings:
     7654 frame 820 1123 820 1277 2446 | head 38 102 64 38px | row مكتبتك 24 1277 820
     8104 orientationchange 820 1123 820 1277 2400 | head 0 56 56 0px | row مكتبتك 24 1277 820
     8155 frame 820 1123 820 1277 2400 | head 0 56 56 0px | row مكتبتك 24 1277 820 (13950 ms)
+FAIL «كتبي» as covers: 0: fetch failed; 0: not turned; 1: fetch failed; 1: not turned; 2: /session/720F3F17-C35D-4EAB-82C7-4625E0A098B2/rotation: invalid session id: Session does not exist; 2: not turned
+FAIL «كتبي» as a list: /session/720F3F17-C35D-4EAB-82C7-4625E0A098B2/actions: invalid session id: Session does not exist
+2 failed
+memory: Khizana [99488]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [99492]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
+01:39:39.437 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:40:24.198 ["resize","820x811"]
+01:40:28.309 ["resize","820x1123"]
+01:41:31.868 ["resize","820x811"]
+01:41:34.617 ["resize","820x811"]
+01:42:01.137 ["resize","820x811"]
+01:42:07.237 ["resize","820x1123"]
+01:42:13.646 ["resize","820x811"]
+01:42:14.637 ["resize","820x1123"]
+01:42:41.003 ["resize","1180x763"]
+01:43:33.460 ["resize","820x1123"]
+02:01:11.843 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:01:20.373 ["resize","820x811"]
+02:01:30.519 ["resize","820x1123"]
+02:01:52.233 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:01:53.506 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:02:18.389 ["resize","1180x763"]
+02:02:24.782 ["resize","820x1123"]
+02:02:41.143 ["resize","1180x763"]
+02:02:44.724 ["resize","820x1123"]
+02:02:59.873 ["resize","1180x763"]
+02:03:03.314 ["resize","820x1123"]
+02:03:13.620 ["resize","1180x763"]
+02:03:17.353 ["resize","820x1123"]
+02:03:29.689 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:03:47.900 ["resize","820x1123"]
+02:03:50.096 ["resize","1180x763"]
+02:10:17.535 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:10:31.788 ["resize","1180x763"]
+02:10:45.055 ["resize","820x1123"]
+02:11:08.051 ["resize","1180x763"]
+02:11:14.106 ["resize","820x1123"]
+02:11:34.984 ["resize","1180x763"]
+02:11:40.766 ["resize","820x1123"]
+02:11:52.932 ["resize","1180x763"]
+02:11:58.358 ["resize","820x1123"]
+02:12:11.107 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:12:24.081 ["resize","1180x763"]
+02:12:26.846 ["resize","820x1123"]
+02:12:48.543 ["hidden","490x1123","null"]
+== placebeside
+ok   Khizana, on its side: [1180,763,2] (11960 ms)
+ok   two books: [3,4] (790 ms)
