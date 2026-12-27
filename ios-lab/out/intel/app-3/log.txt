@@ -1097,3 +1097,4 @@ memory: Khizana [82594]: 64-bit    Footprint: 76 MB (4096 bytes per page)     ph
 == closed
 FAIL closed, then read: something else opened
 ok   closed, then occasion: {"was":6,"now":6} (43406 ms)
+ok   closed, then button: {"was":6,"now":6} (44113 ms)
