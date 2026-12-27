@@ -40,3 +40,13 @@ data="android.intent.category.LAUNCHER"
   | closedialog: | guidego: | guidego: | guidego: | guidego:التالي | drawer: | drhome:الرئيسية | mybooks:كتبي | klib:الكتب | soon:الأدوات العلميةجديد | soon:المكتبات التخصّصية | soon:الرسائل العملية | notes:ملاحظاتي | downloads:التنزيلات | news:الإشعارات | add:إضافة كتاب | soon:المزيد | night:الوضع الليلي | settings:الإعدادات | update:البحث عن تحديث | whatsnew:ما الجديد | about:عن خزانة (1379 ms)
 17:59:44 Pixel Launcher isn't responding | Close app | Wait
 17:59:45 ok   the folder: left without one: ["bulk",null,0] (8994 ms)
+18:00:10 FAIL the folder chosen: Error: not on the screen: /show roots/i; there is: Pixel Launcher isn't responding | Close app | Wait
+    at touch (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:63:33)
+    at async file:///home/runner/work/_temp/lab/a1.mjs:17:100
+    at async step (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/a1.mjs:15:1
+18:00:10 the library []
+18:00:10 FAIL notes in the book: Error: js
+    at js (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:42:41)
+    at async step (file:///home/runner/work/_temp/lab/bin/a-001/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/a1.mjs:26:1
