@@ -19,3 +19,10 @@ ok   the tool: ["press","work","book",1,1180,763,"touchsel paper-grey android io
 ok   its names: [[["prmeta",366,195,237,[]],763,0],[["prmeta",366,238,280,[]],763,0]] (16748 ms)
 ok   and the book again: [[[0,0,"none"],[261,613,"block"]],763,0] (3435 ms)
 ok   a paper of one’s own size: [[["prmy",366,306,344,[]],763,0],[["prmy",366,306,344,[]],763,0]] (12240 ms)
+ok   a title’s words: [["ixword",366,197,287,[]],763,0] (8984 ms)
+ok   the first page again: touchsel paper-grey android ios has-rail wbar ptr-top (1023 ms)
+all well
+memory: Khizana [40823]: 64-bit    Footprint: 106 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [40859]: 64-bit    Footprint: 127 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 763 (14207 ms)
+ok   a word marked: ["بالنياحة",{"marks":[["ann-hl","بالنياحة","var(--hl-green)"]],"sel":"","over":""}] (6294 ms)
