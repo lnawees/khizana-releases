@@ -13,11 +13,11 @@ const once = async (d, wait) => {
   await d.js(WATCH); await d.tap(c.x, c.y); await nap(wait);
   const b = await d.js(`const e = document.querySelector('[data-act="srcclear"]'); if (!e) return null; const r = e.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2, w: Math.round(r.width), h: Math.round(r.height) }`);
   if (b) { await d.tap(b.x, b.y); await nap(1200); }
-  const w = await d.js(`${P} const w = window.__w; const left = S.src?.ids?.length; if (!left) { S.src.ids = [S.books.find((x) => !x.scanned).id]; } return { w, left }`);
+  const w = await d.js(`${P} const w = window.__w; const left = S.src?.ids?.length; if (!left) { S.src.ids = [String(S.books.find((x) => !x.scanned).id)]; } return { w, left }`);
   return { b, left: w.left, w: w.w };
 };
 export default (d) => [
-  ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js(`${P} await act('sources'); await nap(900); S.src.ids = [S.books.find((x) => !x.scanned).id]; render(); await nap(300); return [innerWidth, innerHeight, S.src.ids.length]`); }],
+  ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js(`${P} await act('sources'); await nap(900); S.src.ids = [String(S.books.find((x) => !x.scanned).id)]; render(); await nap(300); return [innerWidth, innerHeight, S.src.ids.length]`); }],
   ['from the home page', async () => { for (const wait of [420, 700, 900]) { const r = await once(d, wait); console.log(`     waited ${wait}: ${JSON.stringify(r).slice(0, 1800)}`); } return 'told'; }],
   ['after a book read on its side, turned upright', async () => {
     for (const wait of [420, 900]) {
