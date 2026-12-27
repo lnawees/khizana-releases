@@ -10,3 +10,12 @@ ok   «كتبي»: {"ms":2054,"at":{"born":1798347702587,"view":"library","list"
 ok   the tools: {"ms":412,"at":{"born":1798347716022,"view":"soon","list":false,"soon":"tools","q":"","book":null,"press":null,"y":0}} (12886 ms)
 FAIL a search, down its results: page: Cannot access 'S' before initialization. @
 FAIL the dictionaries: page: Cannot access 'live' before initialization. @
+FAIL «المطبعة» with a file, named and turned: page: Cannot access '$app' before initialization. module code@tauri://localhost/js/ios.js:446:22
+FAIL the mushaf: page: Cannot access 'live' before initialization. @
+FAIL a book: page: Cannot access 'actions' before initialization. @
+FAIL home again: page: Cannot access 'S' before initialization. home@tauri://localhost/js/state.js:282:8
+@
+6 failed
+memory: Khizana [28634]: 64-bit    Footprint: 115 MB (16384 bytes per page)     phys_footprint: 115 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [31114]: 64-bit    Footprint: 58 MB (16384 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اصول البحث","idx":2,"now":2,"dy":-565,"n":-1,"back":"library","wins":["*here"],"words":"اصول البحث م١ اصول البحث تأليف الشيخ عبد الهادي الفضلي المقد","run":1798347764368,"born":1798347767329} (15791 ms)
