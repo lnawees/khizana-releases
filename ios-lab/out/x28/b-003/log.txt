@@ -32,3 +32,81 @@ ok   a long note: 60 (2218 ms)
      489 scroll 504 y4159 off211 vh504 bar-155 d4726
      489 vv scroll 504 y4159 off211 vh504 bar-155 d4726
      WRONG off 211 bar -155 > one px up: off 0 bar 56
+     1 f 778 y3948 off0 vh778 bar56 d4726
+     204 touchstart 778 y3948 off0 vh778 bar56 d4726
+     272 touchend 778 y3948 off0 vh778 bar56 d4726
+     273 focusin 778 y3948 off0 vh778 bar56 d4726
+     439 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     439 vv resize 504 y3948 off0 vh504 bar56 d4726
+     440 scroll 504 y3948 off0 vh504 bar56 d4726
+     440 vv scroll 504 y3948 off0 vh504 bar56 d4726
+     470 scroll 504 y4159 off211 vh504 bar-155 d4726
+     470 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     WRONG off 211 bar -155 > up and back in the next frame: off 0 bar 56
+     1 f 778 y3948 off0 vh778 bar56 d4726
+     203 touchstart 778 y3948 off0 vh778 bar56 d4726
+     268 touchend 778 y3948 off0 vh778 bar56 d4726
+     270 focusin 778 y3948 off0 vh778 bar56 d4726
+     430 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     430 vv resize 504 y3948 off0 vh504 bar56 d4726
+     431 scroll 504 y3948 off0 vh504 bar56 d4726
+     431 vv scroll 504 y3948 off0 vh504 bar56 d4726
+     450 scroll 504 y4159 off211 vh504 bar-155 d4726
+     450 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     WRONG off 211 bar -155 > the bar drawn anew: off 211 bar -155 > a line more in the page: off 0 bar 56
+     0 f 778 y3948 off0 vh778 bar56 d4726
+     233 touchstart 778 y3948 off0 vh778 bar56 d4726
+     296 touchend 778 y3948 off0 vh778 bar56 d4726
+     299 focusin 778 y3948 off0 vh778 bar56 d4726
+     500 RESIZE 504 y3948 off0 vh504 bar56 d4726
+     500 vv resize 504 y3948 off0 vh504 bar56 d4726
+     501 scroll 504 y3948 off0 vh504 bar56 d4726
+     501 vv scroll 504 y3948 off0 vh504 bar56 d4726
+     528 scroll 504 y4159 off211 vh504 bar-155 d4726
+     528 vv scroll 504 y4159 off211 vh504 bar-155 d4726
+     WRONG off 211 bar -155 > a line more in the page: off 0 bar 56
+ok   its end tapped, again and again: {"bad":5,"of":10,"out":["WRONG off 211 bar -155 > the same place asked for: off 0 bar 56","right","WRONG off 211 bar -155 > one px up: off 0 bar 56","right","right","right","WRONG off 211 bar -155 > up and back in the next frame: off 0 bar 56","right","WRONG off 211 bar -155 > the bar drawn anew: off 211 bar -155 > a line more in the page: off 0 bar 56","WRONG off 211 bar -155 > a line more in the page: off 0 bar 56"]} (45237 ms)
+ok   as it was: 0 (5617 ms)
+all well
+memory: Khizana [54361]: 64-bit    Footprint: 100 MB (16384 bytes per page)     phys_footprint: 100 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [54401]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+08:19:31.908 ["resize","750x220"]
+08:19:33.448 ["resize","402x504"]
+08:19:38.949 ["hidden","402x504","null"]
+08:19:40.681 ["visible","402x778","null"]
+08:19:41.228 ["resize","402x778"]
+08:19:47.777 ["resize","402x504"]
+08:19:52.382 ["resize","402x778"]
+08:20:01.891 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:40.067 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:46.574 ["resize","402x504"]
+08:20:51.735 ["resize","402x598"]
+08:20:51.993 ["resize","402x620"]
+08:20:52.451 ["resize","402x687"]
+08:20:52.501 ["resize","402x734"]
+08:21:04.051 ["resize","402x540"]
+08:21:04.259 ["resize","402x732"]
+08:21:04.456 ["resize","402x778"]
+08:21:05.856 ["resize","402x504"]
+08:21:28.926 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:24:31.029 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:24:39.707 ["resize","402x504"]
+08:24:43.163 ["resize","402x778"]
+08:24:45.300 ["resize","402x504"]
+08:24:47.218 ["resize","402x778"]
+08:24:49.277 ["resize","402x504"]
+08:24:51.726 ["resize","402x778"]
+08:24:53.783 ["resize","402x504"]
+08:24:55.701 ["resize","402x778"]
+08:24:57.892 ["resize","402x504"]
+08:24:59.902 ["resize","402x778"]
+08:25:02.092 ["resize","402x504"]
+08:25:04.045 ["resize","402x778"]
+08:25:06.041 ["resize","402x504"]
+08:25:08.529 ["resize","402x778"]
+08:25:10.593 ["resize","402x504"]
+08:25:12.592 ["resize","402x778"]
+08:25:14.558 ["resize","402x504"]
+08:25:17.438 ["resize","402x778"]
+08:25:19.706 ["resize","402x504"]
+08:25:22.059 ["resize","402x778"]
+== notemenu
