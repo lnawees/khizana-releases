@@ -138,3 +138,49 @@ D:\a\_temp\lab\out\a-003\site-6-menu.png 1920x1080
 --- key %{F4}
 18:33:56 key %{F4}
 --- offsite
+18:34:05 the website's program is gone
+after it is taken away:
+ERROR: Invalid key name.
+Type "REG QUERY /?" for usage.
+.pdf
+.txt
+--- openwith default .pdf,.docx,.doc,.epub,.rtf,.odt,.txt,.htm,.html,.zip
+.pdf -> Microsoft Edge
+.docx -> Pick an app
+.doc -> Pick an app
+.epub -> Pick an app
+.rtf -> Pick an app
+.odt -> Pick an app
+.txt -> Notepad
+.htm -> Microsoft Edge
+.html -> Microsoft Edge
+.zip -> Windows Explorer
+######## the Store's copy
+--- install D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
+18:34:08 installed: KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy
+--- openwith default .pdf,.docx,.doc,.epub,.rtf,.odt,.txt,.htm,.html,.zip
+.pdf -> Microsoft Edge
+.docx -> Pick an app
+.doc -> Pick an app
+.epub -> مكتبة خزانة
+.rtf -> Pick an app
+.odt -> Pick an app
+.txt -> Notepad
+.htm -> Microsoft Edge
+.html -> Microsoft Edge
+.zip -> Windows Explorer
+.pdf
+.docx
+.doc
+.epub
+* مكتبة خزانة | مكتبة خزانة | @{KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy?ms-resource://KhizanaLibrary.KhizanaLibrary/Files/images/Square44x44Logo.png},0
+.rtf
+.odt
+.txt
+.htm
+.html
+.zip
+== the package is there: double click on a.pdf
+   msedge | a.pdf - Profile 1 - Microsoft​ Edge
+== the package is there: double click on a.htm
+   msedge | a.htm and 1 more page - Profile 1 - Microsoft​ Edge
