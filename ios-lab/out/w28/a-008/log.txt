@@ -18,3 +18,18 @@ ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (1
      from 81: 1 f 81 vv0 head0 page-23 1712 | 1750 click 81 vv0 head0 page-23 1712 | 1768 scroll 0 vv0 head0 page56 1060 | 1838 scroll 0 vv0 head0 page56 1060 | 1859 scroll 0 vv0 head0 page56 1060
 ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14450 ms)
 ok   «الكتب» far down, then a book: nothing to tap (2830 ms)
+     from 0: 1 f 0 vv0 head0 page56 1060 | 199 click 0 vv0 head0 page56 1060 | 328 f 0 vv0 head0 page0 1060
+     from 0: 0 f 0 vv0 head0 page56 1060 | 181 click 0 vv0 head0 page56 1060 | 220 f 0 vv0 head0 page0 1060
+     from 0: 1 f 0 vv0 head0 page56 1060 | 1669 click 0 vv0 head0 page56 1060 | 1730 f 0 vv0 head0 page0 1060
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 3 with the head out of sight for a frame (15192 ms)
+ok   as it was: home (109 ms)
+all well
+memory: Khizana [21100]: 64-bit    Footprint: 126 MB (16384 bytes per page)     phys_footprint: 126 MB     phys_footprint_peak: 135 MB com.apple.WebKit.WebContent [21105]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"810x1060","zoom":1,"top":0,"acts":["drawer:القائمة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة اللهوف في قتلى الطف","open:تابع القراءة","open: مقتل الحسين ص م١٢ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل","homeklib: الأزهار الأرجية الشيخ فرج آل ","homeklib: الرياض البديعة في أصول الدين ","homeklib: تاريخ مكة المشرفة والمسجد الح","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: سيرتنا وسنتنا الشيخ عبد الحسي","homeklib: تمام نهج البلاغة السيد صادق ا","homeklib: رجال حول أهل البيت: من الإمام"]} (6107 ms)
+ok   a slow drag down the page: {"frames":169,"worst":60,"late":2,"from":0,"to":469,"back":0,"backBy":0,"big":[]} (2892 ms)
+ok   a flick: {"frames":187,"worst":47,"late":2,"from":469,"to":759,"back":0,"backBy":0,"big":[]} (3201 ms)
+ok   a flick back: {"frames":188,"worst":54,"late":1,"from":759,"to":0,"back":0,"backBy":0,"big":[]} (3193 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (14 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"810x1060","zoom":1,"top":0,"acts":["drawer:","drhome:الرئيسية ","mybooks:كتبي ٨ ","klib:الكتب ","soon:الأدوات العلمية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ","add:إضافة كتاب ","soon:المزيد ","drcat:السيرة والتاريخ ٨ ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات ","firsthelp:كيف أستعمل هذه الصفحة؟ ","whatsnew:ما الجديد ","about:عن خزانة "]} (2073 ms)
+ok   the menu goes by a tap beside it: false (1151 ms)
