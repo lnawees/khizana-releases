@@ -220,8 +220,14 @@ jobs:
               return out
           def told(l):
               for b in l: print(b['version'], b['processingState'], 'usesNonExemptEncryption:', b['usesNonExemptEncryption'], '|', b['state'])
+          # (how many try them, and what became of their invitation; never who: these logs are public)
+          def groups():
+              for g in (ask(f'/v1/apps/{APP}/betaGroups', **{'fields[betaGroups]': 'isInternalGroup,hasAccessToAllBuilds', 'limit': '20'}) or {}).get('data', []):
+                  who = [t['attributes'].get('state') for t in (ask(f"/v1/betaGroups/{g['id']}/betaTesters", **{'fields[betaTesters]': 'state', 'limit': '200'}) or {}).get('data', [])]
+                  has = (ask(f"/v1/betaGroups/{g['id']}/relationships/builds", limit='200') or {}).get('data', [])
+                  print('a group:', 'ours' if g['attributes'].get('isInternalGroup') else 'others', '| all copies by itself:', g['attributes'].get('hasAccessToAllBuilds'), '| testers:', len(who), who, '| copies:', len(has))
           l = copies(); told(l)
-          if ANSWER == 'look': sys.exit()
+          if ANSWER == 'look': groups(); sys.exit()
           # (Apple looks a copy over for some minutes before it may be asked about)
           for i in range(60):
               b = next((b for b in l if b['version'] == ANSWER), None)
@@ -237,6 +243,6 @@ jobs:
               if b['state'] == 'IN_BETA_TESTING': break
               time.sleep(10)
           told([b])
-          if b['state'] != 'IN_BETA_TESTING': print('::error::the testers do not have it yet'); sys.exit(1)
+          if b['state'] != 'IN_BETA_TESTING': groups(); print('::error::the testers do not have it yet'); sys.exit(1)
           PY
           python3 "$RUNNER_TEMP/ask.py"
