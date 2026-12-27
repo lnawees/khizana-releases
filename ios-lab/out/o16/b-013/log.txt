@@ -68,3 +68,5 @@ FAIL its lines: {"lines":0,"stretched":0,"joins":false,"w":[79.58984375,137.5],"
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"810x1060","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:كتاب معه نسخته مؤلف ","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ٤٠","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ✓","fitpage:صفحة كاملة "]} (24 ms)
 ok   down slowly: {"frames":140,"worst":298,"late":8,"from":0,"to":282,"back":0,"backBy":0,"big":[]} (3228 ms)
 ok   down with a flick: {"frames":242,"worst":208,"late":6,"from":282,"to":2090,"back":0,"backBy":0,"big":[]} (4831 ms)
+ok   and five more, one after the other: {"frames":877,"worst":1631,"late":46,"from":2090,"to":14307,"back":0,"backBy":0,"big":[[51,265],[526,199],[527,175],[533,164],[534,189]]} (25363 ms)
+ok   where: ? | كتاب معه نسخته 1 Page 1, line 1: every letter of it as sharp (996 ms)
