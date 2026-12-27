@@ -26,3 +26,28 @@ ok   a long book as PDF: {"ms":72828,"top":"4s Khizana 367344 · com.apple.WebKi
 ok   three volumes as text: {"ms":7803,"r":"{\"files\":[\"/Users/runner/Library/Developer/CoreSimulator/Devices/FC67E6B0-AA11-4A98-B330-1A05649FBB2D/data/Containers/Data/Application/4BC1E35D-CA6B-4E55-8ED9-30383482A1D6/Library/Application Support/org.khizanalibrary.app/saving/جواهر الكلام/جواهر الكلام - 01 الجزء الأول.txt\",\"/Users/runner/Library/Developer/CoreSimulator/Devices/FC67E6B0-AA11-4A98-B330-1A05649FBB2D/data/Containers/Data/Application/4BC1E35D-CA6B-4E55-8ED9-30383482A1D6/Library/Application Support/org.khizanalibrary.app/saving/جواهر الكلام/جواهر الكلام - 02 الجزء الثاني.txt\",\"/Users/runner/Library/Developer/CoreSimulator/Devices/FC67E6B0-AA11-4A98-B330-1A05649FBB2D/data/Containers/Data/Application/4BC1E35D-CA6B-4E55-8ED9-30383482A1D6/Library/Application Support/org.khizanalibrary.app/saving/جواهر الكلام/جواهر الكلام - 03 الجزء الثالث.txt\"]}","f":["كتب/‎⁨جواهر الكلام⁩/جواهر الكلام - 01 الجزء الأول.txt 24221 b","كتب/‎⁨جواهر الكلام⁩/جواهر الكلام - 02 الجزء الثاني.txt 24227 b","كتب/‎⁨جواهر الكلام⁩/جواهر الكلام - 03 الجزء الثالث.txt 23985 b"]} (22710 ms)
 ok   one volume as text: {"ms":10999,"r":"{\"files\":[\"/Users/runner/Library/Developer/CoreSimulator/Devices/FC67E6B0-AA11-4A98-B330-1A05649FBB2D/data/Containers/Data/Application/4BC1E35D-CA6B-4E55-8ED9-30383482A1D6/Library/Application Support/org.khizanalibrary.app/saving/كفاية الأصول.txt\"]}","f":["كتب/‎⁨كفاية الأصول⁩.txt 100604 b"]} (24582 ms)
 ok   the results as PDF: {"ms":18641,"r":"{\"done\":\"حُفظ الملف: ١٠٠ نتيجة.\"}","f":["كتب/‎⁨نتائج البحث - المسألة⁩.pdf 445985 b"]} (41553 ms)
+FAIL the sources as PDF: waited 60000 ms: const { S } = await import('/js/state.js'); const D = S.dialog; return D && !D.busy && (D.done || D.files || D.error) ? JSON.stringify({ done: D.done, files: D.
+ok   nothing is left behind: Library/Caches/last-open.json
+Library/Caches/picked/1798400554478/كتب/الفقه/جواهر الكلام/جواهر الكلام ج2.txt
+Library/Caches/picked/1798400554478/كتب/الفقه/جواهر الكلام/جواهر الكلام ج3.txt
+Library/Caches/picked/1798400554478/كتب/الفقه/جواهر الكلام/جواهر الكلام ج1.txt
+Library/Caches/picked/1798400554478/كتب/الأصول/كتاب طويل.txt
+Library/Caches/picked/1798400554478/كتب/الأصول/كفاية الأصول.txt
+Library/Caches/picked/1798397888766/كتب/الفقه/جواهر الكلام/جواهر الكلام ج2.txt
+Library/Caches/picked/1798397888766/كتب/الفقه/جواهر الكلام/جواهر الكلام ج3.txt
+Library/Caches/picked/1798397888766/كتب/الفقه/جواهر الكلام/جواهر الكلام ج1.txt
+Library/Caches/picked/1798397888766/كتب/الأصول/كتاب طويل.txt
+Library/Caches/picked/1798397888766/كتب/الأصول/كفاية الأصول.txt
+Library/Caches/picked/1798399045305/كتب/الفقه/جواهر الكلام/جواهر الكلام ج2.txt
+Library/Caches/picked/1798399045305/كتب/الفقه/جواهر الكلام/جواهر الكلام ج3.txt
+Library/Caches/picked/1798399045305/كتب/الفقه/جواهر الكلام/جواهر الكلام ج1.txt
+Library/Caches/picked/1798399045305/كتب/الأصول/كتاب طويل.txt
+Library/Caches/picked/1798399045305/كتب/الأصول/كفاية الأصول.txt
+Library/Caches/picked/1798402229188/كتب/الفقه/جواهر الكلام/جواهر الكلام ج2.txt
+Library/Caches/picked/1798402229188/كتب/الفقه/جواهر الكلام/جواهر الكلام ج3.txt
+Library/Caches/picked/1798402229188/كتب/الفقه/جواهر الكلام/جواهر الكلام ج1.txt
+Library/Caches/picked/1798402229188/كتب/الأصول/كتاب طويل.txt
+Library/Caches/picked/1798402229188/كتب/الأصول/كفاية الأصول.txt
+
+Khizana 316576 · com.apple.WebKit.WebContent 348320 (475 ms)
+1 failed
