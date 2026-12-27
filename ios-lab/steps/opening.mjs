@@ -11,7 +11,7 @@ const P = `const { S, live, back, home } = await import('/js/state.js'), { rende
 const film = async (d, name, move) => {
   if (process.env.NOFILM) { await move(); return 'no film asked for'; } // (a Mac whose recorder does not end: what the page tells, frame by frame, is enough)
   const f = path.join(d.out, `${d.kind}-${name}.mp4`), say = f.replace('.mp4', '.txt'), log = fs.openSync(say, 'w'), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: ['ignore', log, log] });
-  await nap(1500); await move(); await nap(1200); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 30e3); });
+  await nap(1500); await move(); await nap(1200); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 180e3); });
   for (let i = 0; i < 40 && !(fs.existsSync(f) && fs.statSync(f).size); i++) await nap(500); // (a busy Mac puts the film in its place a while after)
   // (now and then the film is left beside its place, under a name of its own)
   const by = fs.readdirSync(d.out).find((x) => x.startsWith(`${path.basename(f)}.sb-`)); if (by && !(fs.existsSync(f) && fs.statSync(f).size)) fs.renameSync(path.join(d.out, by), f);
