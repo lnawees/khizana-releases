@@ -161,3 +161,109 @@ ok   a long note, a line in its middle: {"on":true,"caret":[276,303],"line":21,"
      5076 RESIZE 402 734 1128 c648,675 ned titled
      5076 f 402 734 1128 c648,675 ned titled
 ok   pulled down slowly to the foot of the screen: filmed: [94109,{"on":true,"caret":[648,675],"line":21,"bar":[56,103],"head":56,"h":734,"vv":[0,734,1],"top":1128,"head2":true,"sight":"yes"}] (9933 ms)
+     15850 f 402 734 1486 c290,317 ned titled
+     15886 f 402 734 1470 c306,333 ned titled
+     15903 f 402 734 1462 c314,341 ned titled
+     16159 RESIZE 402 540 1419 c357,384 ned titled
+     16159 f 402 540 1419 c357,384 ned titled
+     16544 RESIZE 402 732 1227 cnull touchsel and
+     16545 f 402 732 1227 cnull touchsel and
+     16994 RESIZE 402 778 1147 cnull touchsel and
+     16996 f 402 778 1147 cnull touchsel and
+     17268 f 402 778 1148 cnull touchsel and
+     17305 f 402 778 1156 cnull touchsel and
+     17339 f 402 778 1160 cnull touchsel and
+     17352 f 402 778 1164 cnull touchsel and
+     17367 f 402 778 1172 cnull touchsel and
+     17402 f 402 778 1180 cnull touchsel and
+     17419 f 402 778 1184 cnull touchsel and
+     17451 f 402 778 1193 cnull touchsel and
+     17490 f 402 778 1201 cnull touchsel and
+     17520 f 402 778 1205 cnull touchsel and
+     17538 f 402 778 1213 cnull touchsel and
+     17552 f 402 778 1217 cnull touchsel and
+     17567 f 402 778 1221 cnull touchsel and
+     17603 f 402 778 1228 cnull touchsel and
+     17618 f 402 778 1232 cnull touchsel and
+     17634 f 402 778 1236 cnull touchsel and
+     17669 f 402 778 1243 cnull touchsel and
+     17701 f 402 778 1250 cnull touchsel and
+     17719 f 402 778 1253 cnull touchsel and
+     17734 f 402 778 1256 cnull touchsel and
+     17768 f 402 778 1261 cnull touchsel and
+     … 125
+     19183 f 402 504 1662 cnull touchsel and
+     19200 f 402 504 1664 cnull touchsel and
+     19216 f 402 504 1665 cnull touchsel and
+     19233 f 402 504 1666 cnull touchsel and
+     19250 f 402 504 1667 cnull touchsel and
+     19267 f 402 504 1668 cnull touchsel and
+     19284 f 402 504 1669 cnull touchsel and
+     19300 f 402 504 1671 cnull touchsel and
+     19333 f 402 504 1672 cnull touchsel and
+     19350 f 402 504 1673 cnull touchsel and
+     19367 f 402 504 1674 cnull touchsel and
+     19403 f 402 504 1675 cnull touchsel and
+     19417 f 402 504 1676 cnull touchsel and
+     19434 f 402 504 1677 cnull touchsel and
+     19451 f 402 504 1678 cnull touchsel and
+     19468 f 402 504 1679 cnull touchsel and
+     19500 f 402 504 1680 cnull touchsel and
+     19533 f 402 504 1681 cnull touchsel and
+     19567 f 402 504 1682 cnull touchsel and
+     19601 f 402 504 1684 cnull touchsel and
+     19634 f 402 504 1685 cnull touchsel and
+     19701 f 402 504 1686 cnull touchsel and
+     19733 f 402 504 1687 cnull touchsel and
+     19768 f 402 504 1688 cnull touchsel and
+     19818 f 402 504 1689 cnull touchsel and
+     19866 f 402 504 1690 cnull touchsel and
+     19933 f 402 504 1691 cnull touchsel and
+     20000 f 402 504 1692 cnull touchsel and
+     20068 f 402 504 1693 cnull touchsel and
+     20149 f 402 504 1694 cnull touchsel and
+ok   pulled half way and back up: it stays: [5932319,{"on":false,"caret":null,"line":null,"bar":[56,103],"head":56,"h":504,"vv":[0,504,1],"top":1694,"head2":true,"sight":null}] (14102 ms)
+ok   as it was: 0 (5478 ms)
+all well
+memory: Khizana [42113]: 64-bit    Footprint: 99 MB (16384 bytes per page)     phys_footprint: 99 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [42245]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+08:17:04.044 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:17:10.281 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:17:11.264 ["warn","[TAURI] Couldn't find callback id 2683842873. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+08:17:29.812 ["resize","402x504"]
+08:17:31.141 ["resize","750x224"]
+08:17:36.271 ["resize","402x504"]
+08:17:41.744 ["resize","750x224"]
+08:17:46.202 ["resize","402x504"]
+08:17:50.354 ["resize","402x778"]
+08:18:07.203 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:18:14.857 ["resize","402x504"]
+08:18:30.527 ["resize","402x778"]
+08:18:40.237 ["resize","402x504"]
+08:18:45.871 ["resize","402x778"]
+08:18:48.024 ["resize","402x504"]
+08:18:52.779 ["resize","402x778"]
+08:18:54.910 ["resize","402x504"]
+08:19:18.898 ["resize","402x589"]
+08:19:19.155 ["resize","402x714"]
+08:19:19.202 ["resize","402x778"]
+08:19:23.570 ["resize","402x504"]
+08:19:26.555 ["resize","750x224"]
+08:19:31.908 ["resize","750x220"]
+08:19:33.448 ["resize","402x504"]
+08:19:38.949 ["hidden","402x504","null"]
+08:19:40.681 ["visible","402x778","null"]
+08:19:41.228 ["resize","402x778"]
+08:19:47.777 ["resize","402x504"]
+08:19:52.382 ["resize","402x778"]
+08:20:01.891 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:40.067 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:20:46.574 ["resize","402x504"]
+08:20:51.735 ["resize","402x598"]
+08:20:51.993 ["resize","402x620"]
+08:20:52.451 ["resize","402x687"]
+08:20:52.501 ["resize","402x734"]
+08:21:04.051 ["resize","402x540"]
+08:21:04.259 ["resize","402x732"]
+08:21:04.456 ["resize","402x778"]
+08:21:05.856 ["resize","402x504"]
+ 8:21  up 23 mins, 1 user, load averages: 97.07 168.78 142.85
