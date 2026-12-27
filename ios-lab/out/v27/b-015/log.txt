@@ -1,1 +1,10 @@
 == tidy
+ok   upright: [402,778] (5167 ms)
+ok   the steps' own books taken out: [1,9] (289 ms)
+all well
+memory: Khizana [20898]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [20903]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 778 (12021 ms)
+ok   a word marked: ["والعويل",{"marks":[["ann-hl","والعويل","var(--hl-green)"]],"sel":"","over":""}] (6429 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","والعويل","var(--hl-green)"]],"sel":"","over":"لون التظليل «والعويل» إضافة ملاحظة إزالة التظليل "} (2643 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","والعويل","var(--hl-blue)"]],"sel":"","over":""}] (2943 ms)
