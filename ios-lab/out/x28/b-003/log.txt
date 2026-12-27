@@ -110,3 +110,9 @@ memory: Khizana [54361]: 64-bit    Footprint: 100 MB (16384 bytes per page)     
 08:25:19.706 ["resize","402x504"]
 08:25:22.059 ["resize","402x778"]
 == notemenu
+ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (10191 ms)
+ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (6079 ms)
+FAIL «Bold» of the system's menu: no «Format»: more >  | chosen «حجة» | p:قال الأستاذ إنه حجة مطلقا في كل حال start
+FAIL «Underline» of it: no menu | chosen «حجة» | p:قال الأستاذ إنه حجة مطلقا في كل حال start
+ok   «Italic» of it: a note has none: ["no menu","حجة","p:قال الأستاذ إنه حجة مطلقا في كل حال start"] (4553 ms)
+ok   the buttons over an iPad's keyboard: none on an iPhone (0 ms)
