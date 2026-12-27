@@ -13,3 +13,5 @@ all well
 memory: Khizana [63171]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [63593]: 64-bit    Footprint: 181 MB (16384 bytes per page) 
 == finger
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (7893 ms)
+ok   a verse of مصحف القراءات: ["reader",true] (4938 ms)
+ok   verse: a finger across its window: {"before":["البقرة · الآية ١٠ من ٢٨٦",0,""],"slow to the left":["البقرة · الآية ١٠ من ٢٨٦",0,"0,16"],"slow to the right":["البقرة · الآية ١٠ من ٢٨٦",0,"0,16"],"hard to the right":["البقرة · الآية ١١ من ٢٨٦",0,"0,16 | 0,-8 | 0,16"],"hard to the left":["البقرة · الآية ١٠ من ٢٨٦",0,"0,16 | 0,35 | 0,16"],"pulled down":["closed",null,"0,16 | closed"]} (14573 ms)
