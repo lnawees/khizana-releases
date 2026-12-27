@@ -14,3 +14,7 @@ ok   undo, and again: [["4 todo:كتابة start","4 todo: start","4 todo:كتا
 ok   «تم»: the keyboard goes, the note stays: [{"page":"phone","writes":false,"w":820,"h":1123,"glass":[0,1123],"head":[0,0,820,56],"foot":[0,1070,820,1123],"aa":null,"caret":[203,230]},[]] (3681 ms)
 ok   «رجوع»: the list: ["list",4,[]] (3494 ms)
 ok   a row drawn a little: its buttons: ["notemove","notedelete","notepin","noteopen"] (5106 ms)
+ok   a row drawn all the way: it is thrown away, no question: [4,3] (5697 ms)
+ok   a finger from the screen’s edge: the folders, no row moved: ["list","(folders)",3,3] (6075 ms)
+ok   on its side: folders, list and note together: [{"page":"","writes":false,"w":1180,"h":763,"glass":[0,763],"head":[0,38,1180,102],"foot":null,"aa":null,"caret":null},[]] (6695 ms)
+ok   a new note there: [{"page":"nt-writing","writes":true,"w":1180,"h":366,"glass":[0,366],"head":[0,38,1180,102],"foot":null,"aa":null,"caret":[193,220]},["title:ملاحظة جديدة start","p:سطر start"]] (8307 ms)
