@@ -10,3 +10,6 @@ ok   the mushaf: {"ms":8432,"at":{"born":1798348713086,"view":"reader","list":fa
 ok   a book: {"ms":5711,"at":{"born":1798348737466,"view":"reader","list":false,"soon":false,"q":"","book":[2,6,false,false],"press":null,"y":0}} (23503 ms)
 ok   home again: {"born":1798348737466,"view":"library","list":false,"soon":false,"q":"","book":null,"press":null,"y":0} (1563 ms)
 all well
+memory: Khizana [80664]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [88773]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+== killed
+ok   a book: {"view":"reader","book":"اللهوف في قتلى الطفوف","idx":9,"now":9,"dy":-27,"n":-1,"back":"library","wins":["*here"],"words":"اللهوف في قتلى الطفوف ١ مقتل الحسين عليه السلام المسمى بالله","run":1798348751911,"born":1798348758992} (25018 ms)
