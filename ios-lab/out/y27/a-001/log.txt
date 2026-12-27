@@ -637,3 +637,7 @@ all well
 memory: Khizana [21248]: 64-bit    Footprint: 66 MB (16384 bytes per page)     phys_footprint: 66 MB     phys_footprint_peak: 99 MB com.apple.WebKit.WebContent [21273]: 64-bit    Footprint: 90 MB (16384 bytes per page) 
 == boxes
 ok   a book, at a page of text: 763 (13976 ms)
+ok   a word marked: ["غنية",{"marks":[["ann-hl","غنية","var(--hl-green)"],["ann-hl","بحرا","var(--hl-blue)"],["ann-note","واحدا",""]],"sel":"","over":""}] (6472 ms)
+ok   the mark touched: its colours: {"marks":[["ann-hl","غنية","var(--hl-green)"],["ann-hl","بحرا","var(--hl-blue)"],["ann-note","واحدا",""]],"sel":"","over":"لون التظليل «غنية» إضافة ملاحظة إزالة التظليل"} (3731 ms)
+ok   another colour: ["var(--hl-green)",{"marks":[["ann-hl","غنية","var(--hl-blue)"],["ann-hl","بحرا","var(--hl-blue)"],["ann-note","واحدا",""]],"sel":"","over":""}] (3939 ms)
+ok   a note written: ["منحها","BODY",[{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[102,276],"win":[8,358],"btn":[292,344],"v":""},{"box":"noteval","size":18,"h":366,"vh":366,"vtop":0,"zoom":1,"page":0,"at":[102,276],"win":[8,358],"btn":[292,344],"v":"يراجع هذا الموضع في الكافي"},{"h":763,"vh":763,"zoom":1,"over":0,"in":"BODY","most":0,"page":0,"fixed":0}],{"marks":[["ann-hl","غنية","var(--hl-blue)"],["ann-note","منحها",""],["ann-hl","بحرا","var(--hl-blue)"],["ann-note","واحدا",""]],"sel":"","over":""}] (13171 ms)
