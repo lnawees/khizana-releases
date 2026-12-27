@@ -40,3 +40,8 @@ ok   as it was: 0 (5778 ms)
 2 failed
 memory: Khizana [37791]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 100 MB com.apple.WebKit.WebContent [38196]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
 == notebook
+ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (12339 ms)
+ok   the page with no note: {"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","wins:٣","notefolders:الملاحظات","noteview:المزيد","noteopen:ملاحظة من النسخة السابقة ٧:٣٤ ","notedots:خيارات «ملاحظة من النسخة الساب","notenew:ملاحظة جديدة"],"past":[]} (2948 ms)
+ok   a new note by a finger: the keyboard comes: {"on":true,"caret":[146,192],"line":0,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"} (3382 ms)
+ok   its first words: [["p:درس اليوم","p:قال الأستاذ "],{"on":true,"caret":[196,228],"line":1,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":0,"head2":true,"sight":"yes"}] (1754 ms)
+ok   bold, by the bar, the keyboard up: {"kept":true,"h":811,"html":"قال الأستاذ <b>إنه حجة</b> مطلقا"} (3043 ms)
