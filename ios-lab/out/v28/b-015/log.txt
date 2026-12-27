@@ -12,3 +12,10 @@ memory: Khizana [11312]: 64-bit    Footprint: 87 MB (16384 bytes per page)     p
 == pressboxlog
 ok   the tool: [750,364] (10182 ms)
 ok   the box, 1: 2 1115,1159,page 0,most 1221,h 364,vv 364+0,head 56 | 24 INTO prmy {"block":"center"} at 1115-1159 by   < eval code  < eval [native code] <  lab-hook.js:23:55 | 45 160,204,page 955,most 1221,h 364,vv 364+0,head 56 | 394 touchstart 364 prmy in BODY | 430 touchend 364 prmy in BODY | 833 focusin 364 prmy in prmy | 836 click 364 prmy in prmy | 1510 resize 220  in prmy | 1512 160,204,page 955,most 1365,h 220,vv 220+0,head 56 | 1610 -57,-13,page 1028,most 1221,h 220,vv 220+73,head -17 | 1610 INTO prmy {"block":"nearest"} at -57--13 by keyboard ios.js:296:94 <  ios.js:456:129 | 1658 68,112,page 903,most 1221,h 220,vv 220+0,head 56 (6919 ms)
+ok   the box, 2: 1 212,256,page 903,most 1221,h 364,vv 364+0,head 56 | 6764 touchstart 364 prmy in BODY | 6846 touchend 364 prmy in BODY | 6849 focusin 364 prmy in prmy | 6849 click 364 prmy in prmy | 315 212,256,page 903,most 1365,h 364,vv 364+0,head 56 | 6981 INTO prmy {"block":"nearest"} at 212-256 by keyboard ios.js:296:94 <  ios.js:456:129 | 7000 resize 220  in prmy | 335 212,256,page 903,most 1365,h 220,vv 220+0,head 56 | 364 -57,-13,page 1028,most 1221,h 220,vv 220+125,head -69 | 7030 INTO prmy {"block":"nearest"} at -57--13 by keyboard ios.js:296:94 <  ios.js:456:129 | 378 68,112,page 903,most 1221,h 220,vv 220+0,head 56 (6262 ms)
+ok   the first page again: 1 (1082 ms)
+all well
+memory: Khizana [11870]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [11967]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+== pressbox
+ok   the tool: ["press","work","book",1,750,364,"touchsel android ios phone"] (8540 ms)
+ok   its names: [[["prmeta",220,89,131,[]],364,44],[["prmeta",220,89,131,[]],364,88]] (12605 ms)
