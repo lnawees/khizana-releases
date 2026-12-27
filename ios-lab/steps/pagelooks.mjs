@@ -55,7 +55,7 @@ export default (d) => {
     ['a new start: the look is kept, and the letters are there from the first', async () => {
       const id = await d.js(`const { S } = await import('/js/state.js'); return S.reader.detail.summary.id`);
       await d.open(); await d.until(`return document.body?.innerText.length > 20`); await nap(900);
-      const r = await d.js(`const { openBook } = await import('/js/reader.js'); const seen = []; let on = true; const step = () => { const p = document.querySelector('${MAIN} article.paper.novel .text p'); if (p) { const h = Math.round(p.closest('article').getBoundingClientRect().height * 10) / 10; if (seen.at(-1) !== h) seen.push(h); } if (on) requestAnimationFrame(step); }; requestAnimationFrame(step); await openBook(${id}, 0, 30, null, { fresh: true }); await new Promise((f) => setTimeout(f, 2500)); on = false; return { heights: seen.slice(0, 12) }`);
+      const r = await d.js(`const { openBook } = await import('/js/reader.js'); const seen = [], font = document.fonts.check('400 20px "Noto Naskh Arabic"', 'ابت'); let on = true; const step = () => { const p = document.querySelector('${MAIN} article.paper.novel .text[data-idx="30"] p'); if (p) { const h = Math.round(p.closest('article').getBoundingClientRect().height * 10) / 10; if (seen.at(-1) !== h) seen.push(h); } if (on) requestAnimationFrame(step); }; requestAnimationFrame(step); await openBook(${id}, 0, 30, null, { fresh: true }); await new Promise((f) => setTimeout(f, 2500)); on = false; return { font, heights: seen.slice(0, 12) }`);
       await d.shot('novel-again'); return { ...r, ...right(await d.js(PAST), 'novel') }; }],
     ['«رقمي» chosen', () => choose('old')], ...read('old'),
     ['«كتاب» again', () => choose('print')], ...read('print').slice(0, 1),
