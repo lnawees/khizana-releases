@@ -206,6 +206,8 @@ jobs:
       - name: The question of the copies
         env:
           KEY: ${{ secrets.APPLE_API_KEY }}
+          SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          AT: ${{ inputs.sha }}
         run: |
           pip install -q pyjwt cryptography
           cat > "$RUNNER_TEMP/ask.py" <<'PY'
@@ -244,11 +246,24 @@ jobs:
           if ANSWER == 'look': groups(); sys.exit()
           # «rejoin»: the account's holder is put back among our own testers (whoever presses «Stop Testing» in TestFlight is taken out of
           # them); only when he said so. His address goes from Apple to Apple, and is never shown here.
+          def quiet(path, body=None, method='GET', **q):
+              sys.stdout, was = open(os.devnull, 'w'), sys.stdout
+              try: return ask(path, body, method, **q)
+              finally: sys.stdout = was
+          # «tester»: a person he named. Who it is stands in tester.json of the private repository, at the commit given, never here.
+          if ANSWER.startswith('tester'):
+              r = urllib.request.Request('https://api.github.com/repos/lnawees/khizana/contents/tester.json?ref=' + os.environ['AT'],
+                                         headers={'Authorization': 'Bearer ' + os.environ['SOURCE_TOKEN'], 'Accept': 'application/vnd.github.raw+json'})
+              who = json.loads(urllib.request.urlopen(r, timeout=60).read()); mail = who['email'].strip().lower()
+              same = lambda l, k: [x for x in (l or {}).get('data', []) if (x['attributes'].get(k) or '').lower() == mail]
+              user = same(quiet('/v1/users', limit='200'), 'username'); asked = same(quiet('/v1/userInvitations', limit='200'), 'email')
+              known = same(quiet('/v1/betaTesters', **{'filter[apps]': APP, 'limit': '200'}), 'email')
+              print('in the team:', bool(user), [u['attributes'].get('roles') for u in user], '| asked to join it:', bool(asked), '| a tester already:', [t['attributes'].get('state') for t in known])
+              full = lambda l: [{k: bool(v) for k, v in x['attributes'].items()} for x in (l or {}).get('data', [])]
+              print('what Apple is told of the trial:', full(quiet(f'/v1/apps/{APP}/betaAppLocalizations')))
+              d = quiet(f'/v1/apps/{APP}/betaAppReviewDetail'); print('whom its reviewers may ask:', {k: bool(v) for k, v in ((d or {}).get('data') or {}).get('attributes', {}).items()})
+              groups(); sys.exit()
           if ANSWER == 'rejoin':
-              def quiet(path, body=None, method='GET', **q):
-                  sys.stdout, was = open(os.devnull, 'w'), sys.stdout
-                  try: return ask(path, body, method, **q)
-                  finally: sys.stdout = was
               me = next((u['attributes'] for u in (quiet('/v1/users', limit='50') or {}).get('data', []) if 'ACCOUNT_HOLDER' in (u['attributes'].get('roles') or [])), None)
               g = next((g['id'] for g in (ask(f'/v1/apps/{APP}/betaGroups', **{'fields[betaGroups]': 'isInternalGroup', 'limit': '20'}) or {}).get('data', []) if g['attributes'].get('isInternalGroup')), None)
               if not me or not g: print('::error::no holder or no group'); sys.exit(1)
