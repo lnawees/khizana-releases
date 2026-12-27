@@ -46,3 +46,38 @@ data="android.intent.category.LAUNCHER"
 18:37:52 ok   three volumes as text: {"r":"{\"files\":[\"/data/user/0/org.khizanalibrary.app.test/saving/جواهر الكلام/جواهر الكلام - 01 الجزء الأول.txt\",\"/data/user/0/org.khizanalibrary.app.test/saving/جواهر الكلام/جواهر الكلام - 02 الجزء الثاني.txt\",\"/data/user/0/org.khizanalibrary.app.test/saving/جواهر الكلام/جواهر الكلام - 03 الجزء الثالث.txt\"],\"ms\":1798396671191}","f":["/sdcard/Documents/جواهر الكلام/جواهر الكلام - 01 الجزء الأول.txt","/sdcard/Documents/جواهر الكلام/جواهر الكلام - 02 الجزء الثاني.txt","/sdcard/Documents/جواهر الكلام/جواهر الكلام - 03 الجزء الثالث.txt"]} (11237 ms)
 18:37:58 ok   one volume as text: {"r":"{\"files\":[\"/data/user/0/org.khizanalibrary.app.test/saving/كفاية الأصول.txt\"],\"ms\":1798396677544}","f":["/sdcard/Documents/كفاية الأصول.txt"]} (5906 ms)
 ERROR: null root node returned by UiTestAutomationBridge.
+18:38:13 the save screen came after 7323 ms
+/sdcard/Documents/نتائج البحث - المسألة.pdf: 1 file pulled, 0 skipped. 86.4 MB/s (633489 bytes in 0.007s)
+18:38:15 Title:           نتائج البحث عن «المسألة» · خزانة · Creator:         خزانة · Producer:        خزانة · Pages:           25 · Page size:       594.96 x 841.92 pts (A4) · File size:       633489 bytes
+18:38:15 م َفَهِذِه‬
+                                                                                            ‫َمْسَأ َلُة اْلِكَتاِب ‪َ ،‬وَلا َيْخُلو َحاُل َما َتَعَّج َلُه ِمْن َثَلاَثِة …‬
+           ‫(علي بن محمد البغدادي الماوردي‪ ،‬الحاوي الكبير في فقه مذهب الإمام الشافعي وهو شرح مختصر المزني‪ ،‬ج‪ ،٣‬ص‪)١٦٢‬‬
+
+
+
+‫ص ‪ ٢‬من ‪٢٥‬‬                                                                                                                 ‫من نتائج البحث يف تطبيق خزانة · ‪khizanalibrary.org‬‬
+
+18:38:15 ok   the results as PDF: {"r":"{\"done\":\"حُفظ الملف: ١٠٠ نتيجة.\",\"ms\":1798396694095}","f":["/sdcard/Documents/نتائج البحث - المسألة.pdf"]} (17391 ms)
+/sdcard/Documents/المصادر والمراجع.pdf: 1 file pulled, 0 skipped. 0.1 MB/s (11756 bytes in 0.108s)
+18:38:23 Title:           المصادر والمراجع · Creator:         خزانة · Producer:        خزانة · Pages:           1 · Page size:       594.96 x 841.92 pts (A4) · File size:       11756 bytes
+18:38:23 ok   the sources as PDF: {"r":"{\"done\":\"حُفظ الملف.\",\"ms\":1798396702785}","f":["/sdcard/Documents/المصادر والمراجع.pdf"]} (7721 ms)
+18:38:23 ok   nothing is left behind: /data/data/org.khizanalibrary.app.test/cache:
+total 40
+drwxrws--x  5 u0_a209 u0_a209_cache 4096 2026-12-27 18:35 .
+drwx------ 11 u0_a209 u0_a209       4096 2026-12-27 18:35 ..
+drwx--S---  6 u0_a209 u0_a209_cache 4096 2026-12-27 18:34 WebView
+drwx--S---  3 u0_a209 u0_a209_cache 4096 2026-12-27 18:34 data
+drwx--S---  3 u0_a209 u0_a209_cache 4096 2026-12-27 18:35 picked
+
+/data/data/org.khizanalibrary.app.test/files:
+total 52
+drwxrwx--x  3 u0_a209 u0_a209 4096 2026-12-27 18:34 .
+drwx------ 11 u0_a209 u0_a209 4096 2026-12-27 18:35 ..
+-rw-------  1 u0_a209 u0_a209  572 2026-12-27 18:34 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a209 u0_a209    0 2026-12-27 18:34 generatefid.lock
+-rw-------  1 u0_a209 u0_a209   24 2026-12-27 18:34 profileInstalled
+-rw-------  1 u0_a209 u0_a209    8 2026-12-27 18:34 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a209 u0_a209 4096 2026-12-27 18:34 widgets
+
+TOTAL PSS: 198297 TOTAL RSS: 371208 TOTAL SWAP (KB): 0
+13593 (219 ms)
