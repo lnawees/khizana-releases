@@ -78,3 +78,8 @@ ok   down slowly: {"frames":123,"worst":132,"late":4,"from":0,"to":282,"back":0,
 ok   down with a flick: {"frames":196,"worst":62,"late":4,"from":282,"to":2090,"back":0,"backBy":0,"big":[]} (3404 ms)
 ok   and five more, one after the other: {"frames":488,"worst":288,"late":36,"from":2090,"to":13971,"back":0,"backBy":0,"big":[[65,205],[234,186],[238,200],[245,243]]} (11145 ms)
 ok   where: ? | مقتل الحسين م١ كتاب مقتل الحسين عليه السلام للمؤرخ الشهير لو (1884 ms)
+ok   up with flicks: nothing jumps: {"frames":605,"worst":438,"late":24,"from":13971,"to":1818,"back":0,"backBy":0,"big":[[50,416],[84,236],[164,263],[254,239],[335,342]]} (15225 ms)
+ok   at rest nothing moves: [["ولا بنون الا من أتى الله بقلب ",180],["ولا بنون الا من أتى الله بقلب ",180]] (1564 ms)
+ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (4794 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة ","share:مشاركة "] (7035 ms)
+ok   turn it by a swipe: ["? | م٦ مقتل الحسين ولا بنون الا من أتى الله بقلب سليم . وفي الخت","? | مقتل الحسين م٧ بسم الله الرحمن الرحيم ترجمة المؤلف هو : لوط "] (2329 ms)
