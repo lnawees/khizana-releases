@@ -19,3 +19,6 @@ ok   the bars there again: 1 (920 ms)
 all well
 memory: Khizana [57393]: 64-bit    Footprint: 51 MB (16384 bytes per page)     phys_footprint: 51 MB     phys_footprint_peak: 82 MB com.apple.WebKit.WebContent [57438]: 64-bit    Footprint: 85 MB (16384 bytes per page) 
 == strips
+ok   Khizana: 1 (10879 ms)
+ok   the home page: {"top":[],"foot":"82 places, 82 beside #f9fafb"} (6986 ms)
+ok   the side menu: {"top":[[61,62,"#9ca0a6","#94989f"],[62,63,"#9ca0a6","#90959b"],[64,100,"#9ca0a6","#ffffff"]],"foot":"53 places, 53 beside #9ca0a6"} (5285 ms)
