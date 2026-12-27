@@ -70,3 +70,9 @@ all well
 memory: Khizana [77839]: 64-bit    Footprint: 95 MB (16384 bytes per page)     phys_footprint: 95 MB     phys_footprint_peak: 131 MB com.apple.WebKit.WebContent [77881]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
 == sidephone
 ok   on its side: ["",{"size":[750,364],"look":"android ios phone ptr-top","wide":0,"off":[]}] (20065 ms)
+ok   the side menu: {"size":[750,220],"look":"android ios phone ptr-top find-open","wide":0,"off":[],"box":[11,47,true]} (4313 ms)
+ok   «الكتب»: {"size":[750,220],"look":"android ios phone ptr-top find-open","wide":0,"off":[],"box":[11,47,true]} (3439 ms)
+ok   «كتبي»: {"size":[750,220],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[],"box":[11,47,true]} (2278 ms)
+FAIL a book: not there: main [data-act=open] «»
+ok   its page alone: {"size":[750,364],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[]} (2355 ms)
+ok   a throw in it: {"size":[750,364],"look":"android ios phone ptr-top find-open has-fab","wide":0,"off":[]} (3099 ms)
