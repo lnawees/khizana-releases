@@ -92,3 +92,9 @@ ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zo
 ok   the sheet pulled a little and let go: true (1919 ms)
 ok   download it: 4013 ms (4013 ms)
 ok   until every book is here: [[16,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب"]] (20066 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["dialogbg:كتب المقاتل مقاتل الإمام الحسي","closedialog:إغلاق","downloads:افتح التنزيلات","closedialog:إغلاق"]} (12129 ms)
+all well
+memory: Khizana [39804]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [39839]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
+== longs
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10830 ms)
+ok   «كتبي» as covers: opens 50 | 430 203 22 14 11 13 17 14, 60 rows (1488 ms)
