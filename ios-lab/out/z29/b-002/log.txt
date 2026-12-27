@@ -44,3 +44,10 @@ ok   quranagain: [1000003442,"161496 215774","IN 1: 1123 library, count ٩ | 111
 ok   qtool: [1,"72270 87357","IN 1: 1123 library, count ١٠ | 358: 1123 qtool, count ١٠","OUT 0: 1123 qtool, count ١٠ | 106: 1123 library, count ١٠"] (15994 ms)
 ok   qtopen: ["qtool","157119 300780","IN 1: 1123 qtool, count ١٠ | 107: 1123 reader qt, count ١٠ | 206: 1123 reader qt, drawn, count ١٠ | 629: 1180 reader qt, drawn, count ١٠","OUT 1: 1180 reader qt, drawn, count ١٠ | 146: 1180 qtool, drawn, a page flies, count ١١ | 412: 1123 qtool, drawn, a page flies, count ١١ | 640: 1123 qtool, count ١١"] (16750 ms)
 ok   kifaya: [1,"55976 85446","IN 0: 1123 library, count ١١ | 324: 1123 shuruh load, 1 SHAPES, count ١١ | 560: 1123 shuruh start, count ١١","OUT 0: 1123 shuruh start, count ١١ | 84: 1123 library, count ١١"] (16034 ms)
+ok   read: ["start shrresume shrpick shroffgo shrfold shrtoc shrfold shrtoc shrfold","140030 535147","IN 0: 1123 shuruh start, count ١١ | 162: 1123 shuruh read, count ١١","OUT 1: 1123 shuruh read, count ١١ | 26 ms into the flight: it flies | 91: 1123 shuruh start, count ١٢ | 457 ms into the flight: over"] (18550 ms)
+ok   home: 1 (289 ms)
+all well
+memory: Khizana [73807]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [74231]: 64-bit    Footprint: 184 MB (16384 bytes per page) 
+== finger
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (8575 ms)
+ok   a verse of مصحف القراءات: ["reader",false] (3520 ms)
