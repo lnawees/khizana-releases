@@ -52,3 +52,12 @@ ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"pag
 ok   a flick through all the books: {"frames":383,"worst":68,"late":25,"from":0,"to":8280,"back":0,"backBy":0,"big":[]} (7058 ms)
 ok   what stands there: {"top":8280,"pics":[354,354,354,354,320,354,354,354,354,354,354,354]} (306 ms)
 all well
+memory: Khizana [29763]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 102 MB com.apple.WebKit.WebContent [29812]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
+== strips
+ok   Khizana: 1 (4495 ms)
+ok   the home page: {"top":[],"foot":[[7,8,"#f9fafb","#808285"],[12,13,"#f9fafb","#15171c"],[28,29,"#f9fafb","#4d4e52"],[30,31,"#f9fafb","#15171c"],[32,33,"#f9fafb","#15171c"],[37,38,"#f9fafb","#25262b"],[38,39,"#f9fafb","#aaacae"],[39,40,"#f9fafb","#15171c"],[58,59,"#f9fafb","#4a4c50"],[62,63,"#f9fafb","#c3c4c7"],[84,85,"#f9fafb","#15171c"],[92,93,"#f9fafb","#8a8b8f"]]} (1921 ms)
+ok   the side menu: {"top":[[20,21,"#9ca0a6","#969aa1"],[21,22,"#9ca0a6","#94989f"],[22,23,"#9ca0a6","#93979e"],[23,24,"#9ca0a6","#91959c"],[24,25,"#9ca0a6","#90949a"],[25,26,"#9ca0a6","#8f929a"],[26,100,"#9ca0a6","#ffffff"]],"foot":[[7,8,"#9ca0a6","#54585f"],[12,13,"#9ca0a6","#131720"],[20,21,"#9ca0a6","#969aa1"],[21,22,"#9ca0a6","#94989f"],[22,23,"#9ca0a6","#93979e"],[23,24,"#9ca0a6","#91959c"],[24,25,"#9ca0a6","#90949a"],[25,26,"#9ca0a6","#8f929a"],[26,100,"#9ca0a6","#ffffff"]]} (1919 ms)
+ok   «الكتب»: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (4954 ms)
+ok   a cover full screen: {"top":[],"foot":[]} (3477 ms)
+ok   and gone: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (2619 ms)
+ok   «كتبي»: {"top":[],"foot":"88 places, 88 beside #f9fafb"} (1856 ms)
