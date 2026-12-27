@@ -20,15 +20,16 @@ const WAYS = process.env.WAYS ? JSON.parse(process.env.WAYS) : { asis: '' };
 const PLACES = {
   home: `home({ ask: false }); await nap(700); scrollTo(0, 420); await nap(500);`,
   mine: `if (window.kzReal) S.books = window.kzReal; else window.kzReal = S.books; { const real = S.books; ${BOOKS} S.books = [...S.books.slice(0, 160), ...real]; } S.libView = 'covers'; act('mybooks'); await nap(1200); scrollTo(0, 1500); await nap(900);`,
+  today: `await act('adiya'); for (let i = 0; i < 40 && !document.querySelector('[data-act="adtoday"]'); i++) await nap(250); await nap(900); scrollTo(0, 9999); await nap(700);`, // (a page that scrolls sideways as a whole, opened from one scrolled down)
   all: `await act('allbooks'); for (let i = 0; i < 60 && document.querySelectorAll('main [data-kv], main [data-row]').length < 20; i++) await nap(250); await nap(700); scrollTo(0, 2400); await nap(1500);`,
 };
 export default (d) => [
   ['Khizana', async () => { await d.open(); await d.place(); await past(d); await toHome(d); return d.js('return [innerWidth, innerHeight, document.body.className]'); }],
   ...Object.entries(PLACES).filter(([p]) => !process.env.PLACES || process.env.PLACES.split(' ').includes(p)).flatMap(([p, go]) => Object.entries(WAYS).map(([k, css]) => [`${p}, come back to: ${k}`, async () => {
-    const at = await d.js(`${P} document.getElementById('kztry')?.remove(); const s = document.createElement('style'); s.id = 'kztry'; s.textContent = ${JSON.stringify(css)}; document.head.append(s); S.dialog = null; render(); ${go} const at = scrollY; await act('sources'); await nap(1200); return at`);
+    const at = await d.js(`${P} document.getElementById('kztry')?.remove(); const s = document.createElement('style'); s.id = 'kztry'; s.textContent = ${JSON.stringify(css)}; document.head.append(s); S.dialog = null; render(); ${go} const at = scrollY; ${p === 'today' ? '' : `await act('sources');`} await nap(1200); return at`);
     // («land…»: what scrolls sideways is no layer of its own for the first moments: html.kzland)
-    const f = await film(d, `late-${p}-${k}`, async () => { await d.js(`${k.startsWith('land') ? "document.documentElement.classList.add('kzland'); setTimeout(() => document.documentElement.classList.remove('kzland'), 450);" : ''} document.querySelector('[data-act="back"]').click(); return 1`); await nap(900); });
-    return [at, await d.js('return Math.round(scrollY)'), f].join(' ');
+    const f = await film(d, `late-${p}-${k}`, async () => { await d.js(`${k.startsWith('land') ? "document.documentElement.classList.add('kzland'); setTimeout(() => document.documentElement.classList.remove('kzland'), 450);" : ''} document.querySelector('[data-act="${p === 'today' ? 'adtoday' : 'back'}"]').click(); const g = window.kzG = [], t0 = performance.now(); let t = t0; requestAnimationFrame(function f() { const n = performance.now(); if (n - t > 24) g.push([Math.round(t - t0), Math.round(n - t)].join('+')); t = n; if (n - t0 < 1100) requestAnimationFrame(f); }); return 1`); await nap(1300); });
+    return `${[at, await d.js('return Math.round(scrollY)'), f].join(' ')} | long frames ${await d.js('return window.kzG.join(" ")')}`; // (when each began, and its length, ms)
   }])),
   ['as it was', async () => { await d.js(`${P} document.getElementById('kztry')?.remove(); if (window.kzReal) { S.books = window.kzReal; window.kzReal = null; } return 1`); await toHome(d); return 'home'; }],
 ];
