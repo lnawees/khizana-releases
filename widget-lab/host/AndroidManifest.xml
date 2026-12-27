@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="org.khizana.host">
+  <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="30" />
+  <queries><package android:name="org.khizanalibrary.app.test" /></queries>
+  <application android:label="Host" android:theme="@android:style/Theme.Material.Light.NoActionBar" android:debuggable="true">
+    <activity android:name=".Host" android:exported="true" android:launchMode="singleTop"><intent-filter><action android:name="android.intent.action.MAIN" /></intent-filter></activity>
+  </application>
+</manifest>

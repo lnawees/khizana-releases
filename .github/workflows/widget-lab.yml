@@ -1,0 +1,113 @@
+# WID-*: Khizana's Android widgets tried on real Android systems (branch claude/project-thread-93b66l only; a push there with
+# widget-lab/start.json changed starts it). The pictures come back into widget-lab/out/.
+name: widget-lab
+on:
+  push:
+    branches: [claude/project-thread-93b66l]
+    paths: [widget-lab/start.json]
+permissions:
+  contents: write
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    outputs:
+      apis: ${{ steps.s.outputs.apis }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: lab }
+      - id: s
+        run: |
+          echo "sha=$(jq -r .sha lab/widget-lab/start.json)" >> $GITHUB_OUTPUT
+          echo "apis=$(jq -c .apis lab/widget-lab/start.json)" >> $GITHUB_OUTPUT
+      - id: have
+        uses: actions/cache/restore@v4
+        with: { path: apk, key: "widget-apk-${{ steps.s.outputs.sha }}" }
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: actions/checkout@v4
+        with: { repository: lnawees/khizana, ref: "${{ steps.s.outputs.sha }}", token: "${{ secrets.SOURCE_TOKEN }}", path: src }
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: dtolnay/rust-toolchain@stable
+        with: { targets: x86_64-linux-android }
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: Swatinem/rust-cache@v2
+        with: { key: widget-x86, workspaces: src, save-if: true, cache-on-failure: true }
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+          key: gradle-widget-lab
+          restore-keys: gradle-
+      - if: steps.have.outputs.cache-hit != 'true'
+        name: Build the APK for the emulator's processor
+        working-directory: src/app
+        run: |
+          node -e '
+            const fs = require("fs"), f = "src-tauri/tauri.conf.json", c = JSON.parse(fs.readFileSync(f, "utf8"));
+            c.version = "9.0.0-test.1"; c.productName = "Khizana Test"; c.mainBinaryName = "KhizanaTest"; c.identifier = "org.khizanalibrary.app.test";
+            c.app.windows[0].title = "خزانة — نسخة المطوّر"; c.bundle.android = { ...(c.bundle.android || {}), versionCode: 1 };
+            fs.writeFileSync(f, JSON.stringify(c, null, 2));'
+          export NDK_HOME="$ANDROID_NDK_LATEST_HOME"
+          npm ci
+          npx tauri android init --ci
+          npx tauri icon android/icon.json
+          node android/setup.mjs
+          npx tauri android build --apk --target x86_64
+          B=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          keytool -genkeypair -keystore k.jks -storepass android -keypass android -alias k -keyalg RSA -validity 9999 -dname CN=k
+          mkdir -p ../../apk
+          $B/zipalign -f -p 4 $(ls src-tauri/gen/android/app/build/outputs/apk/universal/release/*.apk | head -1) a.apk
+          $B/apksigner sign --ks k.jks --ks-pass pass:android --out ../../apk/khizana.apk a.apk
+          ls -la ../../apk
+      - if: steps.have.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with: { path: apk, key: "widget-apk-${{ steps.s.outputs.sha }}" }
+  walk:
+    needs: android
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        api: ${{ fromJSON(needs.android.outputs.apis) }}
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: echo "sha=$(jq -r .sha widget-lab/start.json)" >> $GITHUB_ENV
+      - uses: actions/cache/restore@v4
+        with: { path: apk, key: "widget-apk-${{ env.sha }}", fail-on-cache-miss: true }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - name: The system
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+          SM=$(ls $ANDROID_HOME/cmdline-tools/*/bin/sdkmanager | tail -1)
+          IMG="system-images;android-${{ matrix.api }};google_apis;x86_64"
+          yes | $SM --licenses >/dev/null || true
+          $SM --install emulator platform-tools "$IMG" >/dev/null
+          echo no | $(dirname $SM)/avdmanager create avd -n kz -k "$IMG" -d pixel_6
+          bash widget-lab/host/build.sh
+      - name: The walk
+        run: |
+          mkdir -p out
+          ($ANDROID_HOME/emulator/emulator -avd kz -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -memory 4096 -cores 4 > out/emulator.txt 2>&1 &)
+          timeout 300 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
+          export PATH=$ANDROID_HOME/platform-tools:$PATH
+          timeout 1500 node widget-lab/walk.mjs ${{ matrix.api }} 2>&1 | tee out/walk.txt || true
+          adb logcat -d | grep -iE "khizana|AppWidget|RemoteViews|AndroidRuntime" | grep -v "chatty" | tail -400 > out/log.txt || true
+      - name: Hand back
+        if: always()
+        run: |
+          D=widget-lab/out/${{ matrix.api }}; rm -rf $D; mkdir -p $D; cp out/*.png out/*.txt $D/ 2>/dev/null || true
+          git config user.name "khizana build"; git config user.email "build@khizana.invalid"
+          git add $D; git commit -qm "widget-lab: Android ${{ matrix.api }}" || exit 0
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin ${GITHUB_REF_NAME} && git push -q origin HEAD:${GITHUB_REF_NAME} && exit 0; sleep $((i*3)); done; exit 1
