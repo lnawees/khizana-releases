@@ -6,3 +6,9 @@ khizana ae9a81f PLAT-5: the strips clear in the page's own way; an Android table
 /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == side
+ok   on its side: ["",[750,364,"touchsel android ios phone ptr-top"]] (14594 ms)
+all well
+memory: Khizana [11312]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 94 MB com.apple.WebKit.WebContent [11349]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== pressboxlog
+ok   the tool: [750,364] (10182 ms)
+ok   the box, 1: 2 1115,1159,page 0,most 1221,h 364,vv 364+0,head 56 | 24 INTO prmy {"block":"center"} at 1115-1159 by   < eval code  < eval [native code] <  lab-hook.js:23:55 | 45 160,204,page 955,most 1221,h 364,vv 364+0,head 56 | 394 touchstart 364 prmy in BODY | 430 touchend 364 prmy in BODY | 833 focusin 364 prmy in prmy | 836 click 364 prmy in prmy | 1510 resize 220  in prmy | 1512 160,204,page 955,most 1365,h 220,vv 220+0,head 56 | 1610 -57,-13,page 1028,most 1221,h 220,vv 220+73,head -17 | 1610 INTO prmy {"block":"nearest"} at -57--13 by keyboard ios.js:296:94 <  ios.js:456:129 | 1658 68,112,page 903,most 1221,h 220,vv 220+0,head 56 (6919 ms)
