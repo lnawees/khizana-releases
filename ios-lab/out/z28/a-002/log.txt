@@ -162,3 +162,4 @@ FAIL words pasted over a word at the head of a line: the spaces beside it stay: 
 ok   words pasted over a word in the middle of a line: the spaces beside it stay: ["مطلقا","قال الأستاذ إنه حجة دليل قاطع في كل حال","back in one step",[770,844,22,49],""] (6943 ms)
 ok   words pasted over a word at the end of a line: the spaces beside it stay: ["هنا","دليل قاطع الثالث دليل قاطع","back in one step",[770,844,22,49],""] (6867 ms)
 ok   two lines pasted at the end: ["ثم",["p:دليل قاطع <u><b>الثالث</b></u> هنا سطر ملصق أول start","p:سطر ملصق ثان start"]] (5686 ms)
+ok   lines by the English keyboard's own return key: ["delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b",[true,true,true],7] (25731 ms)
