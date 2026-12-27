@@ -80,3 +80,7 @@ FAIL «Aa»: not there: [data-menu=raa] «»
 FAIL a page to go to: page: null is not an object (evaluating 'r.part') gotodlg@tauri://localhost/js/actions.js:863:89
 @
 FAIL words looked for: not there: [data-search=all] «»
+FAIL the windows: not there: .ab-wins «»
+ok   the tools: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (5810 ms)
+ok   the prayers: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (5319 ms)
+ok   the settings: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (3823 ms)
