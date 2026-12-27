@@ -35,3 +35,13 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == first
 ok   opens: 11643 ms (11643 ms)
 ok   place: {"y":32,"x":0,"width":820,"height":1123} (878 ms)
+ok   first screen: 1 (2165 ms)
+ok   name box: {"h":811,"zoom":1,"active":"INPUT","top":0,"box":{"x":188,"y":320.4375,"width":444,"height":44,"top":320.4375,"right":632,"bottom":364.4375,"left":188}} (7164 ms)
+ok   type: قارئ (1755 ms)
+ok   go on: {"still":false,"ev":["touchstart@198 welname","touchend@227 welname","mousemove@771 welname y355","mousedown@773 welname y355","focusin@784 welname","mouseup@788 welname y355","click@789 welname y355","resize@2177 811","dom@8135 2","touchstart@9096 welgo","touchend@9165 welgo","mousemove@9169 welgo y767","mousedown@9170 welgo y767","change@9171 welname","focusout@9171 welname","mouseup@9172 welgo y767","click@9172 welgo y767","dom@9190 35","resize@9309 1123","dom@9948 37","dom@10332 1","dom@10336 2","dom@10336 2","dom@10336 1","dom@10336 1","dom@10336 1","dom@10336 2","dom@10336 1","dom@10336 1","dom@10337 1","dom@10337 1","dom@10337 1","dom@10426 1"]} (1526 ms)
+ok   the home page and its first line: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["BUTTON:تخطَّ","BUTTON:التالي"]} (2445 ms)
+ok   the lines one by one: ["ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي ","ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. ١ من ٣ تخطَّ التالي "] (7745 ms)
+ok   the system asks, after them: [true,"“⁨مكتبة خزانة⁩” Would Like to Send You Notifications\nNotifications may include alerts, sounds, and icon badges. These can be configured in Settings."] (4630 ms)
+all well
+memory: Khizana [94804]: 64-bit    Footprint: 111 MB (16384 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [94843]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+== placebeside
