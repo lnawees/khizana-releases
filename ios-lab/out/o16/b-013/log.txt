@@ -78,3 +78,9 @@ ok   turn it by a swipe: ["? | 2 كتاب معه نسخته Page 2, line 1: ever
 ok   three more, quickly: ٦ / ٤٠ | 6 كتاب معه نسخته Page 6, line 1: every letter of it as sharp (4471 ms)
 ok   a swipe taken back: stays (2390 ms)
 FAIL hold a word: no word in sight
+FAIL copy: not there: .selbar button «نسخ»
+ok   the choice goes by a tap: {"s":"","bar":0} (1187 ms)
+ok   back to one long page: ? | كتاب معه نسخته 33 Page 33, line 1: every letter of it as sha (6681 ms)
+3 failed
+memory: Khizana [8578]: 64-bit    Footprint: 91 MB (4096 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [8667]: 64-bit    Footprint: 75 MB (4096 bytes per page) 
+== wins
