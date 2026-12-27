@@ -1,0 +1,11 @@
+less motion: true less glass: true more contrast: false not by colour: false
+com.apple.universalaccess:
+    reduceMotion = 1;    reduceTransparency = 1;
+
+com.apple.Accessibility:
+    EnhancedBackgroundContrastEnabled = 1;    ReduceMotionEnabled = 1;
+
+2026-12-27 00:28:38.371 defaults[10000:1328663] 
+Domain /Library/Preferences/com.apple.universalaccess does not exist
+written: 0
+written: 0
