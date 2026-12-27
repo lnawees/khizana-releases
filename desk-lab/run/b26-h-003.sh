@@ -6,6 +6,7 @@ now() { echo "$1: $(echo 'const { S } = await import("/js/state.js"); return [S.
 at() { echo "const e = [...document.querySelectorAll(\`$1\`)].find((x) => { const r = x.getBoundingClientRect(); return r.width && r.top > 40 && r.top < innerHeight - 20 }), r = e?.getBoundingClientRect(); return r ? Math.round(r.x + r.width / 2) + ' ' + Math.round(r.y + r.height / 2) : 'none'" | page; }
 press() { local p; p=$(at "$1"); [ "$p" = none ] && { echo "nothing there: $1"; return 1; }; set -- $p; hand click $1 $(($2 + 31)); }
 for i in $(seq 200); do [ -e "$DESK/app-31/Khizana.app/Contents/_CodeSignature/CodeResources" ] && break; sleep 3; done
+[ -x "$DESK/screen" ] || swiftc -O -o "$DESK/screen" "$TOOLS/mac/screen.swift" 2>&1 | grep error; "$DESK/screen" 1920 1080; sleep 1
 APP="$DESK/app-31/Khizana.app"; ear; down; sleep 1; mkdir -p "$DESK/aside3"
 for d in "Library/Application Support/Khizana" "Library/Application Support/org.khizanalibrary.app" Library/WebKit Library/Preferences/org.khizanalibrary.app.plist; do [ -e "$BOX/$d" ] && mv "$BOX/$d" "$DESK/aside3/$(basename "$d")-$RANDOM" && echo "put aside: $d"; done; killall cfprefsd 2>/dev/null; sleep 1
 up; sleep 2; osascript -e 'tell application "System Events" to tell process "Khizana" to set frontmost to true' > /dev/null; win; place 1440 860; sleep 1; now "opened for the first time"; shot 1-first
