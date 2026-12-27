@@ -114,3 +114,10 @@ memory: Khizana [44254]: 64-bit    Footprint: 104 MB (4096 bytes per page)     p
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (24389 ms)
 ok   read at once: [633,["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],[]] (6505 ms)
 ok   its pages turned: [["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],20,20,21,22] (11684 ms)
+ok   a tap: the bars: [["reader",22,"٢٣ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٢٣ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة "]] (2760 ms)
+ok   a verse held: {"menus":[],"sel":"وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ "} (3782 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ١٤٩ على هذه الآية ١٥ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد ال"],"sel":""}] (5470 ms)
+ok   back: ["reader",22,"٢٣ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"] (3393 ms)
+all well
+memory: Khizana [48450]: 64-bit    Footprint: 150 MB (4096 bytes per page)     phys_footprint: 150 MB     phys_footprint_peak: 156 MB com.apple.WebKit.WebContent [48512]: 64-bit    Footprint: 134 MB (4096 bytes per page) 
+== tools
