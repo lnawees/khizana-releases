@@ -9,3 +9,5 @@ pressed اختر مجلداً…
 == /Users/runner/مكتبتي: ["/Users/runner/مكتبتي",{"base_read_ms":0.29342700000000005,"base_save_ms":3.672225,"dir":"/Users/runner/مكتبتي/Khizana","external":false,"free":107850772480,"fs":"apfs","home":false,"kind":"fixed","need":90899981,"read_ms":0.275983,"save_ms":4.909822999999999,"seek":null,"size":52132318,"slow":false,"what":"library"},"قرص سريع. فيه ١٠٠ غ.ب فارغة. لن تتغيّر سرعة خزانة. ","on"]
 pressed انقل المكتبة
 was 24378
+Exception ignored while flushing sys.stdout:
+BrokenPipeError: [Errno 32] Broken pipe
