@@ -9,3 +9,55 @@ ok   a throw in it: {"size":[750,364],"look":"android ios phone fixed bover","wi
 ok   «Aa»: {"size":[750,364],"look":"android ios phone fixed bover mbars","wide":0,"off":[]} (10843 ms)
 ok   a page to go to: {"size":[750,220],"look":"android ios phone fixed bover mbars","wide":0,"off":[],"box":[110,154,true]} (5007 ms)
 ok   words looked for: [{"size":[750,220],"look":"android ios phone ptr-top find-open","wide":0,"off":[],"box":[11,47,true]},{"size":[750,364],"look":"android ios phone","wide":0,"off":[]}] (9956 ms)
+ok   the windows: {"size":[750,364],"look":"android ios phone ptr-top","wide":0,"off":[]} (3970 ms)
+ok   the tools: {"size":[750,364],"look":"android ios phone","wide":0,"off":[]} (2019 ms)
+ok   the prayers: {"size":[750,364],"look":"android ios phone","wide":0,"off":[]} (2901 ms)
+ok   the settings: {"size":[750,364],"look":"android ios phone","wide":0,"off":[]} (1619 ms)
+ok   upright again: ["",{"size":[402,778],"look":"android ios phone ptr-top","wide":0,"off":[]}] (4345 ms)
+all well
+memory: Khizana [38662]: 64-bit    Footprint: 133 MB (16384 bytes per page)     phys_footprint: 133 MB     phys_footprint_peak: 146 MB com.apple.WebKit.WebContent [38665]: 64-bit    Footprint: 157 MB (16384 bytes per page) 
+04:53:08.809 ["resize","750x364"]
+04:53:21.057 ["resize","402x778"]
+04:53:25.474 ["resize","750x364"]
+04:53:34.717 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","750x364 screen 402x874 dpr 3 vv 1","visible","null"]
+04:53:36.686 ["resize","402x778"]
+04:53:47.406 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:54:20.633 ["resize","402x504"]
+04:54:21.738 ["resize","402x599"]
+04:54:45.471 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:55:08.722 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:56:30.714 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:01:05.710 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:01:19.590 ["hidden","402x778","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الإعدادات\",\"by\":\"\",\"group\":null,\"go\":[\"settings\",\"\",null,\"gear\"],\"y\":2007}],\"cur\":0,\"groups\":[]}"]
+05:01:29.895 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الإعدادات\",\"by\":\"\",\"group\":null,\"go\":[\"settings\",\"\",null,\"gear\"],\"y\":2007}],\"cur\":0,\"groups\":[]}"]
+05:01:37.413 ["hidden","402x778","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"كتبي\",\"by\":\"\",\"group\":null,\"lib\":1}],\"cur\":0,\"groups\":[]}"]
+05:01:43.233 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"كتبي\",\"by\":\"\",\"group\":null,\"lib\":1}],\"cur\":0,\"groups\":[]}"]
+05:01:50.802 ["hidden","402x778","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الأدوات العلمية\",\"by\":\"\",\"group\":null,\"go\":[\"soon\",\"tools\",null,\"tools\"]}],\"cur\":0,\"groups\":[]}"]
+05:01:57.122 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"الأدوات العلمية\",\"by\":\"\",\"group\":null,\"go\":[\"soon\",\"tools\",null,\"tools\"]}],\"cur\":0,\"groups\":[]}"]
+05:02:07.797 ["hidden","402x778","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"بحث: الصلاة\",\"by\":\"\",\"group\":null,\"q\":\"الصلاة\",\"y\":1556}],\"cur\":0,\"groups\":[]}"]
+05:02:12.219 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347659393,\"list\":[{\"at\":null,\"ad\":null,\"title\":\"بحث: الصلاة\",\"by\":\"\",\"group\":null,\"q\":\"الصلاة\",\"y\":1556}],\"cur\":0,\"groups\":[]}"]
+05:02:48.488 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:03:01.514 ["hidden","402x778","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,2,582,{\"w\":402,\"head\":false,\"page\":\"2\",\"k\":\"o\",\"o\":607,\"y\":28.46875}],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:03:08.095 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,2,582,{\"w\":402,\"head\":false,\"page\":\"2\",\"k\":\"o\",\"o\":607,\"y\":28.46875}],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:03:19.443 ["hidden","402x778","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,5,274,{\"w\":402,\"head\":false,\"page\":\"5\",\"k\":\"o\",\"o\":193,\"y\":23.765625}],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:03:25.492 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,5,274,{\"w\":402,\"head\":false,\"page\":\"5\",\"k\":\"o\",\"o\":193,\"y\":23.765625}],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,12],\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:03:48.193 ["hidden","402x778","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,5,274,{\"w\":402,\"head\":false,\"page\":\"5\",\"k\":\"o\",\"o\":193,\"y\":23.765625}],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\":0,\"seek\":false},\"y\":5375,\"n\":4,\"dy\":-344.59375},\"title\":\"دعاء كميل\",\"by\":\"\","]
+05:03:54.281 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,5,274,{\"w\":402,\"head\":false,\"page\":\"5\",\"k\":\"o\",\"o\":193,\"y\":23.765625}],\"ad\":null,\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":null,\"ad\":{\"ad\":{\"at\":\"text\",\"step\":0,\"k\":\"\",\"side\":0,\"id\":\"m126.4\",\"from\":null,\"q\":\"\",\"open\":{},\"on\":{},\"leaf\":0,\"hit\":null,\"ann\
+05:04:09.970 ["hidden","402x778","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,5,274,{\"w\":402,\"head\":false,\"page\":\"5\",\"k\":\"o\",\"o\":193,\"y\":23.765625}],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-60,{\"w\":402,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":117.15625}],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":1,\"groups\":[]}"]
+05:04:16.647 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347764368,\"list\":[{\"at\":[9,0,5,274,{\"w\":402,\"head\":false,\"page\":\"5\",\"k\":\"o\",\"o\":193,\"y\":23.765625}],\"title\":\"اصول البحث\",\"by\":\"الشيخ عبد الهادي الفضلي\",\"group\":null},{\"at\":[1,0,7,-60,{\"w\":402,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":117.15625}],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":nu
+05:04:23.575 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:04:32.507 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:04:40.568 ["hidden","402x778","{\"run\":1798347868480,\"list\":[{\"at\":[1,0,7,-60,{\"w\":402,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":117.15625}],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:04:46.628 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","{\"run\":1798347868480,\"list\":[{\"at\":[1,0,7,-60,{\"w\":402,\"head\":false,\"page\":\"7\",\"k\":\"o\",\"o\":0,\"y\":117.15625}],\"ad\":null,\"title\":\"اللهوف في قتلى الطفوف\",\"by\":\"السيد ابن طاووس\",\"group\":null}],\"cur\":0,\"groups\":[]}"]
+05:04:58.595 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+05:05:01.654 ["resize","750x364"]
+05:05:33.938 ["resize","750x220"]
+05:05:37.359 ["resize","750x364"]
+05:05:39.451 ["resize","750x220"]
+05:05:41.733 ["resize","750x364"]
+05:05:59.770 ["resize","402x778"]
+== side
+ok   on its side: ["",[750,364,"touchsel android ios phone ptr-top"]] (8888 ms)
+all well
+memory: Khizana [42570]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 105 MB com.apple.WebKit.WebContent [42574]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
+== pressbox
