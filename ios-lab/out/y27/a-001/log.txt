@@ -160,3 +160,41 @@ ok   the other way chosen in the book over it, and back: {"view":"reader","id":7
      {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":true,"n":13,"w":820,"whole":false} (24983 ms)
 ok   chosen again in it: the words stay: {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":true,"n":13,"w":820,"whole":false}
      {"view":"reader","id":7,"read":42,"page":42,"o":51,"y":107,"flow":false,"n":1,"w":820,"whole":false} (3774 ms)
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","id":7,"read":33,"page":33,"o":47,"y":64,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":38,"view":"reader","id":7,"read":33,"page":33,"y":203,"flow":true,"n":8,"w":1180,"whole":false}
+     {"o":47,"view":"reader","id":7,"read":33,"page":33,"y":64,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":38,"view":"reader","id":7,"read":33,"page":33,"y":203,"flow":true,"n":8,"w":1180,"whole":false}
+     {"o":47,"view":"reader","id":7,"read":33,"page":33,"y":64,"flow":false,"n":1,"w":820,"whole":true}
+     {"view":"reader","id":7,"read":33,"page":33,"o":47,"y":118,"flow":true,"n":13,"w":820,"whole":false} (29186 ms)
+ok   home: {"view":"library","id":7,"read":33,"page":null,"y":null,"flow":true,"n":0,"w":820,"whole":false} (1474 ms)
+all well
+memory: Khizana [66209]: 64-bit    Footprint: 76 MB (16384 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 91 MB com.apple.WebKit.WebContent [66646]: 64-bit    Footprint: 152 MB (16384 bytes per page) 
+04:08:08.928 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:08:31.893 ["resize","820x811"]
+04:08:37.764 ["resize","820x1123"]
+04:09:11.246 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:09:12.318 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:10:45.149 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:11:54.646 ["resize","820x811"]
+04:11:59.634 ["resize","820x1123"]
+04:12:13.198 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:12:25.595 ["resize","1180x763"]
+04:12:31.278 ["resize","820x1123"]
+04:12:51.782 ["resize","1180x763"]
+04:12:58.621 ["resize","820x1123"]
+04:13:18.390 ["resize","1180x763"]
+04:13:24.563 ["resize","820x1123"]
+04:13:36.796 ["resize","1180x763"]
+04:13:44.346 ["resize","820x1123"]
+04:14:01.923 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:16:54.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+04:19:32.817 ["resize","820x1148"]
+04:19:36.202 ["resize","1180x763"]
+04:19:42.587 ["resize","820x1123"]
+04:19:42.846 ["resize","820x1123"]
+04:19:46.649 ["resize","1180x763"]
+04:19:52.410 ["resize","820x1123"]
+04:19:52.688 ["resize","820x1123"]
+04:19:56.261 ["resize","820x1123"]
+== placebeside
