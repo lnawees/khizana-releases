@@ -1,0 +1,7 @@
+2026-12-27 10:00:17.153 simctl[45819:790811] Logging connection interrupted: <OS_xpc_error: <dictionary: 0x1ee9e5f18> { count = 1, transaction: 0, voucher = 0x0, contents =
+	"XPCErrorDescription" => <string: 0x1ee9e6080> { string cache = 0x0, length = 22, contents = "Connection interrupted" }
+}>
+2026-12-27 10:00:17.154 simctl[45819:790830] CoreSimulatorService connection interrupted.  Resubscribing to notifications.
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
+Error returned in reply from CoreSimulatorService: Connection interrupted
+Software caused connection abort
