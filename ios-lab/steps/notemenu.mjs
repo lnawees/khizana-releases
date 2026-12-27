@@ -9,27 +9,35 @@ const HTML = `return [...document.querySelectorAll('.ned > .nb')].map((b) => b.d
 const KEY = 'element-6066-11e4-a52e-4f735466cecf';
 const seek = async (d, pred) => (await d.ask('POST', `${d.s}/elements`, { using: 'predicate string', value: pred })).value.map((v) => v[KEY] || v.ELEMENT);
 const what = async (d, id) => { const g = async (k) => (await d.ask('GET', `${d.s}/element/${id}/attribute/${k}`)).value; return { t: await g('type'), l: await g('label'), n: await g('name') }; };
-/** The first thing of the system's own with one of these names, pressed by a finger. */
-const sys = async (d, words, ms = 4000) => {
-  const w = words.map((x) => `"${x}"`).join(','), pred = `type IN {"XCUIElementTypeMenuItem","XCUIElementTypeButton","XCUIElementTypeKey"} AND (label IN {${w}} OR name IN {${w}}) AND visible == 1`;
-  for (const end = Date.now() + ms; Date.now() < end; await nap(200)) {
-    const [id] = await seek(d, pred).catch(() => []); if (!id) continue;
-    const r = (await d.ask('GET', `${d.s}/element/${id}/rect`)).value; await d.fingers([{ type: 'pointerMove', duration: 0, origin: 'viewport', x: r.x + r.width / 2, y: r.y + r.height / 2 }, { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }]);
+/** The first thing of the system's own with one of these names, pressed by a finger. `under`: only what stands lower than that (the keyboard's: the
+ *  note's own bar has «عريض» and «تسطير» too); `type`: of that kind alone. */
+const sys = async (d, words, ms = 4000, { under = 0, type = '' } = {}) => {
+  const w = words.map((x) => `"${x}"`).join(','), pred = `type IN {${type ? `"${type}"` : '"XCUIElementTypeMenuItem","XCUIElementTypeButton","XCUIElementTypeKey"'}} AND (label IN {${w}} OR name IN {${w}}) AND visible == 1`;
+  for (const end = Date.now() + ms; Date.now() < end; await nap(200)) for (const id of await seek(d, pred).catch(() => [])) {
+    const r = (await d.ask('GET', `${d.s}/element/${id}/rect`)).value; if (r.y < under) continue; await poke(d, r.x + r.width / 2, r.y + r.height / 2);
     return [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)];
   }
   return null;
 };
+/** A finger at a place of the screen (not of the page). */
+const poke = (d, x, y) => d.fingers([{ type: 'pointerMove', duration: 0, origin: 'viewport', x, y }, { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }]);
+const NAMES = { Bold: ['Bold', 'غامق', 'أسود عريض', 'عريض'], Underline: ['Underline', 'تسطير', 'تحته خط', 'خط سفلي'], Italic: ['Italic', 'مائل'], Format: ['Format', 'BIU', 'التنسيق', 'تنسيق', 'تنسيق النص'], Paste: ['Paste', 'لصق'], Undo: ['Undo', 'تراجع'] };
+const ITEM = { type: 'XCUIElementTypeMenuItem' };
 const names = async (d, type) => { const out = []; for (const id of (await seek(d, `type == "${type}" AND visible == 1`)).slice(0, 40)) out.push((await what(d, id)).l); return out; };
 /** A word of the note chosen by two taps. */
 const choose = async (d, word) => {
   const p = await d.js(`for (const b of document.querySelectorAll('.ned > .nb')) { const w = document.createTreeWalker(b, 4); for (let n; (n = w.nextNode());) { const i = n.data.indexOf(${JSON.stringify(word)}); if (i < 0) continue; const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + ${word.length}); const q = r.getBoundingClientRect(); return [q.x + q.width / 2, q.y + q.height / 2]; } } return null`);
   if (!p) throw new Error(`«${word}» is not in the note`); await d.dtap(p[0], p[1]); await nap(1100); return d.js('return getSelection().toString()');
 };
-/** «Bold» or «Underline» of the menu over what is chosen: in it at once, or under «Format», or past its first page. */
+/** «Bold» or «Underline» of the menu over what is chosen: in it at once, or under «Format», or past its first page (the round button at its end). */
 const menu = async (d, name) => {
-  let way = []; if (await sys(d, [name], 700)) return name;
-  if (!await sys(d, ['Format', 'BIU', 'تنسيق'], 700)) { if (await sys(d, ['Show more items', 'Forward', 'Next', 'More'], 1500)) { way.push('more'); await nap(700); } if (!await sys(d, ['Format', 'BIU', 'تنسيق'], 2500)) return `no «Format»: ${(await names(d, 'XCUIElementTypeMenuItem')).join(', ')}`; }
-  way.push('Format'); await nap(800); return await sys(d, [name], 2500) ? [...way, name].join(' > ') : `no «${name}»: ${(await names(d, 'XCUIElementTypeMenuItem')).join(', ')}`;
+  const way = []; if (await sys(d, NAMES[name], 600, ITEM)) return name;
+  if (!await sys(d, NAMES.Format, 600, ITEM)) {
+    const ids = await seek(d, 'type == "XCUIElementTypeMenuItem" AND visible == 1'), rs = []; for (const id of ids) rs.push((await d.ask('GET', `${d.s}/element/${id}/rect`)).value);
+    if (!rs.length) return 'no menu'; const left = Math.min(...rs.map((r) => r.x)), r = rs.find((x) => x.x === left); await poke(d, left - 26, r.y + r.height / 2); way.push('more'); await nap(1100); way.push((await names(d, 'XCUIElementTypeMenuItem')).join(', '));
+    if (await sys(d, NAMES[name], 600, ITEM)) return [...way, name].join(' > '); if (!await sys(d, NAMES.Format, 2500, ITEM)) return `no «Format»: ${way.join(' > ')}`;
+  }
+  way.push('Format'); await nap(1000); return await sys(d, NAMES[name], 2500, ITEM) ? [...way, name].join(' > ') : `no «${name}»: ${way.join(' > ')}: ${(await names(d, 'XCUIElementTypeMenuItem')).join(', ')}`;
 };
 const end = `const l = [...document.querySelectorAll('.ned > .nb')].at(-1), r = document.createRange(); r.selectNodeContents(l); r.collapse(false); const s = getSelection(); s.removeAllRanges(); s.addRange(r); return l.textContent`;
 export default (d) => [
@@ -39,17 +47,18 @@ export default (d) => [
   ['«Underline» of it', async () => { const c = await choose(d, 'مطلقا'); const m = await menu(d, 'Underline'); await nap(900); const h = await d.js(HTML); if (!/<u>\s*مطلقا\s*<\/u>/.test(h[1])) throw new Error(`${m} | chosen «${c}» | ${h[1]}`); return [m, c, h[1]]; }],
   ['«Italic» of it: a note has none', async () => { const c = await choose(d, 'الأستاذ'); const m = await menu(d, 'Italic'); await nap(900); const h = await d.js(HTML); if (/<i|<em|italic/.test(h[1])) throw new Error(`${m} | chosen «${c}» | ${h[1]}`); return [m, c, h[1]]; }],
   ['the buttons over an iPad\'s keyboard', async () => {
-    if (d.kind !== 'pad') return 'none on an iPhone'; const out = [(await names(d, 'XCUIElementTypeButton')).filter((x) => /bold|italic|underline|undo|redo|paste/i.test(x || ''))];
-    await choose(d, 'الثالث'); for (const [n, re] of [['Bold', /<b>/], ['Underline', /<u>/]]) { const at = await sys(d, [n], 2500); await nap(800); const h = (await d.js(HTML)).at(-1); out.push([n, at, h]); if (at && !re.test(h)) throw new Error(JSON.stringify(out)); }
+    if (d.kind !== 'pad') return 'none on an iPhone'; const h0 = await d.js('return innerHeight') + d.off.y, low = [];
+    for (const id of await seek(d, 'type == "XCUIElementTypeButton" AND visible == 1')) { const r = (await d.ask('GET', `${d.s}/element/${id}/rect`)).value; if (r.y >= h0 - 4) low.push(`${(await what(d, id)).l}@${Math.round(r.x)}`); }
+    const out = [low]; await choose(d, 'الثالث'); for (const [n, re] of [['Bold', /<b>/], ['Underline', /<u>/]]) { const at = await sys(d, NAMES[n], 2500, { under: h0 - 4 }); await nap(800); const h = (await d.js(HTML)).at(-1); out.push([n, at, h]); if (at && !re.test(h)) throw new Error(JSON.stringify(out)); }
     return out;
   }],
   ['words pasted over chosen ones', async () => {
-    execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'دليل قاطع', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); const c = await choose(d, 'السطر'); let m = await sys(d, ['Paste', 'لصق'], 2500); if (!m) { await sys(d, ['Show more items', 'Forward', 'Next'], 1500); await nap(600); m = await sys(d, ['Paste', 'لصق'], 2000); } await nap(1000); await d.allow(1200).catch(() => {});
+    execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'دليل قاطع', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); const c = await choose(d, 'السطر'); const m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
     const h = await d.js(HTML); if (!h.join().includes('دليل قاطع')) throw new Error(`${m} | chosen «${c}» | ${h.join(' ¦ ')}`); return [c, h.at(-1)];
   }],
   ['two lines pasted at the end', async () => {
-    execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'سطر ملصق أول\nسطر ملصق ثان', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); await d.js(end); await d.type(' ثم'); await nap(300); const c = await choose(d, 'ثم'); const m = await sys(d, ['Paste', 'لصق'], 3000); await nap(1000); await d.allow(1200).catch(() => {});
-    const h = await d.js(HTML); return [m && 'pasted', c, h.slice(2)];
+    execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'سطر ملصق أول\nسطر ملصق ثان', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); await d.js(end); await d.type(' ثم'); await nap(300); const c = await choose(d, 'ثم'); const m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
+    const h = await d.js(HTML); if (!m || !h.some((x) => x.includes('ملصق ثان'))) throw new Error(`${m} ${h.join(' ¦ ')}`); return [c, h.slice(2)];
   }],
   ['lines by the English keyboard\'s own return key', async () => {
     await d.js(end); await nap(300); const keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 90), out = [];
@@ -62,7 +71,7 @@ export default (d) => [
     const h = await d.js(HTML), off = h.filter((x) => !/ (right|start)$/.test(x)); await d.shot('menu-arabic'); out.push(h.slice(-3)); if (off.length) throw new Error(off.join(' ¦ ')); return out;
   }],
   ['undo by the system', async () => {
-    const was = (await d.js(HTML)).join('|'); const at = d.kind === 'pad' ? await sys(d, ['Undo', 'تراجع'], 2500) : null; await nap(900); const now = (await d.js(HTML)).join('|'); return [at, was === now ? 'nothing changed' : now.slice(-160)];
+    const was = (await d.js(HTML)).join('|'); const at = d.kind === 'pad' ? await sys(d, NAMES.Undo, 2500, { under: 300 }) : null; await nap(900); const now = (await d.js(HTML)).join('|'); return [at, was === now ? 'nothing changed' : now.slice(-160)];
   }],
   ['as it was', async () => { await d.js('document.activeElement?.blur(); return 1'); await nap(900); return d.js(`${P} const l = (await api('mynotes').catch(() => null)) || S.notes; const mine = (l?.notes || []).filter((n) => /درس اليوم/.test(n.title || JSON.stringify(n))); for (const n of mine) await api('mynote_delete', { uid: n.uid }); await api('mynotes_empty').catch(() => {}); S.notes = null; await act('home').catch(() => {}); return mine.length`); }],
 ];
