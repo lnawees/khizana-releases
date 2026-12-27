@@ -257,3 +257,10 @@ memory: Khizana [89828]: 64-bit    Footprint: 100 MB (16384 bytes per page)     
 ok   a book: 462 (11181 ms)
 ok   in the middle: ["هذا",200,{"s":"هذا","bar":1,"cls":"touchsel paper-grey android ios phone fixed bover sel-live sel-page"},""] (4044 ms)
 ok   into it: {"s":"هذا","bar":1,"cls":"touchsel paper-grey android ios phone fixed bover sel-live sel-page"} (4625 ms)
+ok   in the middle, the page alone: ["خيرا",233,{"s":"خيرا","bar":1,"cls":"touchsel paper-grey android ios phone fixed bover sel-live sel-page"},""] (3841 ms)
+ok   near the edge: ["كان",358,{"s":"كان","bar":1,"cls":"touchsel paper-grey android ios phone fixed bover sel-live sel-page"},""] (3951 ms)
+ok   at the edge: ["وبدأهم",380,{"s":"وبدأهم","bar":1,"cls":"touchsel paper-grey android ios phone fixed bover sel-live sel-page"},""] (3952 ms)
+ok   in the middle again: ["خيرا",233,{"s":"خيرا","bar":1,"cls":"touchsel paper-grey android ios phone fixed bover sel-live sel-page"},""] (4245 ms)
+all well
+memory: Khizana [94321]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [94381]: 64-bit    Footprint: 109 MB (16384 bytes per page) 
+== press
