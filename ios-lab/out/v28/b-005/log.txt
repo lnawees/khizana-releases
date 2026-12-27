@@ -276,3 +276,8 @@ ok   turned upright: the same words: [["عليهمالسلاموهذامنقِب
 ok   and back on its side: ["عليهمالسلاموهذامنقِبَلبعضالع",32,1180] (5283 ms)
 ok   upright again: ["عليهمالسلاموهذامنقِبَلبعضالع",32,820] (3981 ms)
 ok   scrolled on, and turned again: [["دخلعلىجماعةممّنليسلهمقوّةفيا",34,820],["دخلعلىجماعةممّنليسلهمقوّةفيا",65,1180]] (9737 ms)
+ok   left upright: [820,1123] (5054 ms)
+all well
+memory: Khizana [78647]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [78734]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+== turnglide
+ok   a book: [820,1123] (16788 ms)
