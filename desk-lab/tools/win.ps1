@@ -23,6 +23,18 @@ public static class Win {
   public static void Click(int x, int y) { SetCursorPos(x, y); Thread.Sleep(120); mouse_event(2, 0, 0, 0, IntPtr.Zero); Thread.Sleep(60); mouse_event(4, 0, 0, 0, IntPtr.Zero); }
   [DllImport("user32.dll")] static extern void keybd_event(byte v, byte s, uint f, IntPtr e);
   public static void WithWin(char c) { keybd_event(0x5B, 0, 0, IntPtr.Zero); Thread.Sleep(60); keybd_event((byte)char.ToUpper(c), 0, 0, IntPtr.Zero); Thread.Sleep(60); keybd_event((byte)char.ToUpper(c), 0, 2, IntPtr.Zero); keybd_event(0x5B, 0, 2, IntPtr.Zero); }
+  [DllImport("user32.dll")] static extern uint MapVirtualKey(uint c, uint t);
+  // «ctrl+shift+t» as a keyboard sends it: each key with its place too (SendKeys gives the letter alone)
+  public static void Hard(string keys) {
+    var all = new System.Collections.Generic.List<byte>();
+    foreach (string k in keys.Split('+')) switch (k) {
+      case "ctrl": all.Add(0x11); break; case "shift": all.Add(0x10); break; case "alt": all.Add(0x12); break; case "tab": all.Add(9); break; case "esc": all.Add(0x1B); break;
+      case "enter": all.Add(0x0D); break; case "left": all.Add(0x25); break; case "right": all.Add(0x27); break; case "back": all.Add(8); break;
+      default: all.Add(k.Length > 1 && k[0] == 'f' ? (byte)(0x6F + int.Parse(k.Substring(1))) : (byte)char.ToUpper(k[0])); break; }
+    foreach (byte v in all) { keybd_event(v, (byte)MapVirtualKey(v, 0), v >= 0x25 && v <= 0x28 ? 1u : 0u, IntPtr.Zero); Thread.Sleep(40); }
+    all.Reverse();
+    foreach (byte v in all) { keybd_event(v, (byte)MapVirtualKey(v, 0), (v >= 0x25 && v <= 0x28 ? 1u : 0u) | 2u, IntPtr.Zero); Thread.Sleep(20); }
+  }
   public static void Type(string s) { foreach (char c in s) { var i = new INPUT[2]; i[0].type = i[1].type = 1; i[0].ki.scan = i[1].ki.scan = c; i[0].ki.flags = 4; i[1].ki.flags = 6; SendInput(2, i, Marshal.SizeOf(typeof(INPUT))); Thread.Sleep(25); } }
 }
 '@
@@ -77,6 +89,7 @@ switch ($Step) {
   }
   'click' { [Win]::Click([int]$A, [int]$B); Start-Sleep -Milliseconds 400; Say "clicked $A,$B" }
   'type' { [Win]::Type($A); Start-Sleep -Milliseconds 300; Say "typed" }
+  'hard' { [Win]::Hard($A); Start-Sleep -Milliseconds 300; Say "keyboard $A" }
   'key' { [System.Windows.Forms.SendKeys]::SendWait($A); Start-Sleep -Milliseconds 300; Say "key $A" }
   'port' {
     # the web view's port for tools, by Windows' own setting for it (Khizana itself lets no one open it, PROT-14)
