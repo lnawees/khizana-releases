@@ -1,1 +1,131 @@
 === 61226 Khizana   0.0 294336   0:49.37
+    +                         520 __CFRunLoopServiceMachPort  (in CoreFoundation) + 156  [0x180455c04]
+    +                           520 mach_msg  (in libsystem_kernel.dylib) + 20  [0x1071e4ed8]
+    +                             520 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x1071ecc28]
+    +                               520 mach_msg2_internal  (in libsystem_kernel.dylib) + 72  [0x1071f5f44]
+    +                                 520 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x1071e4b70]
+    520 Thread_789937
+    + 520 thread_start  (in libsystem_pthread.dylib) + 8  [0x10741d998]
+    +   520 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1074225ac]
+    +     520 ???  (in Khizana)  load address 0x104f78000 + 0x115cb4c  [0x1060d4b4c]
+    +       520 ???  (in Khizana)  load address 0x104f78000 + 0x14bcb4  [0x1050c3cb4]
+    +         520 ???  (in Khizana)  load address 0x104f78000 + 0x3eb04  [0x104fb6b04]
+    +           520 ???  (in Khizana)  load address 0x104f78000 + 0x1b0f00  [0x105128f00]
+    +             520 ???  (in Khizana)  load address 0x104f78000 + 0x1158260  [0x1060d0260]
+    +               520 nanosleep  (in libsystem_c.dylib) + 216  [0x1801b29cc]
+    +                 520 __semwait_signal  (in libsystem_kernel.dylib) + 8  [0x1071e7e44]
+    520 Thread_789939: com.apple.uikit.eventfetch-thread
+    + 520 thread_start  (in libsystem_pthread.dylib) + 8  [0x10741d998]
+    +   520 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1074225ac]
+    +     520 __NSThread__start__  (in Foundation) + 716  [0x181132d14]
+    +       520 -[UIEventFetcher threadMain]  (in UIKitCore) + 392  [0x18609fc50]
+    +         520 -[NSRunLoop(NSRunLoop) runUntilDate:]  (in Foundation) + 60  [0x18110c068]
+    +           520 -[NSRunLoop(NSRunLoop) runMode:beforeDate:]  (in Foundation) + 208  [0x18110be48]
+    +             520 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18044fcec]
+    +               520 __CFRunLoopRun  (in CoreFoundation) + 1128  [0x180454dbc]
+    +                 520 __CFRunLoopServiceMachPort  (in CoreFoundation) + 156  [0x180455c04]
+    +                   520 mach_msg  (in libsystem_kernel.dylib) + 20  [0x1071e4ed8]
+    +                     520 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x1071ecc28]
+    +                       520 mach_msg2_internal  (in libsystem_kernel.dylib) + 72  [0x1071f5f44]
+    +                         520 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x1071e4b70]
+    520 Thread_790119: JavaScriptCore libpas scavenger
+    + 520 thread_start  (in libsystem_pthread.dylib) + 8  [0x10741d998]
+    +   520 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1074225ac]
+    +     520 scavenger_thread_main  (in JavaScriptCore) + 1356  [0x19b69229c]
+    +       520 _pthread_cond_wait  (in libsystem_pthread.dylib) + 976  [0x107422a74]
+    +         520 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x1071e8014]
+    520 Thread_790146: tantivy-search-0
+    + 520 thread_start  (in libsystem_pthread.dylib) + 8  [0x10741d998]
+    +   520 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1074225ac]
+    +     520 ???  (in Khizana)  load address 0x104f78000 + 0x115cb4c  [0x1060d4b4c]
+    +       520 ???  (in Khizana)  load address 0x104f78000 + 0xe1864c  [0x105d9064c]
+    +         520 ???  (in Khizana)  load address 0x104f78000 + 0xe12b74  [0x105d8ab74]
+    +           520 ???  (in Khizana)  load address 0x104f78000 + 0xe15ad4  [0x105d8dad4]
+=== 61318 com.apple.WebKit.WebContent   0.0 282144   1:17.21
+    +                         673 __CFRunLoopRun  (in CoreFoundation) + 1128  [0x180454dbc]
+    +                           673 __CFRunLoopServiceMachPort  (in CoreFoundation) + 156  [0x180455c04]
+    +                             673 mach_msg  (in libsystem_kernel.dylib) + 20  [0x10251ced8]
+    +                               673 mach_msg_overwrite  (in libsystem_kernel.dylib) + 480  [0x102524c28]
+    +                                 673 mach_msg2_internal  (in libsystem_kernel.dylib) + 72  [0x10252df44]
+    +                                   673 mach_msg2_trap  (in libsystem_kernel.dylib) + 8  [0x10251cb70]
+    673 Thread_790188: JavaScriptCore libpas scavenger
+    + 673 thread_start  (in libsystem_pthread.dylib) + 8  [0x10249d998]
+    +   673 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x1024a25ac]
+    +     350 scavenger_thread_main  (in JavaScriptCore) + 1152  [0x19b6921d0]
+    +     ! 350 _pthread_cond_wait  (in libsystem_pthread.dylib) + 976  [0x1024a2a74]
+    +     !   350 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x102520014]
+    +     323 scavenger_thread_main  (in JavaScriptCore) + 1356  [0x19b69229c]
+    +       323 _pthread_cond_wait  (in libsystem_pthread.dylib) + 976  [0x1024a2a74]
+    +         323 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x102520014]
+    673 Thread_844775
+      673 start_wqthread  (in libsystem_pthread.dylib) + 8  [0x10249d98c]
+        673 _pthread_wqthread  (in libsystem_pthread.dylib) + 364  [0x10249ebd4]
+          673 __workq_kernreturn  (in libsystem_kernel.dylib) + 8  [0x10251e680]
+
+Total number in stack (recursive counted multiple, when >=5):
+
+Sort by top of stack, same collapsed (when >= 5):
+        __psynch_cvwait  (in libsystem_kernel.dylib)        673
+        __workq_kernreturn  (in libsystem_kernel.dylib)        673
+        mach_msg2_trap  (in libsystem_kernel.dylib)        673
+
+Binary Images:
+       0x102480000 -        0x102485867  com.apple.WebKit.WebContent (8623.1.14.10.9) <31141A1C-D714-3A99-9483-007A464223AB> /Volumes/*/com.apple.WebKit.WebContent
+       0x10249c000 -        0x1024a8047  libsystem_pthread.dylib (536.0.0.702.1) <C3713758-1713-35A7-A366-CFDCD4386655> /usr/lib/system/libsystem_pthread.dylib
+       0x1024fc000 -        0x1025037fb  libsystem_platform.dylib (349.140.6) <647C154D-6B03-3B36-AA2E-61D0866E258E> /usr/lib/system/libsystem_platform.dylib
+       0x10251c000 -        0x10255510b  libsystem_kernel.dylib (11417.140.69.713.47) <1276426E-54DB-3005-ACC0-EF8649C1FABB> /usr/lib/system/libsystem_kernel.dylib
+       0x1025d8000 -        0x10262556f +dyld_sim (1335) <FDF77ECC-13AB-3A08-BEE2-9A65EDEDC16E> /Volumes/*/dyld_sim
+       0x102800000 -        0x10289b597  dyld (1.0.0 - 1286.12) <A1EE9680-226E-3DBA-A14C-8C93EEA2E129> /usr/lib/dyld
+       0x13c650000 -        0x13c65803f +libobjc-trampolines.dylib (951.1) <997B234D-5C24-3E21-97D6-33B6853818C0> /Volumes/*/libobjc-trampolines.dylib
+       0x180070000 -        0x1800ad297 +libobjc.A.dylib (951.1) <880F8664-CD53-3912-BDD5-5E3159295F7D> /Volumes/*/libobjc.A.dylib
+       0x1800ae000 -        0x1800d9ac9 +libdyld.dylib (1335) <7BB80DDF-B0CB-365B-8FD3-6A83F426C422> /Volumes/*/libdyld.dylib
+       0x1800da000 -        0x1800f7fff +libsystem_trace.dylib (1815.62.1) <11A939B5-2E77-3A64-84A4-5DC0A1C74BBD> /Volumes/*/libsystem_trace.dylib
+       0x1800f8000 -        0x18013d4ff +libxpc.dylib (3089.60.7) <5D3B42DD-89E9-36F1-8E20-F4BBF2B7644E> /Volumes/*/libxpc.dylib
+       0x18013e000 -        0x180140da8 +libsystem_blocks.dylib (96) <4403835F-DC7F-3167-A142-2776968CE101> /Volumes/*/libsystem_blocks.dylib
+       0x180141000 -        0x1801be2c3 +libsystem_c.dylib (1725.40.4) <E0197E7B-9D61-356A-90B7-4BE1270B82D5> /Volumes/*/libsystem_c.dylib
+       0x1801bf000 -        0x1802041bf +libdispatch.dylib (1542.0.4) <EC9ECF10-959D-3DA1-A055-6DE970159B9D> /Volumes/*/libdispatch.dylib
+=== 341 fileproviderd   0.0   5808   0:03.96
+=== 33629 fileproviderd   0.0  38192   0:13.95
+=== 62044 com.apple.DocumentManager.Service -AppleLanguages ("en-US")   0.0 294304   2:27.41
+=== 71270 com.apple.CloudDocs.iCloudDriveFileProvider -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5DbG91ZERvY3MuaUNsb3VkRHJpdmVGaWxlUHJvdmlkZXIiLCJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZX0=   0.0  21872   0:00.59
+=== 71290 LocalStorageFileProvider -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuRmlsZVByb3ZpZGVyLkxvY2FsU3RvcmFnZSJ9   0.0  49632   0:04.52
+=== 74823 ResolverService   0.0  14672   0:00.65
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.3",
+      "time" : "Dec 27 2026 18:45:34",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iOS",
+      "sdkVersion" : "26.2",
+      "version" : "26.2
+20:21  up  1:52, 1 user, load averages: 10.70 13.82 16.60
+{"id":1435,"ok":true,"v":"[\"sources\",{\"kind\":\"srcsave\",\"busy\":true,\"done\":null},null]"}
+2026-12-27 20:13:27.494 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:performInputOperation:]  Can only perform input operation for an active session. sessionID = 092C64EE-ED66-48B3-B139-81440771
+2026-12-27 20:13:27.509 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:textSuggestionsChanged:]  Can only set suggestions for an active session. sessionID = 092C64EE-ED66-48B3-B139-81440771E02E
+2026-12-27 20:13:27.512 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:textSuggestionsChanged:]  Can only set suggestions for an active session. sessionID = 092C64EE-ED66-48B3-B139-81440771E02E
+2026-12-27 20:13:27.755 E  Khizana[61226:c7f1e] [com.apple.TextInputUI:CandidateGeneration] Result accumulator timeout: 0.250000, exceeded.
+2026-12-27 20:13:28.532 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.533 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.746 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.746 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.747 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.747 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.747 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.747 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.748 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:28.748 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:29.590 E  Khizana[61226:c0ef5] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[61318] makeImagePlus:3798: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-27 20:13:43.778 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:performInputOperation:]  perform input operation requires a valid sessionID. inputModality = Keyboard, inputOperation = <null
+2026-12-27 20:13:44.065 E  Khizana[61226:c0da3] [com.apple.DocumentManager:DocumentManager] Unable to get ISSymbol for UTI: com.apple.ios-simulator Error: Error Domain=com.apple.iconServices.symbol-error Code=-1 "Failed to find symbol using type id: com.apple.
+2026-12-27 20:14:07.583 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:performInputOperation:]  perform input operation requires a valid sessionID. inputModality = Keyboard, inputOperation = <null
+2026-12-27 20:14:07.588 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:performInputOperation:]  perform input operation requires a valid sessionID. inputModality = Keyboard, inputOperation = <null
+2026-12-27 20:14:07.615 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:performInputOperation:]  Can only perform input operation for an active session. sessionID = 092C64EE-ED66-48B3-B139-81440771
+2026-12-27 20:14:07.630 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:textSuggestionsChanged:]  Can only set suggestions for an active session. sessionID = 092C64EE-ED66-48B3-B139-81440771E02E
+2026-12-27 20:14:07.634 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:textSuggestionsChanged:]  Can only set suggestions for an active session. sessionID = 092C64EE-ED66-48B3-B139-81440771E02E
+2026-12-27 20:14:07.869 E  Khizana[61226:c6c64] [com.apple.TextInputUI:CandidateGeneration] Result accumulator timeout: 0.250000, exceeded.
+2026-12-27 20:14:15.265 E  Khizana[61226:c0da3] [com.apple.RemoteTextInput:RTILog] -[RTIInputSystemClient remoteTextInputSessionWithID:performInputOperation:]  perform input operation requires a valid sessionID. inputModality = Keyboard, inputOperation = <null
+2026-12-27 20:14:15.506 E  Khizana[61226:c0da3] [com.apple.DocumentManager:DocumentManager] Unable to get ISSymbol for UTI: com.apple.ios-simulator Error: Error Domain=com.apple.iconServices.symbol-error Code=-1 "Failed to find symbol using type id: com.apple.
