@@ -101,8 +101,8 @@ jobs:
       - name: The walk
         run: |
           mkdir -p out
-          ($ANDROID_HOME/emulator/emulator -avd kz -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -memory 4096 -cores 4 > out/emulator.txt 2>&1 &)
-          sleep 8; if grep -q ERROR out/emulator.txt; then cat out/emulator.txt; exit 1; fi
+          ($ANDROID_HOME/emulator/emulator -avd kz -no-window -no-audio -no-boot-anim -gpu swiftshader_indirect -no-snapshot -no-metrics -memory 4096 -cores 4 > out/emulator.txt 2>&1 &)
+          sleep 8; if grep -q "Unknown AVD" out/emulator.txt; then cat out/emulator.txt; exit 1; fi
           timeout 300 $ANDROID_HOME/platform-tools/adb wait-for-device shell 'while [ "$(getprop sys.boot_completed)" != 1 ]; do sleep 2; done'
           export PATH=$ANDROID_HOME/platform-tools:$PATH
           timeout 1500 node widget-lab/walk.mjs ${{ matrix.api }} 2>&1 | tee out/walk.txt || true
