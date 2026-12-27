@@ -134,3 +134,10 @@ the finger is started again
 An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
 Error returned in reply from CoreSimulatorService: Connection interrupted
 Software caused connection abort
+== monkey
+no session: fetch failed
+FAIL at random: Command failed: xcrun simctl launch 6B8BB7FC-886A-41FC-BC7D-EA9DDDEAA624 org.khizanalibrary.app
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
+Error returned in reply from CoreSimulatorService: Connection interrupted
+Software caused connection abort
+
