@@ -21,3 +21,10 @@ ok   the other way chosen in the book over it, and back: {"view":"reader","id":5
      {"view":"reader","id":5,"read":46,"page":46,"o":17,"y":110,"flow":true,"n":18,"w":820,"whole":false} (14641 ms)
 ok   chosen again in it: the words stay: {"view":"reader","id":5,"read":46,"page":46,"o":17,"y":110,"flow":true,"n":18,"w":820,"whole":false}
      {"view":"reader","id":5,"read":46,"page":46,"o":17,"y":110,"flow":false,"n":1,"w":820,"whole":false} (2204 ms)
+FAIL «صفحة كاملة», and the screen turned: LANDSCAPE: {"view":"reader","id":5,"read":33,"page":33,"o":11,"y":70,"flow":false,"n":1,"w":820,"whole":true}
+     {"o":11,"view":"reader","id":5,"read":33,"page":33,"y":262,"flow":false,"n":1,"w":1180,"whole":false}
+ok   home: {"view":"library","id":5,"read":33,"page":null,"y":null,"flow":false,"n":0,"w":1180,"whole":false} (1438 ms)
+2 failed
+memory: Khizana [16579]: 64-bit    Footprint: 105 MB (16384 bytes per page)     phys_footprint: 105 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [16632]: 64-bit    Footprint: 145 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 763 (16519 ms)
