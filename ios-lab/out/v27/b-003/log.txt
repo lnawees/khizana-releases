@@ -170,3 +170,8 @@ ok   where: ? | كتاب من أربعين صفحة 1 Page 1, line 1: every lett
 ok   up with flicks: nothing jumps: {"frames":503,"worst":129,"late":20,"from":12788,"to":1438,"back":0,"backBy":0,"big":[]} (9708 ms)
 ok   at rest nothing moves: [["Page 2, line 3: every letter o",105],["Page 2, line 3: every letter o",105]] (1526 ms)
 ok   a tap in the middle: the bars: ["touchsel android ios phone fixed bover mbars","touchsel android ios phone fixed bover","touchsel android ios phone fixed bover mbars"] (3203 ms)
+ok   page by page: ["size:أ−","size:أ+","pagestep:تصغير الصفحة","pagestep:تكبير الصفحة","scrollmode:صفحة صفحة","BUTTON:تمرير متصل","paper:أبيض","paper:أبيض هادئ","paper:ورقي","paper:رمادي","paper:أخضر هادئ","paper:ليلي","night:الوضع الليلي ","notetint:تمييز الملاحظات ","windup:افتح الكتاب في نافذة جديدة "] (5406 ms)
+ok   turn it by a swipe: ["? | 2 كتاب من أربعين صفحة Page 2, line 1: every letter of it as ","٣ / ٤٠ | كتاب من أربعين صفحة 3 Page 3, line 1: every letter of it as "] (2153 ms)
+ok   three more, quickly: ٦ / ٤٠ | 6 كتاب من أربعين صفحة Page 6, line 1: every letter of it as  (3429 ms)
+ok   a swipe taken back: stays (1958 ms)
+FAIL hold a word: no word in sight
