@@ -40,3 +40,19 @@ its window closed: 0, 31, 1024, 674 | 21985
 == asked of the Mac, its window closed, books coming in:
    PreventUserIdleSystemSleep     1
    pid 21985(Khizana): [0x00000390000181be] 00:00:20 PreventUserIdleSystemSleep named: "downloads"  
+104 called off
+["done","cancelled"]
+== asked of the Mac, all ended:
+   PreventUserIdleSystemSleep     1
+2026-12-27 19:32:43.043 F  Khizana[19671:bdd8] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:32:43.042 E  Khizana[19671:bdd8] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:32:43.043 E  Khizana[19671:bdd8] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:32:51.878 F  Khizana[19671:bece] [com.apple.hiservices:HIExceptions] FAULT: NSXPCSpellServerTimeoutException: <private>; (user info absent)
+2026-12-27 19:32:54.838 E  Khizana[20035:c1f9] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:32:54.776 F  Khizana[20035:c1f9] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:32:54.775 E  Khizana[20035:c1f9] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:32:54.776 E  Khizana[20035:c1f9] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:33:43.281 F  Khizana[21985:d540] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:33:43.280 E  Khizana[21985:d540] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:33:43.281 E  Khizana[21985:d540] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:33:43.319 E  Khizana[21985:d546] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
