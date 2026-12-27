@@ -45,3 +45,9 @@ Failed to write while dumping service activity: Broken pipe
     at async again (file:///tmp/a9.mjs:14:15)
     at async step (file:///home/runner/work/_temp/lab/bin/a-009/tools/droid/droid.mjs:13:80)
     at async file:///tmp/a9.mjs:18:40
+19:21:18 FAIL put away and opened again after 3000 ms: Error: the page did not answer: const { openBook } = await import('/js/reader.js'); await openBook(2, 0, 11); return 1
+    at file:///home/runner/work/_temp/lab/bin/a-009/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-009/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a9.mjs:18:109
+    at async step (file:///home/runner/work/_temp/lab/bin/a-009/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a9.mjs:18:40
