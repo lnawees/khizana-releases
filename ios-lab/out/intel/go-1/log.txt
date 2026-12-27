@@ -98,3 +98,4 @@ memory: Khizana [62969]: 64-bit    Footprint: 85 MB (4096 bytes per page)     ph
  →Application, 0x10639ccf0, pid: 12848, label: ' '
     Application, 0x1064c7fa0, pid: 12848, label: ' '
 FAIL adiya medium: not there: label == 'Add Widget'
+FAIL read medium: /wda/homescreen: unknown error: Error Domain=com.facebook.WebDriverAgent Code=1 "Error Domain=XCTDaemonErrorDomain Code=5 "Timed out attempting to launch app." UserInfo={NSLocalizedDescription=Timed out attempting to launch app.}" UserInfo={NSLocalizedDescription=Error Domain=XCTDaemonErrorDomain Code=5 "Timed out attempting to la
