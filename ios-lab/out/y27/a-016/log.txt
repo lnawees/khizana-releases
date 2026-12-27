@@ -2,3 +2,6 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == pagelooks
 FAIL a book, further in: not there: [data-act=drawer] «»
 ok   «رواية» chosen: {"by":0,"ms":1128,"looks":["novel"],"past":[],"font":"Noto Naskh Arabic 20.459999px true"} (11249 ms)
+ok   «رواية»: down and up by a thumb: {"down":{"frames":546,"worst":200,"late":22,"from":143388,"to":156518,"back":0,"backBy":0,"big":[[300,167]]},"up":{"frames":411,"worst":289,"late":12,"from":156518,"to":148360,"back":0,"backBy":0,"big":[[76,235],[155,267]]},"looks":["novel"],"past":[],"font":"Noto Naskh Arabic 20.459999px true"} (22476 ms)
+ok   «رواية»: a word held: {"held":"رأسه أجمع","s":"رأسه","left":""} (6075 ms)
+ok   «رواية»: page by page: {"a":174,"b":175,"one":{"looks":["novel"],"past":[],"font":"Noto Naskh Arabic 20.459999px true"},"two":{"looks":["novel"],"past":[],"font":"Noto Naskh Arabic 20.459999px true"}} (12405 ms)
