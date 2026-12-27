@@ -29,3 +29,5 @@ ok   a finger pulls the page down a little: the keyboard stays; down to the keyb
 ok   turned on its side as one writes, and back: {"side":{"on":false,"caret":null,"line":null,"bar":[82,131],"head":102,"h":763,"vv":[0,763,1],"top":39,"head2":true,"sight":null},"typed":[false,null],"up":[false,null,null,0]} (10572 ms)
 ok   out of Khizana and back, a note open: {"on":false,"sight":null,"top":0,"saved":69} (7551 ms)
 ok   the folders, a new one by its box: {"button":[795,811],"folders":["دروس الأصول"]} (10974 ms)
+ok   words of a book, put in a note: {"notes":["ملاحظة جديدة","السطر 1 من ملاحظة طويلة كُتبت ","درس اليوم\n٧:٤٢ ص"],"last":["العابدين","(ابن نما الحلي، مثير الأحزان، ص٥)"]} (38805 ms)
+ok   «ملاحظاتي» again, the note with the book's words: ["reader",11] (8021 ms)
