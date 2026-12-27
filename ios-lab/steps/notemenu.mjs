@@ -53,10 +53,17 @@ export default (d) => [
     const out = [low]; await choose(d, 'الثالث'); for (const [n, re] of [['Bold', /<b>/], ['Underline', /<u>/]]) { const at = await sys(d, NAMES[n], 2500, { under: h0 - 4 }); await nap(800); const h = (await d.js(HTML)).at(-1); out.push([n, at, h]); if (at && !re.test(h)) throw new Error(JSON.stringify(out)); }
     return out;
   }],
-  ['words pasted over chosen ones', async () => {
-    execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'دليل قاطع', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); const c = await choose(d, 'السطر'); const m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
-    const h = await d.js(HTML); if (!h.join().includes('دليل قاطع')) throw new Error(`${m} | chosen «${c}» | ${h.join(' ¦ ')}`); return [c, h.at(-1)];
-  }],
+  // (WebKit takes the space beside a word chosen by two taps away with it: the words pasted stood against the next one, khizana PR 429)
+  ...[['at the head of a line', 'السطر'], ['in the middle of a line', 'مطلقا'], ['at the end of a line', 'هنا']].map(([where, word]) => [`words pasted over a word ${where}: the spaces beside it stay`, async () => {
+    const LINE = `const l = [...document.querySelectorAll('.ned > .nb')].map((b) => b.textContent.replace(/\\u00a0/g, ' ')); return l.find((x) => x.includes(${JSON.stringify('WORD')}))`;
+    execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'دليل قاطع', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } });
+    const was = await d.js(LINE.replace('WORD', word)), want = was.replace(word, 'دليل قاطع'), c = await choose(d, word), m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
+    const now = await d.js(LINE.replace('WORD', 'دليل قاطع')); await d.js(`const l = [...document.querySelectorAll('.ned > .nb')].find((b) => b.textContent.includes('دليل قاطع')); return l.innerHTML`);
+    if (now !== want) throw new Error(`${m} | chosen «${c}» | «${was}» became «${now}», not «${want}»`);
+    // (the words pasted are put back as they were by the page's own hand, for the next)
+    await d.js(`const l = [...document.querySelectorAll('.ned > .nb')].find((b) => b.textContent.includes('دليل قاطع')); l.textContent = ${JSON.stringify(was)}; l.dispatchEvent(new InputEvent('input', { bubbles: true })); return 1`); await nap(500);
+    return [c, now];
+  }]),
   ['two lines pasted at the end', async () => {
     execFileSync('xcrun', ['simctl', 'pbcopy', d.udid], { input: 'سطر ملصق أول\nسطر ملصق ثان', env: { ...process.env, LANG: 'en_US.UTF-8', LC_CTYPE: 'UTF-8' } }); await d.js(end); await d.type(' ثم'); await nap(300); const c = await choose(d, 'ثم'); const m = await sys(d, NAMES.Paste, 3000, ITEM); await nap(1000); await d.allow(1200).catch(() => {});
     const h = await d.js(HTML); if (!m || !h.some((x) => x.includes('ملصق ثان'))) throw new Error(`${m} ${h.join(' ¦ ')}`); return [c, h.slice(2)];
