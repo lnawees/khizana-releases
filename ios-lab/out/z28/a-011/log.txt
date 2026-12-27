@@ -277,3 +277,6 @@ ok   Khizana: [820,1123,"touchsel night plainnotes android ios phone ptr-top","1
 ok   a book of many headings, far in it: [[6,206,"إبصار العين في أنصار الحسين"],0,169,206] (4351 ms)
 ok   its index opened: [{"rows":206,"vols":0,"at":6931,"of":10359,"high":852,"cur":285},49928,"22+101 123+25 288+81"] (6841 ms)
 ok   the index thrown by a finger: [4592041,"6931>9507 worst 97 late 11/100 back 0","9507>9507 worst 59 late 4/108 back 0","9507>6500 worst 63 late 5/106 back 0","6459>3381 worst 68 late 4/128 back 0","3344>204 worst 74 late 4/119 back 0"] (17615 ms)
+ok   closed, the book opened from the home page: [{"rows":206,"vols":0,"at":0,"of":10359,"high":852},1605,"5+125 130+26 156+146"] (10074 ms)
+ok   a search in it: the result in the middle of its list: [{"rows":64,"at":0,"of":7474,"cur":90},116947,"0+47 47+49 96+36 314+57 729+274 1003+88"] (10871 ms)
+FAIL home: not there: [data-act=drawer] «»
