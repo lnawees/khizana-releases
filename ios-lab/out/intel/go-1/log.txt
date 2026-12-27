@@ -99,3 +99,6 @@ memory: Khizana [62969]: 64-bit    Footprint: 85 MB (4096 bytes per page)     ph
     Application, 0x1064c7fa0, pid: 12848, label: ' '
 FAIL adiya medium: not there: label == 'Add Widget'
 FAIL read medium: /wda/homescreen: unknown error: Error Domain=com.facebook.WebDriverAgent Code=1 "Error Domain=XCTDaemonErrorDomain Code=5 "Timed out attempting to launch app." UserInfo={NSLocalizedDescription=Timed out attempting to launch app.}" UserInfo={NSLocalizedDescription=Error Domain=XCTDaemonErrorDomain Code=5 "Timed out attempting to la
+FAIL pins medium: /session/84C1F552-1261-490D-944A-AFA68988CB92/element/04010000-0000-0000-541A-010000000000/click: stale element reference: The previously found element ""Edit" Button" is not present in the current view anymore. Make sure the application UI has the expected state. Original error: No matches found for Elements matching predicate 'BLOCKPREDICATE(0x600000ccb3f0)' from input {(
+    Window, {{0.0, 0.0}, {402.0, 874.0}},
+    
