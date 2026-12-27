@@ -5,7 +5,7 @@ import { nap } from '../tools/drive.mjs';
 import { past } from './look.mjs';
 
 const APP = 'org.khizanalibrary.app';
-const AT = `const { S } = await import('/js/state.js'); const m = document.querySelector('.reader [data-keep=main]'), a = m?.querySelector('article[data-pidx="' + S.reader?.idx + '"]'); return { run: window.KHIZANA_RUN, born: Math.round(performance.timeOrigin), view: S.view, list: !!S.libList, idx: S.view === 'reader' ? S.reader?.idx : null, dy: S.view === 'reader' && a ? Math.round(a.getBoundingClientRect().top) : null, y: S.view === 'reader' ? 0 : Math.round(scrollY), trail: S.history.map((h) => h.label), stood: Math.round(performance.now()) }`;
+const AT = `const { S } = await import('/js/state.js'); const m = document.querySelector('.reader [data-keep=main]'), a = m?.querySelector('article[data-pidx="' + S.reader?.idx + '"]'); return { run: window.KHIZANA_RUN, born: Math.round(performance.timeOrigin), view: S.view, list: S.view === 'library' && !!S.libList, idx: S.view === 'reader' ? S.reader?.idx : null, dy: S.view === 'reader' && a ? Math.round(a.getBoundingClientRect().top) : null, y: S.view === 'reader' ? 0 : Math.round(scrollY), trail: S.history.map((h) => h.label), stood: Math.round(performance.now()) }`;
 const BEGUN = `return (document.querySelector('main')?.innerText || '').trim().length > 5`;
 const kill = () => { const p = execSync('pgrep -f "com.apple.WebKit.WebContent" || true', { encoding: 'utf8' }).trim().split('\n').filter(Boolean); if (p.length) execSync(`kill -9 ${p.join(' ')}`); return p.length; };
 const act = (d, name) => d.js(`const { actions } = await import('/js/actions.js'); await actions[${JSON.stringify(name)}](document.createElement('button')); return 1`);
