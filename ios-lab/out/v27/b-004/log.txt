@@ -45,3 +45,11 @@ ok   the system asks, after them: [false,"“⁨مكتبة خزانة⁩” Woul
 all well
 memory: Khizana [51301]: 64-bit    Footprint: 109 MB (16384 bytes per page)     phys_footprint: 109 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [51312]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
 == home
+     asked: null
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب ","wins:١ ","add:إضافة كتاب","klib:الكتب","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر "]} (26135 ms)
+ok   a slow drag down the page: {"frames":108,"worst":465,"late":6,"from":0,"to":330,"back":0,"backBy":0,"big":[]} (3132 ms)
+ok   a flick: {"frames":173,"worst":140,"late":4,"from":330,"to":881,"back":0,"backBy":0,"big":[[13,269]]} (3185 ms)
+ok   a flick back: {"frames":184,"worst":116,"late":2,"from":881,"to":0,"back":0,"backBy":0,"big":[[18,326],[19,334]]} (3236 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (19 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ","klib:الكتب ","soon:الأدوات العلمية جديد ","soon:المكتبات التخصّصية ","soon:الرسائل العملية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ١ ","add:إضافة كتاب ","soon:المزيد ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي ","settings:الإعدادات "]} (2057 ms)
+ok   the menu goes by a tap beside it: false (1139 ms)
