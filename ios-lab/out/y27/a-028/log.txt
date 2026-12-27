@@ -1,3 +1,6 @@
 == heldside
 ok   Khizana: [1180,763,"touchsel paper-book android ios ptr-top has-rail wbar"] (20082 ms)
 FAIL a book on the home page: not there: .hm-cell [data-act], .book «»
+FAIL a cover in «كتبي»: the page went to reader {"view":"reader","menu":null,"in":null,"chosen":""}
+FAIL a line of «كتبي»: not there: main [data-act=open] «»
+ok   a cover in «الكتب»: {"view":"online","menu":null,"in":null,"chosen":""} (8742 ms)
