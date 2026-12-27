@@ -19,6 +19,9 @@ on:
       sha:
         description: "Commit of lnawees/khizana to build"
         required: true
+      merge:
+        description: "Commits of khizana's open pull requests, merged over it in this order, as in build.yml (TEST-6); one that does not merge stops the build"
+        required: false
       build:
         description: "This copy's number, higher than the last one's (empty: it is built, and sent nowhere; «try-10»: Apple only looks at it)"
         required: false
@@ -59,6 +62,22 @@ jobs:
           ref: ${{ inputs.sha }}
           token: ${{ secrets.SOURCE_TOKEN }}
           persist-credentials: false
+          # (0: every branch with its whole history, so the pull requests' commits are here to be merged)
+          fetch-depth: ${{ inputs.merge == '' && 1 || 0 }}
+      # TEST-6: a copy for TestFlight can hold the open pull requests, as the test copies of the other systems do
+      - name: Merge the open pull requests
+        if: inputs.merge != ''
+        env:
+          MERGE: ${{ inputs.merge }}
+        run: |
+          git config user.name "khizana build"
+          git config user.email "build@khizana.invalid"
+          printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
+          for c in $MERGE; do
+            [[ "$c" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::not a whole commit: $c"; exit 1; }
+            git merge -q --no-edit "$c" >/dev/null 2>&1 || { echo "::error::${c:0:7} does not merge cleanly"; exit 1; }
+            echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+          done
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
