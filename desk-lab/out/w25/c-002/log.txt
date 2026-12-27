@@ -72,3 +72,23 @@ D:\a\_temp\lab\out\c-002\B-pdf-twice.png 1920x1080
 D:\a\_temp\lab\out\c-002\B-html-twice.png 1920x1080
 ######## C: the Store's package alone
 --- offsite
+18:18:00 the website's program is gone
+--- install D:\a\_temp\lab\pkg\Khizana-1.1.0-store.msix
+18:18:03 installed: KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy Ok at C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy
+.pdf
+* مكتبة خزانة | C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy\Khizana.exe | @{KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy?ms-resource://KhizanaLibrary.KhizanaLibrary/Files/images/Square44x44Logo.png},0
+.html
+* مكتبة خزانة | C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy\Khizana.exe | @{KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy?ms-resource://KhizanaLibrary.KhizanaLibrary/Files/images/Square44x44Logo.png},0
+.epub
+* مكتبة خزانة | C:\Program Files\WindowsApps\KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy\Khizana.exe | @{KhizanaLibrary.KhizanaLibrary_1.1.0.0_x64__zfdfbthvpa2fy?ms-resource://KhizanaLibrary.KhizanaLibrary/Files/images/Square44x44Logo.png},0
+--- openwith default .pdf,.html,.epub,.docx,.txt
+.pdf -> Microsoft Edge
+.html -> Microsoft Edge
+.epub -> مكتبة خزانة
+.docx -> مكتبة خزانة
+.txt -> Notepad
+== C: double click on a.pdf
+   ASKED (OpenWith.exe runs)
+--- look C-pdf-twice
+D:\a\_temp\lab\out\c-002\C-pdf-twice.png 1920x1080
+== C: double click on a.html
