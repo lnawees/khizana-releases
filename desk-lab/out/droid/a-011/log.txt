@@ -135,3 +135,13 @@ Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
 19:34:29 ok   the phone's letters changed, then put away and opened again: [true,["was 28447","0: ! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test (not in front) → 1: 28734","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]]] (16631 ms)
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+Failed to write while dumping service activity: Broken pipe
+19:34:58 ok   put away while books download, opened again at once: ["{\"done\":228,\"cancelled\":113,\"running\":3,\"queued\":89}",["was 28734","0: 28734 (not in front) → 1: 29381","{\"view\":\"library\",\"h\":842,\"bar\":58}",["reason=1 (EXIT_SELF) subreason=0 (UNKNOWN) status=0","reason=13 (OTHER KILLS BY SYSTEM) subreason=17 (ISOLATED NOT NEEDED) status=0"]],"{\"done\":241,\"cancelled\":113,\"running\":3,\"queued\":76}"] (28896 ms)
