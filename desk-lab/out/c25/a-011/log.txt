@@ -9,3 +9,22 @@ the list of windows: false
 D:\a\_temp\lab\out\a-011\1-list.png 1920x1080
 == Ctrl+W: reader | tabs 1 | page 0 | keys true | box - | page begun 20 s ago
 {"book":5,"fallbacks":[{"kind":"no_headings","part":1}],"headings":0,"pages":6,"parts":1,"skipped":[]}
+NEVER: return !!document.querySelector(".pdfpane canvas")
+== a PDF in the hand: reader | tabs 1 | page 0 | pdf | keys true | box - | page begun 65 s ago
+D:\a\_temp\lab\out\a-011\4-pdf.png 1920x1080
+كتاب مع نسخته
+١
+
+اﻟﺒﺎب ١
+
+واﻟﻜﻼم ﻓﻴﻬﺎ ﻳﻘﻊ ﻓﻲ ﺟﻬﺎ ت ﺛﻼ ث، ﻧﺬﻛﺮﻫﺎ ﻋﻠﻰ اﻟﺘﺮﺗﻴﺐ ﻣﻊ 
+ﺑﻴﺎن ﻣﺎ ﻳﺮد ﻋﻠﻴﻬﺎ.
+
+وﻳﻈﻬﺮ ﻣﻦ ﺑﻌﺾ اﻷﺻﺤﺎ ب اﻟﻘﻮل ﺑﺎﻟﺘﻔﺼﻴﻞ ﺑﻴﻦ اﻟﺼﻮرﺗﻴﻦ، 
+وﻫﻮ ﻏﻴﺮ ﺑﻌﻴﺪ
+
+ﻋﻨﺪ اﻟﺘﺄﻣﻞ. اﻟﺼﻔﺤﺔ ١.
+reader
+== a word of the PDF, and Enter: reader | tabs 1 | page 0 | pdf | keys true | box reader «ثلاث» | found 0 | page begun 74 s ago
+D:\a\_temp\lab\out\a-011\2-pdf-words.png 1920x1080
+Alt+F4: ended after 1007 ms
