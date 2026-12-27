@@ -101,3 +101,14 @@ ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (2661 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (5530 ms)
 ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (4342 ms)
+ok   a flick through all the books: {"frames":210,"worst":255,"late":59,"from":0,"to":11279,"back":0,"backBy":0,"big":[[23,183],[24,328],[25,245],[26,868],[27,378],[29,291]]} (9026 ms)
+ok   what stands there: {"top":11279,"pics":[368,368,368,368,368,368,368,368,368,368,368,368]} (530 ms)
+all well
+memory: Khizana [78851]: 64-bit    Footprint: 130 MB (16384 bytes per page)     phys_footprint: 130 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [78856]: 64-bit    Footprint: 151 MB (16384 bytes per page) 
+== strips
+ok   Khizana: 1 (4248 ms)
+ok   the home page: {"top":[],"foot":"20 places, 10 beside #f9fafb"} (2083 ms)
+ok   the side menu: {"top":[[60,61,"#9ca0a6","#969aa1"],[61,62,"#9ca0a6","#93979e"],[62,63,"#9ca0a6","#90949b"],[63,100,"#9ca0a6","#ffffff"]],"foot":"15 places, 5 beside #9ca0a6"} (1811 ms)
+ok   «الكتب»: {"top":[],"foot":[]} (5400 ms)
+ok   a cover full screen: {"top":[],"foot":[]} (3567 ms)
+ok   and gone: {"top":[],"foot":[]} (2621 ms)
