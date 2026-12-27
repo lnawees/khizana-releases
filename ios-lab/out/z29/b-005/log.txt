@@ -12,3 +12,5 @@ memory: Khizana [20884]: 64-bit    Footprint: 98 MB (16384 bytes per page)     p
 == finger
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (9197 ms)
 ok   a verse of مصحف القراءات: ["reader",true] (4811 ms)
+ok   verse: a finger across its window: {"before":["البقرة · الآية ١٠ من ٢٨٦",0,""],"slow to the left":["البقرة · الآية ١٠ من ٢٨٦",0,"0,16"],"slow to the right":["البقرة · الآية ١٠ من ٢٨٦",0,"0,16"],"hard to the right":["البقرة · الآية ١١ من ٢٨٦",0,"0,16 | 0,-5 | 0,16"],"hard to the left":["البقرة · الآية ١٠ من ٢٨٦",0,"0,16 | 0,37 | 0,16"],"pulled down":["closed",null,"0,16 | closed"]} (14211 ms)
+ok   a place in شرح كفاية: ["shuruh","read",56,true] (7705 ms)
