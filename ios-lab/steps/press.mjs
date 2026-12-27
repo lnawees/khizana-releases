@@ -16,7 +16,10 @@ async function seen(d, q, t = 5000) {
 async function press(d, n, wait) {
   const [page, q] = Q[n]; await onPage(d, page);
   const r = await seen(d, q); if (!r) { await d.shot(`no-${n}`); throw new Error('not on the home screen'); }
-  await d.tap(r.x + r.width / 2, r.y + r.height / 2); await nap(wait); await d.shot(n); return d.js(SEE);
+  await d.tap(r.x + r.width / 2, r.y + r.height / 2); 
+  // (what it opens is there: the start of the program is over and the page has words)
+  await d.until(`return document.body.innerText.replace(/\\s+/g, '').length > 30`, 40e3).catch(() => {});
+  await nap(wait); await d.shot(n); return d.js(SEE);
 }
 export default (d) => [
   ...Object.keys(Q).map((n) => [`press: ${n}`, () => press(d, n, 4500)]),
