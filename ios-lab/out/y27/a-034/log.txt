@@ -4,3 +4,7 @@ all well
 memory: Khizana [24089]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [24470]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
 == opening
 ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (10706 ms)
+     from 414: 1 f 414 vv0 head0 page-356 1955 | 782 click 414 vv0 head0 page-356 1955 | 806 scroll 0 vv0 head0 page56 1123
+     from 414: 0 f 414 vv0 head0 page-356 1955 | 184 click 414 vv0 head0 page-356 1955 | 226 scroll 0 vv0 head0 page56 1123 | 277 scroll 0 vv0 head0 page56 1123
+     from 414: 0 f 414 vv0 head0 page-356 1955 | 1707 click 414 vv0 head0 page-356 1955 | 1796 scroll 0 vv0 head0 page56 1123 | 1902 scroll 0 vv0 head0 page56 1123
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14361 ms)
