@@ -230,3 +230,6 @@ ok   left upright: [402,778] (4805 ms)
 all well
 memory: Khizana [62639]: 64-bit    Footprint: 90 MB (16384 bytes per page)     phys_footprint: 90 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [62645]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
 == turnglide
+ok   a book: [402,778] (14142 ms)
+FAIL at once: other words: {"widths":[402,750],"before":41.31,"first":42.38,"end":41.32,"far":[42.38,0],"speed":1.75,"frames":221}
+ok   and back at once: {"widths":[750,402],"before":42.36,"first":42.52,"end":42.33,"far":[42.52,0],"speed":1.47,"frames":221} (5897 ms)
