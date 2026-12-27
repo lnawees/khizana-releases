@@ -7,3 +7,7 @@ FAIL handed over: waited 30000 ms: return document.body?.innerText.length > 20
 memory: Khizana [58686]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 109 MB com.apple.WebKit.WebContent [58775]: 64-bit    Footprint: 111 MB (16384 bytes per page) 
 [3, 4, 2, 1, 14]
 Warning: Please switch to user/foreground/com.apple.SpringBoard service identifier (rdar://78126471)
+kept [[('adiya', 'medium'), ('read', 'medium'), ('pins', 'medium')], [('adiya', 'small'), ('read', 'small'), ('search', 'medium'), 'org.khizanalibrary.app', 'com.apple.Passwords', 'com.apple.shortcuts'], [('adiya', 'large'), ('search', 'medium')], [('pins', 'large')], ['com.apple.mobilecal', 'com.apple.mobileslideshow', 'com.apple.reminders', 'com.apple.news', 'com.apple.Maps', 'com.apple.Health', 'com.apple.Passbook', 'com.apple.Preferences', 'com.apple.Fitness', 'com.apple.Bridge', 'com.apple.MobileAddressBook', 'com.apple.DocumentsApp', 'com.apple.Preview', 'com.facebook.WebDriverAgentRunner.xctrunner']]
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: 8AB7610F-5E7E-4791-8C1B-576B75A9F6B2 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/lab/out/try-10/phone-after.png
