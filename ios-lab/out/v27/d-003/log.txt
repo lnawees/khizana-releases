@@ -1,1 +1,33 @@
 == typed
+ok   Khizana: 1 (7246 ms)
+ok   the keyboard as a reader has it: {"value":{"verifyClearText":false,"elementsCacheOverflowPolicy":"truncate","snapshotMaxDepth":60,"elementResponseAttributes":"type,label","autoClickAlertSelector":"","keyboardPrediction":true,"waitForIdleTimeout":0,"animationCoolOffTimeout":0,"includeCustomActionsInPageSource":false,"keyboardAutocorrection":true,"useFirstMatch":false,"mjpegFixOrientation":false,"screenshotQuality":3,"accessibilityDeadline":0,"dismissAlertButtonSelector":"","snapshotMaxChildren":2147483647,"mjpegServerScreenshotQuality":25,"activeAppDetectionPoint":"153.60,153.60","disableSpindumps":false,"currentDisplayId":1,"boundElementsByIndex":false,"screenshotOrientation":"auto","acceptAlertButtonSelector":"","enforceCustomSnapshots":false,"keyboardWaitTimeout":0,"useClearTextShortcut":true,"includeNativeAccessibilityElementInPageSource":false,"defaultActiveApplication":"auto","limitXPathContextScope":true,"reduceMotion":false,"mjpegServerFramerate":10,"excludeNonModalElements":false,"shouldUseCompactResponses":true,"mjpegScalingFactor":100,"defaultAlertAction":"","autoAlertIgnorePredicate":"","includeHittableInPageSource":false,"includeMinMaxValueInPageSource":false,"respectSystemAlerts":false,"maxTypingFrequency":60,"includeNativeFrameInPageSource":false},"sessionId":"D67BFDB4-E884-4C60-9A59-5BCB0AF36FD3"} (956 ms)
+ok   the search box: {"in":"INPUT 1","says":"hgh teh adn recieve ","attrs":[null,null,null]} (5757 ms)
+ok   a bare box, for comparison: {"in":"INPUT ","says":"hgh teh adn recieve ","attrs":[null,null,null]} (6190 ms)
+all well
+memory: Khizana [64952]: 64-bit    Footprint: 121 MB (16384 bytes per page)     phys_footprint: 121 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [65039]: 64-bit    Footprint: 130 MB (16384 bytes per page) 
+01:11:41.842 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:12:58.831 ["resize","820x811"]
+01:13:07.610 ["resize","820x1123"]
+01:13:27.791 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:14:12.422 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:14:16.888 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:21.645 ["resize","820x1123"]
+01:15:34.993 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:43.150 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:46.302 ["resize","820x811"]
+01:15:49.620 ["resize","820x1123"]
+01:15:50.847 ["resize","820x811"]
+01:15:54.477 ["resize","820x1123"]
+01:17:05.285 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:17:09.640 ["resize","820x811"]
+01:17:14.056 ["resize","820x1123"]
+01:17:14.939 ["resize","820x811"]
+01:17:19.110 ["resize","820x1123"]
+01:18:01.972 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:18:28.962 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:42.493 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:52.255 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:56.815 ["resize","820x811"]
+01:20:01.154 ["resize","820x1123"]
+01:20:02.175 ["resize","820x811"]
+01:20:06.875 ["resize","820x1123"]
