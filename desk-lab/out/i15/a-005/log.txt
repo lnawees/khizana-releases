@@ -13,3 +13,5 @@ FAIL the folder: left without one: not seen: /^(cancel|إلغاء|close|إغلا
 FAIL the folder chosen: waited 90000 ms: const { S } = await import("/js/state.js"); return S.bulk.books.length && !S.bulk.busy && !S.bulk.copying && !S.bulk.run
 ok   added: [[1,"كتاب طويل",650],[2,"كفاية الأصول",40],[3,"جواهر الكلام",36]] (2102 ms)
 ok   a book with notes, as PDF: {"ms":15520,"r":"{\"done\":\"حُفظ الملف.\"}","f":["كتب/‎⁨كفاية الأصول⁩.pdf 272384 b"]} (33325 ms)
+ok   saving left without a place: ["{\"kind\":\"export\",\"id\":2,\"expKind\":\"pdf\",\"opts\":{\"notes\":true,\"highlights\":true,\"bookmarks\":true},\"part\":null,\"busy\":false,\"done\":null}",[]] (26064 ms)
+     before Khizana 222496 · com.apple.WebKit.WebContent 196432
