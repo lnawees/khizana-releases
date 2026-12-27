@@ -1,0 +1,400 @@
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.startListening(AppWidgetHost.java:260)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at org.khizana.host.Host.onCreate(Host.java:29)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.Activity.performCreate(Activity.java:9155)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.Activity.performCreate(Activity.java:9133)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.Instrumentation.callActivityOnCreate(Instrumentation.java:1521)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.performLaunchActivity(ActivityThread.java:4262)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.handleLaunchActivity(ActivityThread.java:4467)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.servertransaction.LaunchActivityItem.execute(LaunchActivityItem.java:222)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.servertransaction.TransactionExecutor.executeNonLifecycleItem(TransactionExecutor.java:133)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.servertransaction.TransactionExecutor.executeTransactionItems(TransactionExecutor.java:103)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.servertransaction.TransactionExecutor.execute(TransactionExecutor.java:80)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread$H.handleMessage(ActivityThread.java:2823)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 16:35:08.904  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 16:35:08.914   685  2567 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:35:08.914   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 32
+12-27 16:35:08.917   685  2562 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 16:35:08.928  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 16:35:08.929  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 16:35:08.935   685  2567 D CoreBackPreview: Window{194d60d u0 org.khizana.host/org.khizana.host.Host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e5b3d3, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-27 16:35:08.936   685  2567 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:35:08.939   685  2562 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 16:35:08.952   685  2562 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:35:08.956   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 33
+12-27 16:35:08.958   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 34
+12-27 16:35:09.314  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 16:35:09.316   685   705 I ActivityTaskManager: Displayed org.khizana.host/.Host for user 0: +868ms
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 16:35:09.317  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 16:35:09.329  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 16:35:09.330  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 16:35:09.341   685  1404 D CoreBackPreview: Window{8bceaab u0 Splash Screen org.khizana.host EXITING}: Setting back callback null
+12-27 16:35:09.380   685  1404 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 16:35:09.406   685   814 I ImeTracker: org.khizana.host:cf344090: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 16:35:09.418  6579  6579 I ImeTracker: org.khizana.host:cf344090: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 16:35:09.423  1698  1698 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=org.khizana.host, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 16:35:09.427   685  2567 W PackageConfigPersister: App-specific configuration not found for packageName: org.khizana.host and userId: 0
+12-27 16:35:09.585  6579  6584 I rg.khizana.host: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-27 16:50:00.018   685   700 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+12-27 16:50:00.023   685   700 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+12-27 16:50:00.036   685  2562 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 16:50:00.038   685  1921 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 16:50:00.062  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 16:50:00.062  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 16:50:00.205   685  1404 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:50:00.206   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+12-27 16:50:00.208  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 16:50:00.208  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 16:50:00.224   685  1404 D ConnectivityService: requestNetwork for uid/pid:10216/6112 activeRequest: null callbackRequest: 233 [NetworkRequest [ REQUEST id=234, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-27 16:50:00.230   685  1404 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 16:50:00.232   685  2580 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 16:50:00.237   685  1013 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=234, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 16:50:00.237   685  1013 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=234, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 16:50:00.237   685  1013 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=234, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 16:50:00.238   685  1013 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=234, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 16:50:00.238   685  1013 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=234, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 16:50:00.310   685  2562 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:50:00.310   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+12-27 16:50:00.312  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 16:50:00.312  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 16:50:00.631  6112  6138 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=3c4cf4e8-ffde-418b-b39e-3b7361074374, tags={ org.khizanalibrary.app.android.MoonWorker } ]
+12-27 16:50:01.194  6112  6139 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=e94b5e19-fc7e-498c-bd79-dc81e68656af, tags={ org.khizanalibrary.app.android.NewsWorker } ]
+12-27 17:30:00.013   685  2580 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+12-27 17:30:00.014   685  2580 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+12-27 17:30:00.018   685  2562 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 17:30:00.019   685  1921 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 17:30:00.074  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 17:30:00.074  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 17:30:00.076   685  2562 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 17:30:00.077   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+12-27 17:30:00.078  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 17:30:00.079  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+12-27 17:30:00.137   685  2568 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 17:30:00.142   685  2568 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 17:30:00.193   685  2568 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 17:30:00.193   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+12-27 17:30:00.195  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+12-27 17:30:00.195  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+01-01 17:30:00.014   685  1921 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+01-01 17:30:00.015   685  1921 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+01-01 17:30:00.018   685  2570 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.020   685  2569 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+01-01 17:30:00.050  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+01-01 17:30:00.050  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+01-01 17:30:00.102   685  2461 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+01-01 17:30:00.104   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+01-01 17:30:00.106  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+01-01 17:30:00.106  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+01-01 17:30:00.117   685  1404 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.122   685  2566 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+01-01 17:30:00.194   685   700 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+01-01 17:30:00.199   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+01-01 17:30:00.201  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+01-01 17:30:00.202  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+01-01 17:30:00.222   685  2562 I AppsFilter: interaction: PackageSetting{4b934a1 org.khizana.host/10217} -> PackageSetting{1ce314c com.google.android.deskclock/10170} BLOCKED
+01-01 17:30:00.227   685  2562 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.228   685  1404 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+01-01 17:30:00.253   685  1049 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+01-01 17:30:00.253   685  1049 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10170 package com.google.android.deskclock isStopped false
+01-01 17:30:00.258   685  2461 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.297   685  2461 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+01-01 17:30:00.297   685  1049 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 31
+01-01 17:30:00.299  6579  6579 E rg.khizana.host: Invalid resource ID 0x00000000.
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: Error inflating RemoteViews
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: android.content.res.Resources$NotFoundException: Resource ID #0x0
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.content.res.ResourcesImpl.getValue(ResourcesImpl.java:286)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.loadXmlResourceParser(Resources.java:2568)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.content.res.Resources.getLayout(Resources.java:1283)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.view.LayoutInflater.inflate(LayoutInflater.java:460)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateViewInternal(RemoteViews.java:8204)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.inflateView(RemoteViews.java:8165)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8153)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.-$$Nest$mapply(Unknown Source:0)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews$ViewGroupActionAdd.apply(RemoteViews.java:4116)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.performApply(RemoteViews.java:8575)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8155)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8147)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.widget.RemoteViews.apply(RemoteViews.java:8139)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.applyRemoteViews(AppWidgetHostView.java:643)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHostView.updateAppWidget(AppWidgetHostView.java:576)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost.updateAppWidgetView(AppWidgetHost.java:615)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.appwidget.AppWidgetHost$UpdateHandler.handleMessage(AppWidgetHost.java:160)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loopOnce(Looper.java:248)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.os.Looper.loop(Looper.java:338)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at android.app.ActivityThread.main(ActivityThread.java:9067)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at java.lang.reflect.Method.invoke(Native Method)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:593)
+01-01 17:30:00.299  6579  6579 W AppWidgetHostView: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:932)
+01-01 17:30:00.622   685  1988 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.622   685  1988 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+01-01 17:30:00.623   685  1988 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.623   685  2566 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.624   685  1988 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+01-01 17:30:00.653   685  2562 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.653   685  2566 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.653   685  1988 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.657   685  1988 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.657   685  1988 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.657   685  1988 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.099   685   741 I AppsFilter: interaction: PackageSetting{4b934a1 org.khizana.host/10217} -> PackageSetting{d012a1e com.android.chrome/10160} BLOCKED
+01-01 17:30:01.108   685  1049 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+01-01 17:30:01.109   685  1049 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+01-01 17:30:01.109   685  1049 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.109   685  1049 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.109   685  1049 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.109   685  1049 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.114   685  2566 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+01-01 17:30:01.143  1835  2005 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-01 17:30:01.150  1835  2005 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-01 17:30:01.217  1435  1467 D AlphabeticIndexCompat: computeSectionName: cs: Khizana Test sectionName: K
+01-01 17:30:01.220   685  2562 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+01-01 17:30:01.298  1435  1467 D AlphabeticIndexCompat: computeSectionName: cs: Khizana Test sectionName: K
+01-01 17:30:01.343  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+01-01 17:30:01.344  1435  1435 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
