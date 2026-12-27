@@ -1,0 +1,52 @@
+ 2:20  up  1:31, 1 user, load averages: 21.54 49.72 75.81
+ %CPU %MEM  ELAPSED COMM
+ 29.8  0.4 01:27:19 node
+ 21.2  1.7    14:22 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+ 12.8  0.1    41:03 /usr/libexec/diagnosticd
+ 11.0  0.8    14:21 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  8.4  0.1 01:31:03 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  1.2  0.8    14:07 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/trustd
+  1.0  0.4 01:29:40 /Users/runner/actions-runner/cached/bin/Runner.Worker
+  0.9  0.9    14:21 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/securityd
+  0.7  2.2    14:05 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/Applications/DockFolderViewService.app/DockFolderViewService
+  0.6  0.2 01:30:59 /usr/libexec/symptomsd
+  0.5  0.5    14:24 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/logd
+  0.5  0.2 01:31:01 /usr/sbin/mDNSResponder
+  0.4  0.3    14:22 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/sbin/cfprefsd
+  0.3  0.2 01:31:07 /sbin/launchd
+  0.3  0.9    13:22 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/DataAccess.framework/Support/dataaccessd
+  0.3  1.5    14:24 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/remindd
+  0.3  0.2 01:26:34 /Library/Developer/PrivateFrameworks/CoreSimulator.framework/Versions/A/XPCServices/com.apple.CoreSimulator.CoreSimulatorService.xpc/Contents/MacOS/com.apple.CoreSimulator.CoreSimulatorService
+  0.3  0.0 01:31:03 /usr/sbin/notifyd
+  0.3  0.3 01:29:42 /Users/runner/actions-runner/cached/bin/Runner.Listener
+  0.3  0.9    14:24 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/identityservicesd
+  0.3  0.4 01:29:43 /var/folders/td/609dj45d7gl546wl1mn7dsbh0000gn/T/provjobd900955122
+  0.2  0.6    14:24 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/wcd
+  0.2  5.0    14:19 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/CoreServices/SpringBoard.app/SpringBoard
+  0.2  1.6    14:13 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     4646.
+Pages active:                                  97053.
+Pages inactive:                                89648.
+Pages speculative:                              7514.
+Pages throttled:                                   0.
+Pages wired down:                             127818.
+Pages purgeable:                                7817.
+"Translation faults":                      157376474.
+Pages copy-on-write:                        21417474.
+Pages zero filled:                          41378216.
+Pages reactivated:                           6697342.
+== Devices ==
+-- iOS 26.2 --
+-- iOS 26.4 --
+-- iOS 26.5 --
+    iPad (A16) (B162E23C-3E15-4C71-AEEE-BEE2161DE1D6) (Booted) 
+-- tvOS 26.2 --
+-- tvOS 26.4 --
+-- tvOS 26.5 --
+-- watchOS 26.2 --
+-- watchOS 26.4 --
+-- watchOS 26.5 --
+-- visionOS 26.2 --
+-- visionOS 26.4 --
+-- visionOS 26.5 --
