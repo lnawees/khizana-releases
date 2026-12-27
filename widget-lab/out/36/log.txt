@@ -1,230 +1,230 @@
-12-27 17:20:47.906   684  1914 V SplashScreenExceptionList: SplashScreen checking exception for package org.khizana.host (target sdk:30) -> false
-12-27 17:20:47.907   684  1914 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=org.khizana.host/.Host (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
-12-27 17:20:47.907  1101  1160 V WindowManagerShell: Transition requested (#49): android.os.BinderProxy@42c3b3 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=22 effectiveUid=10217 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=304442 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3800d70} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{63e08e9 org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 128 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 49 }
-12-27 17:20:47.910   684  1887 I AppsFilter: interaction: PackageSetting{68e8e10 com.android.microdroid.empty_payload/10215} -> PackageSetting{5f2014e org.khizana.host/10217} BLOCKED
-12-27 17:20:47.911   684  1047 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
-12-27 17:20:47.912   684  1047 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10217 package org.khizana.host isStopped false
-12-27 17:20:47.918   684   715 I ActivityManager: Start proc 7922:org.khizana.host/u0a217 for next-top-activity {org.khizana.host/org.khizana.host.Host}
-12-27 17:20:47.924   684  1887 D CoreBackPreview: Window{25fce14 u0 Splash Screen org.khizana.host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@fdb8c03, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
-12-27 17:20:47.935  7922  7922 I rg.khizana.host: Late-enabling -Xcheck:jni
-12-27 17:20:47.949   684   705 V WindowManager: Sent Transition (#49) createdAt=12-27 17:20:47.904 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=22 effectiveUid=10217 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=304442 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{58759fe Task{57f7702 #22 type=standard A=10217:org.khizana.host}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{80e55f org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(284, 660 - 796, 1740) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 128 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 49 }
-12-27 17:20:47.950   684   705 V WindowManager:         {WCT{RemoteToken{58759fe Task{57f7702 #22 type=standard A=10217:org.khizana.host}}} m=OPEN f=NONE leash=Surface(name=Task=22)/@0x275b780 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
-12-27 17:20:47.987  7922  7922 I rg.khizana.host: Using CollectorTypeCMC GC.
-12-27 17:20:47.988  7922  7922 W rg.khizana.host: Unexpected CPU variant for x86: x86_64.
-12-27 17:20:47.988  7922  7922 W rg.khizana.host: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
-12-27 17:20:48.128  7922  7922 D nativeloader: Configuring clns-9 for other apk /data/app/~~G2ELTchq_us_Ib3VhAD5qw==/org.khizana.host-FFAkj6mMeKKn0kvAPVI15g==/base.apk. target_sdk_version=30, uses_libraries=, library_path=/data/app/~~G2ELTchq_us_Ib3VhAD5qw==/org.khizana.host-FFAkj6mMeKKn0kvAPVI15g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.khizana.host
-12-27 17:20:48.136  7922  7922 I rg.khizana.host: AssetManager2(0x74fbdd28f2f8) locale list changing from [] to [en-US]
-12-27 17:20:48.143  7922  7922 V GraphicsEnvironment: org.khizana.host is not listed in per-application setting
-12-27 17:20:48.143  7922  7922 V GraphicsEnvironment: org.khizana.host is not listed in ANGLE allowlist or settings, returning default
-12-27 17:20:48.185  7922  7922 I rg.khizana.host: AssetManager2(0x74fbdd292b38) locale list changing from [] to [en-US]
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: deleteHost() 0
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: deleteHostLocked() Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{38:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{38:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{37:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{37:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{36:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{36:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{35:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{35:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}}
-12-27 17:20:48.193   684  1914 I AppWidgetServiceImpl: Deleted host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.195   684  1914 I AppWidgetServiceImpl: allocateAppWidgetId() 0
-12-27 17:20:48.195   684  1914 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{39:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
-12-27 17:20:48.195   684  1914 I AppWidgetServiceImpl: Allocated widget id 39 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.196   684  1914 I AppWidgetServiceImpl: bindAppWidgetId() 0
-12-27 17:20:48.196   684  1914 I AppWidgetServiceImpl: Bound widget 39 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
-12-27 17:20:48.196   684  1914 I AppWidgetServiceImpl: getAppWidgetInfo() 0
-12-27 17:20:48.198   684  1914 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
-12-27 17:20:48.199   684  1914 I AppWidgetServiceImpl: notifyProviderInheritance() 0
-12-27 17:20:48.203   684  1047 D AppWidgetServiceImpl: Trying to notify widget removed
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
-12-27 17:20:48.203   684  1047 D AppWidgetServiceImpl: Trying to notify widget removed
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
-12-27 17:20:48.203   684  1047 D AppWidgetServiceImpl: Trying to notify widget removed
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
-12-27 17:20:48.203   684  1047 D AppWidgetServiceImpl: Trying to notify widget removed
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: android.os.DeadObjectException
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
-12-27 17:20:48.203   684  1047 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
-12-27 17:20:48.196  7922  7922 W rg.khizana.host: type=1400 audit(0.0:58): avc:  denied  { read } for  name="u:object_r:incremental_prop:s0" dev="tmpfs" ino=229 scontext=u:r:untrusted_app_30:s0:c217,c256,c512,c768 tcontext=u:object_r:incremental_prop:s0 tclass=file permissive=0 app=org.khizana.host
-12-27 17:20:48.196  7922  7922 W rg.khizana.host: type=1400 audit(0.0:59): avc:  denied  { read } for  name="filesystems" dev="proc" ino=4026532076 scontext=u:r:untrusted_app_30:s0:c217,c256,c512,c768 tcontext=u:object_r:proc_filesystems:s0 tclass=file permissive=0 app=org.khizana.host
-12-27 17:20:48.223  7922  7922 I rg.khizana.host: AssetManager2(0x74fbdd293178) locale list changing from [] to [en-US]
-12-27 17:20:48.225   684  1887 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.230   684  1887 I AppWidgetServiceImpl: getAppWidgetViews() 0
-12-27 17:20:48.233   684  1914 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.237   684  1888 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
-12-27 17:20:48.237   684  1914 I AppWidgetServiceImpl: notifyProviderInheritance() 0
-12-27 17:20:48.242  7922  7922 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~AnAzMSe0aadTUBkh4Gu03A==/org.khizanalibrary.app.test-7DyBegvmibAje1MMUjg72w==/lib/x86_64:/data/app/~~AnAzMSe0aadTUBkh4Gu03A==/org.khizanalibrary.app.test-7DyBegvmibAje1MMUjg72w==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
-12-27 17:20:48.257   684  1887 I AppWidgetServiceImpl: allocateAppWidgetId() 0
-12-27 17:20:48.257   684  1887 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{40:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
-12-27 17:20:48.257   684  1887 I AppWidgetServiceImpl: Allocated widget id 40 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.260   684  1914 I AppWidgetServiceImpl: bindAppWidgetId() 0
-12-27 17:20:48.260   684  1914 I AppWidgetServiceImpl: Bound widget 40 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
-12-27 17:20:48.260   684  1887 I AppWidgetServiceImpl: getAppWidgetInfo() 0
-12-27 17:20:48.261   684  1888 I AppWidgetServiceImpl: getAppWidgetViews() 0
-12-27 17:20:48.268   684  1914 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.271   684  1888 I AppWidgetServiceImpl: allocateAppWidgetId() 0
-12-27 17:20:48.271   684  1888 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{41:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
-12-27 17:20:48.271   684  1888 I AppWidgetServiceImpl: Allocated widget id 41 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.271   684  1914 I AppWidgetServiceImpl: bindAppWidgetId() 0
-12-27 17:20:48.272   684  1914 I AppWidgetServiceImpl: Bound widget 41 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
-12-27 17:20:48.272   684  1888 I AppWidgetServiceImpl: getAppWidgetInfo() 0
-12-27 17:20:48.272   684  1887 I AppWidgetServiceImpl: getAppWidgetViews() 0
-12-27 17:20:48.277   684  1888 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.283   684   699 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 17:20:48.284   684  1887 I AppWidgetServiceImpl: allocateAppWidgetId() 0
-12-27 17:20:48.284   684  1887 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{42:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
-12-27 17:20:48.284   684  1887 I AppWidgetServiceImpl: Allocated widget id 42 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
-12-27 17:20:48.287   684  1914 I AppWidgetServiceImpl: bindAppWidgetId() 0
-12-27 17:20:48.287   684   699 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.287   684  1914 I AppWidgetServiceImpl: Bound widget 42 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
-12-27 17:20:48.289   684   699 I AppWidgetServiceImpl: getAppWidgetInfo() 0
-12-27 17:20:48.290   684  1914 I AppWidgetServiceImpl: getAppWidgetViews() 0
-12-27 17:20:48.291   684   699 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.299   684  1914 I AppWidgetServiceImpl: startListening() 0
-12-27 17:20:48.299   684   699 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 17:20:48.299   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 40
-12-27 17:20:48.301   684   699 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.302  7922  7922 I rg.khizana.host: AssetManager2(0x74fbdd297638) locale list changing from [] to [en-US]
-12-27 17:20:48.313   684  1914 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 17:20:48.313   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 41
-12-27 17:20:48.315   684  1914 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:20:48.319   684  1887 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 17:20:48.320   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 42
-12-27 17:20:48.376   684  1914 D CoreBackPreview: Window{3eee440 u0 org.khizana.host/org.khizana.host.Host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c0cdeca, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
-12-27 17:20:48.803  7922  7927 I rg.khizana.host: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
-12-27 17:20:48.908   684   705 I ActivityTaskManager: Displayed org.khizana.host/.Host for user 0: +1s4ms
-12-27 17:20:48.999   684   809 I ImeTracker: org.khizana.host:44fa4e31: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
-12-27 17:20:49.019  1608  1608 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=org.khizana.host, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
-12-27 17:20:49.020   684  1914 W PackageConfigPersister: App-specific configuration not found for packageName: org.khizana.host and userId: 0
-12-27 17:20:49.042   684   699 I AppWidgetServiceImpl: setAppWidgetHidden() 0
-12-27 17:20:49.145  7922  7922 I ImeTracker: org.khizana.host:44fa4e31: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
-12-27 16:50:00.020   684  1887 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
-12-27 16:50:00.020   684  1887 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
-12-27 16:50:00.028   684   699 I AppWidgetServiceImpl: getAppWidgetIds() 0
-12-27 16:50:00.032   684  1888 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 16:50:00.121  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-12-27 16:50:00.122  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-12-27 16:50:00.148   684  1888 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 16:50:00.148   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-12-27 16:50:00.154   684  1888 I AppWidgetServiceImpl: getAppWidgetIds() 0
-12-27 16:50:00.155   684   699 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 16:50:00.169   684  1450 D ConnectivityService: requestNetwork for uid/pid:10216/7522 activeRequest: null callbackRequest: 250 [NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
-12-27 16:50:00.178   684  1012 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 16:50:00.178   684  1012 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 16:50:00.178   684  1012 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 16:50:00.178   684  1012 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 16:50:00.178   684  1012 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=251, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
-12-27 16:50:00.260   684   768 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 16:50:00.261   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-12-27 16:50:01.047  7522  7545 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=38bf2ebd-ead3-4e1b-ad96-fddbae609131, tags={ org.khizanalibrary.app.android.MoonWorker } ]
-12-27 17:30:00.012   684  1450 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
-12-27 17:30:00.012   684  1450 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
-12-27 17:30:00.017   684  1888 I AppWidgetServiceImpl: getAppWidgetIds() 0
-12-27 17:30:00.018   684   768 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:30:00.056  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-12-27 17:30:00.056  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-12-27 17:30:00.074   684   699 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 17:30:00.074   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-12-27 17:30:00.098   684  1914 I AppWidgetServiceImpl: getAppWidgetIds() 0
-12-27 17:30:00.099   684   768 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-12-27 17:30:00.168   684   768 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-12-27 17:30:00.169   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-01-01 17:30:00.013   684  1917 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
-01-01 17:30:00.014   684  1917 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
-01-01 17:30:00.018   684  1888 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.018   684  1915 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-01-01 17:30:00.072  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-01-01 17:30:00.073  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-01-01 17:30:00.080   684  1450 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.080   684  1450 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.093   684   699 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-01-01 17:30:00.095   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-01-01 17:30:00.099   684  1568 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.100   684  1568 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-01-01 17:30:00.239   684  1916 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-01-01 17:30:00.240   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-01-01 17:30:00.243   684  1916 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.243   684  1450 I AppWidgetServiceImpl: getAppWidgetOptions() 0
-01-01 17:30:00.279   684   699 I AppsFilter: interaction: PackageSetting{5f2014e org.khizana.host/10217} -> PackageSetting{58eff3d com.google.android.deskclock/10170} BLOCKED
-01-01 17:30:00.318   684  1047 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
-01-01 17:30:00.318   684  1047 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10170 package com.google.android.deskclock isStopped false
-01-01 17:30:00.360   684  1165 I AppWidgetServiceImpl: updateAppWidgetIds() 0
-01-01 17:30:00.362   684  1047 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 39
-01-01 17:30:00.379   684  1165 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.719   684  1917 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.719   684  1916 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
-01-01 17:30:00.719   684  1165 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.722   684  1916 I AppWidgetServiceImpl: notifyProviderInheritance() 0
-01-01 17:30:00.722   684  1165 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.748   684  1886 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.748   684  1886 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.748   684  1914 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.749   684  1917 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.749   684  1917 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:00.749   684  1917 I AppWidgetServiceImpl: getAppWidgetIds() 0
-01-01 17:30:01.127   684   740 I AppsFilter: interaction: PackageSetting{5f2014e org.khizana.host/10217} -> PackageSetting{3665fa8 com.android.chrome/10160} BLOCKED
-01-01 17:30:01.136   684  1047 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
-01-01 17:30:01.137   684  1047 D AppWidgetServiceImpl: Trying to notify widget providers changed
-01-01 17:30:01.137   684  1047 D AppWidgetServiceImpl: Trying to notify widget providers changed
-01-01 17:30:01.142   684  1047 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
-01-01 17:30:01.142   684  1047 D AppWidgetServiceImpl: Trying to notify widget providers changed
-01-01 17:30:01.142   684  1047 D AppWidgetServiceImpl: Trying to notify widget providers changed
-01-01 17:30:01.148   684  1886 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
-01-01 17:30:01.185  1763  1989 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
-01-01 17:30:01.185  1763  1989 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
-01-01 17:30:01.227  1429  1470 D AlphabeticIndexCompat: computeSectionName: cs: Khizana Test sectionName: K
-01-01 17:30:01.229   684  1165 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
-01-01 17:30:01.258  1429  1470 D AlphabeticIndexCompat: computeSectionName: cs: Khizana Test sectionName: K
-01-01 17:30:01.300  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
-01-01 17:30:01.301  1429  1429 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 20:37:26.429   685  1469 V SplashScreenExceptionList: SplashScreen checking exception for package org.khizana.host (target sdk:30) -> false
+12-27 20:37:26.431  1102  1195 V WindowManagerShell: Transition requested (#68): android.os.BinderProxy@7ec916a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=23 effectiveUid=10217 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=347197 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@604665b} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{c717ef8 org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 692 - 804, 1772) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 128 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 68 }
+12-27 20:37:26.431   685  1469 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=org.khizana.host/.Host (has extras)} with LAUNCH_SINGLE_TOP from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+12-27 20:37:26.435   685  2022 I AppsFilter: interaction: PackageSetting{2aa2b40 com.android.microdroid.empty_payload/10195} -> PackageSetting{68ae5a2 org.khizana.host/10217} BLOCKED
+12-27 20:37:26.446   685  2022 D CoreBackPreview: Window{2cf1397 u0 Splash Screen org.khizana.host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7a851c, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-27 20:37:26.448   685  1045 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+12-27 20:37:26.448   685  1045 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10217 package org.khizana.host isStopped false
+12-27 20:37:26.454   685   719 I ActivityManager: Start proc 8471:org.khizana.host/u0a217 for next-top-activity {org.khizana.host/org.khizana.host.Host}
+12-27 20:37:26.465  8471  8471 I rg.khizana.host: Late-enabling -Xcheck:jni
+12-27 20:37:26.506  8471  8471 I rg.khizana.host: Using CollectorTypeCMC GC.
+12-27 20:37:26.506   685   709 V WindowManager: Sent Transition (#68) createdAt=12-27 20:37:26.427 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=23 effectiveUid=10217 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=org.khizana.host/.Host } baseActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} topActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} origActivity=null realActivity=ComponentInfo{org.khizana.host/org.khizana.host.Host} numActivities=1 lastActiveTime=347197 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{d061087 Task{924c6bb #23 type=standard A=10217:org.khizana.host}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{4085bb4 org.khizana.host.Host} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(276, 692 - 804, 1772) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 128 - 1080, 2337) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 68 }
+12-27 20:37:26.506   685   709 V WindowManager:         {WCT{RemoteToken{d061087 Task{924c6bb #23 type=standard A=10217:org.khizana.host}}} m=OPEN f=NONE leash=Surface(name=Task=23)/@0xae82ea1 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) epz=Point(1080, 2400) d=0 taskParent=-1},
+12-27 20:37:26.510  8471  8471 W rg.khizana.host: Unexpected CPU variant for x86: x86_64.
+12-27 20:37:26.510  8471  8471 W rg.khizana.host: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, default
+12-27 20:37:26.616  8471  8471 D nativeloader: Configuring clns-9 for other apk /data/app/~~h5apu1gAUD0DBzuLLzG7Fw==/org.khizana.host-iW-7uadMX1RE4O2OArCShQ==/base.apk. target_sdk_version=30, uses_libraries=, library_path=/data/app/~~h5apu1gAUD0DBzuLLzG7Fw==/org.khizana.host-iW-7uadMX1RE4O2OArCShQ==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/org.khizana.host
+12-27 20:37:26.619  8471  8471 I rg.khizana.host: AssetManager2(0x70cbb80b4818) locale list changing from [] to [en-US]
+12-27 20:37:26.661  8471  8471 V GraphicsEnvironment: org.khizana.host is not listed in per-application setting
+12-27 20:37:26.662  8471  8471 V GraphicsEnvironment: org.khizana.host is not listed in ANGLE allowlist or settings, returning default
+12-27 20:37:26.707  8471  8471 I rg.khizana.host: AssetManager2(0x70cbb80b1618) locale list changing from [] to [en-US]
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: deleteHost() 0
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: deleteHostLocked() Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{55:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}}}
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{55:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}}}
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}}
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{54:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}}}
+12-27 20:37:26.716   685  2845 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{54:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}}}
+12-27 20:37:26.716   685  1045 D AppWidgetServiceImpl: Trying to notify widget removed
+12-27 20:37:26.717   685  2845 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}}
+12-27 20:37:26.717   685  2845 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{53:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}}}
+12-27 20:37:26.717   685  2845 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{53:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}}}
+12-27 20:37:26.717   685  2845 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}}
+12-27 20:37:26.718   685  2845 I AppWidgetServiceImpl: deleteAppWidgetLocked() AppWidgetId{52:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}}}
+12-27 20:37:26.718   685  2845 I AppWidgetServiceImpl: removeWidgetLocked() AppWidgetId{52:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}}}
+12-27 20:37:26.718   685  2845 I AppWidgetServiceImpl: cancelBroadcastsLocked() for Provider{ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}}
+12-27 20:37:26.718   685  2845 I AppWidgetServiceImpl: Deleted host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
+12-27 20:37:26.718   685  1045 D AppWidgetServiceImpl: Trying to notify widget removed
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
+12-27 20:37:26.718   685  1045 D AppWidgetServiceImpl: Trying to notify widget removed
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
+12-27 20:37:26.718   685  1045 D AppWidgetServiceImpl: Trying to notify widget removed
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: Widget host dead: HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: android.os.DeadObjectException
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transactNative(Native Method)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.BinderProxy.transact(BinderProxy.java:592)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.internal.appwidget.IAppWidgetHost$Stub$Proxy.appWidgetRemoved(IAppWidgetHost.java:260)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.handleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:3132)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl.-$$Nest$mhandleNotifyAppWidgetRemoved(AppWidgetServiceImpl.java:0)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.appwidget.AppWidgetServiceImpl$CallbackHandler.handleMessage(AppWidgetServiceImpl.java:5567)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Handler.dispatchMessage(Handler.java:110)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loopOnce(Looper.java:248)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.Looper.loop(Looper.java:338)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at android.os.HandlerThread.run(HandlerThread.java:85)
+12-27 20:37:26.718   685  1045 E AppWidgetServiceImpl: 	at com.android.server.ServiceThread.run(ServiceThread.java:49)
+12-27 20:37:26.746   685  2208 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 20:37:26.746   685  2208 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 20:37:26.746   685  2208 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 20:37:26.747   685  2208 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{56:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
+12-27 20:37:26.747   685  2208 I AppWidgetServiceImpl: Allocated widget id 56 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.747   685  2208 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 20:37:26.748   685  2208 I AppWidgetServiceImpl: Bound widget 56 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+12-27 20:37:26.749   685  2208 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 20:37:26.768   685  2208 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:26.748  8471  8471 W rg.khizana.host: type=1400 audit(0.0:78): avc:  denied  { read } for  name="u:object_r:incremental_prop:s0" dev="tmpfs" ino=229 scontext=u:r:untrusted_app_30:s0:c217,c256,c512,c768 tcontext=u:object_r:incremental_prop:s0 tclass=file permissive=0 app=org.khizana.host
+12-27 20:37:26.764  8471  8471 W rg.khizana.host: type=1400 audit(0.0:79): avc:  denied  { read } for  name="filesystems" dev="proc" ino=4026532076 scontext=u:r:untrusted_app_30:s0:c217,c256,c512,c768 tcontext=u:object_r:proc_filesystems:s0 tclass=file permissive=0 app=org.khizana.host
+12-27 20:37:26.791  8471  8471 I rg.khizana.host: AssetManager2(0x70cbb80b5ad8) locale list changing from [] to [en-US]
+12-27 20:37:26.792   685  2208 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 20:37:26.793   685  2208 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+12-27 20:37:26.793   685  2208 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+12-27 20:37:26.796   685  2208 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:26.798  8471  8471 D nativeloader: Configuring clns-10 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~iwnM0_-I-xVlzIJ9EoUVVQ==/org.khizanalibrary.app.test-gQmTv5vL_4QWsvMM_hAkMw==/lib/x86_64:/data/app/~~iwnM0_-I-xVlzIJ9EoUVVQ==/org.khizanalibrary.app.test-gQmTv5vL_4QWsvMM_hAkMw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-27 20:37:26.810   685  2271 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 20:37:26.812   685  2271 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{57:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
+12-27 20:37:26.812   685  2271 I AppWidgetServiceImpl: Allocated widget id 57 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.813   685  2271 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 20:37:26.813   685  2271 I AppWidgetServiceImpl: Bound widget 57 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
+12-27 20:37:26.813   685  2271 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 20:37:26.814   685  2271 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 20:37:26.815   685  2271 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:26.826   685  2271 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 20:37:26.826   685  2271 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{58:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
+12-27 20:37:26.826   685  2271 I AppWidgetServiceImpl: Allocated widget id 58 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.831   685  2271 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 20:37:26.831   685  2271 I AppWidgetServiceImpl: Bound widget 58 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
+12-27 20:37:26.831   685  2271 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 20:37:26.832   685  2271 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 20:37:26.832   685  2271 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:26.839   685  2271 I AppWidgetServiceImpl: allocateAppWidgetId() 0
+12-27 20:37:26.839   685  2271 I AppWidgetServiceImpl: addWidgetLocked() AppWidgetId{59:Host{HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}}:null}
+12-27 20:37:26.839   685  2271 I AppWidgetServiceImpl: Allocated widget id 59 for host HostId{user:0, app:10217, hostId:77, pkg:org.khizana.host}
+12-27 20:37:26.839   685  2271 I AppWidgetServiceImpl: bindAppWidgetId() 0
+12-27 20:37:26.840   685  2271 I AppWidgetServiceImpl: Bound widget 59 to provider ProviderId{user:0, app:10216, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
+12-27 20:37:26.840   685  2271 I AppWidgetServiceImpl: getAppWidgetInfo() 0
+12-27 20:37:26.848   685  2208 I AppWidgetServiceImpl: getAppWidgetViews() 0
+12-27 20:37:26.849   685  2208 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:26.869   685  2271 I AppWidgetServiceImpl: startListening() 0
+12-27 20:37:26.951   685  2271 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 20:37:26.951   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+12-27 20:37:26.956   685  2271 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:26.978   685  2208 D ConnectivityService: requestNetwork for uid/pid:10216/8011 activeRequest: null callbackRequest: 259 [NetworkRequest [ REQUEST id=260, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false declaredMethods: AVAIL|LOST|NC
+12-27 20:37:26.980   685  1013 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=260, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 20:37:26.980   685  1013 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=260, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 20:37:26.980   685  1013 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=260, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 20:37:26.980   685  1013 V WifiNetworkFactory: Accepted network request NetworkRequest [ REQUEST id=260, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 20:37:26.980   685  1013 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=260, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10216 RequestorUid: 10216 RequestorPkg: org.khizanalibrary.app.test UnderlyingNetworks: Null] ]
+12-27 20:37:27.000  8471  8471 I rg.khizana.host: AssetManager2(0x70cbb80be458) locale list changing from [] to [en-US]
+12-27 20:37:27.011   685  2271 D CoreBackPreview: Window{979bdba u0 org.khizana.host/org.khizana.host.Host}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6a0cbc8, mPriority=0, mIsAnimationCallback=false, mOverrideBehavior=0}
+12-27 20:37:27.063   685  2022 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 20:37:27.063   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 57
+12-27 20:37:27.070   685  2022 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:27.120   685  2208 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 20:37:27.121   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 58
+12-27 20:37:27.140   685  2208 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 20:37:27.146   685  2208 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 20:37:27.149   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 59
+12-27 20:37:27.462   685   709 I ActivityTaskManager: Displayed org.khizana.host/.Host for user 0: +1s32ms
+12-27 20:37:27.488   685  2208 D CoreBackPreview: Window{2cf1397 u0 Splash Screen org.khizana.host EXITING}: Setting back callback null
+12-27 20:37:27.502   685  1469 I AppWidgetServiceImpl: setAppWidgetHidden() 0
+12-27 20:37:27.760   685   812 I ImeTracker: org.khizana.host:4cff7b26: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 20:37:27.775  1542  1542 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1293 onStartInput(EditorInfo{EditorInfo{packageName=org.khizana.host, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-27 20:37:27.778   685  2271 W PackageConfigPersister: App-specific configuration not found for packageName: org.khizana.host and userId: 0
+12-27 20:37:27.806  8471  8471 I ImeTracker: org.khizana.host:4cff7b26: onCancelled at PHASE_CLIENT_ALREADY_HIDDEN
+12-27 20:37:27.950  8011  8030 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=2580d448-316d-40d1-8014-6168c8e43e0c, tags={ org.khizanalibrary.app.android.MoonWorker } ]
+12-27 20:37:27.994  8471  8476 I rg.khizana.host: Compiler allocated 5042KB to compile void android.view.ViewRootImpl.performTraversals()
+12-27 16:50:00.020   685  2208 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+12-27 16:50:00.025   685  2208 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+12-27 16:50:00.039   685  1798 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 16:50:00.040   685  1798 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 16:50:00.085  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 16:50:00.086  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 16:50:00.212   685  1306 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:50:00.213   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+12-27 16:50:00.217   685  2204 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 16:50:00.218   685  1306 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 16:50:00.362   685  1469 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 16:50:00.362   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+12-27 17:30:00.017   685  1307 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+12-27 17:30:00.023   685  1307 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+12-27 17:30:00.029   685  1079 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 17:30:00.034   685  2208 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 17:30:00.089  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 17:30:00.089  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+12-27 17:30:00.140   685  2021 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 17:30:00.140   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+12-27 17:30:00.142   685  2021 I AppWidgetServiceImpl: getAppWidgetIds() 0
+12-27 17:30:00.143   685  2021 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+12-27 17:30:00.234   685  2271 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+12-27 17:30:00.234   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+01-01 17:30:00.013   685  1307 I ActivityManager: Broadcasting: Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }
+01-01 17:30:00.016   685  1307 I ActivityManager: Enqueued broadcast Intent { act=android.intent.action.TIME_SET flg=0x400000 pkg=org.khizanalibrary.app.test }: 0
+01-01 17:30:00.017   685   826 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.018   685  1469 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+01-01 17:30:00.075  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+01-01 17:30:00.075  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+01-01 17:30:00.154   685  2021 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+01-01 17:30:00.159   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+01-01 17:30:00.175   685  2021 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.186   685  2267 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+01-01 17:30:00.240   685  2267 I AppsFilter: interaction: PackageSetting{68ae5a2 org.khizana.host/10217} -> PackageSetting{b74f197 com.google.android.deskclock/10170} BLOCKED
+01-01 17:30:00.270   685  1045 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_UNSTOPPED on user 0
+01-01 17:30:00.270   685  1045 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10170 package com.google.android.deskclock isStopped false
+01-01 17:30:00.364   685  2208 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+01-01 17:30:00.364   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+01-01 17:30:00.416   685  2845 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.432   685  1798 I AppWidgetServiceImpl: getAppWidgetOptions() 0
+01-01 17:30:00.544   685  1079 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.697   685  1079 I AppWidgetServiceImpl: updateAppWidgetIds() 0
+01-01 17:30:00.701   685  1045 D AppWidgetServiceImpl: Trying to notify widget update for package org.khizanalibrary.app.test with widget id: 56
+01-01 17:30:00.974   685  2021 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+01-01 17:30:00.974   685  1306 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.975   685  2021 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.975   685  2021 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:00.975   685  2271 I AppWidgetServiceImpl: notifyProviderInheritance() 0
+01-01 17:30:01.027   685  1307 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.031   685  1307 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.031   685  1307 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.031   685  1079 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.031   685  1079 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.031   685   826 I AppWidgetServiceImpl: getAppWidgetIds() 0
+01-01 17:30:01.125   685   743 I AppsFilter: interaction: PackageSetting{68ae5a2 org.khizana.host/10217} -> PackageSetting{1788ce com.android.chrome/10160} BLOCKED
+01-01 17:30:01.133   685  1045 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+01-01 17:30:01.133   685  1045 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.133   685  1045 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.138   685  2271 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+01-01 17:30:01.139   685  1045 I AppWidgetServiceImpl: Received broadcast: android.intent.action.PACKAGE_CHANGED on user 0
+01-01 17:30:01.144   685  1045 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.154   685  1045 D AppWidgetServiceImpl: Trying to notify widget providers changed
+01-01 17:30:01.200  1641  1851 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-01 17:30:01.201  1641  1851 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+01-01 17:30:01.269  1367  1400 D AlphabeticIndexCompat: computeSectionName: cs: Khizana Test sectionName: K
+01-01 17:30:01.276   685  2271 I AppWidgetServiceImpl: getInstalledProvidersForProfiles() 0
+01-01 17:30:01.331  1367  1400 D AlphabeticIndexCompat: computeSectionName: cs: Khizana Test sectionName: K
+01-01 17:30:01.367  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test
+01-01 17:30:01.368  1367  1367 D AlphabeticalAppsList: addAppsWithSections: adding sectionName: K with appInfoTitle: Khizana Test

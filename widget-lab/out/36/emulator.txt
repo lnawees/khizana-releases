@@ -16,7 +16,7 @@ WARNING      | Feature QuickbootFileBacked is disabled due to stability issues, 
 WARNING      | Failed to open /home/runner/.android/adbkey
 WARNING      | adbkey generation failed
 ERROR        | Unable to connect to adb daemon on port: 5037
-INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 2598
+INFO         | Storing crashdata in: /tmp/android-runner/emu-crash-37.3.10.db, detection is enabled for process: 2807
 INFO         | Initializing gfxstream backend
 INFO         | startOpenglesRendererImpl: gpu info
 INFO         | 
@@ -153,15 +153,15 @@ INFO         |   androidboot.vbmeta.digest=7466b5c28e6a3e1427b22ed2c317c6c706629
 INFO         |   androidboot.vbmeta.hash_alg=sha256
 INFO         |   androidboot.vbmeta.size=6848
 INFO         |   androidboot.veritymode=enforcing
-WARNING: cannnot unmap ptr 0x7f8419e01000 as it is in the protected range from 0x7f8319e00000 to 0x7f841a000000
+WARNING: cannnot unmap ptr 0x7fbd3a801000 as it is in the protected range from 0x7fbc3a800000 to 0x7fbd3aa00000
 pc_memory_init: above 4g size: 40000000
 INFO         | Monitoring duration of emulator setup.
 WARNING      | The emulator now requires a signed jwt token for gRPC access! Use the -grpc flag if you really want an open unprotected grpc port
 INFO         | Using security allow list from: /usr/local/lib/android/sdk/emulator/lib/emulator_access.json
-INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/2598/jwks/3f7b6557-1a1b-4926-b6a3-380c5024d098/active.jwk
-INFO         | Scanning /run/user/1001/avd/running/2598/jwks/3f7b6557-1a1b-4926-b6a3-380c5024d098 for jwk keys.
+INFO         | The active JSON Web Key Sets can be found here: /run/user/1001/avd/running/2807/jwks/76867f9d-f120-4267-8fe6-ba7cca57d5f4/active.jwk
+INFO         | Scanning /run/user/1001/avd/running/2807/jwks/76867f9d-f120-4267-8fe6-ba7cca57d5f4 for jwk keys.
 INFO         | Started GRPC server at 127.0.0.1:8554, security: Local, auth: +token
-INFO         | Advertising in: /run/user/1001/avd/running/pid_2598.ini
+INFO         | Advertising in: /run/user/1001/avd/running/pid_2807.ini
 INFO         | Activated packet streamer for uwb emulation
 INFO         | Activated packet streamer for bluetooth emulation
 INFO         | Successfully initialized netsim WiFi
@@ -169,23 +169,22 @@ INFO         | Setting display: 0 configuration to: 1080x2400, dpi: 420x420
 INFO         | setDisplayActiveConfig: id:0, 1080x2400
 INFO         | emulatorSetupEnvironment: Environment scene is not required
 USER_INFO    | Emulator is performing a full startup. This may take upto two minutes, or more.
-INFO         | Boot completed in 35622 ms
+INFO         | Boot completed in 38650 ms
 INFO         | Increasing screen off timeout, logcat buffer size to 2M.
-WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb: device offline'
-WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell settings put system screen_off_timeout 2147483647 ' failed: 'adb: device 'emulator-5554' not found'
-INFO         | Created VkInstance:0x55b6067b7800 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b6067b7800 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b6067b6000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b6067b6000 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b60733f800 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b60733f800 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b604c4d000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b604c4d000 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b611280000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b611280000 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b61eb0a800 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b61eb0a800 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b60e92b800 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b60e92b800 for application:'' engine:''.
-INFO         | Created VkInstance:0x55b60a90f000 for application:'' engine:''.
-INFO         | Destroyed VkInstance:0x55b60a90f000 for application:'' engine:''.
+WARNING      | adb command '/usr/local/lib/android/sdk/platform-tools/adb -s emulator-5554 shell logcat -G 2M ' failed: 'adb: device 'emulator-5554' not found'
+INFO         | Created VkInstance:0x5581b32be000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581b32be000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5581a7807000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581a7807000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5581a78c9000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581a78c9000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5581b75c5800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581b75c5800 for application:'' engine:''.
+INFO         | Created VkInstance:0x55819f9fc800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x55819f9fc800 for application:'' engine:''.
+INFO         | Created VkInstance:0x5581a602c000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581a602c000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5581bf9e7000 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581bf9e7000 for application:'' engine:''.
+INFO         | Created VkInstance:0x5581ba633800 for application:'' engine:''.
+INFO         | Destroyed VkInstance:0x5581ba633800 for application:'' engine:''.
