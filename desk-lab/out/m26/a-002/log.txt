@@ -41,3 +41,14 @@ NO BUTTON [data-act=placego]
 left in the folder before: 
 "disk22" ejected.
 Macintosh HD
+== without its disk: no answer Expecting value: line 1 column 1 (char 0)
+no answer Expecting value: line 1 column 1 (char 0)
+== asked again, still without it: no answer Expecting value: line 1 column 1 (char 0)
+/dev/disk23s1       	41504653-0000-11AA-AA11-0030654	/Volumes/قرص الكتب
+no answer Expecting value: line 1 column 1 (char 0)
+== the disk is back: no answer Expecting value: line 1 column 1 (char 0) | 49710 
+   named:  | device.kz library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal 
+== the disk is back: no answer Expecting value: line 1 column 1 (char 0)
+Volume on disk23s1 renamed to قرص آخر
+قرص آخر
+Macintosh HD
