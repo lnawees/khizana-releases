@@ -1,0 +1,75 @@
+     488 /tmp/l.txt
+2026-12-27 19:35:32.464 Df launchservicesd[124:eb1a] [com.apple.processmanager:front-35286506] QUITTING: pid=24438 asn=0x-0x68068 foreground=0 wasFront=0
+2026-12-27 19:35:32.464 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] ADDING: App:"مكتبة خزانة Networking" asn:0x0-68068 pid:24438 refs=5 @ 0x7fbd972664f0 exitStatus=0
+2026-12-27 19:35:32.464 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] ADDING { "ApplicationType"="UIElement", , "CFBundleExecutablePath"="/System/Volumes/Preboot/Cryptexes/OS/System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacO
+2026-12-27 19:35:32.466 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Sending reconnection to conn (Connection) <connection: 0x7fbd9700e860> { name = (anonymous), listener = false, pid = 0, euid = 0, egid = 0, asid = 0 }
+2026-12-27 19:35:32.466 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] DEATH: Removing app App:"مكتبة خزانة Networking" asn:0x0-68068 pid:24438 refs=5 @ 0x7fbd972664f0 from sRunningBoardDeathNotificationsSetRef.
+2026-12-27 19:35:32.466 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Sending exit status and unregister application, app=App:"مكتبة خزانة Networking" asn:0x0-68068 pid:24438 refs=4 @ 0x7fbd972664f0, exitStatus=0
+2026-12-27 19:35:32.466 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] virtual LSApplication::~LSApplication(), application [ 0x0-0x68068]  pid=24438 "مكتبة خزانة Networking" @ 0x7fbd97266500 being deleted, refs=1
+2026-12-27 19:35:32.481 I  launchservicesd[124:e889] [com.apple.launchservices:cas] DEATH: Received pid death for 24607, found application App:"\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i" asn:0x0-6e06e pid:24607 refs=5 @ 0x7fbd96740790 in session "LSSession:id=100002 @ 0x7fbd967053a0 Ap
+2026-12-27 19:35:32.481 Df launchservicesd[124:e889] [com.apple.processmanager:front-35286506] QUITTING: pid=24607 asn=0x-0x6e06e foreground=0 wasFront=0
+2026-12-27 19:35:32.481 I  launchservicesd[124:e889] [com.apple.launchservices:cas] ADDING: App:"\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i" asn:0x0-6e06e pid:24607 refs=5 @ 0x7fbd96740790 exitStatus=0
+2026-12-27 19:35:32.481 I  launchservicesd[124:e889] [com.apple.launchservices:cas] ADDING { "ApplicationType"="BackgroundOnly", , "CFBundleExecutablePath"="/System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.ap
+2026-12-27 19:35:32.482 I  launchservicesd[124:e889] [com.apple.launchservices:cas] Sending reconnection to conn (Connection) <connection: 0x7fbd9700e860> { name = (anonymous), listener = false, pid = 0, euid = 0, egid = 0, asid = 0 }
+2026-12-27 19:35:32.483 I  launchservicesd[124:e889] [com.apple.launchservices:cas] DEATH: Removing app App:"\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i" asn:0x0-6e06e pid:24607 refs=5 @ 0x7fbd96740790 from sRunningBoardDeathNotificationsSetRef.
+2026-12-27 19:35:32.483 I  launchservicesd[124:e889] [com.apple.launchservices:cas] Sending exit status and unregister application, app=App:"\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i" asn:0x0-6e06e pid:24607 refs=4 @ 0x7fbd96740790, exitStatus=0
+2026-12-27 19:35:32.483 I  launchservicesd[124:e889] [com.apple.launchservices:cas] virtual LSApplication::~LSApplication(), application [ 0x0-0x6e06e]  pid=24607 "\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i" @ 0x7fbd967407a0 being deleted, refs=1
+2026-12-27 19:35:32.500 A  launchservicesd[124:eb1a] (RunningBoardServices) assertionsDidInvalidate
+2026-12-27 19:35:32.508 A  launchservicesd[124:e5d7] (RunningBoardServices) observedProcessExitEvents
+2026-12-27 19:35:32.518 Df launchservicesd[124:eb1a] [com.apple.xpc:connection] [0x7fbd9703c6f0] invalidated because the client process (pid 24608) either cancelled the connection or exited
+2026-12-27 19:35:32.518 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] CLIENT: 0x7fbd97013520/24608 Received XPC_ERROR on connection from our client, so invalidating it and our connection.
+2026-12-27 19:35:32.518 Df launchservicesd[124:eb1a] [com.apple.xpc:connection] [0x7fbd97122ee0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-27 19:35:32.518 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Destroying notification in event handler, notification=LSNotification: id=490 session=0x186a2  fPid=24608
+2026-12-27 19:35:32.518 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Destroying notification in event handler, notification=LSNotification: id=493 session=0x186a2  fPid=24608
+2026-12-27 19:35:32.519 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Destroying notification in event handler, notification=LSNotification: id=492 session=0x186a2  fPid=24608
+2026-12-27 19:35:32.519 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Destroying notification in event handler, notification=LSNotification: id=491 session=0x186a2  fPid=24608
+2026-12-27 19:35:32.519 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] Destroying notification in event handler, notification=LSNotification: id=494 session=0x186a2  fPid=24608
+2026-12-27 19:35:32.519 Df launchservicesd[124:eb1a] [com.apple.xpc:connection] [0x7fbd97122ee0] invalidated after the last release of the connection object
+2026-12-27 19:35:32.521 I  launchservicesd[124:e889] [com.apple.launchservices:cas] DEATH: Received pid death for 24608, found application App:"QuickLookUIService (\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i)" asn:0x0-6f06f pid:24608 refs=5 @ 0x7fbd97259660 in session "LSSession:id=10000
+2026-12-27 19:35:32.521 Df launchservicesd[124:e889] [com.apple.processmanager:front-35286506] QUITTING: pid=24608 asn=0x-0x6f06f foreground=0 wasFront=0
+2026-12-27 19:35:32.521 I  launchservicesd[124:e889] [com.apple.launchservices:cas] ADDING: App:"QuickLookUIService (\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i)" asn:0x0-6f06f pid:24608 refs=5 @ 0x7fbd97259660 exitStatus=0
+2026-12-27 19:35:32.521 I  launchservicesd[124:e889] [com.apple.launchservices:cas] ADDING { "ApplicationType"="BackgroundOnly", , "CFBundleExecutablePath"="/System/Library/Frameworks/QuickLookUI.framework/Versions/A/XPCServices/QuickLookUIService.xpc/Contents/MacOS/QuickLookUIService", , "CFBundleI
+2026-12-27 19:35:32.523 I  launchservicesd[124:e889] [com.apple.launchservices:cas] Sending reconnection to conn (Connection) <connection: 0x7fbd9700e860> { name = (anonymous), listener = false, pid = 0, euid = 0, egid = 0, asid = 0 }
+2026-12-27 19:35:32.523 I  launchservicesd[124:e889] [com.apple.launchservices:cas] DEATH: Removing app App:"QuickLookUIService (\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i)" asn:0x0-6f06f pid:24608 refs=5 @ 0x7fbd97259660 from sRunningBoardDeathNotificationsSetRef.
+2026-12-27 19:35:32.523 I  launchservicesd[124:e889] [com.apple.launchservices:cas] Sending exit status and unregister application, app=App:"QuickLookUIService (\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i)" asn:0x0-6f06f pid:24608 refs=4 @ 0x7fbd97259660, exitStatus=0
+2026-12-27 19:35:32.523 I  launchservicesd[124:e889] [com.apple.launchservices:cas] virtual LSApplication::~LSApplication(), application [ 0x0-0x6f06f]  pid=24608 "QuickLookUIService (\040\-hOpen and Save Panel Service (مكتبة خزانة)\040\-i)" @ 0x7fbd97259670 being deleted, refs=1
+2026-12-27 19:35:32.529 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.529 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.529 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.529 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.533 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.533 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.533 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.534 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.534 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.534 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.534 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.558 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.559 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.559 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.560 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.560 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.560 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.561 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.561 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.561 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.563 Df launchservicesd[124:e5d7] [com.apple.runningboard:process] Hit the server for a process handle 1655faa100005f3a that resolved to: [app<application.org.khizanalibrary.app.12888257300.12888257329.22FD8F60-59AA-4FEB-9906-BAA3B45C4B43(501)>:24378]
+2026-12-27 19:35:32.564 Df launchservicesd[124:ead9] [com.apple.processmanager:front-35286506] QUITTING: pid=24378 asn=0x-0x67067 foreground=1 wasFront=0
+2026-12-27 19:35:32.564 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] ADDING: App:"مكتبة خزانة" asn:0x0-67067 pid:24378 refs=7 @ 0x7fbd97145a10 exitStatus=0
+2026-12-27 19:35:32.564 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] ADDING { "ApplicationType"="Foreground", , "CFBundleExecutablePath"="/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana", , "CFBundleIdentifier"="org.khizanalibrary.app", , "CFBundleShortVersionStr
+2026-12-27 19:35:32.568 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] Sending reconnection to conn (Connection) <connection: 0x7fbd9700e860> { name = (anonymous), listener = false, pid = 0, euid = 0, egid = 0, asid = 0 }
+2026-12-27 19:35:32.568 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] DEATH: Removing app App:"مكتبة خزانة" asn:0x0-67067 pid:24378 refs=6 @ 0x7fbd97145a10 from sRunningBoardDeathNotificationsSetRef.
+2026-12-27 19:35:32.568 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] Sending exit status and unregister application, app=App:"مكتبة خزانة" asn:0x0-67067 pid:24378 refs=5 @ 0x7fbd97145a10, exitStatus=0
+2026-12-27 19:35:32.570 I  launchservicesd[124:eb1a] [com.apple.launchservices:cas] CLIENT: 0x7fbd97007570/110 Mapped requested session to session id 100002
+2026-12-27 19:35:32.571 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.572 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.572 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.572 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.573 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] CLIENT: 0x7fbd9670e940/450 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:32.687 I  launchservicesd[124:e5d7] [com.apple.launchservices:cas] CLIENT: 0x7fbd9721d220/509 Need to lookup or create kLSDefaultSessionID for client.
+2026-12-27 19:35:36.316 I  launchservicesd[124:ead9] [com.apple.launchservices:cas] virtual LSApplication::~LSApplication(), application [ 0x0-0x67067]  pid=24378 "مكتبة خزانة" @ 0x7fbd97145a20 being deleted, refs=1
+2026-12-27 19:35:37.861 A  launchservicesd[124:ead9] (RunningBoardServices) assertionsDidInvalidate
+23532 bash /Users/runner/work/_temp/lab/bin/a-002/run.sh
+30204 bash /Users/runner/work/_temp/lab/bin/a-002/run.sh
+== /Users/runner/مكتبتي: ["/Users/runner/مكتبتي",{"base_read_ms":0.29342700000000005,"base_save_ms":3.672225,"dir":"/Users/runner/مكتبتي/Khizana","external":false,"free":107850772480,"fs":"apfs","home
+pressed انقل المكتبة
