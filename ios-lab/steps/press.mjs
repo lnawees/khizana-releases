@@ -7,14 +7,15 @@ const SEE = `return { text: document.body.innerText.replace(/\\s+/g, ' ').slice(
 const ICON = "type != 'XCUIElementTypeIcon'", OCC = `label CONTAINS 'فتح خيبر' AND ${ICON}`;
 // each: its page of the home screen, its name there, and what must stand in Khizana after it
 const has = (w) => `return document.body.innerText.slice(0, 400).includes('${w}')`;
+const NIGHT_OR_DAY = `return /أعمال (يوم الأحد|هذه الليلة)/.test(document.body.innerText.slice(0, 400))`;     // (by the hour it is tried at)
 const Q = {
-  button: [0, "label BEGINSWITH 'أعمال هذ'", has('أعمال يوم الأحد')],
+  button: [0, "label BEGINSWITH 'أعمال هذ'", NIGHT_OR_DAY],
   occasion: [0, OCC, has('فتح خيبر')],
   read: [0, "label BEGINSWITH 'تابع القراءة:'", has('كفاية الأصول')],
   pin: [0, "label == 'رسالة في الطهارة'", has('رسالة في الطهارة')],
   search: [1, "label BEGINSWITH 'ابحث عن كتاب'", `return document.activeElement?.tagName === 'INPUT'`],
   tool: [1, "label CONTAINS 'المعاجم'", has('المعاجم')],
-  small: [1, "label CONTAINS 'أعمال هذا اليوم' OR label BEGINSWITH 'الأحد،'", has('أعمال يوم الأحد')],
+  small: [1, "label CONTAINS 'أعمال هذا اليوم' OR label CONTAINS 'أعمال هذه الليلة' OR label BEGINSWITH 'الأحد،' OR label BEGINSWITH 'ليلة الاثنين'", NIGHT_OR_DAY],
   large: [2, OCC, has('فتح خيبر')],
 };
 // (a part of a widget says where it stands in its widget: here is where each widget stands on an iPhone 17's screen)
