@@ -1,1 +1,2 @@
 == savenow
+FAIL the standing window saves: waited 60000 ms: const { S } = await import('/js/state.js'); const D = S.dialog; return D && !D.busy && (D.done || D.error) ? JSON.stringify({ done: D.done, error: D.error }) : 
