@@ -101,3 +101,8 @@ memory: Khizana [46142]: 64-bit    Footprint: 96 MB (16384 bytes per page)     p
 01:14:16.888 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
 01:15:21.645 ["resize","820x1123"]
 == home
+ok   home: {"cls":"","size":"820x1123","zoom":1,"top":0,"acts":[]} (18234 ms)
+FAIL a slow drag down the page: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/actions: invalid session id: Session does not exist
+FAIL a flick: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/actions: invalid session id: Session does not exist
+FAIL a flick back: /session/ADFA244F-D200-45DF-9EAE-A8D2037D8864/actions: invalid session id: Session does not exist
+ok   the covers’ row moved by a finger: hrow hm-row 0 (20 ms)
