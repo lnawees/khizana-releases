@@ -4,3 +4,11 @@ all well
 memory: Khizana [783]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 80 MB     phys_footprint_peak: 84 MB com.apple.WebKit.WebContent [812]: 64-bit    Footprint: 108 MB (16384 bytes per page) 
 == comeback2
 ok   a book: {"page":12,"o":44,"k":"o","y":118.4,"idx":12,"into":-62.4,"words":["12","o",0,118.4],"top":6150,"art":["set","34.545",448],"next":528,"bars":"fixed bover mbars"} (14430 ms)
+ok   left and come back to, 1: rest {"page":22,"o":956,"k":"o","y":36.4,"idx":22,"into":389.5,"words":["22","o",956,36.4],"top":12748,"art":["set","34.545",559],"next":187,"bars":"fixed bover"}
+     left {"page":22,"o":956,"k":"o","y":36.4,"idx":22,"into":389.5,"words":["22","o",956,36.4],"top":12748,"art":["set","34.545",559],"next":187,"bars":"fixed bover"}
+     back {"page":22,"o":956,"k":"o","y":36.4,"idx":22,"into":389.5,"words":["22","o",956,36.4],"top":12748,"art":["set","34.545",559],"next":187,"bars":"fixed bover mbars"}
+     on the way: 5: no book | 3004: 22 set -390 559 12748 (15948 ms)
+ok   left and come back to, 2: rest {"page":33,"o":612,"k":"o","y":25.7,"idx":33,"into":289.2,"words":["33","o",612,25.7],"top":14959,"art":["set","34.545",596],"next":325,"bars":"fixed bover"}
+     left {"page":33,"o":612,"k":"o","y":25.7,"idx":33,"into":289.2,"words":["33","o",612,25.7],"top":14959,"art":["set","34.545",596],"next":325,"bars":"fixed bover"}
+     back {"page":33,"o":612,"k":"o","y":25.7,"idx":33,"into":289.2,"words":["33","o",612,25.7],"top":14959,"art":["set","34.545",596],"next":325,"bars":"fixed bover mbars"}
+     on the way: 5: no book | 2642: 33 set -289 596 14959 (15511 ms)
