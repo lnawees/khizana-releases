@@ -1,9 +1,9 @@
 // App Store Connect, asked for Khizana's record. The log is public: what is private of a person (names, addresses, telephones)
 // is never written here, only whether it is there.
 import { createPrivateKey, sign } from 'node:crypto';
-import { readFileSync } from 'node:fs';
-import { readdirSync } from 'node:fs';
-import { createHash } from 'node:crypto';
+
+
+
 const KID = 'T7VBHWK5D6', ISS = 'a72b9606-4145-4b98-a878-45ea0e709675', APP = '6852458264';
 const b64 = (x) => Buffer.from(typeof x === 'string' ? x : JSON.stringify(x)).toString('base64url');
 const token = () => {
@@ -18,29 +18,14 @@ export async function ask(path, method = 'GET', data) {
 }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
-// the pictures of the Mac's page as Khizana looks on Apple's devices (PLAT-19, Ali 2026-12-27)
-const attempt = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 700)}`); } };
-const PAGE = '05dc49c6-aaa4-4766-b34f-92ad268e8644';
-const nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
-await attempt('the pictures', async () => {
-  const dir = new URL('../files/mac-pictures-2/', import.meta.url), files = readdirSync(dir).filter((f) => f.endsWith('.png')).sort();
-  const sets = (await ask(`/v1/appStoreVersionLocalizations/${PAGE}/appScreenshotSets`)).data;
-  let set = sets.find((s) => s.attributes.screenshotDisplayType === 'APP_DESKTOP');
-  set ||= (await ask('/v1/appScreenshotSets', 'POST', { data: { type: 'appScreenshotSets', attributes: { screenshotDisplayType: 'APP_DESKTOP' }, relationships: { appStoreVersionLocalization: { data: { type: 'appStoreVersionLocalizations', id: PAGE } } } } })).data;
-  // (what stood there from an earlier time goes)
-  for (const p of (await ask(`/v1/appScreenshotSets/${set.id}/appScreenshots?limit=50`)).data) await ask(`/v1/appScreenshots/${p.id}`, 'DELETE');
-  const ids = [];
-  for (const f of files) {
-    const b = readFileSync(new URL(f, dir));
-    const p = (await ask('/v1/appScreenshots', 'POST', { data: { type: 'appScreenshots', attributes: { fileName: f, fileSize: b.length }, relationships: { appScreenshotSet: { data: { type: 'appScreenshotSets', id: set.id } } } } })).data;
-    for (const o of p.attributes.uploadOperations) {
-      const r = await fetch(o.url, { method: o.method, headers: Object.fromEntries(o.requestHeaders.map((h) => [h.name, h.value])), body: b.subarray(o.offset, o.offset + o.length) });
-      if (!r.ok) throw new Error(`${f}: ${r.status}`);
-    }
-    await ask(`/v1/appScreenshots/${p.id}`, 'PATCH', { data: { type: 'appScreenshots', id: p.id, attributes: { uploaded: true, sourceFileChecksum: createHash('md5').update(b).digest('hex') } } });
-    ids.push(p.id);
-  }
-  await ask(`/v1/appScreenshotSets/${set.id}/relationships/appScreenshots`, 'PATCH', { data: ids.map((id) => ({ type: 'appScreenshots', id })) });
-  let at; for (let i = 0; i < 40; i++) { at = (await ask(`/v1/appScreenshotSets/${set.id}/appScreenshots?limit=50`)).data; if (at.every((p) => ['COMPLETE', 'FAILED'].includes(p.attributes.assetDeliveryState?.state))) break; await nap(5000); }
-  return at.map((p) => `${p.attributes.fileName} ${p.attributes.assetDeliveryState?.state} ${p.attributes.imageAsset?.width}x${p.attributes.imageAsset?.height} ${(p.attributes.assetDeliveryState?.errors || []).map((e) => e.code + ' ' + e.description).join(' | ')}`);
+// the notes for Apple's reviewers on the Mac's page. Who they may call is typed by Ali himself: here it is only said whether it is there
+const attempt = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 900)}`); } };
+const VERSION = 'b2dc842b-a8f4-425e-a7f1-bfe5c5241bc2', NOTES = "Khizana Library is a free library of Arabic books (mainly Islamic studies) with research tools. The interface is in Arabic and reads from right to left. No account, no payment and no sign-in: every part is open from the first start.\n\nHow to try it: the first start asks for a name, which may be left empty, and offers bundles of books, which can be passed over. On the home page press «تصفّح كل الكتب» in the search box, choose any book, then «تصفّح الكتاب» to read it at once or «نزّل الكتاب» to keep it on the Mac. The search box finds a title, an author or a phrase inside the books. Select text on a page to copy, highlight or annotate it. «الأدوات العلمية» at the side holds the research tools: the Quran with its readings and commentaries, the dictionaries, the prayers, and «المطبعة», which lays out a Word or PDF file as a book. «إضافة كتاب» adds the reader's own files, which stay on their Mac.\n\nClosing the window leaves Khizana running, so that books being downloaded go on; its Dock icon brings the window back, and ⌘Q ends it. Books are saved as PDF, or printed, with the system's own printing (com.apple.security.print). Files are read and saved only where the reader chooses in the system's own panels (files.user-selected.read-write). Notifications tell of a finished download and of news of the library. Links that begin with khizana:// or https://khizanalibrary.org/book/ open a book in it.";
+const told = (a) => ({ first: !!a.contactFirstName, last: !!a.contactLastName, phone: !!a.contactPhone, mail: !!a.contactEmail, account: a.demoAccountRequired, notes: (a.notes || '').length });
+await attempt('for the reviewers', async () => {
+  const had = (await ask(`/v1/appStoreVersions/${VERSION}/appStoreReviewDetail`).catch(() => ({}))).data;
+  const attributes = { notes: NOTES, demoAccountRequired: false };
+  const r = had ? await ask(`/v1/appStoreReviewDetails/${had.id}`, 'PATCH', { data: { type: 'appStoreReviewDetails', id: had.id, attributes } })
+    : await ask('/v1/appStoreReviewDetails', 'POST', { data: { type: 'appStoreReviewDetails', attributes, relationships: { appStoreVersion: { data: { type: 'appStoreVersions', id: VERSION } } } } });
+  return { before: had ? told(had.attributes) : 'nothing', now: told(r.data.attributes) };
 });
