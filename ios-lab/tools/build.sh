@@ -17,7 +17,7 @@ cp "$TOOLS/hook.js" ui/js/lab-hook.js
 sed -i '' 's#<script type="module" src="js/app.js">#<script src="js/lab-hook.js"></script><script type="module" src="js/app.js">#' ui/index.html
 [ "$(grep -c lab-hook ui/index.html)" = 1 ]
 plutil -insert NSAppTransportSecurity -json '{"NSAllowsArbitraryLoads":true}' src-tauri/Info.ios.plist
-[ -d node_modules/@tauri-apps/cli ] || npm ci --no-audit --no-fund
+{ [ -d node_modules/@tauri-apps/cli ] && { ! grep -q '"esbuild"' package.json || [ -d node_modules/esbuild ]; }; } || npm ci --no-audit --no-fund   # (a pull request laid over it may ask for one more)
 [ -d src-tauri/gen/apple/khizana.xcodeproj ] || npx tauri ios init --ci
 node ios/setup.mjs
 export CARGO_TERM_COLOR=never
