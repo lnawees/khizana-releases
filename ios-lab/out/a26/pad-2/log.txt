@@ -14,3 +14,28 @@ sys	0m0.205s
 0
 15:24  up  1:08, 1 user, load averages: 38.34 139.08 175.93
 com.facebook.WebDriverAgentRunner.xctrunner: 72620
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 14:21:19",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.11"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+khizana 352db99
