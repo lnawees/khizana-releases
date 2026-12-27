@@ -51,3 +51,48 @@ ok   two books: [1,2] (350 ms)
 ok   read by scrolling, 0 px on: flow 0 12 31 104 | the PDF opened 12 25 101 13 | another window and back, 1 12 25 101 13 | another window and back, 2 12 25 101 13 | another window and back, 3 12 25 101 13 | turned upright and back 12 25 101 13 | larger letters chosen in the other 12 18 101 13 | and the size before 12 25 101 13 | larger letters chosen here 12 22 102 13 | and larger 12 18 102 13 | and the size before 12 25 102 13 | the other closed 12 25 102 13 | the PDF closed 12 31 102 0 (33813 ms)
 FAIL read by scrolling, 260 px on: the PDF opened: {"read":12,"page":12,"o":420,"y":19,"pdf":0,"w":860,"n":18} then {"read":12,"page":12,"o":420,"y":12,"pdf":13,"w":574,"n":18}
 FAIL read page by page, 0 px on: the PDF opened: {"read":12,"page":12,"o":25,"y":101,"pdf":13,"w":574,"n":0} then {"read":12,"page":12,"o":31,"y":131,"pdf":0,"w":860,"n":0}
+ok   read page by page, 120 px on: flow 260 12 420 19 | the PDF opened 12 420 12 13 | page 0 12 25 101 | the PDF opened 12 31 131 0 | page 120 12 31 26 | the PDF opened 12 25 26 13 | another window and back, 1 12 25 26 13 | another window and back, 2 12 25 26 13 | another window and back, 3 12 25 26 13 | larger letters chosen in the other 12 18 27 13 | and the size before 12 25 26 13 | larger letters chosen here 12 22 26 13 | and larger 12 18 26 13 | and the size before 12 25 26 13 | the other closed 12 25 26 13 | the PDF closed 12 31 26 0 (27905 ms)
+ok   left upright: 1 (3015 ms)
+2 failed
+memory: Khizana [96340]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [96350]: 64-bit    Footprint: 369 MB (16384 bytes per page) 
+01:15:46.302 ["resize","820x811"]
+01:15:49.620 ["resize","820x1123"]
+01:15:50.847 ["resize","820x811"]
+01:15:54.477 ["resize","820x1123"]
+01:17:05.285 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:17:09.640 ["resize","820x811"]
+01:17:14.056 ["resize","820x1123"]
+01:17:14.939 ["resize","820x811"]
+01:17:19.110 ["resize","820x1123"]
+01:18:01.972 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:18:28.962 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:42.493 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:52.255 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:56.815 ["resize","820x811"]
+01:20:01.154 ["resize","820x1123"]
+01:20:02.175 ["resize","820x811"]
+01:20:06.875 ["resize","820x1123"]
+01:20:18.979 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:20:54.707 ["resize","820x1148"]
+01:20:56.292 ["resize","820x1123"]
+01:20:59.652 ["resize","820x811"]
+01:21:01.298 ["resize","820x1123"]
+01:21:08.519 ["resize","820x1123"]
+01:21:11.278 ["resize","820x1123"]
+01:21:27.775 ["resize","820x1123"]
+01:21:28.698 ["resize","820x1123"]
+01:21:43.834 ["resize","820x1148"]
+01:21:45.688 ["resize","820x1123"]
+01:21:48.908 ["resize","1180x763"]
+01:22:32.981 ["resize","1180x366"]
+01:22:37.549 ["resize","1180x763"]
+01:24:17.416 ["resize","820x1123"]
+01:31:24.886 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:31:32.523 ["resize","820x811"]
+01:31:38.135 ["resize","820x1123"]
+01:32:02.768 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:32:05.970 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:32:34.853 ["resize","820x1123"]
+01:32:37.584 ["resize","1180x763"]
+01:33:40.888 ["resize","820x1123"]
+== pdfstay
