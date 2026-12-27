@@ -6,3 +6,8 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:35:27 FAIL opens: Error: waited 40000 ms: return !!document.querySelector("#app")?.children.length && document.readyState === "complete"
+    at until (file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:45:190)
+    at async file:///tmp/a4.mjs:9:105
+    at async step (file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a4.mjs:9:1
