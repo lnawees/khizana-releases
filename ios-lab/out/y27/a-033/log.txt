@@ -62,3 +62,8 @@ memory: Khizana [14596]: 64-bit    Footprint: 90 MB (16384 bytes per page)     p
 08:48:36.313 ["resize","820x1123"]
 08:48:41.447 ["resize","820x1123"]
 == side
+ok   on its side: ["",[1180,763,"touchsel paper-book android ios has-rail wbar ptr-top"]] (16297 ms)
+all well
+memory: Khizana [18106]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [18428]: 64-bit    Footprint: 90 MB (16384 bytes per page) 
+== opening
+ok   Khizana: [1180,763,"touchsel paper-book android ios has-rail wbar ptr-top"] (11144 ms)
