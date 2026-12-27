@@ -6,3 +6,7 @@ ok   the tools: {"ms":5267,"at":{"born":1798348645087,"view":"soon","list":false
 ok   a search, down its results: {"ms":5338,"at":{"born":1798348662843,"view":"results","list":false,"soon":false,"q":"الصلاة","book":null,"press":null,"y":2187}} (18304 ms)
 ok   the dictionaries: {"ms":6584,"at":{"born":1798348679179,"view":"lexicon","list":false,"soon":false,"q":"كتب","book":null,"press":null,"y":0}} (16423 ms)
 ok   «المطبعة» with a file, named and turned: {"ms":6169,"at":{"born":1798348695106,"view":"press","list":false,"soon":false,"q":"","book":null,"press":["work",true,"ink","اسم كتبته",4],"y":0}} (15844 ms)
+ok   the mushaf: {"ms":8432,"at":{"born":1798348713086,"view":"reader","list":false,"soon":false,"q":"","book":[1000003442,24,true,false],"press":null,"y":0}} (19497 ms)
+ok   a book: {"ms":5711,"at":{"born":1798348737466,"view":"reader","list":false,"soon":false,"q":"","book":[2,6,false,false],"press":null,"y":0}} (23503 ms)
+ok   home again: {"born":1798348737466,"view":"library","list":false,"soon":false,"q":"","book":null,"press":null,"y":0} (1563 ms)
+all well
