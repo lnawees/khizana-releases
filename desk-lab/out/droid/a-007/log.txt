@@ -31,3 +31,17 @@ data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
 18:54:17 ok   letters changed out of its sight, as a reader does: ["the same page","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"17.25px\",\"bar\":56}","{\"view\":\"reader\",\"idx\":320,\"y\":0,\"history\":1,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (8497 ms)
 18:54:35 ok   its boxes and windows after that: a file chosen, left: ["com.android.camera2","the same page"] (17801 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:54:49 ok   put away by the reader: the home page: [["* Recent #0: Task{ebb8d2a #7 type=home I=com.google.android.apps.nexuslauncher/.NexusLauncherActivity}\n    realActivity={org.khizanalibrary.app.test/org.khizana","16956","10"],"{\"view\":\"reader\",\"idx\":11,\"y\":0,\"history\":3,\"w\":412,\"h\":842,\"dpr\":2.625,\"letters\":\"15px\",\"bar\":56}"] (14262 ms)
+18:54:56 downloading {"done":19,"running":3,"queued":136} [
+  '16956',
+  '* ServiceRecord{5df58d7 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.android.DownloadService c:org.khizanalibrary.app.test} isForeground=true foregroundId=4107 types=0x00000001 foregroundNoti=Notification(channel=downloads shortcut=null contentView=null vibrate=null sound=null defaults=0 fl',
+  ''
+]
