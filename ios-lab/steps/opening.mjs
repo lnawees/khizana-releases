@@ -10,6 +10,7 @@ const P = `const { S, live, back, home } = await import('/js/state.js'), { rende
 const film = async (d, name, move) => {
   const f = path.join(d.out, `${d.kind}-${name}.mp4`), p = spawn('xcrun', ['simctl', 'io', d.udid, 'recordVideo', '--codec=h264', '--force', f], { stdio: 'ignore' });
   await nap(1500); await move(); await nap(1200); p.kill('SIGINT'); await new Promise((r) => { p.on('exit', r); setTimeout(r, 60e3); });
+  for (let i = 0; i < 120 && !(fs.existsSync(f) && fs.statSync(f).size); i++) await nap(500); // (a busy Mac puts the film in its place a while after)
   execFileSync('avconvert', ['--preset', 'Preset1280x720', '--source', f, '--output', f.replace('.mp4', '-small.mp4'), '--replace'], { stdio: 'ignore' }); fs.rmSync(f); return fs.statSync(f.replace('.mp4', '-small.mp4')).size;
 };
 const REC = `const t0 = performance.now(), L = window.__op = []; let was = ''; const top = (s) => { const r = document.querySelector(s)?.getBoundingClientRect(); return r ? Math.round(r.top) : null; };
