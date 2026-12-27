@@ -172,3 +172,12 @@ memory: Khizana [79952]: 64-bit    Footprint: 93 MB (16384 bytes per page)     p
 == mushaf
 ok   its window by a link: [null,{"menus":["overlay:  القرآن الكريم كتاب الله تبارك وتعالى عن الكتاب مشاركة ٦٠٤ صفحة · نحو ٢ م.ب · يستغرق نحو دقيقة واحدة نزّل الكتاب تصفّح الكتاب "],"sel":""}] (16372 ms)
 ok   read at once: [1115,["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],[]] (6267 ms)
+ok   its pages turned: [["reader",20,"","touchsel android ios phone fixed bover mfull mglass"],21,22,23,24] (9006 ms)
+ok   a tap: the bars: [["reader",24,"٢٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"],["back:رجوع إلى الرئيسية","closebook:أغلق الكتاب","aboutbook:القرآن الكريم كتاب الله تبارك ","ondlbook:كتاب على الإنترنت: يحتاج إلى ا","wins:١ ","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:٢٥ / ٦٠٤","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة "]] (2138 ms)
+ok   a verse held: {"menus":[],"sel":"إِنَّ فِي خَلْقِ السَّمَاوَاتِ وَالْأَرْ"} (3163 ms)
+ok   what it opens: ["BUTTON:التفسير ",{"menus":["overlay: القراءات والتفسير ملاحظاتي هنا تغيير الاختيار البقرة ١٦٤ على هذه الآية ١٧ تفسيراً، ١ منها مما اخترت لوّن مواضع اختلاف القراءات حروف حركات أداء القراءات التفسير التفاسير الشيعية تفسير شبّر السيد عبد ال"],"sel":""}] (4906 ms)
+ok   back: ["reader",24,"٢٥ / ٦٠٤","touchsel android ios phone fixed bover mfull mglass mbars"] (3070 ms)
+all well
+memory: Khizana [82610]: 64-bit    Footprint: 118 MB (16384 bytes per page)     phys_footprint: 118 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [82658]: 64-bit    Footprint: 141 MB (16384 bytes per page) 
+== tools
+ok   home: ["qiraat:مصحف القراءات والتفسير","shuruh:شرح كفاية الأصول","lexicon:المعاجم اللغوية","sources:صفحة المصادر","press:المطبعة","soon:رجال الحديث: قريباً"] (11822 ms)
