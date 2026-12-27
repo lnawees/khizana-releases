@@ -34,3 +34,7 @@ com.facebook.WebDriverAgentRunner.xctrunner: 13110
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == opening
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (26174 ms)
+     from 475: 1 f 475 vv0 head0 page-417 1844 | 291 click 475 vv0 head0 page-417 1844 | 381 scroll 0 vv0 head0 page56 944
+     from 475: 0 f 475 vv0 head0 page-417 1844 | 240 click 475 vv0 head0 page-417 1844 | 291 scroll 0 vv0 head0 page56 944
+     from 475: 0 f 475 vv0 head0 page-417 1844 | 1766 click 475 vv0 head0 page-417 1844 | 1818 scroll 0 vv0 head0 page56 944
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (33885 ms)
