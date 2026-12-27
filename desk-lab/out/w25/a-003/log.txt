@@ -101,3 +101,24 @@ to the library
 == site: added: ["bulk",null,"4 books","over -",null]
 --- look site-4-added
 D:\a\_temp\lab\out\a-003\site-4-added.png 1920x1080
+== site: a page and an EPUB: ["bulk",{"kind":"sharein","files":["صفحة.html","كتاب EPUB.epub"]},"4 books","over -","أين تريد إضافة هذه الملفّات؟ صفحة.html كتاب EPUB.epub إضافة كتاب لخزانتك لتقرأه وتبحث فيه إضافة للمطبعة ليصير كتابًا جاهزًا للطباعة إلغاء"]
+--- look site-5-kinds
+D:\a\_temp\lab\out\a-003\site-5-kinds.png 1920x1080
+1
+== site: added too: ["bulk",null,"6 books","over -",null]
+== asked of Windows, site, nothing under way:
+SYSTEM:
+None.
+
+{"queued":158,"skipped":2}
+== asked of Windows, site, books coming in:
+SYSTEM:
+[PROCESS] \Device\HarddiskVolume3\Users\runneradmin\AppData\Local\Khizana\Khizana.exe
+
+134 called off
+["done","cancelled"]
+== asked of Windows, site, all ended:
+SYSTEM:
+None.
+
+--- close
