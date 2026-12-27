@@ -19,16 +19,17 @@ const RIGHT = `const b = document.querySelector('.pdfbody').getBoundingClientRec
   const c = document.createElement('canvas'); c.width = Math.round(r.width * devicePixelRatio); c.height = Math.round(r.height * devicePixelRatio); const src = document.createElement('canvas'); src.width = i.naturalWidth; src.height = i.naturalHeight; src.getContext('2d').drawImage(i, 0, 0);
   const x = c.getContext('2d'); x.imageSmoothingQuality = 'high'; x.drawImage(src, 0, 0, c.width, c.height); c.id = 'lab-right'; c.style.cssText = 'position:absolute;inset:0;width:100%;height:100%;z-index:5'; e.append(c); return [c.width, c.height]`;
 export default (d) => [
-  ['Khizana', async () => { await d.open(); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
+  ['Khizana', async () => { await d.open(); if (process.env.WIDE) { await d.turn('LANDSCAPE'); await nap(1800); } await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
   ['a PDF of letters', async () => {
     fs.writeFileSync('/tmp/letters12.pdf', letters(12));
     const book = { title: 'كتاب من اثنتي عشرة صفحة', authors: ['مؤلف'], editors: [], category: 'العقائد', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null };
     const id = await d.js(`const { api } = await import('/js/api.js'); const s = await api('add_book', { book: ${JSON.stringify(book)}, paths: ['/tmp/letters12.pdf'], keep_pdf: true }); return s.book ?? s.id`);
-    await d.js(`const { S } = await import('/js/state.js'); S.dialog = null; const pdf = await import('/js/pdfview.js'); pdf.close(); const { openBook } = await import('/js/reader.js'); await openBook(${id}, 0, 2, null, { fresh: true }); pdf.open(S.reader); return 1`); await nap(3500);
+    await d.js(`const { S } = await import('/js/state.js'); S.dialog = null; const pdf = await import('/js/pdfview.js'); pdf.close(); const { openBook } = await import('/js/reader.js'); await openBook(${id}, 0, 2, null, { fresh: true }); pdf.open(S.reader); return 1`); await nap(2500); if (process.env.WIDE) await d.js(`const f = document.querySelector('.pdfbar [data-p="full"], .pdfbar [data-p="wide"], .pdfbar [data-p="max"]'); f?.click(); return f ? f.dataset.p : [...document.querySelectorAll('.pdfbar [data-p]')].map((x) => x.dataset.p)`).then((x) => console.log('     the button', JSON.stringify(x))); await nap(3000);
     const a = await d.js(AT); cut(d, '0-whole', a.at); return a;
   }],
   ...[1, 2, 3, 4, 5].map((n) => [`smaller, ${n}`, async () => {
     await d.js(WHEEL(60, 1)); await nap(1500); const a = await d.js(AT); cut(d, `${n}-as-it-is`, a.at); const r = await d.js(RIGHT); await nap(500); cut(d, `${n}-right`, a.at);
     await d.js(`document.getElementById('lab-right')?.remove(); return 1`); return [a, r];
   }]),
+  ...(process.env.WIDE ? [['left upright', async () => { await d.turn('PORTRAIT'); await nap(1500); return 1; }]] : []),
 ];
