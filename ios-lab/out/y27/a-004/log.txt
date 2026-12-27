@@ -103,3 +103,7 @@ ok   on its side: ["",[1180,763,"touchsel android ios has-rail wbar ptr-top"]] (
 all well
 memory: Khizana [68468]: 64-bit    Footprint: 67 MB (16384 bytes per page)     phys_footprint: 67 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [68781]: 64-bit    Footprint: 81 MB (16384 bytes per page) 
 == strips
+ok   Khizana: 1 (8815 ms)
+ok   the home page: {"top":[],"foot":[]} (5862 ms)
+ok   the side menu: {"top":[],"foot":[]} (4896 ms)
+ok   «الكتب»: {"top":[],"foot":[]} (8384 ms)
