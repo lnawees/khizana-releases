@@ -228,6 +228,23 @@ jobs:
                   print('a group:', 'ours' if g['attributes'].get('isInternalGroup') else 'others', '| all copies by itself:', g['attributes'].get('hasAccessToAllBuilds'), '| testers:', len(who), who, '| copies:', len(has))
           l = copies(); told(l)
           if ANSWER == 'look': groups(); sys.exit()
+          # «rejoin»: the account's holder is put back among our own testers (whoever presses «Stop Testing» in TestFlight is taken out of
+          # them); only when he said so. His address goes from Apple to Apple, and is never shown here.
+          if ANSWER == 'rejoin':
+              def quiet(path, body=None, method='GET', **q):
+                  sys.stdout, was = open(os.devnull, 'w'), sys.stdout
+                  try: return ask(path, body, method, **q)
+                  finally: sys.stdout = was
+              me = next((u['attributes'] for u in (quiet('/v1/users', limit='50') or {}).get('data', []) if 'ACCOUNT_HOLDER' in (u['attributes'].get('roles') or [])), None)
+              g = next((g['id'] for g in (ask(f'/v1/apps/{APP}/betaGroups', **{'fields[betaGroups]': 'isInternalGroup', 'limit': '20'}) or {}).get('data', []) if g['attributes'].get('isInternalGroup')), None)
+              if not me or not g: print('::error::no holder or no group'); sys.exit(1)
+              t = (quiet('/v1/betaTesters', **{'filter[email]': me['username'], 'limit': '5'}) or {}).get('data', [])
+              print('known as a tester already:', len(t))
+              r = quiet(f'/v1/betaGroups/{g}/relationships/betaTesters', {'data': [{'type': 'betaTesters', 'id': t[0]['id']}]}, 'POST') if t else None
+              if r is None:
+                  r = quiet('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': me['username'], 'firstName': me.get('firstName'), 'lastName': me.get('lastName')},
+                                                         'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}, 'POST')
+              print('put back:', r is not None); time.sleep(20); told(copies()); groups(); sys.exit(0 if r is not None else 1)
           # (Apple looks a copy over for some minutes before it may be asked about)
           for i in range(60):
               b = next((b for b in l if b['version'] == ANSWER), None)
