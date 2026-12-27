@@ -41,3 +41,10 @@ FAIL «رواية»: a word held: page: Argument 1 ('root') to Document.createTr
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:23:55
+FAIL «رواية»: page by page: not there: [data-act=menu] «الخط»
+FAIL turned on its side and back: the same words: page: null is not an object (evaluating 'm.getBoundingClientRect') readSpot@tauri://localhost/js/reader.js:2232:14
+@
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL a new start: the look is kept, and the letters are there from the first: page: null is not an object (evaluating 'S.reader.detail') @
+@tauri://localhost/js/lab-hook.js:23:55
+FAIL «رقمي» chosen: not there: [data-act=menu] «الخط»
