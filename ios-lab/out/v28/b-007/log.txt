@@ -115,3 +115,10 @@ memory: Khizana [55732]: 64-bit    Footprint: 80 MB (16384 bytes per page)     p
 ok   the tool: ["press","work","book",1,820,1123,"touchsel paper-grey android ios phone"] (9918 ms)
 ok   its names: [[["prmeta",811,491,533,[]],1123,0],[["prmeta",811,649,691,[]],1123,0]] (12542 ms)
 ok   and the book again: [[[67,696,"block"]],1123,0] (1883 ms)
+ok   a paper of one’s own size: [[["prmy",811,583,627,[]],1123,0],[["prmy",811,635,679,[]],1123,0]] (9926 ms)
+ok   a title’s words: [["ixword",811,589,679,[]],1123,0] (8144 ms)
+ok   the first page again: touchsel paper-grey android ios phone ptr-top (1025 ms)
+all well
+memory: Khizana [56020]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 106 MB com.apple.WebKit.WebContent [56059]: 64-bit    Footprint: 125 MB (16384 bytes per page) 
+== boxes
+ok   a book, at a page of text: 1123 (13096 ms)
