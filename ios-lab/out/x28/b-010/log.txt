@@ -5,3 +5,7 @@ khizana 804cf0331 Merge commit 'refs/pull/430/head' of https://github.com/lnawee
 ok   Khizana: [402,778,"touchsel paper-book android ios phone ptr-top"] (9247 ms)
 ok   a note, by the keyboard: ["p:درس اليوم start","p:قال الأستاذ إنه حجة مطلقا في كل حال start","p:والسطر الثالث هنا start"] (5449 ms)
 ok   «Bold» of the system's menu: ["more >  > Format > Bold","حجة","p:قال الأستاذ إنه <b>حجة</b> مطلقا في كل حال start"] (12502 ms)
+ok   «Underline» of it: ["more >  > Format > Underline","مطلقا","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11431 ms)
+ok   «Italic» of it: a note has none: ["more >  > Format > Italic","الأستاذ","p:قال الأستاذ إنه <b>حجة</b> <u>مطلقا</u> في كل حال start"] (11315 ms)
+ok   the buttons over an iPad's keyboard: none on an iPhone (0 ms)
+ok   words pasted over a word at the head of a line: the spaces beside it stay: ["والسطر","دليل قاطع الثالث هنا","back in one step","asked by the page","مطلقا"] (7220 ms)
