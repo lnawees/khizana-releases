@@ -3,3 +3,13 @@
   "MinimumOSVersion" => "16.4"
 installed /tmp/given/Khizana.app
 == home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب ","wins:١ ","open:تابع قراءة اللهوف في قتلى الطف","open:تابع القراءة","open: مثير الأحزان ص ٦ · اليوم ","open: اصول البحث ص ٩ · اليوم ","open:مقتل الحسين ص ٣٤ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً "]} (7061 ms)
+ok   a slow drag down the page: {"frames":161,"worst":66,"late":7,"from":0,"to":472,"back":0,"backBy":0,"big":[]} (2930 ms)
+ok   a flick: {"frames":189,"worst":43,"late":1,"from":472,"to":1193,"back":0,"backBy":0,"big":[]} (3214 ms)
+ok   a flick back: {"frames":181,"worst":129,"late":4,"from":1193,"to":0,"back":0,"backBy":0,"big":[[16,326],[17,384]]} (3286 ms)
+ok   the covers’ row moved by a finger: hrow hm-row 0 (18 ms)
+ok   side menu: {"cls":"touchsel android ios phone ptr-top drawer-open","size":"402x778","zoom":1,"top":0,"acts":["drhome:الرئيسية ","mybooks:كتبي ٩ ","klib:الكتب ","soon:الأدوات العلمية ","notes:ملاحظاتي ","downloads:التنزيلات ","news:الإشعارات ١ ","add:إضافة كتاب ","soon:المزيد ","drcat:السيرة والتاريخ ٨ ","drcat:علوم أخرى ١ ","refreshall:تحديث قائمة الكتب ","night:الوضع الليلي "]} (1741 ms)
+ok   the menu goes by a tap beside it: false (1115 ms)
+ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى الرئيسية","menu:المزيد","wins:١ ","bookstab:كل الكتب","bookstab:كتب خزانة ٣٧","bookstab:تقريرات ١٧","bundle:تراث السيد السيستاني ٠/٥٤ ٥٤ ك","bundle:أصول فقه الشيعة ٠/٣١ ٣١ كتاباً","kshelfall:عرض الكل","netpickall: الأزهار الأرجية ","netpickall: الرياض البديعة في أصول الدين ","netpickall: تاريخ مكة المشرفة والمسجد الح","netpickall: فقه الثقلين في شرح تحرير الوس","netpickall: فقه الثقلين في شرح تحرير الوس","menu:تصفية","menu:اسم الكتاب ","libview:أغلفة ","libview:قائمة ","coverbig:غلاف «101 سوال و جواب پيرامون ","coverbig:غلاف «110 سرمشق از سخنان حضرت ","coverbig:غلاف «444 مسألة فقهية»"]} (4190 ms)
+ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (2895 ms)
+ok   the sheet pulled a little and let go: true (1732 ms)
