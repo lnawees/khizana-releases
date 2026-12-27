@@ -101,3 +101,9 @@ ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (4515 ms)
 ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (7828 ms)
      from 804: 0 f 804 vv0 head38 page-702 2646 | 1697 click 804 vv0 head38 page-702 2646 | 1715 PUT 195>0 | 1724 scroll 0 vv0 head38 page102 985 -> soon
 ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (7906 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 14524 | 1898 click 2400 vv0 head38 page-2298 14524 -> online
+ok   «الكتب» far down, then a book: 0 of 1 with the head out of sight for a frame (9403 ms)
+     from 16069: 0 f 16069 vv0 head38 page-15967 16859 | 2158 click 16069 vv0 head38 page-15967 16859 | 2208 scroll 0 vv0 head38 page102 790 | 2406 scroll 0 vv0 head38 page102 790 | 2524 PUT 0>0 | 2858 scroll 0 vv0 head38 page102 790 -> reader
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 1 with the head out of sight for a frame (9983 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 14524 | 1793 click 2400 vv0 head38 page-2298 14524 | 1845 PUT 1856>420 | 1853 scroll 420 vv0 head38 page-318 2646 -> library
+ok   «رجوع» from a page far down to one far down: 0 of 1 with the head out of sight for a frame (10146 ms)
