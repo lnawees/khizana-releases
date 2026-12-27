@@ -10,7 +10,8 @@ const SPOT = `const { S } = await import('/js/state.js'), { readSpot } = await i
 const OVER = `const { S } = await import('/js/state.js'), { openBook } = await import('/js/reader.js'), o = S.books.find((b) => b.id !== S.reader.detail.summary.id); await openBook(o?.id ?? 1e9 + 8990, 0, 12); return 1`;
 const act = (d, a) => d.js(`const { actions } = await import('/js/actions.js'); await actions[${JSON.stringify(a)}](document.createElement('b')); return 1`);
 export default (d) => {
-  const rest = async () => { let a = await d.js(SPOT); for (let i = 0; i < 30; i++) { await nap(250); const b = await d.js(SPOT); if (JSON.stringify(a) === JSON.stringify(b)) return b; a = b; } return a; };
+  // (at rest: the same four times over. A busy Mac tells the page of a glide in jumps, with nothing for a quarter of a second between them)
+  const rest = async () => { let a = await d.js(SPOT), n = 0; for (let i = 0; i < 60; i++) { await nap(250); const b = await d.js(SPOT); n = JSON.stringify(a) === JSON.stringify(b) ? n + 1 : 0; if (n > 3) return b; a = b; } return a; };
   const flick = async (n = 3) => { const W = await d.js('return [innerWidth, innerHeight]'); for (let i = 0; i < n; i++) { await d.draw([[W[0] / 2, W[1] * 0.72], [W[0] / 2 + 4, W[1] * 0.3, 120]]); await nap(350); } return rest(); };
   const back = async () => { const W = await d.js('return [innerWidth, innerHeight]'); await d.draw(finger(W[0] - 2, W[0] - 260, W[1] * 0.5, W[1] * 0.52, 260), 0, 8); await nap(1300); return rest(); };
   const same = (a, b, off = 3) => a.view === b.view && a.id === b.id && a.read === b.read && a.page === b.page && Math.abs(a.o - b.o) < 40 && Math.abs(a.y - b.y) <= off;
@@ -27,6 +28,7 @@ export default (d) => {
     ]),
     ['«صفحة كاملة», and the screen turned', async () => {
       const pad = (await d.js('return screen.width')) > 700, out = [];
+      if (!(await d.js(SPOT)).flow) { await act(d, 'scrollmode'); await nap(1200); } // (read as one long page: so again on its side)
       await d.js(`const { gotoPage } = await import('/js/reader.js'); await gotoPage(0, 33, true); return 1`); await nap(1500);
       await act(d, 'fitpage'); await nap(1500); const a = await rest(); out.push(a);
       if (!pad) { await act(d, 'fitpage'); await nap(1500); const b = await rest(); out.push(b); if (a.flow || b.read !== a.read) throw new Error(JSON.stringify(out)); return '\n     ' + out.map((x) => JSON.stringify(x)).join('\n     '); }
