@@ -185,3 +185,22 @@ Type "REG QUERY /?" for usage.
 == the package is there: double click on a.htm
    msedge | a.htm and 1 more page - Profile 1 - Microsoft​ Edge
 == the package is there: double click on a.epub
+   Khizana | خزانة
+--- look store-1-epub
+D:\a\_temp\lab\out\a-003\store-1-epub.png 1920x1080
+== the EPUB a double click opened: ["library",null,"0 books","over the first question","أهلاً بك في خزانة مكتبتك الشخصية للكتب العربية. الاسم متابعة"]
+calm
+--- close
+18:34:39 closed
+== its first questions answered: double click on a.epub
+   Khizana | خزانة
+--- look store-2-epub
+D:\a\_temp\lab\out\a-003\store-2-epub.png 1920x1080
+== the EPUB again: ["library",{"kind":"sharein","files":["a.epub"]},"0 books","over -","أين تريد إضافة هذا الملفّ؟ a.epub إضافة كتاب لخزانتك لتقرأه وتبحث فيه إضافة للمطبعة ليصير كتابًا جاهزًا للطباعة إلغاء"]
+1
+== added: ["bulk",null,"1 books","over -",null]
+== asked of Windows, store, nothing under way:
+SYSTEM:
+None.
+
+{"queued":158,"skipped":2}
