@@ -63,3 +63,8 @@ ok   «رجوع» out of the book: ? | page (6091 ms)
 FAIL into it again, page by page: not there: [data-act=menu] «الخط»
 ok   a page turned back from the middle: ["? | main pzx","? | main pzx"] (2289 ms)
 ok   drawn from the edge and let go: neither back nor a turn: ["? | main pzx","? | main pzx",["touchstart@6486","touchmove@6489","touchmove@6506","touchcancel@6509"]] (7915 ms)
+ok   and back: ? | page (5643 ms)
+FAIL as it was: one long page: not there: [data-act=menu] «الخط»
+2 failed
+memory: Khizana [37982]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [37985]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== hold
