@@ -22,7 +22,7 @@ press '.kcv'; sleep 1.2; press '.bigcov .bc-open'; sleep 2.5; skip; now "the boo
 press '[data-act="onreadbook"]'; until_ 'const { S } = await import("/js/state.js"); return S.view === "reader" && !!document.querySelector("article.paper")' 60; sleep 2; skip; now "read online"; shot 7-reader
 for k in 1 2 3; do hand swipe 700 500 300 0 12 1; sleep 1.2; done; now "three swipes"; hand key left; sleep 0.8; now "←"
 hand key cmd+f; sleep 1; hand text "الله"; sleep 0.4; hand key return; sleep 3; now "a word looked for"; shot 8-find
-hand key esc; sleep 0.8; hand key cmd+comma; sleep 2; skip; now "⌘,"; shot 9-settings
+hand key esc; sleep 0.8; hand key cmd+,; sleep 2; skip; now "⌘,"; shot 9-settings
 hand key cmd+q; sleep 3; pgrep -x Khizana > /dev/null && echo "still running" || echo "ended"
 up; sleep 3; osascript -e 'tell application "System Events" to tell process "Khizana" to set frontmost to true' > /dev/null; now "opened again"; shot 10-again
 log show --last 6m --predicate 'process == "Khizana" AND (messageType == error OR messageType == fault)' --style compact 2>/dev/null | cut -c1-200 | awk '{ $1=""; $2=""; print }' | sort | uniq -c | sort -rn | head -12
