@@ -1,6 +1,0 @@
-import { nap } from '../tools/drive.mjs';
-import { past, toHome } from './look.mjs';
-const SHOWN = `return { menus: [...document.querySelectorAll('.menu, .ctx, .overlay, .sheet')].filter((e) => e.getClientRects().length).map((e) => e.className + ': ' + e.innerText.replace(/\\s+/g, ' ').slice(0, 160)), foot: document.querySelector('.pickbar, .netpick, .dlbar')?.innerText?.slice(0, 80), pick: (await import('/js/state.js')).S.online?.picking, ticks: [...((await import('/js/state.js')).S.online?.ticks || [])] }`;
-export default (d) => [
-  ['held', async () => { await d.open(); await d.place(); await past(d); await d.tapOn('[data-act=allbooks]'); await nap(2500); const [h] = await d.js('return [innerHeight]'); await d.draw([[200, h * 0.8], [200, h * 0.35, 200]], 60); await nap(4500); const p = await d.js(`const e = [...document.querySelectorAll('main .kcv')].find((x) => { const r = x.getBoundingClientRect(); return r.top > 150 && r.bottom < innerHeight - 60 && r.width > 40; }); if (!e) return null; const r = e.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2, c: e.className, a: e.dataset.act, id: e.dataset.id, up: !!e.closest('.netphone') }`); await d.press(p.x, p.y, 800); await nap(900); await d.shot('ticked'); return [p, await d.js(SHOWN)]; }],
-];
