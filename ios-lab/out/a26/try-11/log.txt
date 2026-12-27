@@ -163,3 +163,16 @@ memory: Khizana [74034]: 64-bit    Footprint: 109 MB (16384 bytes per page)     
 18:50:52.293 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
 [7, 2, 13]
 Warning: Please switch to user/foreground/com.apple.SpringBoard service identifier (rdar://78126471)
+kept [[('adiya', 'medium'), ('read', 'medium'), ('pins', 'medium'), ('search', 'medium'), ('adiya', 'small'), ('read', 'small'), 'org.khizanalibrary.app'], [('adiya', 'large'), ('pins', 'large')], ['com.apple.DocumentsApp', 'com.apple.reminders', 'com.apple.Maps', 'com.apple.news', 'com.apple.Preferences', 'com.apple.MobileAddressBook', 'com.apple.shortcuts', 'com.apple.Passwords', 'com.apple.Preview', 'com.apple.Health', 'com.apple.Fitness', 'com.apple.Passbook', 'com.facebook.WebDriverAgentRunner.xctrunner']]
+Detected file type from extension: PNG
+Note: No display specified. Defaulting to display: F511D594-67A9-4722-BE6C-CE8B85680A19 (screenID: 1, name: LCD)
+Wrote screenshot to: /tmp/lab/out/try-11/pad-after.png
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate org.khizanalibrary.app.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "org.khizanalibrary.app" failed. found nothing to terminate
+	found nothing to terminate
+the finger is started again
+com.facebook.WebDriverAgentRunner.xctrunner: 77355
+== pages
