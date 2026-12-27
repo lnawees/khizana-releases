@@ -35,3 +35,8 @@ data="android.intent.category.LAUNCHER"
 18:35:34 ok   saving left without a place: ["{\"kind\":\"export\",\"id\":2,\"expKind\":\"pdf\",\"opts\":{\"notes\":true,\"highlights\":true,\"bookmarks\":true},\"part\":null,\"busy\":true,\"done\":null}",[]] (11801 ms)
 18:35:34 before TOTAL PSS: 146176 TOTAL RSS: 318560 TOTAL SWAP (KB): 0
 18:35:41 the save screen came after 6210 ms; memory (KB): 
+18:37:41 FAIL a long book as PDF: Error: waited 120000 ms: const { S } = await import('/js/state.js'); const D = S.dialog; return D && !D.busy && (D.done || D.files) ? JSON.stringify({ done: D.done, files: D.files, ms: 
+    at until (file:///home/runner/work/_temp/lab/bin/a-005/tools/droid/droid.mjs:45:190)
+    at async file:///home/runner/work/_temp/lab/bin/a-005/tools/droid/files.mjs:36:162
+    at async step (file:///home/runner/work/_temp/lab/bin/a-005/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/bin/a-005/tools/droid/files.mjs:33:1
