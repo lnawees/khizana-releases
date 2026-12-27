@@ -28,3 +28,49 @@ FAIL mine, come back to: asis: page: no answer from the page
 FAIL today, come back to: asis: page: no answer from the page
 FAIL all, come back to: asis: page: no answer from the page
 FAIL as it was: page: no answer from the page
+6 failed
+memory: 
+09:47:22.029 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:47:55.971 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:48:11.169 ["resize","1180x763"]
+09:48:54.636 ["resize","820x1123"]
+09:49:32.111 ["resize","1180x763"]
+09:50:18.519 ["REJECTED","nameNow@tauri://localhost/js/notes.js:146:191\nlistHead@tauri://localhost/js/notes.js:234:186\nviewNotes@tauri://localhost/js/notes.js:293:17\n@tauri://localhost/js/app.js:283:76\ninNames@tauri://localhost/js/morph.js:15:28\nrender@tauri://localhost/js/app.js:283:26\nreread@tauri://localhost/js/notes.js:41:33"]
+09:50:28.990 ["resize","820x1123"]
+09:50:36.575 ["resize","1180x763"]
+09:50:58.976 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:51:03.638 ["resize","1180x366"]
+09:51:15.524 ["resize","1180x407"]
+09:51:22.421 ["resize","1180x366"]
+09:51:29.995 ["resize","1180x407"]
+09:51:37.286 ["resize","1180x366"]
+09:51:43.235 ["resize","1180x407"]
+09:51:50.278 ["resize","1180x366"]
+09:52:03.732 ["resize","1180x376"]
+09:53:04.594 ["resize","1180x366"]
+09:53:47.670 ["resize","1180x763"]
+09:54:38.696 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:54:51.901 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:55:04.190 ["resize","1180x763"]
+09:55:41.106 ["resize","820x1123"]
+09:56:14.245 ["resize","1180x763"]
+09:56:53.336 ["resize","820x1123"]
+09:57:13.720 ["resize","1180x763"]
+09:57:20.917 ["resize","820x1123"]
+09:57:33.406 ["resize","1180x763"]
+09:57:40.902 ["resize","820x1123"]
+10:01:55.872 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+10:01:59.705 ["resize","1180x763"]
+10:02:07.284 ["resize","1180x366"]
+10:02:13.688 ["resize","1180x763"]
+10:02:23.169 ["resize","1180x366"]
+10:02:24.112 ["resize","1180x763"]
+10:02:28.660 ["resize","1180x366"]
+10:02:31.939 ["resize","1180x763"]
+10:05:39.553 ["resize","820x1123"]
+10:06:09.371 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+10:06:25.218 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+the finger is started again
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=53):
+Error returned in reply from CoreSimulatorService: Connection interrupted
+Software caused connection abort
