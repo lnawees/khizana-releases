@@ -1095,3 +1095,4 @@ ok   press: read: {"ms":10369,"text":" رسالة في الطهارة السيد
 all well
 memory: Khizana [82594]: 64-bit    Footprint: 76 MB (4096 bytes per page)     phys_footprint: 76 MB     phys_footprint_peak: 96 MB com.apple.WebKit.WebContent [82825]: 64-bit    Footprint: 91 MB (4096 bytes per page) 
 == closed
+FAIL closed, then read: something else opened
