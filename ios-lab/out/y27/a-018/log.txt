@@ -43,3 +43,4 @@ eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:23:55
 ok   book 2: ["إبصار العين في أنصار الحسين",291,"paper print raw"] (16978 ms)
+FAIL thrown down from page 14: {"frames":616,"settles":[],"back":[["from rest",2509,66,66],["from rest",14541,127,127],["from rest",20194,62,62],["from rest",26890,66,66]],"lost":0,"pauses":[[23934,1479,1],[22275,1437,38],[26685,1263,0],[25307,1235,0],[17683,1211,3],[16273,1118,42]],"far":13051,"worst":1479,"many":24}
