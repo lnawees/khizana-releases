@@ -49,3 +49,7 @@ data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
 18:40:13 ok   the reader dark: ended, again: ["! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"reader\",\"part\":0,\"idx\":4,\"y\":0,\"history\":1,\"tabs\":2}"] (16307 ms)
 18:40:13 ok   light again: 1 (41 ms)
+18:40:28 PAGE ERROR {"exceptionId":7,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"374","stackTrace":{"callFrames":[{"functionName":"","scriptId":"374","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-824221754221227
+18:40:28 PAGE ERROR {"exceptionId":8,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"375","stackTrace":{"callFrames":[{"functionName":"","scriptId":"375","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-8242217542
+18:40:28 ok   the phone's letters larger while it is open: ["{\"view\":\"reader\",\"part\":0,\"idx\":4,\"y\":0,\"history\":1,\"tabs\":2}","15804","{\"view\":\"library\",\"y\":0,\"history\":0,\"tabs\":1}"] (15358 ms)
+18:40:31 ok   the cover: what stands there: غلاف عشوائي | ارفع صورة الغلاف | صوّر الغلاف (2986 ms)
