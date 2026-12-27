@@ -1,3 +1,139 @@
 ProductName:		macOS
 ProductVersion:		15.8.3
 BuildVersion:		24H241
+46818 /Applications/Khizana.app/Contents/MacOS/Khizana
+2026-12-27 18:07:59.953 A  Khizana[46818:1c06f] (libsystem_secinit.dylib) AppSandbox
+2026-12-27 18:08:02.954 Df Khizana[46818:1c0dc] [com.apple.containermanager:xpc] Requesting container lookup; personaid = -1, type = NOPERSONA, name = <unknown>, origin [pid = 0, personaid = 0], proximate [pid = 0, personaid = 0], class = 2, identifier = <priv
+2026-12-27 18:08:04.282 Df Khizana[46818:1c0dd] [com.apple.xpc:connection] [0x600002840780] activating connection: mach=false listener=false peer=false name=com.apple.audio.SandboxHelper
+2026-12-27 18:08:14.858 A  Khizana[46818:1c2e4] (libsystem_containermanager.dylib) container_create_or_lookup_app_group_path_by_app_group_identifier
+2026-12-27 18:08:14.859 Df Khizana[46818:1c2e4] [com.apple.containermanager:xpc] Requesting app group container lookup; personaid = -1, type = NOPERSONA, name = <unknown>, origin [pid = 0, personaid = 0], proximate [pid = 0, personaid = 0], identifier = <priva
+2026-12-27 18:08:14.861 Df Khizana[46818:1c2e4] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: success
+2026-12-27 18:08:14.876 Df Khizana[46818:1c0cd] [com.apple.chrono:widget] Creating WidgetCenter connection.
+2026-12-27 18:08:14.877 Df Khizana[46818:1c0cd] [com.apple.xpc:connection] [0x7f77c91f5e20] activating connection: mach=true listener=false peer=false name=com.apple.chrono.widgetcenterconnection
+2026-12-27 18:08:15.232 A  Khizana[46818:1c2e4] (libsystem_containermanager.dylib) container_create_or_lookup_app_group_path_by_app_group_identifier
+2026-12-27 18:08:15.232 Df Khizana[46818:1c2e4] [com.apple.containermanager:unspecified] container_create_or_lookup_app_group_path_by_app_group_identifier: success
+     org.khizanalibrary.app.widgets(1.1.0)
+	            Path = /Applications/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex
+	            UUID = 87017074-C458-4FFF-9F8A-C14D87E3B979
+	       Timestamp = 2026-12-27 18:07:58 +0000
+	             SDK = com.apple.widgetkit-extension
+	   Parent Bundle = /Applications/Khizana.app
+	    Display Name = مكتبة خزانة
+	      Short Name = مكتبة خزانة
+	     Parent Name = مكتبة خزانة
+	        Platform = macOS
+
+     com.apple.reminders.WidgetExtension(1.0)
+	            Path = /System/Applications/Reminders.app/Contents/PlugIns/RemindersWidgetExtension.appex
+	            UUID = 35143C98-1CDC-5164-B893-2348B9152EB8
+/Users/runner/Library/Group Containers/group.org.khizanalibrary.app:
+total 8
+drwx------@  5 runner  staff   160 Dec 27 18:08 .
+drwx------  67 runner  staff  2144 Dec 27 18:08 ..
+-rw-r--r--   1 runner  staff   606 Dec 27 18:08 .com.apple.containermanagerd.metadata.plist
+drwx------   6 runner  staff   192 Dec 27 18:08 Library
+drwxr-xr-x@  8 runner  staff   256 Dec 27 18:08 widgets
+
+/Users/runner/Library/Group Containers/group.org.khizanalibrary.app/widgets:
+total 816
+drwxr-xr-x@ 8 runner  staff     256 Dec 27 18:08 .
+drwx------@ 5 runner  staff     160 Dec 27 18:08 ..
+-rw-r--r--@ 1 runner  staff   76490 Dec 27 18:08 11cg3r2114edq0.jpg
+-rw-r--r--@ 1 runner  staff   64935 Dec 27 18:08 1fmzjyhu8vdev.jpg
+-rw-r--r--@ 1 runner  staff   72603 Dec 27 18:08 1g3kurckfy2d.jpg
+-rw-r--r--@ 1 runner  staff   70844 Dec 27 18:08 1sh8k6lomu4p7.jpg
+-rw-r--r--@ 1 runner  staff  102252 Dec 27 18:08 1sphw191jx0sbp.jpg
+-rw-r--r--@ 1 runner  staff   21058 Dec 27 18:08 state.json
+{
+    "last-analytics-stamp" = "818931433.650369";
+    widgets =     {
+        DesktopWidgetPlacementStorage = {length = 110, bytes = 0x62706c69 73743030 d2010203 045f1014 ... 00000000 00000049 };
+        instances =         (
+            {length = 2983, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 00000b7d },
+            {length = 2717, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 00000a73 },
+            {length = 4500, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 0000116a },
+            {length = 1748, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 000006aa },
+            {length = 1114, bytes = 0x62706c69 73743030 d2010203 04547575 ... 00000000 00000430 }
+        );
+        vers = 1;
+    };
+}
+com.apple.AccessibilitySettingsWidgetExtension
+com.apple.Batteries.BatteriesAvocadoWidgetExtension
+com.apple.BluetoothSettingsApp.BluetoothSettingsAppIntentsWidget
+com.apple.calculator.CalculatorWidget
+com.apple.CalendarWidget.IntentsExtension
+com.apple.clock.WorldClockWidget
+com.apple.findmy.FindMyWidgetItems
+com.apple.findmy.FindMyWidgetPeople
+com.apple.Home.HomeEnergyWidgets
+com.apple.Home.HomeWidget.Interactive
+com.apple.iBooks.BooksNotificationContentExtension
+com.apple.iCal.CalendarNotificationContentExtention-OSX
+com.apple.iCal.CalendarWidgetExtension
+com.apple.mail.MailNotificationContentExtension
+com.apple.MobileSMS.MessagesPluginNotificationExtension
+com.apple.news.articlenotificationextension
+com.apple.news.widget
+com.apple.news.widgetintents
+com.apple.Notes.WidgetExtension
+com.apple.notificationcenterui
+com.apple.notifications.NotificationsSettingsIntents
+com.apple.PeopleViewService.PeopleWidget-macOS
+com.apple.Photos.PhotosReliveWidget
+com.apple.podcasts.PodcastsNotificationExtension
+com.apple.podcasts.widget
+com.apple.reminders.WidgetExtension
+com.apple.Safari.SafariWidgetExtension
+com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetExtension
+com.apple.ScreenTimeWidgetApplication.ScreenTimeWidgetIntentsExtension
+com.apple.shortcuts.ShortcutsWidget
+com.apple.SoftwareUpdate.SoftwareUpdateSettingsWidget
+com.apple.StartupDisk.StartupDiskWidgetExtension
+com.apple.stocks.widget
+com.apple.tips.Widget
+com.apple.VoiceMemos.VoiceMemosSettingsWidget
+com.apple.VPNAppIntentWidget
+com.apple.weather.widget
+org.khizanalibrary.app.widgets
+243LU875E5.groups.com.apple.podcasts
+com.apple.bird
+com.apple.Home.group
+com.apple.poirot.poirot_tool
+com.apple.siri.ODDIPoirotMetricsExtension
+com.apple.stickersd.group
+com.apple.systempreferences.cache
+group.com.apple.accessibility.voicebanking
+group.com.apple.amsondevicestoraged
+group.com.apple.AppleSpell
+group.com.apple.appstoreagent
+group.com.apple.calendar
+group.com.apple.chronod
+group.com.apple.CoreSpeech
+group.com.apple.DeviceActivity
+group.com.apple.feedback
+group.com.apple.feedbacklogger
+group.com.apple.FileProvider.DomainCaching
+group.com.apple.fskit.settings
+group.com.apple.helpviewer.content
+group.com.apple.iCloudDrive
+group.com.apple.mail
+group.com.apple.ManagedSettings
+group.com.apple.mlhost
+group.com.apple.NetworkAuthorization.ServerMarkers
+group.com.apple.news
+group.com.apple.newsd
+group.com.apple.notes
+group.com.apple.PegasusConfiguration
+group.com.apple.people
+group.com.apple.photolibraryd.private
+group.com.apple.Photos.PhotosFileProvider
+group.com.apple.poirot.MessagesAnalyticsWorker
+group.com.apple.portrait.BackgroundReplacement
+group.com.apple.reminders
+group.com.apple.replayd
+group.com.apple.replicatord
+group.com.apple.scopedbookmarkagent
+group.com.apple.ScreenTime
+group.com.apple.secure-control-center-preferences
+Finder, Khizana
