@@ -1,1 +1,8 @@
 khizana 7647d91 Windows' installer: «فتح باستخدام» written once the copy's own name is known (PLAT-16)
+
+added 4 packages in 4s
+        Info Looking up installed tauri packages to check mismatched versions...
+        Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+     Running beforeBuildCommand `node ../tools/press-pack/pack.mjs ui`
+press-pack: scrambled 27 files of المطبعة, 429523 -> 326752 bytes
+    Updating crates.io index
