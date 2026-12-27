@@ -36,3 +36,5 @@ memory: Khizana [88759]: 64-bit    Footprint: 87 MB (16384 bytes per page)     p
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top","1:1:102 2:2:670 3:1:206 4:1:258 5:1:291 6:1:410 7:1:648 8:1:424"] (8812 ms)
 ok   a book of many headings, far in it: [[5,206,"إبصار العين في أنصار الحسين"],0,169,206] (5426 ms)
 ok   its index opened: [{"rows":206,"vols":0,"at":6912,"of":10322,"high":831,"cur":278},115135,"0+40 40+100 140+46 186+39 272+24 296+151 704+31"] (6499 ms)
+ok   the index thrown by a finger: [6730719,"6912>9491 worst 454 late 8/131 back 0","9491>9491 worst 255 late 5/134 back 0","9491>6553 worst 226 late 7/126 back 0","6538>3505 worst 272 late 8/135 back 0","3485>397 worst 301 late 5/135 back 0"] (24505 ms)
+ok   closed, the book opened from the home page: [{"rows":206,"vols":0,"at":0,"of":10322,"high":831},58997,"9+136 145+113 258+101"] (9163 ms)
