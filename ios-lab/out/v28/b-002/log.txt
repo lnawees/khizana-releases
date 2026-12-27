@@ -5,3 +5,13 @@ ok   read by scrolling, 0 px on: flow 0 12 31 104 | the PDF opened 12 25 101 by 
 ok   read by scrolling, 260 px on: flow 260 12 420 19 | the PDF opened 12 445 19 by 0 13 | another window and back, 1 12 445 19 by 0 13 | another window and back, 2 12 445 19 by 0 13 | another window and back, 3 12 445 19 by 0 13 | turned upright and back 12 445 19 by 0 13 | larger letters chosen in the other 12 420 19 by 0 13 | and the size before 12 445 19 by 0 13 | larger letters chosen here 12 442 19 by 0.3 13 | and larger 12 438 20 by 0.9 13 | and the size before 12 445 20 by 0.9 13 | the other closed 12 445 19 by 0 13 | the PDF closed 12 420 19 by 0 0 (54739 ms)
 ok   read page by page, 0 px on: page 0 12 31 131 | the PDF opened 12 25 101 by -29.7 13 | another window and back, 1 12 25 101 by 0 13 | another window and back, 2 12 25 101 by 0 13 | another window and back, 3 12 25 101 by 0 13 | larger letters chosen in the other 12 18 115 by 13.4 13 | and the size before 12 25 101 by 0 13 | larger letters chosen here 12 22 110 by 8.9 13 | and larger 12 18 119 by 17.8 13 | and the size before 12 25 101 by 0 13 | the other closed 12 25 101 by 0 13 | the PDF closed 12 31 131 by 0 0 (40055 ms)
 ok   read page by page, 120 px on: page 120 12 31 26 | the PDF opened 12 25 26 by 0.3 13 | another window and back, 1 12 25 26 by 0 13 | another window and back, 2 12 25 26 by 0 13 | another window and back, 3 12 25 26 by 0 13 | larger letters chosen in the other 12 18 27 by 0.4 13 | and the size before 12 25 26 by 0 13 | larger letters chosen here 12 22 26 by -0.1 13 | and larger 12 18 26 by -0.2 13 | and the size before 12 25 26 by 0 13 | the other closed 12 25 26 by 0 13 | the PDF closed 12 31 26 by 0 0 (44081 ms)
+ok   left upright: 1 (5291 ms)
+ok   their books taken out: 0 (517 ms)
+all well
+memory: Khizana [41829]: 64-bit    Footprint: 111 MB (16384 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 146 MB com.apple.WebKit.WebContent [41837]: 64-bit    Footprint: 591 MB (16384 bytes per page) 
+== reader
+FAIL open a book: not there: main [data-act=open] «»
+FAIL its lines: page: null is not an object (evaluating 'S.reader.part') @
+ok   what is on it: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","findopen:ابحث عن كتاب أو عبارة","wins:١ ","add:أضف كتابك الأول"]} (11 ms)
+ok   down slowly: {"frames":112,"worst":34,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (1883 ms)
+ok   down with a flick: {"frames":188,"worst":24,"late":0,"from":0,"to":0,"back":0,"backBy":0,"big":[]} (3149 ms)
