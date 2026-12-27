@@ -399,3 +399,5 @@ ok   its lines: {"lines":341,"stretched":113,"joins":true,"w":[79.58984375,79.58
 ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"820x1123","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:نفس المهموم في مصيبة سيدنا الح","aboutbook:عن الكتاب","wins:١","jumpback:عُد إلى ص ٨","jumpclose:إخفاء «عُد إلى ص ٨»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:م١ / ٦٤٤","sidedrawer:الفهرس","rsearch:البحث","menu:الخط","bookmark:علامة","rpdf:PDF","fitpage:صفحة كاملة"]} (23 ms)
 ok   down slowly: {"frames":127,"worst":382,"late":4,"from":0,"to":277,"back":0,"backBy":0,"big":[]} (3420 ms)
 ok   down with a flick: {"frames":204,"worst":377,"late":4,"from":277,"to":2084,"back":0,"backBy":0,"big":[]} (4714 ms)
+ok   and five more, one after the other: {"frames":496,"worst":1481,"late":26,"from":2084,"to":13897,"back":0,"backBy":0,"big":[[62,374],[124,540],[188,546],[253,646],[293,163]]} (22744 ms)
+ok   where: ? | نفس المهموم في مصيبة سيدنا الحسين المظلوم م١ نفس المهموم في  (1869 ms)
