@@ -192,3 +192,10 @@ memory: Khizana [78369]: 64-bit    Footprint: 68 MB (16384 bytes per page)     p
 == wins
 ok   a book: 464 (13981 ms)
 ok   left by «رجوع»: [["library","٢","finger",[]],[],["library","٢","finger",[]]] (5029 ms)
+ok   the count: ["library","٢","finger",["menu wsheet wgrid: ٢ كتبي كتبي لواعج الأشجان لواعج الأشجان صفحة ١ لواعج الأشجان في مقتل الحسين تأليف العلامة المجاهد الكبير الحجة السيد محسن الأمين العاملي قدس سره ويليه كتاب أصدق"]] (6399 ms)
+ok   back into the book: [["winnew:","wstab:٢","wstab:","wsmore:","wcard on:كتبي كتبي","winclose:","winto:كتبي","wcard:لواعج الأشجان لواعج الأشجان صفحة ١ لواعج","winclose:","winto:لواعج الأشجان صفحة ١ لواعج الأشجان في مق"],["reader","٢","finger",[]]] (4227 ms)
+ok   closed by its ✕: ["library","١","finger",["toast undo winnote: أُغلق «لواعج الأشجان» أعده"]] (3947 ms)
+all well
+memory: Khizana [79254]: 64-bit    Footprint: 70 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [79294]: 64-bit    Footprint: 87 MB (16384 bytes per page) 
+== liststay
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top has-fab"] (10568 ms)
