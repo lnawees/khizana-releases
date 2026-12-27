@@ -15,3 +15,13 @@ xrOS 27.0 (24M362) - 76AC4792-5753-4F5B-89B7-2F75C4E78C98 (Ready)
 xrOS 27.2 (24N120) - AE69D0AC-480D-45C7-87EC-9780514D0CBF (Ready)
 
 Total Disk Images: 10 (58.5G)
+gone 8A299024-C8E9-4F2B-93C9-C2A2CBDB41E3
+gone 76AC4792-5753-4F5B-89B7-2F75C4E78C98
+An error was encountered processing the command (domain=com.apple.CoreSimulator.simdiskimaged.SimDiskImageError, code=30):
+Removed the runtime, but did not reclaim its MobileAsset: /System/Library/AssetsV2/com_apple_MobileAsset_iOSSimulatorRuntime/1d40f14271d1b0588751a983be44d71887c32527.asset/AssetData/
+Run 'xcrun simctl runtime scan-and-mount' to re-register the runtime, then delete it again.
+Underlying error (domain=DVTDownloadsUtilitiesErrorDomain, code=-1):
+	Failed querying assets for assetType (com.apple.MobileAsset.iOSSimulatorRuntime), queryDict ({
+    Build = 24A94425;
+}), installedOnly (1)
+gone 415301AD-2E09-48DC-92AE-5FA72A062D3C
