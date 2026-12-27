@@ -8,3 +8,12 @@ khizana 629608a6 Merge commit 'refs/pull/430/head' of https://github.com/lnawees
 /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == turnkeys
+ok   Khizana: [820,1123,"touchsel paper-book android ios phone ptr-top"] (20303 ms)
+     7 f 820 1123 1500 cnull d2786 ch1123 touchsel pap
+     8 RO HTML+app 820 1123 1500 cnull d2786 ch1123 touchsel pap
+     1163 f 820 1123 1500 c1055,1082 d2786 ch1123 ned titled
+     2236 RESIZE 820 811 1500 c1055,1082 d2786 ch811 ned titled
+     2236 f 820 811 1500 c1055,1082 d2786 ch811 ned titled
+     2238 RO HTML 820 811 1783 c772,799 d2786 ch811 ned titled
+     2333 f 820 811 1783 c772,799 d2786 ch811 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (5557 ms)
