@@ -4,4 +4,4 @@ xcrun simctl shutdown "$(cat /tmp/phone.udid)" & p=$!; for i in $(seq 45); do ki
 bash "$TOOLS/boot.sh" phone "iPhone 17" 26.5
 bash "$TOOLS/go.sh" phone -i opening home reader
 bash "$TOOLS/go.sh" phone notemenu
-uptime
+touch /tmp/walked-8; uptime
