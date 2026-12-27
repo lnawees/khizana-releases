@@ -66,3 +66,6 @@ NEVER: const { S } = await import("/js/state.js"); return !!(S.dialog?.check && 
 48:56: execution error: Khizana got an error: Connection is invalid. (-609)
 place
 pressed اختر مجلداً…
+NEVER: const { S } = await import("/js/state.js"); return !!(S.dialog?.check && !S.dialog.checking)
+== /Volumes/READDISK: [null,null,null,"OFF"]
+48:56: execution error: Khizana got an error: Connection is invalid. (-609)
