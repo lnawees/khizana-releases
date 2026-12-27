@@ -163,3 +163,49 @@ ok   words pasted over a word in the middle of a line: the spaces beside it stay
 ok   words pasted over a word at the end of a line: the spaces beside it stay: ["هنا","دليل قاطع الثالث دليل قاطع","back in one step",[770,844,22,49],""] (6867 ms)
 ok   two lines pasted at the end: ["ثم",["p:دليل قاطع <u><b>الثالث</b></u> هنا سطر ملصق أول start","p:سطر ملصق ثان start"]] (5686 ms)
 ok   lines by the English keyboard's own return key: ["delete p o i u y t r e w q l k j h g f d s a التبديل من المفاتيح الرومانية shift . , m n b",[true,true,true],7] (25731 ms)
+ok   … and the Arabic one's: [[6,969,101,64],"حذف ج ح خ ه ع غ ف ق ث ص ض ة ك م ن ت ا ل ب ي س ش التبديل من المفاتيح الرومانية ، ى و ر ز د ذ ط ظ ء أعداد فراغ أعداد",true,true,true,["p:سطر start","p:سطر start","p:سطر start"]] (38887 ms)
+ok   undo by the system: [[770,844,22,49],"tart|p:دليل قاطع <u><b>الثالث</b></u> هنا سطر ملصق أول start|p:سطر ملصق ثان start|p:سطر 1 start|p:سطر 2 start|p:سطر 3 start|p:سطر start|p:سطر start|p:<br> start"] (1563 ms)
+ok   as it was: 1 (1301 ms)
+1 failed
+memory: Khizana [78622]: 64-bit    Footprint: 87 MB (16384 bytes per page)     phys_footprint: 87 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [78813]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+09:14:55.168 ["resize","1180x763"]
+09:15:08.093 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:15:18.259 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:15:20.626 ["resize","1180x763"]
+09:15:56.369 ["resize","1180x366"]
+09:16:01.972 ["resize","1180x763"]
+09:17:10.964 ["resize","820x1123"]
+09:17:25.259 ["resize","820x811"]
+09:17:27.234 ["resize","820x1123"]
+09:17:36.248 ["resize","820x811"]
+09:17:38.057 ["resize","820x1123"]
+09:18:01.099 ["resize","1180x763"]
+09:18:24.533 ["resize","820x1123"]
+09:18:55.606 ["resize","1180x763"]
+09:19:25.019 ["resize","1180x366"]
+09:19:29.890 ["resize","1180x763"]
+09:20:44.992 ["resize","820x1123"]
+09:21:03.296 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:21:21.605 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:21:51.892 ["resize","1180x763"]
+09:22:44.257 ["resize","1180x366"]
+09:22:46.359 ["resize","1180x763"]
+09:24:26.109 ["resize","820x1123"]
+09:25:02.556 ["resize","820x811"]
+09:25:17.724 ["resize","820x1123"]
+09:26:11.053 ["resize","820x811"]
+09:26:13.903 ["resize","820x1123"]
+09:30:33.213 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:32:19.771 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:32:31.941 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:34:06.373 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:34:20.196 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+09:34:23.605 ["resize","820x811"]
+09:34:34.605 ["resize","820x849"]
+09:34:41.187 ["resize","820x811"]
+09:34:48.608 ["resize","820x849"]
+09:34:55.092 ["resize","820x811"]
+09:35:00.904 ["resize","820x849"]
+09:35:07.735 ["resize","820x811"]
+09:36:51.539 ["resize","820x1123"]
+ 9:36  up  1:08, 1 user, load averages: 19.00 32.10 48.24
