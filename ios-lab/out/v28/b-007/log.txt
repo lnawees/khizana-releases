@@ -41,3 +41,5 @@ all well
 memory: Khizana [43407]: 64-bit    Footprint: 123 MB (16384 bytes per page)     phys_footprint: 123 MB     phys_footprint_peak: 125 MB com.apple.WebKit.WebContent [43411]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
 == comeback
 ok   a book: {"view":"reader","id":1,"read":30,"page":30,"o":33,"y":202,"flow":true,"n":13,"w":1180,"whole":false} (11422 ms)
+FAIL one long page: «التنزيلات», and back: {"view":"reader","id":1,"read":33,"page":null,"y":null,"flow":true,"n":18,"w":1180,"whole":false,"mid":"downloads"}
+     {"view":"reader","id":1,"read":33,"page":null,"y":null,"flow":true,"n":18,"w":1180,"whole":false}
