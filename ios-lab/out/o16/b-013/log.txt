@@ -15,3 +15,4 @@ memory: Khizana [99262]: 64-bit    Footprint: 98 MB (4096 bytes per page)     ph
      asked: null
 ok   Khizana, on its side: [1080,790,2] (28090 ms)
 ok   two books: [1,2] (832 ms)
+ok   read by scrolling, 0 px on: flow 0 12 32 90 | the PDF opened 12 22 88 13 | another window and back, 1 12 22 88 13 | another window and back, 2 12 22 88 13 | another window and back, 3 12 22 88 13 | turned upright and back 12 30 89 13 | larger letters chosen in the other 12 18 89 13 | and the size before 12 22 89 13 | larger letters chosen here 12 18 89 13 | and larger 12 17 89 13 | and the size before 12 22 90 13 | the other closed 12 22 90 13 | the PDF closed 12 32 90 0 (44247 ms)
