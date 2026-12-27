@@ -1,0 +1,1 @@
+f=$(find "$KZ/app/src-tauri/gen/android/app/src/main/java" -name MainActivity.kt); echo "$f"; cat "$f"; find "$KZ/app/src-tauri/gen/android" -name "Rust.kt" | head -1 | xargs sed -n 1,20p; find "$KZ/app/src-tauri/gen/android" -name "proguard*" | head; grep -n "MainActivity" -B3 -A12 "$KZ/app/src-tauri/gen/android/app/src/main/AndroidManifest.xml" | head -40
