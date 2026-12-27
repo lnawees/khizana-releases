@@ -59,3 +59,7 @@ ok   the letters back: {"size":[820,1123],"letters":"1","wide":0,"over":[],"cut"
 all well
 memory: Khizana [51502]: 64-bit    Footprint: 109 MB (16384 bytes per page)     phys_footprint: 109 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [51825]: 64-bit    Footprint: 158 MB (16384 bytes per page) 
 == lines
+ok   a book: 687 (18871 ms)
+ok   its lines: {"lines":239,"full":160,"past":0,"short":0,"most":[]} (3878 ms)
+ok   further on: {"lines":246,"full":156,"past":0,"short":0,"most":[]} (3866 ms)
+ok   its footnotes: {"lines":239,"full":130,"past":0,"short":0,"most":[]} (4033 ms)
