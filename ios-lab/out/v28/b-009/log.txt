@@ -84,3 +84,18 @@ FAIL the windows: not there: .ab-wins «»
 ok   the tools: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (5810 ms)
 ok   the prayers: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (5319 ms)
 ok   the settings: {"size":[750,364],"look":"android ios phone find-open","wide":0,"off":[]} (3823 ms)
+ok   upright again: ["",{"size":[402,778],"look":"android ios phone find-open ptr-top","wide":0,"off":[]}] (9853 ms)
+5 failed
+memory: Khizana [81475]: 64-bit    Footprint: 132 MB (16384 bytes per page)     phys_footprint: 132 MB     phys_footprint_peak: 143 MB com.apple.WebKit.WebContent [81483]: 64-bit    Footprint: 144 MB (16384 bytes per page) 
+04:41:24.745 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:41:35.237 ["resize","402x504"]
+04:41:43.103 ["resize","402x778"]
+04:42:03.197 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:42:04.506 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:42:04.508 ["warn","[TAURI] Couldn't find callback id 140079317. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+04:44:48.757 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:44:52.347 ["resize","750x364"]
+04:44:57.528 ["resize","750x220"]
+04:45:14.889 ["resize","750x364"]
+04:46:17.090 ["resize","402x778"]
+== side
