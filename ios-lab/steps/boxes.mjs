@@ -10,7 +10,7 @@ const REST = `return { h: innerHeight, vh: Math.round(visualViewport.height), zo
 const act = (d, name, data = {}) => d.js(`const { actions } = await import('/js/actions.js'); const b = document.createElement('b'); Object.assign(b.dataset, ${JSON.stringify(data)}); await actions.${name}(b); return 1`);
 let full = 0;
 /** The box `css` touched, words typed in it, looked at, and `leave`. */
-async function box(d, name, css, words, leave, opts = {}) {
+export async function box(d, name, css, words, leave, opts = {}) {
   if (css) await d.tapOn(css); await nap(1500);
   const a = await d.js(BOX); await d.shot(`${name}-keys`);
   if (words) { await d.type(words); await nap(700); }
@@ -47,7 +47,13 @@ export default (d) => [
   ['a note written', async () => { const t = await word(d); await d.tapOn('.selbar [data-v=note]'); await nap(1100); const up = await d.js(BOX);
     const r = await box(d, 'note', up.box === 'noteval' ? '' : '[data-in=noteval]', 'يراجع هذا الموضع في الكافي', () => d.tapOn('[data-act=donote]')); const m = await d.js(MARKS); if (!m.marks.some((x) => /note/.test(x[0]))) throw new Error(JSON.stringify(m)); return [t, up.box, r, m]; }],
   ['the note touched', async () => { await d.tapOn('.ann-note'); await nap(1100); await d.shot('note-menu'); const r = await d.js(MARKS); if (!/الكافي/.test(r.over)) throw new Error(JSON.stringify(r)); await d.tap(200, 60); await nap(900); return r; }],
-  ['a page gone to', async () => { if (!(await d.js(`return !!document.querySelector('[data-act=gotodlg]')?.getClientRects().length`))) { await d.tap(200, 420); await nap(700); } await d.tapOn('[data-act=gotodlg]'); await nap(1200); const up = await d.js(BOX); return [up.box, await box(d, 'goto', up.box === 'gotopage' ? '' : '[data-in=gotopage]', '25', () => d.tapOn('[data-act=dogoto]')), await d.js(`return document.querySelector('[data-act=gotodlg]')?.innerText`)]; }],
+  ['a page gone to', async () => {
+    // (the wide look has the box itself under the page)
+    if (await d.js(`return !!document.querySelector('[data-in=pagejump]')?.getClientRects().length`)) {
+      const go = await box(d, 'goto', '[data-in=pagejump]', '', async () => { await d.js(`document.querySelector('[data-in=pagejump]').value = ''; return 1`); await d.type('25'); await nap(600); await d.shot('goto-typed'); await d.type('\n'); }), at = await d.js(`return (await import('/js/state.js')).S.reader.page?.label`);
+      if (!/^(25|٢٥)$/.test(at)) throw new Error(`page ${at} came, not 25`); return [at, go];
+    }
+    if (!(await d.js(`return !!document.querySelector('[data-act=gotodlg]')?.getClientRects().length`))) { await d.tap(200, 420); await nap(700); } await d.tapOn('[data-act=gotodlg]'); await nap(1200); const up = await d.js(BOX); return [up.box, await box(d, 'goto', up.box === 'gotopage' ? '' : '[data-in=gotopage]', '25', () => d.tapOn('[data-act=dogoto]')), await d.js(`return document.querySelector('[data-act=gotodlg]')?.innerText`)]; }],
   ['a mistake reported', async () => { await d.js(`const { S } = await import('/js/state.js'); S.dialog = { kind: 'report', what: 'page', book: '1', version: '', title: S.reader.detail.summary.title, part: S.reader.part, vol: 1, page: 25, label: '25', note: '', fix: '' }; (await import('/js/app.js')).render?.(); (await import('/js/state.js')).live.render?.(); return 1`); await nap(900);
     return box(d, 'report', '[data-in=repfix]', 'الصواب هكذا', () => d.tapOn('.overlay [data-act=closedialog]'), { long: true }); }],
   ['details suggested: the last of its boxes', async () => { await d.js(`const { S, live } = await import('/js/state.js'); const now = {}; S.dialog = { kind: 'suggest', id: S.reader.detail.summary.id, site: '', ref: '1', version: '', now, fix: {}, note: '', state: '' }; (await import('/js/app.js')).render?.(); live.render?.(); return 1`); await nap(900);
