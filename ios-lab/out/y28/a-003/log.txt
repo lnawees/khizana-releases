@@ -48,3 +48,8 @@ ok   after: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom"
 all well
 memory: Khizana [3187]: 64-bit    Footprint: 85 MB (16384 bytes per page)     phys_footprint: 85 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [3460]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
 == up
+ok   upright: ["",[820,1123]] (13482 ms)
+all well
+memory: Khizana [8582]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 84 MB com.apple.WebKit.WebContent [8687]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== late
+ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (10098 ms)
