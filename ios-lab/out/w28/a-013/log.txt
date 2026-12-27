@@ -15,3 +15,5 @@ ok   «Italic» of it: a note has none: ["Format > Italic","الأستاذ","p:�
 ok   the buttons over an iPad's keyboard: [["Continue@248"],["Bold",null,"p:والسطر الثالث هنا start"],["Underline",null,"p:والسطر الثالث هنا start"]] (10412 ms)
 ok   words pasted over a word at the head of a line: the spaces beside it stay: ["والسطر","دليل قاطع الثالث هنا","back in one step",[756,760,40,55],"مطلقا"] (6997 ms)
 ok   words pasted over a word in the middle of a line: the spaces beside it stay: ["مطلقا","قال الأستاذ إنه حجة دليل قاطع في كل حال","back in one step",[756,760,40,55],"مطلقا"] (6841 ms)
+ok   words pasted over a word at the end of a line: the spaces beside it stay: ["هنا","والسطر الثالث دليل قاطع","back in one step",[756,760,40,55],"مطلقا"] (6137 ms)
+ok   two lines pasted at the end: ["ثم",["p:والسطر الثالث هنا سطر ملصق أول start","p:سطر ملصق ثان start"]] (5102 ms)
