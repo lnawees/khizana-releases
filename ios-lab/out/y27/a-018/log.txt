@@ -4,3 +4,4 @@ all well
 memory: Khizana [56696]: 64-bit    Footprint: 49 MB (16384 bytes per page)     phys_footprint: 49 MB     phys_footprint_peak: 64 MB com.apple.WebKit.WebContent [56779]: 64-bit    Footprint: 85 MB (16384 bytes per page) 
 == throwwords
 ok   book 0: ["مثير الأحزان",102,"paper print"] (16186 ms)
+FAIL thrown down from page 20: {"frames":546,"settles":[[11098,-0.8,-4916]],"back":[["from rest",2530,91,91],[11098,-0.8,-4916],["from rest",12316,189,189],["from rest",17800,97,97],["from rest",23584,96,96],["from rest",28633,97,97]],"lost":0,"pauses":[[21368,1518,3],[19754,1339,60],[8856,1308,60],[14154,1239,59],[25381,1215,64],[10114,1183,4]],"far":19182,"worst":1518,"many":24}
