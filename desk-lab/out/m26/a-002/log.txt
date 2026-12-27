@@ -52,3 +52,12 @@ no answer Expecting value: line 1 column 1 (char 0)
 Volume on disk23s1 renamed to قرص آخر
 قرص آخر
 Macintosh HD
+== the disk has another name: no answer Expecting value: line 1 column 1 (char 0) | 54355 
+   named:  | device.kz library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal 
+== the disk has another name: no answer Expecting value: line 1 column 1 (char 0)
+no answer Expecting value: line 1 column 1 (char 0)
+######## places it does not take
+/dev/disk24s1       	DOS_FAT_32                     	/Volumes/FATDISK
+/dev/disk26s1       	41504653-0000-11AA-AA11-0030654	/Volumes/READDISK
+no answer Expecting value: line 1 column 1 (char 0)
+no answer Expecting value: line 1 column 1 (char 0)
