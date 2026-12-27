@@ -173,3 +173,11 @@ FAIL Khizana started anew: page: no answer from the page
 FAIL the tools' covers, the first time after a start: page: no answer from the page
 FAIL and from the home page again: page: no answer from the page
 FAIL home: page: no answer from the page
+8 failed
+memory: 
+== winheld
+no session: fetch failed
+FAIL Khizana: Command failed: xcrun simctl launch B162E23C-3E15-4C71-AEEE-BEE2161DE1D6 org.khizanalibrary.app
+An error was encountered processing the command (domain=com.apple.CoreSimulator.SimError, code=405):
+Unable to lookup in current state: Shutdown
+
