@@ -56,3 +56,4 @@ memory: Khizana [57838]: 64-bit    Footprint: 87 MB (16384 bytes per page)     p
 08:58:55.065 ["resize","402x778"]
 == opening
 ok   Khizana: [402,778,"touchsel android ios phone ptr-top"] (14561 ms)
+FAIL a tool from the home page: Command failed: avconvert --preset Preset1280x720 --source /tmp/lab/out/b-007/phone-open-tool.mp4 --output /tmp/lab/out/b-007/phone-open-tool-small.mp4 --replace
