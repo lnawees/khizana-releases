@@ -11,6 +11,10 @@ on:
     # every 5 minutes, off the top of the hour (GitHub's busiest moment, when schedules are dropped)
     - cron: "2,7,12,17,22,27,32,37,42,47,52,57 * * * *"
   workflow_dispatch:
+    inputs:
+      ios:
+        description: "now: the iPhone's and iPad's copy on TestFlight is made at once, not tomorrow morning (PLAT-20)"
+        required: false
   # a changed watcher tries itself on its branch, starting nothing
   push:
     branches-ignore: [main]
@@ -34,4 +38,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
           DRY_RUN: ${{ github.event_name == 'push' && '1' || '' }}
+          IOS_NOW: ${{ inputs.ios }}
         run: bash .github/watch.sh
