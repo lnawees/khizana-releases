@@ -18,3 +18,10 @@ the word: الفصل
 == Enter: reader | tabs 0 | whole screen | page 1 | keys true | box -
 == Esc, ←: reader | tabs 0 | whole screen | page 1 | keys true | box -
 {"book":4,"fallbacks":[{"kind":"no_headings","part":1}],"headings":0,"pages":6,"parts":1,"skipped":[]}
+NEVER: return !!document.querySelector(".pdfpane canvas")
+== a PDF in the hand: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌘T: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌃⇧Tab: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌃Tab: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌘W: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
+== ⌘F over the PDF: reader | tabs 0 | whole screen | page 0 | pdf | keys true | box -
