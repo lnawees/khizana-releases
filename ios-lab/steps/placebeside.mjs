@@ -16,13 +16,15 @@ export default (d) => {
   const other = () => d.js(`const { W, show, openInWindow } = await import('/js/windows.js'), { openBook } = await import('/js/reader.js'); if (W.list.length > 1) show(W.list[1].id); else await openInWindow({ title: '…', book: ${B}, open: () => openBook(${B}, 0, 5, null, { fresh: true }) }); return W.list.length`).then(() => nap(900));
   const home = (shut = false) => d.js(`const { W, show, closeWin } = await import('/js/windows.js'), o = W.list[1]; show(W.list[0].id); if (${shut}) closeWin(o); return 1`).then(() => nap(1500));
   const letter = (v) => d.js(`const e = document.createElement('b'); e.dataset.v = ${v}; (await import('/js/actions.js')).actions.size(e); return 1`).then(() => nap(700));
-  const same = async (what, a, off = 3, pdf = true) => { const b = await d.js(NOW), by = await d.js(MOVED(a)); was.push([what, b.page, b.o, b.y, `by ${by}`, b.pdf]); if (b.read !== a.read || Math.abs(by) > off || (pdf && b.pdf !== b.read + 1)) { await d.shot('beside-bad'); throw new Error(`${what}, moved by ${by}: ${JSON.stringify(a)} then ${JSON.stringify(b)}`); } return b; };
+  // (looked at once it rests: a lab's Mac may be so busy that a second and a half are not enough for a window to be drawn)
+  const rested = async () => { let l = null, same = 0; for (let i = 0; i < 40 && same < 4; i++) { const t = JSON.stringify(await d.js(NOW)); same = t === l ? same + 1 : 0; l = t; await nap(220); } return JSON.parse(l); };
+  const same = async (what, a, off = 3, pdf = true) => { const b = await rested(), by = await d.js(MOVED(a)); was.push([what, b.page, b.o, b.y, `by ${by}`, b.pdf]); if (b.read !== a.read || Math.abs(by) > off || (pdf && b.pdf !== b.read + 1)) { await d.shot('beside-bad'); throw new Error(`${what}, moved by ${by}: ${JSON.stringify(a)} then ${JSON.stringify(b)}`); } return b; };
   const walk = async (flow, by) => {
     await d.js(`const { S } = await import('/js/state.js'), { actions } = await import('/js/actions.js'), { openBook } = await import('/js/reader.js'); S.dialog = null; if (S.scroll !== ${flow}) await actions.scrollmode(document.createElement('b')); await openBook(${P}, 0, 12, null, { fresh: true }); return 1`); await nap(1500);
     // (read on by a finger, and rested)
     if (by) { await d.draw([[700, 560], [700, 560 - by, 260]], 220); await nap(2900); } // (the tail of a glide goes on for two seconds, a px at a time)
     if ((await d.js(NOW)).pdf) { await d.tapOn('[data-act=pdf]'); await nap(1800); } // (left open by the walk before)
-    const first = await d.js(NOW); was.push([`${flow ? 'flow' : 'page'} ${by}`, first.page, first.o, first.y]);
+    const first = await rested(); was.push([`${flow ? 'flow' : 'page'} ${by}`, first.page, first.o, first.y]);
     await d.tapOn('[data-act=pdf]'); await nap(2600);
     const a = await same('the PDF opened', first, flow ? 4 : 40);
     for (const k of [1, 2, 3]) { await other(); await home(); await same(`another window and back, ${k}`, a); }
