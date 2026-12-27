@@ -1,20 +1,28 @@
-// The numbers and dots an iPhone draws before a list's lines: do they stay as their sheet is scrolled?  (القراءات: «اختلاف القراء», then «عن الأداة»)
+// RDR-11: what the program marks as the words being read, frame by frame, while a finger scrolls a book and its PDF is opened and shut:
+// where one letter stands, and what is marked, whenever either changes.
+import fs from 'node:fs';
 import { nap } from '../tools/drive.mjs';
+import { past } from './look.mjs';
+import { letters } from './fine.mjs';
 
-const act = (d, name, ds = {}) => d.js(`const { actions } = await import('/js/actions.js'); const el = document.createElement('button'); Object.assign(el.dataset, ${JSON.stringify(ds)}); Promise.resolve(actions[${JSON.stringify(name)}](el)).catch((e) => console.log('act', String(e))); return 1`);
-const wait = (d, css, ms = 90e3) => d.until(`return !!document.querySelector(${JSON.stringify(css)})`, ms);
-const esc = (d) => d.js(`document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape', code: 'Escape', bubbles: true, cancelable: true })); return 1`);
+const BYS = (process.env.BYS || '260,180,320,90').split(',').map(Number);
+const book = (title, f) => `const { api } = await import('/js/api.js'); const s = await api('add_book', { book: { title: '${title}', authors: ['مؤلف'], editors: [], category: 'العقائد', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null }, paths: ['${f}'], keep_pdf: true }); return s.book ?? s.id`;
 export default (d) => {
-  const at = (y) => d.js(`document.querySelector('.dialog.shrdlg, .dialog.qtdlg').scrollTop = ${y}; return 1`);
+  let P;
+  const watch = (o) => d.js(`const { spotMoved, wordsHeld } = await import('/js/reader.js'), { S } = await import('/js/state.js'); const l = window.kzM = [], t0 = performance.now(); window.kzMon = true; let last = '';
+    (function look() { if (!window.kzMon) return; const m = document.querySelector('[data-keep="main"]'); if (m) { const top = m.getBoundingClientRect().top, w = wordsHeld(), f = S.reader?.flow, now = [Math.round(m.scrollTop * 10) / 10, Math.round(10 * (spotMoved(m, { idx: '12', o: ${o}, k: 'o', y: 0 }) - top)) / 10, w ? w.page + ':' + w.o + '@' + Math.round(w.y * 10) / 10 : '-', m.clientWidth, f ? f.from + '-' + f.to : '']; const s = JSON.stringify(now); if (s !== last) { last = s; l.push([Math.round(performance.now() - t0), ...now]); } } requestAnimationFrame(look); })(); return 1`);
+  const told = () => d.js(`window.kzMon = false; return window.kzM`);
+  // (a glide is told by its first and last frames)
+  const say = (l) => l.filter((x, i) => i < 2 || i > l.length - 26).map((x) => x.join(' ')).join('\n       ');
   return [
-    ['القراءات', async () => {
-      await d.js(`document.getElementById('footway')?.remove(); return 1`); await esc(d); await nap(900);
-      if (!await d.js(`return !!document.querySelector('.mushaf .mtext .mw')`)) { await act(d, 'home'); await nap(1500); await act(d, 'qtool'); await nap(2500); if (await d.js(`return !!document.querySelector('.qt-bk')`)) { await act(d, 'qtpickgo'); await nap(2500); } await act(d, 'qtgo', { s: '1', a: '1' }); await wait(d, '.mushaf .mtext .mw'); await nap(3000); }
-      await act(d, 'qtverse', { v: '3' }); await wait(d, '.qt-head', 60e3); await nap(5000); await d.shot('fresh'); return d.js(`return [...document.querySelectorAll('.qt-fl')].map((x) => getComputedStyle(x).listStyleType + ' ' + x.children.length)`);
-    }],
-    ['put a little further', async () => { await at(57); await nap(900); await d.shot('further'); return 1; }],
-    ['and back', async () => { await at(0); await nap(900); await d.shot('back'); return 1; }],
-    ['by a finger, and back', async () => { const [w, h] = await d.js('return [innerWidth, innerHeight]'); await d.draw([[w / 2, h * 0.7], [w / 2, h * 0.55, 500], [w / 2, h * 0.55, 200]]); await nap(1500); await d.shot('finger'); await d.draw([[w / 2, h * 0.5], [w / 2, h * 0.68, 500], [w / 2, h * 0.68, 200]]); await nap(1500); await d.shot('finger-back'); return 1; }],
-    ['the next verse and back', async () => { await act(d, 'qtstep', { v: '1' }); await nap(2500); await act(d, 'qtstep', { v: '-1' }); await nap(3500); await d.shot('again'); return 1; }],
+    ['Khizana, on its side', async () => { await d.open(); await d.turn('LANDSCAPE'); await nap(1800); await d.place(); await past(d); return d.js('return [innerWidth, innerHeight, devicePixelRatio]'); }],
+    ['a book', async () => { fs.writeFileSync('/tmp/letters40.pdf', letters(40)); P = await d.js(book('كتاب معه نسخته', '/tmp/letters40.pdf')); return P; }],
+    ...BYS.map((by) => [`scrolled ${by} px, its PDF opened and shut`, async () => {
+      await d.js(`const { S } = await import('/js/state.js'), { actions } = await import('/js/actions.js'), { openBook } = await import('/js/reader.js'); S.dialog = null; if (!S.scroll) await actions.scrollmode(document.createElement('b')); await openBook(${P}, 0, 12, null, { fresh: true }); return 1`); await nap(1500);
+      await watch(540); await d.draw([[700, 560], [700, 560 - by, 260]], 220); await nap(2200); const a = await told();
+      await watch(540); await d.tapOn('[data-act=pdf]'); await nap(2600); const b = await told();
+      await watch(540); await d.tapOn('[data-act=pdf]'); await nap(2000); const c = await told();
+      return `\n  ms scrollTop y540 marked width pages\n  the finger:\n       ${say(a)}\n  the PDF opened:\n       ${say(b)}\n  shut:\n       ${say(c)}`;
+    }]),
   ];
 };
