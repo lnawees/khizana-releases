@@ -13,3 +13,14 @@ ok   page by page: «التنزيلات», and back: {"view":"reader","id":10,"r
      {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":false,"n":1,"w":750,"whole":false} (7005 ms)
 ok   another book over it, and back: {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":false,"n":1,"w":750,"whole":false,"mid":1}
      {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":false,"n":1,"w":750,"whole":false} (6598 ms)
+ok   the other way chosen in the book over it, and back: {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":false,"n":1,"w":750,"whole":false}
+     {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":true,"n":8,"w":750,"whole":false} (10204 ms)
+ok   chosen again in it: the words stay: {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":true,"n":8,"w":750,"whole":false}
+     {"view":"reader","id":10,"read":30,"page":30,"o":46,"y":107,"flow":false,"n":1,"w":750,"whole":false} (2140 ms)
+ok   «صفحة كاملة», and the screen turned: 
+     {"view":"reader","id":10,"read":33,"page":33,"o":59,"y":63,"flow":false,"n":1,"w":750,"whole":true}
+     {"view":"reader","id":10,"read":33,"page":33,"o":46,"y":107,"flow":false,"n":1,"w":750,"whole":false} (5235 ms)
+ok   home: {"view":"library","id":10,"read":33,"page":null,"y":null,"flow":false,"n":0,"w":750,"whole":false} (1289 ms)
+all well
+memory: Khizana [11261]: 64-bit    Footprint: 98 MB (16384 bytes per page)     phys_footprint: 98 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [11386]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+== boxes
