@@ -15,3 +15,9 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
+18:58:19 FAIL put away: the home page after: Error: no page to talk to
+    at link (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:36:9)
+    at async back (file:///tmp/a8.mjs:13:111)
+    at async file:///tmp/a8.mjs:16:218
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:16:1
