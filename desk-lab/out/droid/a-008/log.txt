@@ -33,3 +33,8 @@ data="android.intent.category.LAUNCHER"
     at async file:///tmp/a8.mjs:24:84
     at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
     at async file:///tmp/a8.mjs:24:1
+19:01:52 FAIL called off: Error: the page did not answer: const { api } = await import('/js/api.js'); return await api('net_act_all', { action: 'cancel' })
+    at file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:13)
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:26:1
