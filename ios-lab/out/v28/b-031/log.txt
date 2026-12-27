@@ -5,3 +5,5 @@ drwxr-xr-x   5 runner  staff       160 Dec 27 07:14 LaunchScreen.storyboardc
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == throwwords
 ok   book 0: ["إبصار العين في أنصار الحسين",291,"paper print"] (16958 ms)
+FAIL thrown down from page 20: {"frames":732,"settles":[[19459,0,-3667]],"back":[["from rest",1765,63,63],["from rest",10688,63,63]],"lost":0,"pauses":[[5385,445,96],[9792,440,3],[9137,432,17],[10476,421,0],[12800,413,3],[8485,412,20]],"far":13272,"worst":445,"many":24}
+FAIL and up: {"frames":594,"settles":[[15637,-0.2,2543]],"back":[["from rest",8989,-61,-61]],"lost":0,"pauses":[[3542,491,-42],[4191,456,-11],[6780,443,-21],[2178,409,0],[11902,395,0],[11245,394,-3]],"far":-8714,"worst":491,"many":16}
