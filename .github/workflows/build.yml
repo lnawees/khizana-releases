@@ -55,10 +55,12 @@ env:
   RUN: ${{ github.event.client_payload.run || inputs.run }}
   MERGE: ${{ inputs.merge }}
 
-# only the newest test copy matters; a release is never cancelled
+# TEST-6: the test copy being built is finished, and of those after it only the newest waits its turn, so the copies come
+# out in the order of their numbers (2026-12-27: each push called off the copy being built, and with many threads at
+# work one of 13 was finished in two hours); a release is never cancelled
 concurrency:
   group: ${{ (github.event.action || inputs.kind) == 'release' && 'release' || 'test-copy' }}
-  cancel-in-progress: ${{ (github.event.action || inputs.kind) != 'release' }}
+  cancel-in-progress: false
 
 jobs:
   plan:
