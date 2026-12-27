@@ -45,6 +45,15 @@ export async function js(code, t = 60000) {
 export async function until(code, t = 30000) { for (const end = Date.now() + t; ; await nap(200)) { const v = await js(code).catch(() => null); if (v) return v; if (Date.now() > end) throw new Error(`waited ${t} ms: ${code.slice(0, 160)}`); } }
 /** The screen's own parts, Khizana's or the system's: { text, desc, id, x, y }. */
 export function parts() {
+  const all = dump(), slow = all.find((q) => /isn't responding|keeps stopping/.test(q.text));
+  if (!slow) return all;
+  // (a slow machine: the system asks what to do with one of its own programs)
+  const b = all.find((q) => /^Close app$/.test(q.text) && !/Khizana/.test(slow.text)) || all.find((q) => /^Wait$/.test(q.text));
+  say(`(${slow.text}: ${b?.text})`);
+  if (b) sh(`input tap ${Math.round(b.x)} ${Math.round(b.y)}`);
+  return dump();
+}
+function dump() {
   for (let i = 0; i < 4; i++) {
     const said = soft('uiautomator dump /sdcard/u.xml');
     if (/dumped/.test(said)) {
@@ -74,4 +83,4 @@ export function webTop() { if (top == null) { const p = parts().find((q) => q.cl
 export const start = () => soft(`monkey -p ${PKG} -c android.intent.category.LAUNCHER 1`);
 export const pid = () => soft(`pidof ${PKG}`).trim();
 /** The first questions of a new copy answered, and nothing told of its use. */
-export const calm = () => js(`for (const [k, v] of Object.entries({ usage: { off: true }, welcomed: true, firsts: { off: true }, guide: '9.9' })) localStorage.setItem('khizana.' + k, JSON.stringify(v)); return 1`);
+export const calm = () => js(`const { GUIDE_ID } = await import('/js/guide.js'); for (const [k, v] of Object.entries({ usage: { off: true }, welcomed: true, firsts: { off: true }, guide: GUIDE_ID })) localStorage.setItem('khizana.' + k, JSON.stringify(v)); return 1`);
