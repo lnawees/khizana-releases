@@ -32,3 +32,7 @@ memory: Khizana [86638]: 64-bit    Footprint: 104 MB (16384 bytes per page)     
 == pagelooks
 FAIL a book, further in: not there: [data-act=mybooks] «»
 ok   «رواية» chosen: {"by":0,"ms":740,"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"} (6607 ms)
+ok   «رواية»: down and up by a thumb: {"down":{"frames":482,"worst":96,"late":21,"from":3348,"to":11758,"back":0,"backBy":0,"big":[]},"up":{"frames":364,"worst":97,"late":12,"from":11758,"to":6495,"back":0,"backBy":0,"big":[]},"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"} (15721 ms)
+ok   «رواية»: a word held: {"held":"نعنيه هنا.","s":"نعنيه","left":""} (3902 ms)
+ok   «رواية»: page by page: {"a":7,"b":8,"one":{"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"},"two":{"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"}} (8396 ms)
+ok   turned on its side and back: the same words: {"x":0,"y":0,"side":{"looks":["novel"],"past":[],"font":"\"Noto Naskh Arabic\" 20.459999px true"}} (7968 ms)
