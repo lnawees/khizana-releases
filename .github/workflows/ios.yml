@@ -308,9 +308,14 @@ jobs:
                       else: must('what to try', why('/v1/betaBuildLocalizations', {'data': {'type': 'betaBuildLocalizations', 'attributes': {'locale': words['locale'], 'whatsNew': w}, 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
                   must('the copy is given to them', why(f'/v1/betaGroups/{g}/relationships/builds', {'data': [{'type': 'builds', 'id': new['id']}]}))
                   if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+                  bell = ((quiet(f'/v1/builds/{new["id"]}/buildBetaDetail') or {}).get('data') or {}).get('id')
+                  must('they are told by themselves once it is let in', why(f'/v1/buildBetaDetails/{bell}', {'data': {'type': 'buildBetaDetails', 'id': bell, 'attributes': {'autoNotifyEnabled': True}}}, 'PATCH'))
                   if not (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data'):
                       must('sent to be looked over', why('/v1/betaAppReviewSubmissions', {'data': {'type': 'betaAppReviewSubmissions', 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
                   print('Apple’s look at it:', [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data', [])])
+              for b in l[:3]:
+                  at = ((quiet(f'/v1/builds/{b["id"]}/buildBetaDetail') or {}).get('data') or {}).get('attributes', {})
+                  print('copy', b['version'], 'for the others:', at.get('externalBuildState'), '| told by itself:', at.get('autoNotifyEnabled'), '| Apple’s look:', [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])])
               groups(); sys.exit()
           if ANSWER == 'rejoin':
               me = next((u['attributes'] for u in (quiet('/v1/users', limit='50') or {}).get('data', []) if 'ACCOUNT_HOLDER' in (u['attributes'].get('roles') or [])), None)
