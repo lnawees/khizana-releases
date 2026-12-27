@@ -398,7 +398,9 @@ jobs:
               left = []
               for c in read('left.txt').split():
                   r = urllib.request.Request(f'https://api.github.com/repos/lnawees/khizana/commits/{c}/pulls', headers={'Authorization': 'Bearer ' + os.environ['SOURCE_TOKEN'], 'Accept': 'application/vnd.github+json'})
-                  p = json.loads(urllib.request.urlopen(r, timeout=60).read()); left.append(f"#{p[0]['number']} {p[0]['title']}" if p else c[:7])
+                  p = json.loads(urllib.request.urlopen(r, timeout=60).read())
+                  # (a draft waits for Ali's word: nobody misses it)
+                  if not (p and p[0].get('draft')): left.append(f"#{p[0]['number']} {p[0]['title']}" if p else c[:7])
               new = [x.strip() for x in read('next.md').splitlines() if x.strip() and not re.search('أندرويد|ويندوز|الحاسوب|Android|Windows', x)]
               print('told of it:', len(new), 'lines | left out:', len(left))
               return '\n'.join((['لم يدخل في هذه النسخة بعد:'] + left + [''] if left else []) + new)[:4000]
