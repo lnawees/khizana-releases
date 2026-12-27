@@ -3,3 +3,9 @@ NEVER: return !!document.querySelector(".shr-use, .shr-pk, .shr-lk")
 1
 NEVER: return !!document.querySelector(".shr-pk, .shr-lk")
 1
+NEVER: return !!document.querySelector(".shr-full")
+the tool: shuruh | calm false | full false | 1440x860 | cover - | page - top 0 | leaves 0 | keys true
+nothing there: .shr-full
+whole: shuruh | calm false | full false | 1440x860 | cover - | page - top 0 | leaves 0 | keys true
+next: shuruh | calm false | full false | 1440x860 | cover - | page - top 0 | leaves 0 | keys true
+next: shuruh | calm false | full false | 1440x860 | cover - | page - top 0 | leaves 0 | keys true
