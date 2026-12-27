@@ -47,3 +47,106 @@ warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khiz
     Finished `release` profile [optimized] target(s) in 4m 24s
        Built application at: /Users/runner/work/khizana-releases/khizana-releases/target/x86_64-apple-darwin/release/Khizana
      Running beforeBundleCommand `bash macos/widgets.sh`
+made macos/made/KhizanaWidgets.appex: x86_64 arm64
+    Bundling Khizana.app (/Users/runner/work/khizana-releases/khizana-releases/target/x86_64-apple-darwin/release/bundle/macos/Khizana.app)
+        Warn Skipping signing due to --no-sign flag.
+    Finished 1 bundle at:
+        /Users/runner/work/khizana-releases/khizana-releases/target/x86_64-apple-darwin/release/bundle/macos/Khizana.app (40.87 MiB)
+
+
+real	4m48.687s
+user	11m53.693s
+sys	0m49.289s
+[Dict]
+	[Key] com.apple.security.app-sandbox
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.application-groups
+	[Value]
+		[Array]
+			[String] group.org.khizanalibrary.app
+	[Key] com.apple.security.files.bookmarks.app-scope
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.files.user-selected.read-write
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.network.client
+	[Value]
+		[Bool] true
+	[Key] com.apple.security.print
+	[Value]
+		[Bool] true
+{
+  "CFBundleDevelopmentRegion" => "ar"
+  "CFBundleDisplayName" => "Khizana"
+  "CFBundleDocumentTypes" => [
+    0 => {
+      "CFBundleTypeName" => "كتاب أو مستند"
+      "CFBundleTypeRole" => "Viewer"
+      "LSHandlerRank" => "Alternate"
+      "LSItemContentTypes" => [
+        0 => "com.adobe.pdf"
+        1 => "org.openxmlformats.wordprocessingml.document"
+        2 => "com.microsoft.word.doc"
+        3 => "org.idpf.epub-container"
+        4 => "public.rtf"
+        5 => "org.oasis-open.opendocument.text"
+        6 => "public.html"
+        7 => "public.plain-text"
+      ]
+    }
+  ]
+  "CFBundleExecutable" => "Khizana"
+  "CFBundleIconFile" => "icon.icns"
+  "CFBundleIdentifier" => "org.khizanalibrary.app"
+  "CFBundleInfoDictionaryVersion" => "6.0"
+  "CFBundleLocalizations" => [
+    0 => "ar"
+  ]
+  "CFBundleName" => "Khizana"
+  "CFBundlePackageType" => "APPL"
+  "CFBundleShortVersionString" => "1.1.0"
+  "CFBundleURLTypes" => [
+    0 => {
+      "CFBundleTypeRole" => "Editor"
+      "CFBundleURLName" => "org.khizanalibrary.app khizana"
+      "CFBundleURLSchemes" => [
+        0 => "khizana"
+      ]
+    }
+  ]
+  "CFBundleVersion" => "1"
+  "CSResourcesFileMapped" => 1
+  "LSApplicationCategoryType" => "public.app-category.reference"
+  "LSHasLocalizedDisplayName" => 1
+  "LSMinimumSystemVersion" => "13.3"
+  "LSMultipleInstancesProhibited" => 1
+  "LSRequiresCarbon" => 1
+  "NSAppTransportSecurity" => {
+    "NSAllowsArbitraryLoads" => 1
+    "NSAllowsLocalNetworking" => 1
+  }
+  "NSHighResolutionCapable" => 1
+  "NSHumanReadableCopyright" => "© 2026 KhizanaLibrary"
+  "NSSupportsAutomaticTermination" => 0
+  "NSSupportsSuddenTermination" => 0
+}
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/_CodeSignature/CodeResources
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/_CodeSignature/CodeResources
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/MacOS/KhizanaWidgets
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/amiri-bold.ttf
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/strip.webp
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/amiri.ttf
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/foot.webp
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/plex-medium.ttf
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/plex.ttf
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/wall.webp
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Resources/plex-semibold.ttf
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/PlugIns/KhizanaWidgets.appex/Contents/Info.plist
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Resources/ar.lproj/InfoPlist.strings
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Resources/icon.icns
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Resources/PrivacyInfo.xcprivacy
+/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/Info.plist
+ 41M	/Users/runner/work/_temp/lab/app-1/Khizana.app
