@@ -94,3 +94,20 @@ FAIL press: pin: not on the home screen
 FAIL press: search: not on the home screen
 
 FAIL press: tool: not on the home screen
+
+FAIL press: large: not on the home screen
+FAIL Khizana closed, then the button: Command failed: xcrun simctl terminate B162E23C-3E15-4C71-AEEE-BEE2161DE1D6 org.khizanalibrary.app
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate org.khizanalibrary.app.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "org.khizanalibrary.app" failed. found nothing to terminate
+	found nothing to terminate
+
+8 failed
+memory: 
+15:26:34.369 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:26:40.962 ["resize","820x811"]
+15:26:42.816 ["resize","820x1123"]
+15:26:44.614 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+15:27:20.423 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
