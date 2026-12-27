@@ -262,3 +262,8 @@ ok   a backup: ["Save",{"kind":"backup","busy":false,"done":"حُفظت النس
 ok   brought back: [["نسخة احتياطية - ","XCUIElementTypeCell","نسخة احتياطية - "],{"kind":"restore","path":"‎⁨خزانة - نسخة احتياطية - 2026-12-27⁩.khizana","plan":"{\"add_books\":[],\"add_notes\":0,\"known_books\":[\"مثير الأحزان\",\"اللهوف في قتلى الطفوف\",\"إبصار العين في أنصار الحسين\",\"مقتل الحسين\",\"لواعج الأشجان\",\"مقتل الحسين\",\"ن","words":"استعادة نسخة احتياطية نسخة «كل شيء» بتاريخ ٢٧ كانون الأول، ٢٠٢٦ موجود مسبقاً ولن يتكرر: ٩ كتب موجود مسبقاً ولن يتكرر: ملاحظتان لن يُحذف أو يُستبدل شيء في خزانتك. استعادة إلغاء "}] (18049 ms)
 ok   into the library: {"kind":"restore","busy":false,"done":"تمت الاستعادة: لم يُضف شيء، فكل ما في النسخة موجود في خزانتك.","path":"‎⁨خزانة - نسخة احتياطية - 2026-12-27⁩.khizana","plan":"{\"add_books\":[],\"add_notes\":0,\"known_books\":[\"مثير الأحزان\",\"اللهوف في قتلى الطفوف\",\"إبصار العين في أنصار الحسين\",\"مقتل الحسين\",\"لواعج الأشجان\",\"مقتل الحسين\",\"ن","words":"استعادة نسخة احتياطية نسخة «كل شيء» بتاريخ ٢٧ كانون الأول، ٢٠٢٦ موجود مسبقاً ولن يتكرر: ٩ كتب موجود مسبقاً ولن يتكرر: ملاحظتان لن يُحذف أو يُستبدل شيء في خزانتك. تمت الاستعادة: لم يُضف شيء، فكل ما في النسخة موجود في خزان"} (834 ms)
 ok   a book’s own cover: مكتبة الصور (14418 ms)
+ok   the first picture: {"image":"data:image/jpeg;base64,/9j/4AAQSkZJRgABA","size":39127,"view":"addfiles"} (19678 ms)
+ok   «مشاركة»: ["Close",["shown",402,778]] (8533 ms)
+all well
+memory: Khizana [74011]: 64-bit    Footprint: 119 MB (16384 bytes per page)     phys_footprint: 119 MB     phys_footprint_peak: 130 MB com.apple.WebKit.WebContent [74013]: 64-bit    Footprint: 103 MB (16384 bytes per page) 
+== killed
