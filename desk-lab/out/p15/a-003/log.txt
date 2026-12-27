@@ -42,3 +42,14 @@ pressed حاول ثانية
 == asked again, still without it: ["library",{"kind":"placemissing","note":"المكان ما زال غير موجود."},"0 books: ","لم أجد مكتبتك كانت في /Volumes/قرص الكتب/كتب/Khizana، وهذا المكان غير موجود الآن. إن كانت على قرص خارجي فأوصِله بالحاسوب ثم حاول ثانية. كتبك لم تُحذف. المكان ما زال غير موجود. حاول ثانية اختر مكانها… ابدأ بمكتبة جديدة في المكان الأصلي على حاسوبك "]
 /dev/disk5s1        	41504653-0000-11AA-AA11-0030654	/Volumes/قرص الكتب
 pressed حاول ثانية
+== the disk is back: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Volumes/قرص الكتب/كتب/Khizana","home":false,"size":44423173},"pdfs":{"count":0,"dir":"/Volumes/قرص الكتب/كتب/Khizana/pdfs","gone":false,"home":true,"size":0}} | 50744 
+   named: /Volumes/قرص الكتب/كتب/Khizana | library.place places.marks 
+== the disk is back: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+Volume on disk5s1 renamed to قرص آخر
+قرص آخر
+Macintosh HD
+== the disk has another name: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Volumes/قرص آخر/كتب/Khizana","home":false,"size":44435533},"pdfs":{"count":0,"dir":"/Volumes/قرص آخر/كتب/Khizana/pdfs","gone":false,"home":true,"size":0}} | 54533 
+   named: /Volumes/قرص آخر/كتب/Khizana | library.place places.marks 
+== the disk has another name: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+[{"colour":"yellow","created":1798400811,"end":40,"first":null,"head":null,"id":4,"kind":"highlight","label":"6","link":null,"note":null,"page":5,"part":0,"quote":"ربّ العالمين والصلاة والسلام ع","sta
+######## places it does not take
