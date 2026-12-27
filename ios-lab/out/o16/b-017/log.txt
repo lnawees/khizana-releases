@@ -50,3 +50,4 @@ memory: Khizana [29188]: 64-bit    Footprint: 110 MB (4096 bytes per page)     p
 == liststay
 ok   Khizana: [1080,790,"touchsel android ios has-rail wbar ptr-top"] (8836 ms)
 FAIL «كتبي» as covers: moved: turned, turned back, three books came over it, two on their way, and none of it | at the head 50116,230,11303,116 | turned -24 (206,9605,116) | turned back -24 (206,11327,116) | three books came over it -24 (206,11327,119) | two on their way -24 (206,11745,119) | and none of it -24 (206,11327,116)
+ok   «كتبي» as a list: at the head 50147,41,11797,147 | turned 1 (42,11226,147) | turned back 1 (42,11796,147) | three books came over it 1 (42,12036,150) | two on their way 1 (42,12247,150) | and none of it 1 (42,11796,147) (47499 ms)
