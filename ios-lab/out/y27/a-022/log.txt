@@ -61,3 +61,5 @@ ok   a finger pulls the page down a little: the keyboard stays; down to the keyb
 FAIL turned on its side as one writes, and back: 0: not turned; 1: not turned; 2: not turned
 ok   out of Khizana and back, a note open: {"on":false,"sight":"yes","top":1954,"saved":69} (8472 ms)
 ok   the folders, a new one by its box: {"button":[795,811],"folders":["دروس الأصول"]} (11027 ms)
+ok   words of a book, put in a note: {"notes":["ملاحظة جديدة","السطر 1 من ملاحظة طويلة كُتبت ","درس اليوم\n٧:٥٩ ص"],"last":["العابدين","(ابن نما الحلي، مثير الأحزان، ص٥)"]} (36156 ms)
+ok   «ملاحظاتي» again, the note with the book's words: ["reader",11] (7500 ms)
