@@ -89,3 +89,15 @@ memory: Khizana [43592]: 64-bit    Footprint: 92 MB (16384 bytes per page)     p
 ok   Khizana: [1180,763,2] (27626 ms)
 ok   a PDF of forty pages: 1 (222 ms)
 ok   the arrow, then a double tap in and back, 4 times: {"stays":4,"of":4,"all":[[1,[6,151,16,557,1,4017],[6,13,-672,1225,1,8993],[6,152,16,557,1,4016,400]],[1,[9,152,16,557,1,6426],[9,13,-672,1225,1,14293],[9,153,16,557,1,6425,333]],[1,[12,152,16,557,1,8835],[12,14,-672,1225,1,19593],[12,152,16,557,1,8835,290]],[1,[15,151,16,557,1,11245],[15,12,-672,1225,1,24895],[15,152,16,557,1,11244,299]]]} (22798 ms)
+ok   a double tap while the arrow still leads, 4 times: {"stays":4,"of":4,"all":[[1,[6,244,16,557,1,3924],[6,110,-672,1225,1,8896],[6,196,16,557,1,3972,328]],[1,[9,248,16,557,1,6330],[9,48,-672,1225,1,14258],[9,169,16,557,1,6409,341]],[1,[12,244,16,557,1,8743],[12,69,-672,1225,1,19538],[12,177,16,557,1,8810,311]],[1,[15,182,16,557,1,11214],[15,17,-672,1225,1,24890],[15,154,16,557,1,11242,334]]]} (17258 ms)
+ok   left upright: 1 (11744 ms)
+all well
+memory: Khizana [46142]: 64-bit    Footprint: 96 MB (16384 bytes per page)     phys_footprint: 96 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [46178]: 64-bit    Footprint: 313 MB (16384 bytes per page) 
+01:11:41.842 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:12:58.831 ["resize","820x811"]
+01:13:07.610 ["resize","820x1123"]
+01:13:27.791 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:14:12.422 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:14:16.888 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:15:21.645 ["resize","820x1123"]
+== home
