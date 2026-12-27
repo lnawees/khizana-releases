@@ -125,3 +125,7 @@ ok   again, closed from beside it: {"ov":[],"drawer":false,"menu":0,"view":"page
 ok   the page pulled to look for news: {"ov":[],"drawer":false,"menu":0,"view":"page home","top":0} (9003 ms)
 ok   the side menu, closed by a finger: [{"ov":[],"drawer":true,"menu":0,"view":"page home","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (3563 ms)
 ok   all the books, and back from the edge: [{"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0},{"ov":[],"drawer":false,"menu":0,"view":"page home","top":0}] (15434 ms)
+ok   from the edge a little: stays: {"ov":[],"drawer":false,"menu":0,"view":"page netphone","top":0} (7369 ms)
+ok   a flick through all the books: {"frames":172,"worst":2467,"late":37,"from":0,"to":11278,"back":1,"backBy":3,"big":[[55,1902],[56,1062],[62,3123],[70,1590],[71,1461],[78,1889]]} (22921 ms)
+ok   what stands there: {"top":11278,"pics":[368,368,368,368,368,368,368,368,368,368,368,368]} (4949 ms)
+all well
