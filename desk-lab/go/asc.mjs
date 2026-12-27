@@ -18,14 +18,32 @@ export async function ask(path, method = 'GET', data) {
 }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
-// the notes for Apple's reviewers on the Mac's page. Who they may call is typed by Ali himself: here it is only said whether it is there
-const attempt = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 900)}`); } };
-const VERSION = 'b2dc842b-a8f4-425e-a7f1-bfe5c5241bc2', NOTES = "Khizana Library is a free library of Arabic books (mainly Islamic studies) with research tools. The interface is in Arabic and reads from right to left. No account, no payment and no sign-in: every part is open from the first start.\n\nHow to try it: the first start asks for a name, which may be left empty, and offers bundles of books, which can be passed over. On the home page press «تصفّح كل الكتب» in the search box, choose any book, then «تصفّح الكتاب» to read it at once or «نزّل الكتاب» to keep it on the Mac. The search box finds a title, an author or a phrase inside the books. Select text on a page to copy, highlight or annotate it. «الأدوات العلمية» at the side holds the research tools: the Quran with its readings and commentaries, the dictionaries, the prayers, and «المطبعة», which lays out a Word or PDF file as a book. «إضافة كتاب» adds the reader's own files, which stay on their Mac.\n\nClosing the window leaves Khizana running, so that books being downloaded go on; its Dock icon brings the window back, and ⌘Q ends it. Books are saved as PDF, or printed, with the system's own printing (com.apple.security.print). Files are read and saved only where the reader chooses in the system's own panels (files.user-selected.read-write). Notifications tell of a finished download and of news of the library. Links that begin with khizana:// or https://khizanalibrary.org/book/ open a book in it.";
-const told = (a) => ({ first: !!a.contactFirstName, last: !!a.contactLastName, phone: !!a.contactPhone, mail: !!a.contactEmail, account: a.demoAccountRequired, notes: (a.notes || '').length });
-await attempt('for the reviewers', async () => {
-  const had = (await ask(`/v1/appStoreVersions/${VERSION}/appStoreReviewDetail`).catch(() => ({}))).data;
-  const attributes = { notes: NOTES, demoAccountRequired: false };
-  const r = had ? await ask(`/v1/appStoreReviewDetails/${had.id}`, 'PATCH', { data: { type: 'appStoreReviewDetails', id: had.id, attributes } })
-    : await ask('/v1/appStoreReviewDetails', 'POST', { data: { type: 'appStoreReviewDetails', attributes, relationships: { appStoreVersion: { data: { type: 'appStoreVersions', id: VERSION } } } } });
-  return { before: had ? told(had.attributes) : 'nothing', now: told(r.data.attributes) };
-});
+// what Apple still misses before the Mac's copy can be submitted: its own list, asked for by laying the version in a review that is
+// not sent. Nothing is submitted (that would be `submitted: true`, which stands nowhere here), and all is put back as it was.
+const attempt = async (what, f) => { try { show(what, await f()); return true; } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 900)}`); return false; } };
+const VERSION = 'b2dc842b-a8f4-425e-a7f1-bfe5c5241bc2', TRIAL = '0f12abe3-c74a-4c80-b8d7-9b00306ad087';
+async function said(path, method, data) {
+  const r = await fetch(`https://api.appstoreconnect.apple.com${path}`, { method, headers: { Authorization: `Bearer ${token()}`, 'Content-Type': 'application/json' }, body: JSON.stringify(data) }), t = await r.text(), j = t ? JSON.parse(t) : {};
+  const out = [];
+  for (const e of j.errors || []) {
+    out.push(`${e.code}: ${e.title} ${e.detail || ''}`);
+    for (const [where, l] of Object.entries(e.meta?.associatedErrors || {})) for (const x of l) out.push(`   ${where.replace(/[0-9a-f-]{30,}/g, '…')} | ${x.code} | ${x.title} ${x.detail || ''}`);
+  }
+  return { status: r.status, id: j.data?.id, state: j.data?.attributes?.state, errors: out };
+}
+await attempt('the version', async () => { const v = (await ask(`/v1/appStoreVersions/${VERSION}`)).data.attributes; return { version: v.versionString, state: v.appVersionState || v.appStoreState, release: v.releaseType, copyright: !!v.copyright }; });
+const had = (await ask(`/v1/appStoreVersions/${VERSION}/build`).catch(() => ({}))).data;
+show('its copy', had ? had.id : 'none');
+await attempt('the copies for a Mac', async () => (await ask(`/v1/builds?filter[app]=${APP}&filter[preReleaseVersion.platform]=MAC_OS&limit=10`)).data.map((b) => [b.id, b.attributes.version, b.attributes.processingState, b.attributes.usesNonExemptEncryption, b.attributes.expired].join(' ')));
+await attempt('reviews that are open', async () => (await ask(`/v1/reviewSubmissions?filter[app]=${APP}&filter[platform]=MAC_OS&limit=10`)).data.map((r) => `${r.id} ${r.attributes.state}`));
+show('the trial copy laid in it', await said(`/v1/appStoreVersions/${VERSION}/relationships/build`, 'PATCH', { data: { type: 'builds', id: TRIAL } }));
+let review = (await ask(`/v1/reviewSubmissions?filter[app]=${APP}&filter[platform]=MAC_OS&filter[state]=READY_FOR_REVIEW&limit=1`)).data[0]?.id;
+if (!review) { const r = await said('/v1/reviewSubmissions', 'POST', { data: { type: 'reviewSubmissions', attributes: { platform: 'MAC_OS' }, relationships: { app: { data: { type: 'apps', id: APP } } } } }); show('a review, not sent', r); review = r.id; }
+if (review) {
+  const item = await said('/v1/reviewSubmissionItems', 'POST', { data: { type: 'reviewSubmissionItems', relationships: { reviewSubmission: { data: { type: 'reviewSubmissions', id: review } }, appStoreVersion: { data: { type: 'appStoreVersions', id: VERSION } } } } });
+  show('what Apple says of the version', item);
+  if (item.id) await attempt('taken out again', () => ask(`/v1/reviewSubmissionItems/${item.id}`, 'DELETE'));
+}
+show('the trial copy taken out', await said(`/v1/appStoreVersions/${VERSION}/relationships/build`, 'PATCH', { data: had ? { type: 'builds', id: had.id } : null }));
+await attempt('reviews that are open', async () => (await ask(`/v1/reviewSubmissions?filter[app]=${APP}&filter[platform]=MAC_OS&limit=10`)).data.map((r) => `${r.id} ${r.attributes.state}`));
+await attempt('the version', async () => { const v = (await ask(`/v1/appStoreVersions/${VERSION}`)).data.attributes; return { version: v.versionString, state: v.appVersionState || v.appStoreState }; });
