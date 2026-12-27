@@ -12,7 +12,7 @@ const what = async (d, id) => { const g = async (k) => (await d.ask('GET', `${d.
 /** The first thing of the system's own with one of these names, pressed by a finger. `under`: only what stands lower than that (the keyboard's: the
  *  note's own bar has «عريض» and «تسطير» too); `type`: of that kind alone. */
 const sys = async (d, words, ms = 4000, { under = 0, type = '' } = {}) => {
-  const w = words.map((x) => `"${x}"`).join(','), pred = `type IN {${type ? `"${type}"` : '"XCUIElementTypeMenuItem","XCUIElementTypeButton","XCUIElementTypeKey"'}} AND (label IN {${w}} OR name IN {${w}}) AND visible == 1`;
+  const w = words.map((x) => `"${x}"`).join(','), pred = `${type === 'any' ? '' : `type IN {${type ? `"${type}"` : '"XCUIElementTypeMenuItem","XCUIElementTypeButton","XCUIElementTypeKey"'}} AND `}(label IN {${w}} OR name IN {${w}}) AND visible == 1`;
   for (const end = Date.now() + ms; Date.now() < end; await nap(200)) for (const id of await seek(d, pred).catch(() => [])) {
     const r = (await d.ask('GET', `${d.s}/element/${id}/rect`)).value; if (r.y < under) continue; await poke(d, r.x + r.width / 2, r.y + r.height / 2);
     return [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)];
@@ -22,7 +22,7 @@ const sys = async (d, words, ms = 4000, { under = 0, type = '' } = {}) => {
 /** A finger at a place of the screen (not of the page). */
 const poke = (d, x, y) => d.fingers([{ type: 'pointerMove', duration: 0, origin: 'viewport', x, y }, { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }]);
 const NAMES = { Bold: ['Bold', 'غامق', 'أسود عريض', 'عريض'], Underline: ['Underline', 'تسطير', 'تحته خط', 'خط سفلي'], Italic: ['Italic', 'مائل'], Format: ['Format', 'BIU', 'التنسيق', 'تنسيق', 'تنسيق النص'], Paste: ['Paste', 'لصق'], Undo: ['Undo', 'تراجع'] };
-const ITEM = { type: 'XCUIElementTypeMenuItem' };
+const ITEM = { type: 'XCUIElementTypeMenuItem' }, LOW = { type: 'any', under: 172 };
 const names = async (d, type) => { const out = []; for (const id of (await seek(d, `type == "${type}" AND visible == 1`)).slice(0, 40)) out.push((await what(d, id)).l); return out; };
 /** A word of the note chosen by two taps. */
 const choose = async (d, word) => {
@@ -35,9 +35,10 @@ const menu = async (d, name) => {
   if (!await sys(d, NAMES.Format, 600, ITEM)) {
     const ids = await seek(d, 'type == "XCUIElementTypeMenuItem" AND visible == 1'), rs = []; for (const id of ids) rs.push((await d.ask('GET', `${d.s}/element/${id}/rect`)).value);
     if (!rs.length) return 'no menu'; const left = Math.min(...rs.map((r) => r.x)), r = rs.find((x) => x.x === left); await poke(d, left - 26, r.y + r.height / 2); way.push('more'); await nap(1100); way.push((await names(d, 'XCUIElementTypeMenuItem')).join(', '));
-    if (await sys(d, NAMES[name], 600, ITEM)) return [...way, name].join(' > '); if (!await sys(d, NAMES.Format, 2500, ITEM)) return `no «Format»: ${way.join(' > ')}`;
+    // (its long list: its lines are of another kind, and the note's own bar has «عريض» and «تسطير» over them)
+    if (await sys(d, NAMES[name], 600, LOW)) return [...way, name].join(' > '); if (!await sys(d, NAMES.Format, 2500, LOW)) return `no «Format»: ${way.join(' > ')}`;
   }
-  way.push('Format'); await nap(1000); return await sys(d, NAMES[name], 2500, ITEM) ? [...way, name].join(' > ') : `no «${name}»: ${way.join(' > ')}: ${(await names(d, 'XCUIElementTypeMenuItem')).join(', ')}`;
+  way.push('Format'); await nap(1100); await d.shot(`menu-format-${name}`); return await sys(d, NAMES[name], 2500, LOW) ? [...way, name].join(' > ') : `no «${name}»: ${way.join(' > ')}: ${(await names(d, 'XCUIElementTypeMenuItem')).join(', ')}`;
 };
 const end = `const l = [...document.querySelectorAll('.ned > .nb')].at(-1), r = document.createRange(); r.selectNodeContents(l); r.collapse(false); const s = getSelection(); s.removeAllRanges(); s.addRange(r); return l.textContent`;
 export default (d) => [
@@ -66,7 +67,7 @@ export default (d) => [
     const h = await d.js(HTML), off = h.filter((x) => !/ (right|start)$/.test(x)); await d.shot('menu-english'); if (off.length) throw new Error(off.join(' ¦ ')); return [keys, out, h.length];
   }],
   ['… and the Arabic one\'s', async () => {
-    const at = await sys(d, ['التبديل من المفاتيح الرومانية', 'Switch from Roman keys', 'Next keyboard', 'لوحة المفاتيح التالية', 'العربية', 'Arabic'], 3000); await nap(1200); const keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 120), out = [at, keys];
+    const at = await sys(d, ['التبديل من المفاتيح الرومانية', 'Switch from Roman keys', 'Next keyboard', 'لوحة المفاتيح التالية', 'العربية', 'Arabic'], 3000); await nap(1200); if (await sys(d, ['Continue', 'متابعة'], 900)) await nap(1200); /* (the system's lesson, once) */ const keys = (await names(d, 'XCUIElementTypeKey')).join(' ').slice(0, 120), out = [at, keys];
     if (!/[ء-ي]/.test(keys.replace(/التبديل من المفاتيح الرومانية/g, ''))) throw new Error(`no Arabic keyboard: ${keys}`);
     for (let i = 0; i < 3; i++) { out.push(!!await sys(d, ['Return', 'return', 'إدخال', 'رجوع'], 3000)); await nap(350); for (const k of ['س', 'ط', 'ر']) await sys(d, [k], 1500); await nap(250); }
     const h = await d.js(HTML), off = h.filter((x) => !/ (right|start)$/.test(x)); await d.shot('menu-arabic'); out.push(h.slice(-3)); if (off.length) throw new Error(off.join(' ¦ ')); return out;
@@ -74,5 +75,5 @@ export default (d) => [
   ['undo by the system', async () => {
     const was = (await d.js(HTML)).join('|'); const at = d.kind === 'pad' ? await sys(d, NAMES.Undo, 2500, { under: 300 }) : null; await nap(900); const now = (await d.js(HTML)).join('|'); return [at, was === now ? 'nothing changed' : now.slice(-160)];
   }],
-  ['as it was', async () => { await d.js('document.activeElement?.blur(); return 1'); await nap(900); return d.js(`${P} const l = (await api('mynotes').catch(() => null)) || S.notes; const mine = (l?.notes || []).filter((n) => /درس اليوم/.test(n.title || JSON.stringify(n))); for (const n of mine) await api('mynote_delete', { uid: n.uid }); await api('mynotes_empty').catch(() => {}); S.notes = null; await act('home').catch(() => {}); return mine.length`); }],
+  ['as it was', async () => { await d.js('document.activeElement?.blur(); return 1'); await nap(900); return d.js(`${P} const l = (await api('mynotes').catch(() => null)) || S.notes; const mine = (l?.notes || []).filter((n) => /درس اليوم/.test(n.title || JSON.stringify(n))); for (const n of mine) await api('mynote_delete', { uid: n.uid }); await api('mynotes_empty').catch(() => {}); S.notes = null; await act('home'); return mine.length`); }],
 ];
