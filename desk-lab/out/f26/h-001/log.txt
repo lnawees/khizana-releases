@@ -8,3 +8,12 @@ ENDPOINT NOISE SLOW_TAP count memoryLine noteCall noteError noteExits noteMemory
 1
 == a book: reader | tabs 1 | page 0 | a tip | keys true | box -
 the word: الفصل
+== ⌘F: reader | tabs 1 | page 0 | keys true | box reader
+== a word and Enter: reader | tabs 1 | page 0 | keys true | box reader «الفصل» | found 5
+== Esc, ←: reader | tabs 1 | page 1 | keys true | box -
+== calm reading: reader | tabs 0 | whole screen | page 1 | keys true | box -
+== ⌘F there: reader | tabs 0 | whole screen | page 1 | keys true | box -
+0, 0, 1920, 1080
+== typed: reader | tabs 0 | whole screen | page 1 | keys true | box -
+== Enter: reader | tabs 0 | whole screen | page 1 | keys true | box -
+== Esc, ←: reader | tabs 0 | whole screen | page 1 | keys true | box -
