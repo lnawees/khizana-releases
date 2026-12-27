@@ -1,1 +1,0 @@
-uptime; date -u +%T; ps -Ao pcpu,etime,command -r | head -9 | cut -c1-170; xcrun simctl list devices | grep -A4 "16.4"; ls -la /tmp/lab/out/b-001 /tmp/lab/out/b-002 2>/dev/null; tail -3 /tmp/lab/out/b-001/log.txt

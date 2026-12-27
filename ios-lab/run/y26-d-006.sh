@@ -1,2 +1,0 @@
-xcrun simctl spawn "$(cat /tmp/pad.udid)" log show --start "2026-12-26 02:49:28" --end "2026-12-26 02:51:45" --style compact --predicate 'eventMessage CONTAINS "KZE"' | grep KZE | cut -c12-24,60-400 | sed -E 's/.*Khizana[^K]*//' | cut -c1-260
-xcrun simctl spawn "$(cat /tmp/pad.udid)" log show --start "2026-12-26 02:50:50" --end "2026-12-26 02:51:00" --style compact --predicate 'process == "Khizana" AND subsystem == "com.apple.WebKit"' | grep -iE "resize|size|activity|visib|suspend|assert|launch|exit" | cut -c12-420 | head -120

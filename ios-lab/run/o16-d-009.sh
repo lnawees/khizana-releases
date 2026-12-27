@@ -1,3 +1,0 @@
-# (the screenshot hangs too: is it the simulator that stands still, or the page?)
-uptime; ps axwwo pid,state,pcpu,etime,command | grep -E "simctl|WebContent|Khizana.app/Khizana|SpringBoard|backboardd" | grep -v grep | awk '{print $1,$2,$3,$4,$NF}' | sed 's#/[^ ]*/##' | head -20
-for P in $(ps axwwo pid,command | grep -E "WebContent|Khizana.app/Khizana|SpringBoard.app/SpringBoard|backboardd" | grep -v grep | awk '{print $1}' | head -5); do echo "=== $P"; ( sudo sample "$P" 1 -mayDie -file /tmp/s-$P.txt > /dev/null 2>&1 & Q=$!; for i in 1 2 3 4 5 6 7 8 9 10 11 12; do kill -0 $Q 2>/dev/null || break; sleep 1; done; sudo kill -9 $Q 2>/dev/null ); head -40 /tmp/s-$P.txt 2>/dev/null | grep -E "Thread|^ +\+" | cut -c1-140 | head -24; done
