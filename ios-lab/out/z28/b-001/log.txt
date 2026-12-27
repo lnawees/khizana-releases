@@ -203,3 +203,21 @@ memory: Khizana [45571]: 64-bit    Footprint: 88 MB (16384 bytes per page)     p
 == noteend
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (13102 ms)
 ok   a long note: 60 (2152 ms)
+     1 f 1123 y1663 off0 vh1123 bar56 d2786
+     272 touchstart 1123 y1663 off0 vh1123 bar56 d2786
+     329 touchend 1123 y1663 off0 vh1123 bar56 d2786
+     636 focusin 1123 y1663 off0 vh1123 bar56 d2786
+     1170 RESIZE 811 y1663 off0 vh811 bar56 d2786
+     1170 vv resize 811 y1663 off0 vh811 bar56 d2786
+     1211 scroll 811 y1945 off282 vh811 bar-226 d2786
+     1211 vv scroll 811 y1945 off282 vh811 bar-226 d2786
+     1226 vv scroll 811 y1945 off0 vh811 bar56 d2786
+     0 f 1123 y1663 off0 vh1123 bar56 d2786
+     195 touchstart 1123 y1663 off0 vh1123 bar56 d2786
+     260 touchend 1123 y1663 off0 vh1123 bar56 d2786
+     261 focusin 1123 y1663 off0 vh1123 bar56 d2786
+     491 RESIZE 811 y1945 off282 vh811 bar-226 d2786
+     491 vv resize 811 y1945 off282 vh811 bar-226 d2786
+     491 scroll 811 y1945 off282 vh811 bar-226 d2786
+     491 vv scroll 811 y1945 off282 vh811 bar-226 d2786
+     509 vv scroll 811 y1945 off0 vh811 bar56 d2786
