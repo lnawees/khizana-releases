@@ -14,3 +14,11 @@ ok   «الكتب»: {"cls":"touchsel android ios phone ptr-top","size":"402x778
 ok   a bundle: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (2895 ms)
 ok   the sheet pulled a little and let go: true (1732 ms)
 FAIL download it: not there: [data-act=dobundle] «نزّل»
+ok   until every book is here: [[33,"hm-bundle: تراث السيد السيستاني ٠/٥٤ ٥٤ كتاباً · نحو ٨٨ م.ب "]] (20011 ms)
+ok   after: {"cls":"touchsel android ios phone ptr-top","size":"402x778","zoom":1,"top":0,"acts":["dialogbg: كتب المقاتل مقاتل الإمام الحس","closedialog:إغلاق","closedialog:إغلاق"]} (8354 ms)
+1 failed
+memory: Khizana [21764]: 64-bit    Footprint: 80 MB (16384 bytes per page)     phys_footprint: 81 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [21788]: 64-bit    Footprint: 110 MB (16384 bytes per page) 
+== reader
+ok   open a book: {"ms":381,"at":"٣٥ / ١٩٩ | ٢٨ اللهوف في قتلى الطفوف برأينا ، وتكلمت بنو عامر بن تميم ، "} (9181 ms)
+ok   its lines: {"lines":170,"stretched":241,"joins":true,"w":[79.58984375,79.58984375],"past":[]} (3735 ms)
+ok   what is on it: {"cls":"touchsel android ios phone fixed bover mbars","size":"402x778","zoom":1,"top":0,"acts":["back:رجوع إلى كتبي","closebook:أغلق الكتاب","aboutbook:اللهوف في قتلى الطفوف السيد اب","aboutbook:عن الكتاب","wins:١ ","jumpback:عُد إلى ص ١٢ ","jumpclose:إخفاء «عُد إلى ص ١٢»","pg:الصفحة السابقة","pg:الصفحة التالية","gotodlg:١ / ١٩٩","sidedrawer:الفهرس ","rsearch:البحث ","menu:الخط ","bookmark:علامة ","rpdf:PDF ","fitpage:صفحة كاملة "]} (10 ms)
