@@ -5,3 +5,5 @@ memory: Khizana [8139]: 64-bit    Footprint: 68 MB (16384 bytes per page)     ph
 == liststay
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (11212 ms)
 ok   «كتبي» as covers: at the head 50180,202.7,15040,180, | turned 0.3 (203,17650,180,) | turned back 0 (202.7,15040,180,) | three books came over it 0 (202.7,15040,183,) | two on their way 0.3 (203,15406,183,) | and none of it 1 (203.7,15039,180,) (71582 ms)
+ok   «كتبي» as a list: at the head 50183,70,13934,183, | turned 0 (70,14648,183,) | turned back 0 (70,13934,183,) | three books came over it 0 (70,14162,186,) | two on their way 0 (70,14364,186,) | and none of it 0 (70,13934,183,) (61282 ms)
+ok   «ملاحظاتي»: at the head تصدير إلى Word,22.5,0,0,at the end | turned 5 (27.5,0,5,at the end) | turned back 0 (22.5,0,0,at the end) (19323 ms)
