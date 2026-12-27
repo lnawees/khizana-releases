@@ -10,3 +10,7 @@ khizana 9da1df72 Merge commit 'refs/pull/430/head' of https://github.com/lnawees
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == opening
 ok   Khizana: [820,1123,"touchsel plainnotes android ios phone ptr-top"] (14646 ms)
+     from 290: 0 f 290 vv0 head0 page-232 1831 | 1006 click 290 vv0 head0 page-232 1831 | 1046 scroll 0 vv0 head0 page56 1123
+     from 290: 0 f 290 vv0 head0 page-232 1831 | 198 click 290 vv0 head0 page-232 1831 | 257 scroll 0 vv0 head0 page56 1123
+     from 290: 0 f 290 vv0 head0 page-232 1831 | 1728 click 290 vv0 head0 page-232 1831 | 1868 scroll 0 vv0 head0 page56 1123
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14379 ms)
