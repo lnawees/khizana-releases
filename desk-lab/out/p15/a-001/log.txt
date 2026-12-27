@@ -10,3 +10,18 @@ pressed احفظ ملف PDF…
 -- a book
 window
 pressed تصدير
+== the book saved: ["results",{"kind":"export","done":"حُفظ الملف: /Users/runner/Documents/كتاب التجربة الأول.pdf"},"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث","تصدير «كتاب التجربة الأول» الكتاب مع ملاحظاتي (Word) التظليل ملوّناً، والملاحظات تعليقات على مواضعها، والعلامات المرجعية إشارات مرجعية في Word. الكتاب مع ملاحظاتي (PDF) التظليل ملوّناً، والملاحظات حواشي مرقّمة «ملاحظتي» أسفل الصفحة. ملاحظاتي فقط (Word) قائمة بكل ملاحظة وتظليل بترتيب الكتاب، مع النص والمرجع. الملاحظات التظليل العلامات المرجعية حُفظ الملف: /Users/runner/Documents/كتاب التجربة الأول.pdf افتح المجلد تصد"]
+-rw-r--r--@ 1 runner  staff  381102 Dec 27 19:33 /Users/runner/Documents/نتائج البحث - التجربة.pdf
+-rw-r--r--@ 1 runner  staff  106887 Dec 27 19:33 /Users/runner/Documents/كتاب التجربة الأول.pdf
+left in its own folder of passing files:
+total 0
+drwx------   4 runner  staff  128 Dec 27 19:33 .
+drwxr-xr-x  12 runner  staff  384 Dec 27 19:32 ..
+drwx------@  2 runner  staff   64 Dec 27 19:32 TemporaryItems
+drwxr-xr-x@  5 runner  staff  160 Dec 27 19:32 WebKit
+-- files from Finder
+1
+== two opened, Khizana open: ["results",{"kind":"sharein","files":["الكتاب الأول.txt","الكتاب الثاني.txt"]},"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث","أين تريد إضافة هذه الملفّات؟ الكتاب الأول.txt الكتاب الثاني.txt إضافة كتاب لخزانتك لتقرأه وتبحث فيه إضافة للمطبعة ليصير كتابًا جاهزًا للطباعة إلغاء "]
+pressed إضافة كتاب لخزانتك
+لتقرأه وتبحث فيه
+== to the library: ["bulk",null,"5 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث, الكتاب الأول, الكتاب الثاني",null]
