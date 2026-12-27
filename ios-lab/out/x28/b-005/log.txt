@@ -151,3 +151,48 @@ ok   a long note: 60 (2205 ms)
      519 vv scroll 504 y4159 off211 vh504 bar-155 d4726
      541 scroll 504 y4159 off0 vh504 bar56 d4726
      541 vv scroll 504 y4159 off0 vh504 bar56 d4726
+ok   its end tapped, again and again: {"bad":0,"of":10,"out":["right","right","right","right","right","right","right","right","right","right"]} (42072 ms)
+ok   as it was: 0 (5569 ms)
+all well
+memory: Khizana [19723]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [19780]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+08:25:35.941 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:25:40.595 ["resize","402x504"]
+08:26:30.715 ["resize","402x778"]
+08:26:39.226 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:27:22.797 ["resize","402x504"]
+08:27:29.053 ["resize","402x778"]
+08:27:34.530 ["resize","402x504"]
+08:27:38.720 ["resize","402x724"]
+08:27:46.965 ["resize","402x504"]
+08:27:51.055 ["resize","402x778"]
+08:27:57.849 ["resize","402x504"]
+08:28:01.543 ["resize","402x778"]
+08:28:14.795 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:29:00.938 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:42:36.441 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:42:44.107 ["resize","402x504"]
+08:42:48.553 ["resize","402x778"]
+08:42:57.141 ["resize","402x504"]
+08:43:03.124 ["resize","402x778"]
+08:43:23.163 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+08:43:32.237 ["resize","402x504"]
+08:43:34.284 ["resize","402x778"]
+08:43:36.432 ["resize","402x504"]
+08:43:38.462 ["resize","402x778"]
+08:43:40.692 ["resize","402x504"]
+08:43:42.564 ["resize","402x778"]
+08:43:44.742 ["resize","402x504"]
+08:43:46.725 ["resize","402x778"]
+08:43:49.078 ["resize","402x504"]
+08:43:51.029 ["resize","402x778"]
+08:43:53.279 ["resize","402x504"]
+08:43:55.234 ["resize","402x778"]
+08:43:57.355 ["resize","402x504"]
+08:43:59.278 ["resize","402x778"]
+08:44:01.186 ["resize","402x504"]
+08:44:03.174 ["resize","402x778"]
+08:44:05.095 ["resize","402x504"]
+08:44:07.063 ["resize","402x778"]
+08:44:09.266 ["resize","402x504"]
+08:44:11.209 ["resize","402x778"]
+== notebook
