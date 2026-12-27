@@ -7,9 +7,9 @@ const P = `const { S, live } = await import('/js/state.js'), { actions } = await
 const LIST = `return [...document.querySelectorAll('.tcover[data-act]')].map((e) => { const r = e.getBoundingClientRect(); return { t: e.getAttribute('aria-label'), x: r.x + r.width / 2, y: r.y + r.height / 2, on: r.top > 60 && r.bottom < innerHeight }; })`;
 const walk = async (d, bad) => {
   const out = [];
-  await d.js(`${P} await act('tools'); await nap(700); scrollTo(0, 0); return S.view`); const n = (await d.js(LIST)).length;
+  await d.js(`${P} await act('soon', { v: 'tools' }); await nap(700); scrollTo(0, 0); return S.view`); const n = (await d.js(LIST)).length;
   for (let i = 0; i < n; i++) {
-    await d.js(`${P} if (S.view !== 'soon') { await act('tools'); await nap(700); } document.querySelectorAll('.tcover[data-act]')[${i}].scrollIntoView({ block: 'center' }); await nap(500); window.__clicks = 0; if (!window.__tt) { window.__tt = 1; addEventListener('click', () => { window.__clicks++; }, true); } return 1`);
+    await d.js(`${P} if (S.view !== 'soon') { await act('soon', { v: 'tools' }); await nap(700); } document.querySelectorAll('.tcover[data-act]')[${i}].scrollIntoView({ block: 'center' }); await nap(500); window.__clicks = 0; if (!window.__tt) { window.__tt = 1; addEventListener('click', () => { window.__clicks++; }, true); } return 1`);
     const c = (await d.js(LIST))[i]; await d.tap(c.x, c.y); await nap(1100);
     const s = await d.js(`const { S } = await import('/js/state.js'); return { clicks: window.__clicks, view: S.view, told: !!document.querySelector('.tinfo.on') }`);
     out.push(`${c.t}: ${s.clicks ? s.view : 'LOST'}`); if (!s.clicks || s.view === 'soon') bad.push(`${c.t} (${s.clicks} clicks, ${s.view}, ${s.told ? 'told under the shelf' : 'nothing told'})`);
