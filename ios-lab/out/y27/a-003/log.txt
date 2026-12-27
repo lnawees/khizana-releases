@@ -79,3 +79,4 @@ all well
 memory: Khizana [35895]: 64-bit    Footprint: 66 MB (16384 bytes per page)     phys_footprint: 66 MB     phys_footprint_peak: 81 MB com.apple.WebKit.WebContent [36177]: 64-bit    Footprint: 81 MB (16384 bytes per page) 
 == killedany
 ok   the settings, down them: {"ms":5461,"at":{"born":1798347947026,"view":"settings","list":false,"soon":false,"q":"","book":null,"press":null,"y":1894}} (28864 ms)
+FAIL «كتبي»: page: Cannot access '$app' before initialization. module code@tauri://localhost/js/phonebars.js:87:5
