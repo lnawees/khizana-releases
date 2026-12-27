@@ -9,3 +9,5 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
      asked: null
 ok   a book from كتبي: {"run":1798353448754,"born":1798353454142,"view":"reader","list":false,"idx":14,"dy":-710,"y":0,"trail":["كتبي"],"stood":17052} (25593 ms)
 ok   its page ended as it is read: {"was":{"run":1798353448754,"born":1798353454142,"view":"reader","list":false,"idx":14,"dy":-710,"y":0,"trail":["كتبي"],"stood":18297},"ms":2303,"at":{"run":1798353448754,"born":1798353473778,"view":"reader","list":false,"idx":14,"dy":-708,"y":0,"trail":["كتبي"],"stood":4201}} (8328 ms)
+ok   ended again within seconds: the home page: {"was":{"run":1798353448754,"born":1798353473778,"view":"reader","list":false,"idx":14,"dy":-708,"y":0,"trail":["كتبي"],"stood":5772},"ms":2852,"at":{"run":1798353448754,"born":1798353480853,"view":"library","list":false,"idx":null,"dy":null,"y":0,"trail":[],"stood":4721}} (6615 ms)
+ok   ended, and once more before it stands there again: the home page: {"old":600,"ms":1471,"at":{"run":1798353448754,"born":1798353495934,"view":"library","list":false,"idx":null,"dy":null,"y":0,"trail":[],"stood":3863}} (14285 ms)
