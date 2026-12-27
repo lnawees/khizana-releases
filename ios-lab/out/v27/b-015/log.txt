@@ -144,3 +144,11 @@ ok   the tool: 1 (7420 ms)
 ok   a long text: [36,17130] (2582 ms)
 ok   ten flicks down: {"frames":898,"from":0,"to":16352,"moved":-16352,"fast":431,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":328} (22703 ms)
 ok   seen: 1 (780 ms)
+ok   ten flicks up: {"frames":941,"from":16352,"to":0,"moved":16352,"fast":426,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":390} (24994 ms)
+ok   to its end at once: 0 (1284 ms)
+ok   up from its end: {"frames":718,"from":16352,"to":0,"moved":16352,"fast":321,"back":0,"odd":[],"raw":0,"left":0,"of":36,"longest":371} (16763 ms)
+ok   seen again: 1 (480 ms)
+all well
+memory: Khizana [47483]: 64-bit    Footprint: 94 MB (16384 bytes per page)     phys_footprint: 94 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [47488]: 64-bit    Footprint: 98 MB (16384 bytes per page) 
+== inside
+ok   home: 1 (5036 ms)
