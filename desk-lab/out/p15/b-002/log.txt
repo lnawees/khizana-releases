@@ -1,2 +1,7 @@
 khizana 5a3c36a STO-5: a Mac's Khizana opens again after its library moved; KLIB-2: a search on the first day waits for the library's list, so its books have names
         Warn --no-sign flag detected: Signing will be skipped.
+        Info Looking up installed tauri packages to check mismatched versions...
+        Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+     Running beforeBuildCommand `node ../tools/press-pack/pack.mjs ui`
+press-pack: scrambled 27 files of المطبعة, 425843 -> 327658 bytes
+   Compiling khizana-core v0.1.0 (/Users/runner/work/khizana-releases/khizana-releases/core)
