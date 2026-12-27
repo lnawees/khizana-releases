@@ -6,3 +6,30 @@ real	0m51.525s
 user	0m0.194s
 sys	0m0.208s
  2:00  up  1:11, 1 user, load averages: 11.23 85.10 109.14
+com.facebook.WebDriverAgentRunner.xctrunner: 73742
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.2",
+      "time" : "Dec 27 2026 00:56:51",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.4",
+      "version" : "26.5"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "26.5",
+      "ip" : "192.168.64.4"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== first
