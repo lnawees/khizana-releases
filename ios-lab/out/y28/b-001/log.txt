@@ -114,3 +114,11 @@ all well
 memory: Khizana [55320]: 64-bit    Footprint: 68 MB (16384 bytes per page)     phys_footprint: 68 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [55630]: 64-bit    Footprint: 119 MB (16384 bytes per page) 
 == opening
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top"] (17857 ms)
+     from 171: 0 f 171 vv0 head0 page-113 1712 | 190 click 171 vv0 head0 page-113 1712 | 270 scroll 0 vv0 head0 page56 1123
+     from 171: 0 f 171 vv0 head0 page-113 1712 | 184 click 171 vv0 head0 page-113 1712 | 281 scroll 0 vv0 head0 page56 1123 | 346 scroll 0 vv0 head0 page56 1123
+     from 171: 0 f 171 vv0 head0 page-113 1712 | 1741 click 171 vv0 head0 page-113 1712 | 1967 scroll 0 vv0 head0 page56 1123 | 2046 scroll 0 vv0 head0 page56 1123
+ok   a tool from the home page: 0 of 3 with the head out of sight for a frame (14221 ms)
+     from 52: 1 f 52 vv0 head0 page6 1712 | 207 click 52 vv0 head0 page6 1712 | 221 scroll 0 vv0 head0 page56 1123 | 242 scroll 0 vv0 head0 page56 1123 | 251 scroll 0 vv0 head0 page56 1123 | 267 scroll 0 vv0 head0 page56 1123
+     from 52: 0 f 52 vv0 head0 page6 1712 | 202 click 52 vv0 head0 page6 1712 | 207 scroll 0 vv0 head0 page56 1123 | 233 scroll 0 vv0 head0 page56 1123 | 249 scroll 0 vv0 head0 page56 1123
+     from 52: 0 f 52 vv0 head0 page6 1712 | 1687 click 52 vv0 head0 page6 1712 | 1694 scroll 0 vv0 head0 page56 1123 | 1730 scroll 0 vv0 head0 page56 1123 | 1747 scroll 0 vv0 head0 page56 1123
+ok   the tools' page from the home page: 0 of 3 with the head out of sight for a frame (14051 ms)
