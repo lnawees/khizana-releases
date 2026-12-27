@@ -85,6 +85,9 @@ jobs:
           npx tauri ios build --ci --target aarch64 --no-sign --archive-only
           cd src-tauri/gen/apple
           APP=build/khizana_iOS.xcarchive/Products/Applications/Khizana.app
+          # WID-1: the widgets are a small program inside the app, with a folder the two share: sealed first, the app over it
+          W="$APP/PlugIns/KhizanaWidgets.appex"
+          [ ! -d "$W" ] || codesign --force --sign - --entitlements widgets/widgets.entitlements "$W"
           codesign --force --sign - --entitlements khizana_iOS/khizana_iOS.entitlements "$APP"
           codesign -d --entitlements - "$APP" 2>&1 | grep -q applinks:khizanalibrary.org || { echo "::error::the app does not ask for its links"; exit 1; }
           for k in CFBundleIdentifier CFBundleShortVersionString MinimumOSVersion; do echo "$k $(plutil -extract $k raw "$APP/Info.plist")"; done
@@ -125,6 +128,12 @@ jobs:
           codesign -d --entitlements asks.plist --xml "$APP"
           plutil -replace CFBundleVersion -string "$BUILD" "$APP/Info.plist"
           plutil -replace ApplicationProperties.CFBundleVersion -string "$BUILD" khizana_iOS.xcarchive/Info.plist
+          W="$APP/PlugIns/KhizanaWidgets.appex"
+          if [ -d "$W" ]; then
+            codesign -d --entitlements widgets.plist --xml "$W"
+            plutil -replace CFBundleVersion -string "$BUILD" "$W/Info.plist"
+            codesign --force --sign - --entitlements widgets.plist "$W"
+          fi
           codesign --force --sign - --entitlements asks.plist "$APP"
           codesign -d --entitlements - "$APP" 2>&1 | grep -q applinks:khizanalibrary.org || { echo "::error::the app does not ask for its links"; exit 1; }
           for k in CFBundleIdentifier CFBundleShortVersionString CFBundleVersion MinimumOSVersion; do echo "$k $(plutil -extract $k raw "$APP/Info.plist")"; done
@@ -167,6 +176,11 @@ jobs:
           unzip -q "$IPA" -d ipa
           codesign -d --entitlements - ipa/Payload/Khizana.app 2>&1 | tee asks.txt
           grep -q applinks:khizanalibrary.org asks.txt || { echo "::error::the signed app lost its links"; exit 1; }
+          W=ipa/Payload/Khizana.app/PlugIns/KhizanaWidgets.appex
+          if [ -d "$W" ]; then
+            codesign -d --entitlements - "$W" 2>&1 | tee widgets.txt
+            grep -q group.org.khizanalibrary.app asks.txt && grep -q group.org.khizanalibrary.app widgets.txt || { echo "::error::the app and its widgets do not share their folder"; exit 1; }
+          fi
           ls -l "$IPA"
           # (Apple looks at it first, then takes it, and says at the end whether it accepted it)
           apple() {
