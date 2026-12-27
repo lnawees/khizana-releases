@@ -13,3 +13,16 @@ FAIL Khizana: not there: [data-act=drawer] «»
 ok   the tools, upright: {"all":5} (14755 ms)
      مصحف القراءات والتفسير: qtool | شرح كفاية الأصول: shuruh | المعاجم اللغوية: lexicon | صفحة المصادر: sources | المطبعة: press
 ok   the tools, on its side: {"all":5,"size":[1180,763,"touchsel paper-book android ios has-rail wbar"]} (16851 ms)
+ok   the home page's tools, on its side: {"all":5} (17951 ms)
+1 failed
+memory: Khizana [80759]: 64-bit    Footprint: 105 MB (16384 bytes per page)     phys_footprint: 105 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [80799]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
+== turnkeys
+ok   Khizana: [820,1123,"touchsel paper-book android ios phone"] (14845 ms)
+     4 f 820 1123 1500 cnull d2786 ch1123 touchsel pap
+     4 RO HTML+app 820 1123 1500 cnull d2786 ch1123 touchsel pap
+     361 f 820 1123 1500 c1055,1082 d2786 ch1123 ned titled
+     995 f 820 1123 1500 c1055,1082 d2786 ch811 ned titled
+     997 RO HTML 820 1123 1663 c892,919 d2786 ch811 ned titled
+     1175 RESIZE 820 811 1783 c772,799 d2786 ch811 ned titled
+     1176 f 820 811 1783 c772,799 d2786 ch811 ned titled
+ok   a long note, a line in its middle: {"on":true,"caret":[772,799],"line":55,"bar":[56,103],"head":56,"h":811,"vv":[0,811,1],"top":1783,"head2":true,"sight":"yes"} (5523 ms)
