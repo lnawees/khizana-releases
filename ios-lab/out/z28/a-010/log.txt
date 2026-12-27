@@ -170,3 +170,9 @@ FAIL Khizana: not there: [data-act=home] «»
 ok   a tool from the home page: 0 of 1 with the head out of sight for a frame (7887 ms)
      from 571: 0 f 571 vv0 head38 page-469 2458 | 1684 click 571 vv0 head38 page-469 2458 | 1702 PUT 222>0 | 1707 scroll 0 vv0 head38 page102 985 -> soon
 ok   the tools' page from the home page: 0 of 1 with the head out of sight for a frame (7950 ms)
+     from 2400: 1 f 2400 vv0 head38 page-2298 15488 | 1946 click 2400 vv0 head38 page-2298 15488 -> online
+ok   «الكتب» far down, then a book: 0 of 1 with the head out of sight for a frame (9806 ms)
+     from 16096: 0 f 16096 vv0 head38 page-15994 16859 | 2257 click 16096 vv0 head38 page-15994 16859 | 2488 scroll 0 vv0 head38 page102 763 | 2489 scroll 0 vv0 head38 page102 763 | 2569 PUT 16096>0 | 2569 scroll 0 vv0 head38 page102 763 | 2581 PUT 0>0 | 2584 scroll 0 vv0 head38 page102 763 | 2991 scroll 0 vv0 head38 page102 763 -> reader
+ok   the window closed, «كتبي» far down, then a book, and back: 0 of 1 with the head out of sight for a frame (10052 ms)
+     from 2400: 0 f 2400 vv0 head38 page-2298 15488 | 1819 click 2400 vv0 head38 page-2298 15488 | 1852 PUT 1695>420 | 1864 scroll 420 vv0 head38 page-318 2458 -> library
+ok   «رجوع» from a page far down to one far down: 0 of 1 with the head out of sight for a frame (10072 ms)
