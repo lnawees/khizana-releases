@@ -200,3 +200,12 @@ memory: Khizana [79254]: 64-bit    Footprint: 70 MB (16384 bytes per page)     p
 == liststay
 ok   Khizana: [820,1123,"touchsel android ios phone ptr-top has-fab"] (10568 ms)
 FAIL «كتبي» as covers: moved: and none of it | at the head 50180,309.7,14933,180, | turned 0.3 (310,17543,180,) | turned back 0 (309.7,14933,180,) | three books came over it 0 (309.7,14933,183,) | two on their way 0.3 (310,15299,183,) | and none of it gone (undefined)
+FAIL «كتبي» as a list: page: no answer from the page
+FAIL «ملاحظاتي»: page: undefined is not an object (evaluating 'N.my.notes') all@tauri://localhost/js/notes.js:55:20
+shownNotes@tauri://localhost/js/notes.js:131:50
+viewNotes@tauri://localhost/js/notes.js:285:66
+@tauri://localhost/js/app.js:283:76
+inNames@tauri://localhost/js/morph.js:15:28
+render@tauri://localhost/js/app.js:283:26
+@
+@tauri://localhost/js/lab-hook.js:23:55
