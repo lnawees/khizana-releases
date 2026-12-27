@@ -5,3 +5,32 @@ ok   verse: a finger across its window: {"before":["closed",null,""],"slow to th
 ok   a place in شرح كفاية: ["shuruh","read",56,true] (8263 ms)
 ok   place: a finger across its window: {"before":["العبارة ٣ من ١٧ في الصفحة ١٠",4,""],"slow to the left":["العبارة ٣ من ١٧ في الصفحة ١٠",4,"0,16 | 3,13 | 7,9 | 10,6 | 13,3 | 17,-1 | 20,-4 | 24,-8 | 27,-11 | 30,-14 | 34,-18 | 38,-22 … 79"],"slow to the right":["العبارة ٣ من ١٧ في الصفحة ١٠",4,"0,16 | -5,21 | -8,24 | -12,28 | -15,31 | -19,35 | -22,38 | -26,42 | -29,45 | -32,48 | -36,52 | -40,56 … 77"],"hard to the right":["العبارة ٣ من ١٧ في الصفحة ١٠",4,"-4,20 | -31,47 | -57,73 | -81,97 | -103,119 | -121,137 | -148,164 | -168,184 | -167,183 | -162,178 | -155,171 | -145,161 … 42"],"hard to the left":["العبارة ٣ من ١٧ في الصفحة ١٠",4,"-4,20 | 25,-9 | 51,-35 | 75,-59 | 97,-81 | 116,-100 | 143,-127 | 157,-141 | 163,-147 | 158,-142 | 150,-134 | 140,-124 … 42"],"pulled down":["closed",null,"0,16 | closed"]} (15052 ms)
 ok   «print»: pages turned by quick fingers, their footnotes: [[4,22,10],2231281,"page 22: 1076; page 23: 1021; page 24: 1021; page 25: 1076; page 26: 1076; page 27: 827"] (13545 ms)
+ok   «novel»: pages turned by quick fingers, their footnotes: [[4,22,10],2312163,"page 22: 1008; page 23: 949; page 24: 919; page 25: 1008; page 26: 1008; page 27: 712"] (14214 ms)
+ok   «old»: pages turned by quick fingers, their footnotes: [[4,22,10],2293266,"page 22: 661; page 23: 783; page 24: 671; page 25: 714; page 26: 671; page 27: 500"] (14259 ms)
+ok   home: 1 (466 ms)
+all well
+memory: Khizana [59623]: 64-bit    Footprint: 126 MB (16384 bytes per page)     phys_footprint: 126 MB     phys_footprint_peak: 143 MB com.apple.WebKit.WebContent [59834]: 64-bit    Footprint: 220 MB (16384 bytes per page) 
+13:59:57.633 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:00:12.412 ["resize","820x811"]
+14:00:20.563 ["resize","820x1123"]
+14:00:45.689 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:00:48.642 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:02:11.766 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:04:35.134 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:05:00.670 ["resize","820x1123"]
+14:05:08.400 ["resize","820x1123"]
+14:05:17.056 ["resize","820x1180"]
+14:05:24.685 ["resize","820x1123"]
+14:05:32.936 ["resize","820x1123"]
+14:05:40.572 ["resize","820x1123"]
+14:06:05.768 ["resize","820x1180"]
+14:06:13.222 ["resize","820x1123"]
+14:07:07.670 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+14:07:11.377 ["resize","820x1180"]
+14:07:27.819 ["resize","820x1123"]
+14:07:51.845 ["resize","820x1148"]
+14:08:04.846 ["resize","820x1123"]
+14:08:05.165 ["resize","820x1148"]
+14:08:18.926 ["resize","820x1123"]
+14:08:19.261 ["resize","820x1148"]
+14:08:33.228 ["resize","820x1123"]
