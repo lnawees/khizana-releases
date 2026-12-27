@@ -2,6 +2,7 @@
 // on its side (side by side), by a finger and the keyboard on the screen.
 import { nap } from '../tools/drive.mjs';
 import { past, toHome } from './look.mjs';
+import { flowing, toBook } from './reader.mjs';
 
 const P = `const { S, live, back } = await import('/js/state.js'), { actions } = await import('/js/actions.js'), { api } = await import('/js/api.js'), { render } = await import('/js/app.js'); const nap = (ms) => new Promise((r) => setTimeout(r, ms)); const act = (a, d = {}) => { const b = document.createElement('button'); Object.assign(b.dataset, d); return actions[a](b); };`;
 const AT = `const R = Math.round, v = visualViewport, box = (q) => { const e = [...document.querySelectorAll(q)].find((x) => x.getClientRects().length); if (!e) return null; const r = e.getBoundingClientRect(); return [R(r.left), R(r.top), R(r.right), R(r.bottom)]; }, root = document.querySelector('.ned[contenteditable]'), s = getSelection();
@@ -37,6 +38,6 @@ export default (d) => [
   ['«Aa» there, the caret stays', async () => { await d.tapOn('.ntbar [data-act="notelook"]'); await nap(900); const a = await d.js(AT); await d.shot('side-aa'); await d.tapOn('.naa [data-v="b"]'); await nap(400); await d.type(' عريض'); await nap(400); const l = await d.js(LINES); must(a.writes && /<(b|strong)[^>]*>\s*عريض/.test(l.at(-1)), { a, l }); return l; }],
   ['the whole screen, and back', async () => { await d.js(`document.activeElement?.blur(); return 1`); await js(d, `S.menu = null; render(); await nap(700); return 1`); await d.tapOn('.ntbar [data-act="notefull"]'); await nap(900); const a = await d.js(AT); await d.shot('side-full'); await d.tapOn('[data-act="notefull"]'); await nap(700); return [a, await js(d, 'return !!S.notes.full')]; }],
   ['the bin', async () => { const n = await d.js(`return document.querySelectorAll('.ntrow').length`); await d.tapOn('.ntbar [data-act="notebin"]'); await nap(900); const m = await d.js(`return document.querySelectorAll('.ntrow').length`); await d.shot('side-bin'); must(m === n - 1, [n, m]); return [n, m, await d.js(seen('.dialog'))]; }],
-  ['upright again, a note over a book', async () => { await d.turn('PORTRAIT'); await nap(900); await js(d, `await act('notequick'); await nap(900); return 1`); const a = await d.js(AT); await d.shot('quick'); return a; }],
+  ['upright again, a note over a book', async () => { await d.turn('PORTRAIT'); await nap(900); await toBook(d); await flowing(d); await nap(1200); await js(d, `await act('notequick'); await nap(600); return 1`); await d.shot('quick'); if (await d.js(seen('.nt-quick .nq-h [data-act="quicknew"]'))) await d.tapOn('.nq-h [data-act="quicknew"]'); await nap(1200); await d.tapOn('.nt-quick .ned'); await nap(1500); await d.type('من الكتاب'); await nap(500); const a = await d.js(AT); await d.shot('quick-keys'); must(a.writes && a.foot && a.foot[3] <= a.glass[0] + a.glass[1] + 2, a); return a; }],
   ['as it was', async () => { await toHome(d); return js(d, `S.quick = null; ${wipe} render(); return (await api('mynotes')).notes.length`); }],
 ];
