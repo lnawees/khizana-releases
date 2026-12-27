@@ -10,3 +10,12 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 ok   a book, Khizana ended: {"film":1125833,"kept":"","at":["reader",42,0,false]} (40613 ms)
 ok   its page alone ended: {"film":1083066,"kept":"","at":["reader",44,0,false]} (21643 ms)
 ok   «كتبي», covers and all: {"film":1630965,"kept":"","at":["library",null,0,false]} (18769 ms)
+ok   a start like any other: 450760 (13399 ms)
+all well
+memory: Khizana [5175]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [5196]: 64-bit    Footprint: 96 MB (16384 bytes per page) 
+== strips
+ok   Khizana: 1 (5741 ms)
+ok   the home page: {"top":[],"foot":[[7,8,"#f9fafb","#808285"],[12,13,"#f9fafb","#15171c"],[28,29,"#f9fafb","#4d4e52"],[30,31,"#f9fafb","#15171c"],[32,33,"#f9fafb","#15171c"],[37,38,"#f9fafb","#25262b"],[38,39,"#f9fafb","#aaacae"],[39,40,"#f9fafb","#15171c"],[58,59,"#f9fafb","#4a4c50"],[62,63,"#f9fafb","#c3c4c7"],[84,85,"#f9fafb","#15171c"],[92,93,"#f9fafb","#8a8b8f"]]} (2380 ms)
+ok   the side menu: {"top":[[20,21,"#9ca0a6","#969aa1"],[21,22,"#9ca0a6","#94989f"],[22,23,"#9ca0a6","#93979e"],[23,24,"#9ca0a6","#91959c"],[24,25,"#9ca0a6","#90949a"],[25,26,"#9ca0a6","#8f929a"],[26,100,"#9ca0a6","#ffffff"]],"foot":[[7,8,"#9ca0a6","#54585f"],[12,13,"#9ca0a6","#131720"],[20,21,"#9ca0a6","#969aa1"],[21,22,"#9ca0a6","#94989f"],[22,23,"#9ca0a6","#93979e"],[23,24,"#9ca0a6","#91959c"],[24,25,"#9ca0a6","#90949a"],[25,26,"#9ca0a6","#8f929a"],[26,100,"#9ca0a6","#ffffff"]]} (2023 ms)
+ok   «الكتب»: {"top":[],"foot":"89 places, 89 beside #f9fafb"} (5034 ms)
+ok   a cover full screen: {"top":[],"foot":[]} (3436 ms)
