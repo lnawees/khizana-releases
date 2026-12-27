@@ -25,3 +25,18 @@ drwxr-xr-x@  5 runner  staff  160 Dec 27 19:32 WebKit
 pressed إضافة كتاب لخزانتك
 لتقرأه وتبحث فيه
 == to the library: ["bulk",null,"5 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث, الكتاب الأول, الكتاب الثاني",null]
+== one opened, Khizana was closed: ["library",{"kind":"sharein","files":["الكتاب الثالث.txt"]},"5 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث, الكتاب الأول, الكتاب الثاني","أين تريد إضافة هذا الملفّ؟ الكتاب الثالث.txt إضافة كتاب لخزانتك لتقرأه وتبحث فيه إضافة للمطبعة ليصير كتابًا جاهزًا للطباعة إلغاء "]
+pressed إضافة كتاب لخزانتك
+لتقرأه وتبحث فيه
+== to the library: ["bulk",null,"6 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث, الكتاب الأول, الكتاب الثاني, الكتاب الثالث",null]
+-- awake
+== asked of the Mac, nothing under way:
+   PreventUserIdleSystemSleep     1
+{"queued":158,"skipped":2}
+== asked of the Mac, books coming in:
+   PreventUserIdleSystemSleep     1
+   pid 21985(Khizana): [0x00000390000181be] 00:00:09 PreventUserIdleSystemSleep named: "downloads"  
+its window closed: 0, 31, 1024, 674 | 21985
+== asked of the Mac, its window closed, books coming in:
+   PreventUserIdleSystemSleep     1
+   pid 21985(Khizana): [0x00000390000181be] 00:00:20 PreventUserIdleSystemSleep named: "downloads"  
