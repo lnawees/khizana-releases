@@ -2,3 +2,9 @@ khizana 0f4cb52af A book opened first comes without a blink; a cover's name and 
 built /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == up
+ok   upright: ["",[810,1060]] (9177 ms)
+all well
+memory: Khizana [54269]: 64-bit    Footprint: 116 MB (16384 bytes per page)     phys_footprint: 116 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [54424]: 64-bit    Footprint: 102 MB (16384 bytes per page) 
+== late
+ok   Khizana: [810,1060,"touchsel android ios phone ptr-top"] (4750 ms)
+ok   home, come back to: asis: 420 420 110730 | long frames 4+240 244+172 416+75 491+26 517+253 770+30 1003+63 (8980 ms)
