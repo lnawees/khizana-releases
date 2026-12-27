@@ -25,7 +25,7 @@ export default (d) => [
       return JSON.stringify(await api('widget_books'))`);
   }],
   ['handed over', async () => {
-    await d.open(); await nap(14000); await d.shot('with-books');
+    await d.open(); await past(d); await nap(14000); await d.shot('with-books');
     const g = d.sim('get_app_container', '$', 'org.khizanalibrary.app', 'groups').trim(); console.log(g);
     const dir = g.split(/\s+/).filter((x) => x.startsWith('/')).map((x) => path.join(x, 'widgets')).find((x) => fs.existsSync(x));
     return dir ? [dir, fs.readdirSync(dir), fs.readFileSync(path.join(dir, 'state.json'), 'utf8').slice(0, 900)] : 'NOTHING';
