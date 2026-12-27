@@ -19,6 +19,7 @@ export async function box(d, name, css, words, leave, opts = {}) {
     if (x.box === 'BODY') bad.push(`${k}: no box has the keyboard`);
     else if (x.at[0] < -1 || x.at[1] > x.vh + 1) bad.push(`${k}: the box is out of sight ${x.at} of ${x.vh}`);
     if (x.btn && !opts.long && (x.btn[1] > x.vh + 1 || x.btn[0] < 0)) bad.push(`${k}: the button is out of sight ${x.btn} of ${x.vh}`);
+    if (x.vtop > 1) bad.push(`${k}: the page's head is ${x.vtop} px out of sight`);
     if (Math.abs(x.zoom - 1) > 0.01) bad.push(`${k}: grown to ${x.zoom}`);
   }
   if (words && !b.v.includes(words.slice(0, 6).trim())) bad.push(`typed «${b.v}»`);
