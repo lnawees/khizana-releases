@@ -2,3 +2,43 @@
 the finger is started again
 cat: /tmp/-i.udid: No such file or directory
 Invalid device: 
+== phone
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/-i.udid'
+    at Object.readFileSync (node:fs:440:20)
+    at new Device (file:///Users/runner/work/_temp/lab/bin/a-007/tools/ios/drive.mjs:14:20)
+    at file:///Users/runner/work/_temp/lab/bin/a-007/tools/ios/go.mjs:5:11
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/-i.udid'
+}
+
+Node.js v22.24.0
+memory: 
+== saves
+node:fs:440
+    return binding.readFileUtf8(path, stringToFlags(options.flag));
+                   ^
+
+Error: ENOENT: no such file or directory, open '/tmp/-i.udid'
+    at Object.readFileSync (node:fs:440:20)
+    at new Device (file:///Users/runner/work/_temp/lab/bin/a-007/tools/ios/drive.mjs:14:20)
+    at file:///Users/runner/work/_temp/lab/bin/a-007/tools/ios/go.mjs:5:11
+    at ModuleJob.run (node:internal/modules/esm/module_job:343:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:681:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:117:5) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '/tmp/-i.udid'
+}
+
+Node.js v22.24.0
+memory: 
