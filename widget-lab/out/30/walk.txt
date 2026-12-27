@@ -1,25 +1,31 @@
-13:29:08 Android 11 userdebug Physical size: 1080x2400 Physical density: 420
+13:44:47 Android 11 userdebug Physical size: 1080x2400 Physical density: 420
+restarting adbd as root
 Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 1159 ms
+Install command complete in 2141 ms
 Serving...
 All files should be loaded. Notifying the device.
 Performing Incremental Install
 Success
-Install command complete in 155 ms
-13:29:17 bind 
-13:29:17 providers   [13] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
+Install command complete in 584 ms
+13:44:59 bind 
+13:45:00 providers   [13] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.AdiyaWidget}}
   [14] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.ReadWidget}}
   [15] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.PinsWidget}}
   [16] provider ProviderId{user:0, app:10167, cmp:ComponentInfo{org.khizanalibrary.app.test/org.khizanalibrary.app.android.SearchWidget}}
-13:29:22 AdiyaWidget 387 200 bound true
-13:29:22 ReadWidget 387 130 bound true
-13:29:22 PinsWidget 387 210 bound true
-13:29:22 SearchWidget 387 60 bound true
-13:29:22 shot 0-before
-13:29:22 ok: before
+13:45:04 THE PHONE SAYS 12-27 16:44:59.201  3397  3397 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 16:44:59.203  3397  3397 I AndroidRuntime: Using default boot image
+12-27 16:44:59.203  3397  3397 I AndroidRuntime: Leaving lock profiling enabled
+12-27 16:44:59.302  3397  3397 D AndroidRuntime: Calling main entry com.android.commands.appwidget.AppWidget
+12-27 16:44:59.304  3397  3397 D AndroidRuntime: Shutting down VM
+13:45:04 AdiyaWidget 387 200 bound true
+13:45:04 ReadWidget 387 130 bound true
+13:45:04 PinsWidget 387 210 bound true
+13:45:04 SearchWidget 387 60 bound true
+13:45:05 shot 0-before
+13:45:05 ok: before
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -28,9 +34,9 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-13:29:31 shot 1-first-start
+13:45:15 shot 1-first-start
 SELinux: Loaded file_contexts
-13:29:35 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
+13:45:21 [[[1,"القرآن الكريم"],[2,"كفاية الأصول"],[3,"فرائد الأصول"],[4,"وسائل الشيعة"],[5,"نهج البلاغة"],[6,"غرر الأصول"],[7,"المكاسب"],[8,"معارج الأفهام إلى علم الكلام في شرح تجريد الاعتقاد وبيان مذاهب المتكلمين"],[9,"رسالة في الطهارة"]],{"pins":[1,9,8,7,6,5,4],"places":{"2":{"head":"","label":"5","last_label":"12","page":4,"page_count":12,"part":0,"read":5,"total":12},"3":{"head":"","label":"6","last_label":"12","page":5,"page_count":12,"part":0,"read":6,"total":12},"8":{"head":"","label":"11","last_label":"12","page":10,"page_count":12,"part":0,"read":11,"total":12}},"read":[2,8,3]}]
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -39,105 +45,111 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-13:29:52 shot 2-khizana
-13:29:52 files total 44
-drwxrwx--x  3 u0_a167 u0_a167 4096 2026-12-27 16:29 .
-drwx------ 11 u0_a167 u0_a167 4096 2026-12-27 16:29 ..
--rw-------  1 u0_a167 u0_a167  573 2026-12-27 16:29 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
--rw-------  1 u0_a167 u0_a167    0 2026-12-27 16:29 generatefid.lock
--rw-------  1 u0_a167 u0_a167    8 2026-12-27 16:29 profileinstaller_profileWrittenFor_lastUpdateTime.dat
-drwx------  2 u0_a167 u0_a167 4096 2026-12-27 16:29 widgets
+13:45:40 shot 2-khizana
+13:45:40 files total 44
+drwxrwx--x  3 u0_a167 u0_a167 4096 2026-12-27 13:45 .
+drwx------ 11 u0_a167 u0_a167 4096 2026-12-27 13:45 ..
+-rw-------  1 u0_a167 u0_a167  570 2026-12-27 13:45 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a167 u0_a167    0 2026-12-27 13:45 generatefid.lock
+-rw-------  1 u0_a167 u0_a167    8 2026-12-27 13:45 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a167 u0_a167 4096 2026-12-27 13:45 widgets
 /data/data/org.khizanalibrary.app.test/files/widgets
 
-13:29:52 ok: seed
-Warning: Activity not started, its current task has been brought to the front
-13:29:58 shot 3-four-live
-13:30:02 AdiyaWidget 387 200 bound true
-13:30:02 ReadWidget 387 130 bound true
-13:30:02 PinsWidget 387 210 bound true
-13:30:02 SearchWidget 387 60 bound true
-13:30:02 shot 3-four
+13:45:40 ok: seed
+widget-lab/mac/state.json: 1 file pushed, 0 skipped. 203.2 MB/s (22290 bytes in 0.000s)
+SELinux: Loaded file_contexts
+13:45:40 ok: given
+Warning: Activity not started, intent has been delivered to currently running top-most instance.
+13:45:46 shot 3-four-live
+13:45:50 AdiyaWidget 387 200 bound true
+13:45:50 ReadWidget 387 130 bound true
+13:45:50 PinsWidget 387 210 bound true
+13:45:50 SearchWidget 387 60 bound true
+13:45:51 shot 3-four
 Failed to write while dumping service window: Broken pipe
-13:30:02 bars mStatusBar=Window{3793093 u0 StatusBar}    mExpandedPanel=Window{993dbf6 u0 NotificationShade} isKeyguardShowing=false
-13:30:02 ok: four
-13:30:07 AdiyaWidget 187 200 bound true
-13:30:07 ReadWidget 187 200 bound true
-13:30:07 PinsWidget 187 200 bound true
-13:30:07 SearchWidget 187 200 bound true
-13:30:07 AdiyaWidget 120 110 bound true
-13:30:07 SearchWidget 240 110 bound true
-13:30:07 AdiyaWidget 187 90 bound true
-13:30:07 ReadWidget 187 90 bound true
-13:30:07 shot 4-small
-13:30:11 AdiyaWidget 387 400 bound true
-13:30:11 PinsWidget 387 330 bound true
-13:30:11 shot 4-large
-13:30:15 SearchWidget 387 170 bound true
-13:30:15 ReadWidget 387 210 bound true
-13:30:15 AdiyaWidget 387 300 bound true
-13:30:15 shot 4-wide
-13:30:15 ok: sizes
-13:30:17 ok: ui
-13:30:21 AdiyaWidget 387 200 bound true
-13:30:21 ReadWidget 387 130 bound true
-13:30:21 PinsWidget 387 210 bound true
-13:30:21 SearchWidget 387 60 bound true
-13:30:23 top 63
+13:45:51 bars mStatusBar=Window{7fee2f8 u0 StatusBar}    mExpandedPanel=Window{8b4e93f u0 NotificationShade} isKeyguardShowing=false
+13:45:51 ok: four
+13:45:55 AdiyaWidget 187 200 bound true
+13:45:55 ReadWidget 187 200 bound true
+13:45:55 PinsWidget 187 200 bound true
+13:45:55 SearchWidget 187 200 bound true
+13:45:55 AdiyaWidget 120 110 bound true
+13:45:55 SearchWidget 240 110 bound true
+13:45:55 AdiyaWidget 187 90 bound true
+13:45:55 ReadWidget 187 90 bound true
+13:45:55 shot 4-small
+13:45:59 AdiyaWidget 387 400 bound true
+13:45:59 PinsWidget 387 330 bound true
+13:46:00 shot 4-large
+13:46:04 SearchWidget 387 170 bound true
+13:46:04 ReadWidget 387 210 bound true
+13:46:04 AdiyaWidget 387 300 bound true
+13:46:05 shot 4-wide
+13:46:05 ok: sizes
+13:46:06 ok: ui
+13:46:10 THE PHONE SAYS 12-27 13:46:05.071  6828  6828 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-27 13:46:05.072  6828  6828 I AndroidRuntime: Using default boot image
+12-27 13:46:05.072  6828  6828 I AndroidRuntime: Leaving lock profiling enabled
+12-27 13:46:05.128  6828  6828 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-27 13:46:06.169  6828  6828 D AndroidRuntime: Shutting down VM
+13:46:10 AdiyaWidget 387 200 bound true
+13:46:10 ReadWidget 387 130 bound true
+13:46:10 PinsWidget 387 210 bound true
+13:46:10 SearchWidget 387 60 bound true
+13:46:12 top 63
 Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:30:33 PRESS adiya-wall {"head":[],"focus":"BODY","text":""}
-13:30:33 shot 5-adiya-wall
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:30:44 PRESS adiya-first {"head":[],"focus":"BODY","text":""}
-13:30:44 shot 5-adiya-first
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:30:55 PRESS adiya-button {"head":[],"focus":"BODY","text":""}
-13:30:55 shot 5-adiya-button
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:31:05 PRESS read {"head":[],"focus":"BODY","text":""}
-13:31:05 shot 5-read
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:31:16 PRESS pin {"head":[],"focus":"BODY","text":""}
-13:31:16 shot 5-pin
-Warning: Activity not started, intent has been delivered to currently running top-most instance.
-13:31:27 PRESS search {"head":[],"focus":"BODY","text":""}
-13:31:27 shot 5-search
-13:31:27 ok: presses
-13:31:31 AdiyaWidget 387 200 bound true
-13:31:31 ReadWidget 387 130 bound true
-13:31:31 PinsWidget 387 210 bound true
-13:31:31 SearchWidget 387 60 bound true
-13:32:38 FAILED: cold Error: no page to talk to
-    at link (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:31:9)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:96:97
-    at async part (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:10:38)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:94:1
-13:32:38 shot fail-cold
-13:33:39 FAILED: dark Error: js took too long
-    at file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:35:267
-    at async js (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:35:13)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:100:3
-    at async part (file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:10:38)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/widget-lab/walk.mjs:99:1
-13:33:39 shot fail-dark
-13:33:47 shot 8-menu
-13:33:53 shot 8-list
-13:34:11 shot 8-khizana
-13:34:15 shot 8-khizana-2
-13:34:19 shot 8-khizana-3
-13:34:19 ok: list
-13:34:23 AdiyaWidget 387 200 bound true
-13:34:23 ReadWidget 387 130 bound true
-13:34:23 PinsWidget 387 210 bound true
-13:34:23 SearchWidget 387 60 bound true
-13:34:23 alarms 
-13:34:29 shot 9-before-maghrib
-13:34:29 Sun Dec 27 16:50:05 +03 2026
+13:46:23 PRESS adiya-wall "mResumedActivity: ActivityRecord{ea9fe12 u0 org.khizanalibrary.app.test/.MainActivity t17}"
+13:46:23 shot 5-adiya-wall
+Warning: Activity not started, its current task has been brought to the front
+13:46:34 PRESS adiya-first "mResumedActivity: ActivityRecord{ea9fe12 u0 org.khizanalibrary.app.test/.MainActivity t17}"
+13:46:34 shot 5-adiya-first
+Warning: Activity not started, its current task has been brought to the front
+13:46:44 PRESS adiya-button "mResumedActivity: ActivityRecord{ea9fe12 u0 org.khizanalibrary.app.test/.MainActivity t17}"
+13:46:45 shot 5-adiya-button
+Warning: Activity not started, its current task has been brought to the front
+13:46:55 PRESS read "mResumedActivity: ActivityRecord{ea9fe12 u0 org.khizanalibrary.app.test/.MainActivity t17}"
+13:46:55 shot 5-read
+Warning: Activity not started, its current task has been brought to the front
+13:47:06 PRESS pin "mResumedActivity: ActivityRecord{ea9fe12 u0 org.khizanalibrary.app.test/.MainActivity t17}"
+13:47:06 shot 5-pin
+Warning: Activity not started, its current task has been brought to the front
+13:47:17 PRESS search "mResumedActivity: ActivityRecord{ea9fe12 u0 org.khizanalibrary.app.test/.MainActivity t17}"
+13:47:17 shot 5-search
+13:47:17 ok: presses
+13:47:21 AdiyaWidget 387 200 bound true
+13:47:21 ReadWidget 387 130 bound true
+13:47:21 PinsWidget 387 210 bound true
+13:47:21 SearchWidget 387 60 bound true
+13:47:34 COLD cold-button "mResumedActivity: ActivityRecord{1d05d6e u0 org.khizanalibrary.app.test/.MainActivity t19}"
+13:47:34 shot 6-cold-button
+13:47:38 AdiyaWidget 387 200 bound true
+13:47:38 ReadWidget 387 130 bound true
+13:47:38 PinsWidget 387 210 bound true
+13:47:38 SearchWidget 387 60 bound true
+13:47:51 COLD cold-search "mResumedActivity: ActivityRecord{dbb10b6 u0 org.khizanalibrary.app.test/.MainActivity t21}"
+13:47:51 shot 6-cold-search
+13:47:51 ok: cold
+13:47:59 shot 8-menu
+13:48:06 shot 8-list
+13:48:24 shot 8-khizana
+13:48:28 shot 8-khizana-2
+13:48:32 shot 8-khizana-3
+13:48:32 ok: list
+13:48:36 AdiyaWidget 387 200 bound true
+13:48:36 ReadWidget 387 130 bound true
+13:48:36 PinsWidget 387 210 bound true
+13:48:36 SearchWidget 387 60 bound true
+13:48:36 alarms     RTC #1: Alarm{650e0e2 type 1 when 1798381265000 org.khizanalibrary.app.test}
+      tag=*alarm*:org.khizanalibrary.app.WIDGET_TURN
+      operation=PendingIntent{5c0cc73: PendingIntentRecord{5544730 org.khizanalibrary.app.test broadcastIntent}}
+13:48:43 shot 9-before-maghrib
+13:48:43 Sun Dec 27 16:50:06 UTC 2026
 
-13:34:35 shot 9-after-maghrib
-13:34:35 Sun Dec 27 17:30:05 +03 2026
+13:48:48 shot 9-after-maghrib
+13:48:49 Sun Dec 27 17:30:05 UTC 2026
 
-13:34:40 shot 9-next-friday
-13:34:40 Fri Jan  1 17:30:05 +03 2027
+13:48:54 shot 9-next-friday
+13:48:54 Fri Jan  1 17:30:05 UTC 2027
 
-13:34:40 ok: evening
-13:34:40 done
+13:48:54 ok: evening
+13:48:54 done
