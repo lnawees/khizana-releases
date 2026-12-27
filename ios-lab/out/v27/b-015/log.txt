@@ -41,3 +41,9 @@ ok   into it again, page by page: ? | main (17512 ms)
 ok   a page turned back from the middle: ["? | main","? | main"] (1773 ms)
 ok   drawn from the edge and let go: neither back nor a turn: ["? | main","? | main",["touchstart@1581","touchmove@1611","touchcancel@1615"]] (3022 ms)
 ok   and back: ? | page (2391 ms)
+ok   as it was: one long page: 1 (11529 ms)
+all well
+memory: Khizana [33761]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 108 MB com.apple.WebKit.WebContent [33790]: 64-bit    Footprint: 117 MB (16384 bytes per page) 
+== hold
+ok   a book: 498 (10058 ms)
+ok   in the middle: ["السبط",200,{"s":"السبط","bar":1,"cls":"touchsel paper-green android ios phone fixed bover mbars sel-live sel-page"},""] (4938 ms)
