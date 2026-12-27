@@ -99,3 +99,49 @@ memory: Khizana [96340]: 64-bit    Footprint: 104 MB (16384 bytes per page)     
 ok   Khizana: [1180,763,2] (11258 ms)
 ok   a PDF of forty pages: 3 (110 ms)
 ok   the arrow, then a double tap in and back, 4 times: {"stays":4,"of":4,"all":[[1,[6,151,16,557,1,4017],[6,13,-672,1225,1,8993],[6,152,16,557,1,4016,341]],[1,[9,152,16,557,1,6426],[9,13,-672,1225,1,14293],[9,153,16,557,1,6425,305]],[1,[12,152,16,557,1,8835],[12,14,-672,1225,1,19593],[12,152,16,557,1,8835,366]],[1,[15,151,16,557,1,11245],[15,12,-672,1225,1,24895],[15,152,16,557,1,11244,309]]]} (21445 ms)
+ok   a double tap while the arrow still leads, 4 times: {"stays":4,"of":4,"all":[[1,[6,273,16,557,1,3895],[6,213,-672,1225,1,8793],[6,243,16,557,1,3925,286]],[1,[9,298,16,557,1,6280],[9,246,-672,1225,1,14060],[9,259,16,557,1,6319,325]],[1,[12,276,16,557,1,8711],[12,149,-672,1225,1,19458],[12,214,16,557,1,8773,288]],[1,[15,278,16,557,1,11118],[15,213,-672,1225,1,24694],[15,243,16,557,1,11153,268]]]} (17158 ms)
+ok   left upright: 1 (3762 ms)
+all well
+memory: Khizana [2453]: 64-bit    Footprint: 101 MB (16384 bytes per page)     phys_footprint: 101 MB     phys_footprint_peak: 128 MB com.apple.WebKit.WebContent [2471]: 64-bit    Footprint: 333 MB (16384 bytes per page) 
+01:15:50.847 ["resize","820x811"]
+01:15:54.477 ["resize","820x1123"]
+01:17:05.285 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:17:09.640 ["resize","820x811"]
+01:17:14.056 ["resize","820x1123"]
+01:17:14.939 ["resize","820x811"]
+01:17:19.110 ["resize","820x1123"]
+01:18:01.972 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:18:28.962 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:42.493 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:52.255 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:19:56.815 ["resize","820x811"]
+01:20:01.154 ["resize","820x1123"]
+01:20:02.175 ["resize","820x811"]
+01:20:06.875 ["resize","820x1123"]
+01:20:18.979 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:20:54.707 ["resize","820x1148"]
+01:20:56.292 ["resize","820x1123"]
+01:20:59.652 ["resize","820x811"]
+01:21:01.298 ["resize","820x1123"]
+01:21:08.519 ["resize","820x1123"]
+01:21:11.278 ["resize","820x1123"]
+01:21:27.775 ["resize","820x1123"]
+01:21:28.698 ["resize","820x1123"]
+01:21:43.834 ["resize","820x1148"]
+01:21:45.688 ["resize","820x1123"]
+01:21:48.908 ["resize","1180x763"]
+01:22:32.981 ["resize","1180x366"]
+01:22:37.549 ["resize","1180x763"]
+01:24:17.416 ["resize","820x1123"]
+01:31:24.886 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:31:32.523 ["resize","820x811"]
+01:31:38.135 ["resize","820x1123"]
+01:32:02.768 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:32:05.970 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:32:34.853 ["resize","820x1123"]
+01:32:37.584 ["resize","1180x763"]
+01:33:40.888 ["resize","820x1123"]
+01:33:51.865 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:34:35.414 ["resize","820x1123"]
+== home
+ok   home: {"cls":"touchsel android ios phone ptr-top","size":"820x1123","zoom":1,"top":0,"acts":["drawer:القائمة، فيها إشعارات جديدة","allbooks:كل الكتب ","wins:١ ","open:كتاب من أربعين صفحة ","open:تابع القراءة","open:كتاب معه نسخته ص ١٣ · اليوم ","open:كتاب آخر ص ٦ · اليوم ","homeklaball:عرض الكل","homeklib: القرآن الكريم كتاب الله تبارك","adiya: الأدعية والأعمال والزيارات ","homeklib: العروة الوثقى (نسخة 41 تعليقة","homeklib: المنهج في علم الأصول تقريراً ","homeklib: مباحث الألفاظ تقريراً لأبحاث ","homeklib: موسوعة المعارف الفاطمية الشيخ","homeklib: وجود الله بين العلم والمنهج ا","soon:عرض الكل","qtool:مصحف القراءات والتفسير ","shuruh:شرح كفاية الأصول ","lexicon:المعاجم اللغوية ","sources:صفحة المصادر ","press:المطبعة ","homenewall:عرض الكل","homeklib: الأزهار الأرجية الشيخ فرج آل ","homeklib: الرياض البديعة في أصول الدين ","homeklib: تاريخ مكة المشرفة والمسجد الح","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: فقه الثقلين في شرح تحرير الوس","homeklib: سيرتنا وسنتنا الشيخ عبد الحسي","homeklib: تمام نهج البلاغة السيد صادق ا","homeklib: رجال حول أهل البيت: من الإمام"]} (6823 ms)
