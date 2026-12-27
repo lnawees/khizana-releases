@@ -315,3 +315,5 @@ ok   a finger pulls the page down a little: the keyboard stays; down to the keyb
 ok   turned on its side as one writes, and back: {"side":{"on":true,"caret":[233,260],"line":33,"bar":[82,131],"head":102,"h":366,"vv":[0,366,1],"top":198,"head2":true,"sight":"yes"},"typed":[true,"yes"],"up":[true,"yes",[205,232],1349]} (9120 ms)
 ok   out of Khizana and back, a note open: {"on":false,"sight":"yes","top":1349,"saved":69} (8149 ms)
 ok   the folders, a new one by its box: {"button":[795,811],"folders":["دروس الأصول"]} (10962 ms)
+FAIL words of a book, put in a note: not there: main [data-act=open] «»
+FAIL «ملاحظاتي» again, the note with the book's words: not there: .nqgo «»
