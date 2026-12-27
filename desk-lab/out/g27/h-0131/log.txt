@@ -1,0 +1,15 @@
+A at first: toolbar true seen true | title bar 40.0 | close at 19.0, 20.0 | mask 32783
+A in the whole screen: toolbar false seen false | title bar 0.0 | close at 16.0, 1032.0 | mask 49167
+A left it: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+A the mask set again: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+A a while after: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+B at first: toolbar true seen true | title bar 40.0 | close at 19.0, 20.0 | mask 32783
+B in the whole screen: toolbar false seen false | title bar 0.0 | close at 16.0, 1032.0 | mask 49167
+B left it: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+B a while after: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+C at first: toolbar true seen true | title bar 40.0 | close at 19.0, 20.0 | mask 32783
+C in the whole screen: toolbar false seen false | title bar 0.0 | close at 16.0, 1032.0 | mask 49167
+C left it: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+C the mask set again: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+C the toolbar set again: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
+C a while after: toolbar true seen false | title bar 32.0 | close at 16.0, 16.0 | mask 32783
