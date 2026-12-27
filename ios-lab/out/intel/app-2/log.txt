@@ -910,3 +910,14 @@ CopySwiftLibs /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcs
 GenerateDSYMFile /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app.dSYM /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana (in target 'khizana_iOS' from project 'khizana')
     cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
     /Applications/Xcode_26.3.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Khizana -o /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app.dSYM
+
+CodeSign /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    
+    Signing Identity:     "Sign to Run Locally"
+    
+    /usr/bin/codesign --force --sign - --entitlements /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Khizana.app.xcent --timestamp\=none --generate-entitlement-der /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
+
+ValidateEmbeddedBinary /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex (in target 'khizana_iOS' from project 'khizana')
+    cd /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple
+    /Applications/Xcode_26.3.app/Contents/Developer/usr/bin/embeddedBinaryValidationUtility /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/PlugIns/KhizanaWidgets.appex -signing-cert - -info-plist-path /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app/Info.plist
