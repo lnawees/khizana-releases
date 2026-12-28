@@ -1,0 +1,92 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-28 19:57:31.850 Df Khizana[49091:21b6f] [com.apple.AppKit:Appearance] System appearance change
+2026-12-28 19:58:32.398 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]
+2026-12-28 19:58:32.398 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges] Emptying for initial flush.
+2026-12-28 19:58:32.427 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges] finishing enqueued operations
+2026-12-28 19:58:32.427 Df Khizana[49091:24951] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]_block_invoke asyncing to main queue
+2026-12-28 19:58:32.427 Df Khizana[49091:2514e] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]_block_invoke writing records
+2026-12-28 19:58:47.428 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]
+2026-12-28 19:58:47.429 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges] finishing enqueued operations
+2026-12-28 19:58:47.430 Df Khizana[49091:24951] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]_block_invoke asyncing to main queue
+2026-12-28 19:58:47.430 Df Khizana[49091:2514e] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]_block_invoke writing records
+2026-12-28 20:00:46.695 Df Khizana[49091:21b6f] [com.apple.WebKit:ViewState] 0x7ff361013a20 - [pageProxyID=8, webPageID=9, PID=49125] WebPageProxy::updateActivityState: view visibility state changed 1 -> 0
+2026-12-28 20:00:46.910 A  Khizana[49091:283c4] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:00:47.890 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finishing pending changes
+2026-12-28 20:00:47.890 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] observer=0x600002407520
+2026-12-28 20:00:47.891 Df Khizana[49091:283c5] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke asyncing to main runloop
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] spinning the runloop
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600002407520 activity=1 depth=0 finished=0
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke finished=YES
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600002407520 activity=32 depth=1 finished=1
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600002407520 activity=128 depth=1 finished=1
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] completed spinning the runloop
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finished waiting
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously] workQueue=0x600003b42800
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously]_block_invoke _windowSnapshotter=0x600003646b70
+2026-12-28 20:00:47.891 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously]_block_invoke _store=0x600001b28b10
+2026-12-28 20:00:47.895 Df Khizana[49091:21b6f] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finished flushing
+2026-12-28 20:00:48.718 A  Khizana[59833:284db] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:00:48.806 Df Khizana[59833:284b9] [com.apple.GenerativeModels:availability] registering darwin observer for name: com.apple.os-eligibility-domain.change.greymatter
+2026-12-28 20:00:48.806 Df Khizana[59833:284b9] [com.apple.GenerativeModels:availability] registering darwin observer for name: com.apple.language.changed
+2026-12-28 20:00:48.806 Df Khizana[59833:284b9] [com.apple.WritingTools:Default] isAvailable value changed: isMDMAllowed = true, gmAvailable (current) = false
+2026-12-28 20:00:48.809 A  Khizana[59833:284db] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:00:49.873 Df Khizana[59833:284b9] [com.apple.WebKit:ProcessSuspension] 0x11b0bc680 - [PID=59843] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-28 20:00:49.873 Df Khizana[59833:284b9] [com.apple.WebKit:ProcessSuspension] 0x11b0bc680 - [PID=59843] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-28 20:00:49.891 Df Khizana[59833:284b9] [com.apple.WebKit:ViewState] 0x7ff49d0c1820 - [pageProxyID=8, webPageID=9, PID=59843] WebPageProxy::updateActivityState: view visibility state changed 0 -> 1
+2026-12-28 20:00:49.904 A  Khizana[59833:284bf] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:00:50.013 E  Khizana[59833:284b9] (WebKit) WebContent[59843] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.
+2026-12-28 20:00:50.013 E  Khizana[59833:284b9] (WebKit) WebContent[59843] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.
+2026-12-28 20:00:58.854 Df Khizana[59833:2853c] [com.apple.launchservices:default] LSExceptions shared instance invalidated for timeout.
+2026-12-28 20:01:09.233 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]
+2026-12-28 20:01:09.233 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges] Emptying for initial flush.
+2026-12-28 20:01:09.237 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges] finishing enqueued operations
+2026-12-28 20:01:09.237 Df Khizana[59833:2853c] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]_block_invoke asyncing to main queue
+2026-12-28 20:01:09.237 Df Khizana[59833:284d9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager flushAllChanges]_block_invoke writing records
+2026-12-28 20:01:14.305 Df Khizana[59833:284b9] [com.apple.WebKit:ViewState] 0x7ff49d0c1820 - [pageProxyID=8, webPageID=9, PID=59843] WebPageProxy::updateActivityState: view visibility state changed 1 -> 0
+2026-12-28 20:01:14.426 A  Khizana[59833:284d9] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finishing pending changes
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] observer=0x600002bf69e0
+2026-12-28 20:01:15.501 Df Khizana[59833:2853c] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke asyncing to main runloop
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] spinning the runloop
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600002bf69e0 activity=1 depth=0 finished=0
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke finished=YES
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600002bf69e0 activity=32 depth=1 finished=1
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600002bf69e0 activity=128 depth=1 finished=1
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] completed spinning the runloop
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finished waiting
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously] workQueue=0x6000034f1e80
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously]_block_invoke _windowSnapshotter=0x6000039fa9e0
+2026-12-28 20:01:15.501 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously]_block_invoke _store=0x600001499980
+2026-12-28 20:01:15.504 Df Khizana[59833:284b9] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finished flushing
+2026-12-28 20:01:16.112 A  Khizana[60591:28dbb] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:16.137 A  Khizana[60591:28da0] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:16.188 Df Khizana[60591:28d8d] [com.apple.GenerativeModels:availability] registering darwin observer for name: com.apple.os-eligibility-domain.change.greymatter
+2026-12-28 20:01:16.188 Df Khizana[60591:28d8d] [com.apple.GenerativeModels:availability] registering darwin observer for name: com.apple.language.changed
+2026-12-28 20:01:16.189 Df Khizana[60591:28d8d] [com.apple.WritingTools:Default] isAvailable value changed: isMDMAllowed = true, gmAvailable (current) = false
+2026-12-28 20:01:16.817 Df Khizana[60591:28d8d] [com.apple.WebKit:ProcessSuspension] 0x1280ac680 - [PID=60602] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-28 20:01:16.817 Df Khizana[60591:28d8d] [com.apple.WebKit:ProcessSuspension] 0x1280ac680 - [PID=60602] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-28 20:01:16.832 A  Khizana[60591:28dd2] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:16.834 Df Khizana[60591:28d8d] [com.apple.WebKit:ViewState] 0x7fd7b6873020 - [pageProxyID=8, webPageID=9, PID=60602] WebPageProxy::updateActivityState: view visibility state changed 0 -> 1
+2026-12-28 20:01:16.985 E  Khizana[60591:28d8d] (WebKit) WebContent[60602] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.
+2026-12-28 20:01:16.985 E  Khizana[60591:28d8d] (WebKit) WebContent[60602] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.
+2026-12-28 20:01:19.652 Df Khizana[60591:28d8d] [com.apple.WebKit:ViewState] 0x7fd7b6873020 - [pageProxyID=8, webPageID=9, PID=60602] WebPageProxy::updateActivityState: view visibility state changed 1 -> 0
+2026-12-28 20:01:19.760 A  Khizana[60591:28dd2] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finishing pending changes
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] observer=0x600003c18460
+2026-12-28 20:01:20.849 Df Khizana[60591:28dd2] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke asyncing to main runloop
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] spinning the runloop
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600003c18460 activity=1 depth=0 finished=0
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke finished=YES
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600003c18460 activity=32 depth=1 finished=1
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish]_block_invoke observer=0x600003c18460 activity=128 depth=1 finished=1
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] completed spinning the runloop
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finished waiting
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously] workQueue=0x600002326080
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously]_block_invoke _windowSnapshotter=0x600002e260d0
+2026-12-28 20:01:20.849 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _flushPendingPostEncodingChangesSynchronously]_block_invoke _store=0x600000355e90
+2026-12-28 20:01:20.851 Df Khizana[60591:28d8d] [com.apple.AppKit:StateRestoration] -[NSPersistentUIManager _waitForPendingChangesToFinish] finished flushing
+2026-12-28 20:01:21.365 A  Khizana[60749:28fd8] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:21.401 A  Khizana[60749:28fd6] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:01:21.442 Df Khizana[60749:28fad] [com.apple.GenerativeModels:availability] registering darwin observer for name: com.apple.os-eligibility-domain.change.greymatter
+---
+مكتبة خزانة, 0, 31, 1024, 674
