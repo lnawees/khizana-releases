@@ -1,0 +1,46 @@
+  120   37:37   0.0 /System/Library/CoreServices/iconservicesd
+  852   36:15   0.0 /System/Library/CoreServices/iconservicesagent runAsRoot
+-- 120 /System/Library/CoreServices/iconservicesd
+Call graph:
+    887 Thread_3201: Main Thread   DispatchQueue_<multiple>
+    + 887 _dispatch_sig_thread  (in libdispatch.dylib)
+    +   887 _dispatch_sigsuspend  (in libdispatch.dylib)
+    +     887 __sigsuspend_nocancel  (in libsystem_kernel.dylib)
+    887 Thread_109442
+Total number in stack (recursive counted multiple, when >=5):
+-- 852 /System/Library/CoreServices/iconservicesagent
+Call graph:
+    888 Thread_6045: Main Thread   DispatchQueue_<multiple>
+      888 _dispatch_sig_thread  (in libdispatch.dylib)
+        888 _dispatch_sigsuspend  (in libdispatch.dylib)
+          888 __sigsuspend_nocancel  (in libsystem_kernel.dylib)
+Total number in stack (recursive counted multiple, when >=5):
+Timestamp               Ty Process[PID:TID]
+2026-12-27 18:22:48.151 E  iconservicesd[120:72a] [com.apple.defaults:User Defaults] All kCFPreferencesCurrentUser domains in this process will be volatile, because homeDirPath starts with /var/empty
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.TCC:access] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x7fc5631120d0
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.TCC:access] TCCAccessRequest_block_invoke: Connection invalid
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] Server root port lookup error - bootstrap: not privileged
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] On-demand launch of the Window Server is allowed for root user only.
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] Server root port lookup error - bootstrap: not privileged
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] On-demand launch of the Window Server is allowed for root user only.
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] failed to resolve server port
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] This user is not allowed access to the window system right now.
+2026-12-27 18:22:48.257 E  iconservicesagent[433:9e9] [com.apple.SkyLight:default] Invalid display 0x00000000
+2026-12-27 18:22:48.615 E  iconservicesagent[433:9e9] (Metal) +[MTLLoader sliceIDForDevice:legacyDriverVersion:airntDriverVersion:], line 692: error '<private>'
+…
+2026-12-27 18:45:27.904 E  iconservicesagent[46945:1ab7a] [com.apple.TCC:access] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x7fd34a113a90
+2026-12-27 18:45:27.904 E  iconservicesagent[46945:1ab7a] [com.apple.TCC:access] TCCAccessRequest_block_invoke: Connection invalid
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] Server root port lookup error - bootstrap: not privileged
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] On-demand launch of the Window Server is allowed for root user only.
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] Server root port lookup error - bootstrap: not privileged
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] On-demand launch of the Window Server is allowed for root user only.
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] failed to resolve server port
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] This user is not allowed access to the window system right now.
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] Invalid display 0x00000000
+2026-12-27 18:45:27.905 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] Invalid display 0x00000000
+2026-12-27 18:45:28.318 E  iconservicesagent[46945:1ab7a] [com.apple.iconservices:default] Unable to find asset in (null) with name i:<private>. Error: Error Domain=NSOSStatusErrorDomain Code=-50
+2026-12-27 18:45:28.371 E  iconservicesagent[46945:1ab7a] [com.apple.SkyLight:default] Invalid display 0x00000000
+2026-12-27 18:45:28.386 E  iconservicesagent[46945:1ab7a] (Metal) +[MTLLoader sliceIDForDevice:legacyDriverVersion:airntDriverVersion:], line 692: error '<private>'
+asked
+after 30 halves of a second
+مكتبة خزانة 86526 layer 0 0 31 1024 674 مكتبة خزانة

@@ -1,0 +1,1 @@
+pkill -f bin/a-002; pkill -f bin/h-006; sleep 1; pkill -x Khizana; pkill -f openAndSavePanelService; sleep 1; ps ax -o pid,etime,command | grep -E "bin/|[K]hizana.app|openAndSave" | cut -c1-150; uptime

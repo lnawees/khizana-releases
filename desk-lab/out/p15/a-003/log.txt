@@ -1,0 +1,129 @@
+/Users/runner/work/_temp/lab/app-1/Khizana.app
+quiet
+مكان الحفظ المكان الأصلي على حاسوبك · المكتبة ١٫٤ م.ب تغيير المكان… 
+== at first: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":9871597},"pdfs":{"count":0,"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana/pdfs","gone":false,"home":true,"size":0}} | 47663 
+   named:  | library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal 
+######## a folder of the reader's
+place
+pressed اختر مجلداً…
+== /Users/runner/مكتبتي: ["/Users/runner/مكتبتي",{"base_read_ms":0.39166500000000004,"base_save_ms":4.664715,"dir":"/Users/runner/مكتبتي/Khizana","external":false,"free":107766992896,"fs":"apfs","home":false,"kind":"fixed","need":88762812,"read_ms":0.451981,"save_ms":8.021875,"seek":null,"size":50189437,"slow":false,"what":"library"},"قرص سريع. فيه ١٠٠ غ.ب فارغة. لن تتغيّر سرعة خزانة. ","on"]
+pressed انقل المكتبة
+was 47663
+== after the move: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/مكتبتي/Khizana","home":false,"size":44429253},"pdfs":{"count":0,"dir":"/Users/runner/مكتبتي/Khizana/pdfs","gone":false,"home":true,"size":0}} | 48406 
+   named: /Users/runner/مكتبتي/Khizana | library.place places.marks 
+== after the move: ["library",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+/Users/runner/مكتبتي
+/Users/runner/مكتبتي/Khizana
+/Users/runner/مكتبتي/Khizana/library.sqlite-wal
+/Users/runner/مكتبتي/Khizana/library.sqlite-shm
+/Users/runner/مكتبتي/Khizana/online.sqlite-shm
+/Users/runner/مكتبتي/Khizana/online.sqlite-wal
+/Users/runner/مكتبتي/Khizana/library.idx
+/Users/runner/مكتبتي/Khizana/library.sqlite
+/Users/runner/مكتبتي/Khizana/online.sqlite
+== the next start: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/مكتبتي/Khizana","home":false,"size":44445733},"pdfs":{"count":0,"dir":"/Users/runner/مكتبتي/Khizana/pdfs","gone":false,"home":true,"size":0}} | 48800 
+   named: /Users/runner/مكتبتي/Khizana | library.place places.marks 
+== the next start: ["library",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+a mark made
+######## a disk
+/dev/disk5s1        	41504653-0000-11AA-AA11-0030654	/Volumes/قرص الكتب
+place
+pressed اختر مجلداً…
+== the disk: ["/Volumes/قرص الكتب/كتب",{"base_read_ms":0.32887900000000003,"base_save_ms":4.05725,"dir":"/Volumes/قرص الكتب/كتب/Khizana","external":false,"free":2138984448,"fs":"apfs","home":false,"kind":"fixed","need":82480994,"read_ms":40.538638,"save_ms":51.674453,"seek":null,"size":44478693,"slow":true,"what":"library"},"هذا القرص أبطأ من القرص الحالي بنحو ١٠٠ مرة. سيتأخر ظهور نتائج كل بحث جديد بضع ثوانٍ، وفتح الكتاب أول مرة. القراءة بعد ذلك لا تتأثر. ","on"]
+pressed انقل المكتبة
+== on the disk: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Volumes/قرص الكتب/كتب/Khizana","home":false,"size":44410813},"pdfs":{"count":0,"dir":"/Volumes/قرص الكتب/كتب/Khizana/pdfs","gone":false,"home":true,"size":0}} | 50002 
+   named: /Volumes/قرص الكتب/كتب/Khizana | library.place places.marks 
+== on the disk: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+left in the folder before: 
+"disk4" ejected.
+Macintosh HD
+== without its disk: ["library",{"kind":"placemissing"},"0 books: ","لم أجد مكتبتك كانت في /Volumes/قرص الكتب/كتب/Khizana، وهذا المكان غير موجود الآن. إن كانت على قرص خارجي فأوصِله بالحاسوب ثم حاول ثانية. كتبك لم تُحذف. حاول ثانية اختر مكانها… ابدأ بمكتبة جديدة في المكان الأصلي على حاسوبك "]
+pressed حاول ثانية
+== asked again, still without it: ["library",{"kind":"placemissing","note":"المكان ما زال غير موجود."},"0 books: ","لم أجد مكتبتك كانت في /Volumes/قرص الكتب/كتب/Khizana، وهذا المكان غير موجود الآن. إن كانت على قرص خارجي فأوصِله بالحاسوب ثم حاول ثانية. كتبك لم تُحذف. المكان ما زال غير موجود. حاول ثانية اختر مكانها… ابدأ بمكتبة جديدة في المكان الأصلي على حاسوبك "]
+/dev/disk5s1        	41504653-0000-11AA-AA11-0030654	/Volumes/قرص الكتب
+pressed حاول ثانية
+== the disk is back: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Volumes/قرص الكتب/كتب/Khizana","home":false,"size":44423173},"pdfs":{"count":0,"dir":"/Volumes/قرص الكتب/كتب/Khizana/pdfs","gone":false,"home":true,"size":0}} | 50744 
+   named: /Volumes/قرص الكتب/كتب/Khizana | library.place places.marks 
+== the disk is back: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+Volume on disk5s1 renamed to قرص آخر
+قرص آخر
+Macintosh HD
+== the disk has another name: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Volumes/قرص آخر/كتب/Khizana","home":false,"size":44435533},"pdfs":{"count":0,"dir":"/Volumes/قرص آخر/كتب/Khizana/pdfs","gone":false,"home":true,"size":0}} | 54533 
+   named: /Volumes/قرص آخر/كتب/Khizana | library.place places.marks 
+== the disk has another name: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+[{"colour":"yellow","created":1798400811,"end":40,"first":null,"head":null,"id":4,"kind":"highlight","label":"6","link":null,"note":null,"page":5,"part":0,"quote":"ربّ العالمين والصلاة والسلام ع","sta
+######## places it does not take
+/dev/disk6s1        	DOS_FAT_32                     	/Volumes/FATDISK
+/dev/disk8s1        	41504653-0000-11AA-AA11-0030654	/Volumes/READDISK
+place
+pressed اختر مجلداً…
+== /Volumes/FATDISK: ["/Volumes/FATDISK",{"dir":"/Volumes/FATDISK/Khizana","external":false,"free":206470144,"fs":"msdos","home":false,"kind":"fixed","need":82465242,"refuse":"fat32","size":44464373,"what":"library"},"هذا القرص بنظام FAT32، ولا يقبل ملفاً أكبر من ٤ غ.ب، والمكتبة ملف واحد يكبر مع كتبك. يصلح لملفات PDF فقط. ","OFF"]
+place
+pressed اختر مجلداً…
+== /Volumes/READDISK: ["/Volumes/READDISK",{"dir":"/Volumes/READDISK/Khizana","external":false,"free":62058496,"fs":"apfs","home":false,"kind":"fixed","need":82465242,"refuse":"readonly","size":44464373,"what":"library"},"لا يمكن الكتابة في هذا المجلد. اختر مجلداً آخر. ","OFF"]
+place
+pressed اختر مجلداً…
+== /Users/runner/Library/CloudStorage/Dropbox/كتب: ["/Users/runner/Library/CloudStorage/Dropbox/كتب",{"cloud":"Dropbox","dir":"/Users/runner/Library/CloudStorage/Dropbox/كتب/Khizana","external":false,"free":105364942848,"fs":"apfs","home":false,"kind":"fixed","need":82465242,"refuse":"cloud","size":44464373,"what":"library"},"هذا المجلد داخل Dropbox. برامج المزامنة تُتلف المكتبة، فلا تُحفظ فيه. اختر مجلداً آخر. ","OFF"]
+place
+pressed اختر مجلداً…
+== /Users/runner/Library/CloudStorage/OneDrive-Personal/كتب: ["/Users/runner/Library/CloudStorage/OneDrive-Personal/كتب",{"cloud":"OneDrive","dir":"/Users/runner/Library/CloudStorage/OneDrive-Personal/كتب/Khizana","external":false,"free":105364725760,"fs":"apfs","home":false,"kind":"fixed","need":82465242,"refuse":"cloud","size":44464373,"what":"library"},"هذا المجلد داخل OneDrive. برامج المزامنة تُتلف المكتبة، فلا تُحفظ فيه. اختر مجلداً آخر. ","OFF"]
+place
+pressed اختر مجلداً…
+== /Users/runner/Library/Mobile Documents/com~apple~CloudDocs/كتب: ["/Users/runner/Library/Mobile Documents/com~apple~CloudDocs/كتب",{"cloud":"iCloud","dir":"/Users/runner/Library/Mobile Documents/com~apple~CloudDocs/كتب/Khizana","external":false,"free":105363505152,"fs":"apfs","home":false,"kind":"fixed","need":82465242,"refuse":"cloud","size":44464373,"what":"library"},"هذا المجلد داخل iCloud. برامج المزامنة تُتلف المكتبة، فلا تُحفظ فيه. اختر مجلداً آخر. ","OFF"]
+######## the PDFs alone
+place
+pressed اختر مجلداً…
+== PDFs to a FAT32 disk: ["/Volumes/FATDISK",{"base_read_ms":40.984699,"base_save_ms":36.362218,"dir":"/Volumes/FATDISK/Khizana PDF","external":false,"free":206470144,"fs":"msdos","home":false,"kind":"fixed","need":33554432,"read_ms":41.008466,"save_ms":52.23784,"seek":null,"size":0,"slow":false,"what":"pdfs"},"فيه ١٩٧ م.ب فارغة. ملفات PDF وحدها: البحث والقراءة يبقيان بسرعتهما. ","on"]
+pressed انقل ملفات PDF
+== PDFs moved: ["reader",{"kind":"place","step":"done"},"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث","مكان الحفظ نُقلت ملفات PDF إلى /Volumes/FATDISK/Khizana PDF. إغلاق "]
+== PDFs moved: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"done","to":"/Volumes/FATDISK/Khizana PDF","total":0,"what":"pdfs"},"library":{"dir":"/Volumes/قرص آخر/كتب/Khizana","home":false,"size":44464373},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 54533 
+   named: /Volumes/قرص آخر/كتب/Khizana | library.place places.marks 
+######## home again
+place
+pressed أعِدها إلى المكان الأصلي على حاسوبك
+== home: ["",{"base_read_ms":40.857972,"base_save_ms":37.537662,"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","external":false,"free":105350295552,"fs":"apfs","home":true,"kind":"fixed","need":82465242,"read_ms":0.33719899999999997,"save_ms":4.086755,"seek":null,"size":44464373,"slow":false,"what":"library"},"فيه ٩٨ غ.ب فارغة. تعود المكتبة إلى المكان الأصلي على حاسوبك. ","on"]
+pressed انقل المكتبة
+== home: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":44410813},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 60183 
+   named:  | library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal pdfs.place places.marks 
+== home: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+== home, the next start: {"home":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","job":{"done":0,"error":"","restart":false,"state":"","to":"","total":0,"what":""},"library":{"dir":"/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana","home":true,"size":44423173},"pdfs":{"count":0,"dir":"/Volumes/FATDISK/Khizana PDF","gone":false,"home":false,"size":0}} | 60356 
+   named:  | library.idx library.sqlite library.sqlite-shm library.sqlite-wal online.sqlite online.sqlite-shm online.sqlite-wal pdfs.place places.marks 
+== home, the next start: ["reader",null,"3 books: كتاب التجربة الأول, كتاب التجربة الثاني, كتاب التجربة الثالث",null]
+/Users/runner/Library/Containers/org.khizanalibrary.app/Data/Library/Application Support/Khizana:
+total 88352
+drwxr-xr-x  11 runner  staff       352 Dec 27 19:52 .
+drwxr-xr-x   7 runner  staff       224 Dec 27 19:47 ..
+drwxr-xr-x@ 19 runner  staff       608 Dec 27 19:52 library.idx
+-rw-r--r--@  1 runner  staff  42999808 Dec 27 19:52 library.sqlite
+-rw-r--r--@  1 runner  staff     32768 Dec 27 19:52 library.sqlite-shm
+-rw-r--r--@  1 runner  staff     24752 Dec 27 19:52 library.sqlite-wal
+-rw-r--r--@  1 runner  staff   1355776 Dec 27 19:52 online.sqlite
+-rw-r--r--@  1 runner  staff     32768 Dec 27 19:52 online.sqlite-shm
+-rw-r--r--@  1 runner  staff         0 Dec 27 19:52 online.sqlite-wal
+-rw-r--r--@  1 runner  staff        28 Dec 27 19:52 pdfs.place
+-rw-r--r--@  1 runner  staff      3455 Dec 27 19:52 places.marks
+
+/Volumes/قرص آخر/كتب:
+total 0
+drwxr-xr-x  2 runner  staff   64 Dec 27 19:52 .
+drwxr-xr-x@ 4 runner  staff  128 Dec 27 19:47 ..
+2026-12-27 19:49:18.589 E  Khizana[50744:1e122] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:49:30.208 E  Khizana[54533:1e51d] [com.apple.libsqlite3:logging-persist] cannot open file at line 49455 of [1b37c146ee]
+2026-12-27 19:49:30.208 E  Khizana[54533:1e51d] [com.apple.libsqlite3:logging-persist] os_unix.c:49455: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 19:49:30.473 F  Khizana[54533:1e552] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:49:30.472 E  Khizana[54533:1e552] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:49:30.474 E  Khizana[54533:1e552] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:49:30.522 E  Khizana[54533:1e556] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:52:08.441 E  Khizana[60183:214dc] [com.apple.AppKit:StateRestoration] -[NSApplication(NSWindowRestoration) restoreWindowWithIdentifier:state:completionHandler:] Unable to find className=(null)
+2026-12-27 19:52:08.597 E  Khizana[60183:214dc] [com.apple.libsqlite3:logging-persist] cannot open file at line 49455 of [1b37c146ee]
+2026-12-27 19:52:08.597 E  Khizana[60183:214dc] [com.apple.libsqlite3:logging-persist] os_unix.c:49455: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 19:52:08.847 E  Khizana[60183:214e9] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-27 19:52:08.773 F  Khizana[60183:214fd] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:52:08.772 E  Khizana[60183:214fd] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:52:08.773 E  Khizana[60183:214fd] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:52:14.061 E  Khizana[60356:21700] [com.apple.libsqlite3:logging-persist] cannot open file at line 49455 of [1b37c146ee]
+2026-12-27 19:52:14.061 E  Khizana[60356:21700] [com.apple.libsqlite3:logging-persist] os_unix.c:49455: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 19:52:14.375 F  Khizana[60356:21715] [com.apple.GenerativeModels:availability] <private>
+2026-12-27 19:52:14.374 E  Khizana[60356:21715] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-27 19:52:14.375 E  Khizana[60356:21715] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-27 19:52:14.415 E  Khizana[60356:2176b] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null

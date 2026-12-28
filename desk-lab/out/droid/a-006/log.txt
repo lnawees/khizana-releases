@@ -1,0 +1,104 @@
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:38:36 ok   opens: {"view":"library","y":0,"history":0,"tabs":1} (9282 ms)
+18:38:36 books 1 2
+18:38:41 ok   a book at its page 321, a little down it: {"view":"reader","part":0,"idx":320,"y":0,"history":1,"tabs":1} (5870 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:38:56 ok   Android ends it behind, and it is opened again: ["! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"reader\",\"part\":0,\"idx\":320,\"y\":0,\"history\":1,\"tabs\":1}"] (14556 ms)
+18:38:59 ok   «رجوع» from there: {"view":"library","y":0,"history":0,"tabs":2} (2991 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:39:25 ok   a search, one of its results, ended, again: ["{\"view\":\"results\",\"q\":\"المسألة\",\"y\":900,\"history\":1,\"tabs\":2}","! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"results\",\"q\":\"المسألة\",\"y\":900,\"history\":1,\"tabs\":2}"] (25619 ms)
+18:39:28 ok   … its «رجوع» after that: {"view":"library","y":0,"history":0,"tabs":2} (3101 ms)
+18:39:45 ok   through the list of what is open: ["! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"reader\",\"part\":0,\"idx\":11,\"y\":0,\"history\":1,\"tabs\":2}"] (16897 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:39:57 ok   put away by the reader: the home page: ["15524","{\"view\":\"reader\",\"part\":0,\"idx\":11,\"y\":0,\"history\":1,\"tabs\":2}"] (11867 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:40:13 ok   the reader dark: ended, again: ["! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell pidof org.khizanalibrary.app.test","{\"view\":\"reader\",\"part\":0,\"idx\":4,\"y\":0,\"history\":1,\"tabs\":2}"] (16307 ms)
+18:40:13 ok   light again: 1 (41 ms)
+18:40:28 PAGE ERROR {"exceptionId":7,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"374","stackTrace":{"callFrames":[{"functionName":"","scriptId":"374","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-824221754221227
+18:40:28 PAGE ERROR {"exceptionId":8,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"375","stackTrace":{"callFrames":[{"functionName":"","scriptId":"375","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-8242217542
+18:40:28 ok   the phone's letters larger while it is open: ["{\"view\":\"reader\",\"part\":0,\"idx\":4,\"y\":0,\"history\":1,\"tabs\":2}","15804","{\"view\":\"library\",\"y\":0,\"history\":0,\"tabs\":1}"] (15358 ms)
+18:40:31 ok   the cover: what stands there: غلاف عشوائي | ارفع صورة الغلاف | صوّر الغلاف (2986 ms)
+18:40:42 android:id/decor_content_parent | android:id/content | com.android.camera2:id/activity_root_view | com.android.camera2:id/camera_app_root | com.android.camera2:id/preview_content | com.android.camera2:id/focus_ring | com.android.camera2:id/preview_overlay | com.android.camera2:id/face_view | com.android.camera2:id/module_layout | com.android.camera2:id/progress_overlay | com.android.camera2:id/sticky_bottom_capture_layout | com.android.camera2:id/mode_options_overlay | Options | Options | com.an
+18:40:56 android:id/decor_content_parent | android:id/content | com.android.camera2:id/activity_root_view | com.android.camera2:id/camera_app_root | com.android.camera2:id/preview_content | com.android.camera2:id/focus_ring | com.android.camera2:id/preview_overlay | com.android.camera2:id/face_view | com.android.camera2:id/module_layout | com.android.camera2:id/progress_overlay | com.android.camera2:id/sti
+18:41:03 ok   photographed: ["addfiles","data:image/webp;base64,UklGRp4GAABXRUJQV",2295] (31488 ms)
+18:41:12 ok   the camera left without a photograph: ["addfiles",2295] (9625 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:41:20 ok   its pictures in the app's folder, now and after the next start: total 100
+drwxrws--- 2 u0_a209 ext_data_rw  4096 2026-12-27 18:41 .
+drwxrws--- 3 u0_a209 ext_data_rw  4096 2026-12-27 18:34 ..
+-rw-rw---- 1 u0_a209 ext_data_rw 75051 2026-12-27 18:40 JPEG_20261227_184033_8054323635468617418.jpg
+-rw-rw---- 1 u0_a209 ext_data_rw     0 2026-12-27 18:41 JPEG_20261227_184102_8363222857393262547.jpg
+
+total 16
+drwxrws--- 2 u0_a209 ext_data_rw 4096 2026-12-27 18:41 .
+drwxrws--- 3 u0_a209 ext_data_rw 4096 2026-12-27 18:34 ..
+
+{"view":"library","y":0,"history":0,"tabs":1}
+! Command failed: /usr/local/lib/android/sdk/platform-tools/adb shell dumpsys package org.khizanalibrary.app.test | grep -iE 'permission.(CAMERA|READ|WRITE)' (7611 ms)
+18:41:20 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"185","stackTrace":{"callFrames":[{"functionName":"","scriptId":"185","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:41:23 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"185","stackTrace":{"callFrames":[{"functionName":"","scriptId":"185","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:03 Error: waited 40000 ms: return [...document.images].filter((m) => m.loading === 
+18:42:04 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"395","stackTrace":{"callFrames":[{"functionName":"","scriptId":"395","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:04 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"396","stackTrace":{"callFrames":[{"functionName":"","scriptId":"396","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-688701274830529
+18:42:04 PAGE ERROR {"exceptionId":4,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"397","stackTrace":{"callFrames":[{"functionName":"","scriptId":"397","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:06 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"395","stackTrace":{"callFrames":[{"functionName":"","scriptId":"395","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:06 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"396","stackTrace":{"callFrames":[{"functionName":"","scriptId":"396","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-688701274830529
+18:42:06 PAGE ERROR {"exceptionId":4,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"397","stackTrace":{"callFrames":[{"functionName":"","scriptId":"397","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:46 Error: waited 40000 ms: return [...document.images].filter((m) => m.loading === 
+18:42:47 PAGE ERROR {"exceptionId":5,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"616","stackTrace":{"callFrames":[{"functionName":"","scriptId":"616","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:47 PAGE ERROR {"exceptionId":6,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"617","stackTrace":{"callFrames":[{"functionName":"","scriptId":"617","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-688701274830529
+18:42:47 PAGE ERROR {"exceptionId":7,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"618","stackTrace":{"callFrames":[{"functionName":"","scriptId":"618","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:50 PAGE ERROR {"exceptionId":5,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"616","stackTrace":{"callFrames":[{"functionName":"","scriptId":"616","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:42:50 PAGE ERROR {"exceptionId":6,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"617","stackTrace":{"callFrames":[{"functionName":"","scriptId":"617","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-688701274830529
+18:42:50 PAGE ERROR {"exceptionId":7,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"618","stackTrace":{"callFrames":[{"functionName":"","scriptId":"618","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:43:30 Error: waited 40000 ms: return [...document.images].filter((m) => m.loading === 
+18:43:31 PAGE ERROR {"exceptionId":8,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"834","stackTrace":{"callFrames":[{"functionName":"","scriptId":"834","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:43:31 PAGE ERROR {"exceptionId":9,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"835","stackTrace":{"callFrames":[{"functionName":"","scriptId":"835","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-688701274830529
+18:43:31 PAGE ERROR {"exceptionId":10,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"836","stackTrace":{"callFrames":[{"functionName":"","scriptId":"836","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-688701274
+18:43:33 PAGE ERROR {"exceptionId":8,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"834","stackTrace":{"callFrames":[{"functionName":"","scriptId":"834","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-6887012748
+18:43:33 PAGE ERROR {"exceptionId":9,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"835","stackTrace":{"callFrames":[{"functionName":"","scriptId":"835","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'invoke')\n    at <anonymous>:1:28","objectId":"-688701274830529
+18:43:33 PAGE ERROR {"exceptionId":10,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"836","stackTrace":{"callFrames":[{"functionName":"","scriptId":"836","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-688701274
+18:44:14 Error: waited 40000 ms: return [...document.images].filter((m) => m.loading === 
+18:44:15 ok   covers not loaded yet, and a print: [["as they are","{\"lazy\":15,\"wait\":0}",132,"{\"lazy\":15,\"wait\":0}"],["kept back","{\"lazy\":15,\"wait\":0}",146,"{\"lazy\":15,\"wait\":0}"],["as they are","{\"lazy\":15,\"wait\":0}",125,"{\"lazy\":15,\"wait\":0}"],["kept back","{\"lazy\":15,\"wait\":0}",156,"{\"lazy\":15,\"wait\":0}"]] (174614 ms)

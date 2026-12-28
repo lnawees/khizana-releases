@@ -1,0 +1,40 @@
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:57:03 ok   opens: {"view":"library","history":0,"w":412,"h":842,"bar":58} (6110 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:58:19 FAIL put away: the home page after: Error: no page to talk to
+    at link (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:36:9)
+    at async back (file:///tmp/a8.mjs:13:111)
+    at async file:///tmp/a8.mjs:16:218
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:16:1
+18:59:50 FAIL put away while books download, opened again: Error: the page did not answer: const { api } = await import('/js/api.js'); await api('net_add_many', { site: 'khizana', ids: Array.from({ length: 260 }
+    at file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a8.mjs:20:3
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:19:1
+19:00:51 FAIL … and what Khizana does there: its bars, a file chosen: Error: the page did not answer: const { openBook } = await import('/js/reader.js'); await openBook(2, 0, 11); return 1
+    at file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a8.mjs:24:84
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:24:1
+19:01:52 FAIL called off: Error: the page did not answer: const { api } = await import('/js/api.js'); return await api('net_act_all', { action: 'cancel' })
+    at file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:41:13)
+    at async step (file:///home/runner/work/_temp/lab/bin/a-008/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a8.mjs:26:1

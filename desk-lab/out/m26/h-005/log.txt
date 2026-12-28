@@ -1,0 +1,54 @@
+18:46  up 24 mins, 1 user, load averages: 3.43 5.17 13.37
+2026-12-27 18:46:11.829 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=48927.1, authValue=2, authReason=4, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:11.833 Df tccd[160:181b5] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=173.664, authValue=2, authReason=4, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:11.835 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=173.665, authValue=2, authReason=4, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:11.846 Df tccd[160:181b5] [com.apple.securityd:security_exception] MacOS error: -67062
+2026-12-27 18:46:11.846 E  tccd[160:181b5] [com.apple.TCC:access] IDENTITY_ATTRIBUTION: Failed to copy signing info for 1050, responsible for /opt/hca/hosted-compute-agent: #-67062: Error Domain=NSOSStatusErrorDomain Code=-67062 "(null)"
+2026-12-27 18:46:11.847 Df tccd[160:181b5] [com.apple.securityd:security_exception] MacOS error: -67062
+2026-12-27 18:46:11.847 Df tccd[160:181b5] [com.apple.securityd:security_exception] MacOS error: -67062
+2026-12-27 18:46:11.848 Df tccd[160:181b5] [com.apple.TCC:access] accessing process has com.apple.private.tcc.allow-prompting entitlement
+2026-12-27 18:46:11.894 Df tccd[406:17b66] [com.apple.TCC:access] responsible process has com.apple.private.tcc.allow-prompting entitlement
+2026-12-27 18:46:15.555 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=48967.1, authValue=2, authReason=4, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:15.558 Df tccd[160:181b5] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=173.666, authValue=2, authReason=4, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:15.560 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=173.667, authValue=2, authReason=4, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:15.569 Df tccd[160:181b5] [com.apple.securityd:security_exception] MacOS error: -67062
+2026-12-27 18:46:15.569 E  tccd[160:181b5] [com.apple.TCC:access] IDENTITY_ATTRIBUTION: Failed to copy signing info for 1050, responsible for /opt/hca/hosted-compute-agent: #-67062: Error Domain=NSOSStatusErrorDomain Code=-67062 "(null)"
+2026-12-27 18:46:15.570 Df tccd[160:181b5] [com.apple.securityd:security_exception] MacOS error: -67062
+2026-12-27 18:46:15.570 Df tccd[160:181b5] [com.apple.securityd:security_exception] MacOS error: -67062
+2026-12-27 18:46:15.572 Df tccd[160:181b5] [com.apple.TCC:access] accessing process has com.apple.private.tcc.allow-prompting entitlement
+2026-12-27 18:46:15.616 Df tccd[406:181bb] [com.apple.TCC:access] responsible process has com.apple.private.tcc.allow-prompting entitlement
+2026-12-27 18:46:19.373 Df tccd[160:181b5] [com.apple.TCC:access] AUTHREQ_ATTRIBUTION: msgID=49092.1, attribution={requesting={TCCDProcess: identifier=org.khizanalibrary.app, pid=49092, auid=501, euid=501, binary_path=/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana}, },
+2026-12-27 18:46:19.375 Df tccd[160:181b5] [com.apple.TCC:access] AUTHREQ_SUBJECT: msgID=49092.1, subject=org.khizanalibrary.app,
+2026-12-27 18:46:19.377 Df tccd[160:181b5] [com.apple.TCC:access] -[TCCDAccessIdentity staticCode]: static code for: identifier org.khizanalibrary.app, type: 0: 0x7ff780f75c70 at /Users/runner/work/_temp/lab/app-1/Khizana.app
+2026-12-27 18:46:19.379 Df tccd[160:181b5] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=49092.1, authValue=1, authReason=5, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:19.383 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_ATTRIBUTION: msgID=173.668, attribution={accessing={TCCDProcess: identifier=org.khizanalibrary.app, pid=49092, auid=501, euid=501, binary_path=/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana}, requesting={TCCDProcess: identifier=com.a
+2026-12-27 18:46:19.383 Df tccd[160:184a3] [com.apple.TCC:access] requestor: TCCDProcess: identifier=com.apple.WindowServer, pid=173, auid=88, euid=88, binary_path=/System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer is checking access for accessor TCCDProcess: identifier=org.khizanalibrary.app,
+2026-12-27 18:46:19.385 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_SUBJECT: msgID=173.668, subject=org.khizanalibrary.app,
+2026-12-27 18:46:19.387 Df tccd[160:184a3] [com.apple.TCC:access] -[TCCDAccessIdentity staticCode]: static code for: identifier org.khizanalibrary.app, type: 0: 0x7ff781964560 at /Users/runner/work/_temp/lab/app-1/Khizana.app
+2026-12-27 18:46:19.388 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=173.668, authValue=1, authReason=5, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:19.391 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_ATTRIBUTION: msgID=173.669, attribution={accessing={TCCDProcess: identifier=org.khizanalibrary.app, pid=49092, auid=501, euid=501, binary_path=/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana}, requesting={TCCDProcess: identifier=com.a
+2026-12-27 18:46:19.391 Df tccd[160:184a3] [com.apple.TCC:access] requestor: TCCDProcess: identifier=com.apple.WindowServer, pid=173, auid=88, euid=88, binary_path=/System/Library/PrivateFrameworks/SkyLight.framework/Versions/A/Resources/WindowServer is checking access for accessor TCCDProcess: identifier=org.khizanalibrary.app,
+2026-12-27 18:46:19.393 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_SUBJECT: msgID=173.669, subject=org.khizanalibrary.app,
+2026-12-27 18:46:19.394 Df tccd[160:184a3] [com.apple.TCC:access] -[TCCDAccessIdentity staticCode]: static code for: identifier org.khizanalibrary.app, type: 0: 0x7ff781855c90 at /Users/runner/work/_temp/lab/app-1/Khizana.app
+2026-12-27 18:46:19.395 Df tccd[160:184a3] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=173.669, authValue=1, authReason=5, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:19.994 Df tccd[160:181b5] [com.apple.TCC:access] -[TCCDAccessIdentity staticCode]: static code for: identifier org.khizanalibrary.app, type: 0: 0x7ff781964560 at /Users/runner/work/_temp/lab/app-1/Khizana.app
+2026-12-27 18:46:21.492 Df tccd[406:1ac45] [com.apple.TCC:access] AUTHREQ_ATTRIBUTION: msgID=49209.2, attribution={responsible={TCCDProcess: identifier=org.khizanalibrary.app, pid=49092, auid=501, euid=501, responsible_path=/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana, binary_path=/Users/runner/work/_tem
+2026-12-27 18:46:21.502 Df tccd[406:1ac45] [com.apple.TCC:access] AUTHREQ_SUBJECT: msgID=49209.2, subject=org.khizanalibrary.app,
+2026-12-27 18:46:21.502 Df tccd[406:1ac45] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=49209.2, authValue=0, authReason=5, authVersion=1, desired_auth=0, error=(null),
+2026-12-27 18:46:21.506 Df tccd[406:1ac45] [com.apple.TCC:access] AUTHREQ_ATTRIBUTION: msgID=188.44, attribution={responsible={TCCDProcess: identifier=org.khizanalibrary.app, pid=49092, auid=501, euid=501, responsible_path=/Users/runner/work/_temp/lab/app-1/Khizana.app/Contents/MacOS/Khizana, binary_path=/Users/runner/work/_temp
+2026-12-27 18:46:21.508 Df tccd[406:1ac45] [com.apple.TCC:access] AUTHREQ_SUBJECT: msgID=188.44, subject=org.khizanalibrary.app,
+2026-12-27 18:46:21.508 Df tccd[406:1ac45] [com.apple.TCC:access] AUTHREQ_RESULT: msgID=188.44, authValue=0, authReason=5, authVersion=1, desired_auth=0, error=(null),
+	prompt_type=1 (0x1)
+-- a copy without that folder
+/Users/runner/work/_temp/lab/app-bare/Khizana.app: replacing existing signature
+	[Key] com.apple.security.app-sandbox
+	[Key] com.apple.security.files.bookmarks.app-scope
+	[Key] com.apple.security.files.user-selected.read-write
+	[Key] com.apple.security.network.client
+	[Key] com.apple.security.print
+no answer Expecting value: line 1 column 1 (char 0)
+the window that saves after 60 halves of a second: 0, 31, 1024, 674
+after 51 s: no answer Expecting value: line 1 column 1 (char 0) | 54355
+no answer Expecting value: line 1 column 1 (char 0)
+the window that saves after 60 halves of a second: 0, 31, 1024, 674
+after 49 s: no answer Expecting value: line 1 column 1 (char 0) | 54355

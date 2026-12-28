@@ -1,0 +1,86 @@
+  mWakefulness=Awake
+  mStayOn=true
+  mStayOnWhilePluggedInSetting=1
+Display Power: com.android.server.power.PowerManagerService$1@e2241ce
+2147483647
+  AC powered: true
+  USB powered: false
+  Wireless powered: false
+  Dock powered: false
+  level: 100
+ 18:16:57 up 28 min,  0 users,  load average: 0.02, 0.36, 1.31
+  365  0.0   0:01.59 zygote64
+ 1788  0.0   0:00.16 wpa_supplicant -Dnl80211 -iwlan0 -c/vendor/etc/wifi/wpa_supplicant.conf -g@android:wpa_wlan0
+  497  0.0   0:00.05 wificond
+ 1039  0.0   0:00.04 webview_zygote
+  164  0.0   0:00.56 vold --blkid_context=u:r:blkid:s0 --blkid_untrusted_context=u:r:blkid_untrusted:s0 --fsck_context=u:r:fsck:s0 --fsck_untrusted_context=u:r:fsck_untrusted:s0
+   89  0.0   0:00.31 ueventd
+  464  0.0   0:00.01 traced_probes
+  465  0.0   0:00.01 traced
+ 9878  4.0   0:00.00 top -b -n 1 -m 12 -o PID,%CPU,TIME+,ARGS
+  216  0.0   0:00.00 tombstoned
+ 9879  0.0   0:00.00 tail -12
+  573  0.0   1:08.73 system_server
+12-27 18:13:36.847   573   595 W InputManager-JNI: Input channel object '1fe154f Splash Screen org.khizanalibrary.app.test (client)' was disposed without first being removed with the input manager!
+12-27 18:13:36.851   573  1322 D CoreBackPreview: Window{1fe154f u0 Splash Screen org.khizanalibrary.app.test EXITING}: Setting back callback null
+12-27 18:13:36.895  9576  9576 I cr_WVCFactoryProvider: Loaded version=124.0.6367.219 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-27 18:13:36.901  9576  9576 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~Dr49JLrT13d9bkZXkQq7eQ==/com.google.android.webview-QPrVWlSW9tHKee-Q9xzjUw==/WebViewGoogle.apk): ok
+12-27 18:13:36.905  9576  9576 I cr_LibraryLoader: Successfully loaded native library
+12-27 18:13:36.905  9576  9576 I cr_CachingUmaRecorder: Flushed 6 samples from 6 histograms, 0 samples were dropped.
+12-27 18:13:36.922  9576  9576 I cr_VariationsUtils: Loaded seed with age 1362s
+12-27 18:13:36.923  9576  9576 I cr_CombinedPProvider: #registerProvider() provider:WV.V7@f08609a isPolicyCacheEnabled:false policyProvidersSize:0
+12-27 18:13:36.924  9576  9576 I cr_PolicyProvider: #setManagerAndSource() 0
+12-27 18:13:36.937  9576  9576 I cr_CombinedPProvider: #linkNativeInternal() 1
+12-27 18:13:36.938  9576  9576 I cr_AppResProvider: #getApplicationRestrictionsFromUserManager() Bundle[EMPTY_PARCEL]
+12-27 18:13:36.938  9576  9576 I cr_PolicyProvider: #notifySettingsAvailable() 0
+12-27 18:13:36.938  9576  9576 I cr_CombinedPProvider: #onSettingsAvailable() 0
+12-27 18:13:36.938  9576  9576 I cr_CombinedPProvider: #flushPolicies()
+12-27 18:13:36.963   573   614 I ActivityManager: Start proc 9623:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0i3 for  {org.khizanalibrary.app.test/org.chromium.content.app.SandboxedProcessService0:0}
+12-27 18:13:36.998  9576  9628 E chromium: [ERROR:simple_version_upgrade.cc(152)] Failed to write a new fake index.
+12-27 18:13:36.998  9623  9623 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-27 18:13:37.011  9623  9623 I cr_ChildProcessService: Creating new ChildProcessService pid=9623
+12-27 18:13:37.017   573  2015 D ConnectivityService: requestNetwork for uid/pid:10209/9576 activeRequest: null callbackRequest: 157 [NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid
+12-27 18:13:37.018   573   892 D OemPaidWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: org.khizanalibrary.a
+12-27 18:13:37.019   573   892 D MultiInternetWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: org.khizanalib
+12-27 18:13:37.019   573   892 D WifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: org.khizanalibrary.app.test
+12-27 18:13:37.019   573   892 D UntrustedWifiNetworkFactory: got request NetworkRequest [ REQUEST id=158, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10209 RequestorUid: 10209 RequestorPkg: org.khizanalibrary
+12-27 18:13:37.083   573   716 I ImeTracker: org.khizanalibrary.app.test:4f3cb999: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-27 18:13:37.083   573   716 I ImeTracker: org.khizanalibrary.app.test:4f3cb999: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-27 18:13:37.089  9576  9640 W cr_media: BLUETOOTH_CONNECT permission is missing.
+12-27 18:13:37.089  9623  9650 I cr_LibraryLoader: Successfully loaded native library
+12-27 18:13:37.090  9623  9650 I cr_CachingUmaRecorder: Flushed 2 samples from 2 histograms, 0 samples were dropped.
+12-27 18:13:37.102  9623  9650 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-27 18:13:37.108  9576  9640 W cr_media: registerBluetoothIntentsIfNeeded: Requires BLUETOOTH permission
+12-27 18:13:37.115  1412  1412 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=org.khizanalibrary.app.test, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, a
+12-27 18:13:37.119   573  1743 W PackageConfigPersister: App-specific configuration not found for packageName: org.khizanalibrary.app.test and userId: 0
+12-27 18:13:40.065  9576  9586 I HWUI    : Davey! duration=2315ms; Flags=0, FrameTimelineVsyncId=37802, IntendedVsync=1483954265611, Vsync=1483954265611, InputEventId=0, HandleInputStart=1483954555997, AnimationStart=1483954556608, PerformTraversalsStart=14839
+12-27 18:13:41.574  9576  9699 I HWUI    : Davey! duration=949ms; Flags=0, FrameTimelineVsyncId=37993, IntendedVsync=1486837598829, Vsync=1486837598829, InputEventId=0, HandleInputStart=1486837892768, AnimationStart=1486837893920, PerformTraversalsStart=148684
+12-27 18:13:41.903  9576  9737 D ProfileInstaller: Skipping profile installation for org.khizanalibrary.app.test
+12-27 18:13:43.875  9576  9699 I HWUI    : Davey! duration=1858ms; Flags=0, FrameTimelineVsyncId=38102, IntendedVsync=1488220932107, Vsync=1488220932107, InputEventId=0, HandleInputStart=1488221130511, AnimationStart=1488221131473, PerformTraversalsStart=14882
+12-27 18:13:45.588  9576  9699 I HWUI    : Davey! duration=1647ms; Flags=0, FrameTimelineVsyncId=38131, IntendedVsync=1490104265365, Vsync=1490170932029, InputEventId=0, HandleInputStart=1490177851848, AnimationStart=1490177852388, PerformTraversalsStart=14901
+12-27 18:13:46.865   573   695 D ActivityManager: freezing 3694 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-27 18:16:55.874  9766  9824 I BugleRcsEngine: Updated SIM info: currentSimId: redacted-pii:sim_id[chars:20,last3:897]; imsi: redacted-pii:imsi[chars:15]; rawMsisdn: redacted-pii:phone_number[chars:12,last2:67]; formattedMsisdn: redacted-pii:phone_number[cha
+12-27 18:16:56.163  9766  9782 I cr_CronetLibraryLoader: Cronet version: 126.0.6452.4, arch: x86_64
+ls: /data/data/org.khizanalibrary.app.test/files/saving: No such file or directory
+total 44
+drwxrwx--x  2 u0_a209 u0_a209 4096 2026-12-27 18:13 .
+drwx------ 11 u0_a209 u0_a209 4096 2026-12-27 18:04 ..
+-rw-------  1 u0_a209 u0_a209  569 2026-12-27 18:04 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a209 u0_a209    0 2026-12-27 18:03 generatefid.lock
+-rw-------  1 u0_a209 u0_a209   24 2026-12-27 18:13 profileInstalled
+-rw-------  1 u0_a209 u0_a209    8 2026-12-27 18:04 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+renderer 3694
+Threads: 14 total,   0 running,  14 sleeping,   0 stopped,   0 zombie
+  Mem:  4014160K total,  3696780K used,   317380K free,    43160K buffers
+ Swap:  3010616K total,   184576K used,  2826040K free,  2217024K cached
+300%cpu   4%user 124%nice  44%sys 128%idle   0%iow   0%irq   0%sirq   0%host
+  TID %CPU     TIME+[CMD]
+ 3696  0.0   0:00.00 perfetto_hprof_
+ 3694  0.0   0:00.01 ocessService0:0
+ 4949  0.0   0:00.00 binder:3694_6
+ 4524  0.0   0:00.00 binder:3694_5
+ 4420  0.0   0:00.00 binder:3694_4
+ 3711  0.0   0:00.00 binder:3694_3
+ 3702  0.0   0:00.00 binder:3694_2
+ 3701  0.0   0:00.00 binder:3694_1
+ 3695  0.0   0:00.00 Signal Catcher

@@ -1,0 +1,42 @@
+/Users/runner/work/_temp/lab/app-1/Khizana.app
+5:44: syntax error: Can’t get application id "org.khizanalibrary.app". (-1728)
+quiet
+0, 31, 1024, 674
+1
+== a new note: ["ned",["title:<br>"],[]]
+== written: ["ned",["title:درس اليوم","p:قال الأستاذ <b>إنه حجة</b> مطلقًا","li:الأول","li:الثاني","p:السطر الأخير"],["درس اليوم"]]
+== taken back three times: ["ned",["title:درس اليوم","p:قال الأستاذ <b>إنه حجة</b> مطلقًا","li:الأول","li:الثاني"],["درس اليوم"]]
+== done again: ["ned",["title:درس اليوم","p:قال الأستاذ <b>إنه حجة</b> مطلقًا","li:الأول","li:الثاني","p:السطر الأخير"],["درس اليوم"]]
+== a line between, its last letter taken: ["ned",["title:درس اليوم","p:قال الأستاذ <b>إنه حجة</b> مطلقًا","li:الأول","li:بين السطري","li:الثاني","p:السطر الأخير"],["درس اليوم"]]
+copied: درس اليوم|قال الأستاذ إنه حجة مطلقًا|الأول|بين السطري|الثاني|السطر الأخير
+== cmd+n: ["ned",["title:<br>"],["درس اليوم"]]
+cmd+n: {"view":"notes","menu":false,"ctx":false,"tabs":1,"font":22,"letters":"16px","scrolled":[],"chosen":"","full":false,"calm":false}
+notes
+== pasted in another: ["ned",["title:درس اليوم","p:قال الأستاذ إنه حجة مطلقًا","p:الأول","p:بين السطري","p:الثاني","p:السطر الأخير<br>"],["درس اليوم","درس اليوم"]]
+== plain words of another program: ["ned",["title:درس اليوم","p:قال الأستاذ إنه حجة مطلقًا","p:الأول","p:بين السطري","p:الثاني","p:السطر الأخيرنص من برنامج آخر","p:سطر ثانٍ<br>"],["درس اليوم","درس اليوم"]]
+######## words of a book
+1
+words at 540 -4285 391 -4285
+NOT SEEN [data-act=ctxtonote]
+[null,[]]
+no such key: escape
+######## closed right after the last word
+1
+closed
+[["آخر ما كُتب قبل الإغلاق",1],["درس اليوم",7],["درس اليوم",6]]
+again: {"view":"library","menu":false,"ctx":false,"tabs":1,"font":22,"letters":"16px","scrolled":[],"chosen":"","full":false,"calm":false}
+2026-12-28 04:38:01.909 F  Khizana[16132:a0f8] [com.apple.GenerativeModels:availability] <private>
+2026-12-28 04:38:29.190 E  Khizana[16132:a0f8] [com.apple.shortcuts:VoiceShortcutClient] -[VCVoiceShortcutClient unsafeSetupXPCConnection]_block_invoke Client connection invalidated to VoiceShortcut server XPC interface
+2026-12-28 04:38:29.189 F  Khizana[16132:a0f8] [com.apple.shortcuts:VoiceShortcutClient] -[VCVoiceShortcutClient(Services) servicesWorkflowsWithError:]_block_invoke Loading services shortcuts timed out
+2026-12-28 04:38:01.908 E  Khizana[16132:a0f8] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-28 04:38:01.909 E  Khizana[16132:a0f8] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-28 04:38:11.363 E  Khizana[16132:a0f8] [com.apple.TextInputUI:CandidateGeneration] resultToPush is nil, will not push anything to candidate receiver..
+2026-12-28 04:38:11.273 E  Khizana[16132:a0fc] [com.apple.TextInputUI:CandidateGeneration] resultToPush is nil, will not push anything to candidate receiver..
+2026-12-28 04:38:11.116 E  Khizana[16132:a11d] [com.apple.TextInputUI:CandidateGeneration] resultToPush is nil, will not push anything to candidate receiver..
+2026-12-28 04:38:29.242 E  Khizana[16132:ab28] [com.apple.TextInputUI:CandidateGeneration] resultToPush is nil, will not push anything to candidate receiver..
+2026-12-28 04:38:50.979 E  Khizana[16132:b2aa] [com.apple.TextInputUI:CandidateGeneration] resultToPush is nil, will not push anything to candidate receiver..
+2026-12-28 04:38:51.040 E  Khizana[16132:b2f4] [com.apple.TextInputUI:CandidateGeneration] resultToPush is nil, will not push anything to candidate receiver..
+2026-12-28 04:38:56.720 F  Khizana[18161:b428] [com.apple.GenerativeModels:availability] <private>
+2026-12-28 04:38:56.720 E  Khizana[18161:b428] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-28 04:38:56.721 E  Khizana[18161:b428] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-28 04:38:56.746 E  Khizana[18161:b497] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null

@@ -1,0 +1,13 @@
+18:21:09 waiting to be scrolled to: [[true,100,"http://kzcover.localhost/n23688-9f0f-gold-0-s"],[true,100,"http://kzcover.localhost/n23687-a491-gold-0-s"],[true,100,"http://kzcover.localhost/n23682-326-gold-1-s"],[true,100,"http://kzcover.localhost/n23662-b697-gold-1-s"],[true,100,"http://kzcover.localhost/n23656-bb29-gold-0-s"],[true,100,"http://kzcover.localhost/n23653-bae-gold-0-s"],[true,100,"http://kzcover.localhost/n23527-9225-navy-0-s"],[true,100,"http://kzcover.localhost/n23526-cc8c-navy-0-s"],[true,100,"http://kzcover.localhost/n23525-6c3c-navy-0-s"],[true,100,"http://kzcover.localhost/n23522-57f5-navy-0-s"],[true,100,"http://kzcover.localhost/n23521-cffd-navy-0-s"],[true,100,"http://kzcover.localhost/n23520-e15f-navy-0-s"],[true,100,"http://kzcover.localhost/n23518-442b-navy-0-s"],[true,100,"http://kzcover.localhost/n23517-4954-navy-0-s"],[true,100,"http://kzcover.localhost/n23516-5994-navy-0-s"],[true,100,"http://kzcover.localhost/n23505-7790-navy-0-s"],[true,100,"http://kzcover.localhost/n23497-6ca2-navy-0-s"],[true,100,"http://kzcover.localhost/n23496-c46e-navy-0-s"]]
+18:21:21 as it is: NOT DONE in 12000 ms: []
+18:22:32 kept back: NOT DONE in 60000 ms: []
+18:22:32 after it: [[true,100,"http://kzcover.localhost/n23688-9f0f-gold-0-s"],[true,100,"http://kzcover.localhost/n23687-a491-gold-0-s"],[true,100,"http://kzcover.localhost/n23682-326-gold-1-s"],[true,100,"http://kzcover.localhost/n23662-b697-gold-1-s"],[true,100,"http://kzcover.localhost/n23656-bb29-gold-0-s"],[true,100,"http://kzcover.localhost/n23653-bae-gold-0-s"],[true,100,"http://kzcover.localhost/n23527-9225-navy-0-s"],[true,100,"http://kzcover.localhost/n23526-cc8c-navy-0-s"],[true,100,"http://kzcover.localhost/n23525-6c3c-navy-0-s"],[true,100,"http://kzcover.localhost/n23522-57f5-navy-0-s"],[true,100,"http://kzcover.localhost/n23521-cffd-navy-0-s"],[true,100,"http://kzcover.localhost/n23520-e15f-navy-0-s"],[true,100,"http://kzcover.localhost/n23518-442b-navy-0-s"],[true,100,"http://kzcover.localhost/n23517-4954-navy-0-s"],[true,100,"http://kzcover.localhost/n23516-5994-navy-0-s"],[true,100,"http://kzcover.localhost/n23505-7790-navy-0-s"],[true,100,"http://kzcover.localhost/n23497-6ca2-navy-0-s"],[true,100,"http://kzcover.localhost/n23496-c46e-navy-0-s"]]
+file:///home/runner/work/_temp/lab/bin/t-003/tools/droid/droid.mjs:42
+  if (r.result?.exceptionDetails) throw new Error(r.result.exceptionDetails.exception?.description || 'js');
+                                        ^
+
+Error: Object
+    at js (file:///home/runner/work/_temp/lab/bin/t-003/tools/droid/droid.mjs:42:41)
+    at async file:///tmp/t3.mjs:16:116
+
+Node.js v22.24.0

@@ -1,0 +1,132 @@
+=== 54534 Khizana   0.0 286816   0:34.81
+    537 Thread_566928   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 537 start  (in dyld) + 6076  [0x106dceb98]
+    +   537 start_sim  (in dyld_sim) + 20  [0x106ccd3d0]
+    +     537 ???  (in Khizana)  load address 0x1049e0000 + 0x1d8c  [0x1049e1d8c]
+    +       537 ???  (in Khizana)  load address 0x1049e0000 + 0x156c58  [0x104b36c58]
+    +         537 ???  (in Khizana)  load address 0x1049e0000 + 0x14f3ec  [0x104b2f3ec]
+    +           537 ???  (in Khizana)  load address 0x1049e0000 + 0x1d4924  [0x104bb4924]
+    +             537 ???  (in Khizana)  load address 0x1049e0000 + 0x11839c0  [0x105b639c0]
+    +               537 UIApplicationMain  (in UIKitCore) + 124  [0x18634c79c]
+    +                 537 -[UIApplication _run]  (in UIKitCore) + 772  [0x186348574]
+    +                   537 GSEventRunModal  (in GraphicsServices) + 116  [0x192a669bc]
+    +                     537 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18044fcec]
+    +                       537 __CFRunLoopRun  (in CoreFoundation) + 1884  [0x1804550b0]
+    +                         537 __CFRUNLOOP_IS_SERVICING_THE_MAIN_DISPATCH_QUEUE__  (in CoreFoundation) + 12  [0x180455ed8]
+    +                           537 _dispatch_main_queue_callback_4CF  (in libdispatch.dylib) + 40  [0x1801cfe6c]
+    +                             537 _dispatch_main_queue_drain  (in libdispatch.dylib) + 1184  [0x1801d031c]
+    +                               537 <deduplicated_symbol>  (in libdispatch.dylib) + 24  [0x1801f74a0]
+    +                                 537 _dispatch_client_callout  (in libdispatch.dylib) + 12  [0x1801db4b0]
+    +                                   537 _dispatch_call_block_and_release  (in libdispatch.dylib) + 24  [0x1801c07a8]
+    +                                     537 ???  (in Khizana)  load address 0x1049e0000 + 0x239b80  [0x104c19b80]
+    +                                       537 ???  (in Khizana)  load address 0x1049e0000 + 0x259874  [0x104c39874]
+    +                                         537 -[UIPrintPageRenderer drawPageAtIndex:inRect:]  (in PrintKitUI) + 444  [0x241e017d4]
+    +                                           537 -[UIPrintPageRenderer drawPrintFormatter:forPageAtIndex:]  (in PrintKitUI) + 244  [0x241e01974]
+    +                                             537 -[_WKWebViewPrintFormatter _drawInRectUsingPDF:forPageAtIndex:]  (in WebKit) + 84  [0x18db145a0]
+    +                                               537 -[WKContentView(_WKWebViewPrintFormatter) _wk_requestDocumentForPrintFormatter:]  (in WebKit) + 200  [0x18e542174]
+    +                                                 537 -[WKContentView(_WKWebViewPrintFormatter) _waitForDrawToPDFCallbackForPrintFormatterIfNeeded:]  (in WebKit) + 128  [0x18e541ebc]
+    +                                                   537 IPC::Connection::waitForMessage(IPC::MessageName, unsigned long long, IPC::Timeout, WTF::OptionSet<IPC::WaitForOption, (WTF::Concu
+    +                                                     537 WTF::Condition::waitUntilUnchecked<WTF::Lock>(WTF::Lock&, WTF::TimeWithDynamicClockType const&)  (in WebKit) + 144  [0x18db15de0
+    +                                                       537 WTF::ParkingLot::parkConditionallyImpl(void const*, WTF::ScopedLambda<bool ()> const&, WTF::ScopedLambda<void ()> const&, WTF:
+    +                                                         537 WTF::ThreadCondition::timedWait(WTF::Mutex&, WTF::WallTime)  (in JavaScriptCore) + 156  [0x199f6cac4]
+    +                                                           537 _pthread_cond_wait  (in libsystem_pthread.dylib) + 976  [0x106b96a74]
+    +                                                             537 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x106c14014]
+    537 Thread_567000
+    + 537 thread_start  (in libsystem_pthread.dylib) + 8  [0x106b91998]
+    +   537 _pthread_start  (in libsystem_pthread.dylib) + 104  [0x106b965ac]
+    +     537 ???  (in Khizana)  load address 0x1049e0000 + 0x115c44c  [0x105b3c44c]
+    +       537 ???  (in Khizana)  load address 0x1049e0000 + 0x14bcb4  [0x104b2bcb4]
+    +         537 ???  (in Khizana)  load address 0x1049e0000 + 0x3eb04  [0x104a1eb04]
+    +           537 ???  (in Khizana)  load address 0x1049e0000 + 0x1b0f2c  [0x104b90f2c]
+    +             537 ???  (in Khizana)  load address 0x1049e0000 + 0x105cc0  [0x104ae5cc0]
+    +               537 ???  (in Khizana)  load address 0x1049e0000 + 0xf5618  [0x104ad5618]
+    +                 537 ???  (in Khizana)  load address 0x1049e0000 + 0x12f4a4  [0x104b0f4a4]
+    +                   537 ???  (in Khizana)  load address 0x1049e0000 + 0x129a6c  [0x104b09a6c]
+    +                     537 ???  (in Khizana)  load address 0x1049e0000 + 0x114b2b8  [0x105b2b2b8]
+    +                       537 _dispatch_semaphore_wait_slow  (in libdispatch.dylib) + 128  [0x1801c27e0]
+-- others
+18:Physical footprint:         112.9M
+19:Physical footprint (peak):  127.8M
+45:    +                                         537 -[UIPrintPageRenderer drawPageAtIndex:inRect:]  (in PrintKitUI) + 444  [0x241e017d4]
+46:    +                                           537 -[UIPrintPageRenderer drawPrintFormatter:forPageAtIndex:]  (in PrintKitUI) + 244  [0x241e01974]
+47:    +                                             537 -[_WKWebViewPrintFormatter _drawInRectUsingPDF:forPageAtIndex:]  (in WebKit) + 84  [0x18db145a0]
+48:    +                                               537 -[WKContentView(_WKWebViewPrintFormatter) _wk_requestDocumentForPrintFormatter:]  (in WebKit) + 200  [0x18e542174]
+49:    +                                                 537 -[WKContentView(_WKWebViewPrintFormatter) _waitForDrawToPDFCallbackForPrintFormatterIfNeeded:]  (in WebKit) + 128  [0x18e541ebc]
+703:       0x194df3000 -        0x194ef63df  com.apple.PDFKit (1.0 - 1451.2.4) <8BE9B6F7-8DFD-3DEA-9420-B278F76F0B08> /Volumes/*/PDFKit.framework/PDFKit
+714:       0x195ec3000 -        0x195ec34a7  com.apple.CorePDF (5.0 - 555) <11A4CEFA-3854-3E6F-9DA4-D4CCE5A0B0B3> /Volumes/*/CorePDF.framework/CorePDF
+1062:       0x1cd776000 -        0x1cd7deeff  com.apple.framework.PrintKit (3.0 - 319.1) <9DB52157-391A-36AD-AC56-B6FA52388B8E> /Volumes/*/PrintKit.framework/PrintKit
+1181:       0x1d3183000 -        0x1d3192abf  com.apple.PDFKit.axbundle (1.0 - 1) <7A156FEF-1941-3DAA-81DD-9E63D27EBC8F> /Volumes/*/PDFKit
+1185:       0x1d3231000 -        0x1d323323f  com.apple.PrintKitUI.axbundle (1.0 - 1.0) <2CE7A58A-885B-3943-A4B2-16825EBB06FF> /Volumes/*/PrintKitUI
+1458:       0x241dba000 -        0x241e4a5ff  com.apple.PrintKitUI (1.0 - 78.7) <EF4B4BA9-36DE-34E2-A186-94C4B5966F1E> /Volumes/*/PrintKitUI.framework/PrintKitUI
+=== 54772 com.apple.WebKit.WebContent   0.0 217424   0:56.65
+    594 Thread_567456   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 594 start  (in dyld) + 6076  [0x104b12b98]
+    +   594 start_sim  (in dyld_sim) + 20  [0x104a253d0]
+    +     594 NSExtensionMain  (in Foundation) + 172  [0x181151070]
+    +       594 EXExtensionMain(_:_:)  (in ExtensionFoundation) + 636  [0x1d4b683d4]
+    +         594 _EXRunningExtension.start(withArguments:count:)  (in ExtensionFoundation) + 72  [0x1d4b701e0]
+    +           594 _EXRunningLibXPCServiceExtension.resume()  (in ExtensionFoundation) + 1264  [0x1d4bdcaf4]
+    +             594 xpc_main  (in libxpc.dylib) + 60  [0x180114dec]
+    +               594 _xpc_main  (in libxpc.dylib) + 60  [0x180114c38]
+    +                 594 _xpc_objc_main  (in libxpc.dylib) + 332  [0x18011282c]
+    +                   594 -[NSRunLoop(NSRunLoop) run]  (in Foundation) + 60  [0x18110c018]
+    +                     594 -[NSRunLoop(NSRunLoop) runMode:beforeDate:]  (in Foundation) + 208  [0x18110be48]
+    +                       594 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x18044fcec]
+    +                         594 __CFRunLoopRun  (in CoreFoundation) + 2100  [0x180455188]
+    +                           594 __CFRunLoopDoSource1  (in CoreFoundation) + 480  [0x1804560c0]
+    +                             594 __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE1_PERFORM_FUNCTION__  (in CoreFoundation) + 56  [0x180456aa8]
+    +                               594 mshMIGPerform  (in AXRuntime) + 260  [0x192fddf0c]
+    +                                 594 _XCopyMultipleAttributeValues  (in AXRuntime) + 356  [0x193008cfc]
+    +                                   594 _AXXMIGCopyMultipleAttributeValues  (in AXRuntime) + 588  [0x192fd0640]
+    +                                     594 _handleNonMainThreadCallback  (in AXRuntime) + 52  [0x192fd02c8]
+    +                                       594 ___AXXMIGCopyMultipleAttributeValues_block_invoke  (in AXRuntime) + 60  [0x192fd0740]
+    +                                         594 _copyMultipleAttributeValuesCallback  (in AXRuntime) + 192  [0x192fc88f8]
+    +                                           594 __40+[AXWebProcessGlue _initializeAXRuntime]_block_invoke  (in WebProcess) + 56  [0x1d26cb074]
+    +                                             594 -[WKNSObjectAccessibility _iosAccessibilityAttributeValue:]  (in WebProcess) + 144  [0x1d26cc3b4]
+    +                                               594 -[NSObject(AXPrivCategory) _iosAccessibilityAttributeValue:]  (in UIAccessibility) + 2288  [0x19487cfa0]
+    +                                                 594 -[NSObject(AXPrivCategory) _accessibilityIsVisibleByCompleteHitTest:]  (in UIAccessibility) + 196  [0x19487522c]
+    +                                                   594 -[NSObject(AXPrivCategory) _accessibilityVisiblePointHitTestingAnyElement:]  (in UIAccessibility) + 196  [0x1948744d0]
+    +                                                     594 -[UIKitWebAccessibilityObjectWrapper accessibilityFrame]  (in WebCore) + 12  [0x1d23e298c]
+    +                                                       594 -[UIKitWebAccessibilityObjectWrapper accessibilityFrameForScrolling]  (in WebCore) + 460  [0x1d23e281c]
+    +                                                         594 -[WebAccessibilityObjectWrapper accessibilityFrame]  (in WebCore) + 296  [0x18ef3d114]
+    +                                                           594 -[WebAccessibilityObjectWrapperBase convertRectToSpace:space:]  (in WebCore) + 76  [0x191b70270]
+    +                                                             594 WebCore::AccessibilityObject::convertRectToPlatformSpace(WebCore::FloatRect const&, WebCore::AccessibilityConversionSpac
+    +                                                               594 WebCore::AccessibilityObject::convertFrameToSpace(WebCore::FloatRect const&, WebCore::AccessibilityConversionSpace) co
+    +                                                                 594 WebKit::WebChromeClient::rootViewToAccessibilityScreen(WebCore::IntRect const&) const  (in WebKit) + 60  [0x18e3c095
+    +                                                                   594 WebKit::WebPage::rootViewToAccessibilityScreen(WebCore::IntRect const&)  (in WebKit) + 140  [0x18e422b00]
+    +                                                                     594 IPC::Connection::sendSync<Messages::WebPageProxy::RootViewToAccessibilityScreen>(Messages::WebPageProxy::RootVie
+    +                                                                       594 IPC::Connection::sendSyncMessage(WTF::ObjectIdentifierGeneric<IPC::SyncRequestIDType, WTF::ObjectIdentifierThr
+    +                                                                         594 IPC::Connection::waitForSyncReply(WTF::ObjectIdentifierGeneric<IPC::SyncRequestIDType, WTF::ObjectIdentifier
+    +                                                                           594 WTF::BinarySemaphore::waitUntil(WTF::TimeWithDynamicClockType const&)  (in JavaScriptCore) + 72  [0x199ed1
+    +                                                                             594 WTF::Condition::waitUntilUnchecked<WTF::Lock>(WTF::Lock&, WTF::TimeWithDynamicClockType const&)  (in Jav
+    +                                                                               594 WTF::ParkingLot::parkConditionallyImpl(void const*, WTF::ScopedLambda<bool ()> const&, WTF::ScopedLamb
+    +                                                                                 594 WTF::ThreadCondition::timedWait(WTF::Mutex&, WTF::WallTime)  (in JavaScriptCore) + 156  [0x199f6cac4
+    +                                                                                   594 _pthread_cond_wait  (in libsystem_pthread.dylib) + 976  [0x104cbea74]
+    +                                                                                     594 __psynch_cvwait  (in libsystem_kernel.dylib) + 8  [0x104d88014]
+    594 Thread_585684
+-- others
+18:Physical footprint:         116.8M
+19:Physical footprint (peak):  141.8M
+209:       0x194df3000 -        0x194ef63df  com.apple.PDFKit (1.0 - 1451.2.4) <8BE9B6F7-8DFD-3DEA-9420-B278F76F0B08> /Volumes/*/PDFKit.framework/PDFKit
+220:       0x195ec3000 -        0x195ec34a7  com.apple.CorePDF (5.0 - 555) <11A4CEFA-3854-3E6F-9DA4-D4CCE5A0B0B3> /Volumes/*/CorePDF.framework/CorePDF
+557:       0x1cd776000 -        0x1cd7deeff  com.apple.framework.PrintKit (3.0 - 319.1) <9DB52157-391A-36AD-AC56-B6FA52388B8E> /Volumes/*/PrintKit.framework/PrintKit
+670:       0x1d3183000 -        0x1d3192abf  com.apple.PDFKit.axbundle (1.0 - 1) <7A156FEF-1941-3DAA-81DD-9E63D27EBC8F> /Volumes/*/PDFKit
+674:       0x1d3231000 -        0x1d323323f  com.apple.PrintKitUI.axbundle (1.0 - 1.0) <2CE7A58A-885B-3943-A4B2-16825EBB06FF> /Volumes/*/PrintKitUI
+919:       0x241dba000 -        0x241e4a5ff  com.apple.PrintKitUI (1.0 - 78.7) <EF4B4BA9-36DE-34E2-A186-94C4B5966F1E> /Volumes/*/PrintKitUI.framework/PrintKitUI
+308109 19:44 Support/org.khizanalibrary.app/saving/export-9.pdf
+310566 19:44 Support/org.khizanalibrary.app/saving/export-8.pdf
+296858 19:43 Support/org.khizanalibrary.app/saving/export-0.pdf
+309702 19:44 Support/org.khizanalibrary.app/saving/export-10.pdf
+308853 19:44 Support/org.khizanalibrary.app/saving/export-11.pdf
+313939 19:43 Support/org.khizanalibrary.app/saving/export-1.pdf
+312923 19:43 Support/org.khizanalibrary.app/saving/export-3.pdf
+0 19:44 Support/org.khizanalibrary.app/saving/export-13.pdf
+309766 19:44 Support/org.khizanalibrary.app/saving/export-12.pdf
+305975 19:43 Support/org.khizanalibrary.app/saving/export-2.pdf
+307308 19:43 Support/org.khizanalibrary.app/saving/export-6.pdf
+315055 19:44 Support/org.khizanalibrary.app/saving/export-7.pdf
+306556 19:43 Support/org.khizanalibrary.app/saving/export-5.pdf
+314310 19:43 Support/org.khizanalibrary.app/saving/export-4.pdf
+19:56  up  1:27, 1 user, load averages: 8.50 11.07 19.57
+0 376s
+/Users/runner/work/khizana-releases/khizana-releases

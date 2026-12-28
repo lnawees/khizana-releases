@@ -1,0 +1,23 @@
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:35:27 FAIL opens: Error: waited 40000 ms: return !!document.querySelector("#app")?.children.length && document.readyState === "complete"
+    at until (file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:45:190)
+    at async file:///tmp/a4.mjs:9:105
+    at async step (file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:13:80)
+    at async file:///tmp/a4.mjs:9:1
+file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:41
+  const r = await Promise.race([new Promise((ok) => { wait.set(id, ok); ws.send(JSON.stringify({ id, method: 'Runtime.evaluate', params: { expression: `(async()=>{${code}})()`, awaitPromise: true, returnByValue: true } })); }), nap(t).then(() => { throw new Error(`the page did not answer: ${code.slice(0, 120)}`); })]);
+                                                                                                                                                                                                                                                              ^
+
+Error: the page did not answer: const { api } = await import('/js/api.js'); return (await api('books')).find((b) => b.title.includes('طويل'))?.id
+    at file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:41:255
+    at async js (file:///home/runner/work/_temp/lab/bin/a-004/tools/droid/droid.mjs:41:13)
+    at async file:///tmp/a4.mjs:10:14
+
+Node.js v22.24.0

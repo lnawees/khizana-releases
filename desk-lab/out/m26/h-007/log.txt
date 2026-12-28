@@ -1,0 +1,155 @@
+######## as it is built
+asked
+-- 67151
+Thread_153374   DispatchQueue_1: com.apple.main-thread  (serial)
+start  (in dyld)
+main  (in com.apple.appkit.xpc.openAndSavePanelService)
+NSViewServiceMain  (in ViewBridge)
+-[NSXPCSharedListener resume]  (in ViewBridge)
+xpc_main  (in libxpc.dylib)
+_xpc_main  (in libxpc.dylib)
+_xpc_objc_main  (in libxpc.dylib)
+NSApplicationMain  (in AppKit)
+-[NSApplication run]  (in AppKit)
+-[NSViewServiceApplication nextEventMatchingMask:untilDate:inMode:dequeue:]  (in ViewBridge)
+-[NSViewServiceApplication vbNextEventMatchingMask:untilDate:inMode:dequeue:]  (in ViewBridge)
+-[NSViewServiceApplication _withToxicEventMonitorPerform:]  (in ViewBridge)
+__77-[NSViewServiceApplication vbNextEventMatchingMask:untilDate:inMode:dequeue:]_block_invoke  (in ViewBridge)
+-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit)
+-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit)
+_DPSNextEvent  (in AppKit)
+_DPSBlockUntilNextEventMatchingListInMode  (in AppKit)
+_BlockUntilNextEventMatchingListInMode  (in HIToolbox)
+ReceiveNextEventCommon  (in HIToolbox)
+RunCurrentEventLoopInMode  (in HIToolbox)
+_CFRunLoopRunSpecificWithOptions  (in CoreFoundation)
+__CFRunLoopRun  (in CoreFoundation)
+__CFRunLoopDoBlocks  (in CoreFoundation)
+__CFRUNLOOP_IS_CALLING_OUT_TO_A_BLOCK__  (in CoreFoundation)
+_ZL24deferredBlockOpportunity_block_invoke_2  (in HIServices)
+invocation function for block in wrapBlockWithVoucher(void () block_pointer)  (in HIServices)
+__deferBlockOntoMainThread_block_invoke_2  (in ViewBridge)
+2026-12-27 18:52:22.402 E  com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.libsqlite3:logging-persist] os_unix.c:51044: (2) open(/private/var/db/DetachedSignatures) - No such file or directory
+2026-12-27 18:52:22.406 A  com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] (CoreFoundation) Resetting CFPreferences/NSUserDefaults
+2026-12-27 18:52:22.406 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8ed80acf0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-27 18:52:22.410 A  com.apple.appkit.xpc.openAndSavePanelService[67151:2571f] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:22.414 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-27 18:52:22.415 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 18:52:22.415 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 18:52:22.415 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 18:52:22.419 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8ed80b2d0] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.appleevents
+2026-12-27 18:52:22.419 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8ed808610] Connection returned listener port: 0x4f03
+2026-12-27 18:52:22.420 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.processmanager:front-35286506] SignalReady: pid=67151 asn=0x0-0x1d11d1
+2026-12-27 18:52:22.421 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.processmanager:front-35286506] SIGNAL: pid=67151 asn=0x0x-0x1d11d1
+2026-12-27 18:52:22.424 A  com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:22.424 A  com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] (CoreFoundation) Loading Preferences From System CFPrefsD
+2026-12-27 18:52:22.427 Df com.apple.appkit.xpc.openAndSavePanelService[67151:25720] [com.apple.appintents:Connection] Registered process with identifier 67151-122135
+2026-12-27 18:52:22.436 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-27 18:52:22.436 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.AppKit:StateRestoration] -[NSApplication _reopenWindowsAsNecessaryIncludingRestorableState:withFullFidelity:completionHandler:] shouldRestoreState=1 hasPersistentStateToRestore=0 shouldStillRestoreStateAfterPrompting=0
+2026-12-27 18:52:22.436 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8ed907d20] activating connection: mach=true listener=false peer=false name=com.apple.window_proxies
+2026-12-27 18:52:22.436 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8ed907d20] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-27 18:52:22.436 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-27 18:52:22.439 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8eda083b0] activating connection: mach=false listener=true peer=false name=com.apple.appkit.xpc.openAndSavePanelService
+2026-12-27 18:52:22.439 Df com.apple.appkit.xpc.openAndSavePanelService[67151:25722] [com.apple.BoardServices:XPCErrors] [C:1] Alloc <private>
+2026-12-27 18:52:22.439 Df com.apple.appkit.xpc.openAndSavePanelService[67151:25720] [com.apple.xpc:connection] [0x7fc8eda084f0] activating connection: mach=false listener=false peer=true name=com.apple.appkit.xpc.openAndSavePanelService.peer[67069].0x7fc8eda084f0
+2026-12-27 18:52:22.439 Df com.apple.appkit.xpc.openAndSavePanelService[67151:25722] [com.apple.xpc:connection] [0x7fc8ecf0a5a0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:52:22.439 Df com.apple.appkit.xpc.openAndSavePanelService[67151:25720] [com.apple.xpc:connection] [0x7fc8ed80acf0] Connection returned listener port: 0xa503
+2026-12-27 18:52:22.440 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571f] [com.apple.xpc:connection] [0x7fc8eda084f0] invalidated because the client process (pid 67069) either cancelled the connection or exited
+2026-12-27 18:52:22.445 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571f] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-27 18:52:22.445 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571f] [com.apple.xpc:connection] [0x7fc8ed80cb00] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:52:22.446 E  com.apple.appkit.xpc.openAndSavePanelService[67151:25722] [com.apple.BaseBoard:Common] Unable to obtain a task name port right for pid 173: (os/kern) failure (0x5)
+2026-12-27 18:52:22.446 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571f] [com.apple.xpc:connection] [0x7fc8ed906280] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fc8ed80acf0.peer[67069].0x7fc8ed906280
+2026-12-27 18:52:22.449 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.AppKit:Appearance] NSApp cache appearance:
+-NSRequiresAquaSystemAppearance: 0
+-appearance: (null)
+-effectiveAppearance: <NSCompositeAppearance: 0x600002458750
+ (
+    "<NSAquaAppearance: 0x600002458870>",
+    "<NSSystemAppearance: 0x600002458630>"
+)>
+2026-12-27 18:52:22.452 A  com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:22.452 A  com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:22.468 Df com.apple.appkit.xpc.openAndSavePanelService[67151:2571e] [com.apple.xpc:connection] [0x7fc8ed911500] activating connection: mach=true listener=false peer=false name=com.apple.iconservices
+2026-12-27 18:52:22.541 A  com.apple.appkit.xpc.openAndSavePanelService[67151:25722] (RunningBoardServices) didChangeInheritances
+2026-12-27 18:52:29.561 Df tccd[406:24203] [com.apple.TCC:access] AUTHREQ_CTX: msgID=119.85, function=<private>, service=kTCCServiceAddressBook, preflight=yes, query=1, client_dict=(null), daemon_dict=<private>
+2026-12-27 18:52:29.565 Df tccd[406:24203] [com.apple.TCC:access] AUTHREQ_CTX: msgID=119.86, function=<private>, service=kTCCServiceCalendar, preflight=yes, query=1, client_dict=(null), daemon_dict=<private>
+2026-12-27 18:52:29.683 Df tccd[406:24203] [com.apple.TCC:access] AUTHREQ_CTX: msgID=119.87, function=<private>, service=kTCCServiceReminders, preflight=yes, query=1, client_dict=(null), daemon_dict=<private>
+######## the shared folder kept, no widgets inside
+/Users/runner/work/_temp/lab/app-noplug/Khizana.app: replacing existing signature
+asked
+-- 68112
+Thread_155652   DispatchQueue_1: com.apple.main-thread  (serial)
+start  (in dyld)
+main  (in com.apple.appkit.xpc.openAndSavePanelService)
+NSViewServiceMain  (in ViewBridge)
+-[NSXPCSharedListener resume]  (in ViewBridge)
+xpc_main  (in libxpc.dylib)
+_xpc_main  (in libxpc.dylib)
+_xpc_objc_main  (in libxpc.dylib)
+NSApplicationMain  (in AppKit)
+-[NSApplication run]  (in AppKit)
+-[NSViewServiceApplication nextEventMatchingMask:untilDate:inMode:dequeue:]  (in ViewBridge)
+-[NSViewServiceApplication vbNextEventMatchingMask:untilDate:inMode:dequeue:]  (in ViewBridge)
+-[NSViewServiceApplication _withToxicEventMonitorPerform:]  (in ViewBridge)
+__77-[NSViewServiceApplication vbNextEventMatchingMask:untilDate:inMode:dequeue:]_block_invoke  (in ViewBridge)
+-[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit)
+-[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit)
+_DPSNextEvent  (in AppKit)
+_DPSBlockUntilNextEventMatchingListInMode  (in AppKit)
+_BlockUntilNextEventMatchingListInMode  (in HIToolbox)
+ReceiveNextEventCommon  (in HIToolbox)
+RunCurrentEventLoopInMode  (in HIToolbox)
+_CFRunLoopRunSpecificWithOptions  (in CoreFoundation)
+__CFRunLoopRun  (in CoreFoundation)
+__CFRunLoopDoBlocks  (in CoreFoundation)
+__CFRUNLOOP_IS_CALLING_OUT_TO_A_BLOCK__  (in CoreFoundation)
+_ZL24deferredBlockOpportunity_block_invoke_2  (in HIServices)
+invocation function for block in wrapBlockWithVoucher(void () block_pointer)  (in HIServices)
+__deferBlockOntoMainThread_block_invoke_2  (in ViewBridge)
+2026-12-27 18:52:46.602 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26004] (CoreFoundation) Resetting CFPreferences/NSUserDefaults
+2026-12-27 18:52:46.602 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbded707790] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-27 18:52:46.606 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26006] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:46.610 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-27 18:52:46.611 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 18:52:46.611 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 18:52:46.612 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-27 18:52:46.615 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbdee00dcb0] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.appleevents
+2026-12-27 18:52:46.616 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbdee007900] Connection returned listener port: 0x5003
+2026-12-27 18:52:46.616 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26008] [com.apple.appintents:Connection] Registered process with identifier 68112-123917
+2026-12-27 18:52:46.616 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.processmanager:front-35286506] SignalReady: pid=68112 asn=0x0-0x1d91d9
+2026-12-27 18:52:46.617 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.processmanager:front-35286506] SIGNAL: pid=68112 asn=0x0x-0x1d91d9
+2026-12-27 18:52:46.620 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26004] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:46.620 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26004] (CoreFoundation) Loading Preferences From System CFPrefsD
+2026-12-27 18:52:46.631 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-27 18:52:46.631 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.AppKit:StateRestoration] -[NSApplication _reopenWindowsAsNecessaryIncludingRestorableState:withFullFidelity:completionHandler:] shouldRestoreState=1 hasPersistentStateToRestore=0 shouldStillRestoreStateAfterPrompting=0
+2026-12-27 18:52:46.631 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbdee109f20] activating connection: mach=true listener=false peer=false name=com.apple.window_proxies
+2026-12-27 18:52:46.632 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbdee109f20] invalidated because the current process cancelled the connection by calling xpc_connection_cancel()
+2026-12-27 18:52:46.632 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.AppKit:AutomaticTermination] void _NSEnableAutomaticTerminationAndLog(NSString *) Restoring windows
+2026-12-27 18:52:46.635 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbdee009d90] activating connection: mach=false listener=true peer=false name=com.apple.appkit.xpc.openAndSavePanelService
+2026-12-27 18:52:46.635 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26008] [com.apple.xpc:connection] [0x7fbded709560] activating connection: mach=false listener=false peer=true name=com.apple.appkit.xpc.openAndSavePanelService.peer[67999].0x7fbded709560
+2026-12-27 18:52:46.635 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26006] [com.apple.BoardServices:XPCErrors] [C:1] Alloc <private>
+2026-12-27 18:52:46.635 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26008] [com.apple.xpc:connection] [0x7fbded707790] Connection returned listener port: 0x8403
+2026-12-27 18:52:46.635 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26006] [com.apple.xpc:connection] [0x7fbdee10a970] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:52:46.636 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26007] [com.apple.xpc:connection] [0x7fbded709560] invalidated because the client process (pid 67999) either cancelled the connection or exited
+2026-12-27 18:52:46.640 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26006] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-27 18:52:46.640 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26006] [com.apple.xpc:connection] [0x7fbdee009a20] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-27 18:52:46.641 E  com.apple.appkit.xpc.openAndSavePanelService[68112:26008] [com.apple.BaseBoard:Common] Unable to obtain a task name port right for pid 173: (os/kern) failure (0x5)
+2026-12-27 18:52:46.642 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26006] [com.apple.xpc:connection] [0x7fbdee10aeb0] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7fbded707790.peer[67999].0x7fbdee10aeb0
+2026-12-27 18:52:46.644 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.AppKit:Appearance] NSApp cache appearance:
+-NSRequiresAquaSystemAppearance: 0
+-appearance: (null)
+-effectiveAppearance: <NSCompositeAppearance: 0x600002e382d0
+ (
+    "<NSAquaAppearance: 0x600002e383f0>",
+    "<NSSystemAppearance: 0x600002e34630>"
+)>
+2026-12-27 18:52:46.647 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26004] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:46.648 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26004] (CoreFoundation) Loading Preferences From User CFPrefsD
+2026-12-27 18:52:46.655 A  com.apple.appkit.xpc.openAndSavePanelService[68112:26008] (RunningBoardServices) didChangeInheritances
+2026-12-27 18:52:46.662 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26004] [com.apple.xpc:connection] [0x7fbdee0168c0] activating connection: mach=true listener=false peer=false name=com.apple.iconservices
+2026-12-27 18:52:50.467 Df com.apple.appkit.xpc.openAndSavePanelService[68112:26006] [com.apple.launchservices:db] NotifyToken::RegisterDispatch(user.uid.501.com.apple.LaunchServices.database) fired for session key <private>
+2026-12-27 18:52:53.832 Df tccd[406:25a32] [com.apple.TCC:access] AUTHREQ_CTX: msgID=119.88, function=<private>, service=kTCCServiceAddressBook, preflight=yes, query=1, client_dict=(null), daemon_dict=<private>
+2026-12-27 18:52:53.837 Df tccd[406:25a32] [com.apple.TCC:access] AUTHREQ_CTX: msgID=119.89, function=<private>, service=kTCCServiceCalendar, preflight=yes, query=1, client_dict=(null), daemon_dict=<private>
+2026-12-27 18:52:53.841 Df tccd[406:25a32] [com.apple.TCC:access] AUTHREQ_CTX: msgID=119.90, function=<private>, service=kTCCServiceReminders, preflight=yes, query=1, client_dict=(null), daemon_dict=<private>
+null
+88:115: execution error: System Events got an error: Can’t get window 1 of process "Khizana". Invalid index. (-1719)

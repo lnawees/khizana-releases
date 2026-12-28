@@ -1,0 +1,62 @@
+
+real	4m58.845s
+user	0m18.062s
+sys	0m4.252s
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:734:26: error: cannot find type 'BGContinuedProcessingTask' in scope
+       |                          `- error: cannot find type 'BGContinuedProcessingTask' in scope
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:125:45: error: value of type 'UIView' has no member 'layoutGuide'
+       |                                             `- error: value of type 'UIView' has no member 'layoutGuide'
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:125:63: error: cannot infer contextual base in reference to member 'safeArea'
+       |                                                               `- error: cannot infer contextual base in reference to member 'safeArea'
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:125:91: error: cannot infer contextual base in reference to member 'vertical'
+       |                                                                                           `- error: cannot infer contextual base in reference to member 'vertical'
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:685:27: error: cannot find type 'BGContinuedProcessingTask' in scope
+       |                           `- error: cannot find type 'BGContinuedProcessingTask' in scope
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:706:25: error: cannot find type 'BGContinuedProcessingTask' in scope
+       |                         `- error: cannot find type 'BGContinuedProcessingTask' in scope
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:713:31: error: cannot find type 'BGContinuedProcessingTask' in scope
+       |                               `- error: cannot find type 'BGContinuedProcessingTask' in scope
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:726:13: error: cannot find 'BGContinuedProcessingTaskRequest' in scope
+       |             `- error: cannot find 'BGContinuedProcessingTaskRequest' in scope
+  /Users/runner/work/khizana-releases/khizana-releases/app/ios/plugin/ios/Sources/KhizanaPlugin.swift:727:19: error: cannot infer contextual base in reference to member 'queue'
+       |                   `- error: cannot infer contextual base in reference to member 'queue'
+   725 |     guard taken else { return }
+   726 |     let r = BGContinuedProcessingTaskRequest(identifier: id, title: now.title ?? "", subtitle: now.text ?? "")
+   727 |     r.strategy = .queue
+       |                   `- error: cannot infer contextual base in reference to member 'queue'
+   728 |     asked = id
+   729 |     // (a simulator has none: the half minute is all there)
+
+  --- stderr
+  Fetching https://github.com/Brendonovich/swift-rs from cache
+  Fetched https://github.com/Brendonovich/swift-rs from cache (0.48s)
+  Computing version for https://github.com/Brendonovich/swift-rs
+  Computed https://github.com/Brendonovich/swift-rs at 1.0.9 (1.33s)
+  Creating working copy for https://github.com/Brendonovich/swift-rs
+  Working copy of https://github.com/Brendonovich/swift-rs resolved at 1.0.9
+
+  thread 'main' (39598) panicked at /Users/runner/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/swift-rs-1.0.9/src-rs/build.rs:350:17:
+  Failed to compile swift package khizana-ios
+  stack backtrace:
+  note: Some details are omitted, run with `RUST_BACKTRACE=full` for a verbose backtrace.
+[1m[33mwarning[0m: build failed, waiting for other jobs to finish...
+failed to compile iOS app: Failed to run `cargo build`: command ["cargo", "build", "--package", "khizana", "--manifest-path", "/Users/runner/work/khizana-releases/khizana-releases/app/src-tauri/Cargo.toml", "--target", "aarch64-apple-ios-sim", "--features", "tauri/custom-protocol tauri/custom-protocol", "--lib", "--release"] exited with code 101
+[1m[31m       Error[0m failed to compile iOS app: Failed to run `cargo build`: command ["cargo", "build", "--package", "khizana", "--manifest-path", "/Users/runner/work/khizana-releases/khizana-releases/app/src-tauri/Cargo.toml", "--target", "aarch64-apple-ios-sim", "--features", "tauri/custom-protocol tauri/custom-protocol", "--lib", "--release"] exited with code 101
+npm notice
+npm notice New major version of npm available! 10.9.9 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice
+
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'khizana_widgets' from project 'khizana')
+note: Disabling previews because SWIFT_VERSION is set and SWIFT_OPTIMIZATION_LEVEL=-O, expected -Onone (in target 'khizana_iOS' from project 'khizana')
+note: Run script build phase 'Build Rust Code' will be run during every build because the option to run the script phase "Based on dependency analysis" is unchecked. (in target 'khizana_iOS' from project 'khizana')
+** BUILD FAILED **
+
+
+The following build commands failed:
+	PhaseScriptExecution Build\ Rust\ Code /Users/runner/Library/Developer/Xcode/DerivedData/khizana-amezzsehpyocykgytizvysdgdasz/Build/Intermediates.noindex/khizana.build/release-iphonesimulator/khizana_iOS.build/Script-B62C6553294E12765C09D745.sh (in target 'khizana_iOS' from project 'khizana')
+	Building workspace khizana with scheme khizana_iOS and configuration release
+(2 failures)
+failed to build iOS app: failed to build with xcodebuild: command ["xcodebuild"] exited with code 65
+       Error failed to build iOS app: failed to build with xcodebuild: command ["xcodebuild"] exited with code 65

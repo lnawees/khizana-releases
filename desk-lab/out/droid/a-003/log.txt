@@ -1,0 +1,39 @@
+Serving...
+All files should be loaded. Notifying the device.
+Performing Incremental Install
+Success
+Install command complete in 1046 ms
+Success
+Package com.google.android.apps.wellbeing new state: disabled-user
+/tmp/seed/كتب/: 7 files pushed, 0 skipped. 5.8 MB/s (2114976 bytes in 0.345s)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+18:31:27 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"149","stackTrace":{"callFrames":[{"functionName":"","scriptId":"149","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-3632176900
+18:31:27 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"150","stackTrace":{"callFrames":[{"functionName":"","scriptId":"150","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-3632176900
+18:31:31 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"149","stackTrace":{"callFrames":[{"functionName":"","scriptId":"149","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-3632176900
+18:31:31 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"150","stackTrace":{"callFrames":[{"functionName":"","scriptId":"150","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-3632176900
+18:31:32 ok   opens: 11790 (6263 ms)
+18:31:33 ok   the window that adds books: back: | wins:١ | bulkpick:اختر ملفات | bulkfolder:اختر مجلداً | drawer: | drhome:الرئيسية | mybooks:كتبي | klib:الكتب | soon:الأدوات العلميةجديد | soon:المكتبات التخصّصية | soon:الرسائل العملية | notes:ملاحظاتي | downloads:التنزيلات | news:الإشعارات | add:إضافة كتاب | soon:المزيد | night:الوضع الليلي | settings:الإعدادات | update:البحث عن تحديث | whatsnew:ما الجديد | about:عن خزانة (1568 ms)
+18:31:40 sdk_gphone64_x86_64 | Download | كتب | Files in كتب | List view | كتب | New folder | Sort by... | More options | الأصول | الفقه | USE THIS FOLDER
+18:31:42 ok   the folder: left without one: ["bulk",null,0] (8455 ms)
+18:32:07 FAIL the folder chosen: Error: not on the screen: /show roots/i; there is: New folder | Folder name | CANCEL | OK
+    at touch (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:72:33)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:18:100
+    at async step (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:16:1
+18:32:07 the library []
+18:32:07 FAIL notes in the book: Error: js
+    at js (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:42:41)
+    at async step (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:27:1
+18:33:13 FAIL a book as PDF: Error: not on the screen: /^save$/i; there is: sdk_gphone64_x86_64 | Download | Files in Download | List view | Download | New folder | Sort by... | More options | Can’t use this folder | To protect your privacy, choose another folder | CREATE NEW FOLDER | كتب | USE THIS FOLDER
+    at touch (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:72:33)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:30:63
+    at async step (file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/_temp/lab/bin/a-003/tools/droid/files.mjs:28:1

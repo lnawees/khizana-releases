@@ -1,0 +1,84 @@
+total 56
+drwxr-xr-x 1 runneradmin 197121     0 Dec 27 18:10 .
+drwxr-xr-x 1 runneradmin 197121     0 Dec 27 18:10 ..
+-rw-r--r-- 1 runneradmin 197121  3431 Dec 27 18:10 الكتاب الأول.txt
+-rw-r--r-- 1 runneradmin 197121  3433 Dec 27 18:10 الكتاب الثاني.txt
+-rw-r--r-- 1 runneradmin 197121  3516 Dec 27 18:10 صفحة.html
+-rw-r--r-- 1 runneradmin 197121  3423 Dec 27 18:10 كتاب ؛ (3).txt
+-rw-r--r-- 1 runneradmin 197121 38167 Dec 27 18:10 مطبوع.pdf
+--- port 9333
+18:11:00 the page answers at 9333 from its next start
+######## the website's copy
+Khizana.exe
+uninstall.exe
+
+HKEY_CURRENT_USER\Software\Classes\org.khizanalibrary.app.book
+    (Default)    REG_SZ    مكتبة خزانة
+
+HKEY_CURRENT_USER\Software\Classes\org.khizanalibrary.app.book\DefaultIcon
+    (Default)    REG_SZ    C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+
+HKEY_CURRENT_USER\Software\Classes\org.khizanalibrary.app.book\shell
+
+HKEY_CURRENT_USER\Software\Classes\org.khizanalibrary.app.book\shell\open
+    FriendlyAppName    REG_SZ    مكتبة خزانة
+
+HKEY_CURRENT_USER\Software\Classes\org.khizanalibrary.app.book\shell\open\command
+    (Default)    REG_SZ    "C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe" "%1"
+
+
+HKEY_CURRENT_USER\Software\Classes\.pdf\OpenWithProgids
+    org.khizanalibrary.app.book    REG_SZ    
+
+
+HKEY_CURRENT_USER\Software\Classes\.txt\OpenWithProgids
+    org.khizanalibrary.app.book    REG_SZ    
+
+the kind is called مكتبة خزانة
+--- openwith default .pdf,.docx,.doc,.epub,.rtf,.odt,.txt,.htm,.html,.zip
+.pdf -> Microsoft Edge
+.docx -> مكتبة خزانة
+.doc -> مكتبة خزانة
+.epub -> مكتبة خزانة
+.rtf -> مكتبة خزانة
+.odt -> مكتبة خزانة
+.txt -> Notepad
+.htm -> Microsoft Edge
+.html -> Microsoft Edge
+.zip -> Windows Explorer
+.pdf
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.docx
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.doc
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.epub
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.rtf
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.odt
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.txt
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.htm
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.html
+* مكتبة خزانة | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe | C:\Users\runneradmin\AppData\Local\Khizana\Khizana.exe,0
+.zip
+--- openwith open مكتبة خزانة
+opened with مكتبة خزانة: 0
+== site: a file opened, Khizana was closed and new: no page answers
+--- look site-1-first
+D:\a\_temp\lab\out\a-002\site-1-first.png 1920x1080
+--- who
+
+no page answers
+--- close
+18:12:01 closed
+--- openwith open مكتبة خزانة
+opened with مكتبة خزانة: 0
+== site: again, with the first questions answered: no page answers
+--- look site-2-closed
+D:\a\_temp\lab\out\a-002\site-2-closed.png 1920x1080
+--- openwith open مكتبة خزانة
+opened with مكتبة خزانة: 0
