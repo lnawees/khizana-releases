@@ -60,3 +60,10 @@ FAIL a press in the words of a line: there: page: Argument 1 ('node') to Range.s
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:25:55
+FAIL Backspace beside a passage: it is chosen first, then goes; undo brings it back: page: undefined is not an object (evaluating 'q.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+ok   «تم», the first page: ["(folders)",0] (3576 ms)
+FAIL a book of the library, words held in it: waited 6000 ms: return !!document.querySelector('.selbar button')
