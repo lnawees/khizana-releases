@@ -1,0 +1,7 @@
+== sign
+ok   the app: false (9071 ms)
+FAIL «كتبي» or «الكتب», an answer that is late: not there: [data-act="klib"], [data-act="netall"], [data-act="libview"] «»
+FAIL a cover, an answer that is late: not there: .ktile .kcv «»
+FAIL «تصفّح الكتاب», an answer that is late: not there: [data-act="onreadbook"] «»
+3 failed
+memory: Khizana [25199]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 104 MB com.apple.WebKit.WebContent [25227]: 64-bit    Footprint: 120 MB (16384 bytes per page) 
