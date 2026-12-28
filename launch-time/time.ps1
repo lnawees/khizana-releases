@@ -8,7 +8,7 @@ public static class L {
   [DllImport("advapi32.dll", SetLastError=true)] static extern bool AdjustTokenPrivileges(IntPtr t, bool d, ref TP n, int l, IntPtr p, IntPtr r);
   // what Windows keeps of the disk in memory is let go: the next start reads the disk, as after the PC was turned on
   public static int Forget() { IntPtr t; OpenProcessToken(Process.GetCurrentProcess().Handle, 0x28, out t); long l; LookupPrivilegeValue(null, "SeProfileSingleProcessPrivilege", out l);
-    var tp = new TP { Count = 1, Luid = l, Attr = 2 }; AdjustTokenPrivileges(t, false, ref tp, 0, IntPtr.Zero, IntPtr.Zero); int v = 2; NtSetSystemInformation(80, ref v, 4); v = 3; NtSetSystemInformation(80, ref v, 4); v = 4; return NtSetSystemInformation(80, ref v, 4); }
+    var tp = new TP { Count = 1, Luid = l, Attr = 2 }; AdjustTokenPrivileges(t, false, ref tp, 0, IntPtr.Zero, IntPtr.Zero); int v = 3; NtSetSystemInformation(80, ref v, 4); v = 4; return NtSetSystemInformation(80, ref v, 4); }
   [DllImport("kernel32.dll", CharSet=CharSet.Unicode)] static extern IntPtr CreateJobObject(IntPtr a, string n);
   [DllImport("kernel32.dll")] static extern bool SetInformationJobObject(IntPtr j, int c, ref CR i, int l);
   [DllImport("kernel32.dll")] static extern bool AssignProcessToJobObject(IntPtr j, IntPtr p);
@@ -25,7 +25,7 @@ public static class L {
       EnumWindows((w, _) => { uint id; GetWindowThreadProcessId(w, out id); R q; if (id == p.Id && IsWindowVisible(w) && GetWindowRect(w, out q) && q.r - q.l > 500) { h = w; rc = q; } return true; }, IntPtr.Zero);
       if (h != IntPtr.Zero) { if (win < 0) win = s.ElapsedMilliseconds;
         using (var g = Graphics.FromImage(bmp)) { var set = new HashSet<int>(); for (int y = 1; y < 5; y++) { g.CopyFromScreen(rc.l + (rc.r - rc.l) / 2 - 80, rc.t + (rc.b - rc.t) * y / 6, 0, 0, bmp.Size); for (int i = 0; i < 160; i += 2) for (int k = 0; k < 100; k += 2) set.Add(bmp.GetPixel(i, k).ToArgb()); }
-          if (set.Count > best) { best = set.Count; most = s.ElapsedMilliseconds; } if (drawn < 0 && set.Count > 12) drawn = s.ElapsedMilliseconds; } if (drawn > 0 && s.ElapsedMilliseconds > drawn + 1500) break; }
+          if (set.Count > best) { best = set.Count; most = s.ElapsedMilliseconds; } if (drawn < 0 && set.Count > 60) drawn = s.ElapsedMilliseconds; } if (drawn > 0 && s.ElapsedMilliseconds > drawn + 1500) break; }
       Thread.Sleep(15); }
     return "window " + win + "  first words " + drawn + "  colours " + best; }
 }
@@ -40,10 +40,12 @@ function One($name, $percent, $cold) {
   "KHIZANA $name cpu $percent% cold $cold : $w  disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"
   [void][L]::TerminateJobObject($j, 0); Get-Process Khizana -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 2
 }
-One 'first ever' 100 $true
-foreach ($i in 1..3) { One 'again' 100 $true; One 'again' 100 $false }
-foreach ($c in 25, 10) { foreach ($i in 1..2) { One 'again' $c $true; One 'again' $c $false } }
 $wv = Resolve-Path wvout/wv.exe
-foreach ($c in 100, 25, 10) { foreach ($i in 1..3) { foreach ($m in 'blank', 'one', 'many') {
-  Remove-Item o.txt -ErrorAction SilentlyContinue; $p = $null; $j = [L]::Start($wv, "$m $PWD\o.txt $PWD\wvdata", $c, [ref]$p); [void]$p.WaitForExit(90000)
-  "MADE-UP $m cpu $c% : engine, drawn, files, ms handing = $(Get-Content o.txt -ErrorAction SilentlyContinue)"; [void][L]::TerminateJobObject($j, 0); Start-Sleep 1 } } }
+function Made($m, $c, $cold) { if ($cold) { [void][L]::Forget(); Start-Sleep 1 }
+  Remove-Item o.txt -ErrorAction SilentlyContinue; $a = Disk; $p = $null; $j = [L]::Start($wv, "$m $PWD\o.txt $PWD\wvdata", $c, [ref]$p); [void]$p.WaitForExit(60000); $b = Disk
+  "MADE-UP $m cpu $c% cold $cold : engine, drawn, files, ms handing = $(Get-Content o.txt -ErrorAction SilentlyContinue)  disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"; [void][L]::TerminateJobObject($j, 0); Start-Sleep 1 }
+One 'first ever' 100 $true
+Made 'blank' 100 $false
+foreach ($i in 1..4) { [void][L]::Forget(); Start-Sleep 1; $a = Disk; Start-Sleep 5; $b = Disk; "NOTHING 5 s : disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"
+  Made 'blank' 100 $true; Made 'one' 100 $true; Made 'many' 100 $true; One 'again' 100 $true }
+foreach ($c in 100, 25, 10) { foreach ($i in 1..3) { One 'again' $c $false } }
