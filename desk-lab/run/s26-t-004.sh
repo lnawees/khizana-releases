@@ -1,5 +1,6 @@
 # the iPad, with the cure
 export TOOLS=$TOOLS/i/tools; export STEPS=$(dirname "$TOOLS")/steps
+bash "$TOOLS/go.sh" phone handle
 U=$(cat /tmp/phone.udid); xcrun simctl shutdown "$U" & n=0; while kill -0 $! 2>/dev/null && [ $((++n)) -lt 60 ]; do sleep 1; done; pkill -f "simctl shutdown"
 bash "$TOOLS/boot.sh" pad "iPad (A16)" | tail -4
 U=$(cat /tmp/pad.udid); xcrun simctl terminate "$U" org.khizanalibrary.app; xcrun simctl install "$U" "$(cat /tmp/app.path)"
