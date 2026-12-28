@@ -9,3 +9,8 @@ NOT THERE: ["[data-act=\"cardcoverbig\"]", ""]
 cover: false
 after Esc: [false, false]
 NOT THERE: ["[data-act=\"onreadbook\"]", ""]
+coming: []
+2026-12-28 21:07:52.824 E  Khizana[72561:2e1b3] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-28 21:07:52.646 F  Khizana[72561:2e1b4] [com.apple.GenerativeModels:availability] <private>
+2026-12-28 21:07:52.646 E  Khizana[72561:2e1b4] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-28 21:07:52.647 E  Khizana[72561:2e1b4] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
