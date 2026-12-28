@@ -191,3 +191,5 @@ memory: Khizana [95335]: 64-bit    Footprint: 107 MB (16384 bytes per page)     
 == rest
      asked: null
 ok   the app: ["كتاب التجربة الأول 30","كتاب التجربة الثاني 30","كتاب التجربة الثالث 30","كتاب التجربة الطويل 500","كتاب فيه جدول 6","كتاب في ثلاثة أجزاء 42","كتاب باسم واحد 4","كتاب باسم واحد 4"] (19501 ms)
+ok   500 pages as PDF: {"ms":18380,"said":["٥٠٠ من ٥٠٠ صفحة","٥٠٠ من ٥٠٠ صفحة"],"sheet":"Save after 8918 ms","r":{"kind":"export","busy":false,"said":"٥٠٠ من ٥٠٠ صفحة","done":"حُفظ الملف.","saved":null,"buttons":[]}} (20509 ms)
+ok   500 pages as Word: {"ms":12924,"said":[],"sheet":"Save after 3525 ms","r":{"kind":"export","busy":false,"said":"","done":"حُفظ الملف.","saved":null,"buttons":[]}} (15411 ms)
