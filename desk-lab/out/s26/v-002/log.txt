@@ -6,3 +6,27 @@
 83084   10:07 bash /Users/runner/work/_temp/lab/bin/b-002/tools/i/tools/build.sh
 84059   09:52 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -allowProvisioningUpdates -scheme khizana_iOS -workspace /Users/runner/work/khizana-relea
 94558   06:49 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name khizana_core --edition=2021 core/src/lib.rs --error-format=json --json=d
+20:33  up 57 mins, 1 user, load averages: 662.51 560.44 481.07
+ %CPU ELAPSED COMM
+ 37.3   43:07 /usr/libexec/diagnosticd
+ 35.4   23:51 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+ 34.3   06:51 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc
+ 32.3   43:08 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/diagnosticd
+ 21.1   43:06 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 20.2   23:49 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+ 10.5   00:01 (footprint)
+  5.1   55:26 /usr/libexec/sysmond
+  4.2   23:28 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/usr/libexec/trustd
+  3.5   01:25 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime/Contents/Resources/RuntimeRoot/System/Library/ExtensionKit/Extensions/NetworkingExtension.appex/com.apple.WebKit.Networking
+  3.2   00:00 /opt/homebrew/opt/git/libexec/git-core/git-remote-https
+  3.0   00:00 git
+  2.9   00:00 /opt/homebrew/opt/git/libexec/git-core/git
+/dev/disk2s1s1   320Gi    12Gi    85Gi    13%    459k  895M    0%   /
+Mach Virtual Memory Statistics: (page size of 16384 bytes)
+Pages free:                                     3514.
+Pages active:                                  68550.
+Pages inactive:                                65310.
+Pages speculative:                              2818.
+Pages throttled:                                   0.
+Pages wired down:                             168139.
+Pages purgeable:                                  94.
