@@ -22,7 +22,7 @@ await step('opens', async () => {
 });
 await nap(2500); shot('page');
 await step('a word held: the bar', async () => { const w = await hold(1); shot('held'); return must(await bar() === 'first', `${w}: «${await bar()}»`); });
-await step('highlighted at one press', async () => { await tap('.selbar [data-v="hl"]'); shot('highlighted'); must(await bar() === 'mark', await bar()); return marks(); });
+await step('highlighted at one press', async () => { await press('.selbar [data-v="hl"]'); shot('highlighted-at-once'); await nap(900); shot('highlighted'); must(await bar() === 'mark', await bar()); return marks(); });
 await step('the red line', async () => { await tap('.selbar [data-c="line"]'); shot('line'); const m = await marks(); must(/"line"/.test(m), m); must(await bar() === 'mark', 'the bar went'); });
 await step('copied, then with the source', async () => { await hold(6); await tap('.selbar [data-v="copy"]'); shot('copied'); must(await bar() === 'copied', await bar()); await tap('.selbar [data-v="ref"]'); shot('copied-ref'); });
 await step('the search asks where', async () => { await hold(6); await tap('.selbar [data-v="find"]'); shot('find'); must(await bar() === 'find', await bar()); sh('input keyevent 4'); await nap(600); must(!(await bar()), 'the back button leaves the bar'); });
@@ -37,5 +37,5 @@ await step('pulled down', async () => {
   if (keys()) { sh('input keyevent 4'); await nap(900); } if (!(await note())) return 'the back button had closed it';
   const y = await js(`return (document.querySelector('.dialog.nswin').getBoundingClientRect().top + 14) * devicePixelRatio`), x = 540; sh(`input swipe ${x} ${Math.round(y + webTop())} ${x} ${Math.round(y + webTop() + 900)} 350`); await nap(1000); shot('pulled'); must(!(await note()), 'still open');
 });
-await step('Khizana put away while a note is written keeps it', async () => { await hold(14); await tap('.selbar [data-v="note"]'); await nap(900); sh('input text "kept"'); sh('input keyevent 3'); await nap(1200); sh(`am force-stop ${PKG}`); start(); await link(); await until(`${imports} return S.books?.length`); await nap(2500); shot('again'); const m = await js(`${imports} return JSON.stringify((await api('annotations', { book: S.books[0].id })).map((m) => [m.kind, m.note]))`); must(m.includes('kept'), m); return m; });
+await step('Khizana put away while a note is written keeps it', async () => { await hold(14); await tap('.selbar [data-v="note"]'); await nap(900); sh('input text "kept"'); sh('input keyevent 3'); await nap(1200); sh(`am force-stop ${PKG}`); start(); await link(); await until('return !!document.querySelector("[data-act]")', 60000); await nap(1500); await until(`${imports} return S.books?.length`); await nap(2500); shot('again'); const m = await js(`${imports} return JSON.stringify((await api('annotations', { book: S.books[0].id })).map((m) => [m.kind, m.note]))`); must(m.includes('kept'), m); return m; });
 process.exit(0);
