@@ -1,0 +1,1 @@
+pkill -f "bin/t-002"; sleep 1; pkill -9 -x Khizana; mkdir -p "$DESK/aside-pdf"; ls -la ~/Documents "$BOX/Documents" 2>/dev/null; for f in ~/Documents/كتاب*; do [ -e "$f" ] && { cp "$f" "$OUT/first.pdf"; mv "$f" "$DESK/aside-pdf/"; }; done; echo ended
