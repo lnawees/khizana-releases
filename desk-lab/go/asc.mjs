@@ -18,34 +18,7 @@ export async function ask(path, method = 'GET', data) {
 }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
-// the pictures of the iPhone's and the iPad's page of 1.1.1 (a draft: nothing is submitted here)
-const PAGE = '7239df83-bea5-41ff-b196-76a12bbe608c';
-const nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
-let bad = 0;
-for (const [folder, kind] of [['iphone', 'APP_IPHONE_67'], ['ipad', 'APP_IPAD_PRO_3GEN_129']]) {
-  try {
-    const dir = new URL(`../files/ios-pictures/${folder}/`, import.meta.url), files = readdirSync(dir).filter((f) => f.endsWith('.png')).sort();
-    const sets = (await ask(`/v1/appStoreVersionLocalizations/${PAGE}/appScreenshotSets`)).data;
-    let set = sets.find((s) => s.attributes.screenshotDisplayType === kind);
-    set ||= (await ask('/v1/appScreenshotSets', 'POST', { data: { type: 'appScreenshotSets', attributes: { screenshotDisplayType: kind }, relationships: { appStoreVersionLocalization: { data: { type: 'appStoreVersionLocalizations', id: PAGE } } } } })).data;
-    for (const p of (await ask(`/v1/appScreenshotSets/${set.id}/appScreenshots?limit=50`)).data) await ask(`/v1/appScreenshots/${p.id}`, 'DELETE');
-    const ids = [];
-    for (const f of files) {
-      const b = readFileSync(new URL(f, dir));
-      const p = (await ask('/v1/appScreenshots', 'POST', { data: { type: 'appScreenshots', attributes: { fileName: f, fileSize: b.length }, relationships: { appScreenshotSet: { data: { type: 'appScreenshotSets', id: set.id } } } } })).data;
-      for (const o of p.attributes.uploadOperations) {
-        const r = await fetch(o.url, { method: o.method, headers: Object.fromEntries(o.requestHeaders.map((h) => [h.name, h.value])), body: b.subarray(o.offset, o.offset + o.length) });
-        if (!r.ok) throw new Error(`${f}: ${r.status}`);
-      }
-      await ask(`/v1/appScreenshots/${p.id}`, 'PATCH', { data: { type: 'appScreenshots', id: p.id, attributes: { uploaded: true, sourceFileChecksum: createHash('md5').update(b).digest('hex') } } });
-      ids.push(p.id);
-    }
-    await ask(`/v1/appScreenshotSets/${set.id}/relationships/appScreenshots`, 'PATCH', { data: ids.map((id) => ({ type: 'appScreenshots', id })) });
-    let at; for (let i = 0; i < 60; i++) { at = (await ask(`/v1/appScreenshotSets/${set.id}/appScreenshots?limit=50`)).data; if (at.every((p) => ['COMPLETE', 'FAILED'].includes(p.attributes.assetDeliveryState?.state))) break; await nap(5000); }
-    for (const p of at) { const st = p.attributes.assetDeliveryState; if (st?.state !== 'COMPLETE') bad++; console.log(kind, p.attributes.fileName, st?.state, `${p.attributes.imageAsset?.width}x${p.attributes.imageAsset?.height}`, (st?.errors || []).map((e) => `${e.code} ${e.description}`).join(' | ')); }
-    if (at.length !== files.length) bad++;
-  } catch (e) { bad++; console.log(`${kind}: ${String(e.message).slice(0, 900)}`); }
-}
-const v = (await ask('/v1/appStoreVersions/9dfd4f36-0037-4908-8c3b-e62b72c12d02')).data.attributes;
-show('the version', { version: v.versionString, state: v.appStoreState || v.appVersionState, release: v.releaseType });
-process.exit(bad ? 1 : 0);
+// Only looked at: which copies for the Mac are there (did number 2, whose sending was stopped, arrive?)
+const tell = async (what, f) => { try { show(what, await f()); } catch (e) { console.log(`${what}: ${String(e.message).slice(0, 500)}`); } };
+await tell('the Mac copies', async () => (await ask(`/v1/builds?filter[app]=${APP}&filter[preReleaseVersion.platform]=MAC_OS&limit=10`)).data.map((b) => [b.attributes.version, b.attributes.processingState, b.attributes.uploadedDate, b.attributes.usesNonExemptEncryption]));
+await tell('what is being sent', async () => (await ask(`/v1/apps/${APP}/buildUploads?limit=10&sort=-uploadedDate`)).data.map((b) => [b.attributes.platform, b.attributes.cfBundleShortVersionString, b.attributes.cfBundleVersion, b.attributes.state?.state, b.attributes.createdDate]));
