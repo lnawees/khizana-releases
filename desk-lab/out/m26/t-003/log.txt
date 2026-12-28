@@ -41,3 +41,8 @@ books: ["كتاب التجربة الأول 30", "كتاب التجربة الث
 pdf500: [200.3, "FAILED no answer from the page"]
 its two buttons: "FAILED no answer from the page"
 NOT THERE: [".dialog .savedline button", "افتح الملف"]
+in front: "Finder"
+NOT THERE: [".dialog .savedline button", "افتح المجلد"]
+in front: "Khizana"
+NOT THERE: [".dialog [data-act=\"expset\"][data-v=\"docx\"]", ""]
+NOT THERE: [".dialog [data-act=\"doexport\"]", ""]
