@@ -2,6 +2,7 @@
 //   node local.mjs <steps.mjs> [phone|pad|wide]      against a devserver on 8765 with «?ios»
 import { createRequire } from 'node:module';
 import path from 'node:path';
+import { pathToFileURL } from 'node:url';
 const { chromium } = createRequire(process.env.NODE_MODULES_AT || '/opt/node-tools/node_modules/')('playwright');
 import { steps } from './drive.mjs';
 
@@ -63,6 +64,6 @@ const { Device } = await import('./drive.mjs');
 for (const k of ['until', 'where', 'tapOn', 'pressOn']) Local.prototype[k] = Device.prototype[k];
 (await import('node:fs')).mkdirSync(process.env.OUT || '/tmp/lab-local', { recursive: true });
 const d = new Local();
-const m = await import(path.resolve(process.argv[2]));
+const m = await import(pathToFileURL(path.resolve(process.argv[2])));
 await steps(d, m.default(d));
 await b.close();
