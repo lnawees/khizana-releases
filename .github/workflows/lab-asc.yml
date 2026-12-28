@@ -1,0 +1,20 @@
+# The lab's: App Store Connect asked by its own API with the key kept here, as desk-lab/go/asc.mjs says. Never on main.
+name: lab-asc
+on:
+  push:
+    branches: [claude/project-thread-miel2a]
+    paths: [desk-lab/go/asc.mjs]
+permissions:
+  contents: read
+jobs:
+  ask:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: node desk-lab/go/asc.mjs
