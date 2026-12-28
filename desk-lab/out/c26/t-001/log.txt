@@ -65,3 +65,42 @@ real	21m52.195s
 user	0m21.465s
 sys	0m8.366s
 khizana e0af3a0 ANN-22: words let go or chosen anew right after «بحث» or «⋯» on an iPhone stay as the reader left them
+== newuser
+ok   the welcome: 1 (42518 ms)
+ok   the pages after it: {"n":5,"seen":[{"kick":"تعرّف على تطبيق خزانة","t":"مكتبة خزانة","lines":"تعرّف على تطبيق خزانة ١ من ٥ مكتبة خزانة تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفحها والبحث فيها من دون اتصال بالإنترنت. التالي ","pic":["img/guide/in_books-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"البحث","lines":"تعرّف على تطبيق خزانة ٢ من ٥ البحث ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. إمكانية ترتيب النتائج وتصفيتها حسب الحاجة. السابق التالي ","pic":["img/guide/in_search-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"القراءة والملاحظات","lines":"تعرّف على تطبيق خزانة ٣ من ٥ القراءة والملاحظات حدد النص عن طريق الضغط مطوّلًا، ومن ثمّ بإمكانك نسخ النص أو تظليله أو كتابة ملاحظة عليه أو البحث عنه. بإمكانك مراجعة ما ظللته أو كتبته من الملاحظات في صفحة (ملاحظاتي). السابق التالي ","pic":["img/guide/in_read-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"الأدوات العلمية","lines":"تعرّف على تطبيق خزانة ٤ من ٥ الأدوات العلمية أدوات تعين الباحث في بحثه، كمصحف القراءات والتفسير، وشرح المتون الحوزوية، والمعاجم اللغوية، وصفحة المصادر، والمطبعة. السابق التالي ","pic":["img/guide/in_tools-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"كتبي","lines":"تعرّف على تطبيق خزانة ٥ من ٥ كتبي كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. أضف كتابًا من ملفاتك ليبقى متاحًا لك في خزانة، أو من كتب مكتبة خزانة. السابق تم ","pic":["img/guide/in_mine-phone-day.webp",780]}]} (14449 ms)
+     asked: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
+Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
+ok   then: {"fresh":true,"dialog":"","tip":"","newest":[]} (5135 ms)
+all well
+memory: Khizana [1918]: 64-bit    Footprint: 110 MB (16384 bytes per page)     phys_footprint: 110 MB     phys_footprint_peak: 120 MB com.apple.WebKit.WebContent [2014]: 64-bit    Footprint: 124 MB (16384 bytes per page) 
+21:04:32.564 ["page began","http://127.0.0.1:9300/index.html","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1","402x714 screen 402x874 dpr 3 vv 1","visible","null"]
+21:07:24.448 ["resize","402x714"]
+21:07:24.631 ["resize","402x716"]
+21:07:24.705 ["resize","402x726"]
+21:07:24.790 ["resize","402x724"]
+21:07:24.879 ["resize","402x720"]
+21:07:25.059 ["resize","402x727"]
+21:07:25.060 ["resize","402x721"]
+21:07:25.060 ["resize","402x723"]
+21:07:25.207 ["resize","402x754"]
+21:07:28.586 ["resize","402x714"]
+21:07:36.003 ["resize","402x715"]
+21:07:36.161 ["resize","402x717"]
+21:07:36.186 ["resize","402x719"]
+21:07:36.186 ["resize","402x720"]
+21:07:36.194 ["resize","402x721"]
+21:07:36.224 ["resize","402x723"]
+21:07:36.226 ["resize","402x727"]
+21:07:36.803 ["resize","402x754"]
+21:07:40.668 ["resize","402x714"]
+21:07:48.220 ["resize","402x714"]
+21:07:48.324 ["resize","402x718"]
+21:07:48.514 ["resize","402x727"]
+21:07:48.526 ["resize","402x722"]
+21:07:48.528 ["resize","402x724"]
+21:07:48.532 ["resize","402x725"]
+21:07:49.090 ["resize","402x754"]
+21:30:12.296 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+21:30:34.632 ["resize","402x504"]
+21:30:37.060 ["resize","402x778"]
+== rest
