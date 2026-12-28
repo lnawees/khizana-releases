@@ -49,3 +49,5 @@ online.sqlite
 online.sqlite-shm
 online.sqlite-wal
 == sel
+ok   the app: [820,1123,3,"touchsel android ios phone fixed bover mbars"] (19208 ms)
+ok   a word held: {"word":"مقامين","n":6,"s":"مقامين","first":[400,450,484],"last":[348,450,484],"step":"first","keys":"copy,hl,note,find,more","bar":[213,398,534,440],"gap":10,"out":false,"mbars":false,"size":"820x1123","w":{"ms":3448,"frames":165,"gap":[264,1581],"late":6,"down":411,"up":1321,"len":[[0,0],[1009,6]],"empty":0,"back":0,"bar":[[0,""],[1317,"first 213,398"]],"under":0,"mbars":[[0,0]],"ev":["touchstart@411/1","contextmenu@914","touchend@1321"]}} (8481 ms)
