@@ -1,0 +1,22 @@
+name: word-try
+on:
+  push:
+    branches: [claude/project-thread-jzrsoq]
+permissions:
+  contents: read
+jobs:
+  try:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: claude/project-thread-jzrsoq
+          token: ${{ secrets.SOURCE_TOKEN }}
+          persist-credentials: false
+          sparse-checkout: |
+            app/src-tauri/src/word
+            tools/word
+      - shell: cmd
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools/word/try.ps1
