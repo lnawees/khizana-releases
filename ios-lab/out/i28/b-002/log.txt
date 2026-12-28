@@ -69,3 +69,12 @@ ok   «تم», the first page: ["(folders)",0] (3576 ms)
 FAIL a book of the library, words held in it: waited 6000 ms: return !!document.querySelector('.selbar button')
 FAIL «إلى ملاحظة», a new note in his folder: not there: .selbar [data-v="tonote"] «»
 FAIL a highlight, in «الكل» drawn aside: its buttons; then thrown away: not there: .ntrow.sw-e .nh-del, .ntrow.sw-e [data-act="notedelete"] «حذف»
+FAIL as it was: not there: [data-act=drawer] «»
+10 failed
+memory: Khizana [90300]: 64-bit    Footprint: 112 MB (4096 bytes per page)     phys_footprint: 112 MB     phys_footprint_peak: 113 MB com.apple.WebKit.WebContent [90522]: 64-bit    Footprint: 96 MB (4096 bytes per page) 
+05:09:42.720 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+05:10:22.671 ["resize","820x811"]
+05:10:30.156 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+05:10:30.936 ["warn","[TAURI] Couldn't find callback id 8364581. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+05:10:30.969 ["warn","[TAURI] Couldn't find callback id 1359180697. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+phone: iPhone 17  9B6F560B-8E6C-40E7-BE2F-A28DFCD9B041
