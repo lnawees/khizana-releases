@@ -5,3 +5,5 @@ ok   the foot of the first passage: the line under it: [[2,2],["أقوال في 
 ok   the head of the first passage: the line over it: [[1,1],["أقوال في المسألة","قبل","«»","بين","«»",""]] (3232 ms)
 ok   far under everything: the last line: [5,["أقوال في المسألة","قبل","«»","بين","«»","تحت"]] (16744 ms)
 FAIL a press in the words of a line: there: {"p":[749.208984375,251.59375],"at":3,"l":["أقوال في المسألة","قبل","«»","بين","«»","تحت"]}
+ok   Backspace beside a passage: it is chosen first, then goes; undo brings it back: [2,[0,["أقوال في المسألة","قبل","«»","بين القوليتحت"]]] (142069 ms)
+ok   «تم», the first page: ["(folders)",2] (2864 ms)
