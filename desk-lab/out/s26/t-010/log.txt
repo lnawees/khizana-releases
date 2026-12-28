@@ -6,3 +6,11 @@ memory: Khizana [27303]: 64-bit    Footprint: 70 MB (16384 bytes per page)     p
 ok   opened once: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":10156,"top":3164,"h":19215,"ch":1123,"first":-3114,"trace":["1:3275,19104,0,10,111,4","35:5590,21640,4,5,5600,4","137:5590,21640,4,10,5600,4","172:5590,21640,2,10,3902,4","246:5590,21640,0,10,2426,4","450:3164,19215,0,10,0,4"],"later":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":10156,"top":3164,"h":19215,"ch":1123,"first":-3114}} (12591 ms)
 all well
 memory: Khizana [28120]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 75 MB com.apple.WebKit.WebContent [28134]: 64-bit    Footprint: 99 MB (16384 bytes per page) 
+== blank1
+ok   opened once: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"trace":["122:5590,21640,4,5,5600,4","195:5590,21640,4,10,5600,4","253:5590,21566,2,10,3865,4","353:5590,21566,0,10,2204,4","402:5590,21492,0,10,2204,4","479:5590,21492,0,10,2315,4","570:3275,19178,0,10,0,4","643:3275,19178,0,10,111,4","717:3275,19141,0,10,111,4","766:3164,19030,0,10,0,4","795:3164,18993,0,10,0,4"],"later":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114}} (16382 ms)
+all well
+memory: Khizana [29163]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [29177]: 64-bit    Footprint: 106 MB (16384 bytes per page) 
+== blank1
+ok   opened once: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":10156,"top":3164,"h":19215,"ch":1123,"first":-3114,"trace":["0:5590,21418,2,10,3902,4","204:5590,21640,4,10,5600,4","300:5590,21640,2,10,3902,4","370:5590,21640,0,10,2204,4","467:5590,21640,0,10,2315,4","543:5590,21640,0,10,2426,4","590:3164,19215,0,10,0,4"],"later":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":10156,"top":3164,"h":19215,"ch":1123,"first":-3114}} (12409 ms)
+all well
+memory: Khizana [30120]: 64-bit    Footprint: 58 MB (16384 bytes per page)     phys_footprint: 58 MB     phys_footprint_peak: 74 MB com.apple.WebKit.WebContent [30138]: 64-bit    Footprint: 95 MB (16384 bytes per page) 
