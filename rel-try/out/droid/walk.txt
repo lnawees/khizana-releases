@@ -9,62 +9,7 @@ data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
 Failed to write while dumping service activity: Broken pipe
 Failed to write while dumping service activity: Broken pipe
-20:38:42 ok   a new user: the welcome, five pages, nothing new: {"head":"تعرّف على تطبيق خزانة","n":5,"before":"topResumedActivity=ActivityRecord{a9143de u0 org.khizanalibrary.app.test/.MainActivity t8}","after":"topResumedActivity=ActivityRecord{88999ae u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t8}"} (39871 ms)
-20:38:44 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"232","stackTrace":{"callFrames":[{"functionName":"","scriptId":"232","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"59750290614
-20:38:46 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"232","stackTrace":{"callFrames":[{"functionName":"","scriptId":"232","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"59750290614
-/tmp/book.txt: 1 file pushed, 0 skipped. 25.0 MB/s (1072851 bytes in 0.041s)
-20:38:48 ok   a long book added: 1 (5404 ms)
-20:38:54 FAIL held and drawn at once: down, slow: Error: {"words":1,"t":"","s":{"words":0,"screen":[412,842],"reader":"touchsel android phone fixed bover mbars"}}
-    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
-    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:45:286
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:45:106
-20:38:58 FAIL held and drawn at once: down, quick: Error: {"words":1,"t":"","s":{"words":0,"screen":[412,842],"reader":"touchsel android phone fixed bover mbars"}}
-    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
-    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:45:286
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:45:106
-20:39:02 FAIL held and drawn at once: up: Error: {"words":1,"t":"","s":{"words":0,"screen":[412,842],"reader":"touchsel android phone fixed bover mbars"}}
-    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
-    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:45:286
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:45:106
-20:39:18 FAIL highlighted, the red line, the bar in its place: Error: not on the page: .selbar [data-v="hl"] «» (waited 12000 ms: const e = [...document.querySelectorAll(".s)
-    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:493
-    at async press (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:13)
-    at async tap (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:21:30)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:46:142
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/khiza
-20:39:33 FAIL ⋯ a small list: Error: not on the page: .selbar button:last-of-type «» (waited 12000 ms: const e = [...document.querySelectorAll(".s)
-    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:493
-    at async press (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:13)
-    at async tap (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:21:30)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:60
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/
-20:39:34 FAIL in the footnotes: Error: no such word
-    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
-    at hold (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:20:53)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:48:46
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:48:1
-20:39:48 FAIL a note over the keyboard: Error: not on the page: .selbar [data-v="note"] «» (waited 12000 ms: const e = [...document.querySelectorAll(".s)
-    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:493
-    at async press (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:13)
-    at async tap (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:21:30)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:49:70
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
-    at async file:///home/runner/work/khiz
-20:39:53 ok   scrolled: no bars; a tap: the bars: {"a":"touchsel android phone fixed bover","b":"touchsel android phone fixed bover mbars"} (4402 ms)
-/data/local/tmp/kz/out.pdf: 1 file pulled, 0 skipped. 101.8 MB/s (950535 bytes in 0.009s)
-20:39:55 ok   560 pages as a PDF: {"s":1.529,"b":"كتاب التجربة","bytes":950535} (1599 ms)
-Failed to write while dumping service activity: Broken pipe
-20:40:11 ok   the export window, saved by the phone: topResumedActivity=ActivityRecord{64f2842 u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity t8} (16656 ms)
-20:40:25 ok   the library, a cover: {"dialog":"book","win":"dialog bookdlg","view":"online"} (13218 ms)
-20:40:28 ok   منية الطالبين: its فهرس online: [177,205,235] (3944 ms)
-20:40:34 ok   tools (3331 ms)
-20:40:37 ok   notes (2900 ms)
+20:51:50 ok   a new user: the welcome, five pages, nothing new: {"head":"تعرّف على تطبيق خزانة","n":5,"before":"topResumedActivity=ActivityRecord{34a18a4 u0 org.khizanalibrary.app.test/.MainActivity t8}","after":"topResumedActivity=ActivityRecord{ed2c5ec u0 com.google.android.permissioncontroller/com.android.permissioncontroller.permission.ui.GrantPermissionsActivity t8}"} (33985 ms)
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -73,5 +18,71 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-20:40:46 ok   opened again: where it was, and no error:  (9377 ms)
-20:40:46 ok   memory: TOTAL PSS:   121023            TOTAL RSS:   291120      TOTAL SWAP (KB):        0 (316 ms)
+/tmp/book.txt: 1 file pushed, 0 skipped. 28.1 MB/s (1072851 bytes in 0.036s)
+20:52:03 ok   a long book added: 1 (13333 ms)
+20:52:08 FAIL one word held: Error: {"bar":"","e":[],"f":"mCurrentFocus=Window{ee785e9 u0 org.khizanalibrary.app.test/org.khizanalibrary.app.test.MainActivity}\n  mFocusedApp=ActivityRecord{661f6a3 u0 org.khizanalibrary.app.test/.MainActivity t9}"}
+    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:46:121
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:46:1
+20:52:11 FAIL held and drawn at once: down, slow: Error: {"words":1,"t":"","s":{"words":0,"screen":[412,842],"reader":"touchsel android phone fixed bover mbars"}}
+    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:286
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:106
+20:52:14 FAIL held and drawn at once: down, quick: Error: {"words":1,"t":"","s":{"words":0,"screen":[412,842],"reader":"touchsel android phone fixed bover mbars"}}
+    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:286
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:106
+20:52:17 FAIL held and drawn at once: up: Error: {"words":1,"t":"","s":{"words":0,"screen":[412,842],"reader":"touchsel android phone fixed bover mbars"}}
+    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:286
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:47:106
+20:52:32 FAIL highlighted, the red line, the bar in its place: Error: not on the page: .selbar [data-v="hl"] «» (waited 12000 ms: const e = [...document.querySelectorAll(".s)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:493
+    at async press (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:13)
+    at async tap (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:21:30)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:48:142
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khiza
+20:52:46 FAIL ⋯ a small list: Error: not on the page: .selbar button:last-of-type «» (waited 12000 ms: const e = [...document.querySelectorAll(".s)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:493
+    at async press (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:13)
+    at async tap (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:21:30)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:49:60
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/
+20:52:46 FAIL in the footnotes: Error: no such word
+    at must (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:10:42)
+    at hold (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:20:53)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:50:46
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:50:1
+20:53:01 FAIL a note over the keyboard: Error: not on the page: .selbar [data-v="note"] «» (waited 12000 ms: const e = [...document.querySelectorAll(".s)
+    at file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:493
+    at async press (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:77:13)
+    at async tap (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:21:30)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/walk.mjs:51:70
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/rel-try/droid/droid.mjs:13:80)
+    at async file:///home/runner/work/khiz
+20:53:05 ok   scrolled: no bars; a tap: the bars: {"a":"touchsel android phone fixed bover","b":"touchsel android phone fixed bover mbars"} (3850 ms)
+/data/local/tmp/kz/out.pdf: 1 file pulled, 0 skipped. 179.5 MB/s (951114 bytes in 0.005s)
+20:53:05 ok   560 pages as a PDF: {"s":0.768,"b":"كتاب التجربة","bytes":951114} (804 ms)
+Failed to write while dumping service activity: Broken pipe
+20:53:21 ok   the export window, saved by the phone: topResumedActivity=ActivityRecord{759a83f u0 com.google.android.documentsui/com.android.documentsui.picker.PickActivity t9} (15375 ms)
+20:53:31 ok   the library, a cover: {"dialog":"book","win":"dialog bookdlg","view":"online"} (9881 ms)
+20:53:34 ok   منية الطالبين: its فهرس online: [177,205,235] (3537 ms)
+20:53:39 ok   tools (2948 ms)
+20:53:42 ok   notes (2678 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+20:53:49 ok   opened again: where it was, and no error:  (7822 ms)
+20:53:49 ok   memory: TOTAL PSS:   151114            TOTAL RSS:   319788       TOTAL SWAP PSS:        7 (96 ms)
