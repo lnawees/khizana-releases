@@ -10,3 +10,10 @@ r  staff  464518 Dec 28 21:32 /Users/runn
 saved-5.pdf كتاب في ثلاثة أجزاء - الجزء الأول.pdf
 r  staff  467604 Dec 28 21:32 /Users/runn
 saved-6.pdf كتاب في ثلاثة أجزاء - الجزء الثاني.pdf
+== sign
+ok   the app: [true,3] (13222 ms)
+ok   «كتبي» or «الكتب», an answer that is late: {"sign":[],"ipc":16,"view":"online"} (9012 ms)
+ok   a cover, an answer that is late: {"sign":[],"ipc":21,"view":"online"} (7258 ms)
+ok   «تصفّح الكتاب», an answer that is late: {"sign":[],"ipc":37,"view":"reader"} (7214 ms)
+all well
+memory: Khizana [43812]: 64-bit    Footprint: 82 MB (16384 bytes per page)     phys_footprint: 82 MB     phys_footprint_peak: 107 MB com.apple.WebKit.WebContent [43980]: 64-bit    Footprint: 133 MB (16384 bytes per page) 
