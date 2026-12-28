@@ -1,0 +1,121 @@
+Timestamp               Ty Process[PID:TID]
+2026-12-28 19:54:53.595 E  Khizana[48291:2118c] (WebKit) WebContent[48331] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 19:54:53.595 E  Khizana[48291:2118c] (WebKit) WebContent[48331] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 19:54:58.757 F  Khizana[48291:21283] [com.apple.hiservices:HIExceptions] FAULT: NSXPCSpellServerTimeoutException: <private>; (user info absent)
+2026-12-28 19:55:06.319 E  Khizana[48771:217db] (WebKit) WebContent[48782] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 19:55:06.319 E  Khizana[48771:217db] (WebKit) WebContent[48782] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 19:55:12.168 E  Khizana[49091:21b6f] (WebKit) WebContent[49125] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 19:55:12.168 E  Khizana[49091:21b6f] (WebKit) WebContent[49125] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:00:50.013 E  Khizana[59833:284b9] (WebKit) WebContent[59843] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:00:50.013 E  Khizana[59833:284b9] (WebKit) WebContent[59843] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:01:16.985 E  Khizana[60591:28d8d] (WebKit) WebContent[60602] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:01:16.985 E  Khizana[60591:28d8d] (WebKit) WebContent[60602] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:01:22.456 E  Khizana[60749:28fad] (WebKit) WebContent[60804] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:01:22.456 E  Khizana[60749:28fad] (WebKit) WebContent[60804] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:03:32.378 E  Khizana[60749:28fad] [com.apple.AppKit:OpenSavePanels] Advance to configuration phase semaphore timed out.
+(
+	0   CoreFoundation                      0x00007ff81a478f62 __exceptionPreprocess + 241
+	1   libobjc.A.dylib                     0x00007ff819efa032 objc_exception_throw + 62
+	2   Foundation                          0x00007ff81b73ebe6 -[NSAssertionHandler handleFailureInMethod:object:file:lineNumber:description:] + 362
+	3   AppKit                              0x00007ff81f32e45a -[NSSavePanel _initBridgeAndStuff] + 1977
+	4   AppKit                              0x00007ff81f32f26f -[NSSavePanel initWithContentRect:styleMask:backing:defer:] + 407
+	5   AppKit                              0x00007ff81e55864e -[NSPanel init] + 69
+	6   AppKit                              0x00007ff81f32f0bb -[NSSavePanel init] + 84
+	7   AppKit                              0x00007ff81f33a572 +[NSSavePanel(NSSavePanelPrivate) _createPanel:] + 169
+	8   Khizana                             0x0000000107251eda Khizana + 5598938
+	9   Khizana                             0x000000010713eb4a Khizana + 4471626
+	10  Khizana                             0x000000010713b125 Khizana + 4456741
+	11  Khizana                             0x0000000107137bd8 Khizana + 4443096
+	12  Khizana                             0x000000010714649c Khizana + 4502684
+	13  Khizana                             0x00000001070b6113 Khizana + 3911955
+	14  Khizana                             0x0000000107086e97 Khizana + 3718807
+	15  Khizana                             0x00000001070ac374 Khizana + 3871604
+	16  Khizana                             0x00000001070bcd93 Khizana + 3939731
+	17  Khizana                             0x00000001071f1e6e Khizana + 5205614
+	18  Khizana                             0x00000001071f864a Khizana + 5232202
+	19  CoreFoundation                      0x00007ff81a40da92 __CFRUNLOOP_IS_CALLING_OUT_TO_AN_OBSERVER_CALLBACK_FUNCTION__ + 23
+	20  CoreFoundation                      0x00007ff81a40d9b6 __CFRunLoopDoObservers + 563
+	21  CoreFoundation                      0x00007ff81a40d046 __CFRunLoopRun + 1080
+	22  CoreFoundation                      0x00007ff81a4d5367 _CFRunLoopRunSpecificWithOptions + 496
+	23  HIToolbox                           0x00007ff827166b8b RunCurrentEventLoopInMode + 283
+	24  HIToolbox                           0x00007ff827169c4d ReceiveNextEventCommon + 599
+	25  HIToolbox                           0x00007ff8272f20ca _BlockUntilNextEventMatchingListInMode + 37
+	26  AppKit                              0x00007ff81e99bf94 _DPSBlockUntilNextEventMatchingListInMode + 172
+	27  AppKit                              0x00007ff81e2919c5 _DPSNextEvent + 800
+	28  AppKit                              0x00007ff81ef3fe7b -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:] + 1265
+	29  AppKit                              0x00007ff81ef3f951 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:] + 67
+	30  AppKit                              0x00007ff81e28285c -[NSApplication run] + 472
+	31  Khizana                             0x0000000107094707 Khizana + 3774215
+	32  Khizana                             0x00000001070aa66f Khizana + 3864175
+	33  Khizana                             0x0000000106f3bada Khizana + 2362074
+	34  Khizana                             0x0000000106cfc6a6 Khizana + 5798
+	35  Khizana                             0x0000000106cfc68c Khizana + 5772
+	36  Khizana                             0x00000001084e4745 Khizana + 25073477
+	37  Khizana                             0x0000000106cfc6ec Khizana + 5868
+	38  dyld                                0x00007ff819f6d1d8 start + 3240
+)
+2026-12-28 20:03:32.393 F  Khizana[60749:28fad] [com.apple.hiservices:HIExceptions] FAULT: NSInternalInconsistencyException: <private>; <private>
+2026-12-28 20:07:02.772 E  Khizana[71896:2f279] (WebKit) WebContent[71900] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+2026-12-28 20:07:02.772 E  Khizana[71896:2f279] (WebKit) WebContent[71900] networkd_settings_read_from_file_locked Sandbox is preventing this process from reading networkd settings file at "/Library/Preferences/com.apple.networkd.plist", please add an exceptio
+--- now
+71896 Khizana
+Call graph:
+    1502 Thread_193145   DispatchQueue_1: com.apple.main-thread  (serial)
+    + 1502 start  (in dyld) + 3240  [0x7ff819f6d1d8]
+    +   1502 ???  (in Khizana)  load address 0x1030d4000 + 0x16ec  [0x1030d56ec]
+    +     1502 ???  (in Khizana)  load address 0x1030d4000 + 0x17e9745  [0x1048bd745]
+    +       1502 ???  (in Khizana)  load address 0x1030d4000 + 0x168c  [0x1030d568c]
+    +         1502 ???  (in Khizana)  load address 0x1030d4000 + 0x16a6  [0x1030d56a6]
+    +           1502 ???  (in Khizana)  load address 0x1030d4000 + 0x240ada  [0x103314ada]
+    +             1502 ???  (in Khizana)  load address 0x1030d4000 + 0x3af66f  [0x10348366f]
+    +               1502 ???  (in Khizana)  load address 0x1030d4000 + 0x399707  [0x10346d707]
+    +                 1502 -[NSApplication run]  (in AppKit) + 472  [0x7ff81e28285c]
+    +                   1502 -[NSApplication(NSEventRouting) nextEventMatchingMask:untilDate:inMode:dequeue:]  (in AppKit) + 67  [0x7ff81ef3f951]
+    +                     1502 -[NSApplication(NSEventRouting) _nextEventMatchingEventMask:untilDate:inMode:dequeue:]  (in AppKit) + 1265  [0x7ff81ef3fe7b]
+    +                       1502 _DPSNextEvent  (in AppKit) + 800  [0x7ff81e2919c5]
+    +                         1502 _DPSBlockUntilNextEventMatchingListInMode  (in AppKit) + 172  [0x7ff81e99bf94]
+    +                           1502 _BlockUntilNextEventMatchingListInMode  (in HIToolbox) + 37  [0x7ff8272f20ca]
+    +                             1502 ReceiveNextEventCommon  (in HIToolbox) + 599  [0x7ff827169c4d]
+    +                               1502 RunCurrentEventLoopInMode  (in HIToolbox) + 283  [0x7ff827166b8b]
+    +                                 1502 _CFRunLoopRunSpecificWithOptions  (in CoreFoundation) + 496  [0x7ff81a4d5367]
+    +                                   1501 __CFRunLoopRun  (in CoreFoundation) + 1354  [0x7ff81a40d158]
+    +                                   ! 1501 __CFRunLoopServiceMachPort  (in CoreFoundation) + 145  [0x7ff81a40e6bf]
+    +                                   !   1501 mach_msg  (in libsystem_kernel.dylib) + 19  [0x7ff81a30ee56]
+    +                                   !     1501 mach_msg_overwrite  (in libsystem_kernel.dylib) + 586  [0x7ff81a315b66]
+    +                                   !       1501 mach_msg2_internal  (in libsystem_kernel.dylib) + 83  [0x7ff81a31cf57]
+    +                                   !         1501 mach_msg2_trap  (in libsystem_kernel.dylib) + 10  [0x7ff81a30eb4e]
+    +                                   1 __CFRunLoopRun  (in CoreFoundation) + 916  [0x7ff81a40cfa2]
+    +                                     1 __CFRunLoopDoSources0  (in CoreFoundation) + 203  [0x7ff81a40e2ea]
+    +                                       1 __CFRunLoopDoSource0  (in CoreFoundation) + 157  [0x7ff81a40e52a]
+    +                                         1 __CFRUNLOOP_IS_CALLING_OUT_TO_A_SOURCE0_PERFORM_FUNCTION__  (in CoreFoundation) + 17  [0x7ff81a40e588]
+    +                                           1 WTF::RunLoop::performWork(void*)  (in JavaScriptCore) + 26  [0x7ff91a3f732a]
+    +                                             1 WTF::RunLoop::performWork()  (in JavaScriptCore) + 473  [0x7ff91a3f5a29]
+    +                                               1 IPC::Connection::dispatchIncomingMessages()  (in WebKit) + 535  [0x7ff924460a07]
+    +                                                 1 IPC::Connection::dispatchMessage(WTF::UniqueRef<IPC::Decoder>)  (in WebKit) + 297  [0x7ff92446039f]
+    +                                                   1 WebKit::WebProcessProxy::didReceiveMessage(IPC::Connection&, IPC::Decoder&)  (in WebKit) + 1162  [0x7ff92397172a]
+    +                                                     1 WebKit::WebProcessProxy::dispatchMessage(IPC::Connection&, IPC::Decoder&)  (in WebKit) + 32  [0x7ff923f3a864]
+    +                                                       1 IPC::MessageReceiverMap::dispatchMessage(IPC::Connection&, IPC::Decoder&)  (in WebKit) + 344  [0x7ff924489b44]
+    +                                                         1 WebKit::WebPageProxy::didReceiveMessage(IPC::Connection&, IPC::Decoder&)  (in WebKit) + 5706  [0x7ff9238f0494]
+    +                                                           1 WebKit::WebPageProxy::startNetworkRequestsForPageLoadTiming(WTF::ObjectIdentifierGeneric<WebCore::FrameIdentifierType, WTF::
+    +                                                             1 WTF::RunLoop::TimerBase::stop()  (in JavaScriptCore) + 23  [0x7ff91a3f78e7]
+    +                                                               1 CFRunLoopTimerInvalidate  (in CoreFoundation) + 369  [0x7ff81a4264b3]
+    +                                                                 1 CFRunLoopRemoveTimer  (in CoreFoundation) + 140  [0x7ff81a426605]
+    +                                                                   1 __CFRunLoopCopyMode  (in CoreFoundation) + 166  [0x7ff81a4d4ea3]
+    +                                                                     1 CFSetGetValue  (in CoreFoundation) + 119  [0x7ff81a3d25f9]
+    +                                                                       1 CFBasicHashFindBucket  (in CoreFoundation) + 76  [0x7ff81a3985d4]
+    +                                                                         1 ___CFBasicHashFindBucket_Linear  (in CoreFoundation) + 325  [0x7ff81a5369f9]
+    +                                                                           1 CFEqual  (in CoreFoundation) + 54  [0x7ff81a3998ea]
+    1502 Thread_193171   DispatchQueue_394: com.apple.sharekit.builtin-services-helper.work-queue  (serial)
+    + 1502 start_wqthread  (in libsystem_pthread.dylib) + 15  [0x7ff81a34e81b]
+    +   1502 _pthread_wqthread  (in libsystem_pthread.dylib) + 298  [0x7ff81a34f81f]
+    +     1502 _dispatch_workloop_worker_thread  (in libdispatch.dylib) + 867  [0x7ff81a1a93b5]
+    +       1502 _dispatch_root_queue_drain_deferred_wlh  (in libdispatch.dylib) + 275  [0x7ff81a1a99f3]
+    +         1502 _dispatch_lane_invoke  (in libdispatch.dylib) + 382  [0x7ff81a1a0c45]
+    +           1502 _dispatch_lane_serial_drain  (in libdispatch.dylib) + 775  [0x7ff81a1a01f7]
+    +             1502 _dispatch_client_callout  (in libdispatch.dylib) + 6  [0x7ff81a1af8b2]
+    +               1502 _dispatch_call_block_and_release  (in libdispatch.dylib) + 12  [0x7ff81a199616]
+    +                 1502 +[SHKBuiltInSharingServicesHelper builtInSharingServicesOnQueueForItems:completion:]  (in ShareKit) + 463  [0x7ff930677992]
+    +                   1502 -[SHKSharePlaySharingService init]  (in ShareKit) + 239  [0x7ff930679b26]
+    +                     1502 +[SHKSharingService _sharesheetIconWithType:]  (in ShareKit) + 354  [0x7ff930698f58]
+    +                       1502 -[ISIcon prepareImageForDescriptor:]  (in IconServices) + 264  [0x7ff82bf5c8af]
+    +                         1502 -[ISConcreteIcon _prepareImagesForImageDescriptors:]  (in IconServices) + 2305  [0x7ff82bf7b3e4]
