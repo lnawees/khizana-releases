@@ -75,3 +75,8 @@ ok   sharh: highlighted: {"n":0,"s":"","step":"mark","keys":"colour,colour,colou
 ok   sharh: a note: {"w":null,"open":false,"s":{"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}} (10836 ms)
 ok   «الأدعية»: 1 (3887 ms)
 ok   dua: held: {"word":"أصحابه","n":6,"s":"أصحابه","first":[215,314,338],"last":[176,314,338],"step":"first","keys":"copy,hl,note,find,more","bar":[35,262,356,304],"gap":10,"out":false,"mbars":false,"size":"402x778","w":{"ms":3291,"frames":167,"gap":[357,399],"late":3,"down":820,"up":1727,"len":[[0,0],[1334,6]],"empty":0,"back":0,"bar":[[0,""],[1806,"first 35,262"]],"under":0,"mbars":[[0,0]],"ev":["touchstart@820/1","contextmenu@1322","touchend@1727"]}} (4457 ms)
+ok   dua: drawn over four lines: {"from":6,"to":0,"s":"","step":"","gap":null,"out":null,"mbars":false,"w":{"ms":6588,"frames":291,"gap":[356,359],"late":10,"down":3283,"up":4974,"len":[[0,6],[5021,0]],"empty":0,"back":0,"bar":[[0,"first 35,262"],[5021,""]],"under":94,"mbars":[[0,0]],"ev":["touchstart@3283/1","touchend@4974","click@5016"]}} (7030 ms)
+FAIL dua: its beginning drawn, waiting on the way: nothing chosen
+FAIL dua: «⋯»: no «more» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+ok   dua: copied: {"same":true,"a":{"n":0,"s":"","step":"copied","keys":"ref","bar":[116,237,279,279],"gap":null,"out":false,"mbars":false,"size":"402x778"}} (7060 ms)
+ok   dua: highlighted: {"n":0,"s":"","step":"mark","keys":"colour,colour,colour,colour,colour,marknote,unmark","bar":[41,312,329,354],"gap":null,"out":false,"mbars":false,"size":"402x778"} (8373 ms)
