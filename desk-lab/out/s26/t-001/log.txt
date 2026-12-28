@@ -31,3 +31,5 @@ all well
 memory: Khizana [53975]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 123 MB com.apple.WebKit.WebContent [54524]: 64-bit    Footprint: 169 MB (16384 bytes per page) 
 == selmore
 ok   the book: 1 (92120 ms)
+ok   held and drawn down slowly: {"word":"مطلقا","n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778","w":{"ms":7525,"frames":335,"gap":[390,3352],"late":9,"down":3677,"up":5843,"len":[[0,0]],"empty":88,"back":0,"bar":[[0,""]],"under":0,"mbars":[[0,0]],"ev":["touchstart@3677/1","touchend@5843"]}} (32747 ms)
+ok   drawn down quickly: {"word":"المعتبرة","n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778","w":{"ms":5515,"frames":244,"gap":[308,432],"late":7,"down":2907,"up":3942,"len":[[0,0]],"empty":20,"back":0,"bar":[[0,""]],"under":0,"mbars":[[0,0]],"ev":["touchstart@2907/1","touchend@3942"]}} (10650 ms)
