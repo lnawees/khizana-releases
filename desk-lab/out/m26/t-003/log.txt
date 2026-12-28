@@ -52,3 +52,7 @@ table: [200.2, "FAILED Cannot access 'S' before initialization. @"]
 NOT THERE: [".dialog [data-act=\"expeach\"][data-v=\"each\"]", ""]
 NOT THERE: [".dialog [data-act=\"doexport\"]", ""]
 each: [200.2, "FAILED Cannot access 'S' before initialization. @"]
+minya: "FAILED Cannot access 'store' before initialization. module code@tauri://localhost/js/toollook.js:30:18"
+minya: "FAILED Cannot access 'S' before initialization. @"
+minya: "FAILED Cannot access 'S' before initialization. @"
+/Users/runner/work/_temp/lab/bin/t-003/run.sh: line 6: 61166 Terminated: 15          python3 "$TOOLS/mac/rest.py" rest
