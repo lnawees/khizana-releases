@@ -77,10 +77,11 @@ export class Device {
   /** Two quick taps as the system's own tests make them, at a person's pace (two taps of `fingers` come 2 to 16 ms apart, whatever pause is asked). */
   dtap(x, y) { return this.ask('POST', `${this.s}/wda/doubleTap`, { x: x + this.off.x, y: y + this.off.y }); }
   press(x, y, ms) { return this.fingers([this.at(x, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: ms }, { type: 'pointerUp', button: 0 }]); }
-  /** points: [[x, y, ms], …]: the finger goes down at the first, passes by each in its time, and leaves at the last after `rest` ms. */
+  /** points: [[x, y, ms], …]: the finger goes down at the first, passes by each in its time, and leaves at the last after `rest` ms.
+   *  (a pause between two places is no rest: the system's finger goes evenly from the one to the other all that time; it rests by «going» to where it is) */
   draw(points, rest = 0, first = 20) {
     const [a, ...b] = points;
-    return this.fingers([this.at(a[0], a[1]), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: first }, ...b.map(([x, y, ms]) => this.at(x, y, ms)), ...(rest ? [{ type: 'pause', duration: rest }] : []), { type: 'pointerUp', button: 0 }]);
+    return this.fingers([this.at(a[0], a[1]), { type: 'pointerDown', button: 0 }, ...(first > 100 ? [this.at(a[0], a[1], first)] : [{ type: 'pause', duration: first }]), ...b.map(([x, y, ms]) => this.at(x, y, ms)), ...(rest ? [{ type: 'pause', duration: rest }] : []), { type: 'pointerUp', button: 0 }]);
   }
   pinch(x, y, from, to, ms = 400) {
     const one = (s) => [this.at(x + s * from, y), { type: 'pointerDown', button: 0 }, { type: 'pause', duration: 30 }, this.at(x + s * to, y, ms), { type: 'pause', duration: 60 }, { type: 'pointerUp', button: 0 }];
