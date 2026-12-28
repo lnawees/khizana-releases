@@ -42,3 +42,14 @@ memory: Khizana [50283]: 64-bit    Footprint: 77 MB (16384 bytes per page)     p
 real	0m47.991s
 user	0m0.186s
 sys	0m0.202s
+    "ready" : true
+  },
+  "sessionId" : null
+}
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=3):
+Simulator device failed to terminate org.khizanalibrary.app.
+found nothing to terminate
+Underlying error (domain=NSPOSIXErrorDomain, code=3):
+	The request to terminate "org.khizanalibrary.app" failed. found nothing to terminate
+	found nothing to terminate
+== sel
