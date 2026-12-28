@@ -8,3 +8,29 @@ Device already booted, nothing to do.
 real	0m0.371s
 user	0m0.133s
 sys	0m0.127s
+ 5:09  up  1:15, 1 user, load averages: 11.98 37.30 81.04
+com.facebook.WebDriverAgentRunner.xctrunner: 89457
+{
+  "value" : {
+    "build" : {
+      "version" : "17.7.3",
+      "time" : "Dec 28 2026 04:00:17",
+      "productBundleIdentifier" : "com.facebook.WebDriverAgentRunner"
+    },
+    "os" : {
+      "testmanagerdVersion" : 65535,
+      "name" : "iPadOS",
+      "sdkVersion" : "26.2",
+      "version" : "26.2"
+    },
+    "device" : "ipad",
+    "ios" : {
+      "simulatorVersion" : "26.2",
+      "ip" : "192.168.64.7"
+    },
+    "message" : "WebDriverAgent is ready to accept commands",
+    "state" : "success",
+    "ready" : true
+  },
+  "sessionId" : null
+}
