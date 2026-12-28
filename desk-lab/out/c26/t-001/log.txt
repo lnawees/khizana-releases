@@ -17,3 +17,46 @@ sys	0m0.269s
 }
 Note: No display specified. Defaulting to display: A9AC6B9F-60C6-414D-952C-F47B975E3A24 (screenID: 1, name: LCD)
 Wrote screenshot to: /Users/runner/work/_temp/lab/out/t-001/safari.jpg
+== plain
+ok   the page: [402,714,"Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) Apple"] (12617 ms)
+FAIL the end, 20 ms at rest, down: nothing chosen
+ok   the end, 90 ms at rest, down: {"from":7,"to":7,"scrolled":-79,"ev":["touchstart@373/1","touchend@1416"]} (16156 ms)
+ok   the end, 150 ms at rest, down: {"from":6,"to":6,"scrolled":-80,"ev":["touchstart@585/1","touchend@1688"]} (23740 ms)
+ok   the end, 220 ms at rest, down: {"from":8,"to":8,"scrolled":-80,"ev":["touchstart@412/1","touchend@1593"]} (22806 ms)
+ok   the end, 350 ms at rest, down: {"from":7,"to":7,"scrolled":-80,"ev":["touchstart@350/1","touchend@1664"]} (26224 ms)
+ok   the end, 700 ms at rest, down: {"from":7,"to":47,"scrolled":0,"ev":["touchstart@343/1","touchend@2009"]} (25147 ms)
+FAIL the end, 20 ms at rest, along the line: nothing chosen
+ok   the end, 150 ms at rest, along the line: {"from":7,"to":7,"scrolled":0,"ev":["touchstart@332/1","touchend@1446"]} (8702 ms)
+FAIL the end, 300 ms at rest, along the line: nothing chosen
+ok   the beginning, 20 ms at rest, up: {"from":7,"to":7,"scrolled":79,"ev":["touchstart@258/1","touchend@1227"]} (7822 ms)
+ok   the beginning, 150 ms at rest, up: {"from":7,"to":7,"scrolled":80,"ev":["touchstart@360/1","touchend@1473"]} (12044 ms)
+ok   the beginning, 300 ms at rest, up: {"from":8,"to":8,"scrolled":80,"ev":["touchstart@407/1","touchend@1670"]} (11639 ms)
+3 failed
+memory: com.apple.WebKit.WebContent [21184]: 64-bit    Footprint: 49 MB (16384 bytes per page) com.apple.WebKit.WebContent [22165]: 64-bit    Footprint: 22 MB (16384 bytes per page) 
+21:04:32.564 ["page began","http://127.0.0.1:9300/index.html","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.5 Mobile/15E148 Safari/604.1","402x714 screen 402x874 dpr 3 vv 1","visible","null"]
+21:07:24.448 ["resize","402x714"]
+21:07:24.631 ["resize","402x716"]
+21:07:24.705 ["resize","402x726"]
+21:07:24.790 ["resize","402x724"]
+21:07:24.879 ["resize","402x720"]
+21:07:25.059 ["resize","402x727"]
+21:07:25.060 ["resize","402x721"]
+21:07:25.060 ["resize","402x723"]
+21:07:25.207 ["resize","402x754"]
+21:07:28.586 ["resize","402x714"]
+21:07:36.003 ["resize","402x715"]
+21:07:36.161 ["resize","402x717"]
+21:07:36.186 ["resize","402x719"]
+21:07:36.186 ["resize","402x720"]
+21:07:36.194 ["resize","402x721"]
+21:07:36.224 ["resize","402x723"]
+21:07:36.226 ["resize","402x727"]
+21:07:36.803 ["resize","402x754"]
+21:07:40.668 ["resize","402x714"]
+21:07:48.220 ["resize","402x714"]
+21:07:48.324 ["resize","402x718"]
+21:07:48.514 ["resize","402x727"]
+21:07:48.526 ["resize","402x722"]
+21:07:48.528 ["resize","402x724"]
+21:07:48.532 ["resize","402x725"]
+21:07:49.090 ["resize","402x754"]
