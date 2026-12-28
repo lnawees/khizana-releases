@@ -12,20 +12,15 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: the public program
+      - name: the two copies
         shell: pwsh
         run: |
-          Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.0/Khizana-setup.exe -OutFile setup.exe
-          Start-Process .\setup.exe -ArgumentList '/S' -Wait
-          $a = (Invoke-RestMethod https://api.github.com/repos/lnawees/khizana-releases/releases/tags/test).assets | Where-Object { $_.name -match '^KhizanaTest-.*-setup\.exe$' } | Sort-Object { [int]($_.name -replace '.*test\.(\d+)-setup.*', '$1') } | Select-Object -Last 1
-          $a.name; Invoke-WebRequest $a.browser_download_url -OutFile test.exe
-          Start-Process .\test.exe -ArgumentList '/S' -Wait
+          foreach ($c in @(1038, 'before'), @(1041, 'after')) {
+            Invoke-WebRequest "https://github.com/lnawees/khizana-releases/releases/download/test/KhizanaTest-1.1.1-test.$($c[0])-setup.exe" -OutFile "$($c[1]).exe"
+            Start-Process ".\$($c[1]).exe" -ArgumentList '/S' -Wait
+            $exe = Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter KhizanaTest.exe | Select-Object -First 1
+            Copy-Item $exe.DirectoryName "C:\$($c[1])" -Recurse
+          }
       - name: times
         shell: powershell
         run: ./launch-time/time.ps1
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: frames
-          path: frames
-          retention-days: 3
