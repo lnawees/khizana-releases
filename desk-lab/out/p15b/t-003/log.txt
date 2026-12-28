@@ -27,3 +27,8 @@ NOT THERE: ["[data-act=\"cardcoverbig\"]", ""]
 cover: false
 after Esc: [false, false]
 NOT THERE: ["[data-act=\"onreadbook\"]", ""]
+coming: []
+2026-12-28 21:01:21.924 E  Khizana[59287:26e8c] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
+2026-12-28 21:01:21.980 E  Khizana[59287:26ed1] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-28 21:02:08.679 E  Khizana[59287:2753e] [com.apple.shortcuts:VoiceShortcutClient] -[VCVoiceShortcutClient unsafeSetupXPCConnection]_block_invoke Client connection invalidated to VoiceShortcut server XPC interface
+2026-12-28 21:02:08.675 F  Khizana[59287:2753e] [com.apple.shortcuts:VoiceShortcutClient] -[VCVoiceShortcutClient(Services) servicesWorkflowsWithError:]_block_invoke Loading services shortcuts timed out
