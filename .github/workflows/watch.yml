@@ -4,7 +4,8 @@ name: watch
 # lnawees/khizana no longer starts its own builds, because its Actions minutes run out (December
 # 2026). This free run looks at khizana every 5 minutes (GitHub often runs schedules late) and
 # starts build.yml for what is new: the public release when main carries a new version with its
-# release notes (UPD-6), and «نسخة المطوّر» from the newest push that changed the program (UPD-7).
+# release notes (UPD-6). «نسخة المطوّر» (UPD-7) is started by no push: only when Ali says that a bundle is to be tested
+# (2026-12-28), by this workflow with `bundle` = the numbers of its pull requests, or «main».
 # What it decides and why: .github/watch.sh. To look at once: Actions → watch → Run workflow.
 on:
   schedule:
@@ -15,6 +16,12 @@ on:
       ios:
         description: "now: the iPhone's and iPad's copy on TestFlight is made at once, not tomorrow morning (PLAT-20)"
         required: false
+      bundle:
+        description: "Only when Ali asks to test a bundle: «نسخة المطوّر» from main and these pull requests of khizana («462 470»), or «main» for main alone"
+        required: false
+      dry:
+        description: "yes: only say what would be started"
+        required: false
   # a changed watcher tries itself on its branch, starting nothing
   push:
     branches-ignore: [main]
@@ -24,8 +31,9 @@ permissions:
   actions: write # start build.yml
   contents: write # read the releases; the commit after 45 quiet days
 
+# a bundle has its own place, so that the next look, minutes later, can't take it
 concurrency:
-  group: watch
+  group: ${{ inputs.bundle && 'bundle' || 'watch' }}
 
 jobs:
   watch:
@@ -37,6 +45,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           SOURCE_TOKEN: ${{ secrets.SOURCE_TOKEN }}
-          DRY_RUN: ${{ github.event_name == 'push' && '1' || '' }}
+          DRY_RUN: ${{ (github.event_name == 'push' || inputs.dry == 'yes') && '1' || '' }}
           IOS_NOW: ${{ inputs.ios }}
+          BUNDLE: ${{ inputs.bundle }}
         run: bash .github/watch.sh
