@@ -58,3 +58,4 @@ ok   in the footnotes: {"word":"والعم","n":53,"s":"والعمدة الظا�
 ok   the bar after a copy, a search, a mark: {"held":[[73,288,394,330],[73,288,394,330],[73,288,394,330]],"copied":[26,288,394,330],"find":[[123,288,394,330],"lex,findbook,findall"],"marked":[62,287,394,329],"later":[62,287,394,329]} (36681 ms)
 ok   the footnotes’ mark, line and note, the book closed and opened: {"was":[["highlight","line","الأخبار",null,[101,108],""],["note",null,"رواها","حاشية",[292,297],""]],"now":[["highlight","line","الأخبار",null,[101,108],""],["note",null,"رواها","حاشية",[292,297],""]],"drawn":["ann-line:الأخبار","ann-note nsg:رواها"]} (49965 ms)
 ok   scrolled up: no bars; a tap: the bars: [false,false,true] (12399 ms)
+ok   a tap on a footnote’s number with words chosen: {"chosen":7,"after":0,"bar":"","footnote":false,"again":true,"n":0} (18524 ms)
