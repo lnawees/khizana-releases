@@ -12,3 +12,5 @@ ok   2: page 9, at once after the start: {"empty":false,"seen":"8,9,10","idx":9,
 ok   2: page 9, a while after: {"empty":false,"seen":"8,9,10","idx":9,"from":0,"to":15,"over":0,"under":10033,"top":7548,"h":23614,"ch":1123,"first":-7498} (22087 ms)
 ok   3: page 2, at once after the start: {"empty":false,"seen":"1,2,3","idx":2,"from":0,"to":8,"over":0,"under":11160,"top":1466,"h":18595,"ch":1123,"first":-1416} (6240 ms)
 ok   3: page 2, a while after: {"empty":false,"seen":"1,2,3","idx":2,"from":0,"to":8,"over":0,"under":11160,"top":1466,"h":18595,"ch":1123,"first":-1416} (7718 ms)
+     asked: null
+ok   4: page 20, at once after the start: {"empty":false,"seen":"19,20,21","idx":20,"from":0,"to":26,"over":0,"under":2261,"top":17032,"h":24948,"ch":1123,"first":-16982} (20857 ms)
