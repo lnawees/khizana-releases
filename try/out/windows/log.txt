@@ -1,0 +1,65 @@
+13:13:31 FAIL opens: Error: no page
+    at link (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:7:452)
+    at async file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:13:45
+    at async step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:73)
+    at async file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:13:1
+13:13:31 FAIL a long book of one's own: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:14:71
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:14:7
+13:13:31 FAIL a book of the library: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:15:43
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:15:7
+13:13:31 FAIL marks: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:16:47
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:16:7
+13:13:31 FAIL the list: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:17:30
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:17:7
+13:13:34 FAIL library-pdf: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:19:67
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at make (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:18:41)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:25:7
+13:13:35 FAIL library-word: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:19:67
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at make (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:18:41)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:25:78
+13:13:35 FAIL own-pdf: TypeError: Cannot read properties of undefined (reading 'send')
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:95
+    at new Promise (<anonymous>)
+    at send (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:8:34)
+    at js (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:9:46)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:19:67
+    at step (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:4:79)
+    at make (file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:18:41)
+    at file:///D:/a/khizana-releases/khizana-releases/rel/try/walk-win.mjs:25:119
+13:13:35 ok   left behind:  (1 ms)
