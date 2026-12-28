@@ -114,3 +114,9 @@ installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputs
 == notemarks
 FAIL Khizana: waited 30000 ms: return document.body?.innerText.length > 20
 FAIL a note with two passages: page: no answer from the page
+FAIL the foot of the first passage: the line under it: page: no answer from the page
+FAIL the head of the first passage: the line over it: page: no answer from the page
+FAIL far under everything: the last line: page: no answer from the page
+FAIL a press in the words of a line: there: page: no answer from the page
+FAIL Backspace beside a passage: it is chosen first, then goes; undo brings it back: page: no answer from the page
+FAIL «تم», the first page: page: no answer from the page
