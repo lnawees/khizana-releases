@@ -36,3 +36,14 @@ dua quickly: {"n": 215, "s": "ء كميل إقبال الأعمال، ج ٣، ص
 dua copied: {"n": 0, "s": "", "step": "copied", "desk": true, "keys": "ref", "bar": [389, 143, 552, 181], "gap": null, "menu": false, "size": "1024x674"}
 dua on the clipboard: ["وَهُوَ من الدّعوات المعروفة. قالَ العلاّمة المجلسي (رض): إنّ", 153]
 dua highlighted: {"n": 0, "s": "", "step": "mark", "desk": true, "keys": "colour,colour,colour,colour,colour,marknote,unmark", "bar": [347, 143, 593, 181], "gap": null, "menu": false, "size": "1024x674"}
+dua a line: {"n": 0, "s": "", "step": "mark", "desk": true, "keys": "colour,colour,colour,colour,colour,marknote,unmark", "bar": [347, 143, 593, 181], "gap": null, "menu": false, "size": "1024x674"}
+dua note: {"n": 0, "s": "", "step": "", "keys": "", "gap": null, "menu": false, "size": "1024x674"}
+dua its window: [true, "ينظر الباب"]
+dua «⋯»: {"n": 72, "s": "ح الجنان، ص ١٢٦–١٣٣ وَهُوَ م … وفة. قالَ العلاّمة المجلسي (", "step": "", "keys": "", "gap": null, "menu": true, "size": "1024x674"}
+dua left: {"n": 0, "s": "", "step": "", "keys": "", "gap": null, "menu": false, "size": "1024x674"}
+2026-12-28 20:00:21.275 E  Khizana[49091:27326] [com.apple.TextInputUI:CandidateGeneration] containerToPush is nil, will not push anything to candidate receiver for request token: <private>
+2026-12-28 20:00:21.261 E  Khizana[49091:27c01] [com.apple.TextInputUI:CandidateGeneration] containerToPush is nil, will not push anything to candidate receiver for request token: <private>
+2026-12-28 20:00:19.182 E  Khizana[49091:27c4f] [com.apple.TextInputUI:CandidateGeneration] containerToPush is nil, will not push anything to candidate receiver for request token: <private>
+2026-12-28 20:00:21.513 E  Khizana[49091:27c50] [com.apple.TextInputUI:CandidateGeneration] containerToPush is nil, will not push anything to candidate receiver for request token: <private>
+	"XPCErrorDescription" => <string: 0x7ff85752af40> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+Invalidation reason: Connection init failed at lookup with error 159 - Sandbox restriction
