@@ -7,18 +7,28 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-/tmp/book.txt: 1 file pushed, 0 skipped. 37.0 MB/s (3611 bytes in 0.000s)
-09:18:14 ok   opens: {"book":1,"fallbacks":[{"kind":"no_headings","part":1}],"headings":0,"pages":4,"parts":1,"skipped":[]} (18451 ms)
-09:18:23 ok   a word held: the bar: المسألة: «first» (5414 ms)
-09:18:25 ok   highlighted at one press: [["highlight","green",null,"المسألة"]] (2877 ms)
-09:18:27 ok   the red line (1646 ms)
-09:18:34 ok   copied, then with the source (6878 ms)
-09:18:38 ok   the search asks where (4463 ms)
-09:18:45 ok   a note: the window and the keyboard: {"v":"","on":true,"clear":0,"head":"ملاحظة ٩:١٨ ص\nالاثنين، ٢٨ كانون الأول","keyboard":true} (6785 ms)
-09:18:49 ok   written: {"v":"see chapter two","on":true,"clear":0,"head":"ملاحظة ٩:١٨ ص\nالاثنين، ٢٨ كانون الأول"} (3623 ms)
-09:18:51 ok   back closes the keyboard, then the window: {"presses":2} (2654 ms)
-09:18:55 ok   its sign opens it: {"v":"see chapter two","on":true,"clear":0,"head":"ملاحظة ٩:١٨ ص\nالاثنين، ٢٨ كانون الأول","keyboard":true} (3741 ms)
-09:18:59 ok   pulled down (4181 ms)
+09:37:45 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"175","stackTrace":{"callFrames":[{"functionName":"","scriptId":"175","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:45 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"176","stackTrace":{"callFrames":[{"functionName":"","scriptId":"176","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:45 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"177","stackTrace":{"callFrames":[{"functionName":"","scriptId":"177","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:45 PAGE ERROR {"exceptionId":4,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"178","stackTrace":{"callFrames":[{"functionName":"","scriptId":"178","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:45 PAGE ERROR {"exceptionId":5,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"179","stackTrace":{"callFrames":[{"functionName":"","scriptId":"179","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:48 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"175","stackTrace":{"callFrames":[{"functionName":"","scriptId":"175","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:48 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"176","stackTrace":{"callFrames":[{"functionName":"","scriptId":"176","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:48 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"177","stackTrace":{"callFrames":[{"functionName":"","scriptId":"177","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:48 PAGE ERROR {"exceptionId":4,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"178","stackTrace":{"callFrames":[{"functionName":"","scriptId":"178","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+09:37:48 PAGE ERROR {"exceptionId":5,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"179","stackTrace":{"callFrames":[{"functionName":"","scriptId":"179","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7853327212
+/tmp/book.txt: 1 file pushed, 0 skipped. 38.4 MB/s (3611 bytes in 0.000s)
+09:37:50 ok   opens: {"book":1,"fallbacks":[{"kind":"no_headings","part":1}],"headings":0,"pages":4,"parts":1,"skipped":[]} (21801 ms)
+09:37:59 ok   a word held: the bar: المسألة: «first» (6667 ms)
+09:38:02 ok   highlighted at one press: [["highlight","green",null,"المسألة"]] (2781 ms)
+09:38:04 ok   the red line (1630 ms)
+09:38:11 ok   copied, then with the source (7551 ms)
+09:38:16 ok   the search asks where (4503 ms)
+09:38:23 ok   a note: the window and the keyboard: {"v":"","on":true,"clear":0,"head":"ملاحظة ٩:٣٨ ص\nالاثنين، ٢٨ كانون الأول","keyboard":true} (7446 ms)
+09:38:27 ok   written: {"v":"see chapter two","on":true,"clear":0,"head":"ملاحظة ٩:٣٨ ص\nالاثنين، ٢٨ كانون الأول"} (4091 ms)
+09:38:31 ok   back closes the keyboard, then the window: {"presses":2} (3271 ms)
+09:38:34 ok   its sign opens it: {"v":"see chapter two","on":true,"clear":0,"head":"ملاحظة ٩:٣٨ ص\nالاثنين، ٢٨ كانون الأول","keyboard":true} (3008 ms)
+09:38:37 ok   pulled down (3630 ms)
 args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "-p"
  arg: "org.khizanalibrary.app.test"
@@ -27,9 +37,4 @@ args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
  arg: "1"
 data="org.khizanalibrary.app.test"
 data="android.intent.category.LAUNCHER"
-09:19:13 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":97,"columnNumber":0,"scriptId":"26","url":"http://tauri.localhost/js/phonebars.js","stackTrace":{"callFrames":[{"functionName":"","scriptId":"26","url":"http://tauri.localhost/js/phonebars.js","lineNumber":97,"columnNumber":0}]},"exception":{"type":"object","subtype":"error","className":"ReferenceError","description":"ReferenceError: Cannot access '$
-09:19:41 FAIL Khizana put away while a note is written keeps it: Error: waited 30000 ms: const { S } = await import('/js/state.js'); const { api } = await import('/js/api.js'); return S.books?.length
-    at until (file:///home/runner/work/khizana-releases/khizana-releases/rel/droid-try/droid.mjs:45:190)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/droid-try/walk.mjs:40:266
-    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/droid-try/droid.mjs:13:80)
-    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/droid-try/walk.mjs:40:1
+09:39:04 ok   Khizana put away while a note is written keeps it: [["highlight",null],["note","see chapter two"],["note","kept"]] (26193 ms)
