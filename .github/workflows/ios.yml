@@ -4,8 +4,8 @@
 # Started by hand: Actions › ios › Run workflow, with the commit and a number higher than the last one's (the system knows a
 # copy by «version.number»). With no number it builds only and sends nothing; that run's id, given as «archive» with a number
 # later, sends the app it built, in minutes (so does a second try after Apple refused something: «Re-run failed jobs»).
-# Started by itself too, once a day, by .github/watch.sh (Ali, 2026-12-27: «When I add a feature or edit a feature, I want it to
-# be added in on all platforms»): main with every open pull request merged over it, as «نسخة المطوّر» of the other systems is
+# Made and numbered by .github/watch.sh too, only when asked for (watch.yml with `ios` = now; once a day until 2026-12-28; Ali,
+# 2026-12-27: «When I add a feature or edit a feature, I want it to be added in on all platforms»): main with every open pull request merged over it, as «نسخة المطوّر» of the other systems is
 # (TEST-6). A copy that was sent is then answered for (the job «answer»), told of in TestFlight, and reaches the testers by itself.
 #
 # Secrets of this repository: SOURCE_TOKEN (read lnawees/khizana), and the key of App Store Connect (Users and Access ›
