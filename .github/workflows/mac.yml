@@ -127,7 +127,7 @@ jobs:
             -allowProvisioningUpdates -authenticationKeyPath "$P8" -authenticationKeyID "$ASC_KEY_ID" -authenticationKeyIssuerID "$ASC_ISSUER_ID"
           PKG=$(ls out/*.pkg | head -1)
           [ -n "$PKG" ] || { echo "::error::no .pkg came out"; exit 1; }
-          pkgutil --check-signature "$PKG" | head -4
+          pkgutil --check-signature "$PKG" | sed -n 2p   # (the status alone: the certificates under it carry a person's full name, and this log is public)
           pkgutil --expand-full "$PKG" pkg
           APP=$(find pkg -type d -name Khizana.app | head -1)
           codesign -d --entitlements - "$APP" 2>&1 | tee asks.txt
