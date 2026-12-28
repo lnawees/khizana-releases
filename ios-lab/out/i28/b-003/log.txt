@@ -25,3 +25,9 @@ memory: Khizana [22551]: 64-bit    Footprint: 52 MB (4096 bytes per page)     ph
 06:07:53.415 ["resize","820x1123"]
 == notemarks
 FAIL Khizana: waited 30000 ms: return document.body?.innerText.length > 20
+FAIL a note with two passages: page: لديك مجلد بهذا الاسم. 
+FAIL the foot of the first passage: the line under it: page: undefined is not an object (evaluating 'q.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
