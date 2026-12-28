@@ -1,1 +1,27 @@
 khizana eb7e3d3 RDR-34: the first book opened after a start stands where it was left, never empty on an iPad held upright
+== blank2
+ok   the app: 1 (11709 ms)
+ok   0: straight 0: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (8105 ms)
+ok   0: start -1: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1123,reader,false"} (15092 ms)
+ok   0: start 0: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,reader,false"} (14888 ms)
+ok   0: start 300: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,reader,false"} (14306 ms)
+ok   0: start 800: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (13836 ms)
+ok   0: start 1500: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (15182 ms)
+ok   1: straight 0: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9523,"top":3164,"h":19431,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (7388 ms)
+ok   1: start -1: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (14594 ms)
+ok   1: start 0: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,library,false"} (14028 ms)
+ok   1: start 300: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (14893 ms)
+ok   1: start 800: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,library,false"} (15206 ms)
+ok   1: start 1500: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (14763 ms)
+ok   2: straight 0: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9523,"top":3164,"h":19431,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (7844 ms)
+ok   2: start -1: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,reader,false"} (15736 ms)
+ok   2: start 0: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1123,reader,false"} (14160 ms)
+ok   2: start 300: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,library,false"} (12755 ms)
+ok   2: start 800: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"at":"820,1123,library,false"} (14923 ms)
+ok   2: start 1500: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":11,"over":0,"under":9375,"top":3164,"h":19283,"ch":1123,"first":-3114,"at":"820,1180,reader,false"} (14677 ms)
+all well
+memory: Khizana [53092]: 64-bit    Footprint: 70 MB (16384 bytes per page)     phys_footprint: 70 MB     phys_footprint_peak: 87 MB com.apple.WebKit.WebContent [53094]: 64-bit    Footprint: 114 MB (16384 bytes per page) 
+== blank3
+ok   the app: 1 (5399 ms)
+   233 | top | 0 | 0 | 0 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | render@tauri://localhost/js/app.js:493:84 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:427:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   235 | top | 0 | 5590 | 5590 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | standAt@tauri://localhost/js/reader.js:350:52 < render@tauri://localhost/js/app.js:499:28 < printAfter@tauri://localh
