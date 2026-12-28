@@ -24,4 +24,28 @@ memory: Khizana [53092]: 64-bit    Footprint: 70 MB (16384 bytes per page)     p
 == blank3
 ok   the app: 1 (5399 ms)
    233 | top | 0 | 0 | 0 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | render@tauri://localhost/js/app.js:493:84 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:427:13 < loadFlow@tauri://localhost/js/reader.js:493:9
-   235 | top | 0 | 5590 | 5590 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | standAt@tauri://localhost/js/reader.js:350:52 < render@tauri://localhost/js/app.js:499:28 < printAfter@tauri://localh
+   235 | top | 0 | 5590 | 5590 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | standAt@tauri://localhost/js/reader.js:350:52 < render@tauri://localhost/js/app.js:499:28 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:427:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   240 | scrolled 5590
+   662 | top | 5590 | 3276 | 3275 | 19178 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+   699 | scrolled 3275
+   878 | top | 3275 | 3164 | 3164 | 19030 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+   898 | scrolled 3164
+ok   mushaf, a new start, a book: {"a":[true,null,"library",null,false,"touchsel android ios phone ptr-top"],"r":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114},"tr":["203:5590,21640,4,5,5600,4","280:5590,21640,4,10,5600,4","346:5590,21566,2,10,3865,4","456:5590,21566,0,10,2204,4","505:5590,21492,0,10,2204,4","577:5590,21492,0,10,2315,4","661:3275,19178,0,10,0,4","731:3275,19178,0,10,111,4","807:3275,19141,0,10,111,4","860:3164,19030,0,10,0,4","901:3164,18993,0,10,0,4"],"now":[true,null,null,"touchsel android ios phone fixed bover mbars"]} (14986 ms)
+   472 | top | 0 | 0 | 0 | 21640 | auto | main | touchsel android ios phone fixed bover mbars | render@tauri://localhost/js/app.js:493:84 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:427:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   473 | top | 0 | 5590 | 5590 | 21640 | auto | main | touchsel android ios phone fixed bover mbars | standAt@tauri://localhost/js/reader.js:350:52 < render@tauri://localhost/js/app.js:499:28 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:427:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   480 | scrolled 5590
+   862 | top | 5590 | 3276 | 3275 | 19178 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+   893 | scrolled 3275
+   1062 | top | 3275 | 3164 | 3164 | 19030 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+   1082 | scrolled 3164
+ok   the same, S.scroll left as it is: {"a":[false,true,"reader",4,false,"touchsel android ios phone fixed bover mfull mglass"],"r":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114}} (15153 ms)
+ok   home between them: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (24336 ms)
+all well
+memory: Khizana [55559]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 89 MB com.apple.WebKit.WebContent [55561]: 64-bit    Footprint: 107 MB (16384 bytes per page) 
+== sign
+ok   the app: [true,1] (14904 ms)
+ok   «كتبي» or «الكتب», an answer that is late: {"sign":[],"ipc":12,"view":"online"} (9705 ms)
+ok   a cover, an answer that is late: {"sign":[],"ipc":19,"view":"online"} (7130 ms)
+ok   «تصفّح الكتاب», an answer that is late: {"sign":[],"ipc":35,"view":"reader"} (7778 ms)
+all well
+memory: Khizana [56795]: 64-bit    Footprint: 86 MB (16384 bytes per page)     phys_footprint: 86 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [56817]: 64-bit    Footprint: 133 MB (16384 bytes per page) 
