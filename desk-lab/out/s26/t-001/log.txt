@@ -41,3 +41,11 @@ ok   in the footnotes: {"word":"المب","n":0,"s":"","step":"","keys":"","gap"
 ok   the bar after a copy, a search, a mark: {"held":[[73,288,394,330],[73,288,394,330],[73,288,394,330]],"copied":[26,288,394,330],"find":[null,""],"marked":[62,287,394,329],"later":[62,287,394,329]} (52628 ms)
 /Users/runner/work/_temp/lab/bin/t-001/run.sh: line 3: 52363 Terminated: 15          bash "$TOOLS/go.sh" $1 sel selmore seltools
 org.khizanalibrary.app: 80316
+library.idx
+library.sqlite
+library.sqlite-shm
+library.sqlite-wal
+online.sqlite
+online.sqlite-shm
+online.sqlite-wal
+== sel
