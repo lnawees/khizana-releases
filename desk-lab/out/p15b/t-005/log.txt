@@ -4,3 +4,11 @@ by books: "كتاب التجربة الأول لله ربّ العالمين و�
 minya: [0, 177, 3928]
 minya: [1, 205, 3928]
 minya: [2, 235, 3928]
+window: ["book", false]
+cover: true
+after Esc: [false, true]
+coming: []
+2026-12-28 21:09:43.579 E  Khizana[76680:3046b] [com.apple.CFBundle:resources] Unable to create bundle at URL ((null)): normalized URL null
+2026-12-28 21:09:43.523 F  Khizana[76680:3047c] [com.apple.GenerativeModels:availability] <private>
+2026-12-28 21:09:43.522 E  Khizana[76680:3047c] [com.apple.siri:Client] -[AFPreferences _languageCodeWithFallback:] No language code saved, but Assistant is enabled - returning: <private>
+2026-12-28 21:09:43.523 E  Khizana[76680:3047c] [com.apple.siri:Utility] AFIsDeviceGreymatterEligible Missing entitlements for os_eligibility lookup
