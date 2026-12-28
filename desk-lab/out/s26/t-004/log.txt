@@ -53,3 +53,12 @@ Underlying error (domain=NSPOSIXErrorDomain, code=3):
 	The request to terminate "org.khizanalibrary.app" failed. found nothing to terminate
 	found nothing to terminate
 == sel
+ok   the app: [820,1123,3,"touchsel android ios phone fixed bover mbars"] (20477 ms)
+FAIL a word held: no word in article.paper [data-text]
+FAIL its end drawn over five lines: nothing chosen
+FAIL its beginning drawn up three lines: nothing chosen
+FAIL its end drawn, the finger waiting twice on the way: nothing chosen
+FAIL drawn back up again: nothing chosen
+FAIL drawn quickly: nothing chosen
+ok   the bars: {"chosen":[0,false],"tap":[0,"",true],"again":[0,false],"third":true} (4891 ms)
+FAIL held and drawn on without letting go: Cannot read properties of null (reading 'x')
