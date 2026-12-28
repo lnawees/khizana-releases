@@ -1,0 +1,8 @@
+ 2769   03:59 node /Users/runner/work/_temp/lab/bin/t-001/tools/i/tools/go.mjs pad /Users/runner/work/_temp/lab/bin/t-001/tools/i/steps/selmore.mjs
+32808   41:01 bash /Users/runner/work/_temp/lab/bin/t-001/run.sh
+52371   30:20 node /Users/runner/work/_temp/lab/bin/t-001/tools/i/tools/serve.mjs
+74212   16:01 bash /Users/runner/work/_temp/lab/bin/b-002/run.sh
+81124   10:57 bash /Users/runner/work/_temp/lab/bin/t-001/tools/i/tools/go.sh pad sel selmore seltools
+83084   10:07 bash /Users/runner/work/_temp/lab/bin/b-002/tools/i/tools/build.sh
+84059   09:52 /Applications/Xcode_26.6.app/Contents/Developer/usr/bin/xcodebuild -allowProvisioningUpdates -scheme khizana_iOS -workspace /Users/runner/work/khizana-relea
+94558   06:49 /Users/runner/.rustup/toolchains/stable-aarch64-apple-darwin/bin/rustc --crate-name khizana_core --edition=2021 core/src/lib.rs --error-format=json --json=d
