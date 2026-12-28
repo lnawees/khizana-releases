@@ -66,6 +66,9 @@ jobs:
       - uses: Swatinem/rust-cache@v2
         with: { workspaces: kz, cache-on-failure: true }
       - run: |
+          # (the Windows program's files are joined into one: the walk reaches them by their names)
+          for f in state api actions reader guide bookout; do echo "import * as kzt_$f from './$f.js';" >> kz/app/ui/js/app.js; done
+          echo 'globalThis.KZT = { state: kzt_state, api: kzt_api, actions: kzt_actions, reader: kzt_reader, guide: kzt_guide, bookout: kzt_bookout };' >> kz/app/ui/js/app.js
           cd kz/app; npm ci --no-audit --no-fund
           echo '{"bundle":{"createUpdaterArtifacts":false}}' > "$RUNNER_TEMP/no-update.json"
           npx tauri build --bundles nsis --config "$(cygpath -w "$RUNNER_TEMP/no-update.json")"

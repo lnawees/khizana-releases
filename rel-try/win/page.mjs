@@ -4,7 +4,7 @@ import fs from 'node:fs';
 const [port, file, json = '{}'] = process.argv.slice(2);
 let t;
 for (let i = 0; i < 40 && !t; i++) {
-  try { t = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((x) => x.type === 'page' && !/print|press/.test(x.url)); } catch { /* not open yet */ }
+  try { t = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()).find((x) => x.type === 'page' && !x.url.startsWith('about:') && !/print|press/.test(x.url)); } catch { /* not open yet */ }
   if (!t) await new Promise((r) => setTimeout(r, 500));
 }
 if (!t) { console.log('no page answers'); process.exit(1); }
