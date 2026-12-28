@@ -18,3 +18,32 @@ memory: Khizana [30120]: 64-bit    Footprint: 58 MB (16384 bytes per page)     p
 ok   opened once: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114,"trace":["114:5590,21640,4,5,5600,4","211:5590,21640,4,10,5600,4","270:5590,21566,2,10,3865,4","376:5590,21566,0,10,2204,4","424:5590,21492,0,10,2204,4","498:5590,21492,0,10,2315,4","586:3275,19178,0,10,0,4","658:3275,19178,0,10,111,4","732:3275,19141,0,10,111,4","789:3164,19030,0,10,0,4","807:3164,18993,0,10,0,4"],"later":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114}} (12701 ms)
 all well
 memory: Khizana [30631]: 64-bit    Footprint: 59 MB (16384 bytes per page)     phys_footprint: 59 MB     phys_footprint_peak: 90 MB com.apple.WebKit.WebContent [30635]: 64-bit    Footprint: 116 MB (16384 bytes per page) 
+== blank
+ok   the app: 1 (7946 ms)
+     asked: null
+ok   0: page 4, at once after the start: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (23588 ms)
+     asked: null
+ok   0: page 4, a while after: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (23277 ms)
+ok   1: page 4, at once after the start: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (4918 ms)
+ok   1: page 4, a while after: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (6527 ms)
+     asked: null
+ok   2: page 9, at once after the start: {"empty":false,"seen":"8,9,10","idx":9,"from":0,"to":15,"over":0,"under":10033,"top":7548,"h":23614,"ch":1123,"first":-7498} (20422 ms)
+     asked: null
+ok   2: page 9, a while after: {"empty":false,"seen":"8,9,10","idx":9,"from":0,"to":15,"over":0,"under":10033,"top":7548,"h":23614,"ch":1123,"first":-7498} (21964 ms)
+ok   3: page 2, at once after the start: {"empty":false,"seen":"1,2,3","idx":2,"from":0,"to":8,"over":0,"under":11160,"top":1466,"h":18595,"ch":1123,"first":-1416} (5134 ms)
+ok   3: page 2, a while after: {"empty":false,"seen":"1,2,3","idx":2,"from":0,"to":8,"over":0,"under":11160,"top":1466,"h":18595,"ch":1123,"first":-1416} (6259 ms)
+     asked: null
+ok   4: page 20, at once after the start: {"empty":false,"seen":"19,20,21","idx":20,"from":0,"to":26,"over":0,"under":2330,"top":17032,"h":25016,"ch":1123,"first":-16982} (20195 ms)
+     asked: null
+ok   4: page 20, a while after: {"empty":false,"seen":"19,20,21","idx":20,"from":0,"to":26,"over":0,"under":2330,"top":17032,"h":25016,"ch":1123,"first":-16982} (22232 ms)
+ok   5: page 4, at once after the start: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (5334 ms)
+ok   5: page 4, a while after: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (6382 ms)
+     asked: null
+ok   6: page 4, at once after the start: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (20245 ms)
+     asked: null
+ok   6: page 4, a while after: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (22077 ms)
+ok   7: page 9, at once after the start: {"empty":false,"seen":"8,9,10","idx":9,"from":0,"to":15,"over":0,"under":10033,"top":7548,"h":23614,"ch":1123,"first":-7498} (5490 ms)
+ok   7: page 9, a while after: {"empty":false,"seen":"8,9,10","idx":9,"from":0,"to":15,"over":0,"under":10033,"top":7548,"h":23614,"ch":1123,"first":-7498} (7029 ms)
+all well
+memory: Khizana [31158]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [31160]: 64-bit    Footprint: 150 MB (16384 bytes per page) 
+21:19  up  1:42, 1 user, load averages: 237.52 189.63 140.15
