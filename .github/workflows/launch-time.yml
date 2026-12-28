@@ -20,5 +20,5 @@ jobs:
           Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.0/Khizana-setup.exe -OutFile setup.exe
           Start-Process .\setup.exe -ArgumentList '/S' -Wait
       - name: times
-        shell: pwsh
+        shell: powershell
         run: ./launch-time/time.ps1

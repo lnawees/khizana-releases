@@ -1,4 +1,4 @@
-Add-Type -ReferencedAssemblies System.Drawing.Common,System.Drawing.Primitives,System.Diagnostics.Process,System.ComponentModel.Primitives,System.Collections -TypeDefinition @'
+Add-Type -ReferencedAssemblies System.Drawing,System.Core -TypeDefinition @'
 using System; using System.Diagnostics; using System.Drawing; using System.Runtime.InteropServices; using System.Collections.Generic; using System.Threading;
 public static class L {
   [DllImport("ntdll.dll")] static extern int NtSetSystemInformation(int c, ref int v, int len);
