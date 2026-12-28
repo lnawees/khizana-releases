@@ -7,8 +7,8 @@ name: build
 # secrets are never shown in them.
 #
 # Started by watch.yml here (since 2026-12-08; it looks at khizana every 5 minutes, .github/watch.sh):
-#   - «test-copy»: «نسخة المطوّر» (Khizana Test, UPD-7) from the newest push that changed the program,
-#     published to the pre-release «test» here, numbered one above the last test copy.
+#   - «test-copy»: «نسخة المطوّر» (Khizana Test, UPD-7), only when Ali asks to test a bundle (2026-12-28; watch.yml
+#     with `bundle`), published to the pre-release «test» here, numbered one above the last test copy.
 #   - «release»: when khizana's main carries a new version with its release notes, the public
 #     installer and APK, published as release v<version> here with latest.json for the updater (UPD-6).
 # khizana's release.yml can still ask for a release (event «release», a tag pushed by hand).
@@ -93,8 +93,11 @@ jobs:
               git merge --abort 2>/dev/null || true
               echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
               echo "left out ${c:0:7} (doesn't merge cleanly)" >>"$GITHUB_STEP_SUMMARY"
+              LEFT="${LEFT:-} ${c:0:7}"
             fi
           done
+          # a bundle is tried whole (Ali, 2026-12-28): nothing is built while one of its pull requests can't come in
+          if [ -n "${LEFT:-}" ]; then echo "::error::no copy was built: left out$LEFT; merge main into it, then ask for the bundle again"; exit 1; fi
       - name: Which version
         id: v
         env:

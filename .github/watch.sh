@@ -3,17 +3,18 @@
 # Notices new pushes to the private lnawees/khizana and starts build.yml here for them:
 #   1. the public release, when main carries a new version in tauri.conf.json together with
 #      app/release-notes/<version>.md and that version is not released here yet (UPD-6);
-#   2. the next «نسخة المطوّر» (UPD-7): main with every open pull request of khizana merged over it
-#      (Ali, 2026-12-13: «main plus all open PRs»; before, the newest push of any branch won and threads
-#      wiped out each other's work), when the program (app/, core/, Cargo.toml, Cargo.lock) of main or of
-#      an open pull request changed since the last test copy;
-#      and the same main and pull requests for the iPhone and the iPad, on TestFlight (ios.yml), once a day (PLAT-20);
+#   2. main with every open pull request of khizana merged over it for the iPhone and the iPad, on TestFlight
+#      (ios.yml), once a day (PLAT-20);
 #   3. the online search of «مكتبة خزانة» brought up to date when the library's list changed (search.yml, SRCH-25);
 #   4. the links of a tool («شرح المتون الحوزوية», «مصحف القراءات والتفسير») carried over when one of its books was
 #      written again in the library (links.yml, SHR-32);
 #   5. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
 #      off after 60 days without activity.
 # Reads khizana with SOURCE_TOKEN (read-only), and this repository with GH_TOKEN (this run's own).
+# «نسخة المطوّر» (UPD-7) is NOT started by a push any more (Ali, 2026-12-28: «bundle them together, then push one developer
+# copy … if I tell you that this is a bundle, I want to test it now, then it goes to the developer copy»). It is made only when
+# asked for, with BUNDLE: the numbers of the bundle's pull requests («462 470»), merged over main in that order, or «main» for
+# main alone. A run with BUNDLE does that and nothing else.
 # IOS_NOW=now makes the iPhone's and iPad's copy at once. DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
 set -euo pipefail
 
@@ -52,8 +53,40 @@ LIVE=$(jq -r '.workflow_runs[] | select(.conclusion != "cancelled") | .display_t
 # (compared as text: awk compares two number-like words as numbers, and a key such as «55455851e871» reads as
 # 55455851×10^871, infinite like «9588e9955838», so a new test copy passed for built and never started)
 started() { awk -v k="$1" -v w="$2" -v f="$3" '$1 == k && ($f "") == (w "") { found = 1 } END { exit !found }' <<<"$LIVE"; }
-# the key of the newest test copy that was not replaced: the copy everyone gets by «البحث عن تحديث»
-newest_copy() { awk '$1 == "test-copy" { print $4; exit }' <<<"$LIVE"; }
+
+# A bundle was asked for: its developer copy, and nothing else of what is below (TEST-6)
+if [ -n "${BUNDLE:-}" ]; then
+  stop() { say "NO COPY: $1"; echo "::error::no copy: $1"; exit 1; }
+  read -ra ASKED <<<"$(tr ',#\n' '   ' <<<"$BUNDLE")"
+  [ "${#ASKED[@]}" -gt 0 ] || stop "say which pull requests are in the bundle, or «main»."
+  MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
+  KEYSRC="main $(program "$MAIN")" HEADS="" NAMES=""
+  for NUM in "${ASKED[@]}"; do
+    [ "$NUM" != main ] || continue
+    [[ "$NUM" =~ ^[0-9]+$ ]] || stop "«$NUM» is not a pull request's number."
+    PR=$(src "repos/$SRC/pulls/$NUM" --jq '"\(.state) \(.merged) \(.base.ref) \(.head.repo.full_name) \(.head.sha)"') || stop "pull request #$NUM can't be read."
+    read -r STATE MERGED BASE FROM SHA <<<"$PR"
+    if [ "$MERGED" = true ] && [ "$BASE" = main ]; then say "#$NUM is in main already."; continue; fi
+    [ "$STATE $BASE $FROM" = "open main $SRC" ] || stop "#$NUM is not an open pull request into main."
+    case " $HEADS " in *" $SHA "*) continue ;; esac
+    KEYSRC+=$'\n'"#$NUM $(program "$SHA")"
+    HEADS+="${HEADS:+ }$SHA" NAMES+=" + #$NUM (${SHA:0:7})"
+  done
+  KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
+  # the newest copy that came out or is being made; one that failed is made again when asked for again
+  HAVE=$(jq -r '[.workflow_runs[] | select(.status != "completed" or .conclusion == "success") | .display_title | split(" ") | select(.[0] == "test-copy")][0] // [] | "\(.[1] // "") \(.[3] // "")"' <<<"$RUNS")
+  if [ "${HAVE#* }" = "$KEY" ]; then
+    say "نسخة المطوّر ${HAVE% *} is this bundle already: main ${MAIN:0:7}${NAMES} (key $KEY)."
+    exit 0
+  fi
+  LAST=$(curl -fsSL "https://github.com/$OWN/releases/download/test/latest.json" | jq -r '.version // ""')
+  N=$(awk -v last="$LAST" '
+    BEGIN { if (match(last, /-test\.[0-9]+$/)) n = substr(last, RSTART + 6) + 0 }
+    $1 == "test-copy" && $2 ~ /^[0-9]+$/ && $2 + 0 > n { n = $2 + 0 }
+    END { print n + 1 }' <<<"$ALL")
+  build test-copy "$MAIN" "$N" "نسخة المطوّر $N from main ${MAIN:0:7}${NAMES} (key $KEY)" "$HEADS" "$KEY"
+  exit 0
+fi
 
 # 1. public release
 VERSION=$(src "repos/$SRC/contents/app/src-tauri/tauri.conf.json?ref=main" \
@@ -69,16 +102,13 @@ else
   build release "$MAIN" "$VERSION" "the public release $VERSION from main ${MAIN:0:7}"
 fi
 
-# 2. test copy: main plus every open pull request (from khizana itself, oldest first), named by a key
-# made of the program trees of main and of each pull request's head; built when the newest test copy has another key.
-# (2026-12-20: GitHub failed for a moment to list the pull requests, so copy 596 was built from main alone, replacing
-# 595, which had them all, and the watcher never built them again because 595 had their key. Now no copy is started
-# while the list can't be read, and a key counts as built only by the newest copy: the one everyone gets.)
+# 2. main plus every open pull request (from khizana itself, oldest first), named by a key made of the program trees of main
+# and of each pull request's head (nothing is started while the list can't be read: it would leave out every pull request).
 MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
 # (SOURCE_TOKEN needs «Pull requests: Read-only» for this)
 if ! PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
   --jq "[.[] | select(.head.repo.full_name == \"$SRC\")] | sort_by(.number) | .[] | \"\\(.number) \\(.head.sha) \\(.head.ref)\"" 2>&1); then
-  echo "::warning::can't list khizana's pull requests ($PRS): no test copy this time (from main alone it would leave out every open pull request); looked at again next time. If it lasts, SOURCE_TOKEN needs «Pull requests: Read-only»."
+  echo "::warning::can't list khizana's pull requests ($PRS): no copy for the iPhone and the iPad this time (from main alone it would leave out every open pull request); looked at again next time. If it lasts, SOURCE_TOKEN needs «Pull requests: Read-only»."
   PRS=FAILED
 fi
 if [ "$PRS" != FAILED ]; then
@@ -89,17 +119,6 @@ while read -r NUM SHA REF; do
   HEADS+="${HEADS:+ }$SHA" NAMES+=" + #$NUM ($REF ${SHA:0:7})"
 done <<<"$PRS"
 KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
-if [ "$(newest_copy)" = "$KEY" ]; then
-  say "main ${MAIN:0:7}${NAMES} (key $KEY) has its test copy."
-else
-  LAST=$(curl -fsSL "https://github.com/$OWN/releases/download/test/latest.json" | jq -r '.version // ""')
-  N=$(awk -v last="$LAST" '
-    BEGIN { if (match(last, /-test\.[0-9]+$/)) n = substr(last, RSTART + 6) + 0 }
-    $1 == "test-copy" && $2 ~ /^[0-9]+$/ && $2 + 0 > n { n = $2 + 0 }
-    END { print n + 1 }' <<<"$ALL")
-  build test-copy "$MAIN" "$N" "نسخة المطوّر $N from main ${MAIN:0:7}${NAMES} (key $KEY)" "$HEADS" "$KEY"
-fi
-
 # The iPhone's and the iPad's copy (PLAT-20; Ali, 2026-12-27, after the new notes were missing from copy 14, which one thread had
 # made of its own work: «When I add a feature or edit a feature, I want it to be added in on all platforms»): the same main and
 # pull requests, so nothing has to be added there one by one. Once a day, from 04:00 UTC (7 in the morning in Baghdad), when the
