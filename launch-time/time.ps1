@@ -20,12 +20,14 @@ public static class L {
   static IntPtr AssignSelfChild;
   delegate bool EW(IntPtr h, IntPtr l); [DllImport("user32.dll")] static extern bool EnumWindows(EW f, IntPtr l); [DllImport("user32.dll")] static extern uint GetWindowThreadProcessId(IntPtr h, out uint p); [DllImport("user32.dll")] static extern bool IsWindowVisible(IntPtr h);
   [StructLayout(LayoutKind.Sequential)] struct R { public int l, t, r, b; } [DllImport("user32.dll")] static extern bool GetWindowRect(IntPtr h, out R r);
-  public static string Watch(Process p, int limit) { var s = Stopwatch.StartNew(); double win = -1, drawn = -1, most = 0; int best = 0; var log = new List<string>();
+  public static string Frames; // a folder: the window as it stands, every 60 ms at the most
+  public static string Watch(Process p, int limit) { long shot = -100; int shots = 0; var s = Stopwatch.StartNew(); double win = -1, drawn = -1, most = 0; int best = 0; var log = new List<string>();
     using (var bmp = new Bitmap(160, 100)) while (s.ElapsedMilliseconds < limit) { IntPtr h = IntPtr.Zero; R rc = new R();
       EnumWindows((w, _) => { uint id; GetWindowThreadProcessId(w, out id); R q; if (id == p.Id && IsWindowVisible(w) && GetWindowRect(w, out q) && q.r - q.l > 500) { h = w; rc = q; } return true; }, IntPtr.Zero);
       if (h != IntPtr.Zero) { if (win < 0) win = s.ElapsedMilliseconds;
+        if (Frames != null && s.ElapsedMilliseconds - shot > 60 && shots < 90) { shot = s.ElapsedMilliseconds; shots++; using (var big = new Bitmap(rc.r - rc.l, rc.b - rc.t)) { using (var g = Graphics.FromImage(big)) g.CopyFromScreen(rc.l, rc.t, 0, 0, big.Size); using (var small = new Bitmap(big, big.Width / 3, big.Height / 3)) small.Save(Frames + "\\" + shot.ToString("00000") + ".png"); } }
         using (var g = Graphics.FromImage(bmp)) { var set = new HashSet<int>(); for (int y = 1; y < 5; y++) { g.CopyFromScreen(rc.l + (rc.r - rc.l) / 2 - 80, rc.t + (rc.b - rc.t) * y / 6, 0, 0, bmp.Size); for (int i = 0; i < 160; i += 2) for (int k = 0; k < 100; k += 2) set.Add(bmp.GetPixel(i, k).ToArgb()); }
-          if (set.Count > best) { best = set.Count; most = s.ElapsedMilliseconds; } if (drawn < 0 && set.Count > 60) drawn = s.ElapsedMilliseconds; } if (drawn > 0 && s.ElapsedMilliseconds > drawn + 1500) break; }
+          if (set.Count > best) { best = set.Count; most = s.ElapsedMilliseconds; } if (drawn < 0 && set.Count > 120) drawn = s.ElapsedMilliseconds; } if (drawn > 0 && s.ElapsedMilliseconds > drawn + 1500) break; }
       Thread.Sleep(15); }
     return "window " + win + "  first words " + drawn + "  colours " + best; }
 }
@@ -34,18 +36,18 @@ function Disk { $d = Get-CimInstance Win32_PerfRawData_PerfDisk_PhysicalDisk -Fi
 Get-CimInstance Win32_Processor | Select-Object -First 1 Name, NumberOfLogicalProcessors | Format-List
 $exe = Get-ChildItem $env:LOCALAPPDATA, $env:ProgramFiles -Recurse -Filter Khizana.exe -ErrorAction SilentlyContinue | Select-Object -First 1 -Expand FullName
 "program: $exe"; "defender watches: $((Get-MpComputerStatus -ErrorAction SilentlyContinue).RealTimeProtectionEnabled)"
-function One($name, $percent, $cold) {
-  if ($cold) { $r = [L]::Forget(); Start-Sleep 1 }
-  $a = Disk; $p = $null; $j = [L]::Start($exe, '', $percent, [ref]$p); $w = [L]::Watch($p, 90000); $b = Disk
-  "KHIZANA $name cpu $percent% cold $cold : $w  disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"
-  [void][L]::TerminateJobObject($j, 0); Get-Process Khizana -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 2
+$test = Get-ChildItem $env:LOCALAPPDATA -Recurse -Filter KhizanaTest.exe -ErrorAction SilentlyContinue | Select-Object -First 1 -Expand FullName
+"developer copy: $test $((Get-Item $test).VersionInfo.ProductVersion)"
+function One($which, $percent, $cold, $frames) {
+  $exe2 = if ($which -eq 'NEW') { $test } else { $exe }
+  if ($cold) { [void][L]::Forget(); Start-Sleep 1 }
+  if ($frames) { New-Item -ItemType Directory -Force "frames/$frames" | Out-Null; [L]::Frames = "$PWD\frames\$frames" } else { [L]::Frames = $null }
+  $a = Disk; $p = $null; $j = [L]::Start($exe2, '', $percent, [ref]$p); $w = [L]::Watch($p, 90000); $b = Disk
+  "$which cpu $percent% cold $cold : $w  disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"
+  [void][L]::TerminateJobObject($j, 0); Get-Process Khizana, KhizanaTest -ErrorAction SilentlyContinue | Stop-Process -Force; Start-Sleep 2
 }
-$wv = Resolve-Path wvout/wv.exe
-function Made($m, $c, $cold) { if ($cold) { [void][L]::Forget(); Start-Sleep 1 }
-  Remove-Item o.txt -ErrorAction SilentlyContinue; $a = Disk; $p = $null; $j = [L]::Start($wv, "$m $PWD\o.txt $PWD\wvdata", $c, [ref]$p); [void]$p.WaitForExit(60000); $b = Disk
-  "MADE-UP $m cpu $c% cold $cold : engine, drawn, files, ms handing = $(Get-Content o.txt -ErrorAction SilentlyContinue)  disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"; [void][L]::TerminateJobObject($j, 0); Start-Sleep 1 }
-One 'first ever' 100 $true
-Made 'blank' 100 $false
-foreach ($i in 1..4) { [void][L]::Forget(); Start-Sleep 1; $a = Disk; Start-Sleep 5; $b = Disk; "NOTHING 5 s : disk reads $($b.n - $a.n)  MB $([math]::Round(($b.b - $a.b) / 1MB))"
-  Made 'blank' 100 $true; Made 'one' 100 $true; Made 'many' 100 $true; One 'again' 100 $true }
-foreach ($c in 100, 25, 10) { foreach ($i in 1..3) { One 'again' $c $false } }
+One 'NEW' 100 $true 'new-first'; One 'OLD' 100 $true
+foreach ($i in 1..5) { One 'OLD' 100 $true; One 'NEW' 100 $true }
+foreach ($c in 100, 25, 10) { foreach ($i in 1..4) { One 'OLD' $c $false; One 'NEW' $c $false } }
+One 'NEW' 10 $true 'new-slow'; One 'OLD' 10 $true 'old-slow'
+Get-ChildItem "$env:APPDATA\Khizana Test" -ErrorAction SilentlyContinue | Select-Object Name, Length | Format-Table
