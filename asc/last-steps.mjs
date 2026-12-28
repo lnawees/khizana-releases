@@ -23,7 +23,7 @@ const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JS
 // back; `submit` hands both versions to Apple's reviewers.
 //   before it: mac.yml made the Mac's copy from the public release's commit and sent it (`archive=<run>`, `build=<BUILDS.MAC_OS>`), and
 //   ios.yml the iPhone's (`BUILDS.IOS`); App Privacy is answered and published in the browser. A platform is left out by an empty number.
-const RELEASE = '1.1.1', BUILDS = { MAC_OS: '3', IOS: '' }, STEP = 'prepare';
+const RELEASE = '1.1.1', BUILDS = { MAC_OS: '3', IOS: '' }, STEP = 'submit';
 const VERSIONS = { MAC_OS: 'b2dc842b-a8f4-425e-a7f1-bfe5c5241bc2', IOS: '9dfd4f36-0037-4908-8c3b-e62b72c12d02' };
 async function said(path, method, data) {
   const r = await fetch(`https://api.appstoreconnect.apple.com${path}`, { method, headers: { Authorization: `Bearer ${token()}`, 'Content-Type': 'application/json' }, body: JSON.stringify(data) }), t = await r.text(), j = t ? JSON.parse(t) : {}, errors = [];
