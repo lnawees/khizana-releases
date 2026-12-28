@@ -11,3 +11,30 @@ ok   the end, 150 ms at rest, along the line: {"from":6,"to":0,"scrolled":0,"und
 ok   the end, 300 ms at rest, along the line: {"from":6,"to":0,"scrolled":0,"under":69,"back":0,"bar":[[0,"first 18,307"],[3330,""]],"up":3286} (9804 ms)
 ok   the beginning, 20 ms at rest, up: {"from":6,"to":16,"scrolled":0,"under":5,"back":1,"bar":[[0,"first 18,307"],[1444,""],[2620,"first 8,307"]],"up":2242} (8798 ms)
 ok   the beginning, 150 ms at rest, up: {"from":6,"to":6,"scrolled":0,"under":11,"back":0,"bar":[[0,"first 18,307"],[2351,""],[3145,"first 18,227"]],"up":3215} (11456 ms)
+ok   the beginning, 300 ms at rest, up: {"from":9,"to":9,"scrolled":0,"under":20,"back":0,"bar":[[2,"first 53,264"],[3182,""],[3971,"first 53,184"]],"up":4043} (12298 ms)
+all well
+memory: Khizana [50283]: 64-bit    Footprint: 77 MB (16384 bytes per page)     phys_footprint: 77 MB     phys_footprint_peak: 88 MB com.apple.WebKit.WebContent [50350]: 64-bit    Footprint: 112 MB (16384 bytes per page) 
+20:05:30.877 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:07:40.658 ["resize","402x504"]
+20:07:43.037 ["resize","402x778"]
+20:07:46.647 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:07:48.273 ["warn","[TAURI] Couldn't find callback id 3489119900. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+20:07:48.288 ["warn","[TAURI] Couldn't find callback id 3147648519. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+20:13:07.407 ["resize","402x504"]
+20:13:14.578 ["resize","402x778"]
+20:13:53.669 ["resize","402x504"]
+20:14:00.874 ["resize","402x778"]
+20:15:43.668 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:20:36.683 ["resize","402x504"]
+20:21:38.821 ["resize","402x778"]
+20:21:57.906 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:39:28.525 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:40:58.541 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:41:43.174 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:44:09.751 ["resize","402x504"]
+20:44:18.136 ["resize","402x778"]
+20:44:27.166 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:45:36.578 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:46:59.518 ["resize","402x504"]
+20:47:05.901 ["resize","402x778"]
+20:47:19.207 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
