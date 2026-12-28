@@ -1,0 +1,12 @@
+# A folder of books to add, in folders of its own: books.py <where>   (the phone's walk, the iPhone's)
+import os, sys, random
+s = sys.argv[1]; random.seed(7)
+for d in ('الفقه/جواهر الكلام', 'الأصول', '.مخفي'): os.makedirs(os.path.join(s, d), exist_ok=True)
+w = 'الكلام في هذه المسألة يقع مقامين وقد تقدم المباحث السابقة ما ينفع المقام ثم إن الظاهر من الأخبار هو القول بالجواز مطلقا وأما الاستدلال بالإجماع فغير تام لاحتمال كونه مدركيا والعمدة هي الروايات المعتبرة'.split()
+def page(k): return '\n'.join(' '.join(random.choice(w) for _ in range(45)) + '.' for _ in range(k))
+def book(f, n, k): open(os.path.join(s, f), 'w', encoding='utf-8').write('\n'.join(f'ص {p}\n{page(k)}\n' for p in range(1, n + 1)))
+book('الأصول/كفاية الأصول.txt', 40, 5)
+book('الأصول/كتاب طويل.txt', 650, 6)
+for v in (1, 2, 3): book(f'الفقه/جواهر الكلام/جواهر الكلام ج{v}.txt', 12, 4)
+open(os.path.join(s, 'الفقه/صورة.jpg'), 'wb').write(b'\xff\xd8\xff\xe0 not a book')
+open(os.path.join(s, '.مخفي/مخفي.txt'), 'w', encoding='utf-8').write('هذا ملف مخفي. ' * 40)

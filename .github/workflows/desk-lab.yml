@@ -1,0 +1,49 @@
+name: desk-lab
+
+# The choosing of words tried on an iPhone, an iPad and a Mac (lnawees/khizana docs/rules/reader.md ANN-22, android.md PLAT-17, PLAT-18):
+# Macs that stay on for a few hours, build Khizana, and try it as asked in desk-lab/run/ (desk-lab/lab.mjs). Which machines:
+# desk-lab/start.json. Only on this branch; it publishes nothing.
+on:
+  push:
+    branches: [claude/project-thread-n8bs41]
+    paths: [desk-lab/start.json]
+
+permissions:
+  contents: write
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      mac: ${{ steps.l.outputs.mac }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: |
+          echo "mac=$(jq -c '[.[] | select(.on | (startswith("windows") or startswith("ubuntu")) | not)]' desk-lab/start.json)" >> "$GITHUB_OUTPUT"
+  mac:
+    needs: plan
+    if: needs.plan.outputs.mac != '[]'
+    strategy:
+      fail-fast: false
+      matrix:
+        include: ${{ fromJson(needs.plan.outputs.mac) }}
+    runs-on: ${{ matrix.on }}
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: lnawees/khizana
+          ref: claude/project-thread-n8bs41
+          token: ${{ secrets.SOURCE_TOKEN }}
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin,aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
+      - uses: Swatinem/rust-cache@v2
+        with:
+          key: mac
+      - uses: actions/checkout@v4
+        with:
+          ref: claude/project-thread-n8bs41
+          path: rel
+      - run: node rel/desk-lab/lab.mjs ${{ matrix.lab }}
