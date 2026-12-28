@@ -58,3 +58,18 @@ dua drawn over: {"n": 636, "s": "ء كميل إقبال الأعمال، ج ٣،
 dua quickly: {"n": 636, "s": "ء كميل إقبال الأعمال، ج ٣، ص … َها كُلُّ شَيْءٍ، وَبِجَبَرُ", "step": "first", "desk": true, "keys": "copy,hl,note,find,more", "bar": [309, 143, 630, 181], "gap": 10, "menu": false, "size": "1024x674"}
 dua copied: {"n": 0, "s": "", "step": "copied", "desk": true, "keys": "ref", "bar": [388, 143, 551, 181], "gap": null, "menu": false, "size": "1024x674"}
 dua on the clipboard: ["وَهُوَ من الدّعوات المعروفة. قالَ العلاّمة المجلسي (رض): إنّ", 574]
+dua highlighted: {"n": 0, "s": "", "step": "mark", "desk": true, "keys": "colour,colour,colour,colour,colour,marknote,unmark", "bar": [347, 143, 593, 181], "gap": null, "menu": false, "size": "1024x674"}
+dua a line: {"n": 0, "s": "", "step": "mark", "desk": true, "keys": "colour,colour,colour,colour,colour,marknote,unmark", "bar": [347, 143, 593, 181], "gap": null, "menu": false, "size": "1024x674"}
+NO LINES: "only 7 lines"
+dua note: "no note on the bar"
+dua its window: null
+no such key: escape
+dua «⋯»: {"n": 90, "s": "حَمَنِي، وَتَجْعَلَنِي بِقِس … عِ الأحْوالِ مُتَواضِعاً. ال", "step": "", "keys": "", "gap": null, "menu": true, "size": "1024x674"}
+no such key: escape
+dua left: {"n": 0, "s": "", "step": "", "keys": "", "gap": null, "menu": false, "size": "1024x674"}
+2026-12-28 19:55:12.122 E  Khizana[49091:21b6f] [com.apple.TCC:access] WebContent[49125] send_message_with_reply_sync(): XPC_ERROR_CONNECTION_INVALID for message 0x600001f38660
+2026-12-28 19:55:12.122 E  Khizana[49091:21b6f] [com.apple.TCC:access] WebContent[49125] TCCAccessRequest_block_invoke: Connection invalid
+2026-12-28 19:55:13.004 E  Khizana[49091:21bfd] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[49125] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-28 19:55:12.187 E  Khizana[49091:21bfd] [com.apple.WebKit:ResourceLoadStatistics] WebContent[49125] Unable to hide query parameters from script (missing data)
+	"XPCErrorDescription" => <string: 0x7ff85752af40> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+Invalidation reason: Connection init failed at lookup with error 159 - Sandbox restriction
