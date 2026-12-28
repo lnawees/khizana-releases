@@ -36,3 +36,27 @@ com.facebook.WebDriverAgentRunner.xctrunner: 89457
 }
 installed /Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator/Khizana.app
 == notemarks
+     asked: null
+ok   Khizana: 820x1123 (81605 ms)
+FAIL a note with two passages: not there: .ntrow «أقوال»
+FAIL the foot of the first passage: the line under it: page: undefined is not an object (evaluating 'q.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+FAIL the head of the first passage: the line over it: page: undefined is not an object (evaluating 'q.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+FAIL far under everything: the last line: page: undefined is not an object (evaluating '[...document.querySelectorAll('.ned > .nb')].at(-1).getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+FAIL a press in the words of a line: there: page: Argument 1 ('node') to Range.selectNodeContents must be an instance of Node selectNodeContents@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
