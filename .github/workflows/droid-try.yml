@@ -4,10 +4,10 @@ name: droid-try
 on:
   push:
     branches: [claude/project-thread-7fy389]
-    paths: [droid-try/**, .github/workflows/droid-try.yml]
+    paths: [droid-try/*, .github/workflows/droid-try.yml]
 
 permissions:
-  contents: read
+  contents: write
 
 concurrency:
   group: droid-try
@@ -48,9 +48,8 @@ jobs:
       - run: KZ="$PWD" bash rel/droid-try/build.sh
       - run: bash rel/droid-try/boot.sh 35
       - run: mkdir -p out && OUT="$PWD/out" node rel/droid-try/walk.mjs 2>&1 | tee out/walk.txt
-      - uses: actions/upload-artifact@v4
-        if: always()
-        with:
-          name: walk
-          path: out
-          retention-days: 3
+      - if: always()
+        run: |
+          cd rel && rm -rf droid-try/out && mkdir -p droid-try/out && cp ../out/* droid-try/out/
+          git config user.name github-actions && git config user.email github-actions@users.noreply.github.com
+          git add droid-try/out && git commit -q -m "droid-try: what was seen" && git pull -q --rebase origin claude/project-thread-7fy389 && git push -q origin HEAD:claude/project-thread-7fy389
