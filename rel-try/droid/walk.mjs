@@ -28,16 +28,16 @@ const drag = async (a, b, k) => {
 const clear = async () => { await js('getSelection().removeAllRanges(); return 1'); await nap(700); };
 
 await step('a new user: the welcome, five pages, nothing new', async () => {
-  adb('install', '-r', '/tmp/khizana.apk'); start(); await link(); await until('return !!document.querySelector("[data-act=welgo]")', 60000); await nap(1500); shot('welcome');
+  adb('install', '-r', '/tmp/khizana.apk'); start(); await link(); await until('return !!document.querySelector("[data-act=welgo]")', 60000); await nap(6000); shot('welcome');
   const asked = soft('dumpsys activity activities | grep -m1 topResumed'); await js(`const i = document.querySelector('[data-in="welname"]'); if (i) { i.value = 'محمد'; i.dispatchEvent(new Event('input', { bubbles: true })); } return 1`);
-  await press('[data-act="welgo"]'); await until('return !!document.querySelector(".gd-page")'); await nap(900); shot('first-page');
+  await press('[data-act="welgo"]'); await until('return !!document.querySelector(".gd-page")'); await nap(4000); shot('first-page');
   const head = await js('return document.querySelector(".gd-kicker").textContent'), n = await js('return document.querySelectorAll(".gd-dot").length');
   for (let i = 0; i < n; i++) { if (i === 2) shot('page-read'); await press('.gd-next'); await nap(600); }
   await nap(2500); shot('after-pages'); must(head === 'تعرّف على تطبيق خزانة' && n === 5, { head, n });
   return { head, n, before: asked.trim().slice(0, 120), after: soft('dumpsys activity activities | grep -m1 topResumed').trim().slice(0, 160) };
 });
 await step('a long book added', async () => {
-  soft(`pm grant ${PKG} android.permission.POST_NOTIFICATIONS`); soft('input keyevent 4'); await calm(); await js('location.reload(); return 1').catch(() => 0); await nap(3000); await link(); await until('return !!document.querySelector("[data-act]")');
+  soft(`pm grant ${PKG} android.permission.POST_NOTIFICATIONS`); await calm(); await js('location.reload(); return 1').catch(() => 0); await nap(3000); await link(); await until('return !!document.querySelector("[data-act]")');
   const F = `/data/data/${PKG}/files`; soft('mkdir -p /data/local/tmp/kz'); adb('push', '/tmp/book.txt', '/data/local/tmp/kz/book.txt'); soft(`mkdir -p ${F}; cp /data/local/tmp/kz/book.txt ${F}/book.txt; chmod 666 ${F}/book.txt; chcon $(ls -Zd ${F} | cut -d' ' -f1) ${F}/book.txt; chown $(stat -c %U /data/data/${PKG}) ${F}/book.txt`);
   return js(`${imports} await api('add_book', { book: { title: 'كتاب التجربة', authors: ['المؤلف'], editors: [], category: 'أصول الفقه', also: [], publisher: null, year: null, edition: null, remarks: null, cover: null }, paths: ['${F}/book.txt'] }); S.books = await api('books'); const { openBook } = await import('/js/reader.js'); await openBook(S.books[0].id, 0, 1); return S.books[0].id`, 120000);
 });
