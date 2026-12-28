@@ -1,0 +1,69 @@
+20:27  up  1:02, 1 user, load averages: 2.97 2.81 4.55
+ %CPU   PID  ELAPSED COMM
+ 51.2  1131    59:11 /var/folders/sc/k_jj0cw97xl3c58x9snpn7480000gn/T/provjobd1043299514
+ 28.0 16952    00:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 25.3 16951    00:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 21.5 16949    00:00 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared
+ 12.0  1087    59:12 /usr/libexec/sysmond
+  9.0   119 01:01:27 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  8.0     1 01:01:43 /sbin/launchd
+2026-12-28 20:20:56.759 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a48f056a0] activating connection: mach=true listener=false peer=false name=com.apple.coreservices.launchservicesd
+2026-12-28 20:20:56.760 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49807170] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-28 20:20:56.760 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49806d00] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-28 20:20:56.762 A  com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] (libsystem_info.dylib) Retrieve User by ID
+2026-12-28 20:20:56.763 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49904320] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-28 20:20:56.763 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.xpc:connection] [0x7f7a49904430] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.agent
+2026-12-28 20:20:56.767 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49a044c0] activating connection: mach=true listener=false peer=false name=com.apple.pasteboard.1
+2026-12-28 20:20:56.768 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49a045d0] activating connection: mach=true listener=false peer=false name=com.apple.distributed_notifications@Uv3
+2026-12-28 20:20:56.771 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a498077c0] activating connection: mach=false listener=false peer=false name=com.apple.ViewBridgeAuxiliary
+2026-12-28 20:20:56.779 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a499040c0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-28 20:20:56.786 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49a046e0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-28 20:20:56.796 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.launchservices:default] No appex record for item at <private>
+2026-12-28 20:20:56.799 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.processmanager:front-35286506] CHECKIN: pid=2538
+2026-12-28 20:20:56.807 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.processmanager:front-35286506] CHECKEDIN: pid=2538 asn=0x0-0xae0ae foreground=0
+2026-12-28 20:20:56.808 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49807ad0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.modifydb
+2026-12-28 20:20:56.808 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a48f05da0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-28 20:20:56.808 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a48f05da0] Connection returned listener port: 0x4403
+2026-12-28 20:20:56.809 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411ad] [com.apple.xpc:connection] [0x7f7a48f060c0] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x7f7a48f05da0.peer[133].0x7f7a48f060c0
+2026-12-28 20:20:56.809 A  com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] (TCC) TCCAccessRequest() IPC
+2026-12-28 20:20:56.809 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49a06380] activating connection: mach=true listener=false peer=false name=com.apple.tccd.system
+2026-12-28 20:20:56.811 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49a06380] invalidated after the last release of the connection object
+2026-12-28 20:20:56.811 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.SkyLight:default] server port 0x00004803, session port 0x00004803
+2026-12-28 20:20:56.821 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.SkyLight:default] New connection 0x6a0bb main
+2026-12-28 20:20:56.822 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.processmanager:front-35286506] FRONTLOGGING: version 1
+2026-12-28 20:20:56.822 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.processmanager:front-35286506] Registered, pid=2538 ASN=0x0,0xae0ae
+2026-12-28 20:20:56.823 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a49904910] activating connection: mach=true listener=false peer=false name=com.apple.analyticsd
+2026-12-28 20:20:56.825 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a48f05da0] Connection returned listener port: 0x4403
+2026-12-28 20:20:56.829 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411ad] [com.apple.CoreAnalytics:client] Received configuration update from daemon (initial)
+2026-12-28 20:20:56.831 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.AppKit:AutomaticTermination] void _NSDisableAutomaticTerminationAndLog(NSString *) No windows open yet
+2026-12-28 20:20:56.832 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-28 20:20:56.834 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-28 20:20:56.835 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] (libMobileGestalt.dylib) Failed to copy the SysCfgDict MG key with error: 0
+2026-12-28 20:20:56.837 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.AppKit:Appearance] Current system appearance, (HLTB: 1), (SLS: 0)
+2026-12-28 20:20:56.837 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.AppKit:Appearance] Post-registration system appearance: (HLTB: 1)
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.FrontBoard:Common] FBSWorkspace: endpoint monitoring is disabled.
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.FrontBoard:Common] FBSWorkspace: default shell endpoint is disabled.
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.runningboard:connection] Initializing connection
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.xpc:connection] [0x7f7a49808500] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-28 20:20:56.839 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a48f05da0] Connection returned listener port: 0x4403
+2026-12-28 20:20:56.840 A  com.apple.appkit.xpc.openAndSavePanelService[2538:411ad] (RunningBoardServices) didChangeInheritances
+2026-12-28 20:20:56.841 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-28 20:20:56.841 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.runningboard:connection] Identity resolved as xpcservice<com.apple.appkit.xpc.openAndSavePanelService([app<application.org.khizanalibrary.app.12887929744.12887929773
+2026-12-28 20:20:56.847 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411a3] [com.apple.xpc:connection] [0x7f7a48f05da0] Connection returned listener port: 0x4403
+2026-12-28 20:20:56.850 A  com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] (AppIntents) appintents:register process
+2026-12-28 20:20:56.851 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.appintents:Connection] Created a new Process Instance Registry XPC connection (inactive)
+2026-12-28 20:20:56.851 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.xpc:connection] [0x7f7a4990ccb0] activating connection: mach=true listener=false peer=false name=com.apple.linkd.autoShortcut
+2026-12-28 20:20:56.851 Df com.apple.appkit.xpc.openAndSavePanelService[2538:411aa] [com.apple.appintents:Connection] Activated connection to linkd (ApplicationService)
+/Users/runner/Library/Logs/DiagnosticReports:
+iconservicesagent-2026-12-28-200917.ips
+com.apple.dock.extra-2026-12-28-194923.000.ips
+com.apple.dock.extra-2026-12-28-194923.ips
+iconservicesagent-2026-12-28-194920.ips
+com.apple.dock.extra-2026-12-28-193840.ips
+iconservicesagent-2026-12-28-193838.ips
+com.apple.dock.extra-2026-12-28-193319.ips
+iconservicesagent-2026-12-28-193317.ips
+com.apple.dock.extra-2026-12-28-193041.ips
