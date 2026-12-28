@@ -147,3 +147,45 @@ memory: Khizana [88758]: 64-bit    Footprint: 105 MB (16384 bytes per page)     
 21:03:22.904 ["resize","820x1123"]
 == newuser
 ok   the welcome: 1 (15754 ms)
+ok   the pages after it: {"n":5,"seen":[{"kick":"تعرّف على تطبيق خزانة","t":"مكتبة خزانة","lines":"تعرّف على تطبيق خزانة ١ من ٥ مكتبة خزانة تصفّح كلّ كتب مكتبة خزانة المتاحة، وبإمكانك قراءتها على الإنترنت أو تنزيلها في جهازك لتصفحها والبحث فيها من دون اتصال بالإنترنت. التالي ","pic":["img/guide/in_books-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"البحث","lines":"تعرّف على تطبيق خزانة ٢ من ٥ البحث ابحث عن اسم الكتاب، أو المؤلّف، أو عبارة من نصوص الكتب. إمكانية ترتيب النتائج وتصفيتها حسب الحاجة. السابق التالي ","pic":["img/guide/in_search-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"القراءة والملاحظات","lines":"تعرّف على تطبيق خزانة ٣ من ٥ القراءة والملاحظات حدد النص عن طريق الضغط مطوّلًا، ومن ثمّ بإمكانك نسخ النص أو تظليله أو كتابة ملاحظة عليه أو البحث عنه. بإمكانك مراجعة ما ظللته أو كتبته من الملاحظات في صفحة (ملاحظاتي). السابق التالي ","pic":["img/guide/in_read-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"الأدوات العلمية","lines":"تعرّف على تطبيق خزانة ٤ من ٥ الأدوات العلمية أدوات تعين الباحث في بحثه، كمصحف القراءات والتفسير، وشرح المتون الحوزوية، والمعاجم اللغوية، وصفحة المصادر، والمطبعة. السابق التالي ","pic":["img/guide/in_tools-phone-day.webp",780]},{"kick":"تعرّف على تطبيق خزانة","t":"كتبي","lines":"تعرّف على تطبيق خزانة ٥ من ٥ كتبي كتبك التي قمت بتنزيلها من مكتبة خزانة، بإمكانك قراءتها من دون اتصال. أضف كتابًا من ملفاتك ليبقى متاحًا لك في خزانة، أو من كتب مكتبة خزانة. السابق تم ","pic":["img/guide/in_mine-phone-day.webp",780]}]} (11201 ms)
+     asked: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
+Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
+ok   then: {"fresh":true,"dialog":"","tip":"","newest":[]} (4124 ms)
+all well
+memory: Khizana [95335]: 64-bit    Footprint: 107 MB (16384 bytes per page)     phys_footprint: 107 MB     phys_footprint_peak: 111 MB com.apple.WebKit.WebContent [95358]: 64-bit    Footprint: 150 MB (16384 bytes per page) 
+20:19:35.704 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:19:46.073 ["resize","820x811"]
+20:19:49.663 ["resize","820x1123"]
+20:19:51.633 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:22:38.443 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:23:11.767 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:28:24.438 ["resize","820x811"]
+20:28:46.639 ["resize","820x1123"]
+20:29:28.370 ["resize","820x811"]
+20:29:37.737 ["resize","820x1123"]
+20:30:09.271 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:32:07.126 ["resize","820x811"]
+20:32:19.220 ["resize","820x1123"]
+20:32:33.245 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:33:41.031 ["resize","820x1180"]
+20:57:09.174 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:57:11.810 ["resize","820x1123"]
+20:57:13.222 ["resize","820x1123"]
+20:58:23.444 ["resize","820x811"]
+20:58:29.162 ["resize","820x1123"]
+20:58:56.600 ["resize","820x811"]
+20:59:01.133 ["resize","820x1123"]
+20:59:16.222 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:00:55.544 ["resize","820x811"]
+21:01:00.097 ["resize","820x1123"]
+21:01:04.110 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:01:27.726 ["resize","820x1180"]
+21:01:47.079 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:01:48.231 ["resize","820x1180"]
+21:01:49.039 ["resize","820x1123"]
+21:03:18.815 ["resize","820x811"]
+21:03:22.904 ["resize","820x1123"]
+21:03:32.532 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:03:38.045 ["resize","820x811"]
+21:03:40.322 ["resize","820x1123"]
+== rest
