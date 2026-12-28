@@ -1,5 +1,6 @@
 # The rest of 1.1.1 on a Mac: a new user, the mushaf's bar, exports, covers, a فهرس made by hand, two books of one name.   python3 rest.py new | rest
 import glob, os, subprocess, sys, time
+LOST = False
 from sel import SEL, away, hand, page, press, say, shot
 def osa(s): return subprocess.run(['osascript', '-e', s], capture_output=True, text=True).stdout.strip()
 def act(a, **v): return page('''const { actions } = await import('/js/actions.js'); const el = document.createElement('button'); Object.assign(el.dataset, %s); setTimeout(() => actions[%s](el), 30); return 1''' % (__import__('json').dumps(v), __import__('json').dumps(a)))
@@ -8,6 +9,8 @@ def click(css, words=''):
     if not isinstance(p, list): say('NOT THERE', css, words); return False
     hand('click', p[0], p[1] + 31); return True
 def out(name, title, sets, folder=False):
+    global LOST
+    if LOST: return say(name, 'left out: the Mac showed no window that saves')
     page('''const { S } = await import('/js/state.js'); window.__b = String(S.books.find((b) => b.title === '%s')?.id || ''); return __b''' % title)
     page('''const { actions } = await import('/js/actions.js'); const el = document.createElement('button'); el.dataset.id = __b; setTimeout(() => actions.exportdlg(el), 30); return 1'''); time.sleep(1.5)
     for s in sets: click('.dialog ' + s); time.sleep(.5)
@@ -17,7 +20,9 @@ def out(name, title, sets, folder=False):
     while time.time() - t < 200:
         r = page('''const { S } = await import('/js/state.js'); const x = S.dialog; return x && { kind: x.kind, busy: !!x.busy, said: x.said || '', done: x.done || '', saved: x.saved || '', text: x.text || '', buttons: [...document.querySelectorAll('.dialog .savedline button')].map((b) => b.innerText.trim()) }''', 8)
         if isinstance(r, dict) and (r['done'] or r['kind'] != 'export'): break
+        if not isinstance(r, dict) and time.time() - t > 40: break
         time.sleep(.4)
+    LOST = not isinstance(r, dict)
     say(name, round(time.time() - t, 1), r); shot(name + '-done')
     f = r.get('saved') if isinstance(r, dict) else ''
     if f: say(name + ' file', os.popen('ls -la "%s"' % f).read().strip()[-160:])
