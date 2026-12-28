@@ -14,7 +14,10 @@ def out(name, title, sets, folder=False):
     page('''const { S } = await import('/js/state.js'); window.__b = String(S.books.find((b) => b.title === '%s')?.id || ''); return __b''' % title)
     page('''const { actions } = await import('/js/actions.js'); const el = document.createElement('button'); el.dataset.id = __b; setTimeout(() => actions.exportdlg(el), 30); return 1'''); time.sleep(1.5)
     for s in sets: click('.dialog ' + s); time.sleep(.5)
-    shot(name + '-window'); click('.dialog [data-act="doexport"]'); time.sleep(3); shot(name + '-panel')
+    shot(name + '-window'); click('.dialog [data-act="doexport"]')
+    t = time.time(); n = '1' # (the system's own window that saves: a sheet of Khizana's; the first time it takes its time)
+    while time.time() - t < 90 and n in ('', '1'): time.sleep(.5); n = osa('tell application "System Events" to tell process "Khizana" to get (count of windows) + (count of sheets of window 1)')
+    say(name + ': the window that saves', n, round(time.time() - t, 1)); time.sleep(1.5); shot(name + '-panel')
     hand('key', 'return'); t = time.time()
     r = None
     while time.time() - t < 200:
