@@ -47,6 +47,7 @@ if (STEP === 'look') for (const i of (await ask(`/v1/apps/${APP}/appInfos`)).dat
   const d = await ask(`/v1/appInfos/${i.id}/ageRatingDeclaration`).catch((e) => ({ data: { attributes: e.message } }));
   show('its ages', { state: i.attributes.state, rating: i.attributes.appStoreAgeRating, unanswered: Object.entries(d.data.attributes).filter(([, x]) => x === null).map(([k]) => k), answers: d.data.attributes });
 }
+if (STEP === 'look') for (const platform of ['IOS', 'MAC_OS']) show(`${platform}'s newest copies`, (await ask(`/v1/builds?filter[app]=${APP}&filter[preReleaseVersion.platform]=${platform}&sort=-uploadedDate&limit=5&include=preReleaseVersion`)).data.map((b) => `${b.attributes.version} ${b.attributes.processingState} ${b.attributes.uploadedDate}`));
 for (const platform of Object.keys(BUILDS).filter((p) => BUILDS[p])) {
   const VERSION = VERSIONS[platform], BUILD = BUILDS[platform], v = await look(platform, 'as it stands');
   if (STEP === 'prepare') {
