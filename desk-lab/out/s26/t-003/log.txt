@@ -65,3 +65,9 @@ ok   the mushaf: copied: {"n":0,"s":"","step":"copied","keys":"ref,refnotes,adv"
 all well
 memory: Khizana [40452]: 64-bit    Footprint: 75 MB (16384 bytes per page)     phys_footprint: 75 MB     phys_footprint_peak: 93 MB com.apple.WebKit.WebContent [40541]: 64-bit    Footprint: 101 MB (16384 bytes per page) 
 == seltools
+ok   «شرح المتون»: [4,"touchsel android ios phone"] (15968 ms)
+ok   sharh: held: {"word":"الوضع","n":5,"s":"الوضع","first":[203,290,324],"last":[153,290,324],"step":"first","keys":"copy,hl,note,find,more","bar":[17,238,338,280],"gap":10,"out":false,"mbars":false,"size":"402x778","w":{"ms":2818,"frames":118,"gap":[270,1140],"late":6,"down":334,"up":1245,"len":[[0,0],[1140,5]],"empty":0,"back":0,"bar":[[0,""],[1553,"first 17,238"]],"under":0,"mbars":[[0,0]],"ev":["touchstart@334/1","contextmenu@835","touchend@1245"]}} (3904 ms)
+ok   sharh: drawn over four lines: {"from":5,"to":0,"s":"","step":"","gap":null,"out":null,"mbars":false,"w":{"ms":4180,"frames":240,"gap":[82,662],"late":5,"down":896,"up":2584,"len":[[0,5],[2597,0]],"empty":0,"back":0,"bar":[[0,"first 17,238"],[2608,""]],"under":94,"mbars":[[0,0]],"ev":["touchstart@896/1","touchend@2584","click@2595"]}} (4710 ms)
+FAIL sharh: its beginning drawn, waiting on the way: nothing chosen
+FAIL sharh: «⋯»: no «more» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+ok   sharh: copied: {"same":true,"a":{"n":0,"s":"","step":"copied","keys":"ref,refnotes","bar":[45,238,311,280],"gap":null,"out":false,"mbars":false,"size":"402x778"}} (5661 ms)
