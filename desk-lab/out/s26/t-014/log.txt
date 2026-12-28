@@ -1,0 +1,19 @@
+== blank3
+ok   the app: 1 (7100 ms)
+   302 | top | 0 | 0 | 0 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | render@tauri://localhost/js/app.js:488:84 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:423:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   303 | top | 0 | 5590 | 5590 | 21640 | auto | main | touchsel android ios phone ptr-top fixed bover mbars | standAt@tauri://localhost/js/reader.js:350:52 < render@tauri://localhost/js/app.js:494:28 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:423:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   307 | scrolled 5590
+   787 | top | 5590 | 3276 | 3275 | 19178 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+   839 | scrolled 3275
+   1014 | top | 3275 | 3164 | 3164 | 19030 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+   1033 | scrolled 3164
+ok   mushaf, a new start, a book: {"a":[true,null,"library",null,false,"touchsel android ios phone ptr-top"],"r":{"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114},"tr":["248:5590,21640,4,5,5600,4","323:5590,21640,4,10,5600,4","398:5590,21566,2,10,3865,4","538:5590,21566,0,10,2204,4","589:5590,21492,0,10,2204,4","690:5590,21492,0,10,2315,4","779:3275,19178,0,10,0,4","853:3275,19178,0,10,111,4","933:3275,19141,0,10,111,4","973:3164,19030,0,10,0,4","1013:3164,18993,0,10,0,4"],"now":[true,null,null,"touchsel android ios phone fixed bover mbars"]} (16955 ms)
+   494 | top | 0 | 0 | 0 | 21640 | auto | main | touchsel android ios phone fixed bover mbars | render@tauri://localhost/js/app.js:488:84 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:423:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   495 | top | 0 | 5590 | 5590 | 21640 | auto | main | touchsel android ios phone fixed bover mbars | standAt@tauri://localhost/js/reader.js:350:52 < render@tauri://localhost/js/app.js:494:28 < printAfter@tauri://localhost/js/printpage.js:181:58 < render@tauri://localhost/js/app.js:423:13 < loadFlow@tauri://localhost/js/reader.js:493:9
+   496 | top | 5590 | 0 | 0 | 21640 | auto | main | touchsel android ios phone fixed bover mbars | @tauri://localhost/js/app.js:452:136 < forEach@[native code] < render@tauri://localhost/js/app.js:452:47 < loadFlow@tauri://localhost/js/reader.js:493:9
+   517 | scrolled 0
+   890 | top | 0 | -2277 | 0 | 19215 | auto | main | touchsel android ios phone fixed bover mbars | stretchAnew@tauri://localhost/js/ios.js:526:6 < flowRests@tauri://localhost/js/reader.js:2534:14 < markRest@tauri://localhost/js/reader.js:2510:84 < then@tauri://localhost/js/reader.js:2446:62
+ok   the same, S.scroll left as it is: {"a":[false,true,"reader",4,false,"touchsel android ios phone fixed bover mfull mglass"],"r":{"empty":true,"seen":"","idx":0,"from":0,"to":10,"over":2278,"under":9934,"top":0,"h":21492,"ch":1123,"first":2328}} (15516 ms)
+ok   home between them: {"empty":true,"seen":"","idx":0,"from":0,"to":10,"over":2278,"under":9934,"top":0,"h":21492,"ch":1123,"first":2328} (23711 ms)
+all well
+memory: Khizana [63351]: 64-bit    Footprint: 72 MB (16384 bytes per page)     phys_footprint: 72 MB     phys_footprint_peak: 84 MB com.apple.WebKit.WebContent [63360]: 64-bit    Footprint: 105 MB (16384 bytes per page) 
