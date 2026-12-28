@@ -1,0 +1,24 @@
+# How long the public program takes to open on Windows (a trial of the thread's branch only, never on main)
+name: launch-time
+on:
+  push:
+    branches: [claude/project-thread-pb4ti4]
+    paths: [launch-time/**, .github/workflows/launch-time.yml]
+permissions:
+  contents: read
+jobs:
+  time:
+    runs-on: windows-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: the small window that counts what each file costs
+        run: dotnet build launch-time/wv -c Release -o wvout
+      - name: the public program
+        shell: pwsh
+        run: |
+          Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.0/Khizana-setup.exe -OutFile setup.exe
+          Start-Process .\setup.exe -ArgumentList '/S' -Wait
+      - name: times
+        shell: pwsh
+        run: ./launch-time/time.ps1
