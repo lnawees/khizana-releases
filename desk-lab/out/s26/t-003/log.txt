@@ -27,3 +27,24 @@ memory: Khizana [27568]: 64-bit    Footprint: 68 MB (16384 bytes per page)     p
 ok   the app: [402,778,3,"touchsel android ios phone fixed bover mbars"] (21081 ms)
 FAIL its end drawn, the finger waiting twice on the way: nothing chosen
 ok   «⋯»: {"h":[20,250,341,292],"a":{"n":7,"s":"السابقة","first":[208,302,336],"last":[152,302,336],"step":"more","keys":",","bar":[131,198,341,292],"gap":10,"out":false,"mbars":false,"size":"402x778"},"dark":[],"words":["تحديد الفقرة كاملة","أضف إلى ملاحظة سابقة…"]} (12438 ms)
+ok   page by page: held and drawn: {"h":"مدركيا","held":[59,203,380,245],"p":{"from":6,"to":6,"s":"مدركيا","step":"first","bar":[59,203,380,245],"gap":10,"out":false,"mbars":false,"w":{"ms":3381,"frames":205,"gap":[46,160],"late":0,"down":431,"up":1765,"len":[[0,6]],"empty":0,"back":0,"bar":[[0,"first 59,203"],[755,""],[1683,"first 59,254"],[1785,""],[2499,"first 59,203"]],"under":17,"mbars":[[0,0]],"ev":["touchstart@431/1","touchend@1765"]}},"at":12} (14540 ms)
+1 failed
+memory: Khizana [31585]: 64-bit    Footprint: 61 MB (16384 bytes per page)     phys_footprint: 61 MB     phys_footprint_peak: 66 MB com.apple.WebKit.WebContent [31589]: 64-bit    Footprint: 88 MB (16384 bytes per page) 
+20:05:30.877 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:07:40.658 ["resize","402x504"]
+20:07:43.037 ["resize","402x778"]
+20:07:46.647 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:07:48.273 ["warn","[TAURI] Couldn't find callback id 3489119900. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+20:07:48.288 ["warn","[TAURI] Couldn't find callback id 3147648519. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+20:13:07.407 ["resize","402x504"]
+20:13:14.578 ["resize","402x778"]
+20:13:53.669 ["resize","402x504"]
+20:14:00.874 ["resize","402x778"]
+20:15:43.668 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:20:36.683 ["resize","402x504"]
+20:21:38.821 ["resize","402x778"]
+20:21:57.906 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:39:28.525 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+20:40:58.541 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+== selmore
+ok   the book: 1 (9380 ms)
