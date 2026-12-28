@@ -4,7 +4,7 @@
 #   1. the public release, when main carries a new version in tauri.conf.json together with
 #      app/release-notes/<version>.md and that version is not released here yet (UPD-6);
 #   2. main with every open pull request of khizana merged over it for the iPhone and the iPad, on TestFlight
-#      (ios.yml), once a day (PLAT-20);
+#      (ios.yml), only when asked for (PLAT-20);
 #   3. the online search of «مكتبة خزانة» brought up to date when the library's list changed (search.yml, SRCH-25);
 #   4. the links of a tool («شرح المتون الحوزوية», «مصحف القراءات والتفسير») carried over when one of its books was
 #      written again in the library (links.yml, SHR-32);
@@ -121,11 +121,11 @@ done <<<"$PRS"
 KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
 # The iPhone's and the iPad's copy (PLAT-20; Ali, 2026-12-27, after the new notes were missing from copy 14, which one thread had
 # made of its own work: «When I add a feature or edit a feature, I want it to be added in on all platforms»): the same main and
-# pull requests, so nothing has to be added there one by one. Once a day, from 04:00 UTC (7 in the morning in Baghdad), when the
-# program changed since their last copy: Apple writes to every tester of every copy, and he wants few of those letters. At once
-# when he asks: watch.yml started with `ios` = now. A run is named «ios <number> <commit> <key>»; one started by hand has no key.
-# A run no Mac took within GitHub's quarter of an hour is started again, and one that only waited for Apple too long; one that
-# failed otherwise waits for another push, three a day at most.
+# pull requests, so nothing has to be added there one by one. Not by itself any more (it was once a day until 2026-12-28; Ali: «before
+# the public update, we push it to all platforms … Everything piles up there. Then in one push, all platforms get updated»): only when
+# watch.yml is started with `ios` = now. A run is named «ios <number> <commit> <key>»; one started by hand has no key.
+# A run asked for that no Mac took within GitHub's quarter of an hour is started again, and one that only waited for Apple too
+# long; one that failed otherwise waits to be asked for again.
 IOS='[]'
 for P in 1 2 3 4 5; do
   IOS=$(own "repos/$OWN/actions/workflows/ios.yml/runs?per_page=100&page=$P" | jq -c '[.workflow_runs[]
@@ -148,10 +148,8 @@ elif [ "$(ios 'any(.[]; .open)')" = true ]; then
 elif [ -n "$AGAIN" ]; then
   [ -n "${DRY_RUN:-}" ] || own -X POST "repos/$OWN/actions/runs/$AGAIN/rerun-failed-jobs" --silent
   say "no Mac took the iPhone's and iPad's copy, or Apple was slow with it: started again."
-elif [ -z "${IOS_NOW:-}" ] && [ "$(ios 'any(.[]; .at >= $morning and .end == "success")')" = true ]; then
-  say "the iPhone and the iPad had a copy since 04:00 UTC: the next one tomorrow (at once: watch.yml with ios = now)."
-elif [ -z "${IOS_NOW:-}" ] && [ "$(ios 'map(select((.open | not) and .end != "success")) | (map(select(.at >= $morning)) | length) >= 3 or any(.[]; .key == $key)')" = true ]; then
-  echo "::warning::the iPhone's and iPad's copy did not come out: see Actions → ios; it is tried again after the next push, three times a day at most"
+elif [ -z "${IOS_NOW:-}" ]; then
+  say "the iPhone and the iPad: their next copy waits until it is asked for (watch.yml with ios = now)."
 elif [ -n "${DRY_RUN:-}" ]; then
   say "would start the iPhone's and iPad's copy $N from main ${MAIN:0:7}${NAMES} (key $KEY)."
 else
