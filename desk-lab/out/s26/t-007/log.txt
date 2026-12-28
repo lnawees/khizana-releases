@@ -2,3 +2,49 @@
 ok   the app: ["كتاب التجربة الأول 30","كتاب التجربة الثاني 30","كتاب التجربة الثالث 30","كتاب التجربة الطويل 500","كتاب فيه جدول 6","كتاب في ثلاثة أجزاء 42","كتاب باسم واحد 4","كتاب باسم واحد 4"] (5912 ms)
 ok   two books of one name in «ملاحظاتي»: الكل ٧ كتاب التجربة الأول لله ربّ العالمين والصلاة والسلام ع السبت كتاب التجربة الأول · ص ٣ ملاحظة كُتبت في نسخة الموقع السبت لله ربّ العالمين والصلاة كتاب التجربة الأول · ص ٤ الفصل 1 · بالجواز في والعمدة والعمدة في التي ما هي ما التي في كتبهم ما في… السبت كتاب التجربة الأول · ص ٥ كتاب التجربة الطويل ملاحظة على الكتاب الطويل السبت فغير إن في ف كتاب التجربة الطويل · ص ٤ لقا السابقة لاحتمال في ثم الاستدلال الروايات لاحتم السبت كتاب التجربة الطويل · ص ٥ كتاب باسم واحد ملاحظة الكتاب 1 السبت هو الكلام في كتاب باسم واحد · ص ٢ كتاب باسم واحد ملاحظة الكتاب 2 السبت الكلام كونه كتاب باسم واحد · ص ٣  (6255 ms)
 ok   «منية الطالبين», volumes 1 to 3: [[0,177,3928,"مقدّمة المؤلّف"],[1,205,3928,"الأقسام في القرآن الكريم"],[2,235,3928,"٨ سورة الأنفال"]] (22215 ms)
+ok   the sign on what was tapped: {"view":"online","tiles":120,"coming":[]} (18830 ms)
+ok   a cover tapped: the book’s window: {"coming":[],"r":{"dialog":"book","big":false,"cover":true}} (4282 ms)
+ok   the cover in it: full screen; a finger down: the picture alone goes: {"big":true,"now":[false,true]} (4654 ms)
+ok   an online book tapped open: {"b":["netcardclose:","cardcoverbig:","netabout:عن الكتاب","sharecard:مشاركة","netaddall:نزّل الكتاب","onreadbook:تصفّح الكتاب"],"s":[],"all":0,"view":"reader"} (6560 ms)
+all well
+memory: Khizana [16976]: 64-bit    Footprint: 124 MB (16384 bytes per page)     phys_footprint: 124 MB     phys_footprint_peak: 151 MB com.apple.WebKit.WebContent [16978]: 64-bit    Footprint: 161 MB (16384 bytes per page) 
+21:06:32.447 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:06:50.344 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:06:50.355 ["warn","[TAURI] Couldn't find callback id 3582964190. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:06:50.358 ["warn","[TAURI] Couldn't find callback id 3421890849. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:06:52.234 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:06:52.234 ["warn","[TAURI] Couldn't find callback id 703176353. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:06:52.235 ["warn","[TAURI] Couldn't find callback id 1975589355. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:07:11.031 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:07:11.035 ["warn","[TAURI] Couldn't find callback id 3694393194. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:07:11.038 ["warn","[TAURI] Couldn't find callback id 434859527. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:07:15.915 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:07:22.064 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:07:23.967 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:07:41.701 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:07:43.986 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:07:44.004 ["warn","[TAURI] Couldn't find callback id 4109108529. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:07:44.007 ["warn","[TAURI] Couldn't find callback id 1176596664. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:08:03.947 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:08:10.076 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:08:17.796 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:08:20.705 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:08:20.739 ["warn","[TAURI] Couldn't find callback id 3915031663. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:08:38.534 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:08:40.706 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:08:40.786 ["warn","[TAURI] Couldn't find callback id 2137712372. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:08:40.788 ["warn","[TAURI] Couldn't find callback id 1850175400. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:08:59.914 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:00.109 ["warn","[TAURI] Couldn't find callback id 3753000866. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:09:00.112 ["warn","[TAURI] Couldn't find callback id 713212490. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:09:05.607 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:05.611 ["warn","[TAURI] Couldn't find callback id 4120008814. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:09:05.615 ["warn","[TAURI] Couldn't find callback id 3788678015. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:09:12.150 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:14.099 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:31.806 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:34.112 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:53.755 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:09:53.757 ["warn","[TAURI] Couldn't find callback id 624733048. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+21:09:58.616 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:10:16.039 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
