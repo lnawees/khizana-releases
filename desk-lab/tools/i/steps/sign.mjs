@@ -7,7 +7,7 @@ const SLOW = `const was = window.fetch; let n = 0; window.fetch = (u, o) => (/^i
 const one = (d, css, name, words = '') => async () => { await d.js('window.__c.length = 0; window.__late = true; return 1'); await d.tapOn(css, words); await nap(600); await d.shot(name); await nap(3500); await d.js('window.__late = false; return 1'); await nap(1500); return d.js(`return { sign: __c, ipc: window.__ipc, view: (await import('/js/state.js')).S.view }`); };
 export default (d) => [
   ['the app', async () => { await d.open(); await d.place(); await past(d); await toHome(d); await nap(1500); return d.js(SLOW); }],
-  ['«كتبي» or «الكتب», an answer that is late', one(d, 'button', 'sign-books', 'كل الكتب')],
+  ['«كتبي» or «الكتب», an answer that is late', one(d, '[data-act="allbooks"]', 'sign-books')],
   ['a cover, an answer that is late', one(d, '.ktile .kcv', 'sign-cover')],
   ['«تصفّح الكتاب», an answer that is late', one(d, '[data-act="onreadbook"]', 'sign-read')],
 ];
