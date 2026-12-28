@@ -1,1 +1,0 @@
-grep -E " Khizana\[" /tmp/l.txt | grep -vE "IMKit|CFNetwork|inputmethod|TSM" | cut -c1-280 | tail -60; echo ----; grep -iE "khizana" /tmp/l.txt | grep -oE "pid[=:]? ?[0-9]+" | sort | uniq -c | head -20

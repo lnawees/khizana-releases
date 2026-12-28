@@ -1,1 +1,0 @@
-sed 's/\x1b\[[0-9;]*m//g' /tmp/build6.txt | grep -aE -A6 "stderr$|panicked" | cut -c1-600 | head -60; cat "$KZ/app/src-tauri/gen/android/app/src/main/AndroidManifest.xml" | head -80; cd "$KZ"; git status --short | head

@@ -1,8 +1,0 @@
-. "$TOOLS/mac/mac.sh"; . "$TOOLS/mac/walk.sh"
-# where the system's own side of that window stands: the last calls of its waiting thread
-ask() { echo 'const { saveFile } = await import("/js/api.js"); window.asked = Date.now(); window.said = null; saveFile("'"$1"'.pdf", [{ name: "PDF", extensions: ["pdf"] }]).then((p) => { window.said = [p, Date.now() - window.asked]; }, (e) => { window.said = [String(e), Date.now() - window.asked]; }); return "asked"' | page; }
-deep() { pkill -x Khizana; sleep 1.5; ear; up; place > /dev/null; front; sleep 1.5; ask "$1"; sleep 7; for P in $(pgrep -f openAndSavePanelService); do echo "-- $P"; sample "$P" 1 -mayDie 2>/dev/null | sed -n '/com.apple.main-thread/,/Thread_/p' | sed -E 's/^[ +!:|]*[0-9]+ //; s/ +load address.*//; s/ \+ [0-9]+ +\[0x.*//' | tail -45 | cut -c1-170; done
-  log show --last 12s --style compact --predicate 'process CONTAINS "openAndSave" OR (process == "tccd" AND (eventMessage CONTAINS "AUTHREQ_CTX" OR eventMessage CONTAINS "PROMPT" OR eventMessage CONTAINS "openAndSave"))' 2>/dev/null | grep -vE "hosted-compute" | cut -c1-420 | tail -45; }
-echo "######## as it is built"; deep asis
-echo "######## the shared folder kept, no widgets inside"
-B="$DESK/app-noplug"; mkdir -p "$B"; ditto "$APP" "$B/Khizana.app"; rm -rf "$B/Khizana.app/Contents/PlugIns"; codesign --force --sign - --entitlements "$KZ/app/macos/Khizana.entitlements" "$B/Khizana.app"; APP="$B/Khizana.app"; deep noplug; echo 'return JSON.stringify(window.said)' | page; osascript -e 'tell application "System Events" to tell process "Khizana" to get (count of windows) + (count of sheets of window 1)'
