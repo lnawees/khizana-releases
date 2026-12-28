@@ -1,0 +1,69 @@
+All files should be loaded. Notifying the device.
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+13:19:18 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"161","stackTrace":{"callFrames":[{"functionName":"","scriptId":"161","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:18 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"162","stackTrace":{"callFrames":[{"functionName":"","scriptId":"162","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:18 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"163","stackTrace":{"callFrames":[{"functionName":"","scriptId":"163","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:18 PAGE ERROR {"exceptionId":4,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"164","stackTrace":{"callFrames":[{"functionName":"","scriptId":"164","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:18 PAGE ERROR {"exceptionId":5,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"165","stackTrace":{"callFrames":[{"functionName":"","scriptId":"165","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:18 PAGE ERROR {"exceptionId":6,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"166","stackTrace":{"callFrames":[{"functionName":"","scriptId":"166","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:18 PAGE ERROR {"exceptionId":7,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"167","stackTrace":{"callFrames":[{"functionName":"","scriptId":"167","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":1,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"161","stackTrace":{"callFrames":[{"functionName":"","scriptId":"161","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":2,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"162","stackTrace":{"callFrames":[{"functionName":"","scriptId":"162","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":3,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"163","stackTrace":{"callFrames":[{"functionName":"","scriptId":"163","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":4,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"164","stackTrace":{"callFrames":[{"functionName":"","scriptId":"164","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":5,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"165","stackTrace":{"callFrames":[{"functionName":"","scriptId":"165","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":6,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"166","stackTrace":{"callFrames":[{"functionName":"","scriptId":"166","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 PAGE ERROR {"exceptionId":7,"text":"Uncaught","lineNumber":0,"columnNumber":27,"scriptId":"167","stackTrace":{"callFrames":[{"functionName":"","scriptId":"167","url":"","lineNumber":0,"columnNumber":27}]},"exception":{"type":"object","subtype":"error","className":"TypeError","description":"TypeError: Cannot read properties of undefined (reading 'runCallback')\n    at <anonymous>:1:28","objectId":"-7798181675
+13:19:23 ok   opens: Mozilla/5.0 (Linux; Android 15; sdk_gphone64_x86_64 Build/AE3A.240806.043; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/124.0.6367.219 Mobile Safari/537.36 (8766 ms)
+/tmp/seed/long.txt: 1 file pushed, 0 skipped. 70.1 MB/s (1620029 bytes in 0.022s)
+SELinux: Loaded file context from:
+		/system/etc/selinux/plat_file_contexts
+		/system_ext/etc/selinux/system_ext_file_contexts
+		/vendor/etc/selinux/vendor_file_contexts
+13:19:24 ok   a long book of one's own: [{"book":1,"fallbacks":[{"kind":"no_headings","part":1}],"headings":0,"pages":650,"parts":1,"skipped":[]},650] (1259 ms)
+13:19:36 ok   a book of the library: [2,555,"khizana"] (12378 ms)
+13:19:40 ok   marks: 2 (3112 ms)
+13:19:46 (Pixel Launcher isn't responding: Close app)
+ERROR: null root node returned by UiTestAutomationBridge.
+13:22:32 memory (KB) before 191187: 17s 204475 · 22s 203993 · 29s 204101 · 37s 201334 · 42s 202762 · 51s 203346 · 59s 205786 · 67s 204086 · 73s 203334 · 83s 204606 · 94s 204058 · 99s 203234 · 109s 204142 · 114s 187686 · 119s 186958 · 126s 187298 · 132s 187950 · 137s 186186 · 144s 187166 · 149s 186522 · 156s 186874 · 165s 198502 · 
+13:22:32 the save screen came after 168663 ms
+/sdcard/Download/كامل الزيارات.pdf: 1 file pulled, 0 skipped. 106.6 MB/s (16620161 bytes in 0.149s)
+13:22:35 Title:           كامل الزيارات · Author:          جعفر بن محمد بن قولويه (ت ٣٦٨ هـ) · Pages:           560 · Page size:       453.543 x 680.315 pts · File size:       16620161 bytes
+13:22:37 AAAAAA+KhizanaPrint-Regular BAAAAA+KhizanaPrint-Bold CAAAAA+IBMPlexSansArabic-Regular DAAAAA+IBMPlexSansArabic-Regular EAAAAA+IBMPlexSansArabic-SemiBold FAAAAA+IBMPlexSansArabic-SemiBold
+13:22:37 ok   library-pdf: {"r":"[\"export\",\"حُفظ الملف.\"]","f":["/sdcard/Download/كامل الزيارات.pdf"],"size":16620161} (177882 ms)
+13:22:46 memory (KB) before 203459: 
+13:22:46 the save screen came after 6912 ms
+/sdcard/Download/كامل الزيارات.docx: 1 file pulled, 0 skipped. 74.6 MB/s (766890 bytes in 0.010s)
+13:22:48 1397:[Content_Types].xml 228912:word/fonts/font0.odttf 232144:word/fonts/font1.odttf 748:word/fontTable.xml 419:word/_rels/fontTable.xml.rels 593:word/settings.xml 4041:word/styles.xml 1369:word/comments.xml 1160:word/footer1.xml 288:word/_rels/footer1.xml.rels 6607:word/media/foot.png 2039152:word/document.xml 217141:word/media/cover.jpg 111081:word/media/khizana.png 1285:word/_rels/document.xml.rels 442:_rels/.rels 381:docProps/core.xml
+13:22:48 ok   library-word: {"r":"[\"export\",\"حُفظ الملف.\"]","f":["/sdcard/Download/كامل الزيارات.docx"],"size":766890} (10146 ms)
+13:22:48 FAIL own-pdf: Error: SyntaxError: Unexpected identifier 'Object'
+    at js (file:///home/runner/work/khizana-releases/khizana-releases/rel/try/droid.mjs:42:41)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/try/walk-droid.mjs:15:37
+    at async step (file:///home/runner/work/khizana-releases/khizana-releases/rel/try/droid.mjs:13:80)
+    at async file:///home/runner/work/khizana-releases/khizana-releases/rel/try/walk-droid.mjs:25:1
+13:22:52 ok   the reader after it (2980 ms)
+13:22:52 ok   nothing is left behind: /data/data/org.khizanalibrary.app.test/cache:
+total 1620
+drwxrws--x  4 u0_a209 u0_a209_cache    4096 2026-12-28 13:19 .
+drwx------ 12 u0_a209 u0_a209          4096 2026-12-28 13:19 ..
+drwx--S---  6 u0_a209 u0_a209_cache    4096 2026-12-28 13:19 WebView
+drwx--S---  3 u0_a209 u0_a209_cache    4096 2026-12-28 13:19 data
+-rw-rw-rw-  1 u0_a209 u0_a209       1620029 2026-12-28 13:19 long.txt
+
+/data/data/org.khizanalibrary.app.test/files:
+total 52
+drwxrwx--x  3 u0_a209 u0_a209 4096 2026-12-28 13:19 .
+drwx------ 12 u0_a209 u0_a209 4096 2026-12-28 13:19 ..
+-rw-------  1 u0_a209 u0_a209  573 2026-12-28 13:19 PersistedInstallation.W0RFRkFVTFRd+MTo4NzU0OTYyNDMyODY6YW5kcm9pZDpiNzFiMGM5N2ZmMzQzZjQwMWNmYmY3.json
+-rw-------  1 u0_a209 u0_a209    0 2026-12-28 13:19 generatefid.lock
+-rw-------  1 u0_a209 u0_a209   24 2026-12-28 13:19 profileInstalled
+-rw-------  1 u0_a209 u0_a209    8 2026-12-28 13:19 profileinstaller_profileWrittenFor_lastUpdateTime.dat
+drwx------  2 u0_a209 u0_a209 4096 2026-12-28 13:22 widgets
+ (20 ms)
