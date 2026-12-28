@@ -24,3 +24,4 @@ memory: Khizana [22551]: 64-bit    Footprint: 52 MB (4096 bytes per page)     ph
 06:04:52.003 ["resize","820x811"]
 06:07:53.415 ["resize","820x1123"]
 == notemarks
+FAIL Khizana: waited 30000 ms: return document.body?.innerText.length > 20
