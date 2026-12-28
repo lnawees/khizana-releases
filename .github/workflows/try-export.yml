@@ -55,6 +55,7 @@ jobs:
         run: |
           export OUT=$PWD/rel/try/out/windows; mkdir -p "$OUT"; python rel/try/seed.py "$RUNNER_TEMP/seed"; pip install -q pymupdf
           cd app; node -e 'const fs = require("fs"), f = "src-tauri/tauri.conf.json", c = JSON.parse(fs.readFileSync(f, "utf8")); c.version = "9.0.0"; c.productName = "Khizana Test"; c.mainBinaryName = "KhizanaTest"; c.identifier = "org.khizanalibrary.app.test"; fs.writeFileSync(f, JSON.stringify(c, null, 2));'
+          python ../rel/try/ear.py ..; export KZ_LAB="$RUNNER_TEMP\\lab"
           npm ci --no-audit --no-fund; npx tauri build --no-bundle
           SEED="$RUNNER_TEMP/seed" EXE="$(cygpath -w "$PWD/../target/release/KhizanaTest.exe")" node ../rel/try/walk-win.mjs 2>&1 | tee "$OUT/log.txt"
       - if: always()
