@@ -4,6 +4,9 @@
 # Started by hand: Actions › ios › Run workflow, with the commit and a number higher than the last one's (the system knows a
 # copy by «version.number»). With no number it builds only and sends nothing; that run's id, given as «archive» with a number
 # later, sends the app it built, in minutes (so does a second try after Apple refused something: «Re-run failed jobs»).
+# Started by itself too, once a day, by .github/watch.sh (Ali, 2026-12-27: «When I add a feature or edit a feature, I want it to
+# be added in on all platforms»): main with every open pull request merged over it, as «نسخة المطوّر» of the other systems is
+# (TEST-6). A copy that was sent is then answered for (the job «answer»), told of in TestFlight, and reaches the testers by itself.
 #
 # Secrets of this repository: SOURCE_TOKEN (read lnawees/khizana), and the key of App Store Connect (Users and Access ›
 # Integrations › App Store Connect API, access «Admin», which Apple's cloud signing asks for): APPLE_API_KEY is the text of the
@@ -11,7 +14,7 @@
 # (Tauri has names of its own for these, APPLE_API_…, and signs by itself where it sees one: they are not used here.)
 # The logs here are public; no secret is shown in them.
 name: ios
-run-name: "ios ${{ inputs.build || 'unsent' }} ${{ inputs.sha }}"
+run-name: "ios ${{ inputs.build || 'unsent' }} ${{ inputs.sha }}${{ inputs.key && format(' {0}', inputs.key) || '' }}"
 
 on:
   workflow_dispatch:
@@ -20,7 +23,10 @@ on:
         description: "Commit of lnawees/khizana to build"
         required: true
       merge:
-        description: "Commits of khizana's open pull requests, merged over it in this order, as in build.yml (TEST-6); one that does not merge stops the build"
+        description: "Commits of khizana's open pull requests, merged over it in this order, as in build.yml (TEST-6); one that does not merge is left out and named"
+        required: false
+      key:
+        description: "What the program is made of in main and in each of them, as .github/watch.sh counts it (only the watcher gives it)"
         required: false
       build:
         description: "This copy's number, higher than the last one's (empty: it is built, and sent nowhere; «try-10»: Apple only looks at it)"
@@ -75,9 +81,29 @@ jobs:
           printf '%s merge=union\n' app/release-notes/next.md docs/rules/changelog.md >>.git/info/attributes
           for c in $MERGE; do
             [[ "$c" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::not a whole commit: $c"; exit 1; }
-            git merge -q --no-edit "$c" >/dev/null 2>&1 || { echo "::error::${c:0:7} does not merge cleanly"; exit 1; }
-            echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            if git merge -q --no-edit "$c" >/dev/null 2>&1; then
+              echo "merged ${c:0:7}" | tee -a "$GITHUB_STEP_SUMMARY"
+            else
+              git merge --abort 2>/dev/null || true
+              echo "$c" >> "$RUNNER_TEMP/left.txt"
+              echo "::warning::left out ${c:0:7}: it doesn't merge cleanly with main and the pull requests before it"
+              echo "left out ${c:0:7} (doesn't merge cleanly)" >> "$GITHUB_STEP_SUMMARY"
+            fi
           done
+      # (what its testers read beside it in TestFlight: the lines gathered for the next version, and what was left out)
+      - name: What is new in it
+        run: |
+          mkdir -p "$RUNNER_TEMP/news"
+          echo "${{ inputs.sha }}" > "$RUNNER_TEMP/news/commit.txt"
+          for f in app/release-notes/next.md "$RUNNER_TEMP/left.txt"; do if [ -f "$f" ]; then cp "$f" "$RUNNER_TEMP/news/"; fi; done
+          # (a version's own commit has them under its number: UPD-6)
+          v="app/release-notes/$(node -p 'require("./app/src-tauri/tauri.conf.json").version').md"
+          if [ ! -s app/release-notes/next.md ] && [ -f "$v" ]; then cp "$v" "$RUNNER_TEMP/news/next.md"; fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: khizana-ios-news
+          path: ${{ runner.temp }}/news
+          retention-days: 7
       - uses: dtolnay/rust-toolchain@stable
         with:
           targets: aarch64-apple-ios,aarch64-apple-ios-sim,x86_64-apple-ios
@@ -119,15 +145,46 @@ jobs:
           compression-level: 0
           retention-days: 7
 
+  # Once a version is let into the App Store, Apple takes no more copies told as it, or as one before it: from then on the copies for
+  # TestFlight are told as the next one (1.1.1 is out: 1.1.2), till main has a higher number itself. Only what Apple is told changes;
+  # the program goes on saying what it was made from.
+  number:
+    if: inputs.build != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      out: ${{ steps.ask.outputs.out }}
+    steps:
+      - name: Which version Apple has let in
+        id: ask
+        env:
+          KEY: ${{ secrets.APPLE_API_KEY }}
+        run: |
+          pip install -q pyjwt cryptography
+          python3 - <<'PY'
+          import json, os, time, urllib.request
+          import jwt
+          now = int(time.time())
+          token = jwt.encode({'iss': os.environ['ASC_ISSUER_ID'], 'iat': now, 'exp': now + 600, 'aud': 'appstoreconnect-v1'}, os.environ['KEY'].replace('\r', ''), algorithm='ES256', headers={'kid': os.environ['ASC_KEY_ID'], 'typ': 'JWT'})
+          url = 'https://api.appstoreconnect.apple.com/v1/apps/6852458264/appStoreVersions?filter%5Bplatform%5D=IOS&fields%5BappStoreVersions%5D=versionString,appVersionState&limit=200'
+          l = json.loads(urllib.request.urlopen(urllib.request.Request(url, headers={'Authorization': 'Bearer ' + token}), timeout=60).read())['data']
+          LET = {'ACCEPTED', 'PENDING_APPLE_RELEASE', 'PENDING_DEVELOPER_RELEASE', 'PROCESSING_FOR_DISTRIBUTION', 'READY_FOR_DISTRIBUTION', 'REPLACED_WITH_NEW_VERSION'}
+          let = [x['attributes']['versionString'] for x in l if x['attributes'].get('appVersionState') in LET]
+          top = max(let, key=lambda v: [int(n) for n in v.split('.')], default='')
+          print('its versions:', [(x['attributes']['versionString'], x['attributes'].get('appVersionState')) for x in l], '| the highest let in:', top or 'none')
+          open(os.environ['GITHUB_OUTPUT'], 'a').write(f'out={top}\n')
+          PY
+
   send:
-    needs: build
-    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' }}
+    needs: [build, number]
+    if: ${{ !cancelled() && inputs.build != '' && needs.build.result != 'failure' && needs.number.result == 'success' }}
     runs-on: macos-26-intel
     timeout-minutes: 60
     permissions:
       actions: read
     env:
       BUILD: ${{ inputs.build }}
+      OUT: ${{ needs.number.outputs.out }}
     steps:
       - uses: actions/download-artifact@v4
         with:
@@ -145,12 +202,19 @@ jobs:
           ditto -x -k khizana-ios.zip .
           APP=khizana_iOS.xcarchive/Products/Applications/Khizana.app
           codesign -d --entitlements asks.plist --xml "$APP"
+          V=$(plutil -extract CFBundleShortVersionString raw "$APP/Info.plist")
+          if [ -n "$OUT" ] && [ "$(printf '%s\n' "$V" "$OUT" | sort -t. -k1,1n -k2,2n -k3,3n | tail -1)" = "$OUT" ]; then
+            V=$(echo "$OUT" | awk -F. '{print $1 "." $2 + 0 "." $3 + 1}'); echo "$OUT is in the App Store: this copy is told as $V"
+          fi
           plutil -replace CFBundleVersion -string "$BUILD" "$APP/Info.plist"
+          plutil -replace CFBundleShortVersionString -string "$V" "$APP/Info.plist"
           plutil -replace ApplicationProperties.CFBundleVersion -string "$BUILD" khizana_iOS.xcarchive/Info.plist
+          plutil -replace ApplicationProperties.CFBundleShortVersionString -string "$V" khizana_iOS.xcarchive/Info.plist
           W="$APP/PlugIns/KhizanaWidgets.appex"
           if [ -d "$W" ]; then
             codesign -d --entitlements widgets.plist --xml "$W"
             plutil -replace CFBundleVersion -string "$BUILD" "$W/Info.plist"
+            plutil -replace CFBundleShortVersionString -string "$V" "$W/Info.plist"
             codesign --force --sign - --entitlements widgets.plist "$W"
           fi
           codesign --force --sign - --entitlements asks.plist "$APP"
@@ -201,27 +265,46 @@ jobs:
             grep -q group.org.khizanalibrary.app asks.txt && grep -q group.org.khizanalibrary.app widgets.txt || { echo "::error::the app and its widgets do not share their folder"; exit 1; }
           fi
           ls -l "$IPA"
-          # (Apple looks at it first, then takes it, and says at the end whether it accepted it)
+          # (Apple looks at it first, then takes it. altool's own waiting for what Apple makes of it (--wait) once stood still for twenty
+          # minutes though Apple had the copy, 2026-12-27: here it only hands the copy over, in a quarter of an hour at most, and the job
+          # «answer» waits for Apple. A second try of the same run may find its number there already: its first try's copy.)
           apple() {
-            xcrun altool "$@" --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > said.txt 2>&1 || echo "ERROR: altool ended with $?" >> said.txt
+            xcrun altool "$@" --api-key "$ASC_KEY_ID" --api-issuer "$ASC_ISSUER_ID" > said.txt 2>&1 &
+            local pid=$! i
+            for i in $(seq 180); do kill -0 "$pid" 2>/dev/null || break; sleep 5; done
+            if kill "$pid" 2>/dev/null; then echo "altool stood still, and was called off" >> said.txt
+            else wait "$pid" || echo "ERROR: altool ended with $?" >> said.txt; fi
             cat said.txt
+            if [ "$GITHUB_RUN_ATTEMPT" -gt 1 ] && grep -q -- '-19232' said.txt; then echo "Apple has it since the try before"; return; fi
             if grep "ERROR" said.txt | grep -qv logKpi; then echo "::error::Apple did not take it"; exit 1; fi
           }
           apple --validate-app "$IPA"
           if [[ "$BUILD" == try-* ]]; then echo "Apple looked at it, and nothing was sent"; exit 0; fi
-          apple --upload-package "$IPA" --wait
+          apple --upload-package "$IPA"
           echo "Khizana $(plutil -extract CFBundleShortVersionString raw ipa/Payload/Khizana.app/Info.plist) ($BUILD) is in App Store Connect: $(du -h "$IPA" | cut -f1)" >> "$GITHUB_STEP_SUMMARY"
 
   # A copy that was sent waits in TestFlight until Apple's question is answered: which encryption it uses. The answer is Ali's
   # (2026-12-26), the same for every copy, given in App Store Connect for the first ones; here it is given again through the key.
   answer:
-    if: inputs.answer != ''
+    needs: [build, send]
+    if: ${{ !cancelled() && (inputs.answer != '' || (needs.send.result == 'success' && !startsWith(inputs.build, 'try-'))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
+    permissions:
+      actions: read
     env:
-      ANSWER: ${{ inputs.answer }}
+      ANSWER: ${{ inputs.answer || inputs.build }}
       APP: "6852458264"
     steps:
+      # (with «answer» and «archive» together: that run's lines are told of the copy with this number)
+      - uses: actions/download-artifact@v4
+        if: inputs.answer == '' || inputs.archive != ''
+        continue-on-error: true
+        with:
+          name: khizana-ios-news
+          path: news
+          run-id: ${{ inputs.archive || github.run_id }}
+          github-token: ${{ github.token }}
       - name: The question of the copies
         env:
           KEY: ${{ secrets.APPLE_API_KEY }}
@@ -273,6 +356,26 @@ jobs:
               sys.stdout, was = open(os.devnull, 'w'), sys.stdout
               try: return ask(path, body, method, **q)
               finally: sys.stdout = was
+          def must(what, r):
+              print(what + ':', 'yes' if r is not None else 'NO')
+              if r is None: sys.exit(1)
+              return r.get('data')
+          # (what Apple objects to is told by its codes alone: its sentences may repeat what was sent)
+          def why(path, body, method='POST'):
+              r, e = None, None
+              try:
+                  t = io.StringIO(); sys.stdout, was = t, sys.stdout
+                  try: r = ask(path, body, method)
+                  finally: sys.stdout = was
+                  e = t.getvalue()
+              finally:
+                  if r is None: print('Apple’s codes:', sorted(set(re.findall(r'"code"\s*:\s*"([A-Z_.]+)', e or ''))), sorted(set(re.findall(r'"pointer"\s*:\s*"([\w/]+)', e or ''))))
+              return r
+          # what its testers read beside a copy in TestFlight
+          def tells(b, text, locale='ar-SA'):
+              said = (quiet(f'/v1/builds/{b["id"]}/betaBuildLocalizations') or {}).get('data', [])
+              if said: return why('/v1/betaBuildLocalizations/' + said[0]['id'], {'data': {'type': 'betaBuildLocalizations', 'id': said[0]['id'], 'attributes': {'whatsNew': text}}}, 'PATCH')
+              return why('/v1/betaBuildLocalizations', {'data': {'type': 'betaBuildLocalizations', 'attributes': {'locale': locale, 'whatsNew': text}, 'relationships': {'build': {'data': {'type': 'builds', 'id': b['id']}}}}})
           # «tester»: a person he named. Who it is stands in tester.json of the private repository, at the commit given, never here.
           if ANSWER.startswith('tester'):
               r = urllib.request.Request('https://api.github.com/repos/lnawees/khizana/contents/tester.json?ref=' + os.environ['AT'],
@@ -288,20 +391,6 @@ jobs:
               # «tester-look» stops here. «tester-team»: asked to join the team as «Marketing», for this app alone; once he has (Apple's
               # letter), the same word puts him among our own testers. «tester-out»: outside the team, among «others»: Apple looks the
               # newest copy over first, asks whom the Mac's page names, and lets him in by itself. Only as Ali chose.
-              def must(what, r):
-                  print(what + ':', 'yes' if r is not None else 'NO')
-                  if r is None: sys.exit(1)
-                  return r.get('data')
-              def why(path, body, method='POST'):
-                  r, e = None, None
-                  try:
-                      t = io.StringIO(); sys.stdout, was = t, sys.stdout
-                      try: r = ask(path, body, method)
-                      finally: sys.stdout = was
-                      e = t.getvalue()
-                  finally:
-                      if r is None: print('Apple’s codes:', sorted(set(re.findall(r'"code"\s*:\s*"([A-Z_.]+)', e or ''))), sorted(set(re.findall(r'"pointer"\s*:\s*"([\w/]+)', e or ''))))
-                  return r
               app = {'data': {'type': 'apps', 'id': APP}}
               names = {k: who[k] for k in ('firstName', 'lastName') if who.get(k)}
               sets = (quiet(f'/v1/apps/{APP}/betaGroups', limit='20') or {}).get('data', [])
@@ -319,16 +408,21 @@ jobs:
                   ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for v in (ios, mac) if v for w in far(v, 'appStoreVersionLocalizations') if w.get('description')), {})
                   FOUR = ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'); new = next((b for b in l if b['processingState'] == 'VALID'), None)
                   print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| what a page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
-                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   g = next((g['id'] for g in sets if not g['attributes'].get('isInternalGroup')), None)
+                  # (a further person, while a copy of theirs is being looked over or was let in: only put among them, nothing else is touched)
+                  look = lambda b: {x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])}
+                  theirs = {x['id'] for x in (quiet(f'/v1/betaGroups/{g}/relationships/builds', limit='200') or {}).get('data', [])} if g else set()
+                  has = [b['version'] for b in l if b['id'] in theirs and look(b) & {'WAITING_FOR_REVIEW', 'IN_REVIEW', 'APPROVED'}]
+                  print('the others have, or wait for, copy:', has or 'none')
+                  if has and not dry:
+                      if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+                      groups(); sys.exit()
+                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
                   if not g: g = must('a group of others', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Outside testers', 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
                   if not (quiet(f'/v1/apps/{APP}/betaAppLocalizations') or {}).get('data'):
                       must('what the trial is', why('/v1/betaAppLocalizations', {'data': {'type': 'betaAppLocalizations', 'attributes': {'locale': words['locale'], 'description': words['description'], 'feedbackEmail': 'support@khizanalibrary.org', 'marketingUrl': 'https://khizanalibrary.org', 'privacyPolicyUrl': 'https://khizanalibrary.org/privacy'}, 'relationships': {'app': app}}}))
                   must('whom to ask', why(f'/v1/betaAppReviewDetails/{d["data"]["id"]}', {'data': {'type': 'betaAppReviewDetails', 'id': d['data']['id'], 'attributes': {**{k: ring[k] for k in FOUR}, 'demoAccountRequired': False, 'notes': who.get('notes')}}}, 'PATCH'))
-                  said = (quiet(f'/v1/builds/{new["id"]}/betaBuildLocalizations') or {}).get('data', []); w = who.get('whatsNew')
-                  if w and not any(x['attributes'].get('whatsNew') for x in said):
-                      if said: must('what to try', why('/v1/betaBuildLocalizations/' + said[0]['id'], {'data': {'type': 'betaBuildLocalizations', 'id': said[0]['id'], 'attributes': {'whatsNew': w}}}, 'PATCH'))
-                      else: must('what to try', why('/v1/betaBuildLocalizations', {'data': {'type': 'betaBuildLocalizations', 'attributes': {'locale': words['locale'], 'whatsNew': w}, 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
+                  if who.get('whatsNew'): must('what to try', tells(new, who['whatsNew'], words['locale']))
                   must('the copy is given to them', why(f'/v1/betaGroups/{g}/relationships/builds', {'data': [{'type': 'builds', 'id': new['id']}]}))
                   if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
                   bell = ((quiet(f'/v1/builds/{new["id"]}/buildBetaDetail') or {}).get('data') or {}).get('id')
@@ -354,6 +448,21 @@ jobs:
               if b and b['processingState'] != 'PROCESSING': break
               time.sleep(20); l = copies()
           if not b or b['processingState'] != 'VALID': print(f'::error::copy {ANSWER}: ' + (b['processingState'] if b else 'not there')); sys.exit(1)
+          # the lines gathered for the next version, and first the pull requests that were left out, by their names (shown to the testers, never here)
+          def news():
+              read = lambda f: open('news/' + f, encoding='utf-8').read() if os.path.exists('news/' + f) else ''
+              left = []
+              for c in read('left.txt').split():
+                  r = urllib.request.Request(f'https://api.github.com/repos/lnawees/khizana/commits/{c}/pulls', headers={'Authorization': 'Bearer ' + os.environ['SOURCE_TOKEN'], 'Accept': 'application/vnd.github+json'})
+                  p = json.loads(urllib.request.urlopen(r, timeout=60).read())
+                  # (a draft waits for Ali's word: nobody misses it)
+                  if not (p and p[0].get('draft')): left.append(f"#{p[0]['number']} {p[0]['title']}" if p else c[:7])
+              new = [x.strip() for x in read('next.md').splitlines() if x.strip() and not re.search('أندرويد|ويندوز|الحاسوب|Android|Windows', x)]
+              print('told of it:', len(new), 'lines | left out:', len(left))
+              return '\n'.join((['لم يدخل في هذه النسخة بعد:'] + left + [''] if left else []) + new)[:4000]
+          if os.path.isdir('news'):
+              try: t = news(); print('its testers read it:', bool(t and tells(b, t)))
+              except Exception as e: print('::warning::its testers are not told what is new:', type(e).__name__)
           if b['usesNonExemptEncryption'] is None:
               said = {x['usesNonExemptEncryption'] for x in l if x['version'] != ANSWER} - {None}
               if len(said) != 1: print('::error::the copies before it were not all answered alike:', said); sys.exit(1)

@@ -7,13 +7,14 @@
 #      (Ali, 2026-12-13: «main plus all open PRs»; before, the newest push of any branch won and threads
 #      wiped out each other's work), when the program (app/, core/, Cargo.toml, Cargo.lock) of main or of
 #      an open pull request changed since the last test copy;
+#      and the same main and pull requests for the iPhone and the iPad, on TestFlight (ios.yml), once a day (PLAT-20);
 #   3. the online search of «مكتبة خزانة» brought up to date when the library's list changed (search.yml, SRCH-25);
 #   4. the links of a tool («شرح المتون الحوزوية», «مصحف القراءات والتفسير») carried over when one of its books was
 #      written again in the library (links.yml, SHR-32);
 #   5. a small commit here after 45 quiet days, because GitHub turns a public repository's schedules
 #      off after 60 days without activity.
 # Reads khizana with SOURCE_TOKEN (read-only), and this repository with GH_TOKEN (this run's own).
-# DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
+# IOS_NOW=now makes the iPhone's and iPad's copy at once. DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
 set -euo pipefail
 
 SRC=lnawees/khizana
@@ -97,6 +98,47 @@ else
     $1 == "test-copy" && $2 ~ /^[0-9]+$/ && $2 + 0 > n { n = $2 + 0 }
     END { print n + 1 }' <<<"$ALL")
   build test-copy "$MAIN" "$N" "نسخة المطوّر $N from main ${MAIN:0:7}${NAMES} (key $KEY)" "$HEADS" "$KEY"
+fi
+
+# The iPhone's and the iPad's copy (PLAT-20; Ali, 2026-12-27, after the new notes were missing from copy 14, which one thread had
+# made of its own work: «When I add a feature or edit a feature, I want it to be added in on all platforms»): the same main and
+# pull requests, so nothing has to be added there one by one. Once a day, from 04:00 UTC (7 in the morning in Baghdad), when the
+# program changed since their last copy: Apple writes to every tester of every copy, and he wants few of those letters. At once
+# when he asks: watch.yml started with `ios` = now. A run is named «ios <number> <commit> <key>»; one started by hand has no key.
+# A run no Mac took within GitHub's quarter of an hour is started again, and one that only waited for Apple too long; one that
+# failed otherwise waits for another push, three a day at most.
+IOS='[]'
+for P in 1 2 3 4 5; do
+  IOS=$(own "repos/$OWN/actions/workflows/ios.yml/runs?per_page=100&page=$P" | jq -c '[.workflow_runs[]
+    | (.display_title | split(" ")) as $t | select($t[0] == "ios" and ($t[1] | test("^[0-9]+$")))
+    | {n: ($t[1] | tonumber), key: ($t[3] // ""), id, open: (.status != "completed"), end: .conclusion, tries: .run_attempt, at: (.created_at | fromdateiso8601)}]')
+  [ "$IOS" = '[]' ] || break
+done
+MORNING=$(date -u -d "$(date -u +%F) 04:00" +%s)
+[ "$(date +%s)" -ge "$MORNING" ] || MORNING=$((MORNING - 86400))
+ios() { jq -r --arg key "$KEY" --argjson morning "$MORNING" "$1" <<<"$IOS"; }
+N=$(ios '(map(.n) | max // 0) + 1')
+AGAIN=$(ios '[.[] | select(.at >= $morning)][0] // {} | select(.key != "" and .end == "failure" and .tries < 8) | .id // ""')
+if [ -n "$AGAIN" ] && [ "$(own "repos/$OWN/actions/runs/$AGAIN/jobs" --jq '[.jobs[] | select((.conclusion == "cancelled" and (.steps | length) == 0) or (.name == "answer" and .conclusion == "failure"))] | length')" = 0 ]; then AGAIN=""; fi
+if [ "$IOS" = '[]' ]; then
+  echo "::warning::no numbered run of ios.yml was found, so the next number is not known: no copy for the iPhone and the iPad this time"
+elif [ "$(ios '[.[] | select(.end == "success")][0].key // ""')" = "$KEY" ]; then
+  say "the iPhone and the iPad have it all (key $KEY)."
+elif [ "$(ios 'any(.[]; .open)')" = true ]; then
+  say "a copy for the iPhone and the iPad is being made."
+elif [ -n "$AGAIN" ]; then
+  [ -n "${DRY_RUN:-}" ] || own -X POST "repos/$OWN/actions/runs/$AGAIN/rerun-failed-jobs" --silent
+  say "no Mac took the iPhone's and iPad's copy, or Apple was slow with it: started again."
+elif [ -z "${IOS_NOW:-}" ] && [ "$(ios 'any(.[]; .at >= $morning and .end == "success")')" = true ]; then
+  say "the iPhone and the iPad had a copy since 04:00 UTC: the next one tomorrow (at once: watch.yml with ios = now)."
+elif [ -z "${IOS_NOW:-}" ] && [ "$(ios 'map(select((.open | not) and .end != "success")) | (map(select(.at >= $morning)) | length) >= 3 or any(.[]; .key == $key)')" = true ]; then
+  echo "::warning::the iPhone's and iPad's copy did not come out: see Actions → ios; it is tried again after the next push, three times a day at most"
+elif [ -n "${DRY_RUN:-}" ]; then
+  say "would start the iPhone's and iPad's copy $N from main ${MAIN:0:7}${NAMES} (key $KEY)."
+else
+  own -X POST "repos/$OWN/actions/workflows/ios.yml/dispatches" -f ref=main -f "inputs[sha]=$MAIN" ${HEADS:+-f "inputs[merge]=$HEADS"} \
+    -f "inputs[key]=$KEY" -f "inputs[build]=$N" -f "inputs[mac]=xcode-27"
+  say "started the iPhone's and iPad's copy $N from main ${MAIN:0:7}${NAMES} (key $KEY)."
 fi
 fi
 
