@@ -31,3 +31,25 @@ FAIL the foot of the first passage: the line under it: page: undefined is not an
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:25:55
+FAIL the head of the first passage: the line over it: page: undefined is not an object (evaluating 'q.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+FAIL far under everything: the last line: page: undefined is not an object (evaluating '[...document.querySelectorAll('.ned > .nb')].at(-1).getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+FAIL a press in the words of a line: there: page: Argument 1 ('node') to Range.selectNodeContents must be an instance of Node selectNodeContents@[native code]
+@
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+FAIL Backspace beside a passage: it is chosen first, then goes; undo brings it back: page: undefined is not an object (evaluating 'q.getBoundingClientRect') @
+@
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:25:55
+ok   «تم», the first page: ["(folders)",2] (9992 ms)
