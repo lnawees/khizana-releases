@@ -34,7 +34,7 @@ export async function hold(d, css, fx = .5, fy = .4, ms = 900) {
   return { word: p.t, ...await sel(d), w };
 }
 /** The choice's end (or its beginning) drawn by its handle: \`pts\` how far from where it stands, and in how long. */
-export async function pull(d, which, pts, rest = 250, first = 220) {
+export async function pull(d, which, pts, rest = 250, first = 40) {
   const a = await sel(d); if (!a.n) throw new Error('nothing chosen');
   const [x, y] = which === 'end' ? [a.last[0] - 1, a.last[2] + 6] : [a.first[0] + 1, a.first[1] - 6];
   const w = await seen(d, () => d.draw([[x, y], ...pts.map(([dx, dy, ms]) => [Math.max(6, Math.min(x + dx, 5000)), y + dy, ms])], rest, first));
