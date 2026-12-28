@@ -1,0 +1,1 @@
+tail -4 /tmp/build-1.txt | cut -c1-200; uptime; ps -axo etime,pcpu,command | sort -k2 -nr | head -5 | cut -c1-150; for t in "$DESK"/bin/*/tools/i/steps; do [ -e "$t/rest.mjs" ] && ! cmp -s "$TOOLS/i/steps/rest.mjs" "$t/rest.mjs" && cp "$TOOLS/i/steps/rest.mjs" "$t/rest.mjs"; done
