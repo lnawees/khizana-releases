@@ -8,3 +8,4 @@ ok   1: page 4, at once after the start: {"empty":false,"seen":"3,4,5","idx":4,"
 ok   1: page 4, a while after: {"empty":false,"seen":"3,4,5","idx":4,"from":0,"to":10,"over":0,"under":9934,"top":3164,"h":18993,"ch":1123,"first":-3114} (6185 ms)
      asked: null
 ok   2: page 9, at once after the start: {"empty":false,"seen":"8,9,10","idx":9,"from":0,"to":15,"over":0,"under":10033,"top":7548,"h":23614,"ch":1123,"first":-7498} (19578 ms)
+     asked: null
