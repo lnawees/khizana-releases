@@ -54,3 +54,24 @@ sys	0m0.284s
   "sessionId" : null
 }
 org.khizanalibrary.app: 55592
+== hl2
+     asked: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
+Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
+ok   the app: ["1.1.2","",820,1123] (52255 ms)
+ok   the marks of before are off: 0 (191 ms)
+ok   a book: highlighted, its words held and highlighted again, blue, pink: {"first":"green","chosen":"مقامين","a":"blue","b":"pink","same":true} (24569 ms)
+ok   one highlight in the library: [["highlight","pink","مقامين هي",null,null,""]] (16 ms)
+ok   the bin: bare (2167 ms)
+ok   «تراجع»: pink (2022 ms)
+ok   a tap on it, green, the bin: green (5683 ms)
+ok   three an older program hid under one another: {"a":"blue","b":"pink"} (8510 ms)
+ok   the footnotes: again, blue, pink: {"a":"blue","b":"pink"} (23744 ms)
+ok   «شرح المتون»: 1 (46555 ms)
+ok   «شرح المتون»: again, blue, pink: {"first":"pink","chosen":"يكون","a":"blue","b":"pink","same":true} (17625 ms)
+ok   «شرح المتون»: the bin: bare (2034 ms)
+ok   «الأدعية»: 1 (4629 ms)
+ok   «الأدعية»: again, blue, pink: {"first":"pink","chosen":"مَلَأَتْ","a":"blue","b":"pink","same":true} (18494 ms)
+ok   «الأدعية»: the bin: bare (2064 ms)
+ok   opened again: touchsel android ios phone (8159 ms)
+all well
+memory: Khizana [63304]: 64-bit    Footprint: 78 MB (16384 bytes per page)     phys_footprint: 79 MB     phys_footprint_peak: 95 MB com.apple.WebKit.WebContent [63337]: 64-bit    Footprint: 113 MB (16384 bytes per page) 
