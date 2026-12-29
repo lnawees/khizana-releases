@@ -1,0 +1,51 @@
+name: public-try
+
+# The published 1.1.2 opened once: over the public 1.1.1 and as a new user, on Android 15 and on Windows. Only on this branch.
+on:
+  push:
+    branches: [claude/project-thread-i296tv]
+    paths: [.github/workflows/public-try.yml]
+permissions:
+  contents: write
+jobs:
+  droid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: rel }
+      - run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm4all.rules
+          sudo udevadm control --reload-rules; sudo udevadm trigger --name-match=kvm
+      - run: bash rel/rel-try/droid/boot.sh 35
+      - run: |
+          A=$ANDROID_HOME/platform-tools/adb; P=org.khizanalibrary.app; mkdir -p out
+          curl -sfL -o old.apk https://github.com/lnawees/khizana-releases/releases/download/v1.1.1/Khizana.apk
+          curl -sfL -o new.apk https://khizanalibrary.org/download/android
+          start() { $A logcat -c; $A shell monkey -p $P -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1; sleep $2; $A exec-out screencap -p > out/$1.png; echo "$1: alive $($A shell pidof $P | tr -d '\r') | version $($A shell dumpsys package $P | grep -m1 versionName | tr -d ' \r') | crashes $($A logcat -d -b crash | grep -c 'Process: org.khizana\|>>> org.khizana')"; }
+          $A install -r old.apk; start 1-public-1.1.1 45
+          $A shell am force-stop $P; $A install -r new.apk; start 2-over-it 45; $A shell am force-stop $P; start 3-again 25; $A shell am force-stop $P; start 4-again 25
+          $A uninstall $P; $A install new.apk; start 5-new-user 40; $A shell am force-stop $P; start 6-new-user-again 25
+      - if: always()
+        run: bash rel/rel-try/bring.sh public-droid
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    defaults: { run: { shell: pwsh } }
+    steps:
+      - uses: actions/checkout@v4
+        with: { path: rel }
+      - run: |
+          New-Item -ItemType Directory out | Out-Null
+          Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.1/Khizana-setup.exe -OutFile old.exe
+          Invoke-WebRequest https://khizanalibrary.org/download/windows -OutFile new.exe
+          $exe = "$env:LOCALAPPDATA\Khizana\Khizana.exe"
+          Add-Type -AssemblyName System.Windows.Forms, System.Drawing
+          function Shot($n) { $b = [System.Windows.Forms.SystemInformation]::VirtualScreen; $m = New-Object System.Drawing.Bitmap $b.Width, $b.Height; $g = [System.Drawing.Graphics]::FromImage($m); $g.CopyFromScreen($b.Location, [System.Drawing.Point]::Empty, $b.Size); $m.Save("$PWD\out\$n.png") }
+          function Open($n) { Start-Process $exe; Start-Sleep 25; Shot $n; $p = @(Get-Process Khizana -ErrorAction SilentlyContinue); "${n}: alive $($p.Count) | answers $($p.Responding -join ',') | version $((Get-Item $exe).VersionInfo.FileVersion)"; $p | ForEach-Object { [void]$_.CloseMainWindow() }; Start-Sleep 5; Get-Process Khizana -ErrorAction SilentlyContinue | Stop-Process -Force }
+          Start-Process .\old.exe -ArgumentList '/S' -Wait; Open 1-public-1.1.1
+          Start-Process .\new.exe -ArgumentList '/S' -Wait; Open 2-over-it; Open 3-again
+          Get-WinEvent -FilterHashtable @{LogName='Application'; Id=1000} -MaxEvents 5 -ErrorAction SilentlyContinue | Where-Object Message -match 'Khizana' | ForEach-Object { 'CRASH ' + $_.Message.Substring(0,200) }
+      - if: always()
+        shell: bash
+        run: bash rel/rel-try/bring.sh public-windows
