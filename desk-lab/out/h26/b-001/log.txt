@@ -22,3 +22,23 @@ sys	0m0.261s
   "sessionId" : null
 }
 org.khizanalibrary.app: 29455
+== hl2
+     asked: null
+ok   the app: ["1.1.2","",402,778] (39407 ms)
+ok   the marks of before are off: 0 (230 ms)
+FAIL a book: highlighted, its words held and highlighted again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x504"}
+FAIL one highlight in the library: []
+FAIL the bin: no «unmark» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x504"}
+FAIL «تراجع»: not there: .toast [data-act="undo"] «»
+FAIL a tap on it, green, the bin: no mark in sight
+FAIL three an older program hid under one another: no «pink» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x778"}
+FAIL the footnotes: again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x778"}
+ok   «شرح المتون»: 1 (45565 ms)
+FAIL «شرح المتون»: again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+FAIL «شرح المتون»: the bin: no «unmark» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+ok   «الأدعية»: 1 (4810 ms)
+FAIL «الأدعية»: again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+FAIL «الأدعية»: the bin: no «unmark» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+ok   opened again: touchsel android ios phone (9849 ms)
+11 failed
+memory: Khizana [36696]: 64-bit    Footprint: 89 MB (16384 bytes per page)     phys_footprint: 89 MB     phys_footprint_peak: 103 MB com.apple.WebKit.WebContent [36895]: 64-bit    Footprint: 131 MB (16384 bytes per page) 
