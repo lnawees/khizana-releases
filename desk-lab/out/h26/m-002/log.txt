@@ -5,3 +5,22 @@ sys	0m0.291s
   },
   "sessionId" : null
 }
+== hl2
+ok   the app: ["1.1.2","",402,778] (17921 ms)
+ok   the marks of before are off: 0 (149 ms)
+FAIL a book: highlighted, its words held and highlighted again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x778"}
+FAIL one highlight in the library: []
+FAIL the bin: no «unmark» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x778"}
+FAIL «تراجع»: not there: .toast [data-act="undo"] «»
+FAIL a tap on it, green, the bin: no mark in sight
+FAIL three an older program hid under one another: no «pink» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x778"}
+FAIL the footnotes: again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":true,"size":"402x778"}
+FAIL «شرح المتون»: /session/C0CE2692-6D37-48FB-A5EA-DBD637B9BC14/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+FAIL «شرح المتون»: again, blue, pink: no word in .shr-t
+FAIL «شرح المتون»: the bin: no «unmark» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+ok   «الأدعية»: 1 (2937 ms)
+FAIL «الأدعية»: again, blue, pink: no «hl» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+FAIL «الأدعية»: the bin: no «unmark» on the bar: {"n":0,"s":"","step":"","keys":"","gap":null,"out":null,"mbars":false,"size":"402x778"}
+ok   opened again: touchsel android ios phone (8999 ms)
+12 failed
+memory: Khizana [8401]: 64-bit    Footprint: 84 MB (16384 bytes per page)     phys_footprint: 84 MB     phys_footprint_peak: 86 MB com.apple.WebKit.WebContent [8405]: 64-bit    Footprint: 118 MB (16384 bytes per page) com.apple.WebKit.WebContent [80331]: 64-bit    Footprint: 180 MB (16384 bytes per page) 
