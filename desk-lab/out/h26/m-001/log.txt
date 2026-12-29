@@ -14,3 +14,12 @@ sharh: 4
 ok   sharh again, blue, pink: ["pink", [" الوض", "first"], "blue", "pink", true]
 ok   sharh the bin: [""]
 dua: 1032
+ok   dua again, blue, pink: ["pink", [" المعروفة. قالَ العلاّ", "first"], "blue", "pink", true]
+ok   dua the bin: [""]
+all well
+2026-12-29 06:28:16.217 E  Khizana[80317:33760] [com.apple.TCC:access] WebContent[80331] TCCAccessRequest_block_invoke: Connection invalid
+2026-12-29 06:28:15.645 E  Khizana[80317:3379d] [com.apple.UIIntelligenceSupport:xpc] unable to create XPCSession for service "com.apple.uiintelligencesupport.agent": تعذر إكمال العملية. (خطأ 1 في XPC.XPCRichError.); underlying error: Under
+2026-12-29 06:28:17.587 E  Khizana[80317:337f6] [com.apple.imageio:com.apple.WebKit.WebContent] WebContent[80331] makeImagePlus:3824: *** ERROR: 'WEBP'-_reader->initImage[0] failed err=-50
+2026-12-29 06:28:16.960 E  Khizana[80317:337f6] [com.apple.WebKit:ResourceLoadStatistics] WebContent[80331] Unable to hide query parameters from script (missing data)
+	"XPCErrorDescription" => <string: 0x1fb21e0b0> { string cache = 0x0, length = 18, contents = "Connection invalid" }
+Invalidation reason: Connection init failed at lookup with error 159 - Sandbox restriction
