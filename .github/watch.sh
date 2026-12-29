@@ -129,7 +129,7 @@ KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
 IOS='[]'
 for P in 1 2 3 4 5; do
   IOS=$(own "repos/$OWN/actions/workflows/ios.yml/runs?per_page=100&page=$P" | jq -c '[.workflow_runs[]
-    | (.display_title | split(" ")) as $t | select($t[0] == "ios" and ($t[1] | test("^[0-9]+$")))
+    | (.display_title | split(" ")) as $t | select($t[0] == "ios" and ($t[1] // "" | test("^[0-9]+$")))
     | {n: ($t[1] | tonumber), key: ($t[3] // ""), id, open: (.status != "completed"), end: .conclusion, tries: .run_attempt, at: (.created_at | fromdateiso8601)}]')
   [ "$IOS" = '[]' ] || break
 done
