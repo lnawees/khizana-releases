@@ -1,0 +1,19 @@
+# Is a reader's library still there after uninstalling the published Windows program? (published files only)
+name: uninstall-try
+on:
+  push:
+    branches: [claude/project-thread-sbuf3y]
+    paths: ["uninstall-try/**", ".github/workflows/uninstall-try.yml"]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          New-Item -ItemType Directory dl | Out-Null
+          Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.2/Khizana_1.1.2_x64-setup.exe -OutFile dl/setup.exe
+          $env:PYTHONIOENCODING='utf-8'; python uninstall-try/try.py "$PWD\dl\setup.exe"
