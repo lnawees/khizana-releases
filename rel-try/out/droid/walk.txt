@@ -1,0 +1,35 @@
+All files should be loaded. Notifying the device.
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+04:48:24 ok   the program (18646 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+/tmp/book.txt: 1 file pushed, 0 skipped. 1.4 MB/s (76590 bytes in 0.051s)
+04:48:42 ok   a long book added: 1 (18302 ms)
+04:48:48 (Pixel Launcher isn't responding: Close app)
+04:49:02 ok   highlighted: ["green","green"] (16618 ms)
+04:49:09 ok   a word of it held, highlighted again, blue, pink: {"a":"blue","b":"pink"} (7147 ms)
+04:49:13 ok   the bin, then «تراجع» (4283 ms)
+04:49:17 ok   a tap on it, green, the bin (3670 ms)
+04:49:24 ok   three an older program hid under one another: {"a":"blue","b":"pink"} (6716 ms)
+args: [-p, org.khizanalibrary.app.test, -c, android.intent.category.LAUNCHER, 1]
+ arg: "-p"
+ arg: "org.khizanalibrary.app.test"
+ arg: "-c"
+ arg: "android.intent.category.LAUNCHER"
+ arg: "1"
+data="org.khizanalibrary.app.test"
+data="android.intent.category.LAUNCHER"
+04:49:34 ok   opened again, and no error:  (10044 ms)
