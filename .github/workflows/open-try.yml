@@ -1,0 +1,20 @@
+# What the published Windows program does when its library's file is held by another program as it starts (published files only)
+name: open-try
+on:
+  push:
+    branches: [claude/project-thread-sbuf3y]
+    paths: ["open-try/**", ".github/workflows/open-try.yml"]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - shell: pwsh
+        run: |
+          New-Item -ItemType Directory dl | Out-Null
+          Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.0/Khizana_1.1.0_x64-setup.exe -OutFile dl/old.exe
+          Invoke-WebRequest https://github.com/lnawees/khizana-releases/releases/download/v1.1.2/Khizana_1.1.2_x64-setup.exe -OutFile dl/new.exe
+          $env:PYTHONIOENCODING='utf-8'; python open-try/try.py "$PWD\dl\old.exe" "$PWD\dl\new.exe"
