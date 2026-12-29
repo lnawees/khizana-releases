@@ -20,7 +20,7 @@ const again = (d, name, css, root) => async () => {
 };
 const bin = (d, name, root) => async () => { await press(d, 'unmark'); const a = await look(d, root); await d.shot(`hl2-${name}-bin`); must(a === '', { left: a }); return 'bare'; };
 export default (d) => [
-  ['the app', async () => { await d.open(); await d.place(); await past(d); await book(d, true, 4); return d.js(`const { S } = await import('/js/state.js'); return [S.version, await (await import('/js/api.js')).api('app_info').then((x) => x.version).catch(() => ''), innerWidth, innerHeight]`); }],
+  ['the app', async () => { await d.open(); await d.place(); await past(d); for (let i = 0; i < 4 && await d.js(`return !!document.querySelector('[data-act=welgo]')`); i++) { await d.js(`document.activeElement?.blur(); document.querySelector('[data-act=welgo]').click(); return 1`); await nap(2500); await past(d); } await book(d, true, 4); if (await d.js(`return !!document.querySelector('[data-act=welgo], .dialog')`)) throw new Error('a window stands over the book'); return d.js(`const { S } = await import('/js/state.js'); return [S.version, await (await import('/js/api.js')).api('app_info').then((x) => x.version).catch(() => ''), innerWidth, innerHeight]`); }],
   ['the marks of before are off', () => wipe(d)],
   ['a book: highlighted, its words held and highlighted again, blue, pink', again(d, 'book', TEXT)],
   ['one highlight in the library', async () => { const m = await marks(d); must(m.length === 1 && m[0][1] === 'pink', m); return m; }],
