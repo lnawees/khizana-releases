@@ -29,3 +29,12 @@ ok   cover 1: {"long":"26@11 37@48 78@126 268@394 66@460 305@765","frames":44,"s
 ok   shut (935 ms)
 ok   how long each took: take 17 17, glide 19 19, take 16 16, take 0 0, glide 11 11, take 6 6, glide 9 9, take 7 7, glide 11 11, take 9 9, glide 26 26, take 9 9, glide 11 11, take 10 10, glide 26 26, take 10 10, glide 10 10, take 8 8, glide 9 9, take 7 7, glide 18 18, take 17 17, play 16 16, take 20 20, play 1 1, take 18 18, play 19 19, take 26 26, play 3 3 (23 ms)
 ok   end wayr2 (9634 ms)
+FAIL before wayone: /session/6EC42E01-4EDB-4354-93C4-524F6D6D0B9C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film wayone: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1808 ms)
+ok   one: 2 (45 ms)
+ok   الأدعية: {"long":"192@103 137@240 32@299","frames":72,"said":"take@11 glide@240"} (2616 ms)
+ok   a page: {"long":"47@27 27@54","frames":83,"said":"take@1 glide@54"} (2558 ms)
+ok   back: {"long":"29@10 53@63 32@146","frames":81,"said":"take@0 glide@63"} (2546 ms)
+ok   a page: {"long":"97@94 44@138","frames":79,"said":"take@1 glide@139"} (2601 ms)
+ok   back: {"long":"29@9 64@73","frames":81,"said":"take@1 glide@74"} (2554 ms)
