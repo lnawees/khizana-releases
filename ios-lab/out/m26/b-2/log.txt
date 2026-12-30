@@ -32,3 +32,6 @@ FAIL Khizana: waited 30000 ms: return document.body?.innerText.length > 20
 ok   film books (1809 ms)
 FAIL home › الكتب: not there: main [data-act="allbooks"], .top [data-act="allbooks"], [data-act="allbooks"] «»
 FAIL back: not there: [data-act="back"], [data-act="winback"] «»
+FAIL home › الأدعية: not there: main [data-act="adiya"] «»
+FAIL a page of it: not there: main [data-act="adpage"] «»
+FAIL back: not there: [data-act="back"], [data-act="winback"] «»
