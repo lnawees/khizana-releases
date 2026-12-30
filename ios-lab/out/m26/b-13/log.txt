@@ -49,3 +49,12 @@ ok   cover 9: {"long":"29@19 38@86 424@510 185@695","frames":48,"said":"take@0 p
 ok   shut (978 ms)
 ok   how long each took: take 20 20, glide 13 18, take 9 9, glide 11 19, take 11 11, glide 19 31, take 22 22, glide 13 27, take 16 16, glide 11 24, take 8 8, glide 7 14, take 9 9, glide 7 11, take 10 10, glide 7 7, take 12 12, glide 17 22, take 15 15, glide 7 34, take 14 14, play 11 25, take 29 29, play 1 21, take 10 10, play 12 21, take 20 20, play 1 1 (24 ms)
 ok   end wayone (4821 ms)
+FAIL before wayfresh: /session/6EC42E01-4EDB-4354-93C4-524F6D6D0B9C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film wayfresh: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1811 ms)
+ok   fresh: 2 (44 ms)
+ok   الأدعية: {"long":"182@64 160@224 104@328 26@359","frames":67,"said":"take@8 glide@224"} (2648 ms)
+ok   a page: {"long":"41@75 25@100","frames":83,"said":"take@1 glide@35"} (2547 ms)
+ok   back: {"long":"27@7 41@48 89@137 32@180","frames":78,"said":"take@0 glide@50"} (2633 ms)
+ok   a page: {"long":"65@41 33@74 72@146 27@181","frames":78,"said":"take@3 glide@78"} (2620 ms)
+ok   back: {"long":"35@12 151@163 52@215 26@259","frames":73,"said":"take@1 glide@164"} (2716 ms)
