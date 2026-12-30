@@ -8,7 +8,8 @@
   try {
     const q = new XMLHttpRequest(); q.open('GET', `${H}/live`, false); q.send();
     if (q.status === 200 && q.responseText === 'yes') {
-      for (const l of document.querySelectorAll('link[rel="stylesheet"]')) l.href = `${H}/ui/${l.getAttribute('href')}`;
+      // (written into the page, as if they were its own: the program reads its own rules, which it may not in a file of another place)
+      for (const l of document.querySelectorAll('link[rel="stylesheet"]')) { const c = new XMLHttpRequest(); c.open('GET', `${H}/ui/${l.getAttribute('href')}`, false); c.send(); const st = document.createElement('style'); st.textContent = c.responseText; l.replaceWith(st); }
       document.write(`<script type="module" crossorigin src="${H}/ui/js/app.js"><\/script><!--`);
       window.__live = true;
     }
