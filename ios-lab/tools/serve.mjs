@@ -2,6 +2,9 @@
 // of the device it names («phone», «pad»), and what the page says in its console is kept in /tmp/page-<device>.log.
 import http from 'node:http';
 import fs from 'node:fs';
+import path from 'node:path';
+
+const UI = process.env.KZ && path.join(process.env.KZ, 'app/ui'), KINDS = { js: 'text/javascript', mjs: 'text/javascript', css: 'text/css', json: 'application/json', svg: 'image/svg+xml', png: 'image/png', jpg: 'image/jpeg', webp: 'image/webp', woff2: 'font/woff2', html: 'text/html', wasm: 'application/wasm' };
 
 const asks = new Map(), waits = new Map(), done = new Map();
 let n = 0;
@@ -13,6 +16,14 @@ const server = http.createServer(async (q, s) => {
   s.setHeader('Access-Control-Allow-Origin', '*');
   s.setHeader('Access-Control-Allow-Headers', '*');
   if (q.method === 'OPTIONS') return s.end();
+  // (the page's files as they are now, hook.js; not where /tmp/not-live is)
+  if (u.pathname === '/live') return s.end(UI && !fs.existsSync('/tmp/not-live') ? 'yes' : 'no');
+  if (u.pathname.startsWith('/ui/') && UI) {
+    const f = path.join(UI, path.normalize(decodeURIComponent(u.pathname.slice(4))));
+    if (!f.startsWith(UI) || !fs.existsSync(f)) { s.statusCode = 404; return s.end(); }
+    s.setHeader('Content-Type', `${KINDS[f.split('.').pop()] || 'application/octet-stream'}`); s.setHeader('Cache-Control', 'no-store');
+    return s.end(fs.readFileSync(f));
+  }
   if (u.pathname === '/next') {
     const give = (a) => { s.setHeader('Content-Type', 'application/json'); s.end(JSON.stringify(a)); };
     const a = list(asks, d).shift();

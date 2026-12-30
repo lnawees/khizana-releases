@@ -3,6 +3,16 @@
   const d = Math.min(screen.width, screen.height) < 600 ? 'phone' : 'pad', H = 'http://127.0.0.1:9200', nap = (ms) => new Promise((r) => { setTimeout(r, ms); });
   const send = (p, b) => fetch(`${H}${p}?d=${d}`, { method: 'POST', body: JSON.stringify(b) }).catch(() => {});
   window.__t0 = performance.now();
+  // (LIVE: the page's files as they are now in the Mac's copy of khizana, in place of those built into the app: serve.mjs `/ui/`. The app is built
+  // anew only for its Swift and its Rust)
+  try {
+    const q = new XMLHttpRequest(); q.open('GET', `${H}/live`, false); q.send();
+    if (q.status === 200 && q.responseText === 'yes') {
+      for (const l of document.querySelectorAll('link[rel="stylesheet"]')) l.href = `${H}/ui/${l.getAttribute('href')}`;
+      document.write(`<script type="module" crossorigin src="${H}/ui/js/app.js"><\/script><!--`);
+      window.__live = true;
+    }
+  } catch { /* nobody there: the files in the app */ }
   // (every place the page is put at by the program, ios.js's own word to the browser too: told among what the step `opening` writes down)
   { const own = window.scrollTo; window.scrollTo = function (...a) { const y = Math.round(scrollY), r = own.apply(window, a); if (window.__op) window.__op.push(`${Math.round(performance.now() - (window.__op0 || 0))} PUT ${y}>${Math.round(scrollY)}`); return r; }; }
   // (the first page, drawing by drawing in its first four seconds: when, whether the letters are here, where each of its parts stands)
@@ -20,7 +30,7 @@
       try {
         const r = await fetch(`${H}/next?d=${d}`);
         if (r.status !== 200) { if (r.status !== 204) await nap(500); continue; }
-        const { id, code } = await r.json();
+        const j = await r.json(), id = j.id, code = window.__live ? j.code.replace(/import\((['"`])\/js\//g, `import($1${H}/ui/js/`) : j.code; // (the very files the page itself has)
         let out;
         try { out = { id, ok: true, v: await (0, eval)(`(async () => { ${code}\n })()`) }; } catch (e) { out = { id, ok: false, e: `${e?.message || e} ${String(e?.stack || '').slice(0, 600)}` }; }
         await fetch(`${H}/done?d=${d}`, { method: 'POST', body: JSON.stringify(out) });
