@@ -17,3 +17,13 @@ ok   a page: {"long":"49@83 27@114","frames":83,"said":"take@0 glide@35"} (2522 
 ok   back: {"long":"29@9 43@52 52@104","frames":81,"said":"take@0 glide@53"} (2534 ms)
 ok   home: {"long":"178@158 217@375 57@441 31@479","frames":61,"said":"take@1 glide@384"} (2543 ms)
 ok   end way (6051 ms)
+FAIL before covers: /session/35A0657D-9C7D-42C6-AEE5-99EC885A1D7E/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   cover 0: {"long":"71@58 165@223 525@748","frames":3,"said":"take@14 play[was 6 520]@236"} (2577 ms)
+ok   shut (1108 ms)
+ok   cover 1: {"long":"36@21 73@94 98@192 247@439 887@1326","frames":5,"said":"take@2 play[was 6 520]@98"} (2495 ms)
+ok   shut (975 ms)
+ok   cover 2: {"long":"32@20 66@86 182@268 80@348 43@391 26@497 26@913","frames":65,"said":"take@0 take@69 play[was 6 520]@270"} (1984 ms)
+ok   shut (1011 ms)
+ok   end covers (3594 ms)
