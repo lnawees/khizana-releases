@@ -135,3 +135,4 @@ ok   shut (926 ms)
 ok   cover 13: {"long":"33@24 31@55 56@111 180@291 46@337 42@379 86@498","frames":63,"said":"take@1 play[was 3 400]@56"} (2015 ms)
 ok   shut (928 ms)
 ok   how long each took: take 18 18, glide 87 87, take 10 10, glide 33 33, take 8 8, glide 27 27, take 11 11, glide 24 24, take 6 6, glide 25 25, take 9 9, glide 36 36, take 8 8, glide 67 67, take 10 10, glide 24 24, take 8 8, glide 25 25, take 7 7, glide 30 30, take 9 9, play 33 33, take 17 17, play 0 0, take 15 15, play 35 35, take 19 19, play 0 0 (23 ms)
+FAIL end wayfresh: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayfresh.mp4 --output /tmp/lab/out/b-11/pad-side-wayfresh-s.mp4 --replace
