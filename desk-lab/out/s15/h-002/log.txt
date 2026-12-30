@@ -16,3 +16,10 @@ watching
 == home y=650: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
 == home, first step sideways (1,0): [0,null] -> [0,null] | {"n":71,"first":[[-1,0,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
 == home, first step sideways (-1,0): [0,null] -> [0,null] | {"n":71,"first":[[1,0,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+== home, first step (3,-1): [0,null] -> [0,null] | {"n":71,"first":[[-3,1,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+== home, first step nothing: [0,null] -> [0,null] | {"n":70,"first":[[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+== home, a little askew: [0,null] -> [0,null] | {"n":71,"first":[[-1,1,"-","","app"],[-3,25,"-","","app"],[-3,25,"-","","app"],[-3,25,"-","","app"]],"kept":0,"over":"app"}
+== home, very small first steps: [0,null] -> [0,null] | {"n":31,"first":[[0,1,"-","","app"],[0,1,"-","","app"],[0,1,"-","","app"],[0,1,"-","","app"]],"kept":0,"over":"app"}
+== home, pulled down at its top: [0,null] -> [0,null] | {"n":65,"first":[[0,-2,"-","","app"],[0,-17,"-","","app"],[0,-17,"-","","app"],[0,-17,"-","","app"]],"kept":0,"over":"app"}
+== home, then on: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+== home, a mouse: [0,null] -> [0,null]
