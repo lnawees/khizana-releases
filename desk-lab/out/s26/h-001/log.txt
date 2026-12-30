@@ -12,3 +12,9 @@ watching
 == home y=90: [0,null] -> [0,null] | {"n":72,"first":[[0,2,"c","","input"],[0,25,"c","","input"],[0,25,"c","","input"],[0,25,"c","","input"]],"kept":0,"over":"input"}
 == home y=150: [0,null] -> [0,null] | {"n":72,"first":[[0,2,"c","","page home"],[0,25,"c","","page home"],[0,25,"c","","page home"],[0,25,"c","","page home"]],"kept":0,"over":"page home"}
 == home y=250: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"c","","shade3"],[0,25,"c","","shade3"],[0,25,"c","","shade3"],[0,25,"c","","shade3"]],"kept":0,"over":"shade3"}
+== home y=350: [0,null] -> [0,null] | {"n":72,"first":[[0,2,"c","","shade3"],[0,25,"c","","shade3"],[0,25,"c","","shade3"],[0,25,"c","","shade3"]],"kept":0,"over":"shade3"}
+== home y=550: [0,null] -> [0,null] | {"n":72,"first":[[0,2,"c","","hsecrow"],[0,25,"c","","hsecrow"],[0,25,"c","","hsecrow"],[0,25,"c","","hsecrow"]],"kept":0,"over":"hsecrow"}
+== home y=650: [0,null] -> [0,null] | {"n":72,"first":[[0,2,"c","","tcover tpic"],[0,25,"c","","tcover tpic"],[0,25,"c","","tcover tpic"],[0,25,"c","","tcover tpic"]],"kept":0,"over":"tcover tpic"}
+== home, first step sideways (1,0): [0,null] -> [0,null] | {"n":72,"first":[[-1,0,"c","","t","KEPT"],[0,25,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"]],"kept":1,"over":"t"}
+== home, first step sideways (-1,0): [0,null] -> [0,null] | {"n":72,"first":[[1,0,"c","","t","KEPT"],[0,25,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"]],"kept":1,"over":"t"}
+== home, first step (3,-1): [0,null] -> [0,null] | {"n":71,"first":[[-3,1,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"]],"kept":0,"over":"t"}
