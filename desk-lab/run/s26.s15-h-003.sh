@@ -1,4 +1,4 @@
-until [ -f "$DESK/built-2" ]; do sleep 3; done
+until [ -f "$DESK/built-3" ]; do sleep 3; done
 . "$TOOLS/mac/mac.sh"
 . "$TOOLS/mac/scroll.sh"
 ear; down; books; up; quiet; down; up; place; sleep 6
