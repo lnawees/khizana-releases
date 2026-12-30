@@ -6,3 +6,35 @@ its page: cb0b9d5 (a trial) a Mac's own web view with the app's page in it: pres
    [1m[94m|[0m
 
 devserver 779 s
+screen 1024x768 at 1.0x, less motion: false
+page 1360x820 mac lights-left in-app has-rail ptr-top less motion: false
+film menus 14
+  ⋯: moving in 37 frames; over 24 ms: 60@51 29@80 27@139 50@219 40@273 47@330 39@391 40@466 67@533 41@587 126@765 35@809 30@871 28@913 59@972 43@1030
+  عن خزانة: moving in 37 frames; over 24 ms: 52@23 41@87 65@168 94@262 47@338 24@362 35@409 68@477 66@553 99@652 42@713 27@751 48@801 30@873 45@947 27@985
+  its ✕: moving in 18 frames; over 24 ms: 183@112 280@392 53@445 31@487 28@587 25@612 122@785 149@934
+  ⋯: moving in 26 frames; over 24 ms: 66@49 104@153 105@258 248@522 62@584 24@642 28@670 47@752 29@815 26@841 40@909 49@988
+  the report: moving in 9 frames; over 24 ms: 44@38 688@726 137@863 46@909 36@945 28@973 27@1021
+  إلغاء: moving in 35 frames; over 24 ms: 294@216 153@369 57@443 74@541 51@604 35@701 29@777 28@828 27@910 26@978
+  night: moving in 31 frames; over 24 ms: 64@51 343@394 302@696 48@744 38@845 38@900 77@977 34@1119 31@1215 25@1240
+  day: moving in 42 frames; over 24 ms: 52@39 96@135 197@332 30@362 26@388 61@470 32@507 35@574 40@614 38@665 45@719 44@763 50@813 34@875 32@956 37@1008 36@1059 50@1109 55@1173 37@1227 26@1253
+film pages 15
+  الكتب: moving in 1 frames; over 24 ms: 197@186
+  خزانة: moving in 1 frames; over 24 ms: 131@48
+  ملاحظاتي: moving in 5 frames; over 24 ms: 382@297 357@654 84@738 109@847 164@1011
+  الرئيسية: moving in 1 frames; over 24 ms: 85@77
+  الأدعية: not there
+  a page: not there
+  back: not there
+  +: moving in 1 frames; over 24 ms: 428@343
+film book 13
+  cover 1: not there
+  close: not there
+  cover 2: not there
+  close: not there
+  cover 3: not there
+  مشاركة: not there
+  إغلاق: not there
+done all
+/tmp/mac.sh: line 17: 80508 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+2377537 /tmp/lab/out/b-18/mac-book.mov
+2826756 /tmp/lab/out/b-18/mac-book.mp4
