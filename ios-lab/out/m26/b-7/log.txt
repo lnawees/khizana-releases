@@ -21,3 +21,6 @@ FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .over
 ok   wait (2503 ms)
 ok   end book (2516 ms)
 ok   film reader (1806 ms)
+FAIL الفهرس: not there: .rtools [data-act="sidedrawer"] «»
+ok   beside it: {"long":"","frames":0,"said":""} (2569 ms)
+FAIL الخط: not there: .rtools [data-menu="raa"] «»
