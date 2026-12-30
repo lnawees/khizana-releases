@@ -15,7 +15,8 @@
 # copy … if I tell you that this is a bundle, I want to test it now, then it goes to the developer copy»). It is made only when
 # asked for, with BUNDLE: the numbers of the bundle's pull requests («462 470»), merged over main in that order, or «main» for
 # main alone. A run with BUNDLE does that and nothing else.
-# IOS_NOW=now makes the iPhone's and iPad's copy at once. DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
+# IOS_NOW=now makes the iPhone's and iPad's copy at once; with BUNDLE too, of main and the bundle's pull requests alone, not of
+# every open one (Ali, 2026-12-30: one bundle tried on all platforms), and that run makes no «نسخة المطوّر». DRY_RUN=1 only says what it would do. Prints commits and branch names, never file contents.
 set -euo pipefail
 
 SRC=lnawees/khizana
@@ -73,6 +74,8 @@ if [ -n "${BUNDLE:-}" ]; then
     HEADS+="${HEADS:+ }$SHA" NAMES+=" + #$NUM (${SHA:0:7})"
   done
   KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
+fi
+if [ -n "${BUNDLE:-}" ] && [ -z "${IOS_NOW:-}" ]; then
   # the newest copy that came out or is being made; one that failed is made again when asked for again
   HAVE=$(jq -r '[.workflow_runs[] | select(.status != "completed" or .conclusion == "success") | .display_title | split(" ") | select(.[0] == "test-copy")][0] // [] | "\(.[1] // "") \(.[3] // "")"' <<<"$RUNS")
   if [ "${HAVE#* }" = "$KEY" ]; then
@@ -89,6 +92,7 @@ if [ -n "${BUNDLE:-}" ]; then
 fi
 
 # 1. public release
+if [ -z "${BUNDLE:-}" ]; then
 VERSION=$(src "repos/$SRC/contents/app/src-tauri/tauri.conf.json?ref=main" \
   -H "Accept: application/vnd.github.raw+json" | jq -r .version)
 if exists own "repos/$OWN/releases/tags/v$VERSION"; then
@@ -101,17 +105,21 @@ else
   MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
   build release "$MAIN" "$VERSION" "the public release $VERSION from main ${MAIN:0:7}"
 fi
+fi
 
 # 2. main plus every open pull request (from khizana itself, oldest first), named by a key made of the program trees of main
 # and of each pull request's head (nothing is started while the list can't be read: it would leave out every pull request).
-MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
+# (a bundle's are known already)
+[ -n "${BUNDLE:-}" ] || MAIN=$(src "repos/$SRC/commits/main" --jq .sha)
 # (SOURCE_TOKEN needs «Pull requests: Read-only» for this)
-if ! PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
+if [ -n "${BUNDLE:-}" ]; then PRS=BUNDLE
+elif ! PRS=$(src "repos/$SRC/pulls?state=open&base=main&per_page=100" \
   --jq "[.[] | select(.head.repo.full_name == \"$SRC\")] | sort_by(.number) | .[] | \"\\(.number) \\(.head.sha) \\(.head.ref)\"" 2>&1); then
   echo "::warning::can't list khizana's pull requests ($PRS): no copy for the iPhone and the iPad this time (from main alone it would leave out every open pull request); looked at again next time. If it lasts, SOURCE_TOKEN needs «Pull requests: Read-only»."
   PRS=FAILED
 fi
 if [ "$PRS" != FAILED ]; then
+if [ "$PRS" != BUNDLE ]; then
 KEYSRC="main $(program "$MAIN")" HEADS="" NAMES=""
 while read -r NUM SHA REF; do
   [ -n "$NUM" ] || continue
@@ -119,6 +127,7 @@ while read -r NUM SHA REF; do
   HEADS+="${HEADS:+ }$SHA" NAMES+=" + #$NUM ($REF ${SHA:0:7})"
 done <<<"$PRS"
 KEY=$(sha1sum <<<"$KEYSRC" | cut -c1-12)
+fi
 # The iPhone's and the iPad's copy (PLAT-20; Ali, 2026-12-27, after the new notes were missing from copy 14, which one thread had
 # made of its own work: «When I add a feature or edit a feature, I want it to be added in on all platforms»): the same main and
 # pull requests, so nothing has to be added there one by one. Not by itself any more (it was once a day until 2026-12-28; Ali: «before
@@ -158,6 +167,8 @@ else
   say "started the iPhone's and iPad's copy $N from main ${MAIN:0:7}${NAMES} (key $KEY)."
 fi
 fi
+
+[ -z "${BUNDLE:-}" ] || exit 0
 
 # 3. SRCH-25 (Ali, 2026-12-13: «When I upload a new book … you update this»): the online search of «مكتبة خزانة»
 # takes in what was published: search.yml runs when the library's list (its ETag) is new since the last run that

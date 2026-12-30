@@ -14,7 +14,7 @@ on:
   workflow_dispatch:
     inputs:
       ios:
-        description: "now: the iPhone's and iPad's copy on TestFlight is made; it is never made by itself (PLAT-20)"
+        description: "now: the iPhone's and iPad's copy on TestFlight is made; it is never made by itself (PLAT-20); with a bundle too, of that bundle alone"
         required: false
       bundle:
         description: "Only when Ali asks to test a bundle: «نسخة المطوّر» from main and these pull requests of khizana («462 470»), or «main» for main alone"
