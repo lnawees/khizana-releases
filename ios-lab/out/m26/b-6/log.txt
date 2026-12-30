@@ -8,3 +8,12 @@ FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
 FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
 ok   several books: {"long":"","frames":85,"said":""} (2296 ms)
 ok   no more: {"long":"","frames":85,"said":""} (2308 ms)
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end books (2407 ms)
+ok   film newtab (1808 ms)
+ok   +: {"long":"","frames":0,"said":""} (2316 ms)
+ok   its ✕: {"long":"","frames":0,"said":""} (2294 ms)
+ok   ⋯: {"long":"63@36 64@100 33@133","frames":79,"said":"take@2 play[was 2 520]@113"} (2309 ms)
+ok   beside it: {"long":"36@13","frames":84,"said":"take@1 play[live 2 300]@36"} (2289 ms)
+ok   ⋯ again: {"long":"","frames":85,"said":"take@0 play[was 2 520]@24"} (2315 ms)
+FAIL عن خزانة: not there: [data-act="about"] «»
