@@ -120,3 +120,12 @@ FAIL end waytwo: Command failed: avconvert --preset Preset960x540 --source /tmp/
 FAIL before wayfresh: /session/0CF75BDA-8A8E-45FD-A8FB-C78A91A0B3A9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film wayfresh (1822 ms)
 ok   fresh: 2 (14 ms)
+ok   الأدعية: {"long":"82@49 156@205 109@314 29@350","frames":67,"said":"take@4 glide@206"} (2575 ms)
+ok   a page: {"long":"45@87","frames":83,"said":"take@0 glide@42"} (2514 ms)
+ok   back: {"long":"32@8 45@53 35@88 29@127","frames":81,"said":"take@0 glide@54"} (2529 ms)
+ok   a page: {"long":"32@68 31@111","frames":83,"said":"take@0 glide@37"} (2506 ms)
+ok   back: {"long":"39@52 30@82 32@130","frames":82,"said":"take@0 glide@52"} (2514 ms)
+ok   a page: {"long":"54@92","frames":82,"said":"take@1 glide@39"} (2534 ms)
+ok   back: {"long":"25@8 39@47 82@129 27@165","frames":79,"said":"take@1 glide@48"} (2505 ms)
+ok   a page: {"long":"38@77 31@112","frames":83,"said":"take@1 glide@40"} (2548 ms)
+ok   back: {"long":"28@10 44@54 39@93 34@127","frames":81,"said":"take@1 glide@54"} (2514 ms)
