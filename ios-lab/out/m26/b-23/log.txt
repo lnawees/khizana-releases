@@ -1,2 +1,16 @@
 khizana eebecac (a trial) does the caret in a window's box hold the window on a Mac; the notes' check at a hand's pace
 == the caret at once
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+books: 3
+film focus-now 12
+  first ⋯: moving in 56 frames; over 24 ms: 45@42 66@108 31@300 35@402
+  first report: moving in 100 frames; over 24 ms: 31@18 151@169 26@200 36@307 35@342 26@416 25@883 30@1252
+   the caret: textarea
+  first إلغاء: moving in 44 frames; over 24 ms: 33@23 139@162 28@190 139@329 26@367
+  second ⋯: moving in 57 frames; over 24 ms: 51@234 27@261 63@546 27@695 29@729
+  second report: moving in 11 frames; over 24 ms: 450@277 1254@1531 176@1707
+   the caret: textarea
+  second إلغاء: moving in 4 frames; over 24 ms: 63@45 212@257 124@389 43@432
+done focus
+== the caret once the window has come
