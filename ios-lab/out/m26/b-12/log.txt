@@ -14,3 +14,38 @@ ok   الإبلاغ: {"long":"62@80 36@120 25@147","frames":82,"said":"take@1 pl
 ok   the keyboard: [763,"body",12] (1514 ms)
 ok   its box: {"long":"29@0 484@484 300@784 124@908 41@949 29@1067 82@1149 31@1203","frames":26,"said":""} (2998 ms)
 ok   إلغاء: {"long":"46@22 282@304 311@615","frames":50,"said":"take@2 take@2 play[goes 3 240]@616"} (2913 ms)
+FAIL end report: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-12/pad-side-report.mp4 --output /tmp/lab/out/b-12/pad-side-report-s.mp4 --replace
+ok   how it stands: ["library","touchsel android ios has-rail wbar ptr-top"] (967 ms)
+2 failed
+memory: Khizana [13735]: 64-bit    Footprint: 103 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 118 MB com.apple.WebKit.WebContent [13740]: 64-bit    Footprint: 115 MB (16384 bytes per page) 
+20:40:55.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:40:57.927 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:43:14.655 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:43:18.041 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:45:36.565 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:45:44.790 ["resize","820x811"]
+20:45:46.796 ["resize","820x1123"]
+20:45:48.900 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:46:37.176 ["resize","820x1180"]
+20:47:13.396 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:47:15.094 ["resize","820x1123"]
+20:47:15.955 ["resize","1180x820"]
+20:47:17.126 ["resize","1180x763"]
+21:01:08.119 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:01:15.908 ["resize","820x1123"]
+21:29:21.748 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:03.873 ["resize","820x1180"]
+21:30:40.535 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:44.568 ["resize","820x1123"]
+21:30:47.585 ["resize","820x1123"]
+21:33:33.090 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:34:16.838 ["hidden","820x1123","null"]
+21:41:13.978 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:41:22.986 ["resize","1180x763"]
+21:46:33.741 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:08:11.589 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:25:37.338 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:26:29.866 ["resize","1180x366"]
+22:26:32.395 ["resize","1180x763"]
+khizana 4762587 MOT-10: the letters' size, a note's panel of looks and its «تم» come softly; the rules of movement written as they are now (MOT-1, MOT-3, MOT-4, MOT-10, PERF-4)
+== moves
