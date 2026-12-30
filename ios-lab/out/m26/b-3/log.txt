@@ -15,3 +15,23 @@ ok   film book (1815 ms)
 ok   a book of the library: {"long":"198@148 389@537 342@879 172@1051 25@1076","frames":24,"said":""} (2951 ms)
 ok   تصفّح الكتاب: {"long":"48@19 187@206 28@798 31@917 138@1058","frames":47,"said":""} (3108 ms)
 ok   wait (2543 ms)
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end book (4839 ms)
+ok   film night (1837 ms)
+ok   night: {"long":"203@229 248@477 290@767","frames":44,"said":""} (2167 ms)
+ok   day: {"long":"58@80 189@269 141@410","frames":65,"said":""} (2012 ms)
+ok   end night (2390 ms)
+ok   how it stands: ["reader","touchsel android ios phone fixed bover mfull mglass"] (719 ms)
+1 failed
+memory: Khizana [8661]: 64-bit    Footprint: 124 MB (16384 bytes per page)     phys_footprint: 124 MB     phys_footprint_peak: 151 MB com.apple.WebKit.WebContent [8691]: 64-bit    Footprint: 182 MB (16384 bytes per page) 
+20:40:55.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:40:57.927 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:43:14.655 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:43:18.041 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:45:36.565 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:45:44.790 ["resize","820x811"]
+20:45:46.796 ["resize","820x1123"]
+20:45:48.900 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:46:37.176 ["resize","820x1180"]
+khizana 51c5b18 A trial on the lab's iPad (taken away before the pull request)
+== moves
