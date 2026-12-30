@@ -41,3 +41,9 @@ ok   cover 3: {"long":"33@23 41@64 89@153 27@203","frames":77,"said":"take@1 tak
 ok   shut (993 ms)
 ok   how long each took: take 9 9, glide 15 15, take 9 9, glide 8 8, take 9 9, glide 28 28, take 11 11, glide 10 10, take 7 7, glide 9 9, take 9 9, glide 6 6, take 7 7, glide 11 11, take 12 12, glide 13 13, take 7 7, glide 11 11, take 6 6, glide 13 13, take 13 13, take 5 5, play 14 14, take 17 17, play 1 1, take 14 14, take 6 6, play 12 12, take 17 17, play 1 1 (13 ms)
 FAIL end wayr3: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayr3.mp4 --output /tmp/lab/out/b-11/pad-side-wayr3-s.mp4 --replace
+FAIL before wayr4: /session/0CF75BDA-8A8E-45FD-A8FB-C78A91A0B3A9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film wayr4 (1805 ms)
+ok   r4: 4 (22 ms)
+ok   الأدعية: {"long":"71@38 103@141","frames":78,"said":"take@2 glide@151"} (2533 ms)
+ok   a page: {"long":"32@11","frames":85,"said":"take@1 glide@46"} (2513 ms)
+ok   back: {"long":"50@57","frames":84,"said":"take@0 glide@65"} (2513 ms)
