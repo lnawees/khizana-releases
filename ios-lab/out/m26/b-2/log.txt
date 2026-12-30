@@ -35,3 +35,7 @@ FAIL back: not there: [data-act="back"], [data-act="winback"] «»
 FAIL home › الأدعية: not there: main [data-act="adiya"] «»
 FAIL a page of it: not there: main [data-act="adpage"] «»
 FAIL back: not there: [data-act="back"], [data-act="winback"] «»
+FAIL home: not there: [data-act="home"], .rail2 [data-act="drhome"], [data-act="back"] «»
+ok   end books (2434 ms)
+ok   film book (1809 ms)
+FAIL a book of the library: not there: main [data-act="homeklib"] «»
