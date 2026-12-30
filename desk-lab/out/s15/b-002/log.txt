@@ -1,0 +1,6 @@
+khizana d6043a2 RDR-31, PLAT-18: on a Mac no page waits for the script before two fingers scroll it, so a first step to the side no longer stops the whole scroll
+        Warn --no-sign flag detected: Signing will be skipped.
+        Info Looking up installed tauri packages to check mismatched versions...
+        Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+     Running beforeBuildCommand `node ../tools/press-pack/pack.mjs ui`
+press-pack: scrambled 27 files of المطبعة, 426479 -> 328089 bytes
