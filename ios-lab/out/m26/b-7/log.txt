@@ -33,3 +33,5 @@ FAIL إلغاء: not there: .dialog button «إلغاء»
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 ok   end reader (2415 ms)
 ok   film report (1807 ms)
+FAIL ⋯: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
+FAIL الإبلاغ: not there: [data-act="appreport"] «»
