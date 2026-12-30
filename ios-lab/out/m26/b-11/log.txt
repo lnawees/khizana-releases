@@ -97,3 +97,4 @@ ok   shut (928 ms)
 ok   cover 9: {"long":"25@11 38@49 52@121 195@316 31@449 129@578","frames":64,"said":"take@1 play[was 3 400]@51"} (2068 ms)
 ok   shut (966 ms)
 ok   how long each took: take 31 31, glide 13 24, take 9 9, glide 18 25, take 9 9, glide 8 21, take 8 8, glide 9 22, take 12 12, glide 8 12, take 17 17, glide 15 43, take 11 11, glide 8 18, take 12 12, glide 8 10, take 8 8, glide 7 15, take 9 9, glide 15 16, take 10 10, play 10 20, take 19 19, play 0 14, take 15 15, play 8 18, take 17 17, play 1 2 (13 ms)
+FAIL end wayone: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayone.mp4 --output /tmp/lab/out/b-11/pad-side-wayone-s.mp4 --replace
