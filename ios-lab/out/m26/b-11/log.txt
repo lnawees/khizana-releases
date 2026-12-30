@@ -154,3 +154,33 @@ ok   shut (921 ms)
 ok   cover 15: {"long":"25@41 98@155 38@210","frames":78,"said":"take@2 take@44 play[was 3 400]@173"} (2009 ms)
 ok   shut (929 ms)
 ok   how long each took: take 16 16, glide 41 41, take 7 7, glide 28 28, take 7 7, glide 32 32, take 8 8, glide 29 29, take 9 9, glide 31 31, take 7 7, glide 28 28, take 8 8, glide 35 35, take 8 8, glide 38 38, take 8 8, glide 29 29, take 8 8, glide 23 23, take 7 7, take 21 21, play 26 26, take 15 15, play 1 1, take 9 9, take 18 18, play 26 26, take 19 19, play 0 0 (26 ms)
+FAIL end wayfresh3: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayfresh3.mp4 --output /tmp/lab/out/b-11/pad-side-wayfresh3-s.mp4 --replace
+ok   how it stands: ["library","touchsel android ios wbar has-rail ptr-top"] (433 ms)
+16 failed
+memory: Khizana [57243]: 64-bit    Footprint: 112 MB (16384 bytes per page)     phys_footprint: 112 MB     phys_footprint_peak: 127 MB com.apple.WebKit.WebContent [57414]: 64-bit    Footprint: 138 MB (16384 bytes per page) 
+20:40:55.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:40:57.927 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:43:14.655 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:43:18.041 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:45:36.565 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:45:44.790 ["resize","820x811"]
+20:45:46.796 ["resize","820x1123"]
+20:45:48.900 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:46:37.176 ["resize","820x1180"]
+20:47:13.396 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:47:15.094 ["resize","820x1123"]
+20:47:15.955 ["resize","1180x820"]
+20:47:17.126 ["resize","1180x763"]
+21:01:08.119 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:01:15.908 ["resize","820x1123"]
+21:29:21.748 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:03.873 ["resize","820x1180"]
+21:30:40.535 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:44.568 ["resize","820x1123"]
+21:30:47.585 ["resize","820x1123"]
+21:33:33.090 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:34:16.838 ["hidden","820x1123","null"]
+21:41:13.978 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:41:22.986 ["resize","1180x763"]
+21:46:33.741 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:08:11.589 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
