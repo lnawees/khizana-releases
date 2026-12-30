@@ -4,3 +4,7 @@ ok   Khizana: [820,1123,true,true] (13889 ms)
 ok   film books (1811 ms)
 ok   home › الكتب: {"long":"33@23","frames":83,"said":""} (2364 ms)
 FAIL خزانة: not there: [data-act="bookstab"][data-v="own"] «»
+FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
+FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
+ok   several books: {"long":"","frames":85,"said":""} (2296 ms)
+ok   no more: {"long":"","frames":85,"said":""} (2308 ms)
