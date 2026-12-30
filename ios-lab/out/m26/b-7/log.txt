@@ -14,3 +14,5 @@ ok   film book (1830 ms)
 FAIL a book of the library: page: no answer from the page
 FAIL مشاركة: not there: .bookdlg button «مشاركة»
 ok   إغلاق: pressed twice {"long":"","frames":0,"said":""} (3394 ms)
+FAIL the book again: page: no answer from the page
+FAIL ✕: not there: .bookdlg [data-act="closedialog"], .bookdlg .dlgx, .bookdlg [aria-label="إغلاق"] «»
