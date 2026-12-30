@@ -35,3 +35,7 @@ ok   shut (955 ms)
 ok   cover 2: {"long":"26@23 38@61 53@114 38@152 220@372 135@507 198@705","frames":50,"said":"take@1 play[was 6 520]@64"} (2187 ms)
 ok   shut (929 ms)
 ok   end way (5790 ms)
+FAIL before report: /session/89B1EC2A-B2F0-467D-92BD-03ACDF4BD0A5/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1806 ms)
+ok   ⋯: {"long":"57@35 40@75 74@149","frames":78,"said":"take@8 play[was 2 520]@78"} (2660 ms)
