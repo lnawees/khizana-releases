@@ -1,1 +1,6 @@
 khizana 6b74037 MOT-3: a kept picture of the page lies under a window that goes with the keyboard as long as the page looks like it, but for a few things
+screen 1024x768 at 1.0x, less motion: false
+failed Error Domain=WKErrorDomain Code=4 "A JavaScript exception occurred" UserInfo={WKJavaScriptExceptionLineNumber=0, WKJavaScriptExceptionMessage=ReferenceError: Cannot access '$app' before initialization., WKJavaScriptExceptionColumnNumber=0, NSLocalizedDescription=A JavaScript exception occurred}
+ls: /tmp/lab/out/b-19/mac-*.mov: No such file or directory
+ls: /tmp/lab/out/b-19/mac-*.mp4: No such file or directory
+/tmp/mac.sh: line 21: 97271 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
