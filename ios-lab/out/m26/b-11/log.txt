@@ -117,3 +117,6 @@ ok   cover 11: {"long":"27@22 29@51 147@218 55@273 30@303 28@361 109@506","frame
 ok   shut (974 ms)
 ok   how long each took: take 15 15, glide 7 27, take 9 9, glide 6 25, take 6 6, glide 8 32, take 8 8, glide 4 23, take 7 7, glide 5 32, take 8 8, glide 5 36, take 14 14, glide 15 32, take 9 9, glide 7 36, take 6 6, glide 8 27, take 12 12, glide 6 33, take 12 12, take 8 8, play 13 33, take 20 20, play 0 22, take 12 12, play 12 34, take 18 18, play 0 24 (18 ms)
 FAIL end waytwo: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-waytwo.mp4 --output /tmp/lab/out/b-11/pad-side-waytwo-s.mp4 --replace
+FAIL before wayfresh: /session/0CF75BDA-8A8E-45FD-A8FB-C78A91A0B3A9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film wayfresh (1822 ms)
+ok   fresh: 2 (14 ms)
