@@ -136,3 +136,10 @@ ok   cover 13: {"long":"33@24 31@55 56@111 180@291 46@337 42@379 86@498","frames
 ok   shut (928 ms)
 ok   how long each took: take 18 18, glide 87 87, take 10 10, glide 33 33, take 8 8, glide 27 27, take 11 11, glide 24 24, take 6 6, glide 25 25, take 9 9, glide 36 36, take 8 8, glide 67 67, take 10 10, glide 24 24, take 8 8, glide 25 25, take 7 7, glide 30 30, take 9 9, play 33 33, take 17 17, play 0 0, take 15 15, play 35 35, take 19 19, play 0 0 (23 ms)
 FAIL end wayfresh: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayfresh.mp4 --output /tmp/lab/out/b-11/pad-side-wayfresh-s.mp4 --replace
+FAIL before wayfresh3: /session/0CF75BDA-8A8E-45FD-A8FB-C78A91A0B3A9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film wayfresh3 (1808 ms)
+ok   fresh3: 3 (12 ms)
+ok   الأدعية: {"long":"97@55 94@149 48@201 33@242","frames":75,"said":"take@5 glide@153"} (2573 ms)
+ok   a page: {"long":"30@9 32@62","frames":84,"said":"take@0 glide@30"} (2515 ms)
+ok   back: {"long":"50@64 51@121","frames":81,"said":"take@1 glide@70"} (2517 ms)
+ok   a page: {"long":"30@10 37@67 68@1302 39@1352","frames":80,"said":"take@0 glide@30"} (2566 ms)
