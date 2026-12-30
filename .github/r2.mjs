@@ -7,7 +7,8 @@
 //   node .github/r2.mjs put <file> <key>        → prints the public address, or nothing if it failed
 //   node .github/r2.mjs prune <prefix> [keep]   → keeps the newest <keep> (2) versions under <prefix>
 //   node .github/r2.mjs feed <out> <version> <notes-file> <github-base> <r2-prefix> <exe> [apk] [apk-arm64] [app-apk] [app-apk-arm64]
-//        (the last two: ID-2, the new app's own files beside the old app's last update, as «app-android…»)
+//        (the last two: ID-2, the new app's own files, as «app-android…»; with no [apk] and OLD_APP_FEED=<the live
+//        latest.json>, «android…» is carried over from it: the old name's last update)
 //        → latest.json: each platform's url on R2 when the file is there, else GitHub's;
 //          `github` beside `platforms` names GitHub's copy (Android tries it when R2 fails)
 // Needs SOURCE_TOKEN in the environment (put, prune). Never fails the build: GitHub is the way back.
@@ -70,6 +71,27 @@ async function feed(out, version, notesFile, ghBase, r2Prefix, exe, apk, arm64, 
   // ID-2 (lnawees/khizana, Ali 2026-12-17): the new app's own files, while the old apps take their last update above
   if (appApk && existsSync(appApk)) await one('app-android', appApk, '');
   if (appArm64 && existsSync(appArm64)) await one('app-android-arm64', appArm64, '');
+  // ID-2 (Ali, 2026-12-22: the old name's last update is the last thing built for it): with no file for «android…» in
+  // this build, the old apps keep the last update they were given: its entries are carried over from the feed that is
+  // live (OLD_APP_FEED), on GitHub's copy (R2 keeps two versions only), each with the version it is, so an old app that
+  // has it is not offered it again (lib.rs apk_check reads an entry's own `version`). Should that fail, the old apps
+  // are offered the new app, as before the move had a build of its own (the app handles that).
+  if (!platforms.android && process.env.OLD_APP_FEED) {
+    try {
+      const live = await (await fetch(process.env.OLD_APP_FEED)).json();
+      for (const p of ['android', 'android-arm64']) {
+        const url = live.github?.[p] || '';
+        if (!/-move(-arm64)?\.apk$/.test(url)) continue;
+        platforms[p] = { signature: '', url, version: live.platforms?.[p]?.version || live.version };
+        github[p] = url;
+        console.log(`${p}: the old name's last update kept (${platforms[p].version}): ${url}`);
+      }
+    } catch (e) { console.error(`::warning::the old name's last update was not carried over: ${e.message}`); }
+    if (!platforms.android && platforms['app-android']) {
+      console.error('::warning::no last update of the old name in the live feed: the old apps are offered the new app');
+      for (const p of ['android', 'android-arm64']) if (platforms[`app-${p}`]) { platforms[p] = platforms[`app-${p}`]; github[p] = github[`app-${p}`]; }
+    }
+  }
   writeFileSync(out, JSON.stringify({ version, notes: readFileSync(notesFile, 'utf8').trim(), pub_date: new Date().toISOString(), platforms, github }, null, 2));
 }
 
