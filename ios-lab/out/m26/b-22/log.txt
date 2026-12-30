@@ -4,3 +4,42 @@ screen 1024x768 at 1.0x, less motion: false
 begun: mac lights-left in-app has-rail ptr-top | kept: khizana.newsWeekAt khizana.welcomed khizana.newsLocal khizana.news khizana.usage khizana.myReports khizana.firsts khizana.newsTidied khizana.coversKept khizana.libviewV khizana.klibSeen khizana.night khizana.guide khizana.bundleSeen | app: 5
 done seen
 == new
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+books: 3
+film menus 14
+  ⋯: moving in 48 frames; over 24 ms: 74@73 57@130 48@213 125@487 46@629 38@822 26@1011
+  عن خزانة: moving in 56 frames; over 24 ms: 50@71 36@151 51@267 42@459 45@659 30@848
+  its ✕: moving in 29 frames; over 24 ms: 60@55 330@385 152@548 33@597 62@761 45@963
+  ⋯: moving in 31 frames; over 24 ms: 70@54 28@82 44@129 27@156 29@185 46@231 48@294 60@373 37@456 156@640 27@667 83@750 43@808 41@856 35@891 32@950 33@983
+  the report: moving in 1 frames; over 24 ms: 89@24
+  إلغاء: moving in 13 frames; over 24 ms: 722@637 110@747 55@824 67@908 38@981
+  night: moving in 18 frames; over 24 ms: 72@62 343@405 510@915 31@964 30@994 37@1060 46@1125 49@1191 50@1252 41@1311
+  day: moving in 20 frames; over 24 ms: 81@72 281@353 316@669 37@706 53@759 56@833 35@911 30@941 135@1091 71@1162 51@1237 25@1277 45@1322
+film pages 15
+  الكتب: moving in 2 frames; over 24 ms: 308@307 703@1010
+  خزانة: moving in 1 frames; over 24 ms: 395@299
+  ملاحظاتي: moving in 11 frames; over 24 ms: 102@19 487@506 236@742 112@854 31@993
+  الرئيسية: moving in 36 frames; over 24 ms: 303@289 347@636 104@751 123@874 71@945 30@1000 157@1157 50@1222
+  الأدعية: moving in 33 frames; over 24 ms: 35@13 26@105 24@204 237@487 148@635 112@759 30@811 29@957 34@1030 33@1247
+  a page: moving in 28 frames; over 24 ms: 39@40 44@95 47@146 31@204 54@272 92@364 74@438 79@517 45@562 41@603 83@705 42@754 51@805 43@871 29@930 33@967 27@994
+  back: moving in 22 frames; over 24 ms: 46@43 79@122 43@184 31@365 33@431 31@610 73@683 144@827 37@864
+  +: moving in 33 frames; over 24 ms: 223@217 185@402 101@515 35@550 164@943
+film book 24
+  كتبي: moving in 33 frames; over 24 ms: 243@235 167@402 54@459 30@555
+  a book: moving in 21 frames; over 24 ms: 94@113 112@225 35@260 30@315 42@644 25@1527
+  الفهرس: not there
+  الخط: moving in 31 frames; over 24 ms: 33@160 26@503 24@666 28@989
+  ورقي: moving in 0 frames; over 24 ms: 29@572 29@904
+  ✕: not there
+  back: moving in 57 frames; over 24 ms: 174@160 177@337 113@468 45@749 44@932 27@1281
+  its ⋯: moving in 33 frames; over 24 ms: 73@66 26@92 27@221 27@422 28@623
+  مشاركة أو تفاصيل: moving in 21 frames; over 24 ms: 112@109 99@208 64@278 31@346 31@543 58@637
+done all
+/tmp/mac.sh: line 27: 13270 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+2681866 /tmp/lab/out/b-22/mac-book.mov
+2681506 /tmp/lab/out/b-22/mac-book.mp4
+3154755 /tmp/lab/out/b-22/mac-menus.mov
+3154403 /tmp/lab/out/b-22/mac-menus.mp4
+3237403 /tmp/lab/out/b-22/mac-pages.mov
+3237051 /tmp/lab/out/b-22/mac-pages.mp4
