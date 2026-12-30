@@ -17,3 +17,8 @@ ok   ⋯: {"long":"63@36 64@100 33@133","frames":79,"said":"take@2 play[was 2 52
 ok   beside it: {"long":"36@13","frames":84,"said":"take@1 play[live 2 300]@36"} (2289 ms)
 ok   ⋯ again: {"long":"","frames":85,"said":"take@0 play[was 2 520]@24"} (2315 ms)
 FAIL عن خزانة: not there: [data-act="about"] «»
+FAIL إغلاق: not there: .dialog [data-act="closedialog"], .dialog [data-act="dialogok"], .overlay button «»
+ok   end newtab (2332 ms)
+ok   film book (1804 ms)
+ok   a book of the library: {"long":"173@162 31@193 147@577","frames":67,"said":"take@3 take@4 play[live 2 300]@193"} (2401 ms)
+FAIL مشاركة: not there: .bookdlg button «مشاركة»
