@@ -927,3 +927,4 @@ help: replace the use of the deprecated method
 65 +         let _ = BUSY.try_update(Ordering::AcqRel, Ordering::Acquire, |b| {
    |
 
+   Compiling objc2-user-notifications v0.3.2
