@@ -1,0 +1,11 @@
+ProductName:		macOS
+ProductVersion:		15.8.3
+BuildVersion:		24H241
+arm64
+khizana 2ed908a Merge pull request #487 from lnawees/claude/project-thread-hjanoj
+
+added 4 packages in 883ms
+        Warn --no-sign flag detected: Signing will be skipped.
+        Info Looking up installed tauri packages to check mismatched versions...
+        Warn The bundle identifier "org.khizanalibrary.app" set in `"tauri.conf.json" identifier` ends with `.app`. This is not recommended because it conflicts with the application bundle extension on macOS.
+     Running beforeBuildCommand `node ../tools/press-pack/pack.mjs ui`
