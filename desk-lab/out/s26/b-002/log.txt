@@ -44,3 +44,6 @@ help: replace the use of the deprecated method
    |
 
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 2m 59s
+       Built application at: /Users/runner/work/khizana-releases/khizana-releases/target/aarch64-apple-darwin/release/Khizana
+     Running beforeBundleCommand `bash macos/widgets.sh`
