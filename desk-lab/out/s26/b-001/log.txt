@@ -934,3 +934,7 @@ help: replace the use of the deprecated method
 
    Compiling objc2-core-graphics v0.3.2
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 8m 07s
+       Built application at: /Users/runner/work/khizana-releases/khizana-releases/target/aarch64-apple-darwin/release/Khizana
+     Running beforeBundleCommand `bash macos/widgets.sh`
+macos/made/KhizanaWidgets.appex: replacing existing signature
