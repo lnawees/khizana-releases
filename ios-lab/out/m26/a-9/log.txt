@@ -1,3 +1,14 @@
 fatal: Unable to create '/Users/runner/work/khizana-releases/khizana-releases/kz/.git/shallow.lock': File exists.
 
 Another git process seems to be running in this repository, or the lock file may be stale
+-rw-r--r--   1 runner  staff         8 Dec 30 23:03 PkgInfo
+drwxr-xr-x   3 runner  staff        96 Dec 30 23:03 PlugIns
+-rw-r--r--   1 runner  staff      4697 Dec 30 23:02 PrivacyInfo.xcprivacy
+    export SDK_PRODUCT_BUILD_VERSION\=23F81a
+    export TARGET_BUILD_DIR\=/Users/runner/Library/Developer/Xcode/DerivedData/khizana-bfouhhcsputsgxabjfakjxmkxend/Build/Products/release-iphonesimulator
+    export VERSION_INFO_BUILDER\=runner
+    export XCODE_PRODUCT_BUILD_VERSION\=17F113
+** BUILD SUCCEEDED **
+khizana 01e8532 Merge remote-tracking branch 'origin/claude/project-thread-0rf1jc' into claude/project-thread-fzphcq
+installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+== moves
