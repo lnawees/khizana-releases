@@ -39,3 +39,18 @@ FAIL home: not there: [data-act="home"], .rail2 [data-act="drhome"], [data-act="
 ok   end books (2434 ms)
 ok   film book (1809 ms)
 FAIL a book of the library: not there: main [data-act="homeklib"] «»
+FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
+ok   wait (2504 ms)
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end book (2417 ms)
+ok   film night (1822 ms)
+FAIL night: page: Cannot access 'actions' before initialization. @
+FAIL day: page: Cannot access 'actions' before initialization. @
+ok   end night (2393 ms)
+ok   how it stands: ["library","touchsel"] (528 ms)
+12 failed
+memory: Khizana [99959]: 64-bit    Footprint: 69 MB (16384 bytes per page)     phys_footprint: 69 MB     phys_footprint_peak: 70 MB com.apple.WebKit.WebContent [99987]: 64-bit    Footprint: 59 MB (16384 bytes per page) 
+20:40:55.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:40:57.927 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:43:14.655 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:43:18.041 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
