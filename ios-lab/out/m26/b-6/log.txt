@@ -29,3 +29,8 @@ FAIL the book again: not there: main [data-act="homeklib"] «»
 ok   تصفّح الكتاب: {"long":"","frames":85,"said":""} (2286 ms)
 ok   wait (2503 ms)
 ok   end book (3532 ms)
+ok   film report (1808 ms)
+FAIL ⋯: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
+FAIL الإبلاغ: not there: [data-act="appreport"] «»
+ok   the keyboard: [1123,"body",409] (1515 ms)
+FAIL its box: not there: .dialog textarea «»
