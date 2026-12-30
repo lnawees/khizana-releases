@@ -23,3 +23,22 @@ FAIL no more: page: Can't find variable: __fr @
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:36:55
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end books (5402 ms)
+ok   film newtab (1806 ms)
+FAIL +: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL its ✕: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL ⋯: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL beside it: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
