@@ -98,3 +98,11 @@ ok   cover 9: {"long":"25@11 38@49 52@121 195@316 31@449 129@578","frames":64,"s
 ok   shut (966 ms)
 ok   how long each took: take 31 31, glide 13 24, take 9 9, glide 18 25, take 9 9, glide 8 21, take 8 8, glide 9 22, take 12 12, glide 8 12, take 17 17, glide 15 43, take 11 11, glide 8 18, take 12 12, glide 8 10, take 8 8, glide 7 15, take 9 9, glide 15 16, take 10 10, play 10 20, take 19 19, play 0 14, take 15 15, play 8 18, take 17 17, play 1 2 (13 ms)
 FAIL end wayone: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayone.mp4 --output /tmp/lab/out/b-11/pad-side-wayone-s.mp4 --replace
+FAIL before waytwo: /session/0CF75BDA-8A8E-45FD-A8FB-C78A91A0B3A9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film waytwo (1806 ms)
+ok   two: 2 (15 ms)
+ok   الأدعية: {"long":"137@113 105@218","frames":74,"said":"take@3 glide@218"} (2543 ms)
+ok   a page: {"long":"30@10","frames":85,"said":"take@0 glide@28"} (2528 ms)
+ok   back: {"long":"28@9 30@39 26@506","frames":84,"said":"take@0 glide@39"} (2512 ms)
+ok   a page: {"long":"32@12","frames":85,"said":"take@0 glide@27"} (2520 ms)
+ok   back: {"long":"38@53","frames":84,"said":"take@0 glide@53"} (2502 ms)
