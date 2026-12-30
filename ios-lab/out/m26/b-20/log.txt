@@ -71,3 +71,11 @@ memory: Khizana [230]: 64-bit    Footprint: 105 MB (16384 bytes per page)     ph
 khizana 6b74037 MOT-3: a kept picture of the page lies under a window that goes with the keyboard as long as the page looks like it, but for a few things
 == moves
 ok   Khizana: [820,1123,true,true] (21224 ms)
+FAIL before report: /session/1D65B628-B2BC-47BC-B2BB-BC5DC717ED91/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1814 ms)
+ok   ⋯: {"long":"327@46 53@99 90@189","frames":75,"said":"take@10 play[was 2 520]@104"} (2675 ms)
+ok   الإبلاغ: {"long":"33@14 63@77 72@149 32@181 29@312","frames":77,"said":"take@2 play[menu 4 400]@79"} (2668 ms)
+ok   the keyboard: [1123,"body",110] (1527 ms)
+ok   its box: {"long":"450@450 487@937 67@1004 35@1039","frames":27,"said":""} (2910 ms)
+ok   what changes is written down: [811,207] (26 ms)
