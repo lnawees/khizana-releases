@@ -14,3 +14,21 @@ film focus-now 12
   second إلغاء: moving in 4 frames; over 24 ms: 63@45 212@257 124@389 43@432
 done focus
 == the caret once the window has come
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+books: 3
+film focus-later 12
+  first ⋯: moving in 31 frames; over 24 ms: 37@22 28@113 26@228 26@426 26@614 25@792
+  first report: moving in 23 frames; over 24 ms: 29@64 243@688 28@824 44@1492
+   the caret: textarea
+  first إلغاء: moving in 10 frames; over 24 ms: 25@111 28@848
+  second ⋯: moving in 21 frames; over 24 ms: 27@18 30@123 29@169 28@289 32@321 157@496 24@538 84@644 28@984
+  second report: moving in 24 frames; over 24 ms: 25@17 26@564 28@1817
+   the caret: textarea
+  second إلغاء: moving in 10 frames; over 24 ms: 29@16 30@167
+done focus
+/tmp/mac.sh: line 25: 56081 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+3605773 /tmp/lab/out/b-23/mac-focus-later.mov
+3605421 /tmp/lab/out/b-23/mac-focus-later.mp4
+2304421 /tmp/lab/out/b-23/mac-focus-now.mov
+2304069 /tmp/lab/out/b-23/mac-focus-now.mp4
