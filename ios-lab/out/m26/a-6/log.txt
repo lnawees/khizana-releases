@@ -1,0 +1,65 @@
+20:40:55.292 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:40:57.927 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:43:14.655 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:43:18.041 ["ERROR","SecurityError: Not allowed to access cross-origin stylesheet","http://127.0.0.1:9200/ui/js/ios.js:613","module code@http://127.0.0.1:9200/ui/js/ios.js:613:57"]
+20:45:36.565 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:45:44.790 ["resize","820x811"]
+20:45:46.796 ["resize","820x1123"]
+20:45:48.900 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:46:37.176 ["resize","820x1180"]
+20:47:13.396 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+20:47:15.094 ["resize","820x1123"]
+20:47:15.955 ["resize","1180x820"]
+20:47:17.126 ["resize","1180x763"]
+21:01:08.119 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:01:15.908 ["resize","820x1123"]
+21:29:21.748 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:03.873 ["resize","820x1180"]
+21:30:40.535 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:44.568 ["resize","820x1123"]
+21:30:47.585 ["resize","820x1123"]
+21:33:33.090 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:34:16.838 ["hidden","820x1123","null"]
+21:41:13.978 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:41:22.986 ["resize","1180x763"]
+21:46:33.741 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+
+ear on 9200
+COMMAND   PID   USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME
+node    14310 runner   12u  IPv4 0xd80b712fbb4794ba      0t0  TCP 127.0.0.1:9200 (LISTEN)
+node    14310 runner   13u  IPv4 0x9ce3f93a570b098d      0t0  TCP 127.0.0.1:9200->127.0.0.1:52262 (ESTABLISHED)
+node    14310 runner   14u  IPv4 0x8394e0c54835fd37      0t0  TCP 127.0.0.1:9200->127.0.0.1:52882 (ESTABLISHED)
+node    14649 runner   12u  IPv4 0x7ec7967240377166      0t0  TCP 127.0.0.1:52882->127.0.0.1:9200 (ESTABLISHED)
+node    14649 runner   14u  IPv4 0x462f9a2e559eb2df      0t0  TCP 127.0.0.1:52262->127.0.0.1:9200 (ESTABLISHED)
+runner           14949   0.0  4.7 429148000 342208   ??  Ss    9:53PM   0:03.91 /Library/Developer/CoreSimulator/Volumes/iOS_23F77/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 26.5.simruntime
+runner           14884   0.0  4.3 412336832 316064   ??  Ss    9:53PM   0:05.17 /Users/runner/Library/Developer/CoreSimulator/Devices/B162E23C-3E15-4C71-AEEE-BEE2161DE1D6/data/Containers/Bundle/Applic
+runner           14310   0.0  0.7 436131808  50672   ??  S<    9:53PM   0:00.28 node /tmp/lab/bin/b-10/tools/serve.mjs
+yes
+-rw-r--r--  1 runner  wheel  108 Dec 30 21:50 /tmp/app.path
+-rw-r--r--  1 runner  wheel   37 Dec 30 20:06 /tmp/pad.udid
+/Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
+2026-12-30 21:55:32.854 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=741 SubResourceLoader::didFinishLoading
+2026-12-30 21:55:38.864 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=742] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-30 21:55:38.864 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=742 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-30 21:55:38.864 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] 0x1110680e0 - [resourceLoader=0x11200d000, frameLoader=0x1110bc5d0, frame=0x1111770c0, webPageID=9, frameID=4294967297, resourceID=742] WebLoaderStrategy::tryLoadingUs
+2026-12-30 21:55:38.864 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=742] WebURLSchemeTaskProxy::startLoading
+2026-12-30 21:55:38.866 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=742] WebURLSchemeTaskProxy::didComplete
+2026-12-30 21:55:38.866 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=742 SubResourceLoader::didFinishLoading
+2026-12-30 21:55:38.867 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=743] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-30 21:55:38.867 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=743 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-30 21:55:38.867 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] 0x1110680e0 - [resourceLoader=0x1122a2800, frameLoader=0x1110bc5d0, frame=0x1111770c0, webPageID=9, frameID=4294967297, resourceID=743] WebLoaderStrategy::tryLoadingUs
+2026-12-30 21:55:38.867 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=743] WebURLSchemeTaskProxy::startLoading
+2026-12-30 21:55:38.868 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=743] WebURLSchemeTaskProxy::didComplete
+2026-12-30 21:55:38.869 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=743 SubResourceLoader::didFinishLoading
+2026-12-30 21:55:44.874 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=744] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-30 21:55:44.874 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=744 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-30 21:55:44.874 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] 0x1110680e0 - [resourceLoader=0x11200d000, frameLoader=0x1110bc5d0, frame=0x1111770c0, webPageID=9, frameID=4294967297, resourceID=744] WebLoaderStrategy::tryLoadingUs
+2026-12-30 21:55:44.874 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=744] WebURLSchemeTaskProxy::startLoading
+2026-12-30 21:55:44.876 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=744] WebURLSchemeTaskProxy::didComplete
+2026-12-30 21:55:44.876 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=744 SubResourceLoader::didFinishLoading
+2026-12-30 21:55:44.876 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=745] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-30 21:55:44.876 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=745 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-30 21:55:44.876 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] 0x1110680e0 - [resourceLoader=0x1122a2800, frameLoader=0x1110bc5d0, frame=0x1111770c0, webPageID=9, frameID=4294967297, resourceID=745] WebLoaderStrategy::tryLoadingUs
+2026-12-30 21:55:44.876 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=745] WebURLSchemeTaskProxy::startLoading
+2026-12-30 21:55:44.877 Df Khizana[14884:ac9d2] [com.apple.WebKit:Network] WebContent[14949] [schemeHandler=3, webPageID=9, frameID=4294967297, taskID=745] WebURLSchemeTaskProxy::didComplete
+2026-12-30 21:55:44.877 Df Khizana[14884:ac9d2] [com.apple.WebKit:ResourceLoading] WebContent[14949]: [pageID=9, frameID=4294967297, resourceID=745 SubResourceLoader::didFinishLoading
