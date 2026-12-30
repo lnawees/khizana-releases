@@ -9,3 +9,64 @@ ok   الإبلاغ: {"long":"52@30 134@164 75@239 28@279 60@389 27@475","frames
 ok   the keyboard: [763,"body",12] (1521 ms)
 ok   its box: {"long":"35@2 720@722","frames":2,"said":""} (3120 ms)
 ok   what changes is written down: [366,149] (25 ms)
+ok   إلغاء: {"long":"53@30 37@67 389@456 302@758 152@1229","frames":36,"said":"take@3 take@4 play[dialog 3 600]@69"} (2759 ms)
+ok   what changed: 62132 button.btn[closedialog] @data-press null > 
+   19 div.overlay enter[dialogbg] @data-gone null > 
+   19 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   19 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   19 main.page home @style row-gap: 68px; > padding-top: 9px; row-gap: 14px;
+   19 main.page home @style  > padding-top: 9px; row-gap: 14px;
+   19 main.page home @style padding-top: 9px; > padding-top: 9px; row-gap: 14px;
+   69 TOLD {"do":"play","ms":600,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.06666666666666667,0.288],[0.15,0.1361],[0.2333333333333333,0.0405],[0.3333333333333333,0]],"ms":600},{"ground":"#ffffff","shadow":[0,6,18,0.28],"shape":[[310,12,870,348,4,22,4,4]],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170},{"pic":0,"round":[4,22,4,4],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170}]}
+   74 div.overlay enter[dialogbg] @data-gone  > 
+   74 div.overlay enter[dialogbg] @aria-hidden null > true
+   74 div.dialog typ @data-keep dlgin-appreport > null
+   74 textarea.input @data-in appnote > null
+   74 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   74 div.app + -div.overlay enter[dialogbg] (19 ms)
+ok   end report (3684 ms)
+ok   how it stands: ["library","touchsel android ios has-rail wbar ptr-top"] (1280 ms)
+1 failed
+memory: Khizana [230]: 64-bit    Footprint: 105 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 121 MB com.apple.WebKit.WebContent [354]: 64-bit    Footprint: 123 MB (16384 bytes per page) 
+21:30:03.873 ["resize","820x1180"]
+21:30:40.535 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:30:44.568 ["resize","820x1123"]
+21:30:47.585 ["resize","820x1123"]
+21:33:33.090 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:34:16.838 ["hidden","820x1123","null"]
+21:41:13.978 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+21:41:22.986 ["resize","1180x763"]
+21:46:33.741 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:08:11.589 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:25:37.338 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:26:29.866 ["resize","1180x366"]
+22:26:32.395 ["resize","1180x763"]
+22:27:50.152 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:27:56.415 ["resize","820x1123"]
+22:33:30.304 ["resize","820x811"]
+22:33:32.561 ["resize","820x1123"]
+22:35:01.007 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:35:06.420 ["resize","1180x763"]
+22:39:18.714 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:40:14.780 ["resize","1180x366"]
+22:40:17.342 ["resize","1180x763"]
+22:50:30.690 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:53:56.263 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:54:58.489 ["resize","1180x366"]
+22:55:01.042 ["resize","1180x763"]
+22:57:53.849 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:58:52.469 ["resize","1180x366"]
+22:58:55.109 ["resize","1180x763"]
+23:02:51.134 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:03:48.605 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:06:08.209 ["resize","1180x366"]
+23:06:10.727 ["resize","1180x763"]
+23:08:20.323 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:11:17.959 ["resize","1180x366"]
+23:11:20.834 ["resize","1180x763"]
+23:19:34.558 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:32:27.840 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:33:27.974 ["resize","1180x366"]
+23:33:30.212 ["resize","1180x763"]
+khizana 6b74037 MOT-3: a kept picture of the page lies under a window that goes with the keyboard as long as the page looks like it, but for a few things
+== moves
