@@ -11,3 +11,7 @@ FAIL a page of it: not there: main [data-act="adpage"] «»
 FAIL back: not there: [data-act="back"], [data-act="winback"] «»
 FAIL home: not there: [data-act="home"], .rail2 [data-act="drhome"], [data-act="back"] «»
 ok   end books (2821 ms)
+ok   film book (1815 ms)
+FAIL a book of the library: not there: main [data-act="homeklib"] «»
+FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
+ok   wait (2504 ms)
