@@ -29,3 +29,7 @@ FAIL أبيض هادئ: not there: [data-act="papertry"][data-v="soft"] «»
 FAIL اعتماد: not there: [data-act="paperset"] «»
 FAIL الخط: not there: .rtools [data-menu="raa"] «»
 FAIL رواية: not there: [data-act="pagelook"][data-v="novel"] «»
+FAIL إلغاء: not there: .dialog button «إلغاء»
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end reader (2415 ms)
+ok   film report (1807 ms)
