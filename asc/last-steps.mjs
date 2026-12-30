@@ -17,7 +17,7 @@ export async function ask(path, method = 'GET', data) {
   return j;
 }
 const LINK = 0; // (null: not asked; 0: only looked at; 2: for two people)
-if (LINK !== null) { await (await import('./mac-link.mjs')).go(LINK); process.exit(); }
+if (LINK !== null) { await (await import('./mac-link.mjs')).go(ask, LINK); process.exit(); }
 const show = (what, v) => console.log(`${what}:`, typeof v === 'string' ? v : JSON.stringify(v, null, 1));
 
 // THE LAST STEPS OF THE MAC'S COPY AND OF THE IPHONE'S AND IPAD'S, for the day of the public release: copy this file over
@@ -79,4 +79,4 @@ for (const platform of Object.keys(BUILDS).filter((p) => BUILDS[p])) {
   }
   if (STEP !== 'look') await look(platform, 'now');
 }
-// run of 2026-12-30T11:32:21Z
+// run of 2026-12-30T11:32:55Z

@@ -1,8 +1,7 @@
 // A link for the Mac's outside testers alone, for one who can't open the letter Apple wrote. This log is public: the link is written
 // here only locked with a key whose other half never leaves the session that asked; no name and no address either.
 import { publicEncrypt, constants } from 'node:crypto';
-import { ask } from './last-steps.mjs';
-export const go = async (LIMIT) => {
+export const go = async (ask, LIMIT) => {
 const PUB = `-----BEGIN PUBLIC KEY-----
 MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvqCYV6sme4JAa1khXwMl
 2mh090YBZUx5Bl576Z3UZXDvl5kx33F1UIWb2OIBVYq6BxOtwTJ6p0ZFm79id/Gf
