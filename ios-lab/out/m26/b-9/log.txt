@@ -39,3 +39,8 @@ ok   wait (2508 ms)
 ok   end book (3599 ms)
 ok   film report (1856 ms)
 FAIL ⋯: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
+FAIL الإبلاغ: not there: [data-act="appreport"] «»
+ok   the keyboard: [763,"body",null] (1547 ms)
+FAIL its box: not there: .dialog textarea «»
+FAIL إلغاء: not there: .dialog button «إلغاء»
+ok   end report (2629 ms)
