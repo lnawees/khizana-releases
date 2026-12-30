@@ -33,3 +33,23 @@ showError@tauri://localhost/js/state.js:346:125
 FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
 back@tauri://localhost/js/state.js:303:27
 @
+== home, after a book: ["library","error",null,0,1024,674,674,"","html visible/visible static h674/674","body visible/visible static h674/674","div visible/visible static h674/674",[]]
+== home after a book: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+== home after a book, sideways first: [0,null] -> [0,null] | {"n":71,"first":[[-1,0,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
+go@tauri://localhost/js/state.js:252:9
+@tauri://localhost/js/settings.js:47:5
+openSettings@tauri://localhost/js/settings.js:31:36
+@
+== settings: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
+@
+== mybooks: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
+@
+library
+FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
+showError@tauri://localhost/js/state.js:346:125
+@tauri://localhost/js/reader.js:191:14
+[5, "reader"]
+page by page, two fingers to the right: [5, "reader"]
