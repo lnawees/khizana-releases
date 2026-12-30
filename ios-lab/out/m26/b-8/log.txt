@@ -50,3 +50,25 @@ FAIL عن خزانة: not there: [data-act="about"] «»
 FAIL إغلاق: not there: .dialog button «إغلاق»
 ok   end newtab (3751 ms)
 ok   film tools (1826 ms)
+FAIL home › الأدعية: not there: main [data-act="adiya"] «»
+FAIL a page of it: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL another in it: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL back: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL back: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL home: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+ok   end tools (4831 ms)
