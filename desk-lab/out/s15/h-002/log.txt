@@ -28,3 +28,8 @@ FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:
 showError@tauri://localhost/js/state.js:346:125
 @tauri://localhost/js/reader.js:191:14
 == in a book, first step nothing: [0,null] -> [0,null] | {"n":64,"first":[[0,17,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"]],"kept":0,"over":"app"}
+== in a book: [0,null] -> [0,null] | {"n":65,"first":[[0,2,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"]],"kept":0,"over":"app"}
+== in a book, sideways first: [0,null] -> [0,null] | {"n":65,"first":[[-1,0,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"]],"kept":0,"over":"app"}
+FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
+back@tauri://localhost/js/state.js:303:27
+@
