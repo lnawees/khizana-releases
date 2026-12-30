@@ -1,0 +1,7 @@
+/dev/disk2s5   320Gi   212Gi    86Gi    72%    2.0M  899M    0%   /System/Volumes/Data
+== pad-side-way*.mp4
+    Sample command lines:
+        avconvert --source /tmp/myTestMovie.mov --preset PresetHighestQuality --output /tmp/testOut.mov --replace
+        avconvert -s /tmp/myTestMovie.m4v -p Preset640x480 -o /tmp/testOut.m4v --verbose --progress
+        avconvert --source /tmp/myTestMovie.mov -o /tmp/testOut.m4v -p PresetHEVCHighestQuality --start 2.5 --duration 10 --disableMetadataFilter
+khizana f1e285e MOT-10: the count of the books chosen, a button that can be pressed now, a page's bookmark, a new highlight and a search box in the bar over a page come softly; a source moved or dragged goes as every other line does
