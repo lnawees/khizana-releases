@@ -50,3 +50,12 @@ memory: Khizana [13735]: 64-bit    Footprint: 103 MB (16384 bytes per page)     
 khizana 4762587 MOT-10: the letters' size, a note's panel of looks and its «تم» come softly; the rules of movement written as they are now (MOT-1, MOT-3, MOT-4, MOT-10, PERF-4)
 == moves
 ok   Khizana: [820,1123,true,true] (20229 ms)
+FAIL before book: /session/64BD2184-4693-4782-804B-A94AEB92AB02/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Error starting video recorder: Error Domain=NSPOSIXErrorDomain Code=16 "Resource busy" UserInfo={NSLocalizedFailureReason=Host recording is already in progress}.
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=16):
+The operation couldn’t be completed. Host recording is already in progress
+Host recording is already in progress (1807 ms)
+ok   a book of the library: {"long":"250@20 295@315 389@704 132@836 33@869","frames":37,"said":"take@4 take@251 play[was 6 520]@720"} (3225 ms)
+ok   مشاركة: {"long":"27@26 30@56","frames":83,"said":"take@2 play[dialog 4 400]@81"} (2549 ms)
+ok   إغلاق: {"long":"26@6","frames":85,"said":"take@1 take@1 play[live 3 240]@31"} (2559 ms)
