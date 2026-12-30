@@ -35,7 +35,7 @@ on:
         description: "Instead of building: the id of a run here that built this commit in the last days"
         required: false
       answer:
-        description: "Nothing is built: the encryption question of the copy with this number is answered as the copies' before it were («look»: only shown; «tester-look», «tester-out», «tester-team»: somebody Ali named, whose address stands in tester.json of the private commit given)"
+        description: "Nothing is built: the encryption question of the copy with this number is answered as the copies' before it were («look»: only shown; «tester-look», «tester-in», «tester-team»: somebody Ali named, whose address stands in tester.json of the private commit given; «out-17»: copy 17 goes to the testers outside the team; «mac-» before any of these: the Mac's copies and its own testers)"
         required: false
       mac:
         description: "GitHub's Mac to build on (the Intel one when the others are all taken)"
@@ -316,6 +316,10 @@ jobs:
           import io, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
           import jwt
           KEY, KID, ISS, APP, ANSWER = (os.environ[k] for k in ('KEY', 'ASC_KEY_ID', 'ASC_ISSUER_ID', 'APP', 'ANSWER'))
+          # («mac-look», «mac-tester-in», «mac-out-2», «mac-2»: the same of the Mac's copies, which stand in the same record and are sent by mac.yml.
+          # Those outside the team are two groups, for whoever is in a group gets every copy that is put in it)
+          DEVICE = 'MAC_OS' if ANSWER.startswith('mac-') else 'IOS'; ANSWER = ANSWER.removeprefix('mac-')
+          OUTSIDE = {'IOS': 'Outside testers', 'MAC_OS': 'Outside testers of the Mac'}
           BASE = 'https://api.appstoreconnect.apple.com'
           def ask(path, body=None, method='GET', **q):
               now = int(time.time())
@@ -327,8 +331,8 @@ jobs:
                   return json.loads(t) if t else {}
               except urllib.error.HTTPError as e:
                   print('Apple said', e.code, path, e.read().decode()[:600]); return None
-          def copies():
-              a = ask('/v1/builds', **{'filter[app]': APP, 'filter[preReleaseVersion.platform]': 'IOS', 'sort': '-uploadedDate', 'limit': '8', 'include': 'buildBetaDetail,appEncryptionDeclaration',
+          def copies(device=DEVICE):
+              a = ask('/v1/builds', **{'filter[app]': APP, 'filter[preReleaseVersion.platform]': device, 'sort': '-uploadedDate', 'limit': '8', 'include': 'buildBetaDetail,appEncryptionDeclaration',
                                        'fields[builds]': 'version,processingState,usesNonExemptEncryption,buildBetaDetail,appEncryptionDeclaration', 'fields[buildBetaDetails]': 'internalBuildState,externalBuildState'})
               more = {(x['type'], x['id']): x.get('attributes', {}) for x in (a or {}).get('included', [])}
               out = []
@@ -340,10 +344,11 @@ jobs:
               for b in l: print(b['version'], b['processingState'], 'usesNonExemptEncryption:', b['usesNonExemptEncryption'], '|', b['state'])
           # (how many try them, and what became of their invitation; never who: these logs are public)
           def groups():
-              for g in (ask(f'/v1/apps/{APP}/betaGroups', **{'fields[betaGroups]': 'isInternalGroup,hasAccessToAllBuilds', 'limit': '20'}) or {}).get('data', []):
+              for g in (ask(f'/v1/apps/{APP}/betaGroups', **{'fields[betaGroups]': 'name,isInternalGroup,hasAccessToAllBuilds', 'limit': '20'}) or {}).get('data', []):
+                  whose = 'ours' if g['attributes'].get('isInternalGroup') else {OUTSIDE['IOS']: 'others, iPhone and iPad', OUTSIDE['MAC_OS']: 'others, Mac'}.get(g['attributes'].get('name'), 'others, of another name')
                   who = [t['attributes'].get('state') for t in (ask(f"/v1/betaGroups/{g['id']}/betaTesters", **{'fields[betaTesters]': 'state', 'limit': '200'}) or {}).get('data', [])]
                   has = (ask(f"/v1/betaGroups/{g['id']}/relationships/builds", limit='200') or {}).get('data', [])
-                  print('a group:', 'ours' if g['attributes'].get('isInternalGroup') else 'others', '| all copies by itself:', g['attributes'].get('hasAccessToAllBuilds'), '| testers:', len(who), who, '| copies:', len(has))
+                  print('a group:', whose, '| all copies by itself:', g['attributes'].get('hasAccessToAllBuilds'), '| testers:', len(who), who, '| copies:', len(has))
               # (what Apple says of the newest copies for those outside the team, whom it lets in only after a look of its own)
               for b in l[:3]:
                   at = ((ask(f'/v1/builds/{b["id"]}/buildBetaDetail') or {}).get('data') or {}).get('attributes', {})
@@ -376,61 +381,64 @@ jobs:
               said = (quiet(f'/v1/builds/{b["id"]}/betaBuildLocalizations') or {}).get('data', [])
               if said: return why('/v1/betaBuildLocalizations/' + said[0]['id'], {'data': {'type': 'betaBuildLocalizations', 'id': said[0]['id'], 'attributes': {'whatsNew': text}}}, 'PATCH')
               return why('/v1/betaBuildLocalizations', {'data': {'type': 'betaBuildLocalizations', 'attributes': {'locale': locale, 'whatsNew': text}, 'relationships': {'build': {'data': {'type': 'builds', 'id': b['id']}}}}})
-          # «tester»: a person he named. Who it is stands in tester.json of the private repository, at the commit given, never here.
-          if ANSWER.startswith('tester'):
+          # (the question of encryption: as the other copies were answered, whatever they run on)
+          def answered(b):
+              if b['usesNonExemptEncryption'] is not None: return
+              said = {x['usesNonExemptEncryption'] for d in OUTSIDE for x in copies(d) if x['id'] != b['id']} - {None}
+              if len(said) != 1: print('::error::the other copies were not all answered alike:', said); sys.exit(1)
+              ask('/v1/builds/' + b['id'], {'data': {'type': 'builds', 'id': b['id'], 'attributes': {'usesNonExemptEncryption': said.pop()}}}, 'PATCH')
+          # whom he named, and what Apple's reviewers («notes», in English) and the testers («whatsNew») are told: tester.json of the private
+          # repository, at the commit given; never here
+          def named():
               r = urllib.request.Request('https://api.github.com/repos/lnawees/khizana/contents/tester.json?ref=' + os.environ['AT'],
                                          headers={'Authorization': 'Bearer ' + os.environ['SOURCE_TOKEN'], 'Accept': 'application/vnd.github.raw+json'})
-              who = json.loads(urllib.request.urlopen(r, timeout=60).read()); mail = who['email'].strip().lower()
+              try: return json.loads(urllib.request.urlopen(r, timeout=60).read())
+              except urllib.error.HTTPError as e:
+                  if e.code == 404: return {}
+                  raise
+          def outside(): return next((g['id'] for g in (quiet(f'/v1/apps/{APP}/betaGroups', limit='20') or {}).get('data', []) if not g['attributes'].get('isInternalGroup') and g['attributes'].get('name') == OUTSIDE[DEVICE]), None)
+          app = {'data': {'type': 'apps', 'id': APP}}
+          if ANSWER.startswith('tester'):
+              who = named()
+              if not who.get('email'): print('::error::no tester.json with an address at that commit'); sys.exit(1)
+              mail = who['email'].strip().lower()
               same = lambda l, k: [x for x in (l or {}).get('data', []) if (x['attributes'].get(k) or '').lower() == mail]
               user = same(quiet('/v1/users', limit='200'), 'username'); asked = same(quiet('/v1/userInvitations', limit='200'), 'email')
               known = same(quiet('/v1/betaTesters', **{'filter[apps]': APP, 'limit': '200'}), 'email')
               print('in the team:', bool(user), [u['attributes'].get('roles') for u in user], '| asked to join it:', bool(asked), '| a tester already:', [t['attributes'].get('state') for t in known])
-              full = lambda l: [{k: bool(v) for k, v in x['attributes'].items()} for x in (l or {}).get('data', [])]
-              print('what Apple is told of the trial:', full(quiet(f'/v1/apps/{APP}/betaAppLocalizations')))
-              d = quiet(f'/v1/apps/{APP}/betaAppReviewDetail'); print('whom its reviewers may ask:', {k: bool(v) for k, v in ((d or {}).get('data') or {}).get('attributes', {}).items()})
-              # «tester-look» stops here. «tester-team»: asked to join the team as «Marketing», for this app alone; once he has (Apple's
-              # letter), the same word puts him among our own testers. «tester-out»: outside the team, among «others»: Apple looks the
-              # newest copy over first, asks whom the Mac's page names, and lets him in by itself. Only as Ali chose.
-              app = {'data': {'type': 'apps', 'id': APP}}
+              # «tester-look» stops here. «tester-in»: outside the team, among «others», who get the copies that are put there («out-17»), after
+              # Apple's look; Apple writes to him by itself. «tester-team»: asked to join the team as «Marketing», for this app alone; once he
+              # has (Apple's letter), the same word puts him among our own testers. Only as Ali chose.
               names = {k: who[k] for k in ('firstName', 'lastName') if who.get(k)}
-              sets = (quiet(f'/v1/apps/{APP}/betaGroups', limit='20') or {}).get('data', [])
+              def among(g, what):
+                  if same(quiet(f'/v1/betaGroups/{g}/betaTesters', limit='200'), 'email'): print(what + ': already')
+                  elif known: must(what, why(f'/v1/betaGroups/{g}/relationships/betaTesters', {'data': [{'type': 'betaTesters', 'id': known[0]['id']}]}))
+                  else: must(what, why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'].strip(), **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
+              if ANSWER == 'tester-in':
+                  g = outside() or must('a group for them', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': OUTSIDE[DEVICE], 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
+                  among(g, 'among those outside the team')
               if ANSWER == 'tester-team':
                   if not user and not asked:
-                      must('asked to join the team', why('/v1/userInvitations', {'data': {'type': 'userInvitations', 'attributes': {'email': who['email'], **names, 'roles': ['MARKETING'], 'allAppsVisible': False, 'provisioningAllowed': False}, 'relationships': {'visibleApps': {'data': [app['data']]}}}}))
-                  if user and not known:
-                      g = next(g['id'] for g in sets if g['attributes'].get('isInternalGroup'))
-                      must('among our own testers', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
-              if ANSWER in ('tester-out', 'tester-out-dry'):
-                  dry = ANSWER.endswith('dry'); page = quiet(f'/v1/apps/{APP}/appStoreVersions', include='appStoreReviewDetail,appStoreVersionLocalizations', limit='10') or {}
-                  more = {(x['type'], x['id']): x['attributes'] for x in page.get('included', [])}
-                  far = lambda v, k: [more.get((x['type'], x['id']), {}) for x in (lambda d: d if isinstance(d, list) else [d] if d else [])(v['relationships'].get(k, {}).get('data'))]
-                  mac = next((v for v in page.get('data', []) if v['attributes']['platform'] == 'MAC_OS'), None); ios = next((v for v in page.get('data', []) if v['attributes']['platform'] == 'IOS'), None)
-                  ring = (far(mac, 'appStoreReviewDetail') or [{}])[0] if mac else {}; words = next((w for v in (ios, mac) if v for w in far(v, 'appStoreVersionLocalizations') if w.get('description')), {})
-                  FOUR = ('contactFirstName', 'contactLastName', 'contactPhone', 'contactEmail'); new = next((b for b in l if b['processingState'] == 'VALID'), None)
-                  print('the Mac’s page names whom to ask:', {k: bool(ring.get(k)) for k in FOUR}, '| what a page tells of the app:', words.get('locale'), len(words.get('description') or ''), '| the copy:', new and new['version'])
-                  g = next((g['id'] for g in sets if not g['attributes'].get('isInternalGroup')), None)
-                  # (a further person, while a copy of theirs is being looked over or was let in: only put among them, nothing else is touched)
-                  look = lambda b: {x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])}
-                  theirs = {x['id'] for x in (quiet(f'/v1/betaGroups/{g}/relationships/builds', limit='200') or {}).get('data', [])} if g else set()
-                  has = [b['version'] for b in l if b['id'] in theirs and look(b) & {'WAITING_FOR_REVIEW', 'IN_REVIEW', 'APPROVED'}]
-                  print('the others have, or wait for, copy:', has or 'none')
-                  if has and not dry:
-                      if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
-                      groups(); sys.exit()
-                  if dry or not all(ring.get(k) for k in FOUR) or not words or not new: groups(); sys.exit(0 if dry else 1)
-                  if not g: g = must('a group of others', why('/v1/betaGroups', {'data': {'type': 'betaGroups', 'attributes': {'name': 'Outside testers', 'publicLinkEnabled': False, 'feedbackEnabled': True}, 'relationships': {'app': app}}}))['id']
-                  if not (quiet(f'/v1/apps/{APP}/betaAppLocalizations') or {}).get('data'):
-                      must('what the trial is', why('/v1/betaAppLocalizations', {'data': {'type': 'betaAppLocalizations', 'attributes': {'locale': words['locale'], 'description': words['description'], 'feedbackEmail': 'support@khizanalibrary.org', 'marketingUrl': 'https://khizanalibrary.org', 'privacyPolicyUrl': 'https://khizanalibrary.org/privacy'}, 'relationships': {'app': app}}}))
-                  must('whom to ask', why(f'/v1/betaAppReviewDetails/{d["data"]["id"]}', {'data': {'type': 'betaAppReviewDetails', 'id': d['data']['id'], 'attributes': {**{k: ring[k] for k in FOUR}, 'demoAccountRequired': False, 'notes': who.get('notes')}}}, 'PATCH'))
-                  if who.get('whatsNew'): must('what to try', tells(new, who['whatsNew'], words['locale']))
-                  must('the copy is given to them', why(f'/v1/betaGroups/{g}/relationships/builds', {'data': [{'type': 'builds', 'id': new['id']}]}))
-                  if not known: must('the tester', why('/v1/betaTesters', {'data': {'type': 'betaTesters', 'attributes': {'email': who['email'], **names}, 'relationships': {'betaGroups': {'data': [{'type': 'betaGroups', 'id': g}]}}}}))
-                  bell = ((quiet(f'/v1/builds/{new["id"]}/buildBetaDetail') or {}).get('data') or {}).get('id')
-                  must('they are told by themselves once it is let in', why(f'/v1/buildBetaDetails/{bell}', {'data': {'type': 'buildBetaDetails', 'id': bell, 'attributes': {'autoNotifyEnabled': True}}}, 'PATCH'))
-                  if not (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data'):
-                      must('sent to be looked over', why('/v1/betaAppReviewSubmissions', {'data': {'type': 'betaAppReviewSubmissions', 'relationships': {'build': {'data': {'type': 'builds', 'id': new['id']}}}}}))
-                  print('Apple’s look at it:', [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': new['id']}) or {}).get('data', [])])
+                      must('asked to join the team', why('/v1/userInvitations', {'data': {'type': 'userInvitations', 'attributes': {'email': who['email'].strip(), **names, 'roles': ['MARKETING'], 'allAppsVisible': False, 'provisioningAllowed': False}, 'relationships': {'visibleApps': {'data': [app['data']]}}}}))
+                  if user: among(next(g['id'] for g in (quiet(f'/v1/apps/{APP}/betaGroups', limit='20') or {}).get('data', []) if g['attributes'].get('isInternalGroup')), 'among our own testers')
               groups(); sys.exit()
+          # «out-17»: that copy goes to those outside the team. Apple looks it over first (well, for the first copy of a version), and then writes
+          # to them by itself. Only when Ali said so.
+          if ANSWER.startswith('out-'):
+              n = ANSWER.removeprefix('out-'); b = next((b for b in l if b['version'] == n), None); g = outside(); who = named()
+              if not b or b['processingState'] != 'VALID': print(f'::error::copy {n}: ' + (b['processingState'] if b else 'not there')); sys.exit(1)
+              if not g or not (quiet(f'/v1/betaGroups/{g}/relationships/betaTesters', limit='5') or {}).get('data'): print('::error::nobody outside the team waits for it'); sys.exit(1)
+              answered(b)
+              d = ((quiet(f'/v1/apps/{APP}/betaAppReviewDetail') or {}).get('data') or {})
+              print('whom its reviewers may ask:', {k: bool(v) for k, v in d.get('attributes', {}).items()})
+              if who.get('notes'): must('its reviewers are told', why(f'/v1/betaAppReviewDetails/{d["id"]}', {'data': {'type': 'betaAppReviewDetails', 'id': d['id'], 'attributes': {'notes': who['notes']}}}, 'PATCH'))
+              if who.get('whatsNew'): must('its testers are told', tells(b, who['whatsNew']))
+              must('the copy is given to them', why(f'/v1/betaGroups/{g}/relationships/builds', {'data': [{'type': 'builds', 'id': b['id']}]}))
+              bell = ((quiet(f'/v1/builds/{b["id"]}/buildBetaDetail') or {}).get('data') or {}).get('id')
+              must('Apple writes to them once it is let in', why(f'/v1/buildBetaDetails/{bell}', {'data': {'type': 'buildBetaDetails', 'id': bell, 'attributes': {'autoNotifyEnabled': True}}}, 'PATCH'))
+              look = lambda: [x['attributes'].get('betaReviewState') for x in (quiet('/v1/betaAppReviewSubmissions', **{'filter[build]': b['id']}) or {}).get('data', [])]
+              if not look(): must('sent to be looked over', why('/v1/betaAppReviewSubmissions', {'data': {'type': 'betaAppReviewSubmissions', 'relationships': {'build': {'data': {'type': 'builds', 'id': b['id']}}}}}))
+              print('Apple’s look at it:', look()); groups(); sys.exit()
           if ANSWER == 'rejoin':
               me = next((u['attributes'] for u in (quiet('/v1/users', limit='50') or {}).get('data', []) if 'ACCOUNT_HOLDER' in (u['attributes'].get('roles') or [])), None)
               g = next((g['id'] for g in (ask(f'/v1/apps/{APP}/betaGroups', **{'fields[betaGroups]': 'isInternalGroup', 'limit': '20'}) or {}).get('data', []) if g['attributes'].get('isInternalGroup')), None)
@@ -463,10 +471,7 @@ jobs:
           if os.path.isdir('news'):
               try: t = news(); print('its testers read it:', bool(t and tells(b, t)))
               except Exception as e: print('::warning::its testers are not told what is new:', type(e).__name__)
-          if b['usesNonExemptEncryption'] is None:
-              said = {x['usesNonExemptEncryption'] for x in l if x['version'] != ANSWER} - {None}
-              if len(said) != 1: print('::error::the copies before it were not all answered alike:', said); sys.exit(1)
-              ask('/v1/builds/' + b['id'], {'data': {'type': 'builds', 'id': b['id'], 'attributes': {'usesNonExemptEncryption': said.pop()}}}, 'PATCH')
+          answered(b)
           for i in range(30):
               l = copies(); b = next(b for b in l if b['version'] == ANSWER)
               if b['state'] == 'IN_BETA_TESTING': break
