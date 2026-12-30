@@ -930,3 +930,6 @@ help: replace the use of the deprecated method
    Compiling objc2-user-notifications v0.3.2
    Compiling objc2-core-graphics v0.3.2
 warning: `khizana-core` (lib) generated 3 warnings (run `cargo fix --lib -p khizana-core` to apply 3 suggestions)
+    Finished `release` profile [optimized] target(s) in 6m 01s
+       Built application at: /Users/runner/work/khizana-releases/khizana-releases/target/aarch64-apple-darwin/release/Khizana
+     Running beforeBundleCommand `bash macos/widgets.sh`
