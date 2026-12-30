@@ -22,3 +22,10 @@ ok   end newtab (2332 ms)
 ok   film book (1804 ms)
 ok   a book of the library: {"long":"173@162 31@193 147@577","frames":67,"said":"take@3 take@4 play[live 2 300]@193"} (2401 ms)
 FAIL مشاركة: not there: .bookdlg button «مشاركة»
+FAIL إغلاق: not there: .dialog button «إغلاق»
+ok   the book again: {"long":"71@42 337@379 144@523 736@1259","frames":4,"said":"take@6 play[was 6 520]@391"} (2463 ms)
+ok   ✕: {"long":"","frames":85,"said":""} (2311 ms)
+FAIL the book again: not there: main [data-act="homeklib"] «»
+ok   تصفّح الكتاب: {"long":"","frames":85,"said":""} (2286 ms)
+ok   wait (2503 ms)
+ok   end book (3532 ms)
