@@ -83,3 +83,7 @@ FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .over
 ok   wait (2506 ms)
 ok   end book (6581 ms)
 ok   film report (1810 ms)
+FAIL ⋯: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
+FAIL الإبلاغ: not there: [data-act="appreport"] «»
+ok   the keyboard: [763,"body",null] (1605 ms)
+FAIL its box: not there: .dialog textarea «»
