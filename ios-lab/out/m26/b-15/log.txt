@@ -1,3 +1,9 @@
 khizana 0897a8f MOT-3: a button pressed in a window one writes in leaves the box its keyboard till it is done
 == moves
 ok   Khizana: [1180,763,true,true] (22756 ms)
+FAIL before report: /session/891273EF-C021-4674-86AC-ADEDD946F419/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1851 ms)
+ok   ⋯: {"long":"730@37 90@127 43@170 26@219 43@302","frames":77,"said":"take@14 play[was 2 520]@136"} (2983 ms)
+ok   الإبلاغ: {"long":"53@31 59@90 27@146","frames":80,"said":"take@2 play[menu 4 400]@92"} (2593 ms)
+ok   the keyboard: [763,"body",12] (1528 ms)
