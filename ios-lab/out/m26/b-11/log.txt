@@ -21,3 +21,4 @@ ok   shut (967 ms)
 ok   cover 1: {"long":"30@19 47@66 157@223 36@259 27@750 28@833","frames":72,"said":"take@1 take@38 play[was 6 520]@226"} (1910 ms)
 ok   shut (1021 ms)
 ok   how long each took: take 54 54, glide 21 21, take 11 11, take 0 0, glide 7 7, take 8 8, glide 6 6, take 9 9, glide 10 10, take 7 7, glide 7 7, take 11 11, glide 17 17, take 8 8, glide 7 7, take 9 9, glide 8 8, take 10 10, glide 8 8, take 10 10, glide 18 18, take 19 19, play 23 23, take 17 17, play 1 1, take 14 14, take 4 4, play 9 9, take 19 19, play 1 1 (14 ms)
+FAIL end wayr2: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayr2.mp4 --output /tmp/lab/out/b-11/pad-side-wayr2-s.mp4 --replace
