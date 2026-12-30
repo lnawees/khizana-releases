@@ -78,3 +78,4 @@ ok   shut (972 ms)
 ok   cover 7: {"long":"31@17 32@49 67@116 29@145 26@171 27@202","frames":78,"said":"take@1 take@33 play[was 3 400]@117"} (2033 ms)
 ok   shut (941 ms)
 ok   how long each took: take 12 12, glide 18 18, take 9 9, glide 13 13, take 6 6, glide 9 9, take 10 10, glide 11 11, take 8 8, glide 7 7, take 8 8, glide 8 8, take 11 11, glide 11 11, take 9 9, glide 11 11, take 7 7, glide 14 14, take 10 10, glide 11 11, take 8 8, play 19 19, take 18 18, play 5 5, take 9 9, take 9 9, play 17 17, take 16 16, play 5 5 (10 ms)
+FAIL end wayflush: Command failed: avconvert --preset Preset960x540 --source /tmp/lab/out/b-11/pad-side-wayflush.mp4 --output /tmp/lab/out/b-11/pad-side-wayflush-s.mp4 --replace
