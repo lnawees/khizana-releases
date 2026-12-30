@@ -21,3 +21,12 @@ watching
 == home, a little askew: [0,null] -> [706,null] | {"n":72,"first":[[-1,1,"-","","t"],[-3,25,"-","","t"],[-3,25,"-","","t"],[-3,25,"-","","t"]],"kept":0,"over":"hm-tile"}
 == home, very small first steps: [0,null] -> [31,null] | {"n":32,"first":[[0,1,"-","","t"],[0,1,"-","","t"],[0,1,"-","","t"],[0,1,"-","","t"]],"kept":0,"over":"t"}
 == home, pulled down at its top: [0,null] -> [0,null] | {"n":66,"first":[[0,-2,"-","","t"],[0,-17,"-","","t"],[0,-17,"-","","t"],[0,-17,"-","","t"]],"kept":0,"over":"t"}
+== home, then on: [0,null] -> [707,null] | {"n":72,"first":[[0,2,"-","","t"],[0,25,"-","","t"],[0,25,"-","","t"],[0,25,"-","","t"]],"kept":0,"over":"hm-tile"}
+== home, a mouse: [0,null] -> [480,null]
+== home, 6 px sideways first: [0,null] -> [705,null] | {"n":72,"first":[[-6,0,"-","","t"],[0,25,"-","","t"],[0,25,"-","","t"],[0,25,"-","","t"]],"kept":0,"over":"hm-tile"}
+a book
+== in a book, first step nothing: [0,4605] -> [0,5076] | {"n":65,"first":[[0,17,"-","","span"],[0,17,"-","","span"],[0,17,"-","","span"],[0,17,"-","","span"]],"kept":0,"over":"text"}
+== in a book: [0,5076] -> [0,5549] | {"n":66,"first":[[0,2,"-","","text"],[0,17,"-","","text"],[0,17,"-","","text"],[0,17,"-","","text"]],"kept":0,"over":"span"}
+== in a book, sideways first: [0,5549] -> [0,6020] | {"n":66,"first":[[-1,0,"-","","span"],[0,17,"-","","span"],[0,17,"-","","span"],[0,17,"-","","span"]],"kept":0,"over":"text"}
+library
+== home, after a book: ["library",null,null,0,1024,674,2340,"mac lights-left in-app has-rail ptr-top","html visible/visible static h674/2340","body visible/visible static h674/2340","div visible/visible static h2340/2340",["rl-list 428/428"]]
