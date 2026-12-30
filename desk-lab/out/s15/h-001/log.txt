@@ -1,3 +1,10 @@
 5:44: syntax error: Can’t get application id "org.khizanalibrary.app". (-1728)
 quiet
 0, 31, 1024, 674
+watching
+== home, fresh: ["library",null,null,0,1024,674,1665,"mac lights-left in-app has-rail ptr-top","html visible/visible static h674/1665","body visible/visible static h674/1665","div visible/visible static h1665/1665",["rl-list 428/428"]]
+== home x=40: [0,null] -> [705,null] | {"n":72,"first":[[0,2,"c","","hm-shelf"],[0,25,"-","","hm-shelf"],[0,25,"-","","hm-shelf"],[0,25,"-","","hm-shelf"]],"kept":0,"over":"hm-tile"}
+== home x=250: [705,null] -> [1362,null] | {"n":72,"first":[[0,2,"c","","hm-tile"],[0,25,"-","","hm-tile"],[0,25,"-","","hm-tile"],[0,25,"-","","hm-tile"]],"kept":0,"over":"cvpic"}
+== home x=512: [1362,null] -> [1362,null] | {"n":72,"first":[[0,2,"c","","cvpic"],[0,25,"-","","cvpic"],[0,25,"-","","cvpic"],[0,25,"-","","cvpic"]],"kept":0,"over":"cvpic"}
+== home x=760: [1362,null] -> [1362,null] | {"n":72,"first":[[0,2,"c","","cover cvs"],[0,25,"-","","cover cvs"],[0,25,"-","","cover cvs"],[0,25,"-","","cover cvs"]],"kept":0,"over":"cover cvs"}
+== home x=990: [1362,null] -> [1362,null] | {"n":72,"first":[[0,2,"c","","rl-list"],[0,25,"-","","rl-list"],[0,25,"-","","rl-list"],[0,25,"-","","rl-list"]],"kept":0,"over":"rl-list"}
