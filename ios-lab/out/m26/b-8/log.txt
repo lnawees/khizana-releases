@@ -72,3 +72,6 @@ eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:36:55
 ok   end tools (4831 ms)
+ok   film book (1833 ms)
+FAIL a book of the library: not there: main [data-act="homeklib"] «المنهج»
+FAIL مشاركة: not there: .bookdlg button «مشاركة»
