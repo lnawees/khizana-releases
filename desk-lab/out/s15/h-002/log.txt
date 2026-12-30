@@ -23,3 +23,8 @@ watching
 == home, pulled down at its top: [0,null] -> [0,null] | {"n":65,"first":[[0,-2,"-","","app"],[0,-17,"-","","app"],[0,-17,"-","","app"],[0,-17,"-","","app"]],"kept":0,"over":"app"}
 == home, then on: [0,null] -> [0,null] | {"n":71,"first":[[0,2,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
 == home, a mouse: [0,null] -> [0,null]
+== home, 6 px sideways first: [0,null] -> [0,null] | {"n":71,"first":[[-6,0,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"],[0,25,"-","","app"]],"kept":0,"over":"app"}
+FAILED Cannot access uninitialized variable. render@tauri://localhost/js/app.js:292:26
+showError@tauri://localhost/js/state.js:346:125
+@tauri://localhost/js/reader.js:191:14
+== in a book, first step nothing: [0,null] -> [0,null] | {"n":64,"first":[[0,17,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"],[0,17,"-","","app"]],"kept":0,"over":"app"}
