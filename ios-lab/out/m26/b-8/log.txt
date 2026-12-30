@@ -42,3 +42,11 @@ FAIL beside it: page: Can't find variable: __fr @
 eval code@
 eval@[native code]
 @tauri://localhost/js/lab-hook.js:36:55
+FAIL ⋯ again: page: Can't find variable: __fr @
+eval code@
+eval@[native code]
+@tauri://localhost/js/lab-hook.js:36:55
+FAIL عن خزانة: not there: [data-act="about"] «»
+FAIL إغلاق: not there: .dialog button «إغلاق»
+ok   end newtab (3751 ms)
+ok   film tools (1826 ms)
