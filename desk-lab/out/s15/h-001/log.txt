@@ -19,3 +19,10 @@ watching
 == home, first step sideways (-1,0): [0,null] -> [0,null] | {"n":72,"first":[[1,0,"c","","t","KEPT"],[0,25,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"]],"kept":1,"over":"t"}
 == home, first step (3,-1): [0,null] -> [705,null] | {"n":72,"first":[[-3,1,"c","","t"],[0,25,"-","","t"],[0,25,"-","","t"],[0,25,"-","","t"]],"kept":0,"over":"hm-tile"}
 == home, first step nothing: [0,null] -> [0,null] | {"n":71,"first":[[0,25,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"],[0,25,"c","","t"]],"kept":0,"over":"t"}
+== home, a little askew: [0,null] -> [705,null] | {"n":72,"first":[[-1,1,"c","","t"],[-3,25,"-","","t"],[-3,25,"-","","t"],[-3,25,"-","","t"]],"kept":0,"over":"hm-tile"}
+== home, very small first steps: [0,null] -> [30,null] | {"n":32,"first":[[0,1,"c","","t"],[0,1,"-","","t"],[0,1,"-","","t"],[0,1,"-","","t"]],"kept":0,"over":"t"}
+== home, pulled down at its top: [0,null] -> [0,null] | {"n":66,"first":[[0,-2,"c","","t"],[0,-17,"-","","t"],[0,-17,"-","","t"],[0,-17,"-","","t"]],"kept":0,"over":"t"}
+== home, then on: [0,null] -> [705,null] | {"n":72,"first":[[0,2,"c","","t"],[0,25,"-","","t"],[0,25,"-","","t"],[0,25,"-","","t"]],"kept":0,"over":"hm-tile"}
+== home, a mouse: [0,null] -> [0,null]
+a book
+== in a book: [0,4605] -> [0,5078] | {"n":66,"first":[[0,2,"c","","span"],[0,17,"-","","span"],[0,17,"-","","span"],[0,17,"-","","span"]],"kept":0,"over":"text"}
