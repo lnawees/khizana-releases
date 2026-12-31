@@ -166,3 +166,22 @@ ok   home (1356 ms)
 ok   المطبعة: [48.58 s] {"long":"38@17 43@60 54@114 25@144 35@279 60@488 43@531 27@1054 25@1220 26@1305 26@1371","frames":74,"said":"take@1 glide@60"} (3346 ms)
 ok   all of it: [51.55 s] {"long":"112@122 192@314 139@453 222@675 128@803 28@831","frames":43,"said":"take@46 glide@314"} (2860 ms)
 ok   back: [54.40 s] {"long":"38@16 79@117 79@196 26@304","frames":77,"said":"take@1 glide@38"} (2714 ms)
+ok   end steps (18422 ms)
+ok   how it stands: ["press","touchsel paper-soft android ios wbar has-rail"] (1973 ms)
+18 failed
+memory: Khizana [8897]: 64-bit    Footprint: 151 MB (16384 bytes per page)     phys_footprint: 151 MB     phys_footprint_peak: 157 MB com.apple.WebKit.WebContent [9017]: 64-bit    Footprint: 227 MB (16384 bytes per page) 
+01:43:48.252 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:17.063 ["resize","820x811"]
+01:44:20.799 ["resize","820x1123"]
+01:44:23.567 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:41.252 ["resize","1180x763"]
+01:55:08.484 ["resize","1180x366"]
+01:55:11.300 ["resize","1180x763"]
+01:56:02.878 ["resize","1180x366"]
+01:56:07.868 ["resize","1180x763"]
+01:59:16.184 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:59:22.803 ["resize","820x1123"]
+02:09:33.942 ["resize","820x811"]
+02:09:35.397 ["resize","820x1123"]
+02:10:26.898 ["resize","820x811"]
+02:10:32.670 ["resize","820x1123"]
