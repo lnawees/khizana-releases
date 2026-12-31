@@ -27,3 +27,6 @@ FAIL before book: /session/78EC9842-29E3-4B02-B361-4B63D36A9D77/element: no such
 ok   film book: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
 Recording started (1806 ms)
 FAIL a book of the library: not there: main [data-act="homeklib"] «المنهج»
+FAIL مشاركة: not there: .bookdlg button «مشاركة»
+FAIL إغلاق: not there: .dialog button «إغلاق»
+FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
