@@ -127,3 +127,4 @@ ok   what changed: 758375 button.btn[closedialog] @data-press null >
    51 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
    51 div.app + -div.overlay enter[dialogbg] (41 ms)
 ok   end report (4863 ms)
+FAIL before thanks: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
