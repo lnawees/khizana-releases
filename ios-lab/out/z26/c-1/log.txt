@@ -1,0 +1,29 @@
+05:56:32
+ 5:56  up  4:40, 1 user, load averages: 1.63 1.65 4.90
+  PID  PPID  ELAPSED  %CPU COMMAND
+  154     1 04:40:20   5.1 /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+ 1680  1679 04:38:25   1.9 node rel/ios-lab/lab.mjs z26
+ 1794     1    12:25   0.6 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple
+ 1788  1677    12:25   0.6 /tmp/machost http://127.0.0.1:8765/?mac=left tools/ios-try/mac-steps.js /tmp/mac-new
+  478     1 04:40:03   0.3 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  114     1 04:40:20   0.2 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+   90     1 04:40:20   0.1 /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+ 1018  1010 04:39:14   0.1 /Users/runner/actions-runner/cached/bin/Runner.Worker spawnclient 143 146
+  148     1 04:40:20   0.1 /usr/sbin/notifyd
+59623     1 03:41:34   0.1 /usr/libexec/replayd
+    1     0 04:40:24   0.1 /sbin/launchd
+ 1791     1    12:25   0.0 /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple
+ 1790  1677    12:25   0.0 cut -c1-700
+---
+ 1659    12:33   0.0 bash /tmp/lab/bin/b-13/run.sh
+ 1677    12:32   0.0 bash /tmp/mac.sh /tmp/mac-new
+ 1777    12:27   0.0 /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765
+ 1788    12:25   0.6 /tmp/machost http://127.0.0.1:8765/?mac=left tools/ios-try/mac-steps.js /tmp/mac-new
+ 3297    11:40   0.0 /usr/sbin/screencapture -x -v -V 24 -R 0,30,1024,730 /tmp/mac-new/mac-book.mov
+31160    00:00   0.0 bash /tmp/lab/bin/c-1/run.sh
+total 24800
+drwxr-xr-x   4 runner  wheel      128 Dec 31 05:44 .
+drwxrwxrwt  46 root    wheel     1472 Dec 31 05:44 ..
+-rw-------   1 runner  staff  4982467 Dec 31 05:44 mac-menus.mov
+-rw-------   1 runner  staff  7223310 Dec 31 05:44 mac-pages.mov
+web content 1794
