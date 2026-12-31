@@ -54,6 +54,7 @@ export default (d) => [
     if (n < 2) throw new Error(`${n} chosen: ${JSON.stringify(q)}`); return { chosen: n, ...q }; }]),
   ['until they are here', async () => { const t = Date.now(); await d.until(`const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3`, 240e3, 1000); return `${Math.round((Date.now() - t) / 1000)} s, ${await put(d, 'return S.books.length')} books`; }],
   ...PLACES.map(([n, v]) => place(d, NAMES[v || n], async () => { if (n === 'news') await go(d, 'drhome'); await go(d, n, v); })), // (the notices are a panel over the page that was there)
+  place(d, 'mybooks-menu', async () => { await go(d, 'mybooks'); await d.tapOn('main [data-act="menu"][data-menu^="book-"]'); await nap(900); }, { again: false, both: false }), // (a book's «⋯», at its button)
   place(d, 'book', () => book(d), { again: false, both: false }),
   place(d, 'book-bars', async () => { await book(d); await bars(d); }, { again: false, both: false }),
   place(d, 'book-letters', async () => { await book(d); await bars(d); await d.tapOn('[data-act="menu"][data-menu="raa"]'); await nap(900); }, { again: false, both: false }),
