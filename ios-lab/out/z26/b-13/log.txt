@@ -1,1 +1,37 @@
 khizana 804816e A page that goes, a book that flies and a copy of the screen hold only what is seen of them; a whole page is styled in half the time (PERF-4, MOT-4, WIN-21)
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+books: 3
+film menus 14
+  ⋯: moving in 60 frames; over 24 ms: 28@23 31@54
+  عن خزانة: moving in 61 frames; over 24 ms: none
+  its ✕: moving in 52 frames; over 24 ms: 30@778 114@892 80@982
+  ⋯: moving in 41 frames; over 24 ms: 221@900
+  the report: moving in 30 frames; over 24 ms: 50@38 130@168 25@215 33@248 28@276 37@334 221@660 94@754 52@806
+2026-12-31 05:44:23.885 machost[1788:1558592] NSSpellServer dataFromGeneratingCandidatesForSelectedRange timed out, index is 0
+  إلغاء: moving in 3 frames; over 24 ms: 195@95 230@325 178@508 74@582
+  night: moving in 38 frames; over 24 ms: 64@52 278@330 219@549
+  day: moving in 37 frames; over 24 ms: 28@26 57@83 243@326
+film pages 15
+  الكتب: moving in 5 frames; over 24 ms: 94@79 276@355 305@660 425@1085 264@1349
+  خزانة: moving in 7 frames; over 24 ms: 125@50 157@207 206@413 44@457 236@693 90@783 187@970
+  ملاحظاتي: moving in 31 frames; over 24 ms: 40@53 72@125 69@197
+  الرئيسية: moving in 66 frames; over 24 ms: 133@127 141@268 42@318 71@712
+  الأدعية: moving in 35 frames; over 24 ms: 33@39 43@300 100@400 54@460
+  a page: moving in 29 frames; over 24 ms: 48@318 30@357 34@530 55@585 28@706
+  back: moving in 22 frames; over 24 ms: 53@39 43@82
+  +: moving in 43 frames; over 24 ms: 196@192 155@347 62@417 29@491 71@785
+film book 24
+  كتبي: moving in 31 frames; over 24 ms: 75@69 100@169 36@215
+  a book: moving in 19 frames; over 24 ms: 111@136 123@259 44@303 42@345 52@678
+  الفهرس: not there
+  الخط: moving in 31 frames; over 24 ms: 42@25
+  ورقي: moving in 0 frames; over 24 ms: none
+  ✕: not there
+  back: moving in 63 frames; over 24 ms: 97@93 135@228 71@313 27@623
+  its ⋯: moving in 33 frames; over 24 ms: 52@49
+  مشاركة أو تفاصيل: moving in 18 frames; over 24 ms: 128@125 104@229 94@331 48@643
+done all
+/tmp/mac.sh: line 25:  1777 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+4982467 /tmp/mac-new/mac-menus.mov
+4982115 /tmp/mac-new/mac-menus.mp4
