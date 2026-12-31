@@ -1,3 +1,8 @@
 khizana c544410 Two checks corrected: a page just scrolled is not pressed at once, and an open book leaves its place on the shelf empty
 == moves
 ok   Khizana: [820,1123,true,true] (23889 ms)
+FAIL before books: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film books: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1807 ms)
+ok   home › الكتب: [2.67 s] {"long":"599@111 341@452 201@653","frames":3,"said":"take@9 glide@659 take@1164 fade@2364"} (4538 ms)
+ok   خزانة: [7.67 s] {"long":"26@-4 168@187 192@379 411@790 226@1016 108@1124 27@1151","frames":24,"said":"take@40 glide@380"} (4253 ms)
