@@ -101,3 +101,23 @@ Recording started (1808 ms)
 ok   night: [1.83 s] {"long":"183@158 418@576 492@1068","frames":23,"said":"take@5 take@12 open@576"} (3054 ms)
 ok   day: [4.83 s] {"long":"45@26 210@236 238@474","frames":59,"said":"take@1 take@2 open@236"} (2673 ms)
 ok   end night (2524 ms)
+FAIL before report: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1809 ms)
+ok   ⋯: [2.05 s] {"long":"144@117 47@164 74@238 31@274","frames":72,"said":"take@9 play[was 2 520]@178"} (2675 ms)
+ok   الإبلاغ: [4.70 s] {"long":"39@18 128@146 86@232","frames":73,"said":"take@2 play[menu 4 400]@148"} (2815 ms)
+ok   the keyboard: [1123,"body",110] (1560 ms)
+ok   its box: [9.08 s] {"long":"41@1","frames":1,"said":""} (2709 ms)
+ok   what changes is written down: [1123,1454] (17 ms)
+ok   إلغاء: [12.75 s] {"long":"68@43 364@427 415@842","frames":38,"said":"take@5 take@7 play[dialog 3 600]@65 rest@858"} (4215 ms)
+ok   what changed: 619240 button.btn[closedialog] @data-press null > 
+   34 div.overlay enter[dialogbg] @data-gone null > 
+   34 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   34 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   65 TOLD {"do":"play","ms":600,"rest":true,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.06666666666666667,0.288],[0.15,0.1361],[0.2333333333333333,0.0405],[0.3333333333333333,0]],"ms":600},{"ground":"#ffffff","shadow":[0,6,18,0.28],"shape":[[130,110,690,552,4,22,4,4]],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170},{"pic":0,"round":[4,22,4,4],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170}]}
+   73 div.overlay enter[dialogbg] @data-gone  > 
+   74 div.overlay enter[dialogbg] @aria-hidden null > true
+   74 div.dialog typ @data-keep dlgin-appreport > null
+   74 textarea.input @data-in appnote > null
+   74 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   74 div.app + -div.overlay enter[dialogbg] (15 ms)
