@@ -181,3 +181,6 @@ ok   what changed: 60261 button.btn[closedialog] @data-press null >
    20 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
    20 div.app + -div.overlay enter[dialogbg] (64 ms)
 ok   end report (3850 ms)
+FAIL before thanks: /session/C73E2C59-F5CE-473A-A4C4-9EFCFA7EFA83/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film thanks: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1812 ms)
