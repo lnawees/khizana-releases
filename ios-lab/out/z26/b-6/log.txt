@@ -38,3 +38,12 @@ ok   the book again: [17.11 s] {"long":"156@141 307@448 598@1046 35@1081 29@1112
 ok   تصفّح الكتاب: [20.39 s] {"long":"40@39 212@251","frames":73,"said":"take@3 fade@252"} (2806 ms)
 ok   wait (2506 ms)
 ok   end book (10415 ms)
+FAIL before covers: /session/24C69DE6-0821-4D52-B710-F4EB5F830181/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: BDE0252E-A340-479D-880E-B19ED4A67AD4 (screenID: 1, name: LCD)
+Recording started (1819 ms)
+ok   cover 0: {"long":"117@89 125@214 444@658","frames":3,"said":"take@17 play[was 6 520]@218"} (2362 ms)
+ok   shut (1004 ms)
+ok   cover 1: {"long":"46@38 67@105 163@268 828@1096 273@1369","frames":5,"said":"take@4 play[was 6 520]@108"} (2288 ms)
+ok   shut (1101 ms)
+ok   cover 2: {"long":"53@50 66@116 85@201 326@527 658@1185","frames":6,"said":"take@6 play[was 3 400]@119"} (2458 ms)
+ok   shut (1005 ms)
