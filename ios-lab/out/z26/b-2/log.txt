@@ -135,3 +135,9 @@ ok   أرسل: [11.35 s] {"long":"63@36 29@65 34@99 25@124 47@673 318@991","fram
 ok   the thanks: [763,"شكراً لك، وصل تبليغكحسناً"] (920 ms)
 ok   حسناً: [15.24 s] {"long":"33@12 31@43 73@116 28@147","frames":80,"said":"take@2 take@3 play[live 3 240]@44"} (2616 ms)
 ok   end thanks (4877 ms)
+FAIL before downloads: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film downloads: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1834 ms)
+ok   a book: [1.96 s] {"long":"249@220 227@447 644@1091 122@1213 27@1255","frames":14,"said":"take@15 take@400 play[was 6 520]@1088"} (3399 ms)
+ok   نزّل: [5.28 s] {"long":"59@90 79@169","frames":79,"said":"take@47 fade@169"} (2803 ms)
+ok   it comes: ["المنهج في علم الأصول"] (3165 ms)
