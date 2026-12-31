@@ -152,3 +152,10 @@ FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawe
 FAIL عن خزانة: not there: [data-act="about"] «»
 FAIL إغلاق: not there: .dialog button «إغلاق»
 ok   end newtab (4728 ms)
+FAIL before tools: /session/6B75E60B-89D3-44B8-A95E-9308C4E0CEDA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film tools: Note: No display specified. Defaulting to display: BDE0252E-A340-479D-880E-B19ED4A67AD4 (screenID: 1, name: LCD)
+Recording started (1808 ms)
+ok   home › الأدعية: [2.01 s] {"long":"237@192 45@237 107@354 220@574 30@604 137@741 26@767 26@887 32@1375","frames":47,"said":"take@260 glide@605"} (3131 ms)
+ok   a page of it: [5.00 s] {"long":"28@3 61@64 70@134 47@181","frames":77,"said":"take@8 take@14 glide@135"} (2777 ms)
+ok   another in it: [7.69 s] {"long":"42@21 47@93 31@124","frames":82,"said":"take@1 fade@35"} (2695 ms)
+ok   back: [10.41 s] {"long":"31@29 85@114 78@192 26@230","frames":76,"said":"take@4 glide@117"} (2720 ms)
