@@ -10,3 +10,9 @@ khizana c42f39b On an iPhone and an iPad a note at the foot goes with its page (
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == moves
 ok   Khizana: [820,1123,true,true] (24047 ms)
+FAIL before books: /session/8264F7AC-DA98-454A-A114-CB5A23D32523/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film books: Note: No display specified. Defaulting to display: F48742C7-A06B-4A4D-96E4-D319CF9CA318 (screenID: 1, name: LCD)
+Recording started (1817 ms)
+ok   home › الكتب: [1.89 s] {"long":"815@87 645@732","frames":2,"said":"take@10 glide@747 stay@926 take@1596 fade@3286"} (6679 ms)
+ok   خزانة: [8.09 s] {"long":"30@4 126@132 129@261 376@637 148@785 87@872 39@911","frames":37,"said":"take@34 glide@261"} (3268 ms)
+ok   التقريرات: [11.13 s] {"long":"102@103 119@222 84@306 74@380 120@500 25@542 26@596 56@719 42@761 50@811 52@863 134@997 37@1034 26@1074 45@1185 25@1222 26@1266 28@1313 52@1397","frames":39,"said":"take@12 glide@222"} (3503 ms)
