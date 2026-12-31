@@ -36,3 +36,13 @@ ok   back: [12.55 s] {"long":"140@119 180@299 86@405","frames":64,"said":"take@0
 ok   home: [15.12 s] {"long":"25@5 42@47","frames":84,"said":"take@1 drop@50"} (2567 ms)
 ok   end tools (3755 ms)
 FAIL before book: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1806 ms)
+ok   a book of the library: [2.18 s] {"long":"147@86 298@384 374@758 532@1290","frames":4,"said":"take@7 play[was 6 520]@389"} (3455 ms)
+ok   مشاركة: [5.59 s] {"long":"29@28 29@57 77@134 29@163","frames":79,"said":"take@3 play[dialog 4 400]@58"} (2564 ms)
+ok   إغلاق: [8.14 s] {"long":"26@7 72@91 30@131","frames":80,"said":"take@2 take@2 play[live 3 240]@19"} (2582 ms)
+ok   the book again: [10.71 s] {"long":"29@8 116@124 90@214 95@309 177@486 188@674 33@707 29@791 62@876 25@901","frames":47,"said":"take@1 play[was 6 520]@126"} (2894 ms)
+ok   ✕: [13.59 s] {"long":"25@6 55@83 27@115","frames":82,"said":"take@1 take@1 play[live 6 300]@28"} (2526 ms)
+ok   the book again: [16.13 s] {"long":"70@66 46@112 72@184 77@261 106@546","frames":68,"said":"take@1 take@80 play[was 6 520]@186"} (2585 ms)
+ok   تصفّح الكتاب: [18.70 s] {"long":"26@8 69@77","frames":82,"said":"take@1 fade@77"} (2595 ms)
+ok   wait (2511 ms)
