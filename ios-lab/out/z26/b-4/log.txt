@@ -65,3 +65,11 @@ FAIL before downloads: /session/78EC9842-29E3-4B02-B361-4B63D36A9D77/element: no
 ok   film downloads: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
 Recording started (1819 ms)
 FAIL a book: not there: main [data-act="homeklib"] «المنهج»
+FAIL نزّل: not there: .dialog [data-act="netaddall"], .dialog [data-act="netadd"], .dialog [data-act="netget"] «»
+ok   it comes: ["المنهج في علم الأصول","وجود الله بين العلم والمنهج العلمي"] (1648 ms)
+ok   التنزيلات: [19.25 s] {"long":"138@136 105@241 75@316 28@403","frames":68,"said":"take@1 glide@242"} (2680 ms)
+ok   the book there: [21.88 s] {"long":"45@24 92@116 150@266 52@318 267@662 199@861 80@941 25@970 39@1017 42@1107 30@1137","frames":38,"said":"take@3 glide@119 take@629 drop@861"} (2917 ms)
+ok   wait (1503 ms)
+ok   back: [26.31 s] {"long":"348@305 334@639 108@747 64@811 82@893 97@990 84@1074 59@1133 33@1211","frames":24,"said":"take@2 glide@643"} (3104 ms)
+ok   home: [29.45 s] {"long":"29@7 26@52","frames":84,"said":"take@2 drop@26 take@33 drop@61"} (2634 ms)
+ok   تابع القراءة: [32.02 s] {"long":"229@199 103@302 39@401 43@464 28@492","frames":63,"said":"take@1 glide@305"} (2611 ms)
