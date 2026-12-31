@@ -87,3 +87,10 @@ FAIL a book: not there: main [data-act="homeklib"] «المنهج»
 FAIL نزّل: not there: .dialog [data-act="netaddall"], .dialog [data-act="netadd"], .dialog [data-act="netget"] «»
 ok   it comes: ["المنهج في علم الأصول","وجود الله بين العلم والمنهج العلمي"] (1808 ms)
 FAIL التنزيلات: not there: [data-act="downloads"] «»
+ok   the book there: [28.04 s] {"long":"186@113 73@186 93@279 220@637 140@777 58@942 39@981 72@1055","frames":46,"said":"take@37 glide@189 take@621 fade@778"} (3210 ms)
+ok   wait (1503 ms)
+ok   back: [32.66 s] {"long":"394@363 324@687 119@806 44@850 27@1030 27@1100 46@1165 34@1199 48@1247","frames":31,"said":"take@4 play[live 3 400]@690"} (3172 ms)
+FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [data-act="drhome"], [data-act="back"] «»
+ok   تابع القراءة: [43.53 s] {"long":"32@-5 341@336 165@501 30@546 73@986","frames":55,"said":"take@11 glide@502"} (2862 ms)
+ok   wait (1503 ms)
+ok   back: [47.86 s] {"long":"421@412 247@659 94@753 33@802","frames":41,"said":"take@15 play[live 3 400]@661"} (2879 ms)
