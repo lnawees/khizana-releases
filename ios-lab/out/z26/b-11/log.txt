@@ -1,1 +1,7 @@
 khizana 71f254d The Mac's trial can show another list of steps
+   [1m[94m|[0m
+[1m[94m65[0m [91m- [0m        let _ = BUSY.[91mfetch_update[0m(Ordering::AcqRel, Ordering::Acquire, |b| {
+[1m[94m65[0m [92m+ [0m        let _ = BUSY.[92mtry_update[0m(Ordering::AcqRel, Ordering::Acquire, |b| {
+   [1m[94m|[0m
+
+devserver 300 s
