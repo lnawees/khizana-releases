@@ -26,3 +26,6 @@ FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawe
 FAIL عن خزانة: not there: [data-act="about"] «»
 FAIL إغلاق: not there: .dialog button «إغلاق»
 ok   end newtab (5968 ms)
+FAIL before book: /session/24C69DE6-0821-4D52-B710-F4EB5F830181/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: BDE0252E-A340-479D-880E-B19ED4A67AD4 (screenID: 1, name: LCD)
+Recording started (1822 ms)
