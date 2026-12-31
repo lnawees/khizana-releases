@@ -73,3 +73,26 @@ ok   wait (1503 ms)
 ok   back: [26.31 s] {"long":"348@305 334@639 108@747 64@811 82@893 97@990 84@1074 59@1133 33@1211","frames":24,"said":"take@2 glide@643"} (3104 ms)
 ok   home: [29.45 s] {"long":"29@7 26@52","frames":84,"said":"take@2 drop@26 take@33 drop@61"} (2634 ms)
 ok   تابع القراءة: [32.02 s] {"long":"229@199 103@302 39@401 43@464 28@492","frames":63,"said":"take@1 glide@305"} (2611 ms)
+ok   wait (1503 ms)
+ok   back: [36.16 s] {"long":"291@269 228@497 69@566 25@591 27@618 32@650 35@685 26@711 40@751 27@1189","frames":48,"said":"take@2 glide@499"} (2929 ms)
+ok   end downloads (4817 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios wbar has-rail ptr-top"] (1243 ms)
+15 failed
+memory: Khizana [57149]: 64-bit    Footprint: 103 MB (16384 bytes per page)     phys_footprint: 103 MB     phys_footprint_peak: 119 MB com.apple.WebKit.WebContent [57268]: 64-bit    Footprint: 159 MB (16384 bytes per page) 
+01:43:48.252 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:17.063 ["resize","820x811"]
+01:44:20.799 ["resize","820x1123"]
+01:44:23.567 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:41.252 ["resize","1180x763"]
+01:55:08.484 ["resize","1180x366"]
+01:55:11.300 ["resize","1180x763"]
+01:56:02.878 ["resize","1180x366"]
+01:56:07.868 ["resize","1180x763"]
+01:59:16.184 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:59:22.803 ["resize","820x1123"]
+02:09:33.942 ["resize","820x811"]
+02:09:35.397 ["resize","820x1123"]
+02:10:26.898 ["resize","820x811"]
+02:10:32.670 ["resize","820x1123"]
+02:14:13.107 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:14:20.668 ["resize","1180x763"]
