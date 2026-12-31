@@ -5,3 +5,30 @@ khizana 71f254d The Mac's trial can show another list of steps
    [1m[94m|[0m
 
 devserver 300 s
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+tiles 5, pictures 1, drawn 4
+film covers 26
+  a picture, its details after 130: the press took 29 ms; over 24 ms: 40@33 41@74 37@230 44@274 146@420 28@554; 33fcg 114fcg 173fcg 420fcw 475fcw 554fcw 606fcw 676w 742w 809w 876w 943w 1009w 1076w
+  its ✕: the press took 59 ms; over 24 ms: 86@85 169@254 98@359 27@874; 85fcw 368fcw 430fcw 496fcw 563 629 697 762 831 896
+  drawn, its details after 130: the press took 26 ms; over 24 ms: 30@29 32@197 55@252; 29fcg 83fcg 148fcg 262fcw 313fcw 380fcw 448fcw 514fcw 580fcw 649fcw 713w 782w 849w 915w
+  its ✕: the press took 28 ms; over 24 ms: 49@33 54@87 29@117; 33fcw 124fcw 183fcw 250fcw 315fcw 383 450 517 584 650 717 784 851 915
+  a picture, its details after 300: the press took 26 ms; over 24 ms: 43@27 27@391 33@424 29@661; 27fcg 83fcg 152fcg 216fcg 282fcg 350fcg 433g 499g 564w 632w 698w 766w 833w 902w
+  its ✕: the press took 13 ms; over 24 ms: 30@16 33@49; 16fcw 93fcw 154fcw 223fcw 288fcw 354 420 486 555 620 688 753 822 888
+  drawn, its details after 300: the press took 17 ms; over 24 ms: 33@18 27@45 39@407 66@473 32@511; 18fcg 87fcg 151fcg 220fcg 285fcg 351fcg 479g 553g 625w 686w 753w 820w 884w 951w
+  its ✕: the press took 17 ms; over 24 ms: 38@21 72@93 25@390 26@826 70@896; 21fcw 132fcw 201fcw 267fcw 333fcw 400 465 531 598 668 733 800
+  a picture, its details after 900: the press took 18 ms; over 24 ms: 33@979; 18fcg 76fcg 146fcg 210fcg 277fcg 343fcg 411fcg 478fcg 544fcg 611g 678g 742g 809g 875g
+  its ✕: the press took 13 ms; over 24 ms: 29@16 34@50; 16fcw 87fcw 156fcw 222fcw 289fcw 354 420 489 554 622 687 757 823 887
+  drawn, its details after 900: the press took 17 ms; over 24 ms: 31@18 36@959 42@1001; 18fcg 73fcg 139fcg 206fcg 272fcg 337fcg 404fcg 471fcg 539fcg 606g 672g 740g 806g 876g
+  its ✕: the press took 30 ms; over 24 ms: 37@35 44@79; 35fcw 115fcw 183fcw 249fcw 317fcw 381 450 517 582 650 717 783 850 917
+film pages 13
+  الرئيسية: the press took 155 ms; over 24 ms: 194@181 282@463 76@554 88@642 25@667 50@874; 181 642 705 775 874 921 990 1057 1124 1190 1256 1323 1389 1456
+  الكتب: the press took 54 ms; over 24 ms: 65@62 136@198 165@363 60@423 58@481 47@612; 62 481 532 614 682 747 815 882 948 1014 1080 1145 1215 1281
+  خزانة: the press took 5 ms; over 24 ms: 75@83 114@197 28@225 156@381 71@452 58@510 48@607; 8 381 534 612 676 740 807 873 941 1009 1075 1140 1206 1275
+  الرئيسية: the press took 140 ms; over 24 ms: 150@150 105@255 71@333 42@657; 150 339 398 468 531 600 682 750 818 883 951 1019 1084 1150
+  ملاحظاتي: the press took 4 ms; over 24 ms: 49@54 33@87; 5 122 185 252 316 384 453 518 585 650 720 785 850 920
+  الرئيسية: the press took 128 ms; over 24 ms: 135@129 73@202 27@605; 129 241 309 377 442 510 578 643 709 776 843 910 979 1042
+done all
+/tmp/mac.sh: line 25: 92569 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+11429180 /tmp/mac-new/mac-covers.mov
+11428820 /tmp/mac-new/mac-covers.mp4
