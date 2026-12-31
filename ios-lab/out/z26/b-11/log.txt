@@ -123,3 +123,12 @@ khizana 310121a On a Mac a window's size and its outline go in one hand: no pale
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == moves
 ok   Khizana: [402,778,true,true] (23593 ms)
+FAIL before covers: /session/83C91006-FB07-4B2B-A732-744F6576A5EE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: 8891609C-0704-44D9-8A84-235519AD6886 (screenID: 1, name: LCD)
+Recording started (1810 ms)
+ok   cover 0: {"long":"127@105 361@466 380@846 190@1036","frames":26,"said":"take@21 take@165 play[was 6 520]@856"} (2215 ms)
+ok   shut (1054 ms)
+ok   cover 1: {"long":"76@96 258@354 74@428 29@481","frames":62,"said":"take@4 take@64 play[was 6 520]@359"} (2011 ms)
+ok   shut (1127 ms)
+ok   cover 2: {"long":"31@20 43@63 230@293 64@357 27@384 27@411","frames":65,"said":"take@2 take@39 play[was 3 380]@295"} (1950 ms)
+ok   shut (961 ms)
