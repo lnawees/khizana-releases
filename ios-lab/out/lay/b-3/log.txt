@@ -39,3 +39,4 @@ Notifications may include alerts, sounds, and icon badges. These can be configur
 ok   the app: touchsel android ios phone leaf ptr-top (98944 ms)
 ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"تتنزّل كتابان\n٣١٪\nالتنزيلات\n\n","downloads":"٢"} (21961 ms)
 FAIL two books chosen in «الكتب» and downloaded, landscape: 0 chosen: {"bar":true,"toast":"","downloads":""}
+FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
