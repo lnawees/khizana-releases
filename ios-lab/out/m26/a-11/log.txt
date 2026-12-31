@@ -11,3 +11,7 @@ khizana 069d267 MOT-3: what is sent has its thanks and the keyboard goes, in one
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == moves
 ok   Khizana: [1180,763,true,true] (26389 ms)
+FAIL before report: /session/2FB581AF-BEAF-43D7-A71C-B078B223AF1C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1819 ms)
+ok   ⋯: pressed twice {"long":"118@96 220@316 73@389 154@543 58@601","frames":54,"said":"take@8 play[live 2 300]@317"} (3626 ms)
