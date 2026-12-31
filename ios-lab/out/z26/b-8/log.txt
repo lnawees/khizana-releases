@@ -21,3 +21,6 @@ ok   several books: [17.40 s] {"long":"36@35 144@179 46@230 67@429","frames":74,
 ok   no more: [20.16 s] {"long":"83@59 244@303 77@556","frames":65,"said":"take@4 fade@304"} (2776 ms)
 ok   back: [22.91 s] {"long":"235@203 236@439 223@662 58@720 27@846 47@900 28@946 29@993 78@1071","frames":38,"said":"take@5 glide@666"} (3147 ms)
 ok   end books (6246 ms)
+FAIL before book: /session/8264F7AC-DA98-454A-A114-CB5A23D32523/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: F48742C7-A06B-4A4D-96E4-D319CF9CA318 (screenID: 1, name: LCD)
+Recording started (1829 ms)
