@@ -37,3 +37,13 @@ FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
 FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
 ok   wait (2504 ms)
 ok   end book (2426 ms)
+FAIL before covers: /session/292B32A3-DDC7-491B-9CFB-1AE5E59E3720/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: D557DC73-80E3-4BCD-9B0C-342856DBA667 (screenID: 1, name: LCD)
+Recording started (1809 ms)
+ok   cover 0: {"long":"79@62 180@242 523@765 53@818 40@858 25@883 32@1315","frames":37,"said":"take@12 take@203 play[was 6 520]@768"} (2047 ms)
+ok   shut (991 ms)
+ok   cover 1: {"long":"26@16 57@73 259@332 84@416 44@460 31@491","frames":60,"said":"take@1 take@50 play[was 6 520]@334"} (1960 ms)
+ok   shut (995 ms)
+ok   cover 2: {"long":"38@22 51@73 214@287 75@362 28@662","frames":65,"said":"take@2 take@40 play[was 3 380]@293"} (1991 ms)
+ok   shut (958 ms)
+ok   end covers (3567 ms)
