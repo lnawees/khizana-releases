@@ -95,3 +95,4 @@ com.facebook.WebDriverAgentRunner.xctrunner: 25333
 == sides
 ok   the app: touchsel android ios phone leaf ptr-top (20941 ms)
 ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""} (27996 ms)
+FAIL two books chosen in «الكتب» and downloaded, landscape: 0 chosen: {"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""}
