@@ -17,7 +17,7 @@ async function settled(d, most = 9000) {
   await nap(500);
 }
 const look = async (d) => ({ ...await d.js(`return (${buttons})()`), foot: await d.js(`return (${goesOn})()`), size: await d.js('return `${innerWidth}x${innerHeight}`') });
-const OWN = ['footpanel']; // (a tool's panel at the foot has an arrow more than beside the page: it is there by itself on its side)
+const OWN = ['footpanel', 'foldernew', 'notefolder']; // (a tool's panel at the foot has an arrow more than beside the page, and the folders of the notes come over the list by their button upright: they are there by themselves on its side)
 const differ = (a, b) => [...a.filter((x) => !b.includes(x) && !OWN.includes(x)).map((x) => `«${x}» only first`), ...b.filter((x) => !a.includes(x) && !OWN.includes(x)).map((x) => `«${x}» only then`)];
 const alike = (how, a, b) => { const o = [...differ(a.bars, b.bars), ...differ(a.page, b.page)]; if (!o.length && a.bars.join() !== b.bars.join()) o.push(`another order: ${a.bars.join(' ')} | ${b.bars.join(' ')}`); return o.length ? [`${how}: ${o.slice(0, 8).join(', ')}`] : []; };
 const said = (how, x) => [...(x.boxes > 1 ? [`${how}: ${x.boxes} search boxes`] : []), ...x.foot.map((f) => `${how}: ${f}`)];
@@ -45,15 +45,15 @@ export default (d) => [
   ...['PORTRAIT', 'LANDSCAPE'].map((o) => [`two books chosen in «الكتب» and downloaded, ${o.toLowerCase()}`, async () => {
     await d.turn(o); await go(d, 'klib');
     await d.tapOn('main .pickbtn'); await nap(700);
-    const free = await d.js(`return [...document.body.querySelectorAll('[data-act="nettick"]:not([disabled])')].map((e) => e.getBoundingClientRect()).filter((r) => r.width && r.top > 120 && r.bottom < innerHeight - 90).slice(0, 2).map((r) => [r.x + r.width / 2, r.y + r.height / 2])`);
-    if (free.length < 2) { await d.js('window.scrollBy(0, 420); return 1'); await nap(700); free.splice(0, 9, ...await d.js(`return [...document.body.querySelectorAll('[data-act="nettick"]:not([disabled])')].map((e) => e.getBoundingClientRect()).filter((r) => r.width && r.top > 120 && r.bottom < innerHeight - 90).slice(0, 2).map((r) => [r.x + r.width / 2, r.y + r.height / 2])`)); }
+    const free = await d.js(`return [...document.body.querySelectorAll('[data-act="nettick"]:not([disabled])')].map((e) => e.getBoundingClientRect()).map((r) => ({ r, a: Math.max(r.top, 110), b: Math.min(r.bottom, innerHeight - 90) })).filter((x) => x.r.width && x.b - x.a > 60).slice(0, 2).map((x) => [x.r.x + x.r.width / 2, (x.a + x.b) / 2])`);
+    if (free.length < 2) { await d.js('window.scrollBy(0, 420); return 1'); await nap(700); free.splice(0, 9, ...await d.js(`return [...document.body.querySelectorAll('[data-act="nettick"]:not([disabled])')].map((e) => e.getBoundingClientRect()).map((r) => ({ r, a: Math.max(r.top, 110), b: Math.min(r.bottom, innerHeight - 90) })).filter((x) => x.r.width && x.b - x.a > 60).slice(0, 2).map((x) => [x.r.x + x.r.width / 2, (x.a + x.b) / 2])`)); }
     for (const p of free) { await d.tap(...p); await nap(500); }
     await d.shot(`picking-${o.toLowerCase()}`, W); const n = await d.js(`return document.body.querySelectorAll('[data-act="nettick"].on').length`);
     await d.tapOn('.npickbar [data-act="netaddmany"]'); await nap(1800); await d.shot(`picked-${o.toLowerCase()}`, W);
     const q = await d.js(`return { bar: !!document.body.querySelector('.npickbar'), toast: document.body.querySelector('.toast')?.innerText || '', downloads: document.body.querySelector('[data-act="downloads"]')?.innerText || '' }`);
     if (n < 2) throw new Error(`${n} chosen: ${JSON.stringify(q)}`); return { chosen: n, ...q }; }]),
   ['until they are here', async () => { const t = Date.now(); await d.until(`const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3`, 240e3, 1000); return `${Math.round((Date.now() - t) / 1000)} s, ${await put(d, 'return S.books.length')} books`; }],
-  ...PLACES.map(([n, v]) => place(d, NAMES[v || n], () => go(d, n, v))),
+  ...PLACES.map(([n, v]) => place(d, NAMES[v || n], async () => { if (n === 'news') await go(d, 'drhome'); await go(d, n, v); })), // (the notices are a panel over the page that was there)
   place(d, 'book', () => book(d), { again: false, both: false }),
   place(d, 'book-bars', async () => { await book(d); await bars(d); }, { again: false, both: false }),
   place(d, 'book-letters', async () => { await book(d); await bars(d); await d.tapOn('[data-act="menu"][data-menu="raa"]'); await nap(900); }, { again: false, both: false }),
