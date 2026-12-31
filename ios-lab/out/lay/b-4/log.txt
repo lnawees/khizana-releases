@@ -13,3 +13,49 @@ ok   news: 820x1123, 1180x763; 17 buttons in the bars (14503 ms)
 ok   mybooks-menu: 820x1123, 1180x763; 15 buttons in the bars (9888 ms)
 ok   book-letters: 820x1123, 1180x763; 7 buttons in the bars (13634 ms)
 ok   book-index: 820x1123, 1180x763; 7 buttons in the bars (15403 ms)
+ok   readings: 820x1180, 1180x820; 0 buttons in the bars (17725 ms)
+ok   home again (2557 ms)
+2 failed
+memory: Khizana [83151]: 64-bit    Footprint: 119 MB (16384 bytes per page)     phys_footprint: 119 MB     phys_footprint_peak: 137 MB com.apple.WebKit.WebContent [83393]: 64-bit    Footprint: 194 MB (16384 bytes per page) 
+00:45:50.286 ["resize","820x1123"]
+00:46:14.111 ["resize","1180x763"]
+00:46:25.094 ["resize","820x1123"]
+01:01:42.224 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:02:53.647 ["resize","1180x763"]
+01:03:15.268 ["resize","820x1123"]
+01:03:41.170 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:03:59.256 ["resize","1180x763"]
+01:04:07.319 ["resize","820x1123"]
+01:04:21.916 ["resize","1180x763"]
+01:04:29.233 ["resize","820x1123"]
+01:04:43.898 ["resize","1180x763"]
+01:04:51.256 ["resize","820x1123"]
+01:05:06.692 ["resize","1180x763"]
+01:05:13.232 ["resize","820x1123"]
+01:29:45.213 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:30:05.859 ["resize","1180x763"]
+01:34:18.031 ["resize","820x1123"]
+01:34:21.920 ["resize","1180x763"]
+01:34:27.484 ["resize","820x1123"]
+01:34:33.125 ["resize","1180x763"]
+01:34:38.119 ["resize","820x1123"]
+01:34:43.773 ["resize","1180x763"]
+01:34:50.048 ["resize","820x1123"]
+01:34:55.885 ["resize","1180x763"]
+01:35:00.724 ["resize","820x1123"]
+01:35:05.600 ["resize","1180x763"]
+01:35:10.647 ["resize","820x1123"]
+01:35:17.369 ["resize","1180x763"]
+01:35:24.807 ["resize","820x1123"]
+01:35:31.929 ["resize","1180x763"]
+01:35:34.817 ["resize","820x1123"]
+01:35:42.757 ["resize","1180x763"]
+01:35:47.239 ["resize","820x1123"]
+01:35:58.318 ["resize","1180x763"]
+01:36:02.827 ["resize","820x1123"]
+01:36:09.724 ["resize","820x1180"]
+01:36:18.860 ["resize","1180x820"]
+01:36:21.957 ["resize","820x1180"]
+01:36:25.851 ["resize","820x1123"]
+/tmp/lab/bin/b-4/run.sh: line 4: timeout: command not found
+phone: iPhone 17  2842ADE0-EA39-4B18-B79F-3874B9EB5ECE
