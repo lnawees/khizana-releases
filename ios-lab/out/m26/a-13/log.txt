@@ -46,3 +46,4 @@ FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
 FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
 ok   wait (2502 ms)
 ok   end book (3898 ms)
+FAIL before reader: /session/37F01DA0-7D70-4A13-BB8B-FF51753E5889/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
