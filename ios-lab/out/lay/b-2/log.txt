@@ -6,3 +6,5 @@ Notifications may include alerts, sounds, and icon badges. These can be configur
 ok   the app: touchsel android ios has-rail wbar ptr-top (45758 ms)
 ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"تتنزّل كتابان\n٢٠٪\nالتنزيلات\n\n","downloads":"٢"} (16138 ms)
 FAIL two books chosen in «الكتب» and downloaded, landscape: not there: .npickbar [data-act="netaddmany"] «»
+FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
+ok   home: 820x1123, 1180x763; 15 buttons in the bars (17670 ms)
