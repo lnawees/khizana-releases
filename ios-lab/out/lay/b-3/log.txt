@@ -42,3 +42,5 @@ FAIL two books chosen in «الكتب» and downloaded, landscape: 0 chosen: {"b
 FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
 ok   home: 402x778, 750x364; 4 buttons in the bars (18589 ms)
 FAIL mybooks: on its side: 163 px more are below the screen and nothing at its foot shows it (402x778, 750x364; 3 buttons in the bars)
+ok   klib: 402x778, 750x364; 4 buttons in the bars (20124 ms)
+ok   tools: 402x778, 750x364; 2 buttons in the bars (15559 ms)
