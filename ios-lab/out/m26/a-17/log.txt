@@ -13,3 +13,8 @@ ok   several books: {"long":"100@87 239@326 57@392 104@609","frames":59,"said":"
 ok   no more: {"long":"90@66 242@308 46@372 57@552","frames":64,"said":"take@3 fade@308"} (2962 ms)
 ok   back: {"long":"200@160 366@526 164@690","frames":46,"said":"take@3 glide@530"} (2718 ms)
 ok   end books (10004 ms)
+FAIL before reader: /session/55E84A10-F755-4D20-B055-CE757B91E921/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film reader: Note: No display specified. Defaulting to display: 912B96F7-0F14-45AE-B333-A10CEC1D8383 (screenID: 1, name: LCD)
+Recording started (1852 ms)
+ok   a book: {"long":"302@89 268@357 394@751 237@988 25@1013","frames":28,"said":"take@28 take@161 play[was 6 520]@768"} (3613 ms)
+ok   تصفّح الكتاب: {"long":"40@17 119@136 291@485 165@650 25@675 145@820 25@845 34@911 28@990 155@1150 26@1176 27@1203","frames":36,"said":"take@1 fade@137 take@210 glide@651"} (2736 ms)
