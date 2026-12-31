@@ -93,3 +93,7 @@ ok   رواية: {"long":"27@1 317@318 261@579 87@666","frames":48,"said":"take@
 ok   إلغاء: {"long":"37@60 31@94","frames":83,"said":"take@0 play[live 3 340]@23"} (2534 ms)
 ok   back: {"long":"1061@1053 320@1373","frames":2,"said":"take@933 drop@1374"} (2893 ms)
 ok   end reader (4668 ms)
+FAIL before night: /session/DAF48326-2B69-4227-B633-BDC07160931B/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film night: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
+Recording started (1814 ms)
+FAIL night: not there: .top [data-act="night"], [data-act="night"] «»
