@@ -95,3 +95,9 @@ ok   تابع القراءة: [1.96 s] {"long":"296@256 212@468 155@623 505@1288
 ok   wait (1506 ms)
 ok   back: [7.09 s] {"long":"430@407 351@758 255@1013 48@1061 48@1109 53@1162 57@1219 64@1283 29@1373","frames":15,"said":"take@4 glide@769"} (3022 ms)
 ok   end resume (3681 ms)
+FAIL before night: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film night: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1808 ms)
+ok   night: [1.83 s] {"long":"183@158 418@576 492@1068","frames":23,"said":"take@5 take@12 open@576"} (3054 ms)
+ok   day: [4.83 s] {"long":"45@26 210@236 238@474","frames":59,"said":"take@1 take@2 open@236"} (2673 ms)
+ok   end night (2524 ms)
