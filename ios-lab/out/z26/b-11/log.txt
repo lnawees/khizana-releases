@@ -36,3 +36,32 @@ done all
 4476503 /tmp/mac-new/mac-pages.mp4
 khizana 71f254d The Mac's trial can show another list of steps
 its page: 8389a61 The page that goes stands as it stood, and a cover cut by the screen's edge opens its window too (MOT-3, MOT-4, MOT-6)
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+tiles 5, pictures 1, drawn 4
+film covers 26
+  a picture, its details after 130: the press took 36 ms; over 24 ms: 53@37 28@65 40@223 49@272 172@444 41@485 37@585; 37fg 99fg 166fg 444fw 514fw 592fw 647w 721w 783w 851w 917w 984w 1051w 1117w
+  its ✕: the press took 28 ms; over 24 ms: 36@33; 33fw 80fw 147fw 213fw 278fw 347 413 481 544 611 678 745 814 881
+  drawn, its details after 130: the press took 12 ms; over 24 ms: 28@42 42@205 54@259 35@294 54@348 39@432; 14fg 81fg 145fg 294fg 393fw 462fw 532fw 598fw 661w 730w 798w 863w 932w 998w
+  its ✕: the press took 14 ms; over 24 ms: none; 17fw 81fw 149fw 216fw 280fw 345 414 481 546 611 682 749 814 882
+  a picture, its details after 300: the press took 14 ms; over 24 ms: 34@361 50@411 25@450 49@694; 15fg 77fg 144fg 213fg 280fg 361fg 465fg 527fg 594w 694w 746w 814w 880w 946w
+  its ✕: the press took 22 ms; over 24 ms: 29@23; 23fw 75fw 144fw 209fw 275fw 344 412 478 544 611 678 745 811 878
+  drawn, its details after 300: the press took 24 ms; over 24 ms: 43@25 39@370 41@411 34@445 46@491; 25fg 82fg 149fg 213fg 283fg 370fg 500fg 565fw 631w 698w 764w 834w 899w 965w
+  its ✕: the press took 27 ms; over 24 ms: 44@30 66@736 74@810; 30fw 87fw 156fw 220fw 284fw 351 420 485 551 620 736 853 918
+  a picture, its details after 900: the press took 22 ms; over 24 ms: 37@25 25@965 38@1003; 25fg 89fg 154fg 223fg 288fg 354fg 421fg 489fg 556fg 621g 687g 754g 824g 891g
+  its ✕: the press took 40 ms; over 24 ms: 47@43; 43fw 93fw 164fw 228fw 294fw 362 432 495 560 628 695 763 829 893
+  drawn, its details after 900: the press took 17 ms; over 24 ms: 39@21 33@962 38@1000; 21fg 82fg 146fg 215fg 280fg 346fg 415fg 482fg 548fg 613g 680g 748g 815g 881g
+  its ✕: the press took 11 ms; over 24 ms: 28@301 28@329; 13fw 75fw 142fw 209fw 273fw 357 427 494 558 623 692 756 822 891
+film pages 13
+  الرئيسية: the press took 228 ms; over 24 ms: 299@281 364@645 135@803 78@881 60@1046 68@1114; 281 881 936 1046 1152 1218 1285 1351 1418 1484
+  الكتب: the press took 77 ms; over 24 ms: 116@103 187@290 129@419 94@513 67@580 36@616 68@720; 103 580 720 769 837 905 970 1037 1103 1172 1236 1303 1377 1436
+  خزانة: the press took 3 ms; over 24 ms: 82@85 201@286 47@333 220@553 103@656 82@738; 3 553 750 815 885 950 1018 1085 1151 1215 1283
+  الرئيسية: the press took 160 ms; over 24 ms: 176@171 169@340 77@422 112@826 26@855; 171 427 498 561 626 694 855 911 979 1044 1111 1176 1245 1311
+  ملاحظاتي: the press took 4 ms; over 24 ms: 66@79 62@141 37@184; 13 184 248 316 380 446 512 583 648 714 781 848 915 982
+  الرئيسية: the press took 226 ms; over 24 ms: 245@229 162@391 26@529 60@829; 229 431 484 551 620 686 751 851 918 984 1054 1118 1187 1253
+done all
+/tmp/mac.sh: line 25: 95142 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+12332546 /tmp/mac-old/mac-covers.mov
+12332186 /tmp/mac-old/mac-covers.mp4
+3709885 /tmp/mac-old/mac-pages.mov
+3709525 /tmp/mac-old/mac-pages.mp4
