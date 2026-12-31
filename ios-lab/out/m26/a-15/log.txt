@@ -97,3 +97,24 @@ FAIL before night: /session/DAF48326-2B69-4227-B633-BDC07160931B/element: no suc
 ok   film night: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
 Recording started (1814 ms)
 FAIL night: not there: .top [data-act="night"], [data-act="night"] «»
+FAIL day: not there: .top [data-act="night"], [data-act="night"] «»
+ok   end night (2362 ms)
+ok   how it stands: ["library","touchsel android ios phone leaf paper-soft ptr-top"] (692 ms)
+5 failed
+memory: Khizana [6480]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [6486]: 64-bit    Footprint: 132 MB (16384 bytes per page) 
+00:24:51.732 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:25:01.274 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:28:59.048 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:33:11.311 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:33:18.707 ["resize","402x504"]
+00:33:20.161 ["resize","402x778"]
+00:43:13.502 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:43:33.033 ["resize","402x504"]
+00:43:37.259 ["resize","402x778"]
+00:43:40.927 ["resize","402x504"]
+00:43:44.596 ["resize","402x778"]
+00:43:47.783 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:44:01.966 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:46:47.293 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+khizana 0e2db2d (trial) the welcome page on an iPhone: what a press reaches with the keyboard up
+== moves
