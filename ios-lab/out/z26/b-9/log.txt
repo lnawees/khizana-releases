@@ -94,3 +94,27 @@ FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [
 ok   تابع القراءة: [43.53 s] {"long":"32@-5 341@336 165@501 30@546 73@986","frames":55,"said":"take@11 glide@502"} (2862 ms)
 ok   wait (1503 ms)
 ok   back: [47.86 s] {"long":"421@412 247@659 94@753 33@802","frames":41,"said":"take@15 play[live 3 400]@661"} (2879 ms)
+ok   end downloads (5074 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios phone leaf ptr-top"] (1317 ms)
+20 failed
+memory: Khizana [7848]: 64-bit    Footprint: 93 MB (16384 bytes per page)     phys_footprint: 93 MB     phys_footprint_peak: 112 MB com.apple.WebKit.WebContent [7857]: 64-bit    Footprint: 142 MB (16384 bytes per page) 
+02:30:58.133 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:18.237 ["resize","402x504"]
+02:31:21.019 ["resize","402x778"]
+02:31:25.306 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:25.882 ["warn","[TAURI] Couldn't find callback id 663527414. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:25.883 ["warn","[TAURI] Couldn't find callback id 1278757808. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:43:59.721 ["resize","402x504"]
+02:44:02.398 ["resize","402x778"]
+02:44:51.594 ["resize","402x504"]
+02:44:56.469 ["resize","402x778"]
+03:21:36.947 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:25:21.582 ["resize","402x504"]
+03:25:24.561 ["resize","402x778"]
+03:26:12.957 ["resize","402x504"]
+03:26:17.539 ["resize","402x778"]
+03:53:50.238 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:59:23.863 ["resize","402x504"]
+03:59:26.792 ["resize","402x778"]
+04:00:18.412 ["resize","402x504"]
+04:00:24.501 ["resize","402x778"]
