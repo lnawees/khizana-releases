@@ -152,3 +152,9 @@ FAIL before steps: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no suc
 ok   film steps: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
 Recording started (1807 ms)
 ok   مصحف القراءات: [2.82 s] {"long":"396@109 106@215 58@484 35@519 78@597 125@722 206@928 31@1039 26@1200 149@1349","frames":36,"said":"take@529 glide@723 take@1417 drop@1534 take@1615 drop@2157 take@2165 drop@2287"} (5251 ms)
+FAIL متابعة: not there: main [data-act="qtpickgo"] «»
+ok   wait (1505 ms)
+ok   back: [17.21 s] {"long":"234@214 321@535 97@632 26@660 242@1036 25@1202","frames":37,"said":"take@9 glide@535"} (3032 ms)
+ok   home (1375 ms)
+ok   شرح الكفاية: [21.68 s] {"long":"35@38 198@236 44@472 42@538 76@614 98@712 26@748 54@882 61@943","frames":58,"said":"take@511 glide@616"} (3046 ms)
+FAIL its text: not there: main [data-act="shruse"], main [data-act="shronline"], main .shr-use [data-act] «»
