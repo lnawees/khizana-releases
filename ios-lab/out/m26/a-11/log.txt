@@ -22,3 +22,10 @@ ok   what changes is written down: [763,846] (30 ms)
 FAIL إلغاء: not there: .dialog button «إلغاء»
 ok   what changed:  (45 ms)
 ok   end report (4296 ms)
+FAIL before thanks: /session/2FB581AF-BEAF-43D7-A71C-B078B223AF1C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film thanks: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1804 ms)
+ok   ⋯: {"long":"71@47 89@136 93@229","frames":73,"said":"take@3 play[was 2 520]@139"} (2743 ms)
+ok   الإبلاغ: {"long":"42@27 90@117 61@178 25@215","frames":77,"said":"take@1 play[menu 4 400]@119"} (2677 ms)
+ok   its box: {"long":"60@4 953@957","frames":2,"said":""} (2985 ms)
+ok   words, and an answer of our own: [true,366,"textarea"] (986 ms)
