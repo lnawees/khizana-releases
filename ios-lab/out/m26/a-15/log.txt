@@ -31,3 +31,7 @@ ok   home › الكتب: pressed twice {"long":"","frames":0,"said":""} (3129 m
 FAIL خزانة: not there: [data-act="bookstab"][data-v="own"] «»
 FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
 FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
+ok   several books: pressed twice {"long":"","frames":0,"said":""} (3024 ms)
+ok   no more: pressed twice {"long":"","frames":0,"said":""} (3066 ms)
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end books (2967 ms)
