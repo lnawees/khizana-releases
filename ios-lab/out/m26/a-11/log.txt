@@ -15,3 +15,9 @@ FAIL before report: /session/2FB581AF-BEAF-43D7-A71C-B078B223AF1C/element: no su
 ok   film report: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
 Recording started (1819 ms)
 ok   ⋯: pressed twice {"long":"118@96 220@316 73@389 154@543 58@601","frames":54,"said":"take@8 play[live 2 300]@317"} (3626 ms)
+FAIL الإبلاغ: not there: [data-act="appreport"] «»
+ok   the keyboard: [763,"body",null] (1532 ms)
+FAIL its box: not there: .dialog textarea «»
+ok   what changes is written down: [763,846] (30 ms)
+FAIL إلغاء: not there: .dialog button «إلغاء»
+ok   what changed:  (45 ms)
