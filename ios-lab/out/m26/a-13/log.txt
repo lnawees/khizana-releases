@@ -10,3 +10,6 @@ ok   film books: Note: No display specified. Defaulting to display: 32418A00-4ED
 Recording started (1861 ms)
 FAIL home › الكتب: not there: main [data-act="allbooks"], .top [data-act="allbooks"], [data-act="allbooks"] «»
 FAIL خزانة: not there: [data-act="bookstab"][data-v="own"] «»
+FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
+FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
+FAIL several books: not there: [data-act="netpickon"] «»
