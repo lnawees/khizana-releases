@@ -110,3 +110,20 @@ FAIL before report: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no su
 ok   film report: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
 Recording started (1807 ms)
 ok   ⋯: [2.02 s] {"long":"40@16 100@116 141@257 58@315 36@415","frames":70,"said":"take@2 play[was 3 520]@118"} (2639 ms)
+ok   الإبلاغ: [4.64 s] {"long":"27@6 30@36 32@68 88@156 35@205","frames":78,"said":"take@1 take@9 play[drawer 5 380]@70"} (2610 ms)
+ok   the keyboard: [778,"body",411.5] (1542 ms)
+ok   its box: [8.84 s] {"long":"50@3 639@642 648@1290 41@1341","frames":9,"said":""} (3618 ms)
+ok   what changes is written down: [504,2054] (47 ms)
+ok   إلغاء: [12.52 s] {"long":"29@5 303@329 402@731 28@759","frames":43,"said":"take@1 play[dialog 3 600]@26 rest@776"} (3124 ms)
+ok   what changed: 758375 button.btn[closedialog] @data-press null > 
+   4 div.overlay enter[dialogbg] @data-gone null > 
+   4 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   4 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   26 TOLD {"do":"play","ms":600,"rest":true,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.1,0.288],[0.225,0.1361],[0.35,0.0405],[0.5,0]],"ms":600},{"ground":"#ffffff","shadow":[0,24,60,0.3],"shape":[[0,133.5,402,584,4,22,0,0]],"t":[[1,0,0],[1,0,56.2],[1,0,126.3],[1,0,216.5],[1,0,295.7],[1,0,337.1],[1,0,360.1],[1,0,374.7],[1,0,384.7],[1,0,391.9],[1,0,397.3],[1,0,401.3],[1,0,404.3],[1,0,406.5],[1,0,408.1],[1,0,409.2],[1,0,410],[1,0,410.4],[1,0,410.5]],"ms":300},{"pic":0,"round":[4,22,0,0],"t":[[1,0,0],[1,0,56.2],[1,0,126.3],[1,0,216.5],[1,0,295.7],[1,0,337.1],[1,0,360.1],[1,0,374.7],[1,0,384.7],[1,0,391.9],[1,0,397.3],[1,0,401.3],[1,0,404.3],[1,0,406.5],[1,0,408.1],[1,0,409.2]
+   51 div.overlay enter[dialogbg] @data-gone  > 
+   51 div.overlay enter[dialogbg] @aria-hidden null > true
+   51 div.dialog typ @data-keep dlgin-appreport > null
+   51 textarea.input @data-in appnote > null
+   51 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   51 div.app + -div.overlay enter[dialogbg] (41 ms)
+ok   end report (4863 ms)
