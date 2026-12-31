@@ -107,3 +107,20 @@ FAIL before report: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no su
 ok   film report: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
 Recording started (1839 ms)
 ok   ⋯: [1.72 s] {"long":"125@123 150@273 252@525","frames":56,"said":"take@14 play[was 2 520]@275"} (3212 ms)
+ok   الإبلاغ: [4.85 s] {"long":"39@-2 47@45 79@124 91@215 31@341 40@381 26@569","frames":74,"said":"take@6 play[menu 4 400]@125"} (2707 ms)
+ok   the keyboard: [763,"body",12] (1576 ms)
+ok   its box: [9.18 s] {"long":"86@14 682@696 540@1236 47@1283 57@1340","frames":6,"said":""} (3698 ms)
+ok   what changes is written down: [366,1593] (44 ms)
+ok   إلغاء: [12.85 s] {"long":"48@27 42@69 292@361 440@801 32@833","frames":39,"said":"take@3 take@4 play[dialog 3 600]@70 rest@850"} (2907 ms)
+ok   what changed: 648856 button.btn[closedialog] @data-press null > 
+   24 div.overlay enter[dialogbg] @data-gone null > 
+   24 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   24 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   70 TOLD {"do":"play","ms":600,"rest":true,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.06666666666666667,0.288],[0.15,0.1361],[0.2333333333333333,0.0405],[0.3333333333333333,0]],"ms":600},{"ground":"#ffffff","shadow":[0,6,18,0.28],"shape":[[310,12,870,348,4,22,4,4]],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170},{"pic":0,"round":[4,22,4,4],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170}]}
+   78 div.overlay enter[dialogbg] @data-gone  > 
+   78 div.overlay enter[dialogbg] @aria-hidden null > true
+   78 div.dialog typ @data-keep dlgin-appreport > null
+   78 textarea.input @data-in appnote > null
+   78 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   78 div.app + -div.overlay enter[dialogbg] (41 ms)
+ok   end report (3782 ms)
