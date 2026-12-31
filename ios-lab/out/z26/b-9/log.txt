@@ -25,3 +25,8 @@ ok   ⋯ again: [22.06 s] {"long":"36@16 160@176 57@233 137@370 125@495 32@547",
 ok   عن خزانة: [24.86 s] {"long":"59@9 37@46 64@110 41@151 25@176","frames":78,"said":"take@1 take@12 play[drawer 5 400]@112"} (2813 ms)
 ok   إغلاق: [27.53 s] {"long":"25@5 31@36 82@118","frames":80,"said":"take@0 play[live 3 210]@36 stay@37 rest@162"} (2576 ms)
 ok   end newtab (3592 ms)
+FAIL before book: /session/292B32A3-DDC7-491B-9CFB-1AE5E59E3720/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: D557DC73-80E3-4BCD-9B0C-342856DBA667 (screenID: 1, name: LCD)
+Recording started (1805 ms)
+FAIL a book of the library: not there: main [data-act="homeklib"] «المنهج»
+FAIL مشاركة: not there: .bookdlg button «مشاركة»
