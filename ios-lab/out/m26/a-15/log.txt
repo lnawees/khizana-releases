@@ -130,3 +130,23 @@ ok   ⋯ again: {"long":"35@31 151@182 63@245 88@333 27@373 72@445","frames":66,
 ok   عن خزانة: {"long":"29@6 60@66 105@171 69@240 31@279","frames":74,"said":"take@0 take@12 play[drawer 5 400]@173"} (2806 ms)
 ok   إغلاق: {"long":"39@33 37@70 85@155 33@192","frames":77,"said":"take@1 play[live 3 210]@70"} (2572 ms)
 ok   end newtab (3726 ms)
+FAIL before report: /session/42A2CC74-B97C-4EFF-B08E-43787DBF97ED/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   ⋯: {"long":"78@47 59@106 93@199 38@253 27@285","frames":73,"said":"take@3 play[was 3 520]@108"} (2655 ms)
+ok   الإبلاغ: {"long":"25@4 39@43 65@108 58@166 40@206","frames":77,"said":"take@1 take@9 play[drawer 5 380]@112"} (2649 ms)
+ok   the keyboard: [778,"body",411.5] (1521 ms)
+ok   its box: {"long":"653@644 492@1136 109@1245 48@1293 34@1369","frames":8,"said":""} (2979 ms)
+ok   what changes is written down: [504,160] (65 ms)
+ok   إلغاء: {"long":"30@4 30@34 373@407 375@782","frames":41,"said":"take@1 play[dialog 3 600]@35"} (2894 ms)
+ok   what changed: 126669 button.btn[closedialog] @data-press null > 
+   2 div.overlay enter[dialogbg] @data-gone null > 
+   2 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   2 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   35 TOLD {"do":"play","ms":600,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.1,0.288],[0.225,0.1361],[0.35,0.0405],[0.5,0]],"ms":600},{"ground":"#ffffff","shadow":[0,24,60,0.3],"shape":[[0,133.5,402,584,4,22,0,0]],"t":[[1,0,0],[1,0,56.2],[1,0,126.3],[1,0,216.5],[1,0,295.7],[1,0,337.1],[1,0,360.1],[1,0,374.7],[1,0,384.7],[1,0,391.9],[1,0,397.3],[1,0,401.3],[1,0,404.3],[1,0,406.5],[1,0,408.1],[1,0,409.2],[1,0,410],[1,0,410.4],[1,0,410.5]],"ms":300},{"pic":0,"round":[4,22,0,0],"t":[[1,0,0],[1,0,56.2],[1,0,126.3],[1,0,216.5],[1,0,295.7],[1,0,337.1],[1,0,360.1],[1,0,374.7],[1,0,384.7],[1,0,391.9],[1,0,397.3],[1,0,401.3],[1,0,404.3],[1,0,406.5],[1,0,408.1],[1,0,409.2],[1,0,410],[
+   57 div.overlay enter[dialogbg] @data-gone  > 
+   57 div.overlay enter[dialogbg] @aria-hidden null > true
+   57 div.dialog typ @data-keep dlgin-appreport > null
+   57 textarea.input @data-in appnote > null
+   57 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   57 div.app + -div.overlay enter[dialogbg] (15 ms)
