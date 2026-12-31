@@ -5,3 +5,23 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == moves
 ok   Khizana: [1180,763,true,true] (26515 ms)
 FAIL before report: /session/87D6ED54-8228-4781-8935-01E6A883A7A6/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: 20A36163-2D3E-4C83-BB3E-D6DAFFA6EE67 (screenID: 1, name: LCD)
+Recording started (1809 ms)
+ok   ⋯: {"long":"538@26 398@424 308@732 243@975 100@1075 55@1130 45@1180 85@1269 32@1317","frames":17,"said":"take@4 play[was 2 520]@429"} (4982 ms)
+ok   الإبلاغ: {"long":"70@50 207@257 68@325 30@364 30@493","frames":67,"said":"take@5 play[menu 4 400]@260"} (2878 ms)
+ok   the keyboard: [763,"body",12] (1523 ms)
+ok   its box: {"long":"46@1 602@603 750@1353","frames":5,"said":""} (2985 ms)
+ok   what changes is written down: [366,213] (17 ms)
+ok   إلغاء: {"long":"52@30 324@371 382@753 25@778","frames":42,"said":"take@5 take@6 play[dialog 3 600]@48 rest@796"} (3034 ms)
+ok   what changed: 69990 button.btn[closedialog] @data-press null > 
+   25 div.overlay enter[dialogbg] @data-gone null > 
+   25 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   25 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   48 TOLD {"do":"play","ms":600,"rest":true,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.06666666666666667,0.288],[0.15,0.1361],[0.2333333333333333,0.0405],[0.3333333333333333,0]],"ms":600},{"ground":"#ffffff","shadow":[0,6,18,0.28],"shape":[[310,12,870,348,4,22,4,4]],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170},{"pic":0,"round":[4,22,4,4],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170}]}
+   50 div.overlay enter[dialogbg] @data-gone  > 
+   50 div.overlay enter[dialogbg] @aria-hidden null > true
+   50 div.dialog typ @data-keep dlgin-appreport > null
+   50 textarea.input @data-in appnote > null
+   50 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   50 div.app + -div.overlay enter[dialogbg] (21 ms)
+ok   end report (4210 ms)
