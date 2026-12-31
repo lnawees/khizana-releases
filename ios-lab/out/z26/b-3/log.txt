@@ -58,3 +58,7 @@ ok   ورقي: [19.31 s] {"long":"49@26 64@90 62@152 39@191","frames":77,"said":
 ok   أبيض هادئ: [21.93 s] {"long":"42@21 30@51 45@100 47@1114","frames":80,"said":""} (2655 ms)
 ok   اعتماد: pressed twice [- s] {"long":"","frames":0,"said":""} (2952 ms)
 FAIL الخط: not there: :is(.rtools, .pager) [data-menu="raa"] «»
+FAIL رواية: not there: [data-act="pagelook"][data-v="novel"] «»
+ok   إلغاء: [43.38 s] {"long":"46@25 104@129 72@201","frames":75,"said":"take@4 take@18 play[live 3 240]@130"} (2661 ms)
+ok   back: [46.03 s] {"long":"291@270 268@538 68@606 34@640 51@691 62@753 60@813 250@1063 56@1119","frames":26,"said":"take@8 glide@546"} (2890 ms)
+ok   end reader (4720 ms)
