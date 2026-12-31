@@ -17,3 +17,6 @@ An error was encountered processing the command (domain=NSPOSIXErrorDomain, code
 The operation couldn’t be completed. Host recording is already in progress
 Host recording is already in progress (1811 ms)
 FAIL home › الكتب: not there: main [data-act="allbooks"], .top [data-act="allbooks"], [data-act="allbooks"] «»
+FAIL خزانة: not there: [data-act="bookstab"][data-v="own"] «»
+FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
+FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
