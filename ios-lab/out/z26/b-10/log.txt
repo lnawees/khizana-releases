@@ -15,3 +15,13 @@ ok   the book again: [23.52 s] {"long":"40@12 259@271 573@844 325@1169 34@1206",
 ok   تصفّح الكتاب: [26.87 s] {"long":"44@24 551@575 483@1058 90@1148","frames":20,"said":"take@6 take@302 glide@577 stay@599 rest@1162"} (2949 ms)
 ok   wait (2503 ms)
 ok   end book (8385 ms)
+FAIL before covers: /session/C9234981-A0A9-4D44-AD4B-6033BEA4BCB9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: 9F5BE226-21A9-4E53-97D0-0B22D44EF649 (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   cover 0: {"long":"58@45 196@241 297@538 438@976","frames":30,"said":"take@8 play[was 6 520]@246 stay@447 rest@987"} (2047 ms)
+ok   shut (928 ms)
+ok   cover 1: {"long":"30@16 46@62 67@129 31@160 564@724 38@762","frames":44,"said":"take@1 play[was 6 520]@64 stay@135 rest@770"} (1972 ms)
+ok   shut (1014 ms)
+ok   cover 2: {"long":"30@11 50@61 83@144 114@258 205@463 35@516","frames":62,"said":"take@2 play[was 6 520]@63 stay@169 rest@481"} (2166 ms)
+ok   shut (933 ms)
+ok   end covers (3563 ms)
