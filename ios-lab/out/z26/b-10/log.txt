@@ -66,3 +66,12 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 == moves
 ok   Khizana: [402,778,true,true] (21813 ms)
 FAIL before covers: /session/3FC1BD60-F135-49B9-8359-C23F5215EAE1/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: 8BFC0D00-C33C-4B36-9A3A-878EA621EC24 (screenID: 1, name: LCD)
+Recording started (1808 ms)
+ok   cover 0: {"long":"79@67 160@227 517@744 197@941 69@1010 35@1045","frames":27,"said":"take@20 take@171 play[was 6 520]@758"} (2006 ms)
+ok   shut (987 ms)
+ok   cover 1: {"long":"40@23 51@74 191@265","frames":3,"said":"take@2 play[was 6 520]@76 stay@221 rest@1534"} (2067 ms)
+ok   shut (1132 ms)
+ok   cover 2: {"long":"64@36 80@116 288@404 141@545 36@581 37@794","frames":53,"said":"take@4 take@74 play[was 3 380]@413"} (2101 ms)
+ok   shut (1046 ms)
+ok   end covers (6299 ms)
