@@ -79,3 +79,11 @@ memory: Khizana [3604]: 64-bit    Footprint: 93 MB (16384 bytes per page)     ph
 khizana 069d267 MOT-3: what is sent has its thanks and the keyboard goes, in one movement; on a Mac the cursor comes once the window has; (a trial) the report sent, a book from «التنزيلات»
 == moves
 ok   Khizana: [820,1123,true,true] (17442 ms)
+FAIL before book: /session/7937946B-1778-4343-A0FF-B60020265B80/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1806 ms)
+ok   a book of the library: {"long":"357@26 377@403 247@650 80@730","frames":44,"said":"take@7 take@261 play[was 6 520]@655"} (2863 ms)
+ok   مشاركة: {"long":"39@36 65@101 60@161 34@195","frames":77,"said":"take@4 play[dialog 4 400]@102"} (2559 ms)
+ok   إغلاق: {"long":"62@41 123@164 67@231 35@272","frames":73,"said":"take@5 take@7 play[live 3 240]@164"} (2733 ms)
+ok   the book again: {"long":"44@15 151@166 214@380 86@466 74@540 35@575","frames":55,"said":"take@2 take@135 play[was 6 520]@385"} (2710 ms)
+ok   ✕: {"long":"34@32 61@116 26@142","frames":80,"said":"take@1 take@2 play[live 6 300]@55"} (2604 ms)
