@@ -122,3 +122,10 @@ ok   Khizana: [402,778,true,true] (16713 ms)
 FAIL before newtab: /session/42A2CC74-B97C-4EFF-B08E-43787DBF97ED/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film newtab: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
 Recording started (1829 ms)
+FAIL +: not there: [data-act="winnew"] «»
+FAIL its ✕: not there: [data-act="winclose"] «»
+ok   ⋯: {"long":"396@84 125@209 130@339 45@384 25@784","frames":65,"said":"take@11 play[was 3 520]@218"} (2983 ms)
+ok   beside it: {"long":"29@20 148@177 30@211 77@288","frames":73,"said":"take@3 play[live 3 300]@29"} (2602 ms)
+ok   ⋯ again: {"long":"35@31 151@182 63@245 88@333 27@373 72@445","frames":66,"said":"take@2 take@3 play[was 3 520]@183"} (2611 ms)
+ok   عن خزانة: {"long":"29@6 60@66 105@171 69@240 31@279","frames":74,"said":"take@0 take@12 play[drawer 5 400]@173"} (2806 ms)
+ok   إغلاق: {"long":"39@33 37@70 85@155 33@192","frames":77,"said":"take@1 play[live 3 210]@70"} (2572 ms)
