@@ -23,3 +23,12 @@ ok   ⋯ again: {"long":"31@28 39@67 67@134","frames":80,"said":"take@1 play[was
 ok   عن خزانة: {"long":"69@68 103@171","frames":77,"said":"take@4 fade@173"} (2655 ms)
 ok   إغلاق: {"long":"35@16 48@64 131@195 27@238","frames":74,"said":"take@5 take@5 play[live 3 240]@64"} (2575 ms)
 ok   end newtab (3685 ms)
+FAIL before tools: /session/F50709DC-8D5D-4AC8-88D4-78B8E3AF973F/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film tools: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   home › الأدعية: {"long":"123@46 186@232 145@377 116@493 157@650","frames":48,"said":"take@240 glide@495"} (2787 ms)
+ok   a page of it: {"long":"53@54 53@107 46@153 33@198","frames":79,"said":"take@9 take@15 glide@109"} (2616 ms)
+ok   another in it: {"long":"47@16 50@66","frames":81,"said":"take@1 fade@70"} (2643 ms)
+ok   back: {"long":"55@33 172@205 65@270","frames":71,"said":"take@2 glide@206"} (2663 ms)
+ok   back: {"long":"146@125 221@346 29@375 44@419","frames":63,"said":"take@0 glide@375"} (2593 ms)
+ok   home: {"long":"31@10","frames":85,"said":"take@2 drop@22 take@27 drop@50"} (2550 ms)
