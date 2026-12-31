@@ -153,3 +153,12 @@ ok   تابع القراءة: [30.36 s] {"long":"138@135 69@204 33@254","frames"
 ok   wait (1501 ms)
 ok   back: [34.38 s] {"long":"199@178 146@324 61@399 25@424 25@854","frames":64,"said":"take@2 play[live 3 400]@339 take@837 drop@862"} (2563 ms)
 ok   end downloads (4720 ms)
+FAIL before steps: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film steps: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
+Recording started (1808 ms)
+ok   مصحف القراءات: [1.93 s] {"long":"72@38 98@136 68@286 54@487 122@627 580@1207 167@1374","frames":24,"said":"take@566 glide@1209 take@1775 fade@1852"} (3355 ms)
+ok   متابعة: [5.30 s] {"long":"161@141 25@166 55@234 29@263","frames":73,"said":"take@2 glide@179"} (2683 ms)
+ok   wait (1503 ms)
+ok   back: [9.44 s] {"long":"99@97 199@296 68@369 30@417","frames":66,"said":"take@0 glide@302"} (2667 ms)
+ok   home (1230 ms)
+ok   شرح الكفاية: [13.32 s] {"long":"30@27 31@525 61@608 30@642 32@1310 36@1346","frames":80,"said":"take@507 glide@548 take@1289 fade@1351"} (2616 ms)
