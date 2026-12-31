@@ -62,3 +62,4 @@ FAIL رواية: not there: [data-act="pagelook"][data-v="novel"] «»
 ok   إلغاء: [43.38 s] {"long":"46@25 104@129 72@201","frames":75,"said":"take@4 take@18 play[live 3 240]@130"} (2661 ms)
 ok   back: [46.03 s] {"long":"291@270 268@538 68@606 34@640 51@691 62@753 60@813 250@1063 56@1119","frames":26,"said":"take@8 glide@546"} (2890 ms)
 ok   end reader (4720 ms)
+FAIL before way: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
