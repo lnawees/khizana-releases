@@ -91,3 +91,6 @@ memory: Khizana [66543]: 64-bit    Footprint: 114 MB (16384 bytes per page)     
 khizana c42f39b On an iPhone and an iPad a note at the foot goes with its page (MOT-4, MOT-10)
 == moves
 ok   Khizana: [1180,763,true,true] (16911 ms)
+FAIL before books: /session/194A2D89-C26A-427C-ACED-F3A5D62E345C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film books: Note: No display specified. Defaulting to display: F48742C7-A06B-4A4D-96E4-D319CF9CA318 (screenID: 1, name: LCD)
+Recording started (1809 ms)
