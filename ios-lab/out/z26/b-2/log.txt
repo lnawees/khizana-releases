@@ -103,3 +103,7 @@ Recording started (1806 ms)
 ok   night: [2.19 s] {"long":"200@191 525@716 294@1010","frames":26,"said":"take@12 take@27 open@716"} (3138 ms)
 ok   day: [5.10 s] {"long":"60@40 228@268 243@511","frames":57,"said":"take@1 take@2 open@268"} (2600 ms)
 ok   end night (2389 ms)
+FAIL before report: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1839 ms)
+ok   ⋯: [1.72 s] {"long":"125@123 150@273 252@525","frames":56,"said":"take@14 play[was 2 520]@275"} (3212 ms)
