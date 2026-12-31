@@ -43,3 +43,6 @@ FAIL إغلاق: not there: .dialog button «إغلاق»
 FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
 FAIL ✕: not there: .bookdlg [data-act="closedialog"], .bookdlg .dlgx, .bookdlg [aria-label="إغلاق"] «»
 FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
+FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
+ok   wait (2502 ms)
+ok   end book (3898 ms)
