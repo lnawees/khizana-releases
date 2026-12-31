@@ -101,3 +101,31 @@ ok   home: [21.07 s] {"long":"209@184 312@496 79@575 68@643 25@668 45@1203","fra
 ok   تابع القراءة: [23.91 s] {"long":"354@348 174@522 40@562 159@721 32@876 34@910 114@1024","frames":35,"said":"take@2 glide@527"} (2895 ms)
 ok   wait (1500 ms)
 ok   back: [28.32 s] {"long":"389@362 319@681 106@787 28@815 25@888 25@970","frames":36,"said":"take@5 glide@686"} (3111 ms)
+ok   end downloads (9326 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios wbar has-rail ptr-top"] (2191 ms)
+12 failed
+memory: Khizana [53716]: 64-bit    Footprint: 112 MB (16384 bytes per page)     phys_footprint: 112 MB     phys_footprint_peak: 141 MB com.apple.WebKit.WebContent [53747]: 64-bit    Footprint: 162 MB (16384 bytes per page) 
+01:43:48.252 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:17.063 ["resize","820x811"]
+01:44:20.799 ["resize","820x1123"]
+01:44:23.567 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:41.252 ["resize","1180x763"]
+01:55:08.484 ["resize","1180x366"]
+01:55:11.300 ["resize","1180x763"]
+01:56:02.878 ["resize","1180x366"]
+01:56:07.868 ["resize","1180x763"]
+01:59:16.184 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:59:22.803 ["resize","820x1123"]
+02:09:33.942 ["resize","820x811"]
+02:09:35.397 ["resize","820x1123"]
+02:10:26.898 ["resize","820x811"]
+02:10:32.670 ["resize","820x1123"]
+02:14:13.107 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:14:20.668 ["resize","1180x763"]
+02:55:53.606 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:02:27.009 ["resize","820x811"]
+03:02:29.694 ["resize","820x1123"]
+03:03:18.617 ["resize","820x811"]
+03:03:23.872 ["resize","820x1123"]
+khizana b95a893 A phone's sheet and the keyboard go together, all the way (MOT-3, PLAT-17)
+== moves
