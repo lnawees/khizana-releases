@@ -30,3 +30,26 @@ FAIL رواية: not there: [data-act="pagelook"][data-v="novel"] «»
 ok   إلغاء: {"long":"42@13 230@243 81@338 32@375","frames":67,"said":"take@4 take@171 play[live 3 340]@257"} (2847 ms)
 ok   back: {"long":"475@451 235@686 54@740 31@783 47@964 336@1300 50@1350","frames":19,"said":"take@6 play[live 3 400]@698"} (3449 ms)
 ok   end reader (7055 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios phone leaf"] (1740 ms)
+5 failed
+memory: Khizana [78067]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 115 MB com.apple.WebKit.WebContent [78074]: 64-bit    Footprint: 158 MB (16384 bytes per page) 
+00:24:51.732 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:25:01.274 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:28:59.048 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:33:11.311 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:33:18.707 ["resize","402x504"]
+00:33:20.161 ["resize","402x778"]
+00:43:13.502 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:43:33.033 ["resize","402x504"]
+00:43:37.259 ["resize","402x778"]
+00:43:40.927 ["resize","402x504"]
+00:43:44.596 ["resize","402x778"]
+00:43:47.783 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:44:01.966 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:46:47.293 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:50:28.541 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:52:32.507 ["resize","402x504"]
+00:52:34.869 ["resize","402x778"]
+00:53:22.506 ["resize","402x504"]
+00:53:27.024 ["resize","402x778"]
+01:12:06.549 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
