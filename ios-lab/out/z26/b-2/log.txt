@@ -25,3 +25,7 @@ FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawe
 FAIL عن خزانة: not there: [data-act="about"] «»
 ok   إغلاق: [28.29 s] {"long":"88@64 87@151 86@237 25@262","frames":72,"said":"take@3 take@5 play[live 6 300]@152"} (2753 ms)
 ok   end newtab (3699 ms)
+FAIL before tools: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film tools: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   home › الأدعية: [2.06 s] {"long":"96@20 200@220 27@257 87@344 150@494 301@795 29@824 25@1348","frames":43,"said":"take@272 glide@495"} (2893 ms)
