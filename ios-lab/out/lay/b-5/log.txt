@@ -1,3 +1,6 @@
 fad00f7 FIT-6, NET-17, USE-5: the foot of a page measured by the covers themselves; a book just downloaded can't be chosen again; «متابعة» in sight on a phone's side
 == sides
 ok   the app: touchsel android ios has-rail wbar ptr-top (14966 ms)
+ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""} (10720 ms)
+ok   two books chosen in «الكتب» and downloaded, landscape: {"chosen":2,"bar":false,"toast":"تتنزّل كتابان\n٢٥٪ · اكتمل ١\nالتنزيلات\n\n","downloads":"١"} (9567 ms)
+ok   until they are here: 1 s, 4 books (1170 ms)
