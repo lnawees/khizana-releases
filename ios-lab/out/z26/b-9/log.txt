@@ -83,3 +83,7 @@ ok   end thanks (4836 ms)
 FAIL before downloads: /session/292B32A3-DDC7-491B-9CFB-1AE5E59E3720/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film downloads: Note: No display specified. Defaulting to display: D557DC73-80E3-4BCD-9B0C-342856DBA667 (screenID: 1, name: LCD)
 Recording started (1836 ms)
+FAIL a book: not there: main [data-act="homeklib"] «المنهج»
+FAIL نزّل: not there: .dialog [data-act="netaddall"], .dialog [data-act="netadd"], .dialog [data-act="netget"] «»
+ok   it comes: ["المنهج في علم الأصول","وجود الله بين العلم والمنهج العلمي"] (1808 ms)
+FAIL التنزيلات: not there: [data-act="downloads"] «»
