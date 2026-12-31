@@ -174,3 +174,12 @@ ok   the book again: [16.58 s] {"long":"78@28 229@257 325@582 200@782","frames":
 ok   تصفّح الكتاب: [19.50 s] {"long":"37@18 206@224","frames":64,"said":"take@4 fade@224 take@1261 glide@1560"} (2663 ms)
 ok   wait (2502 ms)
 ok   end book (5799 ms)
+FAIL before reader: /session/6B75E60B-89D3-44B8-A95E-9308C4E0CEDA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film reader: Note: No display specified. Defaulting to display: BDE0252E-A340-479D-880E-B19ED4A67AD4 (screenID: 1, name: LCD)
+Recording started (1807 ms)
+ok   a book: [1.96 s] {"long":"97@61 285@346 403@749 326@1075 31@1106 25@1131","frames":23,"said":"take@6 take@214 play[was 3 400]@752"} (3244 ms)
+ok   تصفّح الكتاب: [5.11 s] {"long":"39@18 189@207 163@381 154@535 33@568 29@597","frames":55,"said":"take@3 fade@208 take@229 glide@536"} (2777 ms)
+ok   wait (3501 ms)
+ok   الفهرس: [11.45 s] {"long":"58@56 123@179 113@292","frames":70,"said":"take@5 play[was 3 520]@183"} (2835 ms)
+ok   beside it: [14.26 s] {"long":"78@73 67@146 32@195","frames":78,"said":"take@1 play[live 3 300]@79"} (2752 ms)
+ok   الخط: [17.04 s] {"long":"51@30 45@75 104@179 33@212","frames":76,"said":"take@1 play[was 2 520]@77"} (2713 ms)
