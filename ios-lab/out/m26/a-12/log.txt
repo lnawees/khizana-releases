@@ -91,3 +91,6 @@ ok   the book again: {"long":"51@27 98@125 111@236 464@700 125@825","frames":40,
 ok   تصفّح الكتاب: {"long":"37@16 115@131 208@453 148@601 121@722 25@747 36@783 30@813 41@870 30@959 27@1042","frames":52,"said":"take@4 fade@131 take@256 glide@604"} (2642 ms)
 ok   wait (2502 ms)
 ok   end book (4551 ms)
+FAIL before reader: /session/7937946B-1778-4343-A0FF-B60020265B80/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film reader: Note: No display specified. Defaulting to display: CE1D62DF-0528-43FA-99D8-A906D74ED318 (screenID: 1, name: LCD)
+Recording started (1808 ms)
