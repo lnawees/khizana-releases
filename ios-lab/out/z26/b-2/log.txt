@@ -90,3 +90,7 @@ ok   shut (987 ms)
 ok   cover 2: {"long":"26@11 53@64 194@258 87@345 32@385","frames":66,"said":"take@1 take@45 play[was 6 520]@261"} (1992 ms)
 ok   shut (1188 ms)
 ok   end covers (6003 ms)
+FAIL before resume: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film resume: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1813 ms)
+FAIL تابع القراءة: not there: main [data-act="open"] «تابع»
