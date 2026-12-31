@@ -133,3 +133,7 @@ ok   أرسل: [11.66 s] {"long":"46@25 25@157 42@656 387@1043","frames":38,"sai
 ok   the thanks: [1123,"شكراً لك، وصل تبليغكحسناً"] (916 ms)
 ok   حسناً: [16.81 s] {"long":"45@25 56@81 83@164 30@203","frames":77,"said":"take@2 take@4 play[live 3 240]@83"} (2765 ms)
 ok   end thanks (5867 ms)
+FAIL before downloads: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film downloads: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1807 ms)
+ok   a book: [2.23 s] {"long":"43@37 435@472 197@669 62@731 30@854 39@916","frames":43,"said":"take@6 take@173 play[was 6 520]@474"} (3190 ms)
