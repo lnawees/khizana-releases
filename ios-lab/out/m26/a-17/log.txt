@@ -5,3 +5,10 @@ khizana d2641b2 MOT-3, MOT-4, MOT-5, MOT-10, WIN-21, RDR-30: the rules say what 
 ok   Khizana: [402,778,true,true] (19385 ms)
 FAIL before books: /session/55E84A10-F755-4D20-B055-CE757B91E921/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film books: Note: No display specified. Defaulting to display: 912B96F7-0F14-45AE-B333-A10CEC1D8383 (screenID: 1, name: LCD) (1851 ms)
+FAIL home › الكتب: not there: main [data-act="allbooks"], .top [data-act="allbooks"], [data-act="allbooks"] «»
+ok   خزانة: {"long":"52@32 90@153 78@231 122@353 124@477 65@542 57@599","frames":57,"said":"take@95 glide@232"} (2851 ms)
+ok   التقريرات: {"long":"26@3 84@111 120@231 71@302 48@350 80@430 90@520 28@556 35@595 47@677 46@758 44@802 69@913 31@989 25@1018 27@1045","frames":54,"said":"take@45 glide@231"} (2945 ms)
+ok   كل الكتب: {"long":"59@3 121@233 295@528 190@718 82@800 29@1038","frames":47,"said":"take@125 glide@532"} (2779 ms)
+ok   several books: {"long":"100@87 239@326 57@392 104@609","frames":59,"said":"take@5 fade@326"} (2745 ms)
+ok   no more: {"long":"90@66 242@308 46@372 57@552","frames":64,"said":"take@3 fade@308"} (2962 ms)
+ok   back: {"long":"200@160 366@526 164@690","frames":46,"said":"take@3 glide@530"} (2718 ms)
