@@ -2,3 +2,15 @@
  1:01  up  1:08, 1 user, load averages: 88.95 128.89 197.70
 == taps
 ok   the app: touchsel fixed android ios leaf wbar bover mbars (67970 ms)
+     done in 1964 (the tap took 975): pointerdown +765 late 95, touchstart +779 late 109, touchend +797 late 60, click +1746; at 32,651,188,695
+     done in 1163 (the tap took 997): pointerdown +769, touchstart +772 late 31, touchend +832, click +844; at 32,651,188,695
+     done in 819 (the tap took 649): pointerdown +352, touchstart +352, touchend +413, click +421; at 32,651,188,695
+     done in 974 (the tap took 808): pointerdown +530, touchstart +532, touchend +605, click +610; at 32,651,188,695
+     done in 938 (the tap took 753): pointerdown +458, touchstart +459, touchend +537, click +541; at 32,651,188,695
+ok   upright: 5 of 5 heard (12797 ms)
+     done in 933 (the tap took 754): pointerdown +474, touchstart +475, touchend +527, click +539; at 212,647,369,691
+     done in 925 (the tap took 749): pointerdown +476, touchstart +477, touchend +537, click +540; at 212,647,369,691
+     done in 917 (the tap took 694): pointerdown +412, touchstart +413, touchend +476, click +481; at 212,647,369,691
+     done in 949 (the tap took 761): pointerdown +497, touchstart +508 late 34, touchend +555, click +565; at 212,647,369,691
+     done in 826 (the tap took 657): pointerdown +360, touchstart +361, touchend +426, click +431; at 212,647,369,691
+ok   on its side: 5 of 5 heard (11081 ms)
