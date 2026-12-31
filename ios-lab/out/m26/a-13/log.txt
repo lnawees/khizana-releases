@@ -13,3 +13,6 @@ FAIL خزانة: not there: [data-act="bookstab"][data-v="own"] «»
 FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
 FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
 FAIL several books: not there: [data-act="netpickon"] «»
+FAIL no more: not there: [data-act="netpickoff"], [data-act="netpickon"] «»
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end books (3259 ms)
