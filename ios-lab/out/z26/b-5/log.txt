@@ -144,3 +144,11 @@ Recording started (1843 ms)
 ok   a book: [2.55 s] {"long":"276@145 182@327 113@440 283@723","frames":45,"said":"take@7 take@105 play[was 6 520]@330"} (3156 ms)
 ok   نزّل: [5.24 s] {"long":"28@3 81@174 50@224 86@310 39@448","frames":75,"said":"take@106 take@108 play[live 6 300]@225"} (2868 ms)
 ok   it comes: ["المنهج في علم الأصول"] (1597 ms)
+FAIL التنزيلات: not there: [data-act="downloads"] «»
+ok   the book there: [16.79 s] {"long":"29@4 354@358 164@522 26@548 26@574","frames":54,"said":"take@74 glide@523"} (2624 ms)
+ok   wait (1508 ms)
+ok   back: [20.89 s] {"long":"213@191 215@406 32@438 93@531 64@595 56@651","frames":51,"said":"take@1 play[live 3 400]@439"} (2527 ms)
+FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [data-act="drhome"], [data-act="back"] «»
+ok   تابع القراءة: [30.36 s] {"long":"138@135 69@204 33@254","frames":74,"said":"take@3 glide@204"} (2550 ms)
+ok   wait (1501 ms)
+ok   back: [34.38 s] {"long":"199@178 146@324 61@399 25@424 25@854","frames":64,"said":"take@2 play[live 3 400]@339 take@837 drop@862"} (2563 ms)
