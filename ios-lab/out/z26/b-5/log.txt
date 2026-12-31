@@ -104,3 +104,5 @@ FAIL before night: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no suc
 ok   film night: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
 Recording started (1818 ms)
 FAIL night: not there: .top [data-act="night"], [data-act="night"] «»
+FAIL day: not there: .top [data-act="night"], [data-act="night"] «»
+ok   end night (2440 ms)
