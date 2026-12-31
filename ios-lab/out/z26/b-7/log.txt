@@ -75,3 +75,25 @@ ok   the book there: [12.36 s] {"long":"26@-2 26@69 149@237 75@312 29@354 29@502
 ok   wait (1500 ms)
 ok   back: [16.40 s] {"long":"35@32 38@70 65@135 33@177","frames":79,"said":"take@2 play[live 3 400]@72"} (2549 ms)
 FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [data-act="drhome"], [data-act="back"] «»
+FAIL تابع القراءة: not there: main [data-act="open"] «تابع»
+ok   wait (1515 ms)
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end downloads (4877 ms)
+ok   how it stands: ["downloads","touchsel paper-soft android ios phone leaf"] (551 ms)
+10 failed
+memory: Khizana [21741]: 64-bit    Footprint: 106 MB (16384 bytes per page)     phys_footprint: 106 MB     phys_footprint_peak: 126 MB com.apple.WebKit.WebContent [21754]: 64-bit    Footprint: 137 MB (16384 bytes per page) 
+02:30:58.133 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:18.237 ["resize","402x504"]
+02:31:21.019 ["resize","402x778"]
+02:31:25.306 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:25.882 ["warn","[TAURI] Couldn't find callback id 663527414. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:25.883 ["warn","[TAURI] Couldn't find callback id 1278757808. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:43:59.721 ["resize","402x504"]
+02:44:02.398 ["resize","402x778"]
+02:44:51.594 ["resize","402x504"]
+02:44:56.469 ["resize","402x778"]
+03:21:36.947 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:25:21.582 ["resize","402x504"]
+03:25:24.561 ["resize","402x778"]
+03:26:12.957 ["resize","402x504"]
+03:26:17.539 ["resize","402x778"]
