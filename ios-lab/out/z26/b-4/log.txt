@@ -13,3 +13,12 @@ ok   several books: [15.16 s] {"long":"68@42 175@217 47@271 60@450","frames":70,
 ok   no more: [17.75 s] {"long":"60@38 156@194 31@409","frames":75,"said":"take@2 fade@194"} (2608 ms)
 ok   back: [20.35 s] {"long":"151@131 192@323 47@370 41@426 26@452 33@495 42@577 25@779","frames":62,"said":"take@2 glide@326"} (2656 ms)
 ok   end books (6177 ms)
+FAIL before tools: /session/78EC9842-29E3-4B02-B361-4B63D36A9D77/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film tools: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1824 ms)
+ok   home › الأدعية: [2.01 s] {"long":"117@14 191@205 55@309 220@529 93@641 32@689 26@715 27@1015 27@1331","frames":54,"said":"take@265 glide@548"} (2898 ms)
+ok   a page of it: [4.86 s] {"long":"59@51 51@102 71@173 34@207","frames":75,"said":"take@8 take@13 glide@102"} (2690 ms)
+ok   another in it: [7.52 s] {"long":"31@28 31@76","frames":83,"said":"take@3 fade@45"} (2572 ms)
+ok   back: [10.09 s] {"long":"40@16 104@120 66@186","frames":76,"said":"take@2 glide@121"} (2585 ms)
+ok   back: [12.70 s] {"long":"196@177 258@435 38@473 68@541 33@581 31@718 35@868 28@1191","frames":54,"said":"take@0 glide@474"} (2744 ms)
+ok   home: [15.40 s] {"long":"29@9 44@83","frames":83,"said":"take@2 drop@23 take@27 drop@83"} (2595 ms)
