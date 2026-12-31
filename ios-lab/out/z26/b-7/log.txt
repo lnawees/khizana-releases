@@ -40,3 +40,16 @@ ok   الإبلاغ: [9.70 s] {"long":"59@24 67@91 56@147","frames":79,"said":"t
 ok   the keyboard: [778,"body",411.5] (1533 ms)
 ok   its box: [13.83 s] {"long":"40@2 847@849 298@1147 93@1247","frames":15,"said":""} (3518 ms)
 ok   what changes is written down: [504,1489] (14 ms)
+ok   إلغاء: [17.37 s] {"long":"31@8 48@56 483@539 424@963","frames":30,"said":"take@2 play[live 3 340]@57 stay@62 rest@994"} (2925 ms)
+ok   what changed: 231856 button.btn[closedialog] @data-press null > 
+   6 div.overlay[dialogbg] @data-gone null > 
+   6 div.overlay[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   6 div.overlay[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   57 TOLD {"do":"play","ms":340,"rest":false,"base":"","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.17647058823529413,0.288],[0.39705882352941174,0.1361],[0.6176470588235293,0.0405],[0.8823529411764706,0]],"ms":340},{"ground":"#ffffff","shadow":[0,24,60,0.3],"shape":[[0,133.5,402,584,4,22,0,0]],"t":[[1,0,0],[1,0,93.7],[1,0,210.6],[1,0,361],[1,0,493.1],[1,0,562.2],[1,0,600.5],[1,0,624.8],[1,0,641.5],[1,0,653.6],[1,0,662.5],[1,0,669.1],[1,0,674.1],[1,0,677.8],[1,0,680.5],[1,0,682.4],[1,0,683.6],[1,0,684.3],[1,0,684.5]],"ms":300},{"pic":0,"round":[4,22,0,0],"t":[[1,0,0],[1,0,93.7],[1,0,210.6],[1,0,361],[1,0,493.1],[1,0,562.2],[1,0,600.5],[1,0,624.8],[1,0,641.5],[1,0,653.6],[1,0,662.5],[1,0,66
+   71 div.overlay[dialogbg] @data-gone  > 
+   71 div.overlay[dialogbg] @aria-hidden null > true
+   71 div.dialog typ @data-keep dlgin-appreport > null
+   71 textarea.input @data-in appnote > null
+   71 div.overlay[dialogbg] @data-keep dlg-appreport > null
+   71 div.app + -div.overlay[dialogbg] (42 ms)
+ok   end report (3812 ms)
