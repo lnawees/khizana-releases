@@ -65,3 +65,13 @@ ok   the thanks: [778,"شكراً لك، وصل تبليغكحسناً"] (923 ms
 ok   حسناً: [15.45 s] {"long":"27@3 109@133","frames":79,"said":"take@1 play[live 3 340]@25 stay@25 rest@176"} (2543 ms)
 ok   end thanks (3514 ms)
 FAIL before downloads: /session/CC42D69E-0207-4A41-AE8D-A78099CDBD60/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film downloads: Note: No display specified. Defaulting to display: 3C36E89F-47E0-4493-A24A-1B2B8B69D19E (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   a book: [2.33 s] {"long":"72@57 329@386 196@582 147@729 51@1298","frames":43,"said":"take@10 take@177 play[was 6 520]@586"} (3012 ms)
+ok   نزّل: [5.12 s] {"long":"83@106 81@187 82@269 25@368","frames":73,"said":"take@42 take@43 take@84 play[live 6 300]@187"} (2772 ms)
+ok   it comes: ["المنهج في علم الأصول"] (1779 ms)
+ok   التنزيلات: [9.70 s] {"long":"100@76 83@159 39@198 112@310 29@344 47@1106","frames":68,"said":"take@8 glide@199"} (2726 ms)
+ok   the book there: [12.36 s] {"long":"26@-2 26@69 149@237 75@312 29@354 29@502 36@590","frames":73,"said":"take@104 glide@312"} (2572 ms)
+ok   wait (1500 ms)
+ok   back: [16.40 s] {"long":"35@32 38@70 65@135 33@177","frames":79,"said":"take@2 play[live 3 400]@72"} (2549 ms)
+FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [data-act="drhome"], [data-act="back"] «»
