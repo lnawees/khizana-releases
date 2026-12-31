@@ -4,3 +4,6 @@ ok   the app: touchsel fixed android ios leaf wbar bover mbars (17166 ms)
 ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""} (13255 ms)
 ok   two books chosen in «الكتب» and downloaded, landscape: {"chosen":2,"bar":false,"toast":"","downloads":""} (10689 ms)
 FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
+FAIL home: upright: 1198 px more are below the screen and nothing at its foot shows it (820x1123, 1180x763; 15 buttons in the bars)
+ok   mybooks: 820x1123, 1180x763; 15 buttons in the bars (9854 ms)
+ok   klib: 820x1123, 1180x763; 16 buttons in the bars (12296 ms)
