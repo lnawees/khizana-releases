@@ -15,3 +15,10 @@ ok   no more: [18.02 s] {"long":"34@33 200@233 48@461","frames":72,"said":"take@
 ok   back: [20.70 s] {"long":"165@143 188@331 119@450 27@477","frames":59,"said":"take@2 glide@333"} (2678 ms)
 ok   end books (7626 ms)
 FAIL before newtab: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film newtab: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1808 ms)
+ok   +: [2.07 s] {"long":"194@180 127@307 30@337 194@531 25@556 29@620 41@727 65@792","frames":50,"said":"take@25 glide@340"} (2971 ms)
+ok   its ✕: [4.96 s] {"long":"32@11 29@40","frames":84,"said":""} (2589 ms)
+ok   ⋯: [7.57 s] {"long":"52@28 36@64 82@146","frames":78,"said":"take@2 play[was 2 520]@70"} (2583 ms)
+ok   beside it: [10.13 s] {"long":"63@33 115@148 162@310 407@717 148@865","frames":37,"said":"take@3 play[menu 4 400]@155"} (2674 ms)
+FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
