@@ -40,3 +40,6 @@ Recording started (1810 ms)
 FAIL a book of the library: not there: main [data-act="homeklib"] «المنهج»
 FAIL مشاركة: not there: .bookdlg button «مشاركة»
 FAIL إغلاق: not there: .dialog button «إغلاق»
+FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
+FAIL ✕: not there: .bookdlg [data-act="closedialog"], .bookdlg .dlgx, .bookdlg [aria-label="إغلاق"] «»
+FAIL the book again: not there: main [data-act="homeklib"] «المنهج»
