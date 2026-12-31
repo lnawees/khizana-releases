@@ -214,3 +214,47 @@ Recording started (1810 ms)
 ok   ⋯: [1.92 s] {"long":"66@45 65@110 49@159 29@195","frames":77,"said":"take@3 play[was 2 520]@111"} (2649 ms)
 ok   الإبلاغ: [4.52 s] {"long":"45@26 83@109 63@172 37@219","frames":76,"said":"take@2 play[menu 4 400]@111"} (2616 ms)
 ok   the keyboard: [763,"body",12] (1523 ms)
+ok   its box: [8.70 s] {"long":"32@2 835@837 554@1391","frames":3,"said":""} (3460 ms)
+ok   what changes is written down: [366,1660] (33 ms)
+ok   إلغاء: [12.19 s] {"long":"36@14 317@349 439@788","frames":41,"said":"take@2 take@3 play[dialog 3 600]@32 rest@812"} (2979 ms)
+ok   what changed: 525390 button.btn[closedialog] @data-press null > 
+   11 div.overlay[dialogbg] @data-gone null > 
+   11 div.overlay[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   11 div.overlay[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   32 TOLD {"do":"play","ms":600,"rest":true,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.06666666666666667,0.288],[0.15,0.1361],[0.2333333333333333,0.0405],[0.3333333333333333,0]],"ms":600},{"ground":"#ffffff","shadow":[0,6,18,0.28],"shape":[[310,12,870,348,4,22,4,4]],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170},{"pic":0,"round":[4,22,4,4],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170}]}
+   38 div.overlay[dialogbg] @data-gone  > 
+   38 div.overlay[dialogbg] @aria-hidden null > true
+   38 div.dialog typ @data-keep dlgin-appreport > null
+   38 textarea.input @data-in appnote > null
+   38 div.overlay[dialogbg] @data-keep dlg-appreport > null
+   38 div.app + -div.overlay[dialogbg] (13 ms)
+ok   end report (4732 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios wbar has-rail ptr-top"] (2602 ms)
+14 failed
+memory: Khizana [79161]: 64-bit    Footprint: 123 MB (16384 bytes per page)     phys_footprint: 123 MB     phys_footprint_peak: 138 MB com.apple.WebKit.WebContent [79187]: 64-bit    Footprint: 157 MB (16384 bytes per page) 
+01:43:48.252 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:17.063 ["resize","820x811"]
+01:44:20.799 ["resize","820x1123"]
+01:44:23.567 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:44:41.252 ["resize","1180x763"]
+01:55:08.484 ["resize","1180x366"]
+01:55:11.300 ["resize","1180x763"]
+01:56:02.878 ["resize","1180x366"]
+01:56:07.868 ["resize","1180x763"]
+01:59:16.184 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:59:22.803 ["resize","820x1123"]
+02:09:33.942 ["resize","820x811"]
+02:09:35.397 ["resize","820x1123"]
+02:10:26.898 ["resize","820x811"]
+02:10:32.670 ["resize","820x1123"]
+02:14:13.107 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+02:14:20.668 ["resize","1180x763"]
+02:55:53.606 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:02:27.009 ["resize","820x811"]
+03:02:29.694 ["resize","820x1123"]
+03:03:18.617 ["resize","820x811"]
+03:03:23.872 ["resize","820x1123"]
+03:05:08.868 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+03:05:20.224 ["resize","1180x763"]
+03:13:50.188 ["resize","1180x366"]
+03:13:52.710 ["resize","1180x763"]
