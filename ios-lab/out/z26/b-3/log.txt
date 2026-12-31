@@ -52,3 +52,9 @@ ok   a book: [1.94 s] {"long":"69@35 198@233 1016@1249","frames":3,"said":"take@
 ok   تصفّح الكتاب: [5.38 s] {"long":"52@25 333@358 241@599 31@630 37@667","frames":49,"said":"take@2 take@116 glide@602"} (2657 ms)
 ok   wait (3504 ms)
 ok   الفهرس: [11.56 s] {"long":"136@110 106@216 81@297","frames":69,"said":"take@9 play[was 3 520]@218"} (2672 ms)
+ok   beside it: [14.19 s] {"long":"37@33 74@118 29@147","frames":80,"said":"take@1 play[live 3 300]@44"} (2557 ms)
+ok   الخط: [16.72 s] {"long":"40@20 34@54 57@111 26@146","frames":80,"said":"take@0 play[was 2 520]@56"} (2548 ms)
+ok   ورقي: [19.31 s] {"long":"49@26 64@90 62@152 39@191","frames":77,"said":"take@4 play[menu 4 400]@91"} (2660 ms)
+ok   أبيض هادئ: [21.93 s] {"long":"42@21 30@51 45@100 47@1114","frames":80,"said":""} (2655 ms)
+ok   اعتماد: pressed twice [- s] {"long":"","frames":0,"said":""} (2952 ms)
+FAIL الخط: not there: :is(.rtools, .pager) [data-menu="raa"] «»
