@@ -75,3 +75,6 @@ ok   shut (1132 ms)
 ok   cover 2: {"long":"64@36 80@116 288@404 141@545 36@581 37@794","frames":53,"said":"take@4 take@74 play[was 3 380]@413"} (2101 ms)
 ok   shut (1046 ms)
 ok   end covers (6299 ms)
+FAIL before thanks: /session/3FC1BD60-F135-49B9-8359-C23F5215EAE1/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film thanks: Note: No display specified. Defaulting to display: 8BFC0D00-C33C-4B36-9A3A-878EA621EC24 (screenID: 1, name: LCD)
+Recording started (1805 ms)
