@@ -17,3 +17,6 @@ ok   several books: [18.08 s] {"long":"180@137 223@360 61@429 37@543 82@625","fr
 ok   no more: [20.77 s] {"long":"110@99 145@244 54@485 26@1288","frames":70,"said":"take@3 fade@245"} (2778 ms)
 ok   back: [23.49 s] {"long":"179@156 335@491 106@597 44@641 77@718 66@784 26@838 26@885","frames":44,"said":"take@3 glide@492"} (2852 ms)
 ok   end books (7684 ms)
+FAIL before newtab: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film newtab: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
+Recording started (1834 ms)
