@@ -67,3 +67,10 @@ ok   رواية: [30.15 s] {"long":"48@21 531@552 565@1117 95@1212","frames":15,
 ok   إلغاء: [33.06 s] {"long":"33@9 31@40 98@138 25@177","frames":78,"said":"take@2 play[live 3 340]@40"} (2697 ms)
 ok   back: [35.73 s] {"long":"465@438 216@654 63@717 49@781 292@1214 25@1239","frames":26,"said":"take@9 play[live 3 400]@657"} (2797 ms)
 ok   end reader (9497 ms)
+FAIL before way: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film way: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   الأدعية: [1.85 s] {"long":"330@284 116@400 68@468 31@499 27@528 26@871","frames":58,"said":"take@245 glide@400"} (2812 ms)
+ok   a page: [4.57 s] {"long":"34@13 33@46 64@110 36@151","frames":80,"said":"take@0 glide@47"} (2559 ms)
+ok   back: [7.10 s] {"long":"34@49 49@98 28@129 30@1043","frames":82,"said":"take@2 glide@50"} (2529 ms)
+ok   a page: [9.65 s] {"long":"39@21 64@105 33@143","frames":80,"said":"take@1 glide@42"} (2549 ms)
