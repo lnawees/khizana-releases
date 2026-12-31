@@ -3,3 +3,4 @@ bdec02f FIT-6, LIB-23, PLAT-17: a cover is cut by the foot wherever more is belo
 ok   the app: touchsel fixed android ios leaf wbar bover mbars (17166 ms)
 ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""} (13255 ms)
 ok   two books chosen in «الكتب» and downloaded, landscape: {"chosen":2,"bar":false,"toast":"","downloads":""} (10689 ms)
+FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
