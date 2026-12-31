@@ -14,3 +14,4 @@ ok   several books: [14.96 s] {"long":"98@68 219@287 64@365 63@532","frames":64,
 ok   no more: [18.02 s] {"long":"34@33 200@233 48@461","frames":72,"said":"take@2 fade@234"} (2678 ms)
 ok   back: [20.70 s] {"long":"165@143 188@331 119@450 27@477","frames":59,"said":"take@2 glide@333"} (2678 ms)
 ok   end books (7626 ms)
+FAIL before newtab: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
