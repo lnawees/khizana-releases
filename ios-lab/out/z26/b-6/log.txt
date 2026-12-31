@@ -208,3 +208,9 @@ ok   تابع القراءة: [2.13 s] {"long":"34@5 26@31 222@278 139@417 25@45
 ok   wait (1505 ms)
 ok   back: [6.20 s] {"long":"264@245 278@523 66@589 29@618 35@814 34@879 43@1156","frames":49,"said":"take@1 take@245 play[was 2 520]@524"} (3048 ms)
 ok   end resume (3455 ms)
+FAIL before report: /session/6B75E60B-89D3-44B8-A95E-9308C4E0CEDA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: BDE0252E-A340-479D-880E-B19ED4A67AD4 (screenID: 1, name: LCD)
+Recording started (1810 ms)
+ok   ⋯: [1.92 s] {"long":"66@45 65@110 49@159 29@195","frames":77,"said":"take@3 play[was 2 520]@111"} (2649 ms)
+ok   الإبلاغ: [4.52 s] {"long":"45@26 83@109 63@172 37@219","frames":76,"said":"take@2 play[menu 4 400]@111"} (2616 ms)
+ok   the keyboard: [763,"body",12] (1523 ms)
