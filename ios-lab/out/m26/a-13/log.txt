@@ -47,3 +47,8 @@ FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .over
 ok   wait (2502 ms)
 ok   end book (3898 ms)
 FAIL before reader: /session/37F01DA0-7D70-4A13-BB8B-FF51753E5889/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film reader: Note: No display specified. Defaulting to display: 32418A00-4ED5-401B-A786-E13750C19662 (screenID: 1, name: LCD)
+Recording started (1832 ms)
+FAIL a book: not there: main [data-act="homeklib"] «المنهج»
+FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
+ok   wait (3515 ms)
