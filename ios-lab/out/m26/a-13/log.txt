@@ -24,3 +24,12 @@ FAIL a page of it: not there: main [data-act="adpage"] «»
 FAIL another in it: not there: main [data-act="adpage"], main [data-act="adleaf"], main [data-act="adopen"], main .adrow «»
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [data-act="drhome"], [data-act="back"] «»
+ok   end tools (3239 ms)
+ok   how it stands: ["library","touchsel android ios phone leaf"] (1044 ms)
+15 failed
+memory: Khizana [44417]: 64-bit    Footprint: 91 MB (16384 bytes per page)     phys_footprint: 91 MB     phys_footprint_peak: 114 MB com.apple.WebKit.WebContent [44438]: 64-bit    Footprint: 121 MB (16384 bytes per page) 
+00:24:51.732 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:25:01.274 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+khizana c444cd4 MOT-3, MOT-7, MOT-10, ANN-22: the thanks and the keyboard go together, a mark stands where it begins before the picture goes, the bar over a mark in «الأدعية» stays
+== moves
