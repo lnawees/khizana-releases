@@ -28,3 +28,6 @@ ok   Khizana: [402,778,true,true] (16411 ms)
 FAIL before books: /session/9ADD86A4-2BBD-44F6-8882-6A19D71D696C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film books: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD) (1881 ms)
 ok   home › الكتب: pressed twice {"long":"","frames":0,"said":""} (3129 ms)
+FAIL خزانة: not there: [data-act="bookstab"][data-v="own"] «»
+FAIL التقريرات: not there: [data-act="bookstab"][data-v^="l:"] «»
+FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
