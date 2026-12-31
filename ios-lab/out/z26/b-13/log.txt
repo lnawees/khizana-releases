@@ -52,3 +52,5 @@ FAIL ⋯: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «
 ok   beside it: [18.74 s] {"long":"66@76 104@180 28@252","frames":74,"said":""} (2609 ms)
 FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
 FAIL عن خزانة: not there: [data-act="about"] «»
+FAIL إغلاق: not there: .dialog button «إغلاق»
+ok   end newtab (5095 ms)
