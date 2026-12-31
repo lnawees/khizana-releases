@@ -101,3 +101,49 @@ ok   home: 402x778, 750x364; 4 buttons in the bars (19757 ms)
 ok   mybooks: 402x778, 750x364; 3 buttons in the bars (11817 ms)
 ok   klib: 402x778, 750x364; 4 buttons in the bars (16084 ms)
 ok   tools: 402x778, 750x364; 2 buttons in the bars (11139 ms)
+ok   notes: 402x778, 750x364; 3 buttons in the bars (10351 ms)
+ok   mybooks-menu: 402x778, 750x364; 3 buttons in the bars (10007 ms)
+ok   home again (2076 ms)
+2 failed
+memory: Khizana [25928]: 64-bit    Footprint: 109 MB (16384 bytes per page)     phys_footprint: 109 MB     phys_footprint_peak: 135 MB com.apple.WebKit.WebContent [25954]: 64-bit    Footprint: 167 MB (16384 bytes per page) com.apple.WebKit.WebContent [83393]: 64-bit    Footprint: 224 MB (16384 bytes per page) 
+00:47:32.764 ["resize","402x778"]
+00:47:40.092 ["resize","750x364"]
+00:47:47.706 ["resize","402x778"]
+00:47:56.763 ["resize","750x364"]
+00:48:10.535 ["resize","402x778"]
+00:48:28.340 ["resize","750x364"]
+00:48:36.227 ["resize","402x778"]
+00:49:06.438 ["resize","750x364"]
+00:49:15.965 ["resize","402x778"]
+00:49:35.216 ["resize","750x364"]
+00:49:45.368 ["resize","402x778"]
+00:50:12.551 ["resize","750x364"]
+00:50:18.407 ["resize","402x778"]
+00:50:37.879 ["resize","750x364"]
+00:50:41.678 ["resize","402x778"]
+00:50:53.528 ["resize","750x364"]
+00:50:58.057 ["resize","402x778"]
+00:51:16.307 ["resize","750x364"]
+00:51:19.679 ["resize","402x778"]
+00:51:32.233 ["resize","750x364"]
+00:51:35.619 ["resize","402x778"]
+00:51:43.222 ["resize","750x364"]
+00:51:46.576 ["resize","402x778"]
+00:52:11.202 ["resize","750x364"]
+00:52:28.878 ["resize","402x778"]
+01:45:17.708 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+01:45:53.678 ["resize","750x364"]
+01:50:20.367 ["resize","402x778"]
+01:50:27.275 ["resize","750x364"]
+01:50:34.213 ["resize","402x778"]
+01:50:40.669 ["resize","750x364"]
+01:50:46.316 ["resize","402x778"]
+01:50:53.782 ["resize","750x364"]
+01:51:01.849 ["resize","402x778"]
+01:51:08.699 ["resize","750x364"]
+01:51:13.893 ["resize","402x778"]
+01:51:18.985 ["resize","750x364"]
+01:51:24.239 ["resize","402x778"]
+01:51:31.361 ["resize","750x364"]
+01:51:34.190 ["resize","402x778"]
+ 1:51  up  1:58, 1 user, load averages: 42.21 100.28 119.01
