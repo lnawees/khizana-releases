@@ -83,3 +83,7 @@ ok   a page: [25.17 s] {"long":"36@13 43@74 32@108","frames":82,"said":"take@1 g
 ok   back: [27.72 s] {"long":"43@64 54@118 33@158 39@1064","frames":79,"said":"take@1 glide@65"} (2578 ms)
 ok   home: [30.30 s] {"long":"121@101 401@502 63@565","frames":53,"said":"take@1 glide@503"} (2615 ms)
 ok   end way (9619 ms)
+FAIL before covers: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
+Recording started (1823 ms)
+ok   cover 0: {"long":"104@82 97@179 126@305","frames":3,"said":"take@14 play[was 6 520]@182"} (2474 ms)
