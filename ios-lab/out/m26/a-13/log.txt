@@ -20,3 +20,7 @@ FAIL before tools: /session/B2D18DDC-F014-431B-A380-D1902999AD35/element: no suc
 ok   film tools: Note: No display specified. Defaulting to display: 32418A00-4ED5-401B-A786-E13750C19662 (screenID: 1, name: LCD)
 Recording started (1822 ms)
 FAIL home › الأدعية: not there: main [data-act="adiya"] «»
+FAIL a page of it: not there: main [data-act="adpage"] «»
+FAIL another in it: not there: main [data-act="adpage"], main [data-act="adleaf"], main [data-act="adopen"], main .adrow «»
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
