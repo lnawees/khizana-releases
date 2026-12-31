@@ -81,3 +81,7 @@ memory: Khizana [46739]: 64-bit    Footprint: 97 MB (16384 bytes per page)     p
 khizana 6339ae5 WIN-21, FST-1, MOT-5: a book left on an iPhone is seen flying into the count of windows; a tip never makes the page jump
 == moves
 ok   Khizana: [1180,763,true,true] (17462 ms)
+FAIL before books: /session/AA01BF64-47F6-4140-9904-9B672D593ECB/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film books: Note: No display specified. Defaulting to display: EC00D8ED-A4B6-4A88-B352-DDED07E39341 (screenID: 1, name: LCD)
+Recording started (1851 ms)
+ok   home › الكتب: pressed twice {"long":"509@5","frames":1,"said":"fade@1489"} (5608 ms)
