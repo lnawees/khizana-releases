@@ -1,0 +1,9 @@
+06:18:36
+70662    07:59 /tmp/machost http://127.0.0.1:8765/?mac=left tools/ios-try/mac-steps.js /tmp/mac-new
+72596    07:10 /usr/sbin/screencapture -x -v -V 24 -R 0,30,1024,730 /tmp/mac-new/mac-book.mov
+total 26832
+drwxr-xr-x   4 runner  wheel      128 Dec 31 06:11 .
+drwxrwxrwt  47 root    wheel     1504 Dec 31 06:10 ..
+-rw-------   1 runner  staff  4438846 Dec 31 06:11 mac-menus.mov
+-rw-------   1 runner  staff  8143071 Dec 31 06:11 mac-pages.mov
+06:18:36 ends 72596

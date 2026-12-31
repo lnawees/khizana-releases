@@ -1,1 +1,36 @@
 khizana 14126e5 What comes while its page is still on its way comes with it, and lies under the page that goes (MOT-10)
+screen 1024x768 at 1.0x, less motion: false
+page 1024x730 mac lights-left in-app has-rail ptr-top less motion: false
+books: 3
+film menus 14
+  ⋯: moving in 48 frames; over 24 ms: 50@36 78@114 25@149 25@174 49@223 40@275 27@347 34@403 28@431 27@458 28@486 41@631 29@681 25@758 26@844 29@1012
+  عن خزانة: moving in 58 frames; over 24 ms: 36@25 35@159 32@206 37@427 30@617 28@784
+  its ✕: moving in 41 frames; over 24 ms: 26@192 30@298 46@376 63@514 146@660 159@832
+  ⋯: moving in 60 frames; over 24 ms: 40@28 25@315 27@568
+  the report: moving in 53 frames; over 24 ms: 26@17 167@593
+  إلغاء: moving in 34 frames; over 24 ms: 31@17 229@784
+  night: moving in 6 frames; over 24 ms: 179@53 962@1015 246@1261 56@1317
+  day: moving in 41 frames; over 24 ms: 95@86 134@220 158@378
+film pages 15
+  الكتب: moving in 6 frames; over 24 ms: 107@92 255@347 157@504 301@805 339@1144 178@1322
+  خزانة: moving in 14 frames; over 24 ms: 342@137 202@339 101@440 185@625 76@701 131@832 49@881
+  ملاحظاتي: moving in 31 frames; over 24 ms: 26@25 48@73 43@126
+  الرئيسية: moving in 68 frames; over 24 ms: 154@149 127@276 26@305 58@704
+  الأدعية: moving in 25 frames; over 24 ms: 37@46 54@149 101@250 53@308
+  a page: moving in 22 frames; over 24 ms: 27@53
+  back: moving in 22 frames; over 24 ms: 32@32 46@78 28@361
+  +: moving in 44 frames; over 24 ms: 241@241 202@443 50@499 45@862
+film book 24
+  كتبي: moving in 32 frames; over 24 ms: 50@39 50@89
+  a book: moving in 21 frames; over 24 ms: 90@104 87@191 30@221 27@276 34@598
+  الفهرس: not there
+  الخط: moving in 31 frames; over 24 ms: 41@32
+  ورقي: moving in 0 frames; over 24 ms: none
+  ✕: not there
+  back: moving in 67 frames; over 24 ms: 105@101 82@183 52@242 25@570
+  its ⋯: moving in 33 frames; over 24 ms: 42@38
+  مشاركة أو تفاصيل: moving in 22 frames; over 24 ms: 118@110 101@211 39@255 48@622
+done all
+/tmp/mac.sh: line 25: 70631 Terminated: 15          nohup /tmp/kzmac-target/release/khizana-devserver app/ui /tmp/kmac.sqlite 8765 > /tmp/devserver.log 2>&1
+4438846 /tmp/mac-new/mac-menus.mov
+4438494 /tmp/mac-new/mac-menus.mp4
