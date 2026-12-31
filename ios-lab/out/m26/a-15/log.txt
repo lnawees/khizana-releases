@@ -76,3 +76,11 @@ ok   the book again: {"long":"72@66 72@138 70@208 170@662 40@702","frames":64,"s
 ok   تصفّح الكتاب: {"long":"37@15 105@120","frames":79,"said":"take@3 fade@120"} (2609 ms)
 ok   wait (2502 ms)
 ok   end book (6128 ms)
+FAIL before reader: /session/DAF48326-2B69-4227-B633-BDC07160931B/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film reader: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
+Recording started (1813 ms)
+ok   a book: {"long":"91@58 171@229 634@863","frames":3,"said":"take@6 take@160 play[was 6 520]@865"} (3744 ms)
+ok   تصفّح الكتاب: {"long":"34@12 309@321 73@394","frames":64,"said":"take@1 take@113 glide@396"} (2564 ms)
+ok   wait (3503 ms)
+ok   الفهرس: {"long":"141@110 129@239 75@314 26@352 36@423","frames":67,"said":"take@5 play[was 3 380]@245"} (2650 ms)
+ok   beside it: {"long":"104@88 43@131 42@173 292@474 149@623 83@706 178@884 50@934 46@1001 37@1218","frames":36,"said":"take@3 play[live 3 340]@131"} (2617 ms)
