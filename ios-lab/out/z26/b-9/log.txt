@@ -6,3 +6,11 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
 ok   Khizana: [402,778,true,true] (19479 ms)
 FAIL before books: /session/292B32A3-DDC7-491B-9CFB-1AE5E59E3720/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film books: Note: No display specified. Defaulting to display: D557DC73-80E3-4BCD-9B0C-342856DBA667 (screenID: 1, name: LCD) (1840 ms)
+ok   home › الكتب: [0.41 s] {"long":"651@49 750@799","frames":2,"said":"take@5 glide@807 take@1395 drop@1745 take@1909 fade@2735 take@3398 fade@4287"} (8925 ms)
+ok   خزانة: [8.70 s] {"long":"45@32 77@137 81@218 112@330 102@432 47@479 37@516","frames":62,"said":"take@88 glide@218"} (2731 ms)
+ok   التقريرات: [11.39 s] {"long":"77@96 69@165 90@255 74@329 78@407 50@457 28@485 41@526 38@567 43@631 39@687 27@732 32@802 50@871 29@916 26@961 33@1040 31@1074","frames":56,"said":"take@28 glide@165"} (2770 ms)
+ok   كل الكتب: [14.13 s] {"long":"104@132 235@367 226@593 102@695 37@950 27@989","frames":48,"said":"take@36 glide@375"} (2757 ms)
+ok   several books: [16.90 s] {"long":"118@88 209@297 54@363 65@536","frames":63,"said":"take@4 fade@298"} (2576 ms)
+ok   no more: [19.47 s] {"long":"94@90 173@263 35@475","frames":70,"said":"take@5 fade@263"} (2653 ms)
+ok   back: [22.11 s] {"long":"156@154 287@441 52@496 37@546 27@577","frames":59,"said":"take@3 glide@445"} (2577 ms)
+ok   end books (5323 ms)
