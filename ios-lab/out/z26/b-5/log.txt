@@ -45,3 +45,8 @@ ok   a book of the library: [2.39 s] {"long":"80@45 123@168 572@740 393@1133 40@
 ok   مشاركة: [5.48 s] {"long":"50@24 44@68 96@164 29@205","frames":77,"said":"take@3 play[dialog 4 420]@69"} (2632 ms)
 ok   إغلاق: [8.11 s] {"long":"31@34 125@159","frames":78,"said":"take@1 play[live 3 340]@34"} (2621 ms)
 ok   the book again: [10.73 s] {"long":"37@12 220@232 244@476 417@893 32@925","frames":33,"said":"take@1 take@190 play[was 6 520]@480"} (2878 ms)
+ok   ✕: [13.58 s] {"long":"45@43 99@158 25@183 30@213 27@590","frames":77,"said":"take@2 take@3 play[live 6 300]@59"} (2569 ms)
+ok   the book again: [16.17 s] {"long":"105@100 193@293 137@430 309@739 57@796","frames":42,"said":"take@1 take@40 play[was 6 520]@295"} (2970 ms)
+ok   تصفّح الكتاب: [19.18 s] {"long":"64@41 182@223 35@258 32@294 33@760","frames":70,"said":"take@3 fade@223 take@2002 glide@2470"} (3288 ms)
+ok   wait (2517 ms)
+ok   end book (4571 ms)
