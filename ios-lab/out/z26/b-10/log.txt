@@ -78,3 +78,37 @@ ok   end covers (6299 ms)
 FAIL before thanks: /session/3FC1BD60-F135-49B9-8359-C23F5215EAE1/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film thanks: Note: No display specified. Defaulting to display: 8BFC0D00-C33C-4B36-9A3A-878EA621EC24 (screenID: 1, name: LCD)
 Recording started (1805 ms)
+ok   ⋯: [2.71 s] {"long":"554@67 515@582 243@825 51@877 49@929 47@982 66@1048 105@1153 114@1273 70@1348 33@1381","frames":16,"said":"take@8 play[was 3 520]@586"} (4321 ms)
+ok   الإبلاغ: [6.55 s] {"long":"36@12 115@127 59@186 115@301","frames":71,"said":"take@2 take@18 play[drawer 5 380]@189"} (3009 ms)
+ok   its box: [9.38 s] {"long":"42@3 661@664 663@1327 47@1374","frames":4,"said":""} (2910 ms)
+ok   words, and an answer of our own: [true,504,"textarea"] (1020 ms)
+ok   أرسل: [13.39 s] {"long":"29@26 36@646 161@807 469@1276","frames":40,"said":"take@4 fade@45 take@628 play[dialog 4 600]@810 rest@1659"} (3540 ms)
+ok   the thanks: [778,"شكراً لك، وصل تبليغكحسناً"] (916 ms)
+ok   حسناً: [17.77 s] {"long":"29@27 40@67 119@186","frames":77,"said":"take@4 play[live 3 340]@68 stay@69 rest@229"} (2545 ms)
+ok   end thanks (3615 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios phone leaf ptr-top"] (1403 ms)
+2 failed
+memory: Khizana [8119]: 64-bit    Footprint: 104 MB (16384 bytes per page)     phys_footprint: 104 MB     phys_footprint_peak: 116 MB com.apple.WebKit.WebContent [8124]: 64-bit    Footprint: 129 MB (16384 bytes per page) 
+02:30:58.133 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:18.237 ["resize","402x504"]
+02:31:21.019 ["resize","402x778"]
+02:31:25.306 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:25.882 ["warn","[TAURI] Couldn't find callback id 663527414. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:25.883 ["warn","[TAURI] Couldn't find callback id 1278757808. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:43:59.721 ["resize","402x504"]
+02:44:02.398 ["resize","402x778"]
+02:44:51.594 ["resize","402x504"]
+02:44:56.469 ["resize","402x778"]
+03:21:36.947 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:25:21.582 ["resize","402x504"]
+03:25:24.561 ["resize","402x778"]
+03:26:12.957 ["resize","402x504"]
+03:26:17.539 ["resize","402x778"]
+03:53:50.238 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+03:59:23.863 ["resize","402x504"]
+03:59:26.792 ["resize","402x778"]
+04:00:18.412 ["resize","402x504"]
+04:00:24.501 ["resize","402x778"]
+04:30:02.161 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+04:31:50.693 ["resize","402x504"]
+04:31:54.666 ["resize","402x778"]
