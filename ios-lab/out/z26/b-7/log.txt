@@ -15,3 +15,12 @@ ok   several books: [18.32 s] {"long":"78@56 207@263 51@320 73@517","frames":67,
 ok   no more: [20.96 s] {"long":"139@108 199@307 58@545","frames":65,"said":"take@7 fade@308"} (2661 ms)
 ok   back: [23.59 s] {"long":"165@163 301@464 48@512 31@553 29@582","frames":57,"said":"take@2 glide@465"} (2588 ms)
 ok   end books (5536 ms)
+FAIL before covers: /session/CC42D69E-0207-4A41-AE8D-A78099CDBD60/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film covers: Note: No display specified. Defaulting to display: 3C36E89F-47E0-4493-A24A-1B2B8B69D19E (screenID: 1, name: LCD)
+Recording started (1820 ms)
+ok   cover 0: {"long":"98@81 113@194 305@499 68@567 39@606 29@635 25@691","frames":52,"said":"take@13 take@153 play[was 6 520]@509"} (2275 ms)
+ok   shut (1051 ms)
+ok   cover 1: {"long":"31@18 47@65 255@320 50@370 30@421","frames":64,"said":"take@1 take@38 play[was 6 520]@323"} (1966 ms)
+ok   shut (932 ms)
+ok   cover 2: {"long":"26@17 46@63 149@212 74@286 25@311 30@341","frames":69,"said":"take@3 take@41 play[was 3 380]@216"} (1915 ms)
+ok   shut (995 ms)
