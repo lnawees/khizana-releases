@@ -171,3 +171,17 @@ ok   home (1369 ms)
 ok   المطبعة: [29.72 s] {"long":"56@53 36@89 62@151 28@321 25@346","frames":78,"said":"take@3 glide@89"} (2845 ms)
 ok   all of it: [32.54 s] {"long":"26@2 251@277 74@351 50@425 60@485 30@515","frames":62,"said":"take@47 glide@375"} (2816 ms)
 ok   back: [35.21 s] {"long":"56@31 83@114 98@212","frames":74,"said":"take@2 glide@117"} (2669 ms)
+ok   end steps (8020 ms)
+ok   how it stands: ["press","touchsel android ios phone leaf paper-soft"] (2980 ms)
+22 failed
+memory: Khizana [97736]: 64-bit    Footprint: 151 MB (16384 bytes per page)     phys_footprint: 151 MB     phys_footprint_peak: 156 MB com.apple.WebKit.WebContent [97812]: 64-bit    Footprint: 255 MB (16384 bytes per page) 
+02:30:58.133 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:18.237 ["resize","402x504"]
+02:31:21.019 ["resize","402x778"]
+02:31:25.306 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+02:31:25.882 ["warn","[TAURI] Couldn't find callback id 663527414. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:31:25.883 ["warn","[TAURI] Couldn't find callback id 1278757808. This might happen when the app is reloaded while Rust is running an asynchronous operation."]
+02:43:59.721 ["resize","402x504"]
+02:44:02.398 ["resize","402x778"]
+02:44:51.594 ["resize","402x504"]
+02:44:56.469 ["resize","402x778"]
