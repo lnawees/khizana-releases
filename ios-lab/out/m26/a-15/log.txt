@@ -43,3 +43,23 @@ ok   a page of it: {"long":"32@34 60@117","frames":81,"said":"take@9 take@14 gli
 ok   another in it: {"long":"29@8","frames":85,"said":"take@0 fade@20"} (2559 ms)
 ok   back: {"long":"32@8 70@78 42@120 34@159 27@1036","frames":79,"said":"take@1 glide@79"} (2618 ms)
 ok   back: {"long":"191@171 254@425 59@484 32@679","frames":58,"said":"take@1 glide@426"} (2706 ms)
+FAIL home: not there: .rail2 [data-act="drhome"], [data-act="home"], .shellbar [data-act="drhome"], [data-act="back"] «»
+ok   end tools (3530 ms)
+ok   how it stands: ["library","touchsel android ios phone leaf ptr-top"] (806 ms)
+7 failed
+memory: Khizana [97199]: 64-bit    Footprint: 111 MB (16384 bytes per page)     phys_footprint: 111 MB     phys_footprint_peak: 122 MB com.apple.WebKit.WebContent [97217]: 64-bit    Footprint: 118 MB (16384 bytes per page) 
+00:24:51.732 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:25:01.274 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:28:59.048 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:33:11.311 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:33:18.707 ["resize","402x504"]
+00:33:20.161 ["resize","402x778"]
+00:43:13.502 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:43:33.033 ["resize","402x504"]
+00:43:37.259 ["resize","402x778"]
+00:43:40.927 ["resize","402x504"]
+00:43:44.596 ["resize","402x778"]
+00:43:47.783 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+00:44:01.966 ["page began","tauri://localhost","Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","402x778 screen 402x874 dpr 3 vv 1","visible","null"]
+khizana 0e2db2d (trial) the welcome page on an iPhone: what a press reaches with the keyboard up
+== moves
