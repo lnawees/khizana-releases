@@ -22,3 +22,6 @@ ok   its ✕: [4.96 s] {"long":"32@11 29@40","frames":84,"said":""} (2589 ms)
 ok   ⋯: [7.57 s] {"long":"52@28 36@64 82@146","frames":78,"said":"take@2 play[was 2 520]@70"} (2583 ms)
 ok   beside it: [10.13 s] {"long":"63@33 115@148 162@310 407@717 148@865","frames":37,"said":"take@3 play[menu 4 400]@155"} (2674 ms)
 FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
+FAIL عن خزانة: not there: [data-act="about"] «»
+ok   إغلاق: [28.29 s] {"long":"88@64 87@151 86@237 25@262","frames":72,"said":"take@3 take@5 play[live 6 300]@152"} (2753 ms)
+ok   end newtab (3699 ms)
