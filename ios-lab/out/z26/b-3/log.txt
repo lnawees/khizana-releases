@@ -33,3 +33,7 @@ ok   back: [9.70 s] {"long":"29@8 25@33 44@77 25@113","frames":82,"said":"take@0
 ok   back: [12.30 s] {"long":"109@90 220@310 25@335 40@375 35@416","frames":65,"said":"take@1 glide@335"} (2566 ms)
 ok   home: [14.86 s] {"long":"32@11 34@53","frames":85,"said":"take@3 drop@19 take@46 drop@62"} (2568 ms)
 ok   end tools (3682 ms)
+FAIL before book: /session/F46B332A-7B5B-467D-9B46-63CEBE42A4BE/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1826 ms)
+ok   a book of the library: [2.31 s] {"long":"472@322 199@521 560@1081 42@1123","frames":20,"said":"take@7 take@344 play[was 6 520]@527"} (3638 ms)
