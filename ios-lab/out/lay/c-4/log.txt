@@ -14,3 +14,19 @@ ok   upright: 5 of 5 heard (12797 ms)
      done in 949 (the tap took 761): pointerdown +497, touchstart +508 late 34, touchend +555, click +565; at 212,647,369,691
      done in 826 (the tap took 657): pointerdown +360, touchstart +361, touchend +426, click +431; at 212,647,369,691
 ok   on its side: 5 of 5 heard (11081 ms)
+     done in 1087 (the tap took 886): pointerdown +618, touchstart +620, touchend +675, click +680; at 212,647,369,691
+     done in 971 (the tap took 806): pointerdown +490, touchstart +541 late 61, touchend +571, click +583; at 212,647,369,691
+     done in 804 (the tap took 630): pointerdown +373, touchstart +373, touchend +438, click +444; at 212,647,369,691
+     done in 1046 (the tap took 873): pointerdown +619 late 31, touchstart +620 late 32, touchend +674, click +686; at 212,647,369,691
+     done in 865 (the tap took 682): pointerdown +411, touchstart +411, touchend +477, click +482; at 212,647,369,691
+ok   on its side, a notice there: 5 of 5 heard (10433 ms)
+     done in 908 (the tap took 744): pointerdown +411 late 31, touchstart +411 late 31, touchend +451, click +455; at 32,651,188,695
+     done in 813 (the tap took 607): pointerdown +323, touchstart +323, touchend +388, click +391; at 32,651,188,695
+     done in 809 (the tap took 631): pointerdown +359, touchstart +359, touchend +423, click +426; at 32,651,188,695
+     done in 844 (the tap took 651): pointerdown +382, touchstart +382, touchend +447, click +451; at 32,651,188,695
+     done in 879 (the tap took 705): pointerdown +435, touchstart +436, touchend +499, click +507; at 32,651,188,695
+ok   upright again, a notice there: 5 of 5 heard (12081 ms)
+ok   home again (2362 ms)
+all well
+memory: Khizana [77530]: 64-bit    Footprint: 102 MB (16384 bytes per page)     phys_footprint: 102 MB     phys_footprint_peak: 110 MB com.apple.WebKit.WebContent [77542]: 64-bit    Footprint: 159 MB (16384 bytes per page) 
+== turnagain
