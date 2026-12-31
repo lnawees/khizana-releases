@@ -47,3 +47,24 @@ ok   shut (995 ms)
 ok   cover 2: {"long":"38@22 51@73 214@287 75@362 28@662","frames":65,"said":"take@2 take@40 play[was 3 380]@293"} (1991 ms)
 ok   shut (958 ms)
 ok   end covers (3567 ms)
+FAIL before report: /session/292B32A3-DDC7-491B-9CFB-1AE5E59E3720/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film report: Note: No display specified. Defaulting to display: D557DC73-80E3-4BCD-9B0C-342856DBA667 (screenID: 1, name: LCD)
+Recording started (1810 ms)
+ok   ⋯: [1.77 s] {"long":"26@-4 66@62 73@135 65@200 26@236 43@279","frames":74,"said":"take@3 play[was 3 520]@136"} (2866 ms)
+ok   الإبلاغ: [4.57 s] {"long":"29@7 63@70 83@153 74@227 34@632","frames":74,"said":"take@1 take@16 play[drawer 5 380]@156"} (2714 ms)
+ok   the keyboard: [778,"body",411.5] (1549 ms)
+ok   its box: [8.83 s] {"long":"41@3 1007@1010","frames":2,"said":""} (3523 ms)
+ok   what changes is written down: [504,1511] (54 ms)
+ok   إلغاء: [12.55 s] {"long":"41@14 79@93 363@456 748@1204 33@1237","frames":15,"said":"take@3 play[dialog 3 600]@95 rest@1250"} (4190 ms)
+ok   what changed: 340768 button.btn[closedialog] @data-press null > 
+   11 div.overlay[dialogbg] @data-gone null > 
+   11 div.overlay[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   11 div.overlay[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   74 button.btn[closedialog] @data-press  > null
+   95 TOLD {"do":"play","ms":600,"rest":true,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.1,0.288],[0.225,0.1361],[0.35,0.0405],[0.5,0]],"ms":600},{"ground":"#ffffff","shadow":[0,24,60,0.3],"shape":[[0,133.5,402,584,4,22,0,0]],"t":[[1,0,0],[1,0,93.7],[1,0,210.6],[1,0,361],[1,0,493.1],[1,0,562.2],[1,0,600.5],[1,0,624.8],[1,0,641.5],[1,0,653.6],[1,0,662.5],[1,0,669.1],[1,0,674.1],[1,0,677.8],[1,0,680.5],[1,0,682.4],[1,0,683.6],[1,0,684.3],[1,0,684.5]],"ms":300},{"pic":0,"round":[4,22,0,0],"t":[[1,0,0],[1,0,93.7],[1,0,210.6],[1,0,361],[1,0,493.1],[1,0,562.2],[1,0,600.5],[1,0,624.8],[1,0,641.5],[1,0,653.6],[1,0,662.5],[1,0,669.1],[1,0,674.1],[1,0,677.8],[1,0,680.5],[1,0,682.4],[
+   134 div.overlay[dialogbg] @data-gone  > 
+   134 div.overlay[dialogbg] @aria-hidden null > true
+   134 div.dialog typ @data-keep dlgin-appreport > null
+   134 textarea.input @data-in appnote > null
+   134 div.overlay[dialogbg] @data-keep dlg-appreport > null
+   134 div.app + -div.overlay[dialogbg] (59 ms)
