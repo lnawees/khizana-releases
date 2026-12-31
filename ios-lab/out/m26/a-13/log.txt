@@ -16,3 +16,7 @@ FAIL several books: not there: [data-act="netpickon"] «»
 FAIL no more: not there: [data-act="netpickoff"], [data-act="netpickon"] «»
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 ok   end books (3259 ms)
+FAIL before tools: /session/B2D18DDC-F014-431B-A380-D1902999AD35/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film tools: Note: No display specified. Defaulting to display: 32418A00-4ED5-401B-A786-E13750C19662 (screenID: 1, name: LCD)
+Recording started (1822 ms)
+FAIL home › الأدعية: not there: main [data-act="adiya"] «»
