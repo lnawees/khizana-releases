@@ -4,3 +4,7 @@ khizana 8389a61 The page that goes stands as it stood, and a cover cut by the sc
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == moves
 ok   Khizana: [1180,763,true,true] (27060 ms)
+FAIL before book: /session/C9234981-A0A9-4D44-AD4B-6033BEA4BCB9/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: 9F5BE226-21A9-4E53-97D0-0B22D44EF649 (screenID: 1, name: LCD) (1823 ms)
+ok   a book of the library: pressed twice [2.85 s] {"long":"637@38 555@593 633@1226 74@1300 51@1351","frames":5,"said":"take@9 play[was 6 520]@599 take@2495 fade@3480"} (11577 ms)
+ok   مشاركة: [12.06 s] {"long":"75@48 199@247 114@361","frames":65,"said":"take@5 play[dialog 4 400]@251"} (2766 ms)
