@@ -6,3 +6,9 @@ installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/
      asked: “⁨مكتبة خزانة⁩” Would Like to Send You Notifications
 Notifications may include alerts, sounds, and icon badges. These can be configured in Settings.
 ok   Khizana: [402,778,true,true] (95015 ms)
+FAIL before books: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film books: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
+Recording started (1946 ms)
+ok   home › الكتب: [1.72 s] {"long":"458@413 165@578 300@878 482@1360","frames":4,"said":"take@33 glide@583 take@1051 fade@1895 take@2220 fade@3417"} (5937 ms)
+ok   خزانة: [6.99 s] {"long":"64@76 111@187 248@435 168@603 60@663 104@806 30@836","frames":45,"said":"take@30 glide@187"} (3925 ms)
+ok   التقريرات: [11.07 s] {"long":"34@2 93@162 131@293 140@433 128@561 89@650 30@713 32@818 29@847 35@882 83@987 51@1048 50@1105 28@1155 26@1183 39@1236 28@1316 28@1349","frames":44,"said":"take@88 glide@294"} (3824 ms)
