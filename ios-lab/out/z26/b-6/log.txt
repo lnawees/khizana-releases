@@ -148,3 +148,7 @@ ok   +: [2.01 s] {"long":"133@102 105@207 35@242 77@319 48@367 34@420 27@491","f
 ok   its ✕: [4.90 s] {"long":"36@15 68@83 133@216 75@291 41@332 30@386 226@647 181@828 76@904 32@978 26@1054 32@1086 31@1209","frames":41,"said":"take@3 take@22 glide@220 take@611 fade@905"} (2966 ms)
 FAIL ⋯: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
 ok   beside it: [15.45 s] {"long":"25@20 88@108 73@181","frames":78,"said":""} (2672 ms)
+FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawer"] «»
+FAIL عن خزانة: not there: [data-act="about"] «»
+FAIL إغلاق: not there: .dialog button «إغلاق»
+ok   end newtab (4728 ms)
