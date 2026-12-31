@@ -90,3 +90,6 @@ ok   the app: touchsel android ios phone leaf ptr-top (19345 ms)
 FAIL two books chosen in «الكتب» and downloaded, portrait: 0 chosen: {"bar":true,"toast":"","downloads":""}
 FAIL two books chosen in «الكتب» and downloaded, landscape: not there: .npickbar [data-act="netaddmany"] «»
 ok   until they are here: 1 s, 6 books (1150 ms)
+ok   home: 402x778, 750x364; 4 buttons in the bars (11773 ms)
+ok   mybooks: 402x778, 750x364; 3 buttons in the bars (10729 ms)
+ok   klib: 402x778, 750x364; 4 buttons in the bars (12635 ms)
