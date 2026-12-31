@@ -9,3 +9,18 @@ Recording started (1812 ms)
 ok   ⋯: {"long":"751@90 316@406 399@805 52@857 56@916 51@967 61@1028 58@1086 50@1136 58@1194 25@1255 108@1363 32@1399","frames":18,"said":"take@20 play[was 2 520]@413"} (4579 ms)
 ok   الإبلاغ: {"long":"155@130 337@467 72@539 35@587 26@686 27@885","frames":54,"said":"take@7 play[menu 4 400]@468"} (2883 ms)
 ok   the keyboard: [763,"body",12] (1524 ms)
+ok   its box: {"long":"47@1 591@592 597@1189 57@1246 100@1346 25@1371","frames":7,"said":""} (3312 ms)
+ok   what changes is written down: [366,213] (19 ms)
+ok   إلغاء: {"long":"386@422 413@835","frames":39,"said":"take@3 take@4 play[dialog 3 600]@37"} (3119 ms)
+ok   what changed: 73886 button.btn[closedialog] @data-press null > 
+   15 div.overlay enter[dialogbg] @data-gone null > 
+   15 div.overlay enter[dialogbg] @style null > opacity: 0 !important; pointer-events: none !impor
+   15 div.overlay enter[dialogbg] @style opacity: 0 !important; > opacity: 0 !important; pointer-events: none !impor
+   37 TOLD {"do":"play","ms":600,"base":"dialog","keep":[],"parts":[{"ground":"#111827","op":[[0,0.45],[0.06666666666666667,0.288],[0.15,0.1361],[0.2333333333333333,0.0405],[0.3333333333333333,0]],"ms":600},{"ground":"#ffffff","shadow":[0,6,18,0.28],"shape":[[310,12,870,348,4,22,4,4]],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170},{"pic":0,"round":[4,22,4,4],"t":[[1],[0.991],[0.982],[0.976],[0.9721],[0.97]],"op":[[0,1],[0.8823529411764706,0]],"ms":170}]}
+   39 div.overlay enter[dialogbg] @data-gone  > 
+   39 div.overlay enter[dialogbg] @aria-hidden null > true
+   39 div.dialog typ @data-keep dlgin-appreport > null
+   39 textarea.input @data-in appnote > null
+   39 div.overlay enter[dialogbg] @data-keep dlg-appreport > null
+   39 div.app + -div.overlay enter[dialogbg] (27 ms)
+ok   end report (3034 ms)
