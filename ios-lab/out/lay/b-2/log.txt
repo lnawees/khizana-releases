@@ -8,3 +8,5 @@ ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"b
 FAIL two books chosen in «الكتب» and downloaded, landscape: not there: .npickbar [data-act="netaddmany"] «»
 FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
 ok   home: 820x1123, 1180x763; 15 buttons in the bars (17670 ms)
+ok   mybooks: 820x1123, 1180x763; 15 buttons in the bars (10481 ms)
+ok   klib: 820x1123, 1180x763; 16 buttons in the bars (14034 ms)
