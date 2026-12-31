@@ -119,3 +119,6 @@ memory: Khizana [6480]: 64-bit    Footprint: 102 MB (16384 bytes per page)     p
 khizana 0e2db2d (trial) the welcome page on an iPhone: what a press reaches with the keyboard up
 == moves
 ok   Khizana: [402,778,true,true] (16713 ms)
+FAIL before newtab: /session/42A2CC74-B97C-4EFF-B08E-43787DBF97ED/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film newtab: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
+Recording started (1829 ms)
