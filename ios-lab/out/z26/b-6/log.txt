@@ -130,3 +130,8 @@ memory: Khizana [53716]: 64-bit    Footprint: 112 MB (16384 bytes per page)     
 khizana b95a893 A phone's sheet and the keyboard go together, all the way (MOT-3, PLAT-17)
 == moves
 ok   Khizana: [1180,763,true,true] (31165 ms)
+FAIL before books: /session/6B75E60B-89D3-44B8-A95E-9308C4E0CEDA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film books: Note: No display specified. Defaulting to display: BDE0252E-A340-479D-880E-B19ED4A67AD4 (screenID: 1, name: LCD)
+Recording started (1829 ms)
+ok   home › الكتب: [2.35 s] {"long":"609@148 344@492 324@816","frames":3,"said":"take@7 glide@506 take@1736 drop@2886"} (7272 ms)
+ok   خزانة: [8.99 s] {"long":"48@3 100@109 109@218 236@454 188@642 125@767 33@874","frames":44,"said":"take@30 glide@219"} (2808 ms)
