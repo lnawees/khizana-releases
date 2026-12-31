@@ -94,3 +94,6 @@ FAIL before resume: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no su
 ok   film resume: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
 Recording started (1813 ms)
 FAIL تابع القراءة: not there: main [data-act="open"] «تابع»
+ok   wait (1503 ms)
+FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+ok   end resume (2534 ms)
