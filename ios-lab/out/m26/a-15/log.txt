@@ -35,3 +35,11 @@ ok   several books: pressed twice {"long":"","frames":0,"said":""} (3024 ms)
 ok   no more: pressed twice {"long":"","frames":0,"said":""} (3066 ms)
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 ok   end books (2967 ms)
+FAIL before tools: /session/9ADD86A4-2BBD-44F6-8882-6A19D71D696C/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film tools: Note: No display specified. Defaulting to display: E79B4A8C-2052-440D-B551-D612C54A452A (screenID: 1, name: LCD)
+Recording started (1807 ms)
+ok   home › الأدعية: pressed twice {"long":"353@11 141@152 286@438 486@924 107@1031 28@1060","frames":15,"said":"take@289 glide@927"} (3407 ms)
+ok   a page of it: {"long":"32@34 60@117","frames":81,"said":"take@9 take@14 glide@57"} (2742 ms)
+ok   another in it: {"long":"29@8","frames":85,"said":"take@0 fade@20"} (2559 ms)
+ok   back: {"long":"32@8 70@78 42@120 34@159 27@1036","frames":79,"said":"take@1 glide@79"} (2618 ms)
+ok   back: {"long":"191@171 254@425 59@484 32@679","frames":58,"said":"take@1 glide@426"} (2706 ms)
