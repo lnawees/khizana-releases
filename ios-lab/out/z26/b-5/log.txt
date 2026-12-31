@@ -20,3 +20,8 @@ ok   end books (7684 ms)
 FAIL before newtab: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
 ok   film newtab: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
 Recording started (1834 ms)
+FAIL +: not there: [data-act="winnew"] «»
+FAIL its ✕: not there: [data-act="winclose"] «»
+ok   ⋯: [18.09 s] {"long":"124@88 69@157 103@260 39@299 36@337 32@487","frames":69,"said":"take@14 play[was 3 520]@165"} (2811 ms)
+ok   beside it: [20.86 s] {"long":"58@32 99@152 28@192 32@258","frames":77,"said":"take@2 play[live 3 300]@54"} (2636 ms)
+ok   ⋯ again: [23.46 s] {"long":"45@21 123@144 90@234 98@332 139@471 109@918 33@959","frames":56,"said":"take@2 take@3 play[was 3 520]@146"} (2936 ms)
