@@ -100,3 +100,7 @@ FAIL تابع القراءة: not there: main [data-act="open"] «تابع»
 ok   wait (1503 ms)
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 ok   end resume (2394 ms)
+FAIL before night: /session/0AB75E15-CDCB-4A39-89C9-EA96C00121D3/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film night: Note: No display specified. Defaulting to display: D7574BE4-F3D1-4AB6-BBBC-70005366C418 (screenID: 1, name: LCD)
+Recording started (1818 ms)
+FAIL night: not there: .top [data-act="night"], [data-act="night"] «»
