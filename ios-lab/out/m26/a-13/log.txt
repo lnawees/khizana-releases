@@ -35,3 +35,8 @@ khizana c444cd4 MOT-3, MOT-7, MOT-10, ANN-22: the thanks and the keyboard go tog
 == moves
 ok   Khizana: [402,778,true,true] (22839 ms)
 FAIL before book: /session/37F01DA0-7D70-4A13-BB8B-FF51753E5889/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film book: Note: No display specified. Defaulting to display: 32418A00-4ED5-401B-A786-E13750C19662 (screenID: 1, name: LCD)
+Recording started (1810 ms)
+FAIL a book of the library: not there: main [data-act="homeklib"] «المنهج»
+FAIL مشاركة: not there: .bookdlg button «مشاركة»
+FAIL إغلاق: not there: .dialog button «إغلاق»
