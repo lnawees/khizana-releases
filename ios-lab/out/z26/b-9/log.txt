@@ -19,3 +19,9 @@ ok   film newtab: Note: No display specified. Defaulting to display: D557DC73-80
 Recording started (1805 ms)
 FAIL +: not there: [data-act="winnew"] «»
 FAIL its ✕: not there: [data-act="winclose"] «»
+ok   ⋯: [16.94 s] {"long":"86@61 52@113 79@192 26@330","frames":75,"said":"take@12 play[was 3 520]@119"} (2702 ms)
+ok   beside it: [19.55 s] {"long":"36@26 88@128 30@158","frames":78,"said":"take@2 play[live 3 300]@40"} (2527 ms)
+ok   ⋯ again: [22.06 s] {"long":"36@16 160@176 57@233 137@370 125@495 32@547","frames":58,"said":"take@1 take@1 play[was 3 520]@178"} (2641 ms)
+ok   عن خزانة: [24.86 s] {"long":"59@9 37@46 64@110 41@151 25@176","frames":78,"said":"take@1 take@12 play[drawer 5 400]@112"} (2813 ms)
+ok   إغلاق: [27.53 s] {"long":"25@5 31@36 82@118","frames":80,"said":"take@0 play[live 3 210]@36 stay@37 rest@162"} (2576 ms)
+ok   end newtab (3592 ms)
