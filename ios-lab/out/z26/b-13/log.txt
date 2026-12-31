@@ -54,3 +54,6 @@ FAIL ⋯ again: not there: [data-act="menu"][data-menu="more"], [data-act="drawe
 FAIL عن خزانة: not there: [data-act="about"] «»
 FAIL إغلاق: not there: .dialog button «إغلاق»
 ok   end newtab (5095 ms)
+FAIL before reader: /session/F06EF814-73F8-4FA5-8678-514DDA972937/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film reader: Note: No display specified. Defaulting to display: 97EB8ABB-339F-4807-B392-A545C3E5B59C (screenID: 1, name: LCD)
+Recording started (1808 ms)
