@@ -97,3 +97,4 @@ FAIL تابع القراءة: not there: main [data-act="open"] «تابع»
 ok   wait (1503 ms)
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 ok   end resume (2534 ms)
+FAIL before night: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
