@@ -29,3 +29,54 @@ ok   film thanks: Note: No display specified. Defaulting to display: EC00D8ED-A4
 Recording started (1823 ms)
 ok   ⋯: {"long":"70@46 50@96 137@233 43@276 29@336 35@385","frames":70,"said":"take@3 play[was 2 520]@100"} (2764 ms)
 ok   الإبلاغ: {"long":"32@12 79@91 100@191 32@246","frames":74,"said":"take@1 play[menu 4 400]@92"} (2574 ms)
+ok   its box: {"long":"312@314 403@717 27@744 63@807","frames":41,"said":""} (2893 ms)
+ok   words, and an answer of our own: [true,366,"textarea"] (948 ms)
+ok   أرسل: {"long":"43@17 25@42 28@119 27@451 33@642 202@844 458@1302","frames":40,"said":"take@4 fade@42 take@617 play[dialog 4 600]@847"} (3022 ms)
+ok   the thanks: [763,"شكراً لك، وصل تبليغكحسناً"] (916 ms)
+ok   حسناً: {"long":"27@7 40@47 81@128","frames":80,"said":"take@1 take@1 play[live 3 240]@47"} (2547 ms)
+ok   end thanks (3465 ms)
+ok   how it stands: ["library","touchsel paper-soft android ios has-rail wbar ptr-top"] (822 ms)
+2 failed
+memory: Khizana [46739]: 64-bit    Footprint: 97 MB (16384 bytes per page)     phys_footprint: 97 MB     phys_footprint_peak: 124 MB com.apple.WebKit.WebContent [46803]: 64-bit    Footprint: 122 MB (16384 bytes per page) 
+22:53:56.263 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:54:58.489 ["resize","1180x366"]
+22:55:01.042 ["resize","1180x763"]
+22:57:53.849 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+22:58:52.469 ["resize","1180x366"]
+22:58:55.109 ["resize","1180x763"]
+23:02:51.134 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:03:48.605 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:06:08.209 ["resize","1180x366"]
+23:06:10.727 ["resize","1180x763"]
+23:08:20.323 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:11:17.959 ["resize","1180x366"]
+23:11:20.834 ["resize","1180x763"]
+23:19:34.558 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:32:27.840 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:33:27.974 ["resize","1180x366"]
+23:33:30.212 ["resize","1180x763"]
+23:33:48.305 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+23:33:55.273 ["resize","820x1123"]
+23:34:47.344 ["resize","820x811"]
+23:34:49.940 ["resize","820x1123"]
+00:02:48.594 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+00:02:59.447 ["resize","1180x763"]
+00:05:01.644 ["resize","1180x366"]
+00:05:05.252 ["resize","1180x763"]
+00:05:28.885 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+00:07:03.031 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","1180x763 screen 820x1180 dpr 2 vv 1","visible","null"]
+00:07:08.238 ["resize","820x1123"]
+00:10:21.965 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+00:13:55.087 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+00:14:52.450 ["resize","820x811"]
+00:14:55.285 ["resize","820x1123"]
+00:15:43.765 ["resize","820x811"]
+00:15:48.249 ["resize","820x1123"]
+01:00:37.113 ["page began","tauri://localhost","Mozilla/5.0 (iPad; CPU OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148","820x1123 screen 820x1180 dpr 2 vv 1","visible","null"]
+01:00:47.098 ["resize","1180x763"]
+01:01:42.344 ["resize","1180x366"]
+01:01:45.225 ["resize","1180x763"]
+01:02:32.304 ["resize","1180x366"]
+01:02:37.019 ["resize","1180x763"]
+khizana 6339ae5 WIN-21, FST-1, MOT-5: a book left on an iPhone is seen flying into the count of windows; a tip never makes the page jump
+== moves
