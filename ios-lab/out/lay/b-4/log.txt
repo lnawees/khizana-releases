@@ -97,3 +97,5 @@ ok   the app: touchsel android ios phone leaf ptr-top (20941 ms)
 ok   two books chosen in «الكتب» and downloaded, portrait: {"chosen":2,"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""} (27996 ms)
 FAIL two books chosen in «الكتب» and downloaded, landscape: 0 chosen: {"bar":false,"toast":"اكتمل تنزيل كتابين\nتجدها في كتبي\nكتبي\n\n","downloads":""}
 FAIL until they are here: waited 240000 ms: const { S } = await import('/js/state.js'); return S.books.filter((b) => !b.quran && !b.scanned && !b.pdf_own).length >= 3
+ok   home: 402x778, 750x364; 4 buttons in the bars (19757 ms)
+ok   mybooks: 402x778, 750x364; 3 buttons in the bars (11817 ms)
