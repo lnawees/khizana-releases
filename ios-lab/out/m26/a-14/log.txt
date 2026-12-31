@@ -23,3 +23,9 @@ FAIL كل الكتب: not there: [data-act="bookstab"][data-v="all"] «»
 FAIL several books: not there: [data-act="netpickon"] «»
 FAIL no more: not there: [data-act="netpickoff"], [data-act="netpickon"] «»
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
+FAIL end books: no film: Note: No display specified. Defaulting to display: 32418A00-4ED5-401B-A786-E13750C19662 (screenID: 1, name: LCD)
+Error starting video recorder: Error Domain=NSPOSIXErrorDomain Code=16 "Resource busy" UserInfo={NSLocalizedFailureReason=Host recording is already in progress}.
+An error was encountered processing the command (domain=NSPOSIXErrorDomain, code=16):
+The operation couldn’t be completed. Host recording is already in progress
+Host recording is already in progress
+
