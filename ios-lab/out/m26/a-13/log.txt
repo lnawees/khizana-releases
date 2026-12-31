@@ -52,3 +52,7 @@ Recording started (1832 ms)
 FAIL a book: not there: main [data-act="homeklib"] «المنهج»
 FAIL تصفّح الكتاب: not there: .bookdlg [data-act="onreadbook"], .overlay [data-act="onreadbook"] «»
 ok   wait (3515 ms)
+FAIL الفهرس: not there: :is(.rtools, .pager) [data-act="sidedrawer"] «»
+ok   beside it: {"long":"311@296 49@345 26@371","frames":64,"said":"take@22 drop@348"} (2944 ms)
+FAIL الخط: not there: :is(.rtools, .pager) [data-menu="raa"] «»
+FAIL ورقي: not there: [data-act="paper"][data-v="book"] «»
