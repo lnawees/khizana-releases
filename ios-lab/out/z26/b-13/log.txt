@@ -43,3 +43,8 @@ khizana 3a11f49 A book that flies and the page that goes: a failure of the movem
 installed /Users/runner/work/khizana-releases/khizana-releases/kz/app/src-tauri/gen/apple/build/arm64-sim/Khizana.app
 == moves
 ok   Khizana: [1180,763,true,true] (26160 ms)
+FAIL before newtab: /session/F06EF814-73F8-4FA5-8678-514DDA972937/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film newtab: Note: No display specified. Defaulting to display: 97EB8ABB-339F-4807-B392-A545C3E5B59C (screenID: 1, name: LCD)
+Recording started (1805 ms)
+ok   +: [1.48 s] {"long":"775@170 517@687 411@1098 86@1184 66@1250 54@1304 81@1385","frames":7,"said":"take@17 take@506 fade@704 take@4533 play[live 2 300]@4686"} (6492 ms)
+ok   its ✕: [7.33 s] {"long":"62@68 154@222 137@359 42@401 36@437 325@864 251@1115 100@1215 30@1245 54@1320","frames":23,"said":"take@11 glide@226 take@611 fade@1115"} (3989 ms)
