@@ -98,3 +98,8 @@ ok   wait (1503 ms)
 FAIL back: not there: [data-act="back"], [data-act="winback"], [data-act="closebook"] «»
 ok   end resume (2534 ms)
 FAIL before night: /session/32F75C39-3241-4147-B292-409DF41298CA/element: no such element: unable to find an element using 'class name', value 'XCUIElementTypeWebView'
+ok   film night: Note: No display specified. Defaulting to display: B773134E-B9E1-4DB1-8A8A-5BA35866825F (screenID: 1, name: LCD)
+Recording started (1806 ms)
+ok   night: [2.19 s] {"long":"200@191 525@716 294@1010","frames":26,"said":"take@12 take@27 open@716"} (3138 ms)
+ok   day: [5.10 s] {"long":"60@40 228@268 243@511","frames":57,"said":"take@1 take@2 open@268"} (2600 ms)
+ok   end night (2389 ms)
